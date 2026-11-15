@@ -477,9 +477,13 @@ Bạn là người làm việc thực tế. Và để làm việc, bạn cần c
 #### **<u>Khái quát chung</u>** 
 
 **Phần I:** Chúng ta đã đến đây bằng cách nào (Bạn vừa đọc xong) 
+
 **Phần II:** Định giá: Cách thu phí cao cho các sản phẩm/dịch vụ 
+
 **Phần III:** Giá trị: Xây dựng Offer của bạn: Cách tạo ra thứ tốt đến mức khách hàng xếp hàng để mua 
+
 **Phần IV:** Nâng tầm Offer: Cách biến Offer của bạn trở nên hấp dẫn đến mức từ chối là dại dột 
+
 **Phần V:** Bước tiếp theo: Biến những điều này thành hiện thực 
 
 **Để nhận các khóa học và sách miễn phí chất lượng đến mức chúng tự động phát triển doanh nghiệp của bạn, hãy truy cập: Acquisition.com.** 
