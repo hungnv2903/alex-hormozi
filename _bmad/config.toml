@@ -1,0 +1,9 @@
+[core]
+project_name = "alex-hormozi"
+output_folder = "{project-root}/_bmad-output"
+
+[modules.core-tools]
+design_system = ""
+
+[modules.founder]
+record_folder = "{project-root}/_bmad-output/company"
