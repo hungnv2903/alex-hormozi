@@ -105,6 +105,8 @@ def translate_chunk_with_retry(chunk_text: str, max_retries: int = 5) -> str:
             print(f" [Lỗi ({type(e).__name__}), thử lại lần {attempt}/{max_retries} sau {wait_time}s...] ", end="", flush=True)
             time.sleep(wait_time)
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 def process_translation(input_file: Path | str, output_file: Path | str, target_chunk: int = None):
     input_path = Path(input_file)
     output_path = Path(output_file)
@@ -116,15 +118,15 @@ def process_translation(input_file: Path | str, output_file: Path | str, target_
     # Tự động tạo thư mục đầu ra nếu chưa tồn tại
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Tự động tạo thư mục cache riêng biệt theo tên file đầu vào
-    cache_dir = Path(f"cache_{input_path.stem}")
-    cache_dir.mkdir(exist_ok=True)
+    # Tự động tạo thư mục cache riêng biệt theo tên file đầu vào trong cache/
+    cache_dir = PROJECT_ROOT / "cache" / input_path.stem
+    cache_dir.mkdir(parents=True, exist_ok=True)
 
     content = input_path.read_text(encoding="utf-8")
     chunks = split_content_safely(content)
     total = len(chunks)
     print(f"Tài liệu đầu vào: {input_path} | Tổng số phần cần dịch: {total}")
-    print(f"Thư mục lưu cache: {cache_dir.name}/\n")
+    print(f"Thư mục lưu cache: cache/{cache_dir.name}/\n")
 
     # Trường hợp dịch lại 1 chunk cụ thể
     if target_chunk is not None:
@@ -174,17 +176,19 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Lỗi: Vui lòng cung cấp đường dẫn file markdown cần dịch.")
         print("Cách dùng:")
-        print("  Dịch toàn bộ file:      uv run translate_agent_v3.py <path_to_md>")
-        print("  Dịch lại 1 chunk:       uv run translate_agent_v3.py <path_to_md> <chunk_id>")
+        print("  Dịch toàn bộ file:      uv run src/translate_agent_v3.py <path_to_md>")
+        print("  Dịch lại 1 chunk:       uv run src/translate_agent_v3.py <path_to_md> <chunk_id>")
         sys.exit(1)
 
     raw_path = Path(sys.argv[1])
-    input_dir = Path("en")
-    output_dir = Path("vi")
+    input_dir = PROJECT_ROOT / "en"
+    output_dir = PROJECT_ROOT / "vi"
 
     # Xác định đường dẫn file đầu vào: kiểm tra trực tiếp hoặc tìm trong thư mục en/
     if raw_path.is_file():
         in_path = raw_path
+    elif (PROJECT_ROOT / raw_path).is_file():
+        in_path = PROJECT_ROOT / raw_path
     elif (input_dir / raw_path.name).is_file():
         in_path = input_dir / raw_path.name
     else:
