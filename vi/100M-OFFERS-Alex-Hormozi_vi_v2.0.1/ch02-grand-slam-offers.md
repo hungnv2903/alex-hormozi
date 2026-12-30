@@ -8,11 +8,11 @@ related:
 - ./ch03-pricing-commodity-problem.md
 ---
 
-## **2. GRAND SLAM OFFERS**
+### **Chương 2: `Grand Slam Offers`**
 
-_“Hãy đưa cho khách hàng một offer tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”_
-
-_– TRAVIS JONES –_
+> *“Hãy đưa cho khách hàng một `Offer` tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”*
+>
+> — TRAVIS JONES
 
 Năm ấy tôi 23 tuổi và, mượn câu nói của Ruth trong phim *Ozark*, tôi chẳng biết “khỉ khô gì về mớ đời”. Nhưng ngặt nỗi tôi đang ngồi trong một phòng khách sạn penthouse ở Las Vegas cùng với mười chủ doanh nghiệp để học về marketing và bán hàng... diện trên mình chiếc áo thun “beast mode” bảnh chọe nhất (một chiếc áo tôi nhận miễn phí, và là một trong năm chiếc áo hiếm hoi tôi sở hữu lúc bấy giờ).
 
@@ -34,13 +34,13 @@ Anh ấy nhìn tôi với vẻ mặt nghiêm nghị và nói: “Hãy đưa cho 
 
 Tôi gật đầu, ghi lại, gạch chân và khoanh tròn câu nói đó. Và thế là, toàn bộ thế giới quan về việc bán hàng của tôi hoàn toàn đảo lộn.
 
-![](../assets/images/100m-offers/01-02-00.png)
+![](../../assets/images/100m-offers/01-02-00.png)
 
-Tâm trí tôi bắt đầu phóng như bay. Tôi không cần phải quá khéo léo... hay thậm chí phải giỏi giang gì sành sỏi. Tôi chỉ cần nghĩ ra những thứ mà *bất cứ ai* cũng phải gật đầu đồng ý. Trò chơi vĩ đại nhất cuộc đời tôi đã chính thức bắt đầu.
+Tâm trí tôi bắt đầu phóng như bay. Tôi không cần phải quá khéo léo... hay thậm chí phải giỏi giang sành sỏi gì. Tôi chỉ cần nghĩ ra những thứ mà *bất cứ ai* cũng phải gật đầu đồng ý. Trò chơi vĩ đại nhất cuộc đời tôi đã chính thức bắt đầu.
 
-### **Cuốn sách này nói về điều gì?** 
+#### **Cuốn sách này nói về điều gì?** 
 
-Vào một thời điểm nào đó, mọi chủ doanh nghiệp thành công đều từng là một kẻ-muốn-làm-startup (_wantrepreneur_). Họ là những người đầy ắp ý tưởng nhưng lại chán nản vì tiềm năng của bản thân chưa được khai phá hết. Rồi bỗng nhiên có một khoاط khắc bừng tỉnh, khi họ nhận ra cái cái giá quá đắt mà họ (và rất nhiều người khác) đang trả — đó là đánh đổi sự tự do lấy một cảm giác an toàn (ảo tưởng). 
+Vào một thời điểm nào đó, mọi chủ doanh nghiệp thành công đều từng là một kẻ-muốn-khởi-nghiệp (*wantrepreneur*). Họ là những người đầy ắp ý tưởng nhưng lại chán nản vì tiềm năng của bản thân chưa được khai phá hết. Rồi bỗng nhiên có một khoảnh khắc bừng tỉnh, khi họ nhận ra cái giá quá đắt mà họ (và rất nhiều người khác) đang trả — đó là đánh đổi sự tự do lấy một cảm giác an toàn (ảo tưởng). 
 
 Nỗi thống khổ cứ thế nhân lên. Và một khi sự khó chịu của việc dậm chân tại chỗ vượt qua nỗi sợ thay đổi, họ quyết định liều một phen. _"Mình phải làm chủ để được tự do. Tự do làm điều mình thích, vào bất cứ lúc nào, với bất kỳ ai mình muốn."_ Có người ngộ ra chân lý khởi nghiệp qua các khóa học phát triển bản thân. 
 
@@ -58,7 +58,7 @@ Chẳng hiểu sao, trong khoảng chuyển giao giữa "nhiệt huyết muốn 
 
 Ta có thể rất am hiểu về đam mê của mình, hiểu rõ _lý do_ tại sao ta khởi nghiệp, nhưng điều đó không có nghĩa là ta biết cách thành công trong kinh doanh. Trái với sự vỡ mộng của những kẻ mộng mơ đứng ngoài lề, thành công trong kinh doanh đồng nghĩa với việc khiến khách hàng tiềm năng móc tiền đổi lấy dịch vụ của ta. Đổi đam mê lấy từng đồng tiền mồ hôi xương máu của họ. Cuộc giao dịch là thế đấy. Cách duy nhất để xúc tiến thương vụ đó, để thực hiện giao dịch, để vận hành một doanh nghiệp đúng nghĩa _chính là tạo ra cho khách hàng tiềm năng một Grand Slam Offer_ (Lời đề nghị không thể chối từ).
 
-### **Rốt cuộc, Offer (Lời đề nghị) là cái quái gì?** 
+#### **Rốt cuộc, `Offer` (Lời chào hàng) là cái quái gì?** 
 
 Cách **duy nhất** để làm kinh doanh là thông qua việc trao đổi giá trị: đổi tiền lấy giá trị. Offer chính là thứ khởi xướng màn trao đổi này. Nói một cách ngắn gọn, offer bao gồm sản phẩm và dịch vụ bạn cam kết cung cấp, cách thức bạn nhận thanh toán, và các điều khoản trong thỏa thuận. Nó là thứ châm ngòi cho quá trình tìm kiếm khách hàng và kiếm tiền. Nó là điểm chạm đầu tiên của mọi khách hàng mới với doanh nghiệp của bạn. Vì offer là thứ thu hút khách hàng mới, nó chính là mạch máu nuôi sống doanh nghiệp bạn. 
 
@@ -80,7 +80,7 @@ Nhưng khi dữ liệu bắt đầu đổ về, những thứ thoạt nhìn gi�
 
 Tôi đã biên soạn các bước và thành phần của những bộ khung đó theo một định dạng logic và dễ tiêu hóa để bạn có thể áp dụng được ngay. Ngay bây giờ. Thay vì một cuốn sách sướt mướt nhưng quen thuộc chứa đầy những lý thuyết kinh doanh sáo rỗng và những màn "tự sướng" tinh thần. 
 
-### **Hai Vấn Đề Lớn Nhất Mà Hầu Hết Chủ Doanh Nghiệp Phải Đối Mặt Và Cuốn Sách Này Giải Quyết Chúng Như Thế Nào** 
+#### **Hai Vấn Đề Lớn Nhất Mà Hầu Hết Chủ Doanh Nghiệp Phải Đối Mặt Và Cuốn Sách Này Giải Quyết Chúng Như Thế Nào** 
 
 Mặc dù bạn _có thể_ liệt kê danh sách những rắc rối của mình dài cả cây số — một cách tuyệt vời để tự chuốc lấy stress — thì nhìn chung, tất cả các vấn đề đó đều bắt nguồn từ hai "ông lớn": 
 
@@ -104,7 +104,7 @@ Không sao cả nếu bạn không rành về các con số tài chính hay mô 
 
 Chúng tôi đã áp dụng mô hình offer này cho mọi ngách thị trường mà chúng tôi làm việc cùng (chiropractor, nha sĩ, phòng gym, agency, thợ sửa ống nước, thợ lợp mái, dịch vụ dắt chó đi dạo, sản phẩm vật lý, phần mềm, cửa hàng truyền thống, và vô số ngành khác), và thật đáng kinh ngạc khi thấy mọi thứ chuyển biến nhanh đến thế nào đối với từng ngách khi họ áp dụng bộ khung này. 
 
-### **Bạn Nhận Được Gì Từ Cuốn Sách Này?** 
+#### **Bạn Nhận Được Gì Từ Cuốn Sách Này?** 
 
 Tôi đã mắc mọi sai lầm (ngu ngốc) có thể xảy ra trong kinh doanh được ghi trong sách. Giờ đây, bạn có thể học hỏi từ những cú vấp ngã ê chề, đắt giá và tốn hàng triệu đô của tôi mà không phải chịu đựng nỗi đau tương tự. 
 
@@ -114,7 +114,7 @@ Nếu bạn sẵn sàng đánh đổi thời gian bằng việc xem hai tập ph
 
 Một lợi ích kèm theo — triển khai một offer mới là một trong những việc dễ làm nhất trong kinh doanh. Thế nên bạn hoàn toàn _có thể_ làm được điều này. Đây không phải là mấy cái lý thuyết quản trị hay văn hóa doanh nghiệp nhảm nhí nào cả. Đây là thứ kiến thức thực chiến "làm sao để bán thứ quái quỷ gì đó với giá cao ngất ngưởng". 
 
-### **Tôi Nhận Được Gì Từ Việc Này?** 
+#### **Tôi Nhận Được Gì Từ Việc Này?** 
 
 Tôi cung cấp toàn bộ các tài liệu này (cuốn sách này, khóa học đi kèm, cùng tất cả các sách và khóa học khác mà bạn có thể tìm thấy tại _acquisition.com_) hoàn toàn miễn phí hoặc chỉ tính phí tượng trưng với mong muốn giúp đỡ tối đa con người kiếm nhiều tiền hơn và phục vụ khách hàng tốt hơn. Tôi làm điều này với mục tiêu mang lại giá trị lớn hơn bất kỳ khóa học 1,000 USD nào, bất kỳ chương trình coaching 30,000 USD nào, và buồn cười thay, là vượt trội hơn hẳn tấm bằng đại học trị giá 200,000 USD. Tôi làm vậy bởi vì, mặc dù tôi hoàn toàn có thể bán những tài liệu này dưới những định dạng đó, _tôi đơn giản là không thích_. Tôi kiếm tiền bằng cách _làm_ những việc này, chứ không phải bằng cách _dạy người khác làm_, trái ngược với phần lớn cộng đồng marketing ngoài kia. Vì vậy mô hình của tôi rất khác (tôi sẽ giải thích kỹ hơn ngay sau đây). 
 
@@ -124,7 +124,7 @@ Một khi bạn đã thành công, bạn sẽ bước sang nhóm II, những nh�
 
 Nhưng đừng vội tin tôi ngay... _chúng ta chỉ mới gặp nhau thôi_. Nếu bạn tò mò, mô hình kinh doanh của tôi rất đơn giản, giống y như logo hình kim tự tháp bốn mảnh: 
 
-![](../assets/images/100m-offers/01-02-01.png)
+![](../../assets/images/100m-offers/01-02-01.png)
 
 1. Cung cấp giá trị hoàn toàn miễn phí, vượt xa những gì phần còn lại của thị trường đang tính phí. 
 
@@ -136,23 +136,21 @@ Nhưng đừng vội tin tôi ngay... _chúng ta chỉ mới gặp nhau thôi_. 
 
 Nếu nhìn kỹ, bạn sẽ thấy quá trình này đảo ngược công thức thành công (reverse-engineers success). Tôi nghĩ nó khá hay ho. Cụ thể thế này: Tôi biết những chủ doanh nghiệp này có thể tự thực thi các bộ khung của tôi mà không cần cầm tay chỉ việc, và do đó, họ cực kỳ có khả năng thành công với bộ khung tiếp theo (đạt mốc 30M, 50M, 100M đòi hỏi cách làm khác với việc leo lên mốc 3M-10M). Họ biết rằng phong cách của tôi phù hợp với họ, vì nó đã chứng minh hiệu quả rồi. Thế là chúng ta làm việc dựa trên lòng tin sẻ chia — tôi tin họ có khả năng thực thi, và họ tin hệ thống của chúng tôi mang lại kết quả — nhắc lại lần nữa, vì nó đã làm được điều đó rồi... trong khi vẫn giúp đỡ tất cả những người khác.... hoàn-toàn-miễn-phí. Nhờ đó, tôi có thể chủ động triệt tiêu các thất bại từ trong trứng nước và nâng cao đáng kể xác suất thành công. Để tôi cho bạn thấy con số đó khủng đến mức nào nhé.... 
 
-Tính đến thời điểm viết những dòng này, mọi doanh nghiệp tôi khởi xướng kể từ tháng 3 năm 2017 đều đạt tốc độ tăng trưởng doanh thu 1,500,000 USD/tháng (run rate). Theo Cơ quan Quản lý Doanh nghiệp Nhỏ (SBA), xác suất để một doanh nghiệp đơn lẻ đạt doanh thu 10 triệu USD/năm chỉ là 0.4%, tức là 1 trên 250. Việc đạt được cột mốc đó 4 lần liên tiếp sẽ là: 0.4% x 0.4% x 0.4% x 0.4% = xác suất cực kỳ, cực kỳ thấp để gọi đó là may mắn. Do đó, tôi có thể tự tin khẳng định rằng chúng tôi biết cách tái tạo thành công bằng cách sử dụng các bộ khung mà tôi chia sẻ, lần này qua lần khác. Chúng hoạt động hiệu quả vì chúng là những nguyên 
+Tính đến thời điểm viết những dòng này, mọi doanh nghiệp tôi khởi xướng kể từ tháng 3 năm 2017 đều đạt tốc độ doanh thu tối thiểu 1,500,000 USD/tháng (*run rate*). Theo Cơ quan Quản lý Doanh nghiệp Nhỏ Hoa Kỳ (`SBA`), xác suất để một doanh nghiệp đơn lẻ đạt doanh thu 10,000,000 USD/năm chỉ là 0.4%, tức là 1 trên 250. Việc đạt được cột mốc đó 4 lần liên tiếp sẽ là: 0.4% × 0.4% × 0.4% × 0.4% = xác suất cực kỳ, cực kỳ thấp để gọi đó là may mắn. Do đó, tôi có thể tự tin khẳng định rằng chúng tôi biết cách tái tạo thành công bằng cách sử dụng các bộ khung mà tôi chia sẻ, lần này qua lần khác. Chúng hoạt động hiệu quả vì chúng là những nguyên lý kinh doanh vượt thời gian.
 
-lý kinh doanh vượt thời gian. 
+Tôi vẫn thường hình dung rất rõ ràng, mỗi ngày, cảm giác thức giấc giữa đêm với những giọt mồ hôi lạnh vã ra như tắm, tự hỏi làm thế nào để trả lương cho nhân viên vào ngày mai. Buổi "thiền định" thót tim đó giữ cho tôi luôn khát khao như một kẻ mới khởi nghiệp, đồng thời khiến tôi biết ơn sự an toàn và sự bình yên trong tâm trí mà mình đang có. Tôi muốn mang lại sự bình yên ấy cho bạn và bất kỳ ai thực sự tâm huyết với những gì họ làm.
 
-Tôi vẫn thường hình dung rất rõ ràng, mỗi ngày, cảm giác thức giấc giữa đêm với những giọt mồ hôi lạnh vã ra như tắm, tự hỏi làm thế nào để trả lương cho nhân viên vào ngày mai. Buổi "thiền định" thót tim đó giữ cho tôi luôn khát khao như một kẻ mới khởi nghiệp, đồng thời khiến tôi biết ơn sự an toàn và sự bình yên trong tâm trí mà mình đang có. Tôi muốn điều sau mang lại cho bạn và bất kỳ ai thực sự tâm huyết với những gì họ làm. 
+Công bằng chứ?
 
-Công bằng chứ? 
+Tuyệt. Giờ thì bắt tay vào việc thôi nào.
 
-Tuyệt. Giờ thì bắt tay vào việc thôi nào. 
+#### **Cấu Trúc Cơ Bản Của Cuốn Sách Này**
 
-### **Cấu Trúc Cơ Bản Của Cuốn Sách Này** 
-
-Cuốn sách này được định hướng là một tài liệu tham khảo (resource). Đã là tài liệu tham khảo nghĩa là bạn sẽ đọc nó một lượt rồi cất vào hộp dụng cụ, để rồi lật giật lại nó hết lần này đến lần khác. Tại sao ư? Như Einstein từng nói: "Đừng bao giờ nhớ những gì bạn có thể tra cứu." Kinh doanh không phải là môn thể thao để ngồi xem khán đài. Bạn không phải đang nhồi nhét chữ nghĩa để thi giữa kì, và bạn càng không phải là một triết gia tay yếu chân mềm. 
+Cuốn sách này được định hướng là một tài liệu tham khảo (*resource*). Đã là tài liệu tham khảo nghĩa là bạn sẽ đọc nó một lượt rồi cất vào hộp dụng cụ, để rồi lật giở lại nó hết lần này đến lần khác. Tại sao ư? Như Einstein từng nói: *"Đừng bao giờ cố nhớ những gì bạn có thể tra cứu."* Kinh doanh không phải là môn thể thao để ngồi xem trên khán đài. Bạn không phải đang nhồi nhét chữ nghĩa để thi giữa kỳ, và bạn càng không phải là một triết gia tay yếu chân mềm.
 
 Bạn là người làm việc thực tế. Và để làm việc, bạn cần công cụ. Cuốn sách này, người anh em ạ, chính là một trong những công cụ đó.
 
-#### **<u>Khái quát chung</u>** 
+##### **Khái quát chung** 
 
 **Phần I:** Chúng ta đã đến đây bằng cách nào (Bạn vừa đọc xong) 
 

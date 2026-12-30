@@ -38,4 +38,4 @@
 
 ### Phần V: Thực thi (Execution)
 
-- [Phần V: Thực Thi — $100,000 Đầu Tiên Của Bạn & Lời Kết](./90-execution-your-first-100k.md) — Câu chuyện thực chiến tháng 3/2017 vượt ngưỡng $100,000/tháng, tóm lược toàn bộ lộ trình cuốn sách và lời nhắn nhủ cuối cùng dành cho doanh nhân.
+- [Phần V: Thực Thi — 100,000 USD Đầu Tiên Của Bạn & Lời Kết](./90-execution-your-first-100k.md) — Câu chuyện thực chiến tháng 3/2017 chạm mốc 100,000 USD tích lũy cá nhân đầu tiên, tóm lược 11 trụ cột toàn sách và lời nhắn nhủ cuối cùng dành cho doanh nhân.

@@ -27,19 +27,20 @@ STANDALONE_PAGE_RE = re.compile(r"^\s*\d{1,4}\s*$")
 
 
 def strip_frontmatter(text: str) -> tuple[dict[str, str], str]:
-    """Tách YAML frontmatter (nếu có) khỏi nội dung Markdown của shard."""
-    if not text.startswith("---\n"):
-        return {}, text
-    end = text.find("\n---\n", 4)
+    """Tách YAML frontmatter (nếu có) khỏi nội dung Markdown của shard (hỗ trợ cả LF và CRLF)."""
+    normalized = text.replace("\r\n", "\n")
+    if not normalized.startswith("---\n"):
+        return {}, normalized
+    end = normalized.find("\n---\n", 4)
     if end == -1:
-        return {}, text
-    raw_fm = text[4:end]
+        return {}, normalized
+    raw_fm = normalized[4:end]
     meta: dict[str, str] = {}
     for line in raw_fm.splitlines():
         if ":" in line and not line.startswith(" "):
             k, v = line.split(":", 1)
             meta[k.strip()] = v.strip().strip('"').strip("'")
-    body = text[end + 5 :]
+    body = normalized[end + 5 :]
     return meta, body
 
 

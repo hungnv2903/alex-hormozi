@@ -7,17 +7,17 @@ related:
 - ./ch02-grand-slam-offers.md
 ---
 
-# PHẦN I: CHÚNG TA ĐÃ ĐI ĐẾN ĐÂY BẰNG CÁCH NÀO 
+## **Phần I: Chúng Ta Đã Đi Đến Đây Bằng Cách Nào**
 
-**SỰ THẬT PHŨ PHÀNG** 
+**SỰ THẬT PHŨ PHÀNG**
 
-![](../assets/images/100m-offers/01-00.png)
+![](../../assets/images/100m-offers/01-00.png)
 
-## **1. CÁCH CHÚNG TA ĐẾN ĐƯỢC ĐÂY**
+### **Chương 1: Cách Chúng Ta Đến Được Đây**
 
-_"Phép thuật sẽ tìm đến những trái tim thuần khiết, ngay cả khi mọi thứ có vẻ như đã mất sạch."_ 
-
-MORGAN RHODES
+> _"Phép thuật sẽ tìm đến những trái tim thuần khiết, ngay cả khi mọi thứ có vẻ như đã mất sạch."_
+>
+> — MORGAN RHODES
 
 **_24 tháng 12, 2016. Đêm Giáng Sinh._**
 
@@ -83,7 +83,7 @@ Số dư còn lại: 1,036 USD.
 
 _Khốn khiếp._
 
-> ![](../assets/images/100m-offers/01-01-00.png)
+> ![](../../assets/images/100m-offers/01-01-00.png)
 >
 > Tôi chụp lại màn hình tài khoản ngân hàng này vì biết chắc mình sẽ kể lại câu chuyện này vào một ngày nào đó.
 
@@ -157,23 +157,23 @@ Vào ngày sau lễ Giáng Sinh (hai ngày sau cú điện thoại đau đớn �
 
 Cứ thế đấy, tôi lao vào đống nợ với tốc độ 412 USD cho mỗi giờ làm việc. Cứ thế đấy, 3,300 USD mỗi ngày bắt đầu bị trừ khỏi tài khoản của tôi.
 
-&emsp;-3,300 USD . . . Giờ thì tôi chính thức trắng tay_
+&emsp;-3,300 USD . . . *Giờ thì tôi chính thức trắng tay*
 
-&emsp;-3,300 USD . . . Giờ thì tôi chính thức âm cả vào vốn lẫn lời_
+&emsp;-3,300 USD . . . *Giờ thì tôi chính thức âm sâu hơn cả con số không*
 
-&emsp;-3,300 USD . . . Tôi đang nợ nhiều hơn cả số không âm mười nghìn USD_
+&emsp;-3,300 USD . . . *Tôi đang mang khoản nợ âm hơn mười nghìn USD*
 
-&emsp;-3,300 USD . . . Quyết định này sẽ hủy hoại tương lai của tôi đến hết cuộc đời._
+&emsp;-3,300 USD . . . *Quyết định này sẽ hủy hoại tương lai của tôi đến hết cuộc đời.*
 
 Nhưng rồi mọi thứ bắt đầu khởi sắc. Dưới đây là những gì đã diễn ra trong tháng đó (tháng 1 năm 2017), theo các bản kê khai xử lý thanh toán cũ mà tôi lục lại được. Bạn có thể thấy cột mốc thời gian ở cột bên trái và doanh thu thu về tương ứng ở cột bên phải.
 
-![](../assets/images/100m-offers/01-01-01.png)
+![](../../assets/images/100m-offers/01-01-01.png)
 
-Chúng tôi đã kiếm được 100,117 USD! Vừa đủ để bù đắp khoản chi 3,300 USD USD/ngày đã vắt kiệt chiếc thẻ tín dụng. Mọi thứ thực sự đang guồng quay. Tôi khó lòng tin nổi. Tôi tung ra đường chuyền cầu may (hail mary pass), và vũ trụ đã bắt được nó. Từ chỗ đi tìm luật sư chuyên về phá sản, tôi chuyển sang bối cảnh phải đau đầu nghĩ xem nên làm gì với 3,000,000 USD lợi nhuận tích lũy chỉ trong vòng mười hai tháng đầu tiên. Cảm giác thật như mơ. Và ngẫm lại, đến giờ đôi khi tôi vẫn thấy nó ảo diệu thế nào.
+Chúng tôi đã kiếm được 100,117 USD! Vừa đủ để bù đắp khoản chi 3,300 USD/ngày đã vắt kiệt chiếc thẻ tín dụng. Mọi thứ thực sự đang vào guồng quay. Tôi khó lòng tin nổi. Tôi tung ra đường chuyền cầu may (*Hail Mary pass*), và vũ trụ đã bắt được nó. Từ chỗ đi tìm luật sư chuyên về phá sản, tôi chuyển sang bối cảnh phải đau đầu nghĩ xem nên làm gì với 3,000,000 USD lợi nhuận tích lũy chỉ trong vòng mười hai tháng đầu tiên. Cảm giác thật như mơ. Và ngẫm lại, đến giờ đôi khi tôi vẫn thấy nó ảo diệu thế nào.
 
-Đến cuối năm, chúng tôi đạt doanh thu 1,5M+ USD/tháng. Mười hai tháng sau đó: 4,4M USD/tháng. Từng tháng một. Hai mươi bốn tháng tiếp theo, chúng tôi vượt mốc 120,000,000 USD doanh số, quyên góp 2,000,000 USD để gây quỹ hỗ trợ bình đẳng cơ hội cho các khu vực thu nhập thấp. Chúng tôi đã gặp gỡ và kết bạn với Arnold Schwarzenegger (thần tượng cả đời của tôi) và được mời làm thành viên hội đồng quản trị cho quỹ từ thiện của ông ấy – _After School All Stars_.
+Đến cuối năm, chúng tôi đạt doanh thu hơn 1,500,000 USD/tháng. Mười hai tháng sau đó: 4,400,000 USD/tháng. Từng tháng một. Hai mươi bốn tháng tiếp theo, chúng tôi vượt mốc 120,000,000 USD doanh số, quyên góp 2,000,000 USD để gây quỹ hỗ trợ bình đẳng cơ hội cho các khu vực thu nhập thấp. Chúng tôi đã gặp gỡ và kết bạn với Arnold Schwarzenegger (thần tượng cả đời của tôi) và được mời làm thành viên hội đồng quản trị cho quỹ từ thiện của ông ấy — *After-School All-Stars*.
 
-> ![](../assets/images/100m-offers/01-01-02.png)
+> ![](../../assets/images/100m-offers/01-01-02.png)
 >
 > *Leila và tôi gặp gỡ Arnold Schwarzenegger tại nhà riêng của ông ấy. Hiện chúng tôi đang nằm trong ban hội đồng quốc gia của quỹ từ thiện After School All Stars do ông sáng lập. Việc tạo ra những Grand Slam Offer đã mang lại cho chúng tôi cơ hội tiếp cận những con người mà trước đây chúng tôi chỉ dám mơ ước.*
 

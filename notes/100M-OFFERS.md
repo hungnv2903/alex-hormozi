@@ -134,3 +134,22 @@ Là một lời chào hàng không thể đem ra so sánh với bất kỳ sản
   - **`C` — `Container Word`:** Từ khóa đóng gói hệ thống chống so sánh giá (*Thử thách, Phác đồ, Trại huấn luyện, Bệ phóng, Lộ trình thần tốc...*).
 - **Thứ tự xử lý khi quảng cáo bị bão hòa (`Offer Fatigue` — thay lớp giấy gói từ nhẹ tới nặng):**
   1. Đổi hình ảnh / video quảng cáo (`Creative`) → 2. Đổi nội dung chữ (`Body Copy`) → 3. Đổi tiêu đề / tên gọi lớp vỏ (`Wrapper`: góc mục tiêu & mùa vụ) → 4. Đổi thời lượng (`Duration`) → 5. Đổi mồi ưu đãi miễn phí/giảm giá (`Enhancer`) → 6. Cuối cùng bất đắc dĩ mới sửa cấu trúc kiếm tiền cốt lõi.
+
+---
+
+## Phần V: Thực Thi — `Execution` (`100,000 USD` Đầu Tiên & Lời Kết)
+
+- **Cột mốc `100,000 USD` tích lũy cá nhân đầu tiên (Tháng 3/2017 — `101,018 USD`):** Chuyển dịch tâm lý sống còn từ *nỗi sợ sinh tồn thường trực* sang *cảm giác an toàn & tự do* (đủ 3 năm sinh hoạt phí dự phòng). Một `Grand Slam Offer` chuẩn chỉnh đầu tiên hoàn toàn đủ sức đưa doanh nhân cán cột mốc này — miễn là kiên trì đứng dậy và không bỏ cuộc.
+- **11 trụ cột tóm lược toàn cuốn sách (`In A Nutshell`):**
+  1. Thoát bẫy hàng hóa đại trà (`Commodity`) cạnh tranh bằng giá.
+  2. Chọn thị trường bình thường/đang tăng trưởng và đào sâu vào ngách (`Niches`).
+  3. Định giá thật cao tương xứng giá trị.
+  4. Khuếch đại giá trị qua 4 biến số của Phương trình Giá trị (`Value Equation`).
+  5. Thiết kế gói giá trị cốt lõi theo quy trình 5 bước.
+  6. Cắt tỉa & xếp chồng (`Trim & Stack`) qua `Delivery Cube` để vừa dễ bán vừa siêu lợi nhuận.
+  7. Dùng Sự khan hiếm (`Scarcity`) siết cung và nâng giá.
+  8. Dùng Tính cấp bách (`Urgency`) hạ ngưỡng hành động của người mua.
+  9. Tách lớp và xếp chồng Quà tặng kèm (`Bonuses`) thay vì giảm giá.
+  10. Đảo ngược hoàn toàn rủi ro bằng hệ thống Cam kết (`Guarantees`).
+  11. Đặt tên theo công thức `M-A-G-I-C` và thay lớp vỏ bao bì chống bão hòa quảng cáo.
+- **Tâm thế doanh nhân (`Final Thoughts`):** Khởi nghiệp là hành trình liên tục bù đắp những **kỹ năng, niềm tin và phẩm chất tính cách** còn thiếu thông qua trải nghiệm thực chiến và nguồn tri thức xuất sắc — bởi *"chẳng có ai đến cứu chúng ta cả; chính doanh nhân phải đổi mới để kiến tạo một thế giới tốt đẹp hơn"*.

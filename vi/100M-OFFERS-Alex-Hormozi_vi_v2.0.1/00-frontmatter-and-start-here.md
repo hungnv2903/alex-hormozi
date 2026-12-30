@@ -7,7 +7,7 @@ related:
 - ./ch02-grand-slam-offers.md
 ---
 
-![$100M OFFERS](../assets/images/100m-offers/00-cover.png)
+![$100M OFFERS](../../assets/images/100m-offers/00-cover.png)
 
 **ACQUISITION.COM** 
 
@@ -125,7 +125,7 @@ Nâng ly vì chúng ta sẽ trở thành những ông già cáu kỉnh trong tư
 
 16. <u>Nâng tầm `Offer`: Đặt tên (`Naming`)</u> 
 
-<u>Phần V: Thực thi để đạt 100,000 USD đầu tiên</u> 
+## <u>Phần V: Thực thi — `100,000 USD` đầu tiên của bạn</u> 
 
 # **BẮT ĐẦU TỪ ĐÂY** 
 
