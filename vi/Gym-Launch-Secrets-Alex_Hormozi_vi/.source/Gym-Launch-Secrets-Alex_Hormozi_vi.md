@@ -757,7 +757,7 @@ Tóm lại, họ lại quay về vạch xuất phát… ngoại trừ việc h�
 
 Dưới đây là hình ảnh tóm tắt lại toàn bộ mớ bòng bong này.
 
-![](../assets/images/gym-launch/01-01-00.png)
+![](../../assets/images/gym-launch/01-01-00.png)
 
 **<u>VẤN ĐỀ #2: VẤN ĐỀ "BÁN LINH HỒN"</u>**
 
@@ -824,7 +824,7 @@ Bạn đã sẵn sàng chưa?
 
 Chỉ có đúng ba con đường để phát triển doanh nghiệp của bạn. CHỈ CÓ BA. Không đùa đâu, tôi đã mất ngủ cả đêm ngay sau khi ngộ ra điều này, bởi vì tâm trí tôi cứ chạy đua với vô vàn khả năng mở ra trước mắt.
 
-![](../assets/images/gym-launch/01-02-00.png)
+![](../../assets/images/gym-launch/01-02-00.png)
 
 > **3 con đường duy nhất để phát triển doanh nghiệp của bạn**
 > 1. thu hút (acquire)
@@ -890,7 +890,7 @@ Cách thức hoạt động là chúng tôi đưa ra cho họ cơ hội thử th
 
 #### 1. PRE-FRAME (định khung trước): 
 
-![PRE-FRAME](../assets/images/gym-launch/01-02-01.png)
+![PRE-FRAME](../../assets/images/gym-launch/01-02-01.png)
 
 Việc **pre-frame** diễn ra ngay trên điện thoại. Bạn đặt câu hỏi cho họ và cung cấp thông tin _định vị_ phòng tập của bạn là nơi luôn đông đúc và có sức hút cực lớn. Bạn làm điều này khi đặt lịch hẹn và trước khi họ đặt chân đến phòng gym. Để **pre-frame** phòng gym của mình ở góc độ ấn tượng nhất, hãy nói những câu như: 
 
@@ -959,7 +959,7 @@ Việc trả lời những câu hỏi định hình trước (pre-framing) này 
 
 #### 2. Neo giá (Price Anchor)
 
-![PRICE ANCHOR](../assets/images/gym-launch/01-02-02.png)
+![PRICE ANCHOR](../../assets/images/gym-launch/01-02-02.png)
 
 **Mốc neo giá** (Price anchor) là một mức giá cao hơn mà bạn muốn khách hàng phải suy nghĩ về nó trước khi bạn đưa ra mức giá thực tế. Do đó, trong kịch bản bán hàng (sales script), ở một thời điểm nào đó, bạn nên nhắc đến mức giá cao hơn này. Đó có thể là mức giá thông thường của bạn, hoặc có thể là số tiền mà các phòng tập khác đang thu cho một dịch vụ tương tự, hoặc thậm chí là chi phí họ sẽ phải tốn nếu tự mình làm tất cả mọi thứ. Nó chỉ cần là một con số cao hơn nhiều so với số tiền họ phải trả nếu đăng ký ngay hôm nay. Bạn thậm chí có thể tặng thêm một vài món quà (bonuses) khi họ đăng ký ngay, nhằm khiến mức giá trở nên hấp dẫn đến mức khó chối từ.
 
@@ -967,7 +967,7 @@ Tôi sẽ không đi sâu vào nghệ thuật giáp lá cà trong chốt sale t�
 
 #### 3. Chiến lược chia nhỏ gói sản phẩm (Splinter Stack)
 
-![PRICE ANCHOR](../assets/images/gym-launch/01-02-03.png)
+![PRICE ANCHOR](../../assets/images/gym-launch/01-02-03.png)
 
 > a. Sản phẩm tặng kèm (products bonuses) 
 > b. Dịch vụ (services) 
@@ -996,13 +996,13 @@ Nếu bạn chưa có sẵn những thứ đó, chẳng hạn như danh sách đ
 
 #### 4. Sự khan hiếm (Scarcity)
 
-![](../assets/images/gym-launch/01-02-04.png)
+![](../../assets/images/gym-launch/01-02-04.png)
 
 **Sự khan hiếm** (Scarcity) có nghĩa là nguồn cung bị giới hạn. Giống như câu nói: "Chúng tôi chỉ còn lại X sản phẩm/Y chỗ trống." Rất nhiều người sẽ tranh giành những khung giờ tập phổ biến nhất của bạn. Vì vậy, nếu bạn nắm được khung giờ mà khách hàng muốn đến, hãy dùng nó làm chiêu thức khan hiếm để ép họ ra quyết định ngay trong ngày. Họ sẽ sợ cảm giác bị bỏ lỡ (FOMO) khung giờ đẹp đó. Bạn thực sự đang có sự khan hiếm trong tay, vậy nên hãy tận dụng tối đa lợi thế đó trong cuộc chốt sale. Chỉ cần nói đại loại như: "Anh/chị nên chốt chỗ ngay hôm nay đi, để em tranh thủ điền tên anh/chị vào trước khi lớp đầy chỗ."
 
 #### 5. Tính cấp bách (Urgency)
 
-![](../assets/images/gym-launch/01-02-05.png)
+![](../../assets/images/gym-launch/01-02-05.png)
 
 **Tính cấp bách** (Urgency) có nghĩa là thời gian sắp cạn kiệt. Họ cần phải hành động ngay lập tức và không được phép trì hoãn quyết định dù chỉ một tiếng đồng hồ. Rất nhiều nhà làm marketing gom chung sự khan hiếm và tính cấp bách làm một, nhưng chúng là hai mãnh thú hoàn toàn khác nhau. Cả hai đều cần thiết, nhưng chúng khác biệt. Tính cấp bách là một thành tố thuộc về **THỜI GIAN** (TIME). Ví dụ, bạn có thể nói: "Chương trình này bắt đầu vào ngày mai, thế nên anh/chị buộc phải quyết định ngay bây giờ nếu muốn tham gia, và em cũng không biết khi nào bọn em mới chạy lại chương trình ưu đãi này nữa."
 
@@ -1010,7 +1010,7 @@ Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nê
 
 #### 6. Cam kết điên rồ (Crazy Guarantee)
 
-![](../assets/images/gym-launch/01-02-06.png)
+![](../../assets/images/gym-launch/01-02-06.png)
 
 **Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các chính sách bảo hành/cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ "mượn" dùng thoải mái nếu bạn thích.
 
@@ -1024,7 +1024,7 @@ Bạn không nhất thiết phải dùng y hệt bản cam kết của tôi. Tô
 
 #### 7. Để tạo dòng doanh thu định kỳ (continuity), hãy tặng sản phẩm/dịch vụ giá trị cao như một món quà lót tay (bribe) miễn phí để lôi kéo họ bước vào phễu doanh thu định kỳ.
 
-![](../assets/images/gym-launch/01-02-07.png)
+![](../../assets/images/gym-launch/01-02-07.png)
 
 > Nhận MIỄN PHÍ chương trình tập luyện trị giá \$2.000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
 
@@ -1038,7 +1038,7 @@ Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để
 
 #### 8. Đối với doanh thu định kỳ (continuity), hãy bán phiên bản hạ cấp của gói Upsell (Downsell your upsell)...
 
-![](../assets/images/gym-launch/01-02-08.png)
+![](../../assets/images/gym-launch/01-02-08.png)
 
 **Downsell gói Upsell của bạn (Downsell Your Upsell):** Rất nhiều người ghi nhận tôi là người tạo ra khái niệm này và nhắc tên tôi như "cha đẻ" của nó. Thú thật là tôi không hề phát minh ra nó. Tuy nhiên, tôi đã kiếm được một số tiền khổng lồ nhờ vào nó, và tôi đặc biệt khuyên bạn nên ứng dụng nó vào quy trình bán hàng và định giá của mình. Mặc dù vậy, chiến lược này chỉ thực sự phát huy tác dụng khi đi kèm với một **Front-end Offer** (sản phẩm phễu/chào sàn) giá trị cao (high-ticket). Nếu đến giờ phút này mà bạn vẫn chưa bán được, thì đây chính là thứ đòn bẩy cuối cùng đánh gục mọi sự chần chừ.
 
@@ -1459,7 +1459,7 @@ Bước đầu tiên để có một cuộc tư vấn nhất quán chính là m�
 
 Tôi sẽ cố gắng diễn đạt điều này thật ngắn gọn và súc tích. Nó đơn giản nhưng mang lại hiệu quả cực kỳ cao. Thế nên, hãy dành ra một buổi chiều để thiết lập nó một lần và mãi mãi không cần bận tâm nữa.
 
-![](../assets/images/gym-launch/01-05-00.png)
+![](../../assets/images/gym-launch/01-05-00.png)
 
 > ### QUY TRÌNH TIẾP ĐÓN & THIẾT LẬP VĂN PHÒNG CHỐT SALE
 >
@@ -1491,9 +1491,9 @@ Hãy cùng phân tích sơ đồ này từng bước một nhé.
 
 3. Biến khu vực chờ thành một bức tường hoặc căn phòng tràn ngập những câu chuyện thành công (**testimonial**) khiến ai nhìn vào cũng phải kinh ngạc. Đó là những bức ảnh "trước và sau" của những người đã tập luyện cùng bạn. Dưới đây là ví dụ từ hai **Gym Lord** (Chúa tể phòng gym) của chúng tôi:
 
-![](../assets/images/gym-launch/01-05-01.png)
+![](../../assets/images/gym-launch/01-05-01.png)
 
-![](../assets/images/gym-launch/01-05-02.png)
+![](../../assets/images/gym-launch/01-05-02.png)
 
    1. Yêu cầu họ điền vào phiếu khảo sát trước khi bán hàng (**pre-sell intake questionnaire**). Việc này sẽ giúp cải thiện tỷ lệ chốt đơn của bạn và cả đội ngũ.
 
@@ -1584,7 +1584,7 @@ Khách hàng của bạn rất có thể đang cảm thấy bản thân đã th�
 
 Sau đó, bạn sẽ so sánh và đối chiếu những việc họ đã làm trong quá khứ, đứng về phía những phương pháp đúng đắn và tách biệt dịch vụ của bạn khỏi những thứ họ từng ghét hoặc những thứ không mang lại kết quả. 
 
-![](../assets/images/gym-launch/01-06-00.png)
+![](../../assets/images/gym-launch/01-06-00.png)
 
 **VÒNG LẶP NỖI ĐAU & VẤN ĐỀ: TỔNG QUAN VỀ TRẢI NGHIỆM TRONG QUÁ KHỨ**
 *(Problem Pain Cycle: Overview of Past Experiences)*
@@ -1743,7 +1743,7 @@ Và bạn càng luyện tập nhiều, mọi thứ sẽ càng mượt mà, và b
 
 #### REINFORCE (Củng cố) quyết định của họ
 
-![](../assets/images/gym-launch/01-06-02.png)
+![](../../assets/images/gym-launch/01-06-02.png)
 
 Bước cuối cùng trong công thức C-L-O-S-E-R giúp ngăn chặn tình trạng khách lật lọng (backouts) và là khởi đầu cho một mối quan hệ bền chặt. Nó tạo ra ấn tượng ban đầu tuyệt vời. Bạn chỉ có một cơ hội duy nhất để gây ấn tượng, vậy nên hãy làm cho nó thật hoành tráng. 
 
@@ -1866,7 +1866,7 @@ Nếu bạn thấy mình trong những vấn đề này, rất có thể bạn c
 
 Đây là bức ảnh chụp phiên bản trẻ trung và ít nếp nhăn hơn của tôi ngày trước. Nhìn lại nó, tôi gần như có thể cảm nhận lại niềm hy vọng tràn trề thuở ấy—chỉ là nó đi kèm với sự thiếu hiểu biết toàn tập về cách vận hành một doanh nghiệp. 
 
-![](../assets/images/gym-launch/02-07-00.png)
+![](../../assets/images/gym-launch/02-07-00.png)
 
 Và vâng, bức ảnh ở trang tiếp theo chính là nơi tôi đã ngủ suốt sáu tháng đầu tiên khởi nghiệp. Tôi không có đủ tiền vừa thuê căn hộ vừa thuê mặt bằng phòng tập. Tôi sống tạt ngang tạt ngửa trên xe hơi và tắm nhờ ở phòng tập LA Fitness cuối phố. 
 
@@ -1876,13 +1876,13 @@ Tôi kể bạn nghe điều này để khẳng định rằng tôi đã từng 
 
 Tôi hiểu chứ. Tôi đã trải qua hết rồi. Nhưng như tôi đã nói, luôn có một con đường tốt hơn thế. 
 
-![](../assets/images/gym-launch/02-07-01.png)
+![](../../assets/images/gym-launch/02-07-01.png)
 
 Tiến lên nào. 
 
 Hình minh họa ở trang tiếp theo chỉ ra vấn đề cốt lõi của ngành công nghiệp microgym (phòng tập quy mô nhỏ). Nói một cách đơn giản, số lượng hội viên tính theo mức giá trung bình của thị trường để giúp một phòng tập có lãi thường vượt quá sức chứa hợp lý của không gian đó. Các lớp học trở nên đông đúc và chật kín, nhưng với mức giá trung bình của thị trường, phòng tập vẫn không thể có lãi. 
 
-![](../assets/images/gym-launch/02-07-02-1.png)
+![](../../assets/images/gym-launch/02-07-02-1.png)
 
 | Thông số vận hành | Giá trị |
 | :--- | :--- |
@@ -2056,7 +2056,7 @@ Nhiều người gặp khó khăn với khái niệm này, bởi nó bắt ngu�
 
 Dưới đây là bảng biểu đồ chúng tôi dùng để minh họa khái niệm "vòng lặp giá tích cực và tiêu cực". Bạn có thể chọn mô hình phù hợp cho doanh nghiệp của mình.
 
-![](../assets/images/gym-launch/02-08-00.png)
+![](../../assets/images/gym-launch/02-08-00.png)
 
 Dưới đây là cách **vòng lặp giá tiêu cực** vận hành (điều mà HẦU HẾT các phòng gym đang làm).
 
@@ -2176,7 +2176,7 @@ Lẽ ra, họ phải định giá dựa trên số tiền mà khách hàng sẵn
 
 Nhưng điều quan trọng nhất cần ghi nhớ là: bạn phải thu đúng số tiền mà khách hàng sẵn sàng trả, không được thấp hơn. 
 
-![](../assets/images/gym-launch/02-08-01.png)
+![](../../assets/images/gym-launch/02-08-01.png)
 
 Được rồi, tôi gọi đây là đường cong quả dưa hấu (watermelon curve). (Màu sắc không thể hiện được trong sách, nhưng hãy tin tôi—nếu có màu, các phần xanh và đỏ trông giống như những lát dưa hấu có hạt bên trong). Đường cong mua hàng này mang lại những hiểu biết cực kỳ sâu sắc cho doanh nghiệp của bạn. 
 
@@ -2230,7 +2230,7 @@ Vậy nhóm khách hàng nào sẽ chi trả cho các mức giá này?
 
 - **Phân khúc \$499+/tháng:** Đây là nhóm người giàu có NỖI ĐAU từ bình thường đến cao, và những người có thu nhập trung bình nhưng có NỖI ĐAU cao. 
 
-![](../assets/images/gym-launch/02-08-02.png)
+![](../../assets/images/gym-launch/02-08-02.png)
 
 Dĩ nhiên, định nghĩa thế nào là “người giàu” và “thu nhập thấp” sẽ thay đổi tùy thuộc vào vị trí địa lý và thị trường ngách của bạn. 
 
@@ -3509,7 +3509,7 @@ Các chủ phòng gym thường hỏi tôi những câu hỏi sau:
 
 Hãy nhớ rằng, OGs ở đây chính là những “tay chơi cội cán”—những hội viên sáng lập, là trái tim và linh hồn của phòng gym, những người cực kỳ yêu mến bạn—những người mà bạn đã ưu ái giữ nguyên mức giá cũ 99 USD/tháng, và cũng chính họ là những người kéo mức doanh thu EFT trung bình của bạn xuống còn 118 USD/tháng khi tính toán lại, mặc dù bạn luôn quảng cáo mức giá của mình là 139–159 USD/tháng. Bạn thừa biết tôi đang nhắc đến ai mà. 
 
-![](../assets/images/gym-launch/03-13-00.png)
+![](../../assets/images/gym-launch/03-13-00.png)
 
 Hãy làm quen với Sisyphus. Trong thần thoại Hy Lạp, anh chàng này bị các vị thần trừng phạt bằng cách phải lăn một khối đá khổng lồ lên đỉnh đồi, để rồi chứng kiến nó lăn ngược trở lại xuống dưới, cứ thế... lặp đi lặp lại mãi mãi. Tôi nghĩ hình ảnh này mô tả chính xác nhất cảm giác chật vật phát triển số lượng EFT khi bạn không áp dụng đúng quy trình. 
 
@@ -3551,7 +3551,7 @@ Vấn đề được tóm gọn lại như thế này:
 
 Khi lượng hội viên phòng tập tăng lên, chất lượng dịch vụ cung cấp lại giảm đi, rào cản để hội viên mới hòa nhập và kết bạn trở nên khó khăn hơn (vì các nhóm cạ cứng đã hình thành sẵn), và giờ đây, khi bạn cố gắng thu hút những người mới, họ không còn nhận được mức dịch vụ tương xứng mà đáng lẽ họ phải nhận được khi phòng tập mới có 40 hội viên, hay bầu không khí cộng đồng đầy chào đón mà nhóm hội viên cốt cán (OGs) từng có. Chính vì thế, dù bạn có tối ưu hóa khâu đầu phễu (front end) thế nào đi nữa, họ cũng không ở lại hay tích lũy dày lên như trước được nữa.
 
-![](../assets/images/gym-launch/03-13-01.png)
+![](../../assets/images/gym-launch/03-13-01.png)
 
 Vậy làm thế nào để phá vỡ vòng luẩn quẩn tưởng chừng như vô tận này, để thực sự phát triển phòng tập và tạo ra lợi nhuận?
 
@@ -3691,7 +3691,7 @@ Như tôi đã giải thích ở chương trước, khi bạn mới mở phòng 
 
 - Dòng khách hàng của bạn từ những người bạn thân thiết và các lượt giới thiệu (referrals) kiểu "Hãy đến thử phòng gym mới mở này xem" biến thành traffic tự nhiên (cold traffic) và những người hoàn toàn xa lạ kiểu "Ồ, lại có đứa đang chạy quảng cáo khuyến mãi nữa kìa."
 
-![](../assets/images/gym-launch/03-14-00.png)
+![](../../assets/images/gym-launch/03-14-00.png)
 
 Một, hai, hoặc có lẽ là tất cả những điều này đều đang cộng hưởng với bạn. Và đôi khi bạn cảm thấy dường như không còn lối thoát. Hãy nhận ra rằng đó không phải lỗi của bạn. Những điều này xảy ra ở hầu hết mọi doanh nghiệp. Đó là quy luật của thời gian, chứ không phụ thuộc vào việc bạn quan tâm đến mức nào hay bạn làm việc chăm chỉ ra sao.
 
@@ -3699,7 +3699,7 @@ May mắn thay, khi bạn hiểu chuyện gì đang diễn ra, bạn có thể t
 
 Đây là phương trình chiếc bánh (pie equation) mà tôi đã đề cập trước đó. Đây là công thức chúng ta dùng để tính số lượng hợp đồng EFT (Electronic Funds Transfer - hình thức thanh toán định kỳ) tối đa mà bạn sẽ có trong một tháng. Và nó giúp bạn thấy rõ tỷ lệ giữ chân khách hàng (retention) cùng số lượng đăng ký mới có thể thúc đẩy tốc độ tăng trưởng của bạn mạnh mẽ đến nhường nào.
 
-![](../assets/images/gym-launch/03-14-01.png)
+![](../../assets/images/gym-launch/03-14-01.png)
 
 Khi tôi đến một phòng gym để hỗ trợ vực dậy cơ sở đó, chúng tôi xem xét cả ba yếu tố sau: 
 
@@ -3822,7 +3822,6 @@ Tại Gym Launch, chúng tôi đã xác định được bốn cột mốc khác
 - Làm chứng thực / Giới thiệu (Testify/Refer) 
 
 - Thăng hạng (Ascend) 
-```
 
 *Lưu ý: Các mục Refer (Giới thiệu) và Testify (Đánh giá) có thể xuất hiện theo thứ tự khác nhau tùy mô hình, bởi một số khách hàng giới thiệu bạn bè tập CÙNG họ, trong khi số khác chỉ giới thiệu SAU KHI đã có trải nghiệm tuyệt vời. Vì vậy, thứ tự có thể bị hoán đổi. Đừng để điều đó làm bạn phải bận tâm.*
 

@@ -1,0 +1,20 @@
+# Cross-skill BMad rules for the Alex Hormozi translation repository.
+# Committed team rules — loaded automatically across sessions and devices.
+
+[[rules]]
+id = "hormozi-translation-standards"
+match = [
+  "bmad-review",
+  "bmad-distill",
+  "bmad-deep-recon",
+  "bmad-facilitate",
+  "bmad-advanced-elicitation",
+  "bmad-party-mode",
+]
+surface = "workflow"
+
+[rules.workflow]
+persistent_facts = [
+  "file:{project-root}/_bmad/custom/knowledge/translation-guide.md",
+  "Progress across all 6 books and chapters is tracked in {project-root}/TRANSLATION_STATUS.md.",
+]

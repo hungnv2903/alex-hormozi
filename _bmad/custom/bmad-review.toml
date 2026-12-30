@@ -1,0 +1,10 @@
+# Team override for bmad-review tailored to EN -> VI book translation & copy-editing.
+
+[workflow]
+style_guide = "file:{project-root}/_bmad/custom/knowledge/translation-guide.md"
+
+review_guidance = [
+  "Đối chiếu bản tiếng Việt với shard tiếng Anh gốc tương ứng (nếu có trong en/) để phát hiện sót ý, dịch sai con số hoặc lệch thuật ngữ so với Glossary.",
+  "Bắt lỗi định dạng số không theo chuẩn #,### (ví dụ $5.000 thay vì $5,000), thẻ ###### thô chưa phân cấp, thẻ <u>...</u> đứt câu, dòng Copyright/số trang sót lại, khối Start of picture text chưa thay bằng ảnh, và code fence bị lẻ.",
+  "Giữ nguyên văn phong thẳng thắn, thực chiến, câu ngắn giàu tính hành động của Alex Hormozi; chỉ đề xuất sửa khi câu văn còn mùi dịch máy, tối nghĩa hoặc sai quy chuẩn.",
+]
