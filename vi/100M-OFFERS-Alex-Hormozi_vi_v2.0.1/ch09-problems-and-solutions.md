@@ -1,6 +1,6 @@
 ---
 part_of: ./100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md
-title: 'Chương 9: Tạo Grand Slam Offer Phần I — Vấn Đề & Giải Pháp'
+title: 'Chương 9: Giá Trị Offer — Tạo Ra Grand Slam Offer Phần I: Vấn Đề & Giải Pháp'
 summary: 'Thực hành Bước 1–3: xác định Kết quả mơ ước, liệt kê toàn bộ rào cản theo hành trình khách hàng và chuyển hóa từng vấn đề thành giải pháp.'
 group: 'Phần III: Giá trị — Tạo ra Grand Slam Offer'
 related:
@@ -8,149 +8,128 @@ related:
 - ./ch10-trim-and-stack.md
 ---
 
-## 9. VALUE OFFER: TẠO RA GRAND SLAM OFFER PHẦN I: VẤN ĐỀ & GIẢI PHÁP
+### **Chương 9: Giá Trị `Offer` — Tạo Ra `Grand Slam Offer` Phần I: Vấn Đề & Giải Pháp**
 
-> _“ABC, Easy as 123 Ah, simple as doh reh mi”_
-> 
-> MICHAEL JACKSON, “ABC”
+> *“ABC, dễ như 1-2-3. À, đơn giản như Đô-Rê-Mi.”*
+>
+> — MICHAEL JACKSON, *“ABC”*
 
-![](../assets/images/100m-offers/03-09-00.png)
+![](../../assets/images/100m-offers/03-09-00.png)
 
-Khi mới mở phòng gym, tôi đã gặp vô vàn khó khăn. Tôi khao khát thành công đến cháy bỏng, muốn chứng minh cho bố thấy quyết định tự kinh doanh của tôi là đúng, và chứng minh với chính bản thân rằng tôi là một người có giá trị. Nhưng dù cố gắng thế nào, tôi thậm chí chẳng thể bán nổi một gói bootcamp giá 99 USD/tháng. Khách hàng thường chê: “LA Fitness có 29 USD/tháng kìa. Chỗ này đắt quá.” Tôi thậm chí còn thử cho họ tập miễn phí. Nhưng họ bảo họ cũng chẳng màng tới, vì sau đó vẫn phải trả 99 USD/tháng thì vẫn quá đắt, và họ không muốn bắt đầu một thứ mà họ biết chắc mình sẽ không duy trì được.
+Thuở mới mở phòng gym đầu tiên, tôi chật vật đủ đường. Trong lòng tôi khao khát thành công đến cháy bỏng — vừa muốn chứng minh cho bố thấy quyết định bỏ việc ra khởi nghiệp của mình không hề sai lầm, vừa muốn tự khẳng định với chính mình rằng bản thân có giá trị. Thế nhưng cố sống cố chết xoay xở, tôi thậm chí còn chẳng chốt nổi khách vào lớp tập thể hình (*bootcamp*) giá `99 USD/tháng`. Nghe báo giá xong, người ta bĩu môi ngay: *“Tập bên LA Fitness có 29 USD/tháng thôi kìa. Chỗ anh đắt thế.”* Cùng đường, tôi hạ xuống mời họ vào tập thử hoàn toàn miễn phí. Vậy mà họ vẫn lắc đầu bảo chẳng bõ công tập, vì hết đợt miễn phí lại phải đóng `99 USD/tháng` thì đắt quá, thà đừng bắt đầu một thứ mà mình biết chắc sẽ chẳng theo lâu dài!
 
-Cảm giác bất lực chạm đến một đỉnh cao mới khi bạn thậm chí còn không thể cho không dịch vụ của mình. Tôi cảm thấy bản thân thật vô tích sự và chẳng biết phải làm sao. May thay, trong giai đoạn đó, tôi tham gia vào các hội nhóm của những chủ phòng gym khác và bắt đầu biết đến giới làm marketing cũng như các đầu sách chuyên ngành. Tôi ngấu nghiến mọi thứ có thể. Và ngay khi chạm tay vào những cuốn sách của Dan Kennedy, tôi đã bị cuốn hút hoàn toàn.
+Cảm giác bất lực chạm tới đáy sâu mới khi bạn đem dịch vụ đi cho không biếu không mà người ta cũng chẳng thèm nhận. Tôi thấy mình vô dụng tột cùng và hoàn toàn bế tắc. May mắn thay, giai đoạn đó tôi tham gia vào một số hội nhóm quy tụ các chủ phòng gym và bắt đầu nghe anh em truyền tai nhau về những bậc thầy marketing cùng các đầu sách kinh điển. Vớ được cuốn nào tôi ngấu nghiến sạch cuốn đó. Và ngay khoảnh khắc chạm tay vào những trang sách của Dan Kennedy, tôi như bị thôi miên hoàn toàn.
 
-Trong sách của ông, ông nhắc đến việc tạo ra những “lời đề nghị không thể chối từ” (**irresistible offers**). Lại một lần nữa, chủ đề “tạo ra một lời đề nghị tuyệt vời đến mức khách hàng sẽ cảm thấy thật ng u ngốc nếu từ chối” cứ lặp đi lặp lại. Nhưng lần này, nhớ lại những gì TJ từng dạy, tôi quyết định dồn 100% tâm sức vào khái niệm này, thay vì chỉ hùa theo những gì người khác đang làm.
+Trong sách của mình, ông liên tục nhấn mạnh nghệ thuật thiết kế những “lời chào hàng không thể cưỡng lại” (*irresistible offers*). Lại một lần nữa, tư tưởng *“tạo ra một `Offer` tốt đến mức khách hàng cảm thấy mình thật ngu ngốc nếu từ chối”* cứ lặp đi lặp lại trước mắt tôi. Lần này, nhớ lại lời khuyên năm xưa của TJ, tôi quyết định đánh cược toàn bộ tâm huyết vào hướng đi này thay vì cứ nhắm mắt bắt chước y nguyên cách cả thị trường đang làm.
 
-_Nhưng làm thế nào đây?_ Tất cả mọi người ngoài kia đang bán gói bootcamp giá 99 USD/tháng. Làm sao tôi cạnh tranh nổi? Thế nên, tôi quyết định nhìn sâu vào những gì chúng tôi làm khác biệt. Tôi tự hỏi — rốt cuộc họ _thực sự_ muốn gì? Chẳng ai muốn mua thẻ hội viên cả; thứ họ muốn là giảm cân.
+*Nhưng cụ thể phải bắt đầu từ đâu?* Ngoài kia phòng tập nào cũng rao bán gói *bootcamp* `99 USD/tháng`. Làm sao tôi thoát khỏi vũng lầy cạnh tranh đó? Tôi bắt đầu lật ngược bài toán để tìm điểm khác biệt cốt lõi. Tôi tự hỏi: rốt cuộc khách hàng *thực sự* muốn mua cái gì? Chẳng một ai muốn mua “tấm thẻ hội viên phòng tập” cả; thứ họ khao khát là **giảm được cân**.
 
-### **Bước #1: Xác định Kết quả trong mơ (Dream Outcome)**
+#### **Bước #1: Xác định Kết quả mơ ước (`Identify Dream Outcome`)**
 
-Tôi từng nghe về các thử thách giảm cân, thế nên tôi bắt đầu từ đó.
+Tôi từng nghe nói đến mô hình các thử thách giảm cân có thời hạn, nên tôi chọn điểm xuất phát từ đó:
 
-Giảm 9kg (20lbs) trong 6 tuần.
+**Giảm 20 pound (~9 kg) trong 6 tuần.**
 
-_Kết quả lớn trong mơ —_ giảm 9kg.
+- *Kết quả mơ ước lớn lao:* giảm `20 pound` (~9 kg).
+- *Độ trễ thời gian được kéo ngắn rõ rệt:* gói gọn trong `6 tuần`.
 
-_Với độ trễ thời gian (time delay) được rút ngắn —_ 6 tuần.
+Lưu ý điểm mấu chốt ở đây: tôi không còn đi bán thẻ hội viên hàng tháng nữa. Tôi không bán chuyến bay mệt mỏi trên bầu trời. *Tôi bán kỳ nghỉ dưỡng tuyệt đẹp nơi điểm đến.* Khi định hình Kết quả mơ ước cho `Offer` của mình, hãy luôn mô tả khoảnh khắc khách hàng đặt chân tới vạch đích và trải nghiệm sống động mà họ khao khát tận hưởng.
 
-Lưu ý: Lúc này tôi không còn bán thẻ hội viên nữa. Tôi không bán tấm vé máy bay. _Tôi đang bán kỳ nghỉ dưỡng._ Khi nghĩ về kết quả trong mơ của khách hàng, bạn phải nhắm đến thời điểm họ chạm đích và những gì họ muốn được _trải nghiệm_.
+#### **Bước #2: Liệt kê toàn bộ Vấn đề (`List Problems`)**
 
-### **Bước #2: Liệt kê các Vấn đề (Problems)**
+Tiếp theo, tôi ngồi liệt kê ra giấy tất cả những trở ngại khách hàng thường vấp phải cùng những suy nghĩ tự giới hạn trong đầu họ. Bí quyết khi lập danh sách vấn đề là hãy hình dung thật kỹ chuyện gì xảy ra **ngay trước** và **ngay sau** khi ai đó sử dụng sản phẩm hoặc dịch vụ của bạn. Rắc rối *“kế tiếp”* họ lập tức đụng phải là gì? Toàn bộ chuỗi điểm nghẽn ấy chính là danh sách vấn đề bạn cần thu thập. Hãy đào sâu tới từng chi tiết nhỏ nhặt nhất — chi tiết tới mức ám ảnh. Càng mổ xẻ kỹ bao nhiêu, `Offer` của bạn càng đắt giá và thuyết phục bấy nhiêu, bởi bạn liên tục đón đầu và gỡ bỏ sẵn từng rắc rối kế tiếp của khách hàng ngay khi nó vừa chớm xuất hiện.
 
-Tiếp theo, tôi viết ra tất cả những nỗi đau mà mọi người phải vật lộn cùng những rào cản tâm lý của họ. Khi liệt kê vấn đề, hãy nghĩ xem điều gì xảy ra ngay trước và ngay sau khi ai đó sử dụng sản phẩm/dịch vụ của bạn. Đâu là rắc rối “tiếp theo” mà họ cần hỗ trợ? Đó chính là tất cả các vấn đề. Hãy suy ngẫm chúng thật chi tiết, đến mức phát điên. Nếu làm được điều này, bạn sẽ tạo ra một lời đề nghị có giá trị và sức hút cực lớn, bởi bạn sẽ liên tục giải quyết các vấn đề tiếp theo của khách hàng ngay khi chúng phát sinh.
+Hãy đặt mình vào đúng đôi giày của khách hàng tiềm năng (`Prospect`) để rà quét mọi điểm ma sát (*friction points*) cản bước họ. Cách làm ưa thích của tôi là liệt kê theo đúng trình tự thời gian mà khách hàng sẽ lần lượt đụng phải từng chướng ngại vật trên hành trình. Nhắc lại một lần nữa: hãy mổ xẻ chi tiết đến tột cùng (càng bới ra được nhiều vấn đề càng tốt!).
 
-Nào, hãy cùng liệt kê các vấn đề từ góc nhìn của khách hàng tiềm năng (**lead**). Những điểm ma sát (**friction points**) nào đang cản trở họ? Tôi thích tư duy theo chuỗi tuần tự mà khách hàng sẽ trải qua từng chướng ngại vật này. Lại một lần nữa, hãy đào sâu đến mức điên cuồng (càng nhiều vấn đề càng tốt!).
+##### **Ví dụ Danh sách Vấn đề: Hành trình Giảm cân**
 
-**<u>Ví dụ về Danh sách Vấn đề: Giảm cân</u>**
+**Việc đầu tiên họ buộc phải làm:** *Đi chợ, mua thực phẩm lành mạnh*
 
-Việc đầu tiên họ phải làm: Mua đồ ăn lành mạnh, đi siêu thị
+1. Chọn mua đồ ăn lành mạnh rắc rối, khó hiểu lắm — mà chắc chắn ăn cũng chẳng ngon lành gì.
+2. Đi lùng mua thực phẩm lành mạnh ngốn quá nhiều thời gian.
+3. Đồ ăn lành mạnh đắt đỏ tốn kém lắm.
+4. Tôi chẳng thể nào duy trì chuyện đi chợ đồ ăn kiêng cả đời được. Khẩu vị của chồng con trong nhà sẽ làm đảo lộn hết. Rồi lúc phải đi công tác hay du lịch thì tôi biết mua cái gì mà ăn?
 
-1. Mua đồ ăn lành mạnh rất khó, phức tạp, và tôi sẽ không thích nó.
+**Việc tiếp theo họ buộc phải làm:** *Nấu bữa ăn lành mạnh*
 
-2. Mua đồ ăn lành mạnh tốn quá nhiều thời gian.
+1. Nấu đồ ăn kiêng phức tạp, lích kích lắm. Tôi chẳng thích nấu nướng và kiểu gì nấu cũng dở ẹc.
+2. Nấu nướng lành mạnh mất quá nhiều thời gian mỗi ngày.
+3. Nguyên liệu nấu đồ ăn kiêng đắt đỏ, chẳng bõ công sức tiền của.
+4. Tôi không thể tự nấu ăn kiêng mãi được. Gia đình sẽ phàn nàn vì phải ăn khác khẩu vị. Lúc đi xa nhà thì lấy đâu ra bếp mà nấu nướng lành mạnh?
 
-3. Mua đồ ăn lành mạnh quá đắt đỏ.
+**Việc tiếp theo họ buộc phải làm:** *Ăn uống theo thực đơn lành mạnh*
 
-4. Tôi không thể mua đồ ăn lành mạnh mãi được. Nhu cầu của gia đình sẽ ngáng đường tôi. Nếu đi du lịch, tôi sẽ chẳng biết phải mua gì.
+1. V.v...
 
-Việc tiếp theo họ phải làm: _Nấu đồ ăn lành mạnh_
+**Việc tiếp theo họ buộc phải làm:** *Tập thể dục đều đặn*
 
-1. Nấu đồ ăn lành mạnh rất khó và phức tạp. Tôi sẽ không thích và làm rất dở.
+1. V.v...
 
-2. Nấu đồ ăn lành mạnh tốn quá nhiều thời gian.
+Giờ chúng ta sẽ khép kín vòng tròn tư duy tại đây. Nếu quan sát kỹ, bạn sẽ thấy bên dưới mỗi đầu việc trên luôn lặp lại bốn nhóm rào cản tâm lý tiêu cực. Và hẳn bạn cũng đoán ra rồi: bốn rào cản ấy khớp chính xác 1-đối-1 với bốn biến số của Phương trình Giá trị!
 
-3. Nấu đồ ăn lành mạnh quá đắt. Không đáng để làm.
+![](../../assets/images/100m-offers/03-09-01.png)
 
-4. Tôi không thể duy trì việc mua đồ ăn lành mạnh mãi được. Nhu cầu gia đình sẽ cản trở tôi. Nếu đi du lịch, tôi sẽ không biết cách nấu ăn lành mạnh.
+1. *Kết quả mơ ước (`Dream Outcome`) →* Bỏ tiền ra làm việc này chẳng bõ bèn gì về mặt tài chính / lợi ích nhận lại.
+2. *Niềm tin đạt được kết quả (`Likelihood of Achievement`) →* Cách này chắc chắn không hợp với cơ địa/hoàn cảnh riêng của tôi đâu. Tôi sẽ chẳng theo nổi đến cùng. Đủ thứ việc gia đình, ngoại cảnh sẽ chen ngang phá hỏng hết. *(Đây luôn là nhóm rào cản mang tính đặc thù và cá nhân hóa sâu nhất của từng ngành dịch vụ).*
+3. *Nỗ lực & Sự đánh đổi (`Effort & Sacrifice`) →* Việc này quá khó, quá rắc rối. Tôi sẽ ghét cay ghét đắng nó và làm tệ hại cho mà xem.
+4. *Độ trễ thời gian (`Time`) →* Làm việc này ngốn quá nhiều thời gian mỗi ngày. Tôi bận tối mắt tối mũi làm sao kham nổi. Chờ tới lúc thấy kết quả thì lâu lắc lâu lơ, bất tiện đủ đường.
 
-Việc tiếp theo họ phải làm: _Ăn đồ ăn lành mạnh_
+Bây giờ tới lượt bạn: hãy viết toạc ra giấy *toàn bộ* những vấn đề mà khách hàng tiềm năng của bạn đang vướng phải. Đừng để bốn chiếc giỏ gợi ý trên bó hẹp trí tưởng tượng của bạn — chúng chỉ là khung sườn mồi lửa cho não bộ chạy đà mà thôi. Nếu thấy viết tự do thoải mái hơn, cứ tuôn ra giấy bất kỳ rào cản nào bạn nghĩ tới.
 
-1) V.v...
+Nhìn lại ví dụ giảm cân vừa rồi, thứ chúng ta thu được đâu chỉ vỏn vẹn 4 vấn đề. Chúng ta có 4 chặng hành động × 4 rào cản giá trị = `16` vấn đề cốt lõi, mỗi vấn đề cốt lõi lại chẻ ra từ 2 đến 4 nỗi lo nhỏ bên dưới — vị chi từ **`32` đến `64` vấn đề** tổng cộng! Choáng chưa? Bảo sao đại đa số con người ngoài kia chẳng bao giờ tự mình chạm nổi tới mục tiêu. Nhưng với doanh nhân chúng ta, đừng thấy con số ấy mà hoảng — đó là tin mừng tuyệt vời nhất trên đời! Bạn gọi tên được càng nhiều vấn đề, bạn càng nắm trong tay nhiều cơ hội giải quyết và thu tiền bấy nhiêu.
 
-Việc tiếp theo họ phải làm: _Tập thể dục đều đặn_
+Tóm gọn lại Bước #2: liệt kê lần lượt từng đầu việc cốt lõi khách hàng phải trải qua, rồi vạch ra toàn bộ những lý do khiến họ chùn bước không làm nổi hoặc bỏ cuộc giữa chừng (dùng bốn biến số giá trị làm la bàn soi chiếu).
 
-- 1) V.v...
+Giờ thì bước sang phần sướng nhất của quy trình: *hô biến vấn đề thành giải pháp*.
 
-Bây giờ chúng ta sẽ đi trọn một vòng khép kín. Mỗi vấn đề kể trên đều chứa bốn yếu tố tiêu cực. Và như bạn có thể đoán, mỗi yếu tố này đều tương ứng với bốn trụ cột giá trị (**value drivers**).
+#### **Bước #3: Lập Danh sách Giải pháp (`Solutions List`)**
 
-![](../assets/images/100m-offers/03-09-01.png)
+Khi đã nắm trọn trong tay Kết quả mơ ước cùng bản danh sách chi tiết mọi vật cản ngáng chân khách hàng, giờ là lúc định hình và gọi tên hệ thống giải pháp của chúng ta.
 
-1. _Kết quả trong mơ (Dream Outcome) →_ Việc này không đáng giá về mặt tài chính.
+Lập danh sách giải pháp chỉ gói gọn trong hai thao tác đơn giản: một là chuyển hóa từng vấn đề thành hướng giải quyết; hai là đặt tên cho giải pháp đó. Chỉ vậy thôi. Hãy nhìn lại danh sách rào cản ở Bước #2 và tự đặt câu hỏi: *“Mình cần chỉ cho khách hàng thấy điều gì để tháo gỡ dứt điểm rào cản này?”* Sau đó, đảo ngược từng mệnh đề than phiền tiêu cực sang ngôn ngữ hướng tới giải pháp. Đây chính là kỹ thuật nhập môn căn bản nhất của nghề viết quảng cáo (*Copywriting 101*). Đi sâu vào kỹ thuật viết quảng cáo nằm ngoài khuôn khổ cuốn sách này, nhưng với bất kỳ ai mới thực hành lần đầu, mẹo cực dễ là chỉ cần đặt cụm từ **“Cách để...”** (*“How to...”*) lên đầu câu rồi lật ngược nguyên văn nỗi đau lại. Làm xong bước này, bạn đã có sẵn trong tay một bảng *checklist* rành mạch chỉ rõ từng đầu việc cần làm và từng nút thắt mình sẽ gỡ cho khách hàng tiềm năng.
 
-2. _Khả năng đạt được kết cục trong tâm trí khách hàng (Perceived Likelihood of Achievement) →_ Nó sẽ không hiệu quả với riêng mình tôi. Tôi sẽ không thể kiên trì nổi. Các yếu tố ngoại cảnh sẽ cản trở tôi. (Đây là nhóm vấn đề mang tính cá nhân hóa và đặc thù dịch vụ cao nhất).
+Sau khi hoàn tất danh sách giải pháp trên giấy, sang Bước #4 ở chương kế tiếp chúng ta sẽ bàn tới khâu vận hành thực tế — tức dùng phương tiện nào để *thực sự* chuyển giao các giải pháp ấy (kiến tạo giá trị thật). Và tôi muốn khẳng định rõ ràng 100% ngay tại đây: bạn *sẽ* giải quyết trọn vẹn từng vấn đề một trong danh sách ấy, không chừa sót cái nào. Cách làm sao cho vừa triệt để vừa không sạt nghiệp, chương sau chúng ta sẽ mổ xẻ.
 
-3. _Công sức và sự đánh đổi (Effort & Sacrifice) →_ Việc này quá khó, phức tạp. Tôi sẽ không thích. Tôi sẽ làm rất tệ.
+##### **BẢNG CHUYỂN HÓA: VẤN ĐỀ → GIẢI PHÁP**
 
-4. _Thời gian (Time) →_ Việc này tốn quá nhiều thời gian. Tôi quá bận rộn để làm. Sẽ mất rất lâu mới có kết quả. Nó không thuận tiện cho tôi chút nào.
+**VẤN ĐỀ 1: Đi chợ, mua thực phẩm lành mạnh**
 
-Bây giờ, hãy tiếp tục liệt kê _tất cả_ các vấn đề mà khách hàng tiềm năng của bạn đang gặp phải. Đừng để những chiếc giỏ phân loại trên — vốn chỉ nhằm kích hoạt tư duy của bạn — làm bạn bị gò bó. Nếu thấy dễ hơn, bạn cứ việc liệt kê bất cứ điều gì nảy ra trong đầu.
+- *... khó hiểu, rắc rối, ăn chẳng ngon, tôi đi chợ dở ẹc →* Cách biến chuyện đi chợ đồ ăn lành mạnh trở nên dễ ợt và thú vị đến mức ai cũng làm được (đặc biệt dành cho các bà mẹ bận rộn!).
+- *... ngốn quá nhiều thời gian →* Cách đi siêu thị mua đủ đồ ăn lành mạnh trong chớp nhoáng.
+- *... đắt đỏ tốn kém →* Cách mua thực phẩm lành mạnh với tổng hóa đơn còn rẻ hơn tiền đi chợ hiện tại của bạn.
+- *... không thể duy trì lâu dài →* Cách thiết lập thói quen mua đồ ăn lành mạnh còn nhàn hơn cả mua đồ ăn nhanh.
+- *... bị nhu cầu ăn uống của gia đình cản trở →* Cách đi chợ một công đôi việc cho cả thực đơn giảm cân của bạn lẫn bữa cơm gia đình.
+- *... bó tay mỗi khi đi công tác, du lịch vì chẳng biết mua gì →* Cách chọn mua đồ ăn chuẩn dáng gọn nhẹ ngay cả khi đang đi du lịch hay công tác xa.
 
-Tuy nhiên, những gì tôi vừa thể hiện không chỉ đơn thuần là bốn vấn đề. Chúng ta có tới 16 vấn đề cốt lõi, với từ hai đến bốn vấn đề phụ bên dưới. Tổng cộng là từ 32 đến 64 vấn đề. Ồ hố! Thảo nào hầu hết mọi người chẳng bao giờ đạt được mục tiêu của mình. Đừng cảm thấy quá tải nhé. Đây chính là tin tuyệt vời nhất. Bạn nghĩ ra càng nhiều vấn đề, bạn càng có nhiều vấn đề để giải quyết.
+**VẤN ĐỀ 2: Nấu bữa ăn lành mạnh**
 
-Tóm lại, hãy liệt kê từng công việc cốt lõi mà một người phải làm. Sau đó, nghĩ ra tất cả lý do khiến họ không thể làm được hoặc không thể duy trì nó (bằng cách lấy bốn trụ cột giá trị làm kim chỉ nam).
+- *... phức tạp, lích kích, tôi ghét bếp núc và nấu dở tệ →* Cách để bất kỳ ai cũng có thể nấu những bữa ăn lành mạnh ngon miệng một cách nhẹ tênh.
+- *... mất quá nhiều thời gian →* Cách chuẩn bị xong bữa ăn lành mạnh trong chưa đầy 5 phút.
+- *... tốn kém, chẳng đáng công →* Cách chứng minh tự nấu đồ ăn lành mạnh thực chất tiết kiệm tiền hơn hẳn ăn đồ vô bổ bên ngoài.
+- *... không bền vững →* Cách biến chuyện ăn uống lành mạnh thành lối sống tự nhiên suốt đời.
+- *... vướng bận khẩu vị của cả nhà →* Cách nấu thực đơn giảm cân ngon lành bất chấp sự kén chọn của người thân trong gia đình.
+- *... đi du lịch thì chịu chết không biết xoay xở nấu nướng sao →* Cách giữ vững chế độ ăn lành mạnh trên mọi chuyến đi xa.
 
-Bây giờ chúng ta sẽ đến phần thú vị nhất: _biến vấn đề thành giải pháp_.
+**VẤN ĐỀ 3: Ăn uống theo thực đơn lành mạnh**
 
-### **Bước #3: Danh sách Giải pháp**
+- *... khắt khe, rắc rối, nhạt nhẽo khó nuốt →* Cách thưởng thức thực đơn giảm cân đậm đà ngon miệng mà không phải cân đo đong đếm theo những quy tắc phức tạp... v.v.
 
-Bây giờ, khi đã có kết quả trong mơ cùng toàn bộ chướng ngại vật ngáng đường khách hàng, đã đến lúc chúng ta định nghĩa và liệt kê các giải pháp.
+**VẤN ĐỀ 4: Tập thể dục đều đặn**
 
-Việc tạo ra danh sách giải pháp gồm hai bước. Đầu tiên, chúng ta sẽ biến các vấn đề thành giải pháp. Thứ hai, chúng ta sẽ đặt tên cho các giải pháp đó. Chỉ vậy thôi! Hãy nhìn lại danh sách vấn đề trước đó của chúng ta. Việc chúng ta cần làm đơn giản là lật ngược chúng thành giải pháp bằng cách tự hỏi: _“Mình cần phải cho họ thấy điều gì để giải quyết vấn đề này?”_ Sau đó, chúng ta đảo ngược từng yếu tố cản trở thành ngôn ngữ hướng đến giải pháp. Đây là kiến thức nền tảng về Copywriting. Việc đi sâu vào phân tích nằm ngoài phạm vi cuốn sách này, nhưng với những ai mới bắt đầu, việc đơn giản thêm cụm từ “cách để” rồi đảo ngược vấn đề sẽ mang lại một điểm khởi đầu tuyệt vời. Về cơ bản, chúng ta đang tự lập ra một danh sách kiểm tra (checklist) gồm những việc chính xác mà chúng ta phải làm cho khách hàng tiềm năng và những rắc rối mà chúng ta sẽ giải quyết giúp họ.
+- *... nặng nhọc, lúng túng không biết tập, dễ nản và tập rất tệ →* Hệ thống bài tập đơn giản, dễ theo sát mà bất kỳ ai tập cũng thấy cuốn hút... v.v.
 
-Ngay khi có danh sách giải pháp, chúng ta sẽ vạch ra kế hoạch vận hành cách chúng ta sẽ _thực sự_ giải quyết những vấn đề đó (tạo ra giá trị) ở bước tiếp theo. Và tôi muốn khẳng định rõ ràng 100%. Bạn _sắc bén_ sẽ giải quyết mọi vấn đề. Chúng ta sẽ cùng nhau khám phá cách thực hiện ở bước kế tiếp.
+***
 
-**<u>VẤN ĐỀ → GIẢI PHÁP</u>**
+Phù! Một núi vấn đề — và kéo theo đó là cả một kho giải pháp trực quan tuôn trào nhờ tư duy phân kỳ. Hẳn bạn cũng nhận thấy có khá nhiều ý lặp đi lặp lại gần giống nhau giữa các nhóm. Điều đó hoàn toàn bình thường! Bốn biến số của Phương trình Giá trị chính là bốn gốc rễ cốt lõi; mọi lời thoái thác của khách hàng đều mọc ra từ bốn cái gốc ấy, và hệ thống giải pháp của chúng ta chính là chìa khóa gỡ bỏ rào cản tâm lý, trao cho khách hàng sự an tâm để tự tin rút ví mua hàng. Đáng kinh ngạc hơn nữa là sự thật này: đôi khi chỉ cần để lọt *đúng một* nỗi băn khoăn chưa có lời giải trong gói `Offer`, khách hàng sẽ quyết định *không mua*. Bạn sẽ phải *trố mắt ngạc nhiên* nếu biết những lý do nhỏ nhặt tới mức nào cũng đủ khiến người mua chùn tay đấy. Vậy nên ở bước này, tuyệt đối đừng tự kìm hãm danh sách của mình.
 
-_**VẤN ĐỀ: Mua đồ ăn lành mạnh, đi siêu thị**_
+Brooke Castillo là một người bạn của tôi đang điều hành một doanh nghiệp huấn luyện phát triển bản thân (*life coaching*) có quy mô cực lớn. Để bạn có thêm một góc nhìn hoàn toàn khác ngoài ngành thể hình, Brooke đã chụp gửi cho tôi trang sổ tay viết tay của cô ấy khi áp dụng đúng quy trình trong cuốn sách này để thiết kế `Grand Slam Offer` cho khóa học *Cải thiện mối quan hệ trong 90 ngày*. Hãy xem hai trang ghi chú dưới đây để thấy quy trình này vận hành linh hoạt ra sao trong một lĩnh vực khác hẳn. Bài học cốt lõi vẫn chỉ có một: đừng cầu kỳ hoa mỹ — cứ trút sạch mọi vấn đề của khách hàng ra giấy, rồi lần lượt lật ngược từng cái thành giải pháp.
 
-_. . . rất khó, phức tạp, tôi sẽ không thích, và sẽ làm rất tệ →_ Cách làm cho việc mua đồ ăn lành mạnh trở nên dễ dàng và thú vị, để bất cứ ai cũng có thể làm được (đặc biệt là các bà mẹ bận rộn!)
+![](../../assets/images/100m-offers/03-09-02.png)
 
-&emsp;_. . . tốn quá nhiều thời gian →_ Cách mua đồ ăn lành mạnh một cách nhanh chóng.
+![](../../assets/images/100m-offers/03-09-03.png)
 
-&emsp;_. . . quá đắt đỏ →_ Cách mua đồ ăn lành mạnh với chi phí thấp hơn hóa đơn đi chợ hiện tại của bạn.
+Bất kể `Offer` bạn đang nhào nặn thuộc mảng thể hình (như ví dụ của tôi), khóa học tình cảm (như của Brooke), hay một ngách lạ hoắc nào khác (như trị chứng đau tai chẳng hạn), đi hết Bước #3 là chúng ta đã nắm rõ mồn một mình cần giải quyết *cái gì* cho khách hàng. Bước #4 tiếp theo sẽ giải bài toán *làm bằng cách nào* — và làm sao để cung ứng trọn vẹn đống giải pháp ấy mà không tự đốt sạch biên lợi nhuận của doanh nghiệp.
 
-&emsp;_. . . không thể duy trì lâu dài →_ Cách mua đồ ăn lành mạnh tốn ít công sức hơn cả việc mua đồ ăn không lành mạnh.
-
-&emsp;_. . . không phải ưu tiên của tôi, nhu cầu gia đình sẽ cản trở →_ Cách mua đồ ăn lành mạnh cho cả bạn và gia đình cùng lúc.
-
-&emsp;_. . . bất khả thi khi đi du lịch, tôi không biết phải mua gì →_ Cách tìm mua đồ ăn lành mạnh khi đang đi du lịch.
-
-**_VẤN ĐỀ: Nấu đồ ăn lành mạnh_**
-
-&emsp;_. . . rất khó, phức tạp, tôi sẽ không thích và làm rất tệ →_ Cách giúp bất cứ ai cũng có thể tận hưởng việc nấu các bữa ăn lành mạnh một cách dễ dàng.
-
-&emsp;_. . . tốn quá nhiều thời gian →_ Cách nấu xong bữa ăn trong chưa đầy 5 phút.
-
-&emsp;_. . . đắt đỏ, không đáng tiền →_ Cách ăn uống lành mạnh thực ra lại rẻ hơn đồ ăn không lành mạnh.
-
-&emsp;_. . . không bền vững →_ Cách duy trì thói quen ăn uống lành mạnh mãi mãi.
-
-&emsp;_. . . không phải ưu tiên, nhu cầu gia đình ngáng đường →_ Cách nấu ăn bất chấp những băn khoăn từ gia đình bạn.
-
-&emsp;_. . . bất khả thi khi đi du lịch, tôi không biết cách nấu đồ ăn lành mạnh →_ Cách đi du lịch mà vẫn nấu được đồ ăn lành mạnh.
-
-**_VẤN ĐỀ: Ăn đồ ăn lành mạnh_**
-
-&emsp;_. . . rất khó, phức tạp, và tôi sẽ không thích →_ Cách thưởng thức những món ăn lành mạnh ngon miệng mà không cần phải theo đuổi những hệ thống phức tạp... v.v.
-
-**_VẤN ĐỀ: Tập luyện đều đặn_** 
-
-&emsp;. . . quá khó, rối rắm, tôi sẽ không thích, và tôi làm tệ lắm →_ Hệ thống bài tập dễ áp dụng, ai cũng thấy hào hứng
-
-&emsp;. . . v.v. 
-
-Uầy, phào cả người. Quá trời vấn đề (cộng thêm hàng đống giải pháp trực giác nhờ tư duy khác biệt). Bạn cũng sẽ thấy là rất nhiều vấn đề trong số đó bị lặp đi lặp lại. Hoàn toàn bình thường nhé. Các động lực tạo giá trị (value drivers) xoay quanh bốn lý do cốt lõi. Vấn đề của chúng ta luôn gắn liền với những động lực đó, và giải pháp của chúng ta đưa ra đáp án cần thiết để thuyết phục khách hàng "gật đầu" mua hàng. Thậm chí còn điên rồ hơn thế này: chỉ cần _một_ trong các nhu cầu này vắng mặt trong giải pháp, khách hàng có thể sẽ _không thèm mua_ luôn. Bạn sẽ phải _há hốc mồm_ trước những lý do khiến khách hàng không chịu rút hầu bao đấy. Thế nên, đừng tự giới hạn bản thân ở đây. 
-
-Brooke Castillo là một người bạn của tôi, đang vận hành một đế chế coaching cuộc sống (life coaching) cực khủng. Để mang đến cho bạn một góc nhìn khác về danh sách vấn đề - giải pháp, Brooke đã gửi cho tôi danh sách của cô ấy khi cô ấy áp dụng cuốn sách này để tạo ra một Grand Slam Offer cho khóa học Quan hệ tình cảm 90 ngày. Hãy thử nhìn quy trình này qua một lăng kính hoàn toàn mới xem sao. Nhưng bài học cốt lõi rút ra là: Đừng làm gì quá phức tạp hóa. Cứ liệt kê hết mọi vấn đề ra rồi biến chúng thành giải pháp là được. 
-
-Dù offer bạn đang xây dựng xoay quanh thể hình (như ví dụ), khóa học hẹn hò (như Brooke), hay một lĩnh vực quái đản nào khác (như đau tai), thì giờ đây chúng ta đã biết mình cần phải làm _gì_. Bước bốn chính là _làm thế nào_ (và làm sao để thực hiện mà không phá sản). 
-
-### **QUÀ TẶNG MIỄN PHÍ #5 - Video hướng dẫn Bonus: Tạo Offer - Phần 1** 
-
-Nếu bạn muốn cùng tôi đi qua quy trình này một cách thực chiến, hãy truy cập **<u>Acquisition.com/training/offers</u>** rồi chọn **“Offer Creation Part 1”** để xem một video hướng dẫn ngắn. Như mọi khi, hoàn toàn miễn phí nhé. Tôi cũng chuẩn bị sẵn một **Checklist Tạo Offer Miễn Phí** để bạn có thể "mượn" ngay về và triển khai thẳng vào doanh nghiệp của mình. Chúc bạn tận hưởng nó. 
-
-![](../assets/images/100m-offers/03-09-02.png)
-
-![](../assets/images/100m-offers/03-09-03.png)
-
+> **QUÀ TẶNG MIỄN PHÍ #5: Video Hướng Dẫn Bổ Trợ — Kiến Tạo `Offer` Phần 1 (`Offer Creation Part 1`)**
+>
+> Nếu bạn muốn ngồi làm trực tiếp từng bước trong quy trình này cùng tôi, hãy truy cập **Acquisition.com/training/offers** và chọn video **“Offer Creation Part 1”**. Như thường lệ, tài liệu hoàn toàn miễn phí. Tại đó tôi cũng để sẵn bản **Checklist Kiến Tạo `Offer` Miễn Phí** để bạn tải về và áp dụng ngay lập tức cho doanh nghiệp của mình. Chúc bạn thực hành hiệu quả!

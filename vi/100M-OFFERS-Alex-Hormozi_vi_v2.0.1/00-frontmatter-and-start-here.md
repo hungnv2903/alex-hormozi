@@ -99,31 +99,31 @@ Nâng ly vì chúng ta sẽ trở thành những ông già cáu kỉnh trong tư
 
 5. <u>Định giá: Thu phí xứng đáng với giá trị</u> 
 
-## <u>Section III: Giá trị - Kiến tạo Offer của bạn</u> 
+## <u>Phần III: Giá trị — Tạo ra `Grand Slam Offer` của bạn</u> 
 
-6. <u>Giá trị Offer: Phương trình giá trị (Value Equation)</u> 
+6. <u>Giá trị `Offer`: Phương trình Giá trị (`The Value Equation`)</u> 
 
-7. <u>Thiện chí miễn phí (Free Goodwill)</u> 
+7. <u>Thiện ý miễn phí (`Free Goodwill`)</u> 
 
-8. <u>Giá trị Offer: Quá trình tư duy</u> 
+8. <u>Giá trị `Offer`: Quá trình tư duy (`The Thought Process`)</u> 
 
-9. <u>Giá trị Offer: Tạo Grand Slam Offer Phần I: Vấn đề & Giải pháp</u> 
+9. <u>Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần I: Vấn đề & Giải pháp</u> 
 
-10. <u>Giá trị Offer: Tạo Grand Slam Offer Phần II: Cắt gọt & Chồng tầng (Trim & Stack)</u> 
+10. <u>Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần II: Cắt tỉa & Xếp chồng (`Trim & Stack`)</u> 
 
-## <u>Phần IV: Tối ưu hóa Offer của bạn</u> 
+## <u>Phần IV: Nâng tầm `Offer` của bạn</u> 
 
-11. <u>Nâng cấp Offer: Tính khan hiếm (Scarcity), Tính khẩn cấp (Urgency), Quà tặng (Bonuses), Cam kết (Guarantees) và Đặt tên (Naming)</u> 
+11. <u>Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`), Tính cấp bách (`Urgency`), Quà tặng kèm (`Bonuses`), Cam kết (`Guarantees`) và Đặt tên (`Naming`)</u> 
 
-12. <u>Nâng cấp Offer: Tính khan hiếm (Scarcity)</u> 
+12. <u>Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`)</u> 
 
-13. <u>Nâng cấp Offer: Tính khẩn cấp (Urgency)</u> 
+13. <u>Nâng tầm `Offer`: Tính cấp bách (`Urgency`)</u> 
 
-14. <u>Nâng cấp Offer: Quà tặng (Bonuses)</u> 
+14. <u>Nâng tầm `Offer`: Quà tặng kèm (`Bonuses`)</u> 
 
-15. <u>Nâng cấp Offer: Cam kết (Guarantees)</u> 
+15. <u>Nâng tầm `Offer`: Cam kết (`Guarantees`)</u> 
 
-16. <u>Nâng cấp Offer: Đặt tên (Naming)</u> 
+16. <u>Nâng tầm `Offer`: Đặt tên (`Naming`)</u> 
 
 <u>Phần V: Thực thi để đạt 100,000 USD đầu tiên</u> 
 

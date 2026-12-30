@@ -1,7 +1,7 @@
 ---
 part_of: ./100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md
-title: 'Phần III & Chương 6: Phương Trình Giá Trị (The Value Equation)'
-summary: 'Phân tích 4 biến số của Phương trình Giá trị: tăng Kết quả mơ ước & Niềm tin đạt được, giảm Độ trễ thời gian & Nỗ lực/Hy sinh xuống tiệm cận 0.'
+title: 'Phần III & Chương 6: Giá Trị Offer — Phương Trình Giá Trị (The Value Equation)'
+summary: 'Phân tích 4 biến số của Phương trình Giá trị: tăng Kết quả mơ ước & Niềm tin đạt được, đồng thời kéo Độ trễ thời gian & Nỗ lực/Sự đánh đổi xuống tiệm cận 0.'
 group: 'Phần III: Giá trị — Tạo ra Grand Slam Offer'
 related:
 - ./ch05-pricing-charge-what-its-worth.md
@@ -9,267 +9,258 @@ related:
 - ./ch10-trim-and-stack.md
 ---
 
-# **PHẦN III: GIÁ TRỊ - TẠO RA GIA SẢN ƯU ĐÃI (GRAND SLAM OFFER) CỦA BẠN**
+## **Phần III: Giá Trị — Tạo Ra `Grand Slam Offer` Của Bạn**
 
-**CÁCH TẠO RA NHỮNG ƯU ĐÃI TUYỆT VỜI ĐẾN MỨC KHÁCH HÀNG SẼ CẢM THẤY NHƯ MÌNH ĐANG KHO KHỜ NẾU TỪ CHỐI**
+**CÁCH TẠO RA NHỮNG `OFFER` TỐT ĐẾN MỨC KHÁCH HÀNG CẢM THẤY MÌNH THẬT NGU NGỐC NẾU TỪ CHỐI**
 
-![](../assets/images/100m-offers/03-00.png)
+![](../../assets/images/100m-offers/03-00.png)
 
-## **6. CUNG CẤP GIÁ TRỊ: PHƯƠNG TRÌNH GIÁ TRỊ (THE VALUE EQUATION)**
+### **Chương 6: Giá Trị `Offer` — Phương Trình Giá Trị (`The Value Equation`)**
 
-*“Chúng ta hoài nghi mọi niềm tin của mình, trừ những điều chúng ta thực sự tin tưởng, và đó lại là thứ chúng ta chẳng bao giờ nghĩ đến việc phải hoài nghi.”* - ORSON SCOTT CARD
+> *“Chúng ta chất vấn mọi niềm tin của mình, ngoại trừ những niềm tin ta thực sự tin sái cổ — và đó lại là thứ ta chẳng bao giờ mảy may nghĩ đến chuyện hoài nghi.”*
+>
+> — ORSON SCOTT CARD
 
-Tôi muốn làm rõ một điều: mục tiêu của bạn phải là thu mức phí cao nhất có thể cho các sản phẩm hoặc dịch vụ của mình. Tôi đang nói đến những còn số tiền tệ khổng lồ. Mặc dù vậy, bất kỳ ai cũng có thể tăng giá, nhưng chỉ một số ít người có thể áp dụng mức giá này *và khiến mọi người đồng ý mua*.
+Tôi muốn nói thật rõ ngay từ đầu: mục tiêu của bạn phải là thu mức giá cao nhất trong khả năng con người cho sản phẩm hoặc dịch vụ của mình. Tôi đang nói đến những con số đắt đến mức khó tin. Nói đi cũng phải nói lại, tăng giá thì ai làm chẳng được, nhưng chỉ một số rất ít người vừa định giá ở ngưỡng đó *mà vẫn khiến khách hàng sẵn lòng gật đầu mua*.
 
-Từ thời điểm này trở đi, bạn phải vứt bỏ mọi quan niệm về cái gọi là “sự công bằng”. Mọi tập đoàn khổng lồ trên thế giới đều đang tính tiền bạn cho những thứ vốn chẳng tốn chút chi phí nào để sản xuất. Các công ty viễn thông chỉ tốn vài xu để thêm một người dùng mới, nhưng họ chẳng ngại thu của bạn hàng trăm đô la mỗi tháng để sử dụng dịch vụ. Ngành dược phẩm chỉ tốn vài xu để sản xuất thuốc, nhưng họ sẵn sàng tính giá hàng trăm đô la mỗi tháng cho chúng. Các công ty truyền thông tính phí các nhà quảng cáo một cái giá cắt cổ cho từng con mắt theo dõi của bạn, trong khi chi phí để họ khiến bạn bấm thích những bức ảnh chú mèo con trên mạng xã hội là gần như bằng không. Bạn *phải* tạo ra một khoảng cách lớn giữa chi phí bạn bỏ ra để tạo ra sản phẩm và mức giá bạn thu về. Đó là con đường duy nhất để đạt được thành công phi thường.
+Kể từ giây phút này trở đi, bạn phải dẹp bỏ hoàn toàn mọi khái niệm kiểu “thế nào là giá hợp lý, công bằng”. Mọi tập đoàn khổng lồ trên thế giới đều đang thu tiền của bạn cho những thứ mà chi phí tạo ra gần như bằng không. Nhà mạng viễn thông chỉ tốn vài xu để mở thêm một thuê bao mới, nhưng họ chẳng mảy may ngại ngần thu của bạn hàng trăm USD mỗi tháng phí duy trì. Các hãng dược chỉ tốn vài xu để dập ra một vỉ thuốc, nhưng sẵn sàng bán với giá hàng trăm USD mỗi tháng. Các đế chế truyền thông thu của nhà quảng cáo cả gia tài để đổi lấy sự chú ý của đôi mắt bạn, trong khi chi phí để khiến bạn bấm thích mấy tấm ảnh mèo con trên mạng xã hội gần như bằng không. Bạn *bắt buộc* phải tạo ra khoảng chênh khổng lồ giữa chi phí cung ứng thực tế của mình và mức giá thu từ khách hàng. Đó là con đường duy nhất để đạt tới thành công phi thường.
 
-Nhiều doanh nhân tin rằng việc tính phí “quá cao” là điều xấu. Thực tế là, đúng vậy, bạn không bao giờ nên định giá sản phẩm cao hơn giá trị thực tế của nó. Nhưng bạn nên định giá sản phẩm và dịch vụ của mình *cao hơn rất nhiều* so với chi phí để thực hiện nó. Hãy nghĩ đến mức cao gấp hàng trăm lần, chứ không chỉ gấp hai hay ba lần. Và nếu bạn cung cấp đủ *giá trị*, nó vẫn sẽ luôn là một *món hời* đối với khách hàng tiềm năng. Đó chính là sức mạnh của giá trị. Nó giải phóng tiềm năng định giá và lợi nhuận vô hạn để mở rộng quy mô doanh nghiệp của bạn.
+Nhiều doanh nhân mang tâm lý ngại ngần rằng thu giá “quá cao” là điều xấu. Thực tế là: đúng, bạn không bao giờ nên thu tiền cao hơn *giá trị* thực mà sản phẩm mang lại. Nhưng bạn phải định giá sản phẩm và dịch vụ *cao hơn rất nhiều* so với chi phí thực thi (`Fulfillment`). Hãy nghĩ tới mức gấp hàng trăm lần giá vốn, chứ không chỉ dừng ở hai hay ba lần. Và chừng nào bạn còn trao đi đủ *giá trị*, mức giá ấy vẫn luôn là một *món hời* trong mắt khách hàng tiềm năng (`Prospect`). Đó chính là uy lực của giá trị: nó mở khóa quyền năng định giá và biên lợi nhuận không giới hạn để bạn nhân rộng quy mô doanh nghiệp.
 
-Ví dụ, một trong những khách hàng tư vấn riêng của tôi (người mà tôi có cổ phần trong công ty) hoạt động trong lĩnh vực nhiếp ảnh. Trong vòng hai năm, nhờ áp dụng các chiến thuật được vạch ra trong cuốn sách này, chủ doanh nghiệp đã có thể nâng giá trị trung bình mỗi đơn hàng (average ticket) từ 300 USD lên 1,500 USD. Đó là mức tăng gấp 5 lần (ngạc nhiên chưa). Tuyệt vời hơn nữa, giờ đây họ tốn ít thời gian hơn cho mỗi khách hàng nhưng mức độ hài lòng của khách hàng lại *cao hơn*. Mức tăng 5 lần ở giá trị đơn hàng trung bình đã nhân 38 lần lợi nhuận của doanh nghiệp. Nó đã tăng từ mức lợi nhuận 1,000 USD/tuần lên 38,000 USD/tuần, và vẫn đang tiếp tục tăng trưởng. Nhờ đó, công ty cuối cùng đã có thể mở rộng quy mô ra nhiều chi nhánh và mang lại những công việc ý nghĩa cho các nhân viên tuyệt vời. Và một lợi ích thú vị nữa, chúng tôi có thể quyên góp nhiều tiền hơn nữa cho các quỹ từ thiện trẻ em – điều mà tôi và chủ doanh nghiệp có chung điểm chí hướng (gần 500,000 USD tính đến thời điểm viết cuốn sách này). Nhưng không điều nào trong số đó có thể thành hiện thực nếu không tìm ra điều mà mọi người trân trọng nhất, dồn toàn lực gấp ba lần cho nó, và tàn nhẫn loại bỏ mọi thứ khác. Mức tăng giá 5 lần nghe có vẻ điên rồ với bạn, nhưng khách hàng đã dùng chính tiền túi của họ để bầu chọn rằng những gì công ty cung cấp hiện tại *tốt hơn rất nhiều* so với trước đây. Giải mã được bài toán giá trị sẽ mở ra thế giới của lợi nhuận vô hạn, tầm ảnh hưởng và mọi khả năng.
+Chẳng hạn, một khách hàng tư vấn riêng của tôi (công ty mà tôi cũng nắm cổ phần) hoạt động trong ngành nhiếp ảnh. Sau hai năm áp dụng đúng các chiến thuật trong cuốn sách này, người chủ doanh nghiệp đã nâng giá trị trung bình mỗi đơn hàng (*average ticket*) từ 300 USD lên 1,500 USD — tức gấp 5 lần! Đỉnh hơn nữa là giờ đây họ tốn *ít* thời gian phục vụ trên mỗi khách hàng hơn trước, trong khi mức độ hài lòng của khách hàng lại *tăng vọt*. Nhờ giá trị đơn hàng tăng 5 lần, lợi nhuận của doanh nghiệp nhảy vọt gấp 38 lần: từ 1,000 USD/tuần lên tới 38,000 USD/tuần và vẫn chưa ngừng tăng trưởng. Từ bàn đạp ấy, công ty mới đủ lực mở rộng ra hàng loạt chi nhánh mới và tạo công ăn việc làm đầy ý nghĩa cho đội ngũ nhân sự xuất sắc. Một niềm vui tuyệt vời khác là chúng tôi có điều kiện quyên góp nhiều hơn hẳn cho các quỹ từ thiện trẻ em — tâm nguyện chung của cả người chủ ấy lẫn tôi (gần 500,000 USD tính đến thời điểm tôi viết những dòng này). Không một thành quả nào trong số đó có thể thành hiện thực nếu chúng tôi không tìm ra chính xác thứ khách hàng trân trọng nhất, dồn gấp ba nguồn lực vào đó và thẳng tay cắt bỏ mọi thứ râu ria còn lại. Tăng giá gấp 5 lần nghe có vẻ điên rồ với bạn, nhưng khách hàng đã bỏ phiếu bằng chính đồng tiền của họ để khẳng định rằng trải nghiệm công ty mang lại hôm nay *vượt xa* trước kia. Giải mã được bài toán giá trị sẽ mở toang cánh cửa bước vào thế giới của lợi nhuận, tầm ảnh hưởng và những khả năng vô tận.
 
-Những ai thấu hiểu về *giá trị* sẽ là những người có thể thu phí cao nhất cho dịch vụ của họ. Tin vui là tôi đã đúc kết được một công thức có thể lặp lại (tôi chưa từng thấy nó xuất hiện ở bất kỳ đâu khác) nhằm giúp định lượng các biến số tạo ra giá trị cho bất kỳ ưu đãi nào. Tôi gọi nó là *Phương trình Giá trị (The Value Equation)*. Một khi bạn đã nhìn thấy nó, bạn sẽ không bao giờ có thể "unsee" (quên đi) được nữa. Nó sẽ hoạt động trong tiềm thức của bạn, chạy ngầm liên tục và vẫy gọi bạn. Đó là một lăng kính hoàn toàn mới để nhìn nhận thế giới.
+Ai thấu hiểu bản chất của *giá trị*, người đó sẽ định được mức giá cao nhất cho dịch vụ của mình. Tin vui là tôi đã đúc kết được một công thức có thể áp dụng lặp đi lặp lại (một mô hình tôi chưa từng thấy xuất hiện ở bất kỳ tài liệu nào khác) để lượng hóa các biến số kiến tạo giá trị cho mọi `Offer`. Tôi gọi nó là *Phương trình Giá trị (`The Value Equation`)*. Một khi đã nhìn thấy công thức này, bạn sẽ không bao giờ quay lại lối nhìn cũ được nữa. Nó sẽ ăn sâu vào tiềm thức, âm thầm vận hành ở chế độ chạy ngầm và liên tục lên tiếng nhắc nhở bạn. Đó là một cặp kính hoàn toàn mới để quan sát thế giới kinh doanh.
 
-### **Phương trình Giá trị**
+#### **Phương trình Giá trị (`The Value Equation`)**
 
-![](../assets/images/100m-offers/03-06-00.png)
+![](../../assets/images/100m-offers/03-06-00.png)
 
-> **QUÀ TẶNG MIỄN PHÍ #4: Hướng dẫn bổ trợ về Phương trình Giá trị & Tài liệu tải về miễn phí:**
-> 
-> Nếu bạn muốn biết cách tôi chia nhỏ cốt lõi sản phẩm của một doanh nghiệp thành thứ gì đó có giá trị hơn, hãy truy cập **<u>acquisition.com/offers</u>** và chọn video **“Value Equation”** để xem một hướng dẫn ngắn. Tôi cũng đã đính kèm một checklist có thể tải về. Mục tiêu của tôi là *chiếm được lòng tin của bạn* và trao đi giá trị trước. Do đó, nó hoàn toàn miễn phí. Hãy tận hưởng nhé.
+> **QUÀ TẶNG MIỄN PHÍ #4: Video Hướng Dẫn Bổ Trợ Về Phương Trình Giá Trị & Tài Liệu Tải Về Miễn Phí**
+>
+> Nếu bạn muốn xem trực tiếp cách tôi bóc tách gói sản phẩm cốt lõi (`Core Offer`) của một doanh nghiệp để nâng cấp nó thành thứ giá trị hơn gấp bội, hãy truy cập **acquisition.com/offers** và chọn video **“Value Equation”**. Tôi cũng đính kèm sẵn một bản *checklist* để bạn tải về dùng ngay. Mục tiêu của tôi là *xây dựng niềm tin với bạn* và trao đi giá trị trước. Vì thế, toàn bộ tài liệu này hoàn toàn miễn phí. Chúc bạn khai thác hiệu quả.
 
-Như bạn có thể thấy từ hình minh họa, có 4 yếu tố thúc đẩy giá trị cốt lõi. Hai yếu tố (nằm ở phía trên) là những thứ bạn sẽ tìm cách **gia tăng**. Hai yếu tố còn lại (nằm ở phía dưới) là những thứ bạn sẽ tìm cách **cắt giảm**.
+Như bạn thấy trên sơ đồ minh họa, có bốn biến số cốt lõi chi phối giá trị. Hai biến số nằm trên tử số là thứ bạn cần tìm mọi cách **tăng lên**. Hai biến số nằm dưới mẫu số là thứ bạn phải tìm mọi cách **giảm xuống**.
 
-1. (Yay) Kết cục mong ước - Dream Outcome (Mục tiêu: Tăng)
+1. (*Tuyệt vời!*) **Kết quả mơ ước (`The Dream Outcome`)** — Mục tiêu: **Tăng**
+2. (*Tuyệt vời!*) **Niềm tin đạt được kết quả (`Perceived Likelihood of Achievement`)** — Mục tiêu: **Tăng**
+3. (*Ngán ngẩm!*) **Độ trễ thời gian cảm nhận từ lúc bắt đầu đến khi đạt kết quả (`Perceived Time Delay`)** — Mục tiêu: **Giảm**
+4. (*Ngán ngẩm!*) **Nỗ lực & Sự đánh đổi cảm nhận (`Perceived Effort & Sacrifice`)** — Mục tiêu: **Giảm**
 
-2. (Yay) Khả năng đạt được kết cục trong tâm trí khách hàng - Perceived Likelihood of Achievement (Mục tiêu: Tăng)
+Nếu tinh ý nhớ lại cuộc trò chuyện ở chương trước, bạn sẽ nhận ra những câu hỏi bố tôi chất vấn khớp từng chữ với bốn trụ cột này:
 
-3. (Boo) Độ trễ thời gian từ lúc bắt đầu đến khi đạt kết quả trong tâm trí khách hàng - Perceived Time Delay (Mục tiêu: Giảm)
+- *“Bố sẽ thu về được bao nhiêu?”* (**Kết quả mơ ước** — `Dream Outcome`)
+- *“Làm sao bố biết chắc mình sẽ nhận được khoản đó?”* (**Niềm tin đạt được kết quả** — `Perceived Likelihood of Achievement`)
+- *“Mất bao lâu mới có kết quả?”* (**Độ trễ thời gian** — `Time Delay`)
+- *“Bố phải bỏ ra những công sức gì?”* (**Nỗ lực & Sự đánh đổi** — `Effort & Sacrifice`)
 
-4. (Boo) Công sức & sự đánh đổi trong tâm trí khách hàng - Perceived Effort & Sacrifice (Mục tiêu: Giảm)
+#### **Kéo mẫu số xuống bằng 0**
 
-Nếu bạn để ý những câu hỏi mà cha tôi đã hỏi tôi trong phần trước, bạn sẽ thấy chúng hoàn toàn trùng khớp với các trụ cột này:
+Thuở mới bước chân vào nghề, tôi dồn toàn bộ tâm trí vào Kết quả mơ ước và Niềm tin đạt được kết quả (bằng chứng xã hội, lời chứng thực từ bên thứ ba, v.v.) — tức chỉ chăm chăm bồi đắp phần tử số phía trên của phương trình. Đó cũng chính là nơi dân marketing non tay thường sa đà vào việc tung ra những lời hứa hẹn ngày càng phồng to quá cỡ. Cách làm ấy vừa dễ dãi, vừa lười biếng.
 
-- *Tôi sẽ kiếm được gì?* (Kết cục mong ước - Dream Outcome)
+Theo năm tháng, tôi ngộ ra rằng những lời tung hô hoành tráng trên mây ấy là thứ dễ bắt chước nhất (và vì thế cũng kém khác biệt nhất). Suy cho cùng, mở miệng hứa hẹn thì ai chẳng hứa được. Phần xương xẩu hơn — và tạo ra lợi thế cạnh tranh sắc bén hơn hẳn — nằm ở Độ trễ thời gian (`Time Delay`) cùng Nỗ lực & Sự đánh đổi (`Effort & Sacrifice`). Những tập đoàn vĩ đại nhất hành tinh đều dồn trọng tâm vào phần mẫu số phía dưới của phương trình: biến mọi trải nghiệm trở nên tức thì, mượt mà và không tốn một giọt mồ hôi. Apple khiến chiếc iPhone trở nên trực quan, nhẹ tênh so với mọi mẫu điện thoại đương thời. Amazon rút gọn chuyện mua sắm xuống đúng một cú nhấp chuột *đồng thời* giao hàng tới cửa gần như tức khắc (biết đâu tới lúc bạn đọc những trang sách này, họ đã cho *drone* bay giao hàng tận hiên nhà trong vòng 60 phút rồi). Netflix biến việc thưởng thức phim ảnh trở nên tức thì, chẳng chút phiền hà. Càng trưởng thành trong thương trường, tôi càng dịch chuyển tâm điểm sang “phần việc khó nhằn” — ép nhỏ phần mẫu số của phương trình. Và tôi tin chắc rằng bạn tối ưu phần mẫu số này càng xuất sắc bao nhiêu, thị trường sẽ càng tưởng thưởng hậu hĩnh cho bạn bấy nhiêu.
 
-- *Làm sao tôi biết chắc điều đó sẽ xảy ra?* (Khả năng đạt được - Perceived Likelihood of Achievement)
+Một lưu ý cuối cùng về cấu trúc công thức: lý do tôi viết Phương trình Giá trị dưới dạng phép chia thay vì phép cộng (`+`) là để khắc sâu một chân lý sống còn. Nếu bạn **kéo được phần mẫu số xuống bằng 0**, bạn nắm chắc chiến thắng tuyệt đối. Dù phần tử số phía trên lớn nhỏ ra sao, bất kỳ con số nào chia cho `0` cũng tiến tới vô cực (dành cho hội mê toán bắt bẻ: về mặt kỹ thuật là “không xác định”, nhưng giới hạn tiệm cận `0` chính là vô cực). Nói cách khác, nếu bạn rút được độ trễ nhận giá trị của khách hàng xuống bằng `0` (tức kết quả mơ ước thành hiện thực ngay tắp lự) và công sức hay sự đánh đổi họ phải bỏ ra cũng bằng `0`, bạn đang nắm trong tay một sản phẩm có giá trị vô hạn. Làm được điều đó là bạn phá đảo cuộc chơi.
 
-- *Sẽ mất bao lâu?* (Độ trễ thời gian - Time Delay)
+Theo tiên đề ấy, về mặt lý thuyết, khoảnh khắc khách hàng tiềm năng vừa quẹt thẻ thanh toán xong, kết quả họ khao khát lập tức biến thành thực tại trước mắt. *Đó* chính là giá trị vô hạn.
 
-- *Tôi phải đánh đổi hay làm những gì?* (Công sức & Sự đánh đổi - Effort & Sacrifice)
+Thử hình dung bạn vừa bấm nút thanh toán một gói giảm cân là nhìn xuống bụng thấy ngay sáu múi săn chắc. Hoặc vừa đặt bút ký hợp đồng thuê agency marketing, điện thoại của bạn lập tức đổ chuông dồn dập từ hàng loạt khách hàng tiềm năng chất lượng cao gọi tới xin tư vấn. Những sản phẩm hay dịch vụ như thế đáng giá bao nhiêu tiền? Vô giá. Trọng tâm của cả phương trình nằm trọn ở đó.
 
-### **Đưa mẫu số về bằng Không**
+Tôi không biết giới doanh nhân chúng ta có bao giờ chạm tới ngưỡng tuyệt đối ấy hay không, nhưng đó chính là giới hạn lý tưởng mà tất cả chúng ta phải không ngừng vươn tới — và cũng là lý do tôi đặt phương trình theo cấu trúc này.
 
-Vào đầu sự nghiệp của mình, tôi dồn toàn bộ sự chú ý vào kết cục mong ước và niềm tin đạt được kết quả (bằng chứng xã hội, sự chứng thực từ bên thứ ba, v.v.). Nói cách khác là phần tử số (phía trên) của phương trình. Đó là nơi các nhà marketing nghiệp dư thường đưa ra những lời hứa hẹn ngày càng phóng đại. Điều đó rất dễ làm và đầy tính lười biếng.
+#### **Nhận thức chính là thực tại (`Perception Is Reality`)**
 
-Nhưng khi thời gian trôi qua, tôi nhận ra rằng những lời hứa hẹn lớn lao kiểu "vẽ rồng vẽ phượng" đó là thứ dễ tạo ra nhất (và vì thế cũng ít mang tính độc nhất nhất). Rốt cuộc, ai mà chẳng hứa được. Phần khó hơn và mang tính cạnh tranh cao hơn chính là Độ trễ thời gian (Time Delay) và Công sức & Sự đánh đổi (Effort & Sacrifice). Các công ty xuất sắc nhất trên thế giới đều dồn toàn lực vào phần mẫu số (phía dưới) của phương trình: Làm cho mọi thứ trở nên tức thì, liền mạch và không tốn chút sức lực nào. Apple đã biến iPhone trở nên dễ sử dụng đến mức không tốn sức so với các dòng điện thoại khác vào thời điểm đó. Amazon biến việc mua sắm chỉ thành một cú nhấp chuột *đồng thời* khiến hàng hóa được giao đến tay gần như ngay lập tức (có thể khi bạn đọc đến đây, họ đã dùng drone để giao hàng tận cửa trong vòng 60 phút). Netflix giúp việc giải trí qua truyền hình trở nên tức thì và không chút rắc rối. Vì vậy, tôi càng lớn tuổi, tôi càng chuyển dịch sự tập trung sang “những thứ hóc búa” — đó là giảm thiểu phần mẫu số của phương trình. Và tôi tin rằng bạn làm điều này càng tốt bao nhiêu, bạn càng được thị trường thưởng lớn bấy nhiêu.
+Nhận thức chính là thực tại. Giá trị không tự động sinh ra chỉ vì bạn âm thầm nâng cao xác suất thành công cho khách hàng, rút ngắn thời gian chạm đích hay giảm bớt gánh nặng công sức cho họ ở hậu trường. Tự thân những cải tiến kỹ thuật ấy *chưa* tạo thành giá trị trong quyết định mua hàng — bởi rất nhiều khi khách hàng hoàn toàn không hề nhận biết được chúng. Một `Grand Slam Offer` chỉ thực sự bùng nổ giá trị một khi khách hàng tiềm năng *cảm nhận rõ* xác suất thành công của mình đã tăng lên, *cảm nhận rõ* quãng thời gian chờ đợi đã ngắn lại, và *cảm nhận rõ* công sức lẫn sự đánh đổi mình phải gánh đã vơi đi.
 
-Lời nhắn cuối cùng: Lý do đây là một phép chia chứ không phải phép cộng (“+”) là vì tôi muốn truyền đạt một điểm mấu chốt. Nếu bạn có thể **biến phần mẫu số của phương trình bằng không**, bạn đã nắm chắc phần thắng. Cho dù phần tử số có nhỏ đến đâu, bất kỳ số nào chia cho số không cũng bằng vô cực (về mặt toán học thì không xác định, nhưng hãy tạm hiểu theo nghĩa đó cho các tín đồ toán học). Nói cách khác, nếu bạn có thể giảm độ trễ thời gian thực tế của khách hàng trong việc nhận giá trị xuống bằng không (tức là họ đạt được kết cục mong ước ngay lập tức), và công sức cùng sự đánh đổi của họ bằng không, bạn đang sở hữu một sản phẩm có giá trị vô hạn. Nếu bạn làm được điều này, bạn đã chiến thắng cuộc chơi.
+Ví dụ kinh điển nhất cho nguyên lý này diễn ra ngay tại hệ thống tàu điện ngầm London. Bước nhảy vọt lớn nhất về mức độ hài lòng của hành khách (*tức giá trị cảm nhận*) chưa bao giờ đến từ việc nâng cấp đầu máy cho tàu chạy nhanh hơn để rút ngắn thời gian chờ. Thay vào đó, nó đến từ một bảng điện tử hiển thị sơ đồ chấm sáng cực kỳ đơn giản trên sân ga, báo rõ chuyến tàu kế tiếp đang ở đâu và còn bao nhiêu phút nữa sẽ cập bến. Tấm bảng chấm sáng chỉ tốn vài triệu USD ấy đã đánh sập *cảm giác* chờ đợi lê thê và sự bức bối sốt ruột của hành khách hiệu quả hơn gấp bội so với các dự án tăng tốc độ đoàn tàu tiêu tốn hàng tỷ USD. Quá đỉnh phải không? Đó chính là lăng kính chúng ta cần áp dụng khi thiết kế sản phẩm của mình.
 
-Với giả định này, một khách hàng tiềm năng (về lý thuyết) sẽ mua thứ gì đó từ bạn, và ngay khoảnh khắc thẻ tín dụng của họ được quẹt, điều đó sẽ lập tức trở thành hiện thực của họ. *Đó* chính là giá trị vô hạn.
+> **Mẹo chuyên gia (`Pro Tip`): Giải pháp Logic vs. Giải pháp Tâm lý**
+>
+> Phản xạ tự nhiên của hầu hết mọi người là dùng các giải pháp *logic* để xử lý vấn đề. Ngặt một nỗi, những gì hợp logic thì thiên hạ thường đã thử chán chê cả rồi... đơn giản vì nó hiển nhiên tới mức ai nghĩ một lúc cũng ra.
+>
+> Trên cương vị chủ doanh nghiệp và nhà sáng lập, tôi ngày càng ưu tiên giải bài toán bằng các giải pháp *tâm lý* thay vì thuần túy *logic*. Bởi nếu một vấn đề có thể giải quyết gọn gàng bằng giải pháp logic đơn thuần, hẳn người ta đã xử lý xong từ đời nào và vấn đề cũng chẳng còn tồn tại đến lượt chúng ta. Những bài toán còn sót lại trên thương trường phần lớn đều là bài toán về *tâm lý học con người*.
+>
+> **Một vài ví dụ lấy cảm hứng từ Rory Sutherland — Giám đốc Marketing (`CMO`) của Ogilvy Advertising:**
+>
+> *“Kẻ ngốc nào cũng biết bán hàng bằng cách hạ giá; phải cần tới bản lĩnh marketing xuất chúng mới bán được đúng món hàng ấy với mức giá cao cấp.”*
+>
+> - **Bài toán tàu điện:**
+>   - *Giải pháp logic:* Nâng cấp đường ray cho tàu chạy nhanh hơn để hành khách bớt phàn nàn.
+>   - *Giải pháp tâm lý 1:* Lắp bảng điện tử báo giờ tàu đến để xóa tan nỗi sốt ruột khi đứng chờ.
+>   - *Giải pháp tâm lý 2:* Thuê dàn người mẫu quyến rũ làm tiếp viên phục vụ trên toa tàu (lúc ấy hành khách khéo còn mong chuyến tàu chạy... chậm lại để được ngồi lâu hơn!).
+> - **Bài toán thang máy chậm:**
+>   - *Giải pháp logic:* Thay hệ thống cáp kéo đắt đỏ để thang máy chạy nhanh hơn.
+>   - *Giải pháp tâm lý:* Ốp gương soi kịch trần xuống tận sàn để người đi thang máy mải ngắm vuốt bản thân đến quên khuấy luôn thời gian chờ.
+> - **Bài toán kích cầu sản phẩm:**
+>   - *Giải pháp logic:* Giảm giá bán cho rẻ hơn.
+>   - *Giải pháp tâm lý:* Giới hạn số lượng sản xuất thật ít rồi đẩy giá bán vọt lên cao — khiến thiên hạ càng thèm khát tranh nhau sở hữu.
+>
+> Đa phần các giải pháp logic thông thường đều đã được đem ra thử và thất bại. Ở kỷ nguyên kinh doanh hiện tại, trao cơ hội cho những lời giải mang tính tâm lý chính là đòn bẩy tạo ra đột phá.
 
-Hãy tưởng tượng bạn bấm nút mua một sản phẩm giảm cân và ngay lập tức thấy cơ thể mình xuất hiện cơ bụng 6 múi. Hoặc tưởng tượng bạn thuê một công ty marketing, và ngay khi vừa ký vào tài liệu, điện thoại của bạn bắt đầu reo lên với hàng loạt khách hàng tiềm năng chất lượng cao. Các sản phẩm/dịch vụ đó sẽ có giá trị đến mức nào? Giá trị vô hạn. Và đó chính là điểm mấu chốt.
+Bởi vậy, trách nhiệm của chủ doanh nghiệp là phải truyền thông bốn biến số giá trị này thật sắc nét để khuếch đại nhận thức của khách hàng tiềm năng về chúng. Bạn giải đáp bốn câu hỏi ngầm ấy trong tâm trí khách hàng rõ ràng tới đâu, khối giá trị bạn kiến tạo sẽ lớn tới đó. Chỉ khi ấy, chúng ta mới khai phóng trọn vẹn giá trị thực của sản phẩm trên thị trường — và thu về những mức giá cao ngất ngưởng như mong muốn.
 
-Tôi không biết liệu chúng ta, những nhà kinh doanh, có bao giờ đạt được cảnh giới đó hay không, nhưng đó chính là giới hạn lý tưởng mà tất cả chúng ta nên hướng tới, và đó là lý do tại sao tôi cấu trúc phương trình theo cách này.
+Trên thực tế, bốn biến số giá trị rất khó tách rời tuyệt đối vì hầu hết các phương tiện cung ứng đều tác động đan xen lên nhiều biến số cùng lúc; tuy nhiên, tôi sẽ bóc tách từng biến số một cách độc lập và rõ ràng nhất ngay dưới đây.
 
-### **Nhận thức chính là Thực tại** 
+#### **#1. Kết quả mơ ước (`Dream Outcome` — Mục tiêu = Tăng)**
 
-Nhận thức chính là thực tại. Vấn đề không nằm ở việc bạn gia tăng xác suất thành công cho khách hàng tiềm năng đến mức nào, rút ngắn thời gian đạt được kết quả ra sao, hay giảm thiểu công sức và sự đánh đổi của họ lớn thế nào. Bản thân những điều đó _không hề_ tạo ra giá trị. Rất nhiều lần, họ chẳng hề hay biết gì về những nỗ lực đó. Một Grand Slam Offer (Gói ưu đãi đỉnh cao) chỉ thực sự có giá trị một khi khách hàng _cảm nhận được_ xác suất thành công tăng lên, _cảm nhận được_ thời gian chờ đợi được rút ngắn, và _cảm nhận được_ công sức cũng như sự đánh đổi đã giảm xuống. 
+Con người luôn mang trong mình những khát khao sâu thẳm và bất biến qua hàng thiên niên kỷ. Vì những khát khao ấy mà biết bao cuộc hôn nhân tan vỡ, biết bao cuộc chiến tranh bùng nổ, và biết bao người sẵn sàng đánh đổi cả sinh mạng. Nhiệm vụ của chúng ta không phải là tự tay bịa ra khát khao mới, mà chỉ đơn giản là bắc ống dẫn luồng khát khao có sẵn ấy chảy qua `Offer` và mô hình khai thác doanh thu của mình.
 
-Một ví dụ điển hình cho điều này diễn ra ngay trong hệ thống tàu điện ngầm ở London. Mức độ hài lòng của hành khách tăng lên cao nhất ( _hay còn gọi là giá trị_ ) chưa bao giờ đến từ việc chạy tàu nhanh hơn để giảm thời gian chờ đợi. Thay vào đó, nó đến từ một tấm bản đồ đơn giản có đính các dấu chấm, cho họ biết khi nào chuyến tàu tiếp theo sẽ đến và họ còn phải đợi bao lâu nữa. Tấm bản đồ chấm bi ấy, với chi phí chỉ vài triệu USD, đã làm giảm _nhận thức_ của hành khách về thời gian chờ đợi và sự bất tiện (cảm giác chán nản khi phải ngóng chờ) tốt hơn nhiều so với việc thực sự làm cho các đoàn tàu chạy nhanh hơn (vốn ngốn tới hàng tỷ USD chi phí). Thú vị phải không? Đó chính là cách chúng ta cần phải tư duy về các sản phẩm của mình. 
+Kết quả mơ ước là bức tranh sống động về những cảm xúc và trải nghiệm mà khách hàng tiềm năng đã hằng vẽ sẵn trong tâm trí. Nó chính là khoảng cách giữa thực tại ngổn ngang hôm nay và giấc mơ họ khao khát chạm tới. Việc của chúng ta là phác họa lại giấc mơ ấy sắc nét đến từng chi tiết để họ cảm thấy mình thực sự được thấu hiểu, rồi chỉ rõ phương tiện của chúng ta sẽ đưa họ cập bến đó bằng cách nào.
 
-> **Mẹo thực chiến: Giải pháp logic so với Giải pháp tâm lý** 
-> 
-> Hầu hết mọi người đều theo bản năng tìm cách giải quyết vấn đề bằng các giải pháp mang tính _logic_. Nhưng ngặt một nỗi, những giải pháp logic ấy thường đã bị thử chán chê rồi... đơn giản vì chúng quá logic (đó là điều mà bất kỳ ai cũng sẽ nghĩ ra và làm thử). 
-> 
-> Với tư cách là chủ doanh nghiệp và những nhà sáng lập, tôi ngày càng có xu hướng tiếp cận vấn đề theo hướng tìm kiếm các giải pháp mang tính _tâm lý_ hơn là _logic_. Bởi vì nếu đã có sẵn một giải pháp logic nào đó, thì rất có thể nó đã được giải quyết từ lâu rồi, và nhờ đó vấn đề cũng đã biến mất. Tất cả những gì còn lại chính là các vấn đề về mặt _tâm lý_. 
-> 
-> ### <u>Các ví dụ lấy cảm hứng từ Rory Sutherland, Giám đốc Marketing (CMO) của Ogilvy Advertising:</u> 
-> 
-> _“Bất kỳ kẻ ngốc nào cũng có thể bán một sản phẩm bằng cách giảm giá, nhưng phải là một bậc thầy marketing xuất sắc mới bán được chính sản phẩm đó với giá cao hơn”_ 
-> 
-> _Giải pháp logic:_ làm tàu chạy nhanh hơn để tăng sự hài lòng 
-> _Giải pháp tâm lý:_ giảm bớt sự khó chịu khi chờ đợi bằng cách lắp bản đồ chấm bi 
-> _Giải pháp tâm lý:_ thuê các người mẫu làm tiếp viên trên chuyến tàu (mọi người thậm chí còn ước gì hành trình đi đến đích lâu hơn cơ!) 
-> 
-> _Giải pháp logic:_ làm thang máy chạy nhanh hơn 
-> _Giải pháp tâm lý:_ lắp gương từ sàn đến trần để mọi người mải mê ngắm mình trong gương và quên mất họ đã ở trong thang máy bao lâu 
-> 
-> _Giải pháp logic:_ bán rẻ hơn 
-> _Giải pháp tâm lý:_ sản xuất số lượng ít đi và đẩy giá lên cao, điều này càng khiến mọi người thèm thuồng khao khát sở hữu hơn. 
-> 
-> Thông thường, hầu hết các giải pháp logic đều đã được thử nghiệm và thất bại. Tại thời điểm này trong lịch sử, chúng ta buộc phải trao cơ hội cho các giải pháp tâm lý để giải quyết vấn đề. 
+Tự thân Kết quả mơ ước vốn rất đơn giản; chính chặng đường *“làm sao để đi tới đích”* mới là nơi giá trị của một `Offer` được bồi đắp vọt lên hay bị bào mòn đi.
 
-Cũng chính vì vậy, với tư cách là chủ doanh nghiệp, nhiệm vụ của chúng ta là phải truyền đạt những yếu tố thúc đẩy giá trị (value drivers) này một cách thật rõ ràng để củng cố nhận thức của khách hàng về những thực tại đó. Mức độ bạn giải đáp được những câu hỏi này trong tâm trí khách hàng sẽ quyết định giá trị mà bạn đang tạo ra. Chỉ khi đó, chúng ta mới thực sự hiện thực hóa được giá trị đích thực của sản phẩm đối với thị trường, và rộng ra là mức giá đắt đỏ mà chúng ta muốn thu về. 
+Nhìn chung, con người nói chung — và khách hàng của chúng ta nói riêng — luôn khao khát:
 
-Thật khó để tách bạch bốn yếu tố thúc đẩy giá trị này ra khỏi nhau, vì hầu hết các mô hình đều kết hợp nhiều yếu tố trong số này lại với nhau, nhưng tôi sẽ cố gắng hết sức để tách rời và giải thích rõ ràng từng yếu tố dưới đây. 
+- ... Được nhìn nhận là đẹp đẽ, cuốn hút
+- ... Được nể trọng
+- ... Được nhìn nhận là có quyền lực
+- ... Được yêu thương
+- ... Được nâng tầm *địa vị xã hội (`Status`)*
 
-### **#1 Kết quả mong đợi - Dream Outcome (Mục tiêu = Tăng)** 
+Tất cả đều là những động lực chi phối hành vi cực mạnh.
 
-Con người luôn có những khao khát sâu sắc và bất biến. Đó là lý do khiến những cuộc hôn nhân đổ vỡ, những cuộc chiến tranh nổ ra, và là thứ mà con người sẵn sàng hy sinh cả tính mạng để đánh đổi. Mục tiêu của chúng ta không phải là tạo ra khao khát. Đơn giản là chúng ta đang khơi dòng chảy cho những khao khát đó thông qua offer (lời chào hàng) và cỗ máy kiếm tiền (monetization vehicle) của mình. 
+Thế nhưng có vô vàn phương tiện khác nhau cùng phục vụ chung một đích đến. Lấy khát khao *“được nhìn nhận là xinh đẹp, quyến rũ”* làm ví dụ — hàng loạt ngành hàng đều đang khai thác chung mạch ngầm này:
 
-Kết quả mong đợi chính là sự bộc lộ của những cảm xúc và trải nghiệm mà khách hàng tiềm năng đã mường tượng sẵn trong đầu họ. Đó là khoảng cách giữa thực tại hiện tại và những giấc mơ của họ. Mục tiêu của chúng ta là phản chiếu chính xác giấc mơ đó lại cho họ, để họ cảm thấy mình được thấu hiểu, đồng thời giải thích cách mà phương tiện của chúng ta sẽ đưa họ đến đó. 
+- Mỹ phẩm trang điểm
+- Kem / tinh chất chống lão hóa
+- Thực phẩm bổ sung
+- Đồ lót định hình vóc dáng (*Shapewear*)
+- Phẫu thuật thẩm mỹ
+- Tập luyện thể hình (*Fitness*)
 
-Kết quả mong đợi về cơ bản là rất đơn giản; chính cái quá trình “hành trình vươn tới đó” mới là nơi giá trị được gia tăng hoặc bị sụt giảm. 
+→ Tất cả những phương tiện trên đều là các kênh dẫn cho cùng một khát khao: được công nhận là đẹp.
 
-Nói chung, khách hàng của chúng ta (và cụ thể hơn là khách hàng mục tiêu) đều muốn: 
+Và nếu bóc tiếp lớp vỏ bề mặt của mong muốn làm đẹp, ta sẽ chạm tới tầng động lực sâu kín hơn nhiều: khát vọng nâng cao *địa vị* của bản thân trong cộng đồng xã hội mà mình thuộc về.
 
-&emsp;...Được nhìn nhận là xinh đẹp/đẹp đẽ 
+Biến số Kết quả mơ ước thể hiện sức nặng rõ rệt nhất khi khách hàng đặt lên bàn cân so sánh giá trị tương đối *giữa hai khát khao thuộc hai phạm trù khác nhau*. Quy luật chung là: kết quả mơ ước nào trực tiếp nâng tầm địa vị xã hội của khách hàng mạnh nhất thì sẽ được họ định giá cao nhất. Kéo theo đó, họ sẵn sàng chi đậm cho toàn bộ nhóm giải pháp phục vụ khát khao ấy hơn hẳn nhóm giải pháp phục vụ khát khao ít tác động tới địa vị hơn. Chẳng hạn, với phần đông nam giới, kiếm được nhiều tiền quan trọng hơn chuyện sở hữu gương mặt điển trai. Vì sao? Vì trong thang đo xã hội của đàn ông, tiền tài quyết định vị thế mạnh hơn ngoại hình rất nhiều. Hệ quả là họ luôn định giá các `Offer` giúp kiếm ra tiền cao hơn hẳn các `Offer` chỉ giúp cải thiện vẻ bề ngoài.
 
-&emsp;...Được tôn trọng 
+Tôi từng nghe Russell Brunson kể một câu chuyện rất đắt về khái niệm này. Lần đầu nghe chồng nói về động lực địa vị, vợ anh — chị Collette — phản đối ngay lập tức. Chị khẳng định mình chẳng màng hư danh địa vị và chẳng đời nào thèm lái một chiếc siêu xe Lamborghini; chị chỉ thích chiếc xe gia đình *minivan* giản dị của mình thôi. Nhưng khi trò chuyện đào sâu thêm vài câu, chị mới bộc lộ lý do thật sự: cầm lái một chiếc Lamborghini đi đón con sẽ làm chị mất điểm thê thảm trong mắt hội bạn bè các bà mẹ bỉm sữa, trong khi lái chiếc *minivan* lại khẳng định hình ảnh chị là một người mẹ mẫu mực hết lòng vì gia đình (tức *tăng địa vị* trong nhóm tham chiếu của chị!). Vậy nên cốt lõi không nằm ở món đồ đắt hay rẻ, mà nằm ở *địa vị* — *sự thăng hạng hay tụt hạng tương đối về vị thế của một cá nhân khi so với những người xung quanh trong đời sống xã hội hoặc nghề nghiệp*. Hãy nói đúng ngôn ngữ của những thứ mà khách hàng tin rằng sẽ nâng tầm địa vị của họ, bạn sẽ khiến họ khao khát `Offer` của bạn đến đứng ngồi không yên.
 
-&emsp;...Được nhìn nhận là quyền lực 
+> **Mẹo chuyên gia (`Pro Tip`): Khắc họa lợi ích thông qua sự ngưỡng mộ *từ ánh mắt của người xung quanh***
+>
+> Khi viết thông điệp bán hàng (*copywriting*), sức công phá của câu chữ sẽ tăng gấp bội nếu bạn miêu tả sống động cảnh *những người xung quanh* trầm trồ nhìn nhận thành quả của khách hàng ra sao. Hãy vẽ sẵn thước phim đó giúp họ. Ví dụ: *“Cầm cây gậy golf này lên sân, cú phát bóng của anh sẽ bay xa thêm gần 40 mét. Cả hội bạn chơi golf cùng sân sẽ phải há hốc mồm kinh ngạc nhìn trái bóng của anh vút qua mặt bóng của họ cả một quãng dài... Họ sẽ xúm lại gặng hỏi rốt cuộc dạo này anh có bí quyết gì... và chỉ riêng mình anh biết câu trả lời.”*
 
-&emsp;...Được yêu thương 
+Tuy nhiên, cần lưu ý một điểm then chốt: khi khách hàng so sánh hai sản phẩm hoặc dịch vụ cùng giải quyết *chung một* khát khao, phần giá trị đến từ Kết quả mơ ước sẽ tự động triệt tiêu lẫn nhau (vì đích đến của cả hai y hệt nhau). Khi ấy, chính ba biến số còn lại trong Phương trình Giá trị mới là thứ định đoạt độ chênh lệch về giá trị cảm nhận — và quyết định mức giá bán cuối cùng. Chẳng hạn, giữa hai giải pháp cùng hứa hẹn mang lại vóc dáng thon gọn quyến rũ, chính xác suất thành công, thời gian chờ đợi và công sức phải bỏ ra mới là ranh giới phân định giá trị của từng `Offer`.
 
-&emsp;...Gia tăng _địa vị xã hội (status)_ 
+Nói gọn trong một câu: nếu hai giải pháp cùng giúp một người đẹp lên, điều gì khiến một bên thu được `50,000 USD` còn bên kia chỉ bán nổi với giá `5 USD`? Đáp án nằm trọn ở độ chênh lệch của ba biến số giá trị còn lại.
 
-Đây đều là những động lực vô cùng mạnh mẽ. 
+#### **#2. Niềm tin đạt được kết quả (`Perceived Likelihood of Achievement` — Mục tiêu = Tăng)**
 
-Nhưng có rất nhiều phương tiện khác nhau có thể đạt được cùng một cái đích. Lấy khao khát _“được nhìn nhận là xinh đẹp”_ làm ví dụ, dưới đây là vô số thứ chạm đến khao khát này: 
+Đây là mảnh ghép cuối cùng tôi bổ sung vào lúc hoàn thiện mô hình Phương trình Giá trị cách đây vài năm. Khi mới dừng ở ba biến số kia, trực giác cứ mách bảo tôi rằng vẫn còn khuyết mất một mắt xích trọng yếu nào đó.
 
-&emsp;Mỹ phẩm trang điểm 
+Rồi tôi bừng tỉnh: con người sẵn sàng chi bộn tiền để mua lấy **sự chắc chắn**. Họ trân trọng cảm giác an tâm tuyệt đối. Tôi đặt tên cho biến số này là *“Niềm tin đạt được kết quả”* — tức câu hỏi vang lên trong đầu người mua trước giờ rút ví: *“Nếu xuống tiền mua gói này, khả năng thực tế mình chạm được tới kết quả mong muốn là bao nhiêu phần trăm?”*
 
-&emsp;Kem/serum chống lão hóa 
+Thử làm một phép so sánh đơn giản: bạn sẵn sàng trả bao nhiêu tiền để trở thành ca mổ thứ `10,000` của một bác sĩ phẫu thuật thẩm mỹ lão luyện, so với việc làm bệnh nhân đầu tiên trên bàn mổ của tay bác sĩ vừa ra trường?
 
-&emsp;Thực phẩm bổ sung 
+Nếu đầu óc tỉnh táo bình thường, chắc chắn bạn sẽ trả cho vị bác sĩ thứ nhất cao hơn gấp nhiều lần. Thậm chí nếu bắt bạn làm chuột bạch ca đầu tiên, khéo bạn còn đòi bác sĩ phải trả ngược tiền cho mình ấy chứ!
 
-&emsp;Quần áo định hình (Shapewear) 
+Chỉ một ví dụ ngắn ngủi đó thôi đã phơi bày rõ bản chất: dù về mặt kỹ thuật danh mục ca mổ bạn nhận được là một, thứ duy nhất thay đổi giữa hai lựa chọn chính là *niềm tin của bạn vào xác suất đạt được kết quả như ý*.
 
-&emsp;Phẫu thuật thẩm mỹ 
+Thời gian đứng mổ của hai bác sĩ không hơn kém nhau là bao (thậm chí vị bác sĩ đã mổ `10,000` ca còn thao tác nhanh gọn hơn nhiều mà *vẫn* thu phí *đắt gấp bội*). Bề dày thành tích đã được kiểm chứng của vị bác sĩ kỳ cựu chính là bảo chứng đẩy khao khát sở hữu dịch vụ tăng vọt.
 
-&emsp;Thể hình (Fitness) 
+Khách hàng định giá cực cao cho sự chắc chắn ấy. Chỉ cần bạn củng cố vững chắc niềm tin trong lòng khách hàng tiềm năng rằng `Offer` của bạn sẽ *thực sự* hiệu nghiệm với trường hợp của họ, giá trị `Offer` đã tăng vọt lên một bậc — dù khối lượng công việc vận hành ở phía bạn không hề thay đổi. Bởi vậy, muốn nâng giá trị cho mọi `Offer`, chúng ta phải truyền tải thật thuyết phục xác suất thành công thông qua thông điệp tiếp thị, bằng chứng thực tế, những cấu phần ta chủ đích đưa vào hoặc gạt bỏ khỏi gói giải pháp, cùng hệ thống cam kết (`Guarantees`) đanh thép (chúng ta sẽ mổ xẻ sâu phần này ở các chương sau).
 
-&emsp;&rarr; Tất cả những phương tiện này đều khơi thông khao khát được nhìn nhận là xinh đẹp. 
+#### **#3. Độ trễ thời gian (`Time Delay` — Mục tiêu = Giảm)**
 
-Và nếu chúng ta mổ xẻ sâu hơn về khao khát làm đẹp, chúng ta sẽ thấy đó có thể chỉ là tuyên bố ở bề nổi của một khao khát sâu kín hơn: đạt được địa vị cao hơn trong nhóm xã hội của mình. 
+Độ trễ thời gian là quãng chờ tính từ khoảnh khắc khách hàng thanh toán cho tới khi họ thực sự chạm tay vào thành quả đã hứa hẹn. Quãng cách từ lúc xuống tiền tới lúc nhận về giá trị càng ngắn, sản phẩm hoặc dịch vụ của bạn càng đắt giá.
 
-Yếu tố thúc đẩy giá trị "kết quả mong đợi" được sử dụng nổi bật nhất khi so sánh giá trị tương đối _giữa hai khao khát khác nhau được thỏa mãn_. Nhìn chung, kết quả mong đợi nào làm gia tăng địa vị của khách hàng một cách trực tiếp nhất sẽ là thứ họ trân trọng nhất. Do đó, một khách hàng tiềm năng có thể đánh giá cao toàn bộ danh mục phương tiện thỏa mãn khao khát này hơn một danh mục khác thỏa mãn khao khát khác. Đối với nhiều đàn ông, kiếm được tiền quan trọng hơn là có một ngoại hình đẹp trai. Tại sao? Bởi vì tiền bạc đem lại địa vị cho nam giới lớn hơn nhiều so với việc sở hữu một vẻ ngoài bảnh bao. Thế nên, nhìn chung, họ sẽ đánh giá cao mọi offer giúp họ kiếm ra tiền hơn là những offer giúp họ trông đẹp mã. 
+Biến số này bao gồm hai tầng song hành: **Kết quả dài hạn** và **Trải nghiệm ngắn hạn**. Trên hành trình tiến tới đích đến lớn lao cuối cùng, luôn có những cột mốc trải nghiệm ngắn hạn diễn ra “dọc đường đi” và tiếp thêm giá trị tức thời cho khách hàng.
 
-Tôi đã từng nghe Russell Brunson kể một câu chuyện về khái niệm này. Anh ấy giải thích rằng vợ anh, chị Collette, khi lần đầu nghe về khái niệm địa vị này đã phản ứng kịch liệt. Chị ấy quả quyết rằng bản thân không hề bị thúc đẩy bởi địa vị và sẽ không bao giờ muốn lái một chiếc Lamborghini. Thay vào đó, chị chuộng chiếc xe minivan (xe gia đình) của mình hơn. Nhưng sau khi trò chuyện sâu hơn, chị tiết lộ lý do thực ra là vì lái một chiếc Lamborghini sẽ làm giảm địa vị của chị trong mắt hội các bà mẹ bỉm sữa bạn bè, trong khi lái xe minivan lại chứng minh chị là một người mẹ tốt (giúp gia tăng địa vị). Vì vậy, vấn đề không nằm ở tiền bạc, mà nằm ở _địa vị (sự gia tăng hoặc sụt giảm được cảm nhận về vị thế tương đối của một cá nhân khi so sánh với những người khác về mặt xã hội hoặc công việc)_. Hãy nói chuyện theo ngôn ngữ của những thứ mà khách hàng tin rằng sẽ làm gia tăng địa vị của họ, và bạn sẽ khiến khách hàng phải thèm thuồng nhỏ dãi. 
+Nắm vững cả hai tầng này là bí quyết sống còn. Thứ khiến khách hàng *rút ví mua* là giá trị dài hạn — tức **Kết quả mơ ước** của họ. Nhưng thứ giữ chân họ *gắn bó đủ lâu* để đi trọn tới đích ấy lại chính là những **trải nghiệm ngắn hạn**. Đó là các cột mốc nhỏ xuất hiện sớm trên lộ trình, báo hiệu rõ ràng cho khách hàng thấy mình đang đi đúng hướng. Tại các công ty của mình, chúng tôi luôn chủ đích cài cắm càng dày các cột mốc này vào quy trình dịch vụ càng tốt. Mục tiêu là tạo ra cho khách hàng một **chiến thắng cảm xúc vang dội ngay từ đầu** (càng sát thời điểm vừa thanh toán xong càng đắt giá). Cú hích tâm lý ấy củng cố niềm tin tuyệt đối vào quyết định mua hàng và tạo đà quán tính để họ kiên trì theo đuổi tới vạch đích cuối cùng.
 
-> **Mẹo thực chiến: Đóng khung lợi ích dưới lăng kính gia tăng địa vị** **_từ góc nhìn của người khác_** 
-> 
-> Khi viết copy (lời văn quảng cáo), bạn có thể làm cho thông điệp trở nên vô cùng mạnh mẽ bằng cách bàn về việc _những người khác_ sẽ nhìn nhận thành tựu của khách hàng như thế nào. Hãy nối các điểm chấm lại cho họ. Ví dụ: Nếu bạn mua cây gậy đánh golf này, cú đánh driver của bạn sẽ bay xa thêm 40 yard. Hàm của đám bạn chơi golf sẽ rớt xuống tận đất khi chúng nhìn thấy quả bóng của bạn bay vút qua bóng của tụi nó 40 yard... tụi nó sẽ hỏi bạn đã dùng bí quyết gì... và chỉ có một mình bạn biết câu trả lời. 
+Lấy ví dụ tại Gym Launch: để giúp một chủ phòng gym tăng thêm `239,000 USD/năm` doanh thu rõ ràng cần có thời gian — dù con số `239,000 USD` ấy chính là đích đến họ bỏ tiền ra mua. Vì vậy, ngay khoảnh khắc họ vừa ký hợp đồng gia nhập, ưu tiên số một của chúng tôi là tạo ra chiến thắng cảm xúc thần tốc. Cách chúng tôi làm là hỗ trợ họ bật chiến dịch quảng cáo lên sóng ngay lập tức và chốt thành công giao dịch `2,000 USD` đầu tiên ngay trong 7 ngày đầu. Nhờ khoản tiền tươi thóc thật thu về chỉ sau một tuần, niềm tin của họ vào quyết định hợp tác được khóa chặt tức thì. Khi đã tin tưởng tuyệt đối, họ sẽ răm rắp làm theo toàn bộ các hệ thống vận hành tiếp theo của chúng tôi để cán đích mục tiêu lớn.
 
-Điều đó có nghĩa là, khi so sánh hai sản phẩm hoặc dịch vụ đáp ứng _cùng một_ khao khát, giá trị đến từ kết quả mong đợi sẽ triệt tiêu lẫn nhau (vì chúng giống hệt nhau). Chính ba biến số còn lại mới tạo nên sự khác biệt về giá trị cảm nhận, và cuối cùng là quyết định mức giá. Ví dụ, nếu chúng ta có hai sản phẩm hoặc dịch vụ đều giúp làm đẹp cho một người, thì xác suất đạt được kết quả, thời gian chờ đợi, và công sức bỏ ra mới là những yếu tố phân định giá trị cảm nhận của từng offer. 
+> **Mẹo chuyên gia (`Pro Tip`): Chiến thắng thần tốc (`Fast Wins`)**
+>
+> Hãy luôn chủ động thiết kế những chiến thắng ngắn hạn, nhìn thấy ngay lập tức cho khách hàng mới. Hãy vận dụng tối đa óc sáng tạo. Khách hàng chỉ cần một tín hiệu rõ ràng xác nhận rằng họ đang đi đúng quỹ đạo và quyết định trao niềm tin cho doanh nghiệp của bạn là hoàn toàn sáng suốt.
 
-Nói một cách đơn giản: nếu hai thứ đều giúp một người trở nên xinh đẹp, điều gì khiến một thứ có giá 50,000 USD còn thứ kia chỉ có 5 USD? Câu trả lời: Mức độ của ba biến số giá trị còn lại. 
+Thêm một ví dụ nữa cho rõ nét. Nếu tôi bán cho khách hàng mục tiêu sở hữu “vóc dáng chuẩn diện bikini”, độ trễ để họ chạm tới hình thể hoàn mỹ đó có thể kéo dài 12 tháng hoặc lâu hơn. Thế nhưng dọc chặng đường thay đổi vóc dáng ấy, chỉ sau vài tuần đầu tiên họ đã bắt đầu cảm nhận sinh lực dồi dào hơn, đời sống chăn gối thăng hoa hơn và có thêm cả một hội bạn bè cùng tập luyện đầy gắn kết.
 
-### **#2 Khả năng đạt được kết cục trong tâm trí khách hàng - Perceived Likelihood of Achievement (Mục tiêu = Tăng)** 
+Lúc đầu họ *đâu có* bỏ tiền ra mua mấy lợi ích phụ kia; nhưng chính những quả ngọt ngắn hạn ấy lại là chất keo giữ họ ở lại cuộc chơi đủ lâu để chạm tay vào vóc dáng mơ ước cuối cùng. Khách hàng *mua* giấc mơ lớn, nhưng họ *ở lại* nhờ những lợi ích bất ngờ gặt hái dọc đường. Bạn giúp khách hàng nếm trải những quả ngọt đầu tiên ấy càng sớm và càng rõ nét bao nhiêu, dịch vụ của bạn càng có giá trị bấy nhiêu. Với học viên giảm cân tại phòng gym ngày trước, ngay ngày đầu nhập cuộc chúng tôi luôn ghép đôi họ làm quen với một học viên khác để họ lập tức cảm nhận niềm vui có bạn đồng hành, *đồng thời* áp dụng một thực đơn siết cân quyết liệt hơn trong tuần mở màn. Vì sao? Vì chúng tôi muốn trao ngay cho họ một chiến thắng cảm xúc rõ rệt trên bàn cân từ tuần đầu tiên, tạo đà tâm lý để họ cam kết đi đường dài. Khoa học hành vi cũng đã chứng minh rõ điều này: những người nếm trải cảm giác chiến thắng ngay chặng mở đầu có tỷ lệ kiên trì đi tới đích cao vượt trội so với nhóm khởi đầu mờ nhạt.
 
-Đây là biến số cuối cùng tôi bổ sung khi cố gắng hoàn thiện bộ khung tư duy này vài năm trước. Tôi cảm thấy có gì đó thiếu thiếu nếu chỉ dựa vào ba biến số kia. 
+Dẫu vậy, phải ròng rã chờ 12 đến 24 tháng mới có được thân hình mong muốn vẫn là một quãng thời gian *quá dài* nếu đặt cạnh lựa chọn bước vào phòng phẫu thuật hút mỡ và giải quyết gọn ghẽ mọi thứ chỉ trong một buổi chiều. Đó là một trong những lý do cốt lõi giải thích vì sao người ta sẵn sàng chi `25,000 USD` cho một ca hút mỡ kết hợp tạo hình thành bụng, trong khi lại đắn đo từng đồng khi đóng `100 USD/tháng` cho một lớp tập thể hình (*bootcamp*).
 
-Rồi tôi nhận ra mọi người sẵn sàng trả tiền cho sự chắc chắn. Họ đánh giá cao sự chắc chắn. Tôi gọi đây là “khả năng đạt được kết cục trong tâm trí khách hàng.” Nói cách khác, “Tôi tin tưởng đến mức nào rằng mình sẽ đạt được kết quả mong muốn nếu tôi thực hiện giao dịch mua hàng này?” 
+Nhưng thời gian chờ đợi vẫn chưa phải lý do duy nhất, đúng chứ?
 
-Ví dụ, bạn sẵn sàng trả bao nhiêu tiền để trở thành bệnh nhân thứ 10,000 của một bác sĩ phẫu thuật thẩm mỹ so với bệnh nhân đầu tiên của họ? 
+Câu hỏi ấy dẫn thẳng chúng ta tới biến số kiến tạo giá trị cuối cùng — Nỗ lực và Sự đánh đổi.
 
-Nếu bạn là một người bình thường, tỉnh táo, bạn sẽ trả nhiều hơn rất nhiều. Thậm chí, bạn có lẽ còn đòi ngược lại tiền công từ họ nếu bạn là ca phẫu thuật đầu tiên trong đời của bác sĩ đó. 
+> **Mẹo chuyên gia (`Pro Tip`): Tốc độ đánh bại “Miễn phí” (`Fast Beats Free`)**
+>
+> Vũ khí duy nhất trên đời đánh bại được chữ “miễn phí” chính là **“nhanh”**. Con người luôn sẵn lòng móc hầu bao trả tiền cho tốc độ. Vô số doanh nghiệp đã nhảy thẳng vào những thị trường ngập tràn lựa chọn miễn phí và vẫn thắng lớn nhờ chiến lược “tốc độ là tối thượng”. Hãy nhìn những cặp đối đầu quen thuộc: Dịch vụ làm thủ tục giấy tờ xe tư nhân thu phí `50 USD` để xử lý gọn trong chớp mắt đối đầu với cảnh bốc số xếp hàng mòn mỏi cả buổi ở cơ quan đăng kiểm công (`MVD` vs. `DMV`). Chuyển phát hỏa tốc qua đêm của FedEx đối đầu với bưu điện thường `USPS`. Mở Spotify nghe nhạc ngay lập tức đối đầu với cảnh mò mẫm tải nhạc miễn phí chậm chạp. Bấm gọi xe Uber đối đầu với cuốc bộ miễn phí. Tốc độ luôn đè bẹp miễn phí. Lúc nào cũng có rất nhiều người sẵn sàng trả tiền (*giá cả*) để mua lấy sự nhanh gọn (*giá trị*). Vì vậy, nếu bạn đang đứng trong một thị trường phải cạnh tranh với các giải pháp miễn phí, hãy tất tay vào tốc độ.
 
-Vì vậy, bạn có thể thấy ngay cả từ ví dụ đơn giản này, dù dịch vụ bạn nhận được về mặt kỹ thuật là hoàn toàn giống nhau, thì thứ duy nhất thay đổi chính là khả năng đạt được điều bạn muốn trong tâm trí bạn. 
+#### **#4. Nỗ lực & Sự đánh đổi (`Effort & Sacrifice` — Mục tiêu = Giảm)**
 
-Cả hai vị bác sĩ đều mất từng đó thời gian để thực hiện ca phẫu thuật (thậm chí, vị bác sĩ mổ 10,000 ca có khi còn làm nhanh hơn và _vẫn_ thu phí _cao hơn_). Vị bác sĩ giàu kinh nghiệm hơn có bề dày thành tích thực tế trong việc tạo ra kết quả, điều này kích thích tính đáng thèm muốn đối với dịch vụ của họ. 
+Đây là toàn bộ những “chi phí ẩn” ngoài tiền mặt mà khách hàng phải gánh chịu — tức mọi nhọc nhằn, phiền toái phát sinh dọc hành trình sử dụng sản phẩm. Những cái giá phải trả này có thể vừa hữu hình vừa vô hình.
 
-Mọi người rất coi trọng khả năng đạt được kết cục này. Việc củng cố niềm tin của khách hàng tiềm năng rằng offer của bạn sẽ “thực sự” phát huy hiệu quả với họ sẽ làm cho offer của bạn trở nên vô cùng giá trị, dẫu cho khối lượng công việc ở phía bạn vẫn giữ nguyên không đổi. Do đó, để gia tăng giá trị cho mọi offer, chúng ta phải truyền đạt khả năng đạt được kết cục thông qua thông điệp, bằng chứng, những gì chúng ta chọn đưa vào hoặc loại bỏ khỏi offer, và các chính sách bảo hành (guarantees) của chúng ta (sẽ bàn kỹ hơn ở phần sau). 
+Quay lại phép so sánh giữa tập thể hình (*fitness*) và phẫu thuật hút mỡ (*liposuction*), hãy đặt bảng đối chiếu Nỗ lực & Sự đánh đổi của hai bên cạnh nhau:
 
-### **#3 Độ trễ thời gian - Time Delay (Mục tiêu = Giảm)** 
+![](../../assets/images/100m-offers/03-06-01.png)
 
-Độ trễ thời gian là khoảng thời gian từ lúc khách hàng thanh toán cho đến khi họ nhận được lợi ích đã cam kết. Khoảng cách thời gian từ lúc họ mua hàng cho đến khi nhận được giá trị/kết quả càng ngắn, thì sản phẩm hoặc dịch vụ của bạn càng có giá trị. 
-
-Có hai yếu tố cấu thành nên yếu tố thúc đẩy giá trị này: Kết quả dài hạn và trải nghiệm ngắn hạn. Rất nhiều lần, có những trải nghiệm ngắn hạn diễn ra trên đường đi đến kết quả dài hạn. Chúng xuất hiện “trên chặng đường đó” và mang lại giá trị. 
-
-Thật tốt khi hiểu rõ cả hai điều này. Thứ mà mọi người _mua_ chính là giá trị dài hạn, hay còn gọi là “kết quả mong đợi” của họ. Nhưng thứ giữ chân họ _ở lại đủ lâu_ để đạt được điều đó lại là trải nghiệm ngắn hạn. Đây là những cột mốc nhỏ mà khách hàng nhìn thấy trên chặng đường đi, cho họ thấy rằng họ đang đi đúng hướng. Chúng tôi cố gắng lồng ghép càng nhiều những cột mốc này càng tốt vào bất kỳ dịch vụ nào mình cung cấp. Chúng ta muốn khách hàng có được một chiến thắng cảm xúc lớn ngay từ sớm (càng gần thời điểm mua hàng càng tốt). Điều này tạo cho họ sự cam kết về mặt cảm xúc và động lực để “kiên trì đến cùng” cho đến mục tiêu tối thượng. 
-
-Ví dụ, sẽ mất một khoảng thời gian để tạo thêm 239,000 USD doanh thu mỗi năm cho một phòng gym. Nhưng đó lại là thứ họ đang mua. Vì vậy, ngay khi họ đã mua hàng, chúng ta cần phải tạo ra những cột mốc chiến thắng cảm xúc một cách nhanh chóng. Một cách để chúng tôi làm điều này là đưa các chiến dịch quảng cáo của họ lên sóng trực tuyến và giúp họ chốt giao dịch trị giá 2,000 USD đầu tiên ngay trong vòng bảy ngày đầu tiên. Bằng cách làm này, quyết định hợp tác với chúng tôi của họ được củng cố mạnh mẽ, và họ lập tức đặt trọn niềm tin vào chúng tôi hơn. Điều này khiến họ có xu hướng tuân thủ phần còn lại trong các hệ thống của chúng tôi và tiến đến đích đến cuối cùng một cách thuận lợi hơn.
-
-> **Mẹo chuyên gia: Chiến thắng chớp nhoáng (Fast Wins)**
-> 
-> Hãy luôn tìm cách tạo ra những chiến thắng ngắn hạn, ngay lập tức cho khách hàng. Hãy sáng tạo. Họ chỉ cần biết rằng họ đang đi đúng hướng và quyết định đặt niềm tin vào bạn cùng doanh nghiệp của bạn là hoàn toàn chính xác.
-
-Tôi lấy cho bạn một ví dụ khác. Nếu tôi bán cho ai đó một gói "thân hình bikini", khoảng cách thời gian để họ đạt được kết quả đó có thể là 12 tháng hoặc thậm chí lâu hơn. Tuy nhiên, trên hành trình đó, khi cơ thể bắt đầu thay đổi, họ có thể trải nghiệm ham muốn tình dục cao hơn, nhiều năng lượng hơn, và mở rộng được vòng kết nối bạn bè. 
-
-Ban đầu họ không mua những thứ đó, nhưng chúng lại trở thành những lợi ích ngắn hạn giữ chân họ ở lại cuộc chơi đủ lâu để đạt được cái đích cuối cùng. Họ mua giấc mơ, nhưng họ ở lại vì những lợi ích họ khám phá ra dọc đường. Bạn chứng minh những lợi ích đó càng nhanh và rõ ràng bao nhiêu, dịch vụ của bạn càng trở nên có giá trị bấy nhiêu. Đối với một khách hàng giảm cân, chúng tôi sẽ kết nối họ với những người khác để họ ngay lập tức nhận được giá trị gắn kết xã hội từ chương trình, *đồng thời* chúng tôi thường áp dụng một chế độ ăn kiêng mạnh mẽ hơn vào giai đoạn đầu. Tại sao? Bởi vì chúng tôi muốn họ có được một chiến thắng cảm xúc lớn và nhanh chóng, từ đó giúp họ cam kết gắn bó lâu dài. Điều này cũng được khoa học chứng minh. Những người gặt hái được thành công từ sớm có xu hướng tiếp tục hành trình cao hơn hẳn những người không có được điều đó.
-
-Dẫu vậy, việc phải chờ đợi từ 12 đến 24 tháng để có được thứ mình muốn là một khoảng *thời gian dài* trong khi bạn có thể đi hút mỡ và hoàn tất mọi thứ chỉ trong một buổi chiều. Điều này lý giải vì sao mọi người sẵn sàng chi 25,000 USD để hút mỡ kết hợp tạo hình thành bụng, trong khi họ lại thấy tiếc nuối khi phải trả vỏn vẹn 100 USD/tháng để tham gia một lớp tập thể hình (bootcamp).
-
-Nhưng đó chưa phải là lý do duy nhất, đúng không?
-
-Điều đó đưa tôi đến yếu tố thúc đẩy giá trị cuối cùng – công sức và sự đánh đổi (effort & sacrifice).
-
-> **Mẹo chuyên gia: Tốc độ chiến thắng "Miễn phí" (Fast Beats Free)**
-> 
-> Thứ duy nhất đánh bại được từ "miễn phí" chính là "nhanh chóng". Mọi người sẵn sàng trả tiền cho tốc độ. Rất nhiều công ty đã thâm nhập vào các thị trường miễn phí và cực kỳ thành công với chiến lược "tốc độ là trên hết". Một vài ví dụ tiêu biểu: Cảnh sát giao thông/Phòng quản lý phương tiện (MVD vs DMV) - xếp hàng chờ đợi mòn mỏi hoặc trả 50 USD để được ưu tiên qua hàng và đổi bằng lái riêng. FedEx và USPS (khi bưu phẩm bắt buộc phải đến nơi vào ngày hôm sau). Spotify và dịch vụ nghe nhạc miễn phí nhưng chậm. Uber và việc đi bộ. Tốc độ chiến thắng sự miễn phí. Rất nhiều người sẽ luôn sẵn sàng trả chi phí (price) để đổi lấy giá trị (value) của tốc độ. Vì vậy, nếu bạn thấy mình đang cạnh tranh với một đối thủ "miễn phí", hãy nhân đôi sự tập trung vào tốc độ.
-
-### **#4 Công sức & Sự đánh đổi (Mục tiêu = Cắt giảm)**
-
-Đây là cái "giá phải trả" bằng những chi phí phát sinh, hay còn gọi là "các chi phí phụ sinh ra dọc đường". Chúng có thể là hữu hình hoặc vô hình.
-
-Lấy ví dụ so sánh giữa việc tập luyện thể hình (fitness) và hút mỡ, chúng ta hãy nhìn vào sự khác biệt về công sức và sự đánh đổi:
-
-| Nỗ lực và sự đánh đổi để tập luyện thể hình: | Nỗ lực và sự đánh đổi để hút mỡ (liposuction): |
+| Nỗ lực & sự đánh đổi khi tập thể hình (`Fitness`) | Nỗ lực & sự đánh đổi khi đi hút mỡ (`Liposuction`) |
 | :--- | :--- |
-| Dậy sớm hơn một đến hai tiếng mỗi sáng | Chìm vào giấc ngủ |
-| Mất từ năm đến mười tiếng mỗi tuần | Thức dậy với thân hình thon gọn, cam kết 100% |
-| Ngừng ăn những món mình yêu thích | Đau nhức cơ bắp từ hai đến bốn tuần |
-| Cảm giác đói cồn cào liên tục | |
-| Đau nhức cơ thể | |
-| Sự ngại ngùng vì không biết cách tập luyện | |
-| Nguy cơ chấn thương | |
-| Buồn nôn thực sự khi tập luyện nặng | |
-| Chuẩn bị sẵn bữa ăn (meal prepping) | |
-| Mua thực phẩm mới/tốn kém hơn | |
-| Mua quần áo mới (có thể là điểm cộng với một số người) | |
-| Nỗi sợ tăng cân trở lại sau bao nỗ lực (tính tạm thời) | |
-| V.v. . . | |
+| Phải dậy sớm hơn từ 1 đến 2 tiếng mỗi sáng | Lên bàn mổ nằm ngủ một giấc |
+| Tốn từ 5 đến 10 tiếng đồng hồ mỗi tuần | Tỉnh dậy là thon gọn ngay lập tức, chắc chắn 100% |
+| Phải nhịn toàn bộ những món khoái khẩu | Ê ẩm vùng mổ trong khoảng 2 đến 4 tuần |
+| Cơn đói cồn cào đeo bám triền miên | |
+| Đau nhức ê ẩm khắp người sau mỗi buổi tập | |
+| Cảm giác ngượng ngùng, lúng túng vì không biết tập sao cho đúng | |
+| Nguy cơ chấn thương khi vận động | |
+| Tập nặng đến mức buồn nôn thực sự | |
+| Lích kích nấu sẵn và chia hộp từng bữa ăn (*meal prepping*) | |
+| Phải mua thực phẩm ăn kiêng đắt đỏ hơn | |
+| Tốn tiền thay tủ quần áo mới *(với một số người thì đây là điểm cộng)* | |
+| Nỗi lo nơm nớp bị tăng cân trở lại sau bao công sức cày cuốc *(thiếu tính vĩnh viễn)* | |
+| V.v... | |
 
-Sự khác biệt là quá khổng lồ, đúng không?
+Một trời một vực, đúng không?
 
-Thực tế, khi nghiên cứu chiến dịch marketing của các bác sĩ thẩm mỹ, đây chính là những nỗi đau (*pain points*) cốt lõi mà họ nhắm đến qua các câu khẩu hiệu như: *“Đã chán ngấy việc lãng phí vô số giờ đồng hồ trong phòng gym... chán ngấy việc thử những chế độ ăn kiêng chẳng đi đến đâu?”*
+Thậm chí nếu để ý các mẫu quảng cáo của giới thẩm mỹ viện, bạn sẽ thấy họ xoáy *trúng phóc* vào từng nỗi đau này bằng những câu chào mời quen thuộc: *“Bạn đã quá mệt mỏi vì đổ hàng trăm giờ vô ích trong phòng tập... đã chán ngấy cảnh thử hết chế độ ăn kiêng này đến thực đơn khác mà cân nặng vẫn giậm chân tại chỗ?”*
 
-Đó là lý do tại sao khi bạn bán các chương trình thể hình, bạn phải tốn cả tiếng đồng hồ vật lộn để thuyết phục khách hàng móc hầu bao bằng 1/10 hoặc thậm chí 1/100 số tiền họ bỏ ra cho phẫu thuật thẩm mỹ. Đơn giản là vì giá trị cảm nhận quá thấp, trong khi khả năng đạt được kết cục trong tâm trí khách hàng, độ trễ thời gian, cùng công sức và sự đánh đổi lại quá cao.
+Đó chính là lý do khi bán gói tập thể hình, bạn phải vã mồ hôi thuyết phục suốt cả tiếng đồng hồ chỉ để thu về số tiền bằng `1/10` đến `1/100` mức phí người ta sẵn sàng chuyển khoản cho bác sĩ phẫu thuật thẩm mỹ. Giá trị cảm nhận của gói tập quá thấp vì xác suất thành công bấp bênh, thời gian chờ đợi đằng đẵng, còn công sức và sự hy sinh đòi hỏi ở khách hàng thì ngất ngưởng.
 
-Vì vậy, dù kết quả mang lại là như nhau, giá trị của các giải pháp (vehicles) lại khác biệt một cách kịch liệt, dẫn đến sự chênh lệch khổng lồ về giá. Việc cắt giảm công sức và sự đánh đổi, hoặc ít nhất là giảm bớt cảm giác phải bỏ ra nhiều công sức và sự đánh đổi, có thể vực dậy sức hút cho **Grand Slam Offer** của bạn.
+Cùng hướng tới một kết quả đầu ra như nhau, nhưng giá trị cảm nhận của hai phương tiện khác nhau một trời một vực — kéo theo khoảng cách giá bán chênh lệch khủng khiếp. Bởi vậy, chỉ cần cắt giảm được Nỗ lực & Sự đánh đổi thực tế (hoặc ít nhất là làm nhẹ đi gánh nặng công sức trong cảm nhận của khách hàng), sức hút của `Offer` sẽ tăng vọt tức thì.
 
-Trong một thế giới lý tưởng, khách hàng tiềm năng chỉ muốn đơn giản là "nói đồng ý" và đạt được kết quả mơ ước mà không cần phải tốn thêm bất kỳ nỗ lực nào từ phía họ.
+Trong một thế giới lý tưởng, điều mọi khách hàng tiềm năng thầm ước ao chỉ đơn giản là nói một tiếng *“Đồng ý”*, quẹt thẻ, rồi giấc mơ tự khắc thành hiện thực mà chẳng phải động tay làm thêm bất cứ việc gì.
 
-Đó là lý do tại sao các dịch vụ "làm trọn gói cho khách" (done-for-you services) hầu như luôn đắt hơn các dịch vụ "tự làm" (do-it-yourself), bởi vì khách hàng không phải gánh chịu toàn bộ công sức và sự đánh đổi. Ở đây cũng có sự góp mặt của yếu tố "khả năng đạt được kết cục trong tâm trí khách hàng". Mọi người tin rằng nếu một chuyên gia nhúng tay vào, họ sẽ có nhiều khả năng chạm đến đích hơn là tự mày mò một mình.
+Đó cũng là lý do các gói dịch vụ “làm trọn gói từ A đến Z” (`Done-For-You` — `DFY`) gần như lúc nào cũng đắt gấp nhiều lần các khóa hướng dẫn “khách tự làm” (`Do-It-Yourself` — `DIY`): khách hàng được trút bỏ toàn bộ gánh nặng công sức và sự đánh đổi. Chưa kể mô hình chuyên gia làm trọn gói còn kéo cả biến số *Niềm tin đạt được kết quả* tăng vọt theo — bởi ai cũng tin rằng giao vào tay chuyên gia thực chiến thì xác suất thành công cao hơn hẳn tự mình loay hoay mò mẫm.
 
-Tôi kỳ vọng rằng giờ đây bạn đã nắm được nền tảng cốt lõi về các thành phần cấu thành giá trị, và cách sự tương tác qua lại giữa chúng tạo ra hoặc làm suy giảm mức giá mà khách hàng sẵn sàng chi trả.
+Tôi hy vọng tới đây bạn đã nắm trọn bức tranh nền tảng về bốn cấu phần kiến tạo giá trị, cũng như cách chúng cộng hưởng hoặc triệt tiêu lẫn nhau để quyết định mức giá tối đa mà thị trường sẵn lòng chi trả.
 
-### **Tổng Kết Lại**
+#### **Ghép trọn bức tranh tổng thể (`Putting It All Together`)**
 
-Như tôi đã đề cập trước đó, các yếu tố giá trị này không hoạt động một cách cô lập. Chúng song hành và kết hợp chặt chẽ với nhau. Hãy cùng nhìn vào một số ví dụ áp dụng đồng thời cả 4 thành phần giá trị này.
+Như tôi đã nhấn mạnh, bốn biến số giá trị không bao giờ vận hành tách biệt trong chân không; chúng luôn đan cài và tác động đồng thời lên quyết định của người mua. Hãy cùng mổ xẻ một ví dụ kết hợp cả bốn biến số cùng lúc để thấy rõ uy lực của phương trình này.
 
-Để lượng hóa giá trị, tôi sẽ chấm điểm chúng theo hệ thống nhị phân 0 hoặc 1. Số 1 đại diện cho việc đạt được giá trị. Số 0 đại diện cho sự thiếu vắng. Sau đó, tôi sẽ cộng cả 4 yếu tố lại để đưa ra mức xếp hạng giá trị tương đối cho một loại hình dịch vụ. Mục tiêu của chúng ta với tư cách là các nhà làm marketing và chủ doanh nghiệp là *gia tăng* giá trị của kết quả mơ ước và khả năng đạt được nó trong tâm trí khách hàng, đồng thời *cắt giảm* độ trễ thời gian và công sức, sự đánh đổi mà họ phải bỏ ra để chạm tay tới đích.
+Để lượng hóa trực quan, tôi sẽ chấm điểm từng biến số theo thang nhị phân `0` hoặc `1` (`1` là thỏa mãn tốt biến số giá trị, `0` là yếu kém), sau đó cộng tổng bốn biến số lại để ra điểm giá trị tương đối trên thang `4`. Hãy nhớ mục tiêu bất biến của người làm kinh doanh và marketing: *tăng* Kết quả mơ ước cùng Niềm tin đạt được kết quả, đồng thời *giảm* Độ trễ thời gian cùng Nỗ lực & Sự đánh đổi mà khách hàng phải bỏ ra.
 
-Để bắt đầu, tôi sẽ đặt lên bàn cân so sánh song song hai "giải pháp" mang lại kết quả mơ ước y hệt nhau: Thiền định (Meditation) và thuốc Xanax. Cả hai đều mang lại cho người mua sự thư giãn, giảm lo âu và cảm giác an yên. Tôi sẽ chứng minh cách ba biến số còn lại xoay chuyển kịch liệt giá trị của việc mang lại kết quả mơ ước đó, và cuối cùng là mức giá.
+Hãy đặt lên bàn cân hai “phương tiện” mang lại **Kết quả mơ ước** giống hệt nhau: **Thiền định (`Meditation`)** và **Thuốc an thần `Xanax`**. Cả hai đều hứa hẹn mang tới cho người dùng cảm giác thư thái, xua tan âu lo và trạng thái dễ chịu. Hãy xem ba biến số còn lại làm xoay chuyển ngoạn mục giá trị cảm nhận — và quy mô doanh thu — của hai giải pháp này ra sao.
 
-**Ví dụ:** Kết quả mơ ước: "Sự thư giãn", "Giảm lo âu", "Cảm giác an yên" — *Thiền định vs Xanax*
+**Ví dụ:** Kết quả mơ ước: *“Thư giãn”*, *“Giảm lo âu”*, *“Cảm giác bình ổn, dễ chịu”* — *Thiền định vs. Thuốc `Xanax`*
 
-| Tiêu chí Giá trị (Value Measure) | Thiền định (Meditation) | Điểm số (Score) | Thuốc Xanax (Xanax) | Điểm số (Score) |
+![](../../assets/images/100m-offers/03-06-02.png)
+
+| Thước đo Giá trị (`Value Measure`) | Thiền định (`Meditation`) | Điểm số | Thuốc `Xanax` | Điểm số |
 | :--- | :--- | :---: | :--- | :---: |
-| **Kết quả mong ước (Dream Outcome)** | "Thư giãn"<br>"Giảm lo âu"<br>"Cảm giác bình yên, khỏe khoắn" | 1/1 | "Thư giãn"<br>"Giảm lo âu"<br>"Cảm giác bình yên, khỏe khoắn" | 1/1 |
-| **Xác suất đạt được (Perceived Likelihood)** | Thấp, vì hầu hết mọi người dễ bị xao lãng và không thực sự tin rằng họ sẽ duy trì được việc thiền mỗi ngày. | 0/1 | Cao, vì hầu hết mọi người đều tin chắc rằng chỉ cần uống viên thuốc là sẽ thấy thư giãn hơn ngay. | 1/1 |
-| **Thời gian chờ đợi (Time Delay)** | Mất nhiều thời gian để có hiệu quả lâu dài. Chỉ có một chút lợi ích tức thì sau 10 đến 20 phút (với điều kiện bạn không thấy nản chí). | .5/1 | Chỉ 15 phút là cảm nhận được tác dụng. | 1/1 |
-| **Nỗ lực & Sự đánh đổi (Effort & Sacrifice)** | Khó khăn về thể chất (tê mỏi chân tay). Khó khăn về tinh thần (cảm giác như mình liên tục thất bại). Đánh đổi thời gian (phải chừa ra một khoảng trống mỗi ngày để thực hiện). | 0/1 | Chỉ là nuốt một viên thuốc. | 1/1 |
-| **Tổng giá trị (Overall Value)** | **Thấp (Low)** | **1.5/4** | **Cao (High)** | **4/4** |
+| **Kết quả mơ ước (`Dream Outcome`)** | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` |
+| **Niềm tin đạt được (`Perceived Likelihood`)** | Thấp — đa số mọi người dễ xao nhãng và tự biết mình khó lòng duy trì ngồi thiền đều đặn mỗi ngày. | `0/1` | Cao — ai cũng tin chắc chỉ cần uống viên thuốc vào là cơ thể sẽ dịu lại ngay. | `1/1` |
+| **Độ trễ thời gian (`Time Delay`)** | Tốn thời gian dài mới thấy chuyển biến bền vững; chỉ có chút thư giãn nhẹ sau 10–20 phút (với điều kiện không bỏ cuộc giữa chừng vì bứt rứt). | `0.5/1` | Chỉ mất khoảng 15 phút là thuốc ngấm và phát huy tác dụng rõ rệt. | `1/1` |
+| **Nỗ lực & Sự đánh đổi (`Effort & Sacrifice`)** | Khó chịu về thể chất (tê cứng chân lưng). Bứt rứt về tinh thần (luôn thấy mình thất bại vì đầu óc cứ nghĩ lung tung). Tốn thời gian (ngày nào cũng phải gạt việc sang bên để ngồi thiền). | `0/1` | Chỉ việc nuốt gọn một viên thuốc. | `1/1` |
+| **Tổng điểm Giá trị (`Overall Value`)** | **Thấp (`Low`)** | **`1.5/4`** | **Cao (`High`)** | **`4/4`** |
 
-Và đó là lý do tại sao Xanax là một sản phẩm trị giá hàng tỷ đô la, trong khi tôi hầu như không biết bất kỳ doanh nghiệp thiền định nào đạt quy mô tỷ đô... tất cả nằm ở giá trị.
+Và bảng điểm ấy giải thích trọn vẹn vì sao `Xanax` là dòng sản phẩm hái ra hàng tỷ USD, trong khi tôi gần như chưa từng thấy doanh nghiệp dạy thiền nào chạm tới quy mô tỷ đô... Tất cả đều quy về **giá trị cảm nhận**.
 
-Tôi không ở đây để tranh cãi xem thiền định có tốt hơn Xanax hay không (hiển nhiên là có), nhưng điều đó không có nghĩa là nó được cảm nhận là có giá trị cao hơn.
+Tôi không viết những dòng này để tranh luận xem thiền định có tốt cho sức khỏe hơn `Xanax` hay không (hiển nhiên thiền tốt hơn gấp vạn lần!), nhưng “tốt hơn cho bạn” hoàn toàn không đồng nghĩa với “được thị trường định giá cao hơn”.
 
-Đây cũng là lý do vì sao ngành thực phẩm bổ sung (123 tỷ USD, theo *Grandview Research*) có quy mô lớn gấp đôi ngành câu lạc bộ sức khỏe - phòng gym (62 tỷ USD, theo *IHRSA*). Cả hai đều đạt được những mục tiêu tương tự trong tâm trí khách hàng — "sẻ chia sức khỏe", "giảm cân", "ngoại hình đẹp", "tăng cường năng lượng", v.v. — nhưng một bên được nhìn nhận là có giá trị cao hơn vì nó đòi hỏi ít "chi phí" hơn.
+Quy luật y hệt cũng lý giải vì sao ngành thực phẩm bổ sung (`123 tỷ USD`, theo *Grandview Research*) có quy mô lớn gấp đôi toàn bộ ngành câu lạc bộ thể hình – phòng gym (`62 tỷ USD`, theo *IHRSA*). Cả hai ngành đều bán chung một nhóm mục tiêu trong tâm trí người mua — “khỏe mạnh hơn”, “giảm cân”, “vóc dáng đẹp”, “tràn đầy năng lượng” — nhưng thực phẩm bổ sung được cảm nhận là có giá trị vượt trội vì đòi hỏi “chi phí công sức và thời gian” thấp hơn hẳn.
 
-Mọi người sẵn sàng trả 200 USD cho thực phẩm bổ sung hơn là một gói hội viên 29 USD/tháng. Việc uống một viên thuốc, hay nhấp một ngụm shake, nhanh chóng và dễ dàng hơn rất nhiều so với việc lết tới phòng gym mỗi ngày. Do đó... nó có giá trị hơn.
+Người ta sẵn sàng rút ví chi `200 USD` mua lọ thực phẩm bổ sung nhẹ nhàng hơn nhiều so với đóng `29 USD/tháng` thẻ tập gym. Uống một viên nang hay lắc một bình *shake* rõ ràng nhanh và nhàn hơn gấp bội chuyện ngày nào cũng phải xách giày ra phòng tập đổ mồ hôi. Thành thử... nó được định giá cao hơn.
 
-Thật là một thế giới điên rồ mà chúng ta đang sống.
+Thế giới chúng ta đang sống vận hành kỳ lạ vậy đấy.
 
-Và bạn có thể chọn ngồi đó để viết những bài "than thở" về việc mọi người "lẽ ra phải" thế này thế khác. Hoặc bạn có thể tận dụng cách mà con người *thực sự đang sống* để trục lợi từ đó. Cuốn sách này dành cho những ai muốn làm kẻ chiến thắng, chứ không phải nạn nhân của hoàn cảnh.
+Đứng trước thực tế ấy, bạn có hai lựa chọn: hoặc ngồi một chỗ đăng đàn than vãn rằng lẽ ra con người “phải sống thế này, phải nghĩ thế kia”; hoặc chấp nhận đúng bản chất thực của con người để nắm bắt cơ hội và tạo dựng cơ nghiệp. Cuốn sách này viết cho những ai chọn làm người chiến thắng cuộc chơi, chứ không phải kẻ đóng vai nạn nhân của hoàn cảnh.
 
-Bạn có thể chọn đúng, hoặc bạn có thể chọn giàu. Cuốn sách này sinh ra để giúp bạn làm giàu. Nếu điều đó làm bạn chướng tai gai mắt, hãy gấp sách lại và quay về với việc tranh cãi lại bản chất con người đi. Gợi ý nhỏ nhé: Bạn không thay đổi được nó đâu.
+Trong kinh doanh, bạn có thể chọn phán xét cho sướng miệng để chứng minh mình “đúng”, hoặc chọn thấu hiểu thị trường để trở nên “giàu”. Cuốn sách này viết về cách làm giàu. Nếu điều đó làm bạn gai mắt, cứ việc gấp sách lại và quay về tiếp tục cãi nhau với bản tính tự nhiên của nhân loại. Bật mí trước nhé: bạn chẳng thay đổi nổi bản tính con người đâu.
 
-Nói như vậy không có nghĩa là ta bỏ qua việc thấu hiểu điều khách hàng trân trọng và điều thực sự tốt cho họ. Ý nghĩa thực sự ở đây là bạn có thể tìm ra cách kiếm tiền từ những thứ mà khách hàng định giá cao, để từ đó trao cho họ những gì họ thực sự cần.
+Tuy nhiên, thấu hiểu ranh giới giữa *thứ khách hàng định giá cao* và *thứ thực sự tốt cho họ* lại chính là chìa khóa vàng của doanh nhân có tâm. Bởi nhờ đó, bạn biết cách đóng gói và thu phí từ đúng thứ họ khao khát mua, để rồi thông qua giải pháp ấy trao cho họ cả những giá trị cốt lõi mà họ thực sự cần.
 
-Cả hai cùng thắng (Win-win).
+Đôi bên cùng thắng (*Win-win*).
 
-Bạn có thể tạo ra dấu ấn của riêng mình cho vũ trụ *trong khi* vẫn bỏ túi lợi nhuận.
-
+Bạn hoàn toàn có thể để lại dấu ấn tốt đẹp của mình cho thế giới *ngay trong khi* vẫn mang về lợi nhuận khổng lồ.

@@ -1,127 +1,121 @@
 ---
 part_of: ./100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md
 title: 'Chương 14: Nâng Tầm Offer — Quà Tặng Kèm (Bonuses)'
-summary: Lý do tách nhỏ gói giải pháp thành chuỗi Bonuses hiệu quả hơn giảm giá, cách trình bày Bonuses khi chốt sale và khai thác sản phẩm đối tác để nhận thêm dòng tiền.
+summary: Lý do tách nhỏ gói giải pháp thành chuỗi Bonuses (Splinter Stack) hiệu quả hơn giảm giá, cách trình bày Bonuses khi chốt sale và khai thác sản phẩm đối tác để nhận thêm dòng tiền.
 group: 'Phần IV: Nâng tầm Grand Slam Offer'
 related:
 - ./ch10-trim-and-stack.md
 - ./ch11-enhancing-the-offer.md
 ---
 
-## **14. NÂNG TẦM OFFER: QUÀ TẶNG (BONUSES)** 
+### **Chương 14: Nâng Tầm `Offer` — Quà Tặng Kèm (`Bonuses`)**
 
-> _“Toàn là phần ngon và lời lãi thôi anh em ạ”_ 
-> 
-> BIẾN TẤU TỪ MỘT CÂU NÓI CỔ CỦA NGƯỜI ANH. 
+> *“Toàn bộ phần rưới lên trên này đều là món lời thêm cả đấy anh bạn ạ!”* (*“It’s all gravy, baby.”*)
+>
+> — BIẾN TẤU TỪ MỘT THÀNH NGỮ CỔ TIẾNG ANH
 
-![](../assets/images/100m-offers/04-14-00.png)
+![](../../assets/images/100m-offers/04-14-00.png)
 
-Tôi phải gửi lời cảm ơn đặc biệt đến Jason Fladlien vì đã thắp lại trong tôi sự trân trọng dành cho **bonuses**. Chúng thực sự có sức mạnh lớn đến mức tôi đã dành hẳn một chương riêng cho chúng. Trong chương này, tôi sẽ đề cập đến: nên tặng gì, cách chọn ra sao, cách định giá trị, cách trình bày, và cách định giá chúng. 
+Tôi phải gửi một lời tri ân đặc biệt tới Jason Fladlien — người đã giúp tôi nhìn nhận lại ở một tầm cao hoàn toàn mới về uy lực của **Quà tặng kèm (`Bonuses`)**. Đòn bẩy này lợi hại tới mức xứng đáng có trọn một chương riêng trong cuốn sách này. Xuyên suốt chương này, tôi sẽ mổ xẻ từ gốc tới ngọn: nên đưa thứ gì vào làm quà tặng kèm, cách chọn lọc, cách định lượng giá trị, cách trình bày khi chào hàng và cách gắn mức giá quy đổi cho từng món.
 
-Điểm chính tôi muốn bạn đúc rút ra được từ đây là: _một offer đơn lẻ sẽ có giá trị thấp hơn chính offer đó khi được bẻ nhỏ thành các thành phần cấu thành và xếp chồng lên nhau như các **bonuses** (xem hình)_ . Toàn bộ offer của chúng tôi đã được hoàn thiện ở cuối phần trước. Phần này sẽ nói về cách trình bày những mảnh ghép đó theo thứ tự nào. Ví dụ, thực tế tôi có thể làm rất nhiều việc trong dịch vụ của mình, nhưng cho đến khi tôi liệt kê chúng ra, mọi người vẫn sẽ mù tịt. Đó là lý do tại sao mọi quảng cáo truyền hình (infomercial) từ xưa đến nay đều bất hủ với câu: “nhưng chưa hết đâu….vẫn còn nữa!” 
+Chân lý cốt lõi nhất tôi muốn bạn khắc sâu từ chương này là: **một `Offer` gộp nguyên thành một khối đơn lẻ luôn có giá trị cảm nhận *thấp hơn* chính `Offer` ấy khi được tách nhỏ thành các cấu phần riêng biệt rồi xếp chồng lên nhau dưới dạng chuỗi Quà tặng kèm (`Splinter Stack` — xem sơ đồ minh họa phía trên)**. Toàn bộ các hạng mục bên trong gói giải pháp chúng ta đã thiết kế xong từ cuối Phần III rồi; chương này giải quyết bài toán trình diễn từng mảnh ghép ấy theo trật tự nào để tối đa hóa sức thuyết phục. Chẳng hạn, thực tế dịch vụ của tôi bao hàm hàng chục đầu việc giá trị làm cho khách hàng, nhưng chừng nào tôi chưa tách bạch và điểm mặt gọi tên từng mục ra, khách hàng hoàn toàn không hề biết tới sự tồn tại của chúng. Đó chính là lý do mọi mẩu quảng cáo truyền hình bán hàng trực tiếp (*infomercial*) kinh điển trong lịch sử đều lặp đi lặp lại điệp khúc bất hủ: *“Nhưng khoan đã... vẫn chưa hết đâu!”*
 
-Họ sẽ chẳng dại gì dùng những chiêu thức này nếu chúng không hiệu quả, bởi vì từng giây lên sóng đều tốn tiền và phải được chứng minh bằng **ROI** (tỷ suất sinh lợi). Bạn cũng sẽ nhận ra rằng nếu xem lại những đoạn quảng cáo truyền hình đời cũ đó, họ sẽ bán một con dao với giá 38,95 USD rồi kèm theo 37 con dao khác, đồ mài dao, chảo, và cả chính sách bảo đảm để "bón hành" cho đến khi khách hàng tâm phục khẩu phục. Họ thiết lập một mức giá cơ sở, rồi sau đó bồi đắp thêm dần cho đến khi bạn cảm thấy _đây là một món hời lớn đến mức nếu bỏ qua thì đúng là đồ ngốc_ . 
+Các nhà sản xuất không đời nào đốt tiền vào kỹ thuật ấy nếu nó không hái ra bạc triệu — bởi từng giây phát sóng trên truyền hình đều đắt xắt ra miếng và phải chứng minh hiệu quả bằng tỷ suất hoàn vốn (`ROI`) thực tế. Nếu xem lại những thước phim quảng cáo truyền hình thập niên cũ, bạn sẽ thấy kịch bản quen thuộc: đầu tiên họ rao bán một con dao bếp tuyệt sắc với giá `38.95 USD`; ngay sau đó họ dồn dập tặng kèm thêm... `37` con dao phụ đủ kích cỡ, bộ đá mài dao, chảo chống dính cùng hàng loạt cam kết đổi trả cho tới khi sức kháng cự của người xem hoàn toàn gục ngã! Họ neo chặt mức giá bán ngay từ đầu, rồi liên tục bồi đắp thêm giá trị nhận về cho tới khoảnh khắc người xem tự nhủ: *“Món hời khủng khiếp thế này mà bỏ qua thì đúng là ngốc hết chỗ nói!”*
 
-Lý do chiến thuật này hiệu quả là vì chúng ta đang nới rộng khoảng cách giữa giá bán và giá trị trong tâm trí khách hàng bằng cách gia tăng giá trị trao đi thay vì giảm giá. Chúng ta "ghim" mức giá mà ta thông báo vào offer cốt lõi. Sau đó, với mỗi **bonus** ngày càng có giá trị hơn được cộng vào, khoảng cách đó ngày càng giãn rộng ra cho đến khi vượt quá sức chịu đựng, khiến chúng ta "bật chốt" chiếc dây chun đang kìm giữ chiếc ví trong túi họ. 
+Cơ chế tâm lý khiến kỹ thuật này bách phát bách trúng rất rõ ràng: chúng ta chủ động kéo giãn khoảng chênh giữa Giá cả và Giá trị trong tâm trí khách hàng bằng cách **bơm phồng khối giá trị trao đi** thay vì cắt máu hạ giá bán. Bước một, ta neo mức giá yêu cầu vào gói sản phẩm cốt lõi (`Core Offer`). Bước hai, cứ mỗi món `Bonus` giá trị ngày càng cao được xếp chồng lên thêm, khoảng chênh lệch giữa thứ nhận về và số tiền bỏ ra lại giãn rộng thêm một nấc — cho tới khi sợi dây chun kìm giữ chiếc ví trong túi khách hàng căng hết cỡ và... *phựt* — bật tung!
 
-Bây giờ, chúng ta sẽ trình bày "tập hợp" các hạng mục bàn giao (deliverables) mà chúng ta đã gom lại trước đó theo cách khiến khách hàng không thể cưỡng lại nổi. 
+Giờ hãy xem cách chúng ta biến toàn bộ “tổ hợp bàn giao” đã đúc kết ở Chương 10 thành một dàn vũ khí Quà tặng kèm không thể chối từ.
 
-> **Mẹo chuyên gia: Luôn thêm Bonus thay vì Giảm giá cho các Offer Cốt lõi nếu có thể** 
-> 
-> Bất cứ khi nào cố gắng chốt deal, tuyệt đối đừng bao giờ giảm giá offer chính. Điều đó dạy cho khách hàng của bạn biết rằng giá cả của bạn có thể thương lượng được (điều này cực kỳ tệ hại). Việc thêm các **bonuses** để gia tăng giá trị nhằm chốt deal hiệu quả hơn việc cắt giảm giá rất nhiều. Nó đặt bạn vào thế thượng phong và sự thiện chí thay vì thế yếu. 
+> **Mẹo chuyên gia (`Pro Tip`): Tuyệt đối ưu tiên tặng thêm `Bonuses` thay vì Giảm giá `Core Offer`**
+>
+> Trong mọi cuộc đàm phán chốt đơn, nguyên tắc sắt đá là **đừng bao giờ hạ giá bán của gói sản phẩm chính (`Core Offer`)**. Giảm giá là bạn đang tự tay dạy hư khách hàng rằng biểu phí của bạn có thể mặc cả cò kè (một tiền lệ thảm họa!). Tung thêm các gói `Bonuses` để bồi đắp giá trị giúp khách dễ gật đầu chốt đơn luôn thượng sách hơn hẳn trò cắt giá: nó giữ nguyên cho bạn vị thế bề trên đàng hoàng cùng thiện cảm hào phóng, thay vì dáng vẻ yếu thế lụy khách.
 
-### **Trình bày Bonus: 1 đối 1 so với Bán hàng theo Nhóm** 
+#### **Nghệ thuật tung `Bonuses`: Bán hàng `1-1` vs. Bán hàng trước Đám đông (`Group Selling`)**
 
-Có những khác biệt cốt lõi giữa việc chốt deal trước một nhóm người so với một cá nhân đơn lẻ. Việc bán hàng theo nhóm nằm ngoài phạm vi của cuốn sách này. Nhưng tôi ít nhất muốn đề cập đến thời điểm một **bonus** nên được tung ra trong kịch bản bán hàng 1-1. Khi bán hàng 1-1, bạn hãy **chốt sale trước**, rồi mới đưa ra các **bonuses** sau. Nếu họ đồng ý, thì sau khi họ đã đăng ký xong, bạn mới thông báo cho họ về những **bonuses** _bổ sung_ mà họ sẽ nhận được. Điều này tạo ra một _trải nghiệm "wow"_ và củng cố thêm quyết định mua hàng của họ. 
+Trình tự tung `Bonuses` khi thuyết trình trước cả hội trường khác hẳn so với cuộc tư vấn chốt sale trực tiếp `1-1`. Kỹ thuật bán hàng sân khấu trước đám đông nằm ngoài khuôn khổ cuốn sách này, nhưng tôi muốn chỉ rõ cho bạn thời điểm vàng để rút lá bài `Bonus` trong bối cảnh tư vấn `1-1`. Khi bán hàng `1-1`, nguyên tắc là **hãy đưa ra lời đề nghị chốt đơn với `Core Offer` *trước*, khoan hãy tung `Bonuses` ra vội!** Nếu khách hàng gật đầu đồng ý mua ngay từ nhịp đầu tiên, hãy đợi họ hoàn tất thủ tục đăng ký xong xuôi rồi mới mỉm cười thông báo toàn bộ danh sách các món `Bonuses` *tặng thêm* mà họ sắp nhận được. Nước đi ấy tạo ra một *cú sốc sung sướng vỡ òa* (*wow experience*) và khóa chặt niềm tin rằng quyết định mua hàng của họ vừa rồi quá đỗi sáng suốt.
 
-Ngược lại, nếu khách hàng _không_ mua sau lần chốt đầu tiên, lúc đó bạn mới tung ra một **bonus** giải quyết đúng điểm nghẽn (obstance) mà họ đang lo ngại, rồi chốt deal lại lần nữa. Đừng cảm thấy kỳ cục khi phải đề nghị lại. Bạn chỉ cần đồng tình với khách hàng tiềm năng, thêm **bonus** vào, và hỏi xem sự bù đắp này đã "Đủ hợp lý chưa." Con người rất khó từ chối tính có qua có lại (reciprocity), thế nên việc thêm một **bonus** để chiều lòng họ, rồi thêm cái nữa, rồi cái nữa, sẽ khiến khách hàng cảm thấy gần như có nghĩa vụ phải mua hàng từ bạn. 
+Ngược lại, nếu sau lời đề nghị chốt đơn đầu tiên mà khách hàng vẫn *chần chừ chưa mua*, lúc ấy bạn mới lắng nghe đúng rào cản họ đang lăn tăn, rút ra một món `Bonus` giải quyết trúng phóc nỗi lo đó đặt lên bàn, rồi đề nghị chốt đơn lại lần hai! Đừng bao giờ ngại ngùng khi hỏi chốt lại. Bạn chỉ cần đồng cảm xác nhận băn khoăn của khách hàng tiềm năng, tặng bổ sung món `Bonus` hóa giải đúng điểm nghẽn ấy, rồi hỏi nhẹ nhàng: *“Tôi tặng riêng thêm phần hỗ trợ này để giải quyết dứt điểm khâu đó cho anh/chị nhé — vậy là quá hợp lý để mình bắt đầu rồi đúng không?”* Bản năng tâm lý con người cực kỳ khó khước từ quy luật **có qua có lại** (*reciprocity*): khi thấy bạn thiện chí tặng thêm một đặc quyền hỗ trợ, rồi lại thêm một món nữa gỡ tiếp nút thắt thứ hai, khách hàng gần như cảm thấy mình mắc nợ thiện tình và tự nguyện ký hợp đồng với bạn.
 
-Nếu bạn còn nhớ từ chương "Cắt tỉa và Xếp chồng" (Trim and Stack), từng hạng mục bàn giao đó giờ đây đang được biến thành vũ khí và tung ra vào thời điểm hoàn hảo nhất. Dù sao thì chúng ta cũng sẽ cung cấp tất cả những **bonuses** này cho họ, nhưng việc xếp chồng các **bonuses** này từng cái một sẽ làm gia tăng mạnh mẽ cảm nhận về giá trị của offer.
+Nhìn lại danh sách các phương tiện bàn giao ở chương *Cắt tỉa & Xếp chồng* mà xem: từng mảnh ghép giờ đây đã hóa thành từng viên đạn chiến thuật được lên nòng sẵn để tung ra đúng thời khắc quyết định! Đằng nào khi khách vào học/sử dụng dịch vụ, chúng ta cũng trao toàn bộ những công cụ ấy cho họ; nhưng nghệ thuật tách lớp và bồi từng món `Bonus` đúng nhịp làm giá trị cảm nhận của `Offer` tăng vọt gấp nhiều lần.
 
-### **Các Gạch Đầu Dòng Về Quà Tặng Kèm (Bonus)**
+#### **11 Nguyên tắc vàng khi thiết kế Quà tặng kèm (`Bonus Bullets`)**
 
-Mặc dù vậy, vẫn có một số nguyên tắc cốt lõi bạn cần ghi nhớ khi tặng kèm quà tặng (Bonus):
+Khi đóng gói và giới thiệu chuỗi `Bonuses`, hãy luôn tuân thủ 11 nguyên tắc thực chiến sau:
 
-1. Luôn luôn kèm theo quà tặng (bạn có thể sử dụng gói quà tặng gạch đầu dòng mà chúng ta đã phác thảo ở cuối Mục III).
-2. Đặt cho chúng một cái tên đặc biệt chứa đựng lợi ích ngay trong tiêu đề.
-3. Cho khách hàng biết:
-   a) Món quà này giải quyết vấn đề của họ như thế nào.
-   b) Nó là gì.
-   c) Bạn đã phát hiện ra nó thế nào, hoặc bạn phải trải qua những gì để tạo ra nó.
-   d) Nó sẽ giúp cải thiện cuộc sống hoặc trải nghiệm của họ cụ thể ra sao theo hướng:
-   i) Nhanh hơn, dễ dàng hơn, hoặc tốn ít công sức/sự đánh đổi hơn (Value Equation – Phương trình giá trị).
-4. Cung cấp bằng chứng (có thể là số liệu thống kê, khách hàng cũ, hoặc trải nghiệm cá nhân) để chứng minh món quà này thực sự giá trị.
-5. Vẽ ra một bức tranh tâm trí thật sinh động về cuộc sống của họ khi *giả định* rằng họ đã sử dụng nó và đang tận hưởng những lợi ích đó.
-6. Luôn gán một mức giá cụ thể cho các món quà và đưa ra lý do hợp lý cho mức giá đó.
-7. Các công cụ (tools) và danh sách kiểm tra (checklists) luôn hữu ích hơn các khóa đào tạo bổ sung (vì công sức và thời gian bỏ ra ít hơn, nên giá trị mang lại cao hơn. Value Equation vẫn là vua).
-8. Mỗi món quà nên giải quyết một mối bận tâm/rào cản cụ thể trong đầu khách hàng tiềm năng về lý do tại sao họ nghĩ mình không thể hoặc sẽ không thành công (bonus phải chứng minh rằng niềm tin đó là sai lầm).
-9. Món quà này cũng có thể là thứ mà họ sẽ nhận ra một cách logic rằng họ cần tiếp theo. Bạn muốn giải quyết vấn đề tiếp theo của họ ngay cả trước khi họ chạm trán với nó.
-10. Giá trị của các món quà tặng kèm phải làm lu mờ giá trị của **Core Offer** (Gói sản phẩm cốt lõi). Về mặt tâm lý, khi bạn tiếp tục cộng dồn các ưu đãi, khoảng cách giữa giá bán và giá trị cảm nhận sẽ ngày càng giãn rộng. Nó cũng ngầm truyền tải một thông điệp tiềm thức rằng: *Core Offer chắc chắn phải cực kỳ giá trị*, vì nếu đây chỉ là quà tặng kèm, thì sản phẩm chính phải khủng đến thế nào nữa, đúng không? (Thực tế không hẳn vậy, nhưng bạn hoàn toàn có thể tận dụng điểm mù tâm lý này để làm cho **Grand Slam Offer** của mình trở nên hấp dẫn đến mức khó cưỡng).
-11. Bạn có thể gia tăng hơn nữa giá trị của quà tặng bằng cách áp dụng tính khan hiếm (**Scarcity**) và tính khẩn cấp (**Urgency**) cho chính những món quà đó (kỹ thuật này sẽ nhân đôi sức mạnh cho ưu đãi của bạn).
+1. **Luôn luôn có `Bonuses` đi kèm** (bạn có thể tách trực tiếp từ chính tổ hợp các gói giải pháp đã xây dựng ở cuối Phần III).
+2. **Đặt cho từng món `Bonus` một cái tên riêng thật cuốn hút**, cài thẳng lợi ích nhận được ngay trên tiêu đề.
+3. **Khi giới thiệu từng món `Bonus`, hãy nói rõ 4 ý:**
+   - **a)** Món quà này liên quan trực tiếp tới nỗi đau/vấn đề nào của họ;
+   - **b)** Cụ thể nó là cái gì;
+   - **c)** Bạn đã khám phá ra nó qua trải nghiệm xương máu nào, hoặc đã phải đổ bao nhiêu công sức để đúc kết nên nó;
+   - **d)** Nó sẽ cải thiện cuộc sống hay trải nghiệm của họ cụ thể ra sao — giúp mọi thứ **nhanh hơn, dễ hơn, tốn ít mồ hôi công sức và sự đánh đổi hơn** tới mức nào (luôn bám sát *Phương trình Giá trị*!).
+4. **Đưa ra bằng chứng xác thực** (một con số thống kê, câu chuyện kết quả của một khách hàng cũ, hoặc trải nghiệm thực tế của cá nhân bạn) để chứng minh món quà này thực sự đắt giá.
+5. **Vẽ ra bức tranh sống động trong tâm trí khách hàng** về cảnh cuộc sống của họ sẽ nhẹ nhõm, sung sướng ra sao *khi giả định* họ đã cầm công cụ này trên tay và đang tận hưởng thành quả của nó.
+6. **Luôn gắn một mức giá quy đổi cụ thể (`Price Tag`) cho từng món `Bonus`** và giải thích hợp lý vì sao nó xứng đáng với con số đó.
+7. **Ưu tiên Công cụ & Bảng kiểm (`Tools & Checklists`) hơn là tặng thêm các khóa học dài lê thê!** Vì biểu mẫu, công cụ dùng ngay đòi hỏi ít thời gian và công sức tiêu thụ hơn hẳn việc phải ngồi cày thêm hàng chục giờ video bài giảng — nên theo *Phương trình Giá trị*, giá trị cảm nhận của chúng cao hơn gấp bội!
+8. **Mỗi món `Bonus` phải nhắm bắn hạ đúng một nỗi lo / rào cản cụ thể** đang vang lên trong đầu khách hàng tiềm năng khiến họ nghi ngờ mình không làm nổi (món `Bonus` sinh ra để chứng minh nỗi sợ ấy đã bị vô hiệu hóa hoàn toàn).
+9. **Hoặc đón đầu đúng “nhu cầu hợp lý kế tiếp” (`Next Logical Need`)** mà khách hàng sẽ sớm nhận ra mình cần ngay sau khi giải quyết xong vấn đề chính. Hãy gỡ sẵn bài toán tiếp theo cho họ trước cả khi họ kịp đụng phải nó!
+10. **Tổng giá trị của dàn `Bonuses` cộng lại nên vượt qua (làm lu mờ) cả mức giá của `Core Offer`.** Về mặt tâm lý, khi bạn xếp chồng hết món quà giá trị này tới món quà giá trị khác, độ chênh lệch Giá cả – Giá trị càng giãn rộng không phanh. Đồng thời, nó còn gieo vào tiềm thức người mua một suy luận ngầm cực mạnh: *“Nội mấy món quà tặng kèm thôi mà đã khủng cỡ này, thì gói sản phẩm chính (`Core Offer`) hẳn phải đắt giá khủng khiếp lắm!”* (Thực tế chưa chắc đã phải vậy, nhưng thiên kiến nhận thức ấy sẽ biến `Offer` của bạn trở nên hấp dẫn không sao cưỡng nổi).
+11. **Bơm doping cho `Bonuses` bằng cách gắn thêm Sự khan hiếm (`Scarcity`) và Tính cấp bách (`Urgency`) vào chính từng món quà tặng!** Đây là kỹ thuật nâng cấp biến đòn bẩy `Bonuses` thành vũ khí hạng nặng:
+    - **a) `Bonuses` kết hợp Sự khan hiếm (`Scarcity`):**
+      - *Mẫu 1:* *“Chỉ những thành viên đăng ký chương trình XYZ mới được cấp quyền truy cập bộ Bonus #1, #2, #3 — đây là những tài sản nội bộ chúng tôi tuyệt đối không bao giờ mở bán lẻ hay chia sẻ ở bất kỳ nơi nào khác.”*
+      - *Mẫu 2:* *“Tôi chỉ còn dư đúng 3 tấm vé cuối cùng tham dự sự kiện huấn luyện trực tuyến trị giá `5,000 USD`; nếu anh/chị đăng ký chương trình hôm nay, tôi sẽ tặng kèm luôn 1 trong 3 tấm vé cuối cùng ấy hoàn toàn miễn phí.”*
+    - **b) `Bonuses` kết hợp Tính cấp bách (`Urgency`):**
+      - *Mẫu:* *“Nếu anh/chị hoàn tất đăng ký ngay trong hôm nay, tôi sẽ tặng kèm miễn phí gói công cụ XYZ vốn đang bán lẻ với giá `1,000 USD`. Tôi dành riêng phần quà này vì luôn muốn tưởng thưởng xứng đáng cho những người quyết đoán hành động nhanh.”*
+    - **c) Lưu ý ranh giới tinh tế giữa hai nhóm trên:** Hai mẫu đầu không trói buộc về đồng hồ thời gian, mà nhấn mạnh *đặc quyền độc quyền về số lượng/kênh tiếp cận* (mua gói này mới có thứ người ngoài không mua nổi). Trong khi đó, mẫu gắn với tính cấp bách xoáy thẳng vào hành động *ngay trong ngày hôm nay* — bước qua ngày mai là món quà ấy bốc hơi vĩnh viễn. Khác biệt nhỏ nhưng hiệu ứng chốt đơn cực sắc!
 
-a) Quà Tặng Kèm Gắn Liền Với Tính Khan Hiếm (Scarcity)
+#### **`Bonuses` Đẳng Cấp Cao Thủ — Mượn Sản Phẩm & Dịch Vụ Của Doanh Nghiệp Khác**
 
-<u>Phiên bản 1:</u> Chỉ những ai đăng ký chương trình XYZ mới có quyền truy cập vào Bonus #1, #2, #3 – những thứ chưa từng được bán hoặc xuất hiện ở bất cứ đâu ngoài chương trình này.
+Bạn hoàn toàn có thể đàm phán với các doanh nghiệp khác để họ trao tặng miễn phí sản phẩm hoặc dịch vụ của họ vào làm `Bonuses` trong gói `Offer` của bạn — đổi lại, họ được tiếp cận miễn phí tệp khách hàng chất lượng cao của bạn! Với đối tác, đó là kênh marketing kéo khách mới tốn `0 đồng` quảng cáo; còn với bạn, đó là kho quà tặng giá trị thực tế cao mà chi phí bỏ ra cũng bằng `0 đồng`. Các chủ doanh nghiệp khác rất sẵn lòng gật đầu hợp tác vì bạn đang dẫn thẳng tới cửa nhà họ tệp người mua đã được sàng lọc sức mua kỹ nhất — chính là khách hàng đã rút ví của bạn. Miễn họ không phải đối thủ cạnh tranh trực tiếp giẫm chân lên mảng của bạn, nước cờ liên minh này giúp bạn ghi điểm uy tín tuyệt đối, tích lũy sẵn thiện tình giới thiệu chéo khách hàng (*referral IOUs*) trong tương lai, đồng thời bơm giá trị `Offer` phình to ngay lập tức. Khi kết nối đủ một mạng lưới đối tác như vậy, chỉ riêng tổng giá trị tiền tươi thóc thật khách tiết kiệm được từ rổ quà tặng liên kết đã thừa sức bù đắp toàn bộ học phí/giá bán gói `Offer` của bạn!
 
-<u>Phiên bản 2:</u> Tôi chỉ còn 3 vé tham dự sự kiện ảo trị giá 5,000 USD của mình; nếu bạn mua chương trình này ngay bây giờ, bạn sẽ nhận được một trong 3 chiếc vé cuối cùng đó như một phần quà tặng kèm.
+*Ví dụ thực tế:* Giả sử tôi mở một phòng khám chuyên khoa trị liệu đau nhức cơ xương khớp, tôi có thể bắt tay với một cơ sở trị liệu massage uy tín gần đó để họ tài trợ `1–2` buổi massage miễn phí đưa vào gói `Offer` của tôi. Chưa dừng lại ở đó, tôi tiếp tục đi gõ cửa kết nối thêm:
 
-b) Quà Tặng Kèm Gắn Liền Với Tính Khẩn Cấp (Urgency)
+- ... Một bác sĩ nắn chỉnh cột sống (*chiropractor*) tặng 2 buổi thăm khám nắn chỉnh miễn phí (**Trị giá `100 USD`**)
+- ... Một thương hiệu thực phẩm dinh dưỡng kháng viêm tặng phiếu ưu đãi mua hàng (**Tiết kiệm `50 USD`**)
+- ... Một đơn vị cung cấp đai nẹp chỉnh hình và lót giày y khoa tặng gói chiết khấu riêng (**Tiết kiệm `150 USD`**)
+- ... Một câu lạc bộ thể thao ngay cuối phố tặng 1 buổi tập cùng huấn luyện viên cá nhân kèm 1 tháng bơi lội miễn phí tại hồ bơi tiêu chuẩn (**Trị giá `100 USD`**)
+- ... Một nhà thuốc địa phương tặng chương trình ưu đãi mua thực phẩm/thuốc hỗ trợ hàng tháng (**Tiết kiệm `100 USD/tháng`**)
+- ... Thậm chí nhân bản mô hình này lên nhiều nhà cung cấp cùng mảng (chẳng hạn ký liên kết với `10` phòng khám cột sống trong thành phố, mỗi bên tặng 1 buổi trải nghiệm miễn phí — thế là gói `Offer` của tôi nghiễm nhiên có hẳn `10` buổi nắn chỉnh miễn phí!).
+- ... V.v.
 
-<u>Phiên bản 1:</u> Nếu bạn mua ngày hôm nay, tôi sẽ tặng kèm miễn phí món quà XYZ vốn có giá thông thường là 1,000 USD. Tôi làm điều này vì tôi muốn thưởng cho những người ra quyết định hành động ngay.
+Bây giờ thử cộng sổ mà xem: nếu gói liệu trình chính tại phòng khám của tôi thu phí `400 USD`, thì **nội tổng giá trị thực tế của rổ quà tặng miễn phí từ các đối tác cộng lại ĐÃ VƯỢT XA con số `400 USD` ấy rồi!**
 
-c) Hy vọng bạn có thể nhận ra những điểm khác biệt tinh tế ở đây. Hai ví dụ đầu tiên không bị giới hạn bởi thời gian. Chúng khẳng định rằng nếu bạn mua chương trình, bạn sẽ nhận được những thứ mà bình thường bạn không thể có được. Trong khi đó, quà tặng kèm có tính khẩn cấp lại gắn liền với hành vi mua hàng *ngay trong ngày hôm nay*, và nếu họ không mua hôm nay, họ sẽ mất đi những món quà đó. Sự khác biệt nhỏ nhưng rất đáng lưu tâm.
+Và nếu nhiêu đó vẫn chưa đủ làm bạn phấn khích, thì đây mới là tuyệt kỹ của một “bậc thầy Jedi” thực thụ: hãy đàm phán xin cho khách hàng của bạn **mức chiết khấu độc quyền theo nhóm (`Group Discount`)** *đồng thời* đàm phán luôn **khoản hoa hồng giới thiệu (`Affiliate Commission`) chảy thẳng về túi bạn**! Đó chính xác 100% là mô hình chúng tôi đã triển khai tại công ty thực phẩm bổ sung của mình (*Prestige Labs*). Các chủ phòng gym hoặc vận động viên đại diện hợp tác cùng *Prestige Labs* được trao mã giảm giá độc quyền `30%` toàn bộ sản phẩm trên bảng giá niêm yết cho hội viên của họ; chưa hết, chính người chủ phòng gym/vận động viên ấy còn được chia thêm `40%` hoa hồng trên toàn bộ doanh thu thực thu sau chiết khấu!
 
-### **Quà Tặng Cấp Độ Nâng Cao – Sản Phẩm và Dịch Vụ Của Người Khác**
+Một cấu trúc kinh tế ba bên cùng thắng tuyệt đối (*Win-Win-Win*): hội viên cuối mua được sản phẩm xịn rẻ hơn `30%` so với tự lên website hãng mua lẻ; đối tác giới thiệu kiếm thêm dòng tiền thụ động hậu hĩnh nhờ đi phát mã quà tặng độc quyền; còn công ty sản xuất thu về khách hàng mới đều đặn mà không tốn một xu rủi ro quảng cáo trả trước!
 
-Bạn hoàn toàn có thể thuyết phục các doanh nghiệp khác cung cấp sản phẩm và dịch vụ của họ làm quà tặng kèm cho bạn, đổi lại bạn sẽ quảng bá thương hiệu của họ tới khách hàng của bạn một cách miễn phí. Đây là chiến lược marketing 0 đồng cho họ, và là nguồn sản phẩm giá trị cao 0 đồng cho bạn. Các doanh nghiệp sẵn sàng làm điều này vì bạn đang mang thương hiệu của họ tiếp cận trực tiếp với nhóm khách hàng tiềm năng chất lượng nhất – chính là khách hàng của bạn. Miễn là họ không phải là đối thủ cạnh tranh trực tiếp, bạn vừa ghi điểm, vừa tích lũy được những lời hứa hẹn giới thiệu khách hàng (referral IOUs) trong tương lai, lại vừa gia tăng giá trị cho **Offer** của mình ngay lập tức. Nếu bạn thiết lập đủ các mối quan hệ kiểu này, bạn có thể bù đắp toàn bộ chi phí sản phẩm nhờ vào khoản tiết kiệm và những món quà tặng có giá trị thực tế cao.
+Nếu bạn theo kịp mạch tư duy này, bạn sẽ thấy mỗi món `Bonus` liên kết giờ đây biến thành một mũi tên trúng hai nguồn thu cho doanh nghiệp của bạn: **gián tiếp** giúp khách hàng gật đầu mua `Core Offer` dễ như trở bàn tay, và **trực tiếp** đẻ thêm dòng tiền hoa hồng thuần khiết từ các đối tác trả cho luồng khách bạn gửi sang!
 
-Ví dụ – nếu tôi sở hữu một phòng khám chuyên điều trị đau nhức, tôi có thể thỏa thuận để một chuyên gia xát-xa (massage) tặng tôi 1-2 buổi xoa bóp miễn phí để đưa vào gói **Offer**. Chưa hết, tôi có thể nhận thêm:
+Quay lại ví dụ phòng khám trị liệu đau nhức giá `400 USD` ở trên, giả sử ta đàm phán thêm cơ chế hoa hồng giới thiệu với từng đối tác trong liên minh như sau:
 
-...một bác sĩ thần kinh cột sống (chiropractor) tặng tôi hai buổi nắn chỉnh miễn phí. (Trị giá: 100 USD)
+- ... Phòng khám cột sống trích trả bạn `100 USD` trên mỗi khách hàng cầm phiếu qua thăm khám
+- ... Hãng thực phẩm kháng viêm biếu tặng thực phẩm miễn phí định kỳ cho bạn (quá ngon!)
+- ... Công ty đai nẹp & lót giày y khoa trả hoa hồng `100 USD` trên mỗi khách chuyển đổi
+- ... Câu lạc bộ thể thao tặng bạn thẻ tập VIP miễn phí HOẶC trích `50 USD` cho mỗi khách đăng ký hội viên
+- ... Nhà thuốc đối tác trích hoa hồng `100 USD` trên mỗi khách hàng mới gắn bó
 
-...một công ty thực phẩm kháng viêm giảm giá các sản phẩm của họ (Tiết kiệm: 50 USD)
+Hãy nhìn vào bảng kết quả lợi nhuận lúc này mà xem... Gói dịch vụ `400 USD` ban đầu của chúng ta giờ đây có tiềm năng mang về thêm tới **`350 USD` tiền hoa hồng cộng thêm... tức `100% lợi nhuận ròng tinh khiết`**! Vẻ đẹp kỳ diệu của liên minh đối tác nằm trọn ở đó: các doanh nghiệp vệ tinh vui vẻ chuyển tiền cho bạn mà bạn *chẳng phải tốn thêm một giọt mồ hôi vận hành nào*, ngoài việc chuyển tiếp đúng tệp khách hàng mà đằng nào bạn cũng đã bỏ chi phí thu hút về từ trước.
 
-...giảm giá cho các thiết bị nẹp chỉnh hình và đế giày y khoa (Tiết kiệm: 150 USD)
+Và nếu muốn đẩy cuộc chơi lên tầm “điên rồ” nhất: hãy ngồi xuống hướng dẫn chính các doanh nghiệp đối tác ấy dùng nguyên bộ công thức trong cuốn sách này để nâng cấp phần dịch vụ của họ thành một `Grand Slam Offer` mini — biến từng món `Bonus` trong giỏ quà của bạn trở nên đắt giá vượt xa mọi dịch vụ đại trà ngoài thị trường!
 
-...một câu lạc bộ sức khỏe địa phương tặng một buổi tập huấn luyện viên cá nhân miễn phí cùng một tháng sử dụng hồ bơi miễn phí (Trị giá: 100 USD)
+> **QUÀ TẶNG MIỄN PHÍ #8: Video Hướng Dẫn Bổ Trợ — Bậc Thầy Thiết Kế `BONUSES`**
+>
+> Có hàng vạn biến thể ứng dụng `Bonuses` để khuếch đại sức mạnh cho `Offer`: thúc đẩy khách hành động tức thì, neo giá trị sản phẩm và neo mức giá so sánh (một kỹ thuật rất ít người biết), cũng như kéo tỷ lệ đồng ý chốt đơn tăng vọt. Nếu bạn muốn đào sâu thực hành trực tiếp cùng tôi, hãy truy cập **Acquisition.com/training/offers** và chọn video **“Bonus Creation”**. Tại đó tôi cũng tặng sẵn bản **Checklist Thiết Kế Quà Tặng Kèm Miễn Phí (`Free Bonus Checklist`)** để bạn tải về áp dụng ngay cho doanh nghiệp của mình!
 
-...giảm giá thuốc từ nhà thuốc địa phương (Tiết kiệm: 100 USD/tháng)
+#### **Tóm lược hành động (`Summary`)**
 
-...lặp lại các bước trên với nhiều nhà cung cấp dịch vụ khác (ví dụ, tôi có thể liên hệ với 10 chuyên gia nắn chỉnh cột sống để mỗi người tặng một buổi miễn phí, thế là tôi đã có ngay 10 buổi nắn chỉnh miễn phí trong gói ưu đãi của mình).
+Chúng ta luôn triển khai hệ thống `Bonuses` vì chúng kéo giãn tối đa khoảng chênh lệch giữa Giá cả và Giá trị cảm nhận, thuyết phục thành công cả những khách hàng khó tính vốn định quay lưng bỏ đi. Dưới đây là 3 đầu việc hành động cụ thể dành cho bạn:
 
-...Vân vân.
+1. **Đúc kết các bảng kiểm (*checklists*), công cụ tính toán (*tools*), kho mẫu câu tham khảo (*swipe files*), kịch bản (*scripts*), biểu mẫu (*templates*)** — bất kỳ tài nguyên nào mà nếu khách tự mày mò làm từ đầu sẽ ngốn hàng đống thời gian công sức, nhưng một khi cầm bản làm sẵn của bạn thì dùng được ngay trong tích tắc. Mọi tài sản chỉ cần đầu tư chất xám/tiền bạc đúc một lần duy nhất nhưng có thể nhân bản trao tặng vô hạn lần với chi phí bằng `0` đều là ứng cử viên hoàn hảo nhất để làm `Bonus`.
+2. **Tạo thói quen ghi hình/ghi âm lại mọi buổi *workshop*, *webinar*, sự kiện trực tiếp và các cuộc phỏng vấn chuyên môn** để tích lũy vào kho tài sản số, sẵn sàng rút ra làm `Bonuses` bắn hạ từng rào cản tâm lý cụ thể của khách hàng khi cần.
+3. **Chủ động gõ cửa các doanh nghiệp lân cận (không cạnh tranh trực tiếp) phục vụ những nhu cầu kế tiếp tự nhiên của khách hàng** để đàm phán gói ưu đãi độc quyền theo nhóm kèm hoa hồng giới thiệu. Hãy tự hỏi: *“Sau khi bắt đầu sử dụng dịch vụ của mình, thứ tiếp theo khách hàng chắc chắn sẽ cần mua là gì?”* Hãy tìm tới các nhà cung cấp mảng đó và thương lượng một mức ưu đãi đặc quyền mà khách lẻ tự đi mua không bao giờ xin nổi — bởi trên bàn đàm phán, bạn đang đại diện cho tổng sức mua gộp lại của toàn bộ tệp khách hàng trong tay mình (vị thế thương lượng cực lớn!).
 
-Lúc này, nếu gói **Offer** của tôi có giá 400 USD, thì giá trị của riêng các món quà tặng miễn phí này THẬM CHÍ ĐÃ VƯỢT HƠN con số 400 USD đó rồi.
+> **Ghi chú của Tác giả:** Thâm niên thương trường của bạn càng dày, kho tàng tài sản `Bonuses` tích lũy được càng đồ sộ. Mọi tài liệu, công cụ từng tạo ra đều là vàng ròng — hãy cất giữ toàn bộ vào một “hầm chứa tài sản” (*vault*) để luôn sẵn sàng rút ra điểm xuyết vào bài chào hàng đúng lúc cần chốt hạ hợp đồng. Các sản phẩm thông tin số phát huy hiệu quả tuyệt hảo ở vai trò này vì giá trị cảm nhận cực cao, giá vốn thấp và công sức vận hành gần như bằng không ngoài thao tác cấp thêm một tài khoản truy cập. Vé tham dự sự kiện trực tuyến hay *workshop* cũng tuyệt vời không kém. Thậm chí bạn có thể tặng `1 tháng` trải nghiệm miễn phí hạng dịch vụ `VIP` cao cấp hơn (với chi phí cố định trong tầm kiểm soát) — vừa là món `Bonus` đắt giá lúc chốt đơn đầu vào, vừa đóng vai trò bàn đạp tự nhiên để `Upsell` khách hàng giữ luôn gói `VIP` ấy đóng phí định kỳ về sau... (chúng ta sẽ mổ xẻ sâu chiến lược này ở Tập kế tiếp của bộ sách).
 
-Nếu điều đó vẫn chưa đủ khiến bạn thấy phấn khích, thì đây là nước đi của một "bậc thầy Jedi": hãy đàm phán để nhận mức chiết khấu nhóm (group discount) *đồng thời* hưởng hoa hồng cho chính bạn. Đây chính xác là những gì chúng tôi đã làm với công ty thực phẩm bổ sung của mình. Các chủ phòng gym – khách hàng của chúng tôi – khi sử dụng các vận động viên được tài trợ bởi công ty thành viên Prestige Labs sẽ nhận được mức chiết khấu 30% cho các sản phẩm của chúng tôi. Không những thế, các vận động viên được tài trợ đó còn được trả 40% hoa hồng trên tổng doanh thu ròng sau khi đã áp dụng chiết khấu.
+> **Câu hỏi thường gặp: Nếu chính doanh nghiệp tôi trực tiếp cung ứng mọi thứ, làm sao phân định hạng mục nào nên giữ trong `Core Offer`, hạng mục nào nên tách ra làm `Bonus`?**
+>
+> Câu trả lời ngắn gọn nằm ở hai chữ: **Hiệu ứng Trầm trồ (`Wow Factor`)** — tức những viên ngọc quý sắc sảo mà bạn không muốn bị chìm nghỉm hay bị khách hàng lướt qua mất. Rất nhiều chủ doanh nghiệp tận tâm nhồi nhét hàng tá thứ tốt đẹp vào chung một gói dịch vụ (điều đó rất đáng quý), nhưng vì gom chung một cục nên những cấu phần đắt giá nhất lại bị lu mờ giữa đống chi tiết. Hãy nhặt ra những công cụ sắc gọn nhất, có khả năng đứng độc lập như một sản phẩm riêng lẻ, rồi tách hẳn chúng ra ngoài ánh đèn sân khấu làm `Bonuses` nổi bật! Quy tắc này đặc biệt đúng với những tài liệu dung lượng ngắn gọn nhưng hàm lượng chất xám cô đọng cực cao — như một bản *checklist* hay sơ đồ *infographic* đúc kết toàn bộ quy trình trên một trang giấy. Nếu đem bán lẻ tấm sơ đồ lộ trình ra mắt sản phẩm với giá hàng nghìn USD, khách hàng có thể đắn đo thấy mỏng quá chưa đáng tiền; nhưng khi tách riêng nó ra làm một món `Bonus` tặng kèm đặc biệt, giá trị cảm nhận của nó lại tỏa sáng rực rỡ!
 
-Một mũi tên trúng nhiều đích cho tất cả các bên. Khách hàng của họ mua được sản phẩm với giá rẻ hơn 30% so với website chính của chúng tôi. Các đối tác được trả tiền khi tặng các mức chiết khấu độc quyền. Còn chúng tôi có thêm khách hàng mới để đổi lấy khoản hoa hồng đã chi trả. Tất cả đều thắng.
+#### **Trạm kế tiếp... (`Next Up...`)**
 
-Nếu bạn theo dõi từ đầu đến giờ, mỗi món quà tặng kèm này có thể trở thành nguồn doanh thu cho bạn theo hai cách: gián tiếp bằng cách giúp khách hàng nói LỚN ĐỒNG Ý dễ dàng hơn, và trực tiếp bằng cách đàm phán để các doanh nghiệp này trả hoa hồng cho bạn dựa trên lượng khách bạn giới thiệu đến họ.
-
-Giờ hãy cùng tính xem chúng ta kiếm được bao nhiêu tiền... Gói **Offer** 400 USD của chúng ta giờ đây có cơ hội mang về thêm 350 USD... *lợi nhuận ròng*! Đó chính là sức mạnh kỳ diệu từ những mối quan hệ hợp tác này. Các doanh nghiệp khác sẽ trả tiền cho bạn, trong khi bạn chẳng phải làm *gì cả* ngoài việc giới thiệu cho họ những khách hàng mà bạn vốn dĩ đã phải bỏ tiền túi ra để thu hút từ trước.
-
-Và nếu bạn *thực sự* muốn "chơi lớn", hãy kết hợp với các doanh nghiệp đối tác này để tạo ra một **Grand Slam Offer** bằng cách áp dụng chính xác các nguyên tắc trong cuốn sách này. Nhờ đó, bản thân mỗi món quà tặng kèm sẽ trở nên giá trị hơn rất nhiều so với một dịch vụ mang tính hàng hóa thông thường.
-
-> **Quà Tặng Miễn Phí #8: BONUS... CỦA... BONUS**
-> 
-> Có hàng triệu cách để tận dụng quà tặng kèm trong các chiến dịch **Offer** của bạn. Bạn có thể dùng chúng để thúc đẩy khách hàng hành động nhanh hơn. Bạn có thể định vị mức giá và sản phẩm (chiêu thức ít người biết). Bạn có thể khiến nhiều người gật đầu đồng ý hơn bình thường. Nếu bạn muốn cùng tôi mổ xẻ sâu hơn về chủ đề này qua một buổi học trực tiếp, hãy truy cập **<u>Acquisition.com/training/offers</u>** và chọn **“Bonus Creation”** để xem video hướng dẫn ngắn. Tôi cũng chuẩn bị sẵn một **<u>Bản Kiểm Tra Quà Tặng Miễn Phí (Free Bonus Checklist)</u>** mà tôi vẫn dùng mỗi khi thiết lập các ưu đãi. Hãy "mượn" nó cho doanh nghiệp của bạn, hoàn toàn miễn phí nhé!
-
-### **Tổng Kết**
-
-Chúng ta muốn tận dụng các món quà tặng kèm (Bonus) vì chúng làm giãn khoảng cách giữa giá trị và giá bán, đồng thời thuyết phục những khách hàng vốn định rời đi phải rút hầu bao. Chúng làm tăng vọt nhận thức của khách hàng tiềm năng về giá trị của gói **Offer**. Dưới đây là những việc bạn cần làm:
-
-1. Tạo ra các danh sách kiểm tra (checklists), công cụ (tools), bộ tài liệu mẫu (swipe files), kịch bản (scripts), biểu mẫu (templates), và bất cứ thứ gì tiêu tốn nhiều thời gian và công sức nếu tự làm từ đầu, nhưng lại cực kỳ dễ sử dụng khi đã hoàn thành. Bất cứ thứ gì bạn chỉ cần đầu tư một lần, rõ ràng tốn kém thời gian hoặc tiền bạc để tạo ra, nhưng có thể đem tặng vô thời hạn – đều là ứng cử viên hoàn hảo cho một món quà tặng kèm.
-2. Ngoài ra, hãy biến việc ghi hình lại mọi buổi workshop, hội thảo trực tuyến (webinar), sự kiện, phỏng vấn thành thói quen, sau đó sử dụng chúng làm quà tặng bổ sung (khi cần thiết để đập tan một rào cản tâm lý nào đó).
-3. Chủ động đàm phán mức chiết khấu nhóm và hoa hồng giới thiệu với các doanh nghiệp lân cận – những nơi cung cấp giải pháp cho các nhu cầu phát sinh của khách hàng sau khi họ bắt đầu hành trình với bạn. Bước tiếp theo tự nhiên họ sẽ muốn gì? Hãy đến gặp các doanh nghiệp đó, đàm phán một mức giá hời mà khách hàng tự mình không bao giờ có được (vì bạn đang đại diện cho sức mua của toàn bộ khách hàng của mình gộp lại – một sức mạnh cực kỳ lớn).
-
-> **Lưu ý từ Tác giả**: Doanh nghiệp của bạn càng hoạt động lâu năm, bạn càng có nhiều tài sản quà tặng trong tay. Tất cả những thứ đó đều rất có giá trị. Hãy cất chúng vào "kho" và giữ sẵn trong túi áo để lôi ra bất cứ lúc nào cần "chốt đơn". Các sản phẩm thông tin (information products) cực kỳ hiệu quả trong trường hợp này vì chúng có giá trị cảm nhận cao, chi phí thấp và gần như bằng không về mặt vận hành – ngoài việc cấp quyền đăng nhập bổ sung. Vé tham dự các sự kiện hoặc trải nghiệm ảo cũng hoạt động rất tốt tương tự. Điều này cũng áp dụng cho các dịch vụ cấp cao hơn có chi phí cố định, chẳng hạn như tặng ai đó dịch vụ VIP trong một tháng (đồng thời đóng vai trò là cách **Upsell** họ lên mức dịch vụ đó để duy trì dài hạn... chúng ta sẽ bàn kỹ hơn ở Sách II).
-
-> **Đâu là ranh giới giữa quà tặng kèm (Bonus) và một phần của Core Offer nếu tôi là người trực tiếp thực hiện nó?**
-> 
-> Câu trả lời ngắn gọn: **Yếu tố Wow** – nói cách khác – là thứ mà bạn không muốn bất kỳ ai bỏ lỡ. Rất nhiều lần, bạn cung cấp cho khách hàng quá nhiều "đồ chơi" (một tín hiệu tốt), khiến cho những viên kim cương quý giá bị chìm nghỉm giữa đám đông. Bạn cần chọn ra những phần đặc sắc nhất, có khả năng tự đứng vững độc lập, rồi tách chúng ra để làm nổi bật. Điều này đặc biệt đúng với những nội dung ngắn gọn nhưng có chất lượng hoặc giá trị cực cao. Các danh sách kiểm tra (checklists) hoặc đồ họa thông tin (infographics) có thể cô đọng lượng lớn thông tin vào một không gian nhỏ gọn. Sẽ có lúc khách hàng thấy không đáng bỏ ra nhiều tiền chỉ để mua một bản đồ ra mắt sản phẩm (ví dụ vậy), nhưng nếu nó xuất hiện dưới dạng một món quà tặng kèm, giá trị cảm nhận của nó sẽ tăng vọt.
-
-### **Tiếp Theo Là Gì...**
-
-Chúng ta đã có trong tay **Core Offer**. Chúng ta đang trình bày nó theo cách gia tăng tính khan hiếm (**Scarcity**) và tính khẩn cấp (**Urgency**) nhằm thổi bùng khao khát sở hữu của khách hàng. Chúng ta đã "xếp chồng" các món quà tặng kèm để nới rộng khoảng cách giữa giá bán và giá trị lên mức phi thực tế, khiến cho khách hàng phải kinh ngạc. Trạm dừng chân tiếp theo trong hành trình diệu kỳ này sẽ là giải quyết con voi lớn đang lừng lững giữa phòng... đó chính là **Rủi ro (Risk)**. Chúng ta sẽ xóa sổ hoàn toàn nó bằng một hệ thống bảo hành/hoàn tiền kết hợp, khiến khách hàng không còn bất kỳ lý do gì để từ chối mua hàng nữa.
-
+Đến đây, chúng ta đã nắm chắc `Core Offer` khác biệt độc tôn. Chúng ta đã biết cách trình diễn nó dưới áp lực của **Sự khan hiếm** và **Tính cấp bách** để thổi bùng ngọn lửa thèm khát sở hữu. Chúng ta cũng vừa xếp chồng dàn **Quà tặng kèm (`Bonuses`)** khiến độ chênh lệch Giá cả – Giá trị giãn rộng tới mức làm tan chảy mọi sự kháng cự về giá trong đầu khách hàng. Bước sang chương kế tiếp trên hành trình này, chúng ta sẽ trực diện xử lý “con voi khổng lồ” cuối cùng còn chắn ngang cửa phòng chốt sale... **Rủi ro (`Risk`)**. Chúng ta sẽ nghiền nát hoàn toàn nỗi sợ rủi ro ấy bằng hệ thống tổ hợp **Cam kết (`Guarantees`)** khiến khách hàng tiềm năng không còn sót lại bất kỳ lý do nào để chối từ!

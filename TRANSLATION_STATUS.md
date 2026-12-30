@@ -23,9 +23,9 @@
 
 ## Việc Kế Tiếp Ưu Tiên (Next Up)
 
-1. **[Ưu tiên #1 — `$100M Offers`] Rà soát & hoàn thiện từng shard bản `v2.0.1` từ Phần III đến Phần V:**
+1. **[Ưu tiên #1 — `$100M Offers`] Hoàn thiện nốt Phần V (`90-execution-your-first-100k.md`) & đồng bộ link ảnh đầu sách (`00`–`ch02`):**
    - Thư mục shard đang làm: [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) đối chiếu 1-đối-1 với [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md).
-   - Tiếp tục biên tập **Phần III: Giá trị — Tạo ra `Grand Slam Offer` (`ch06` → `ch10`)**, sau đó đến **Phần IV (`ch11` → `ch16`)** & **Phần V (`90-execution-your-first-100k.md`)**: cập nhật đường dẫn ảnh `../assets/` → `../../assets/`, chuẩn hóa phân cấp heading (`## **Phần**`, `### **Chương X: ...**`), đồng nhất thuật ngữ tiêu đề (`Grand Slam Offer`, `Nâng tầm Offer`) và cập nhật ghi chú [`notes/100M-OFFERS.md`](notes/100M-OFFERS.md).
+   - Tiếp tục biên tập **Phần V (`90-execution-your-first-100k.md`)**, đồng thời chuẩn hóa đường dẫn ảnh `../assets/` → `../../assets/` và cấp heading ở 3 shard đầu sách (`00-frontmatter-and-start-here.md`, `ch01-how-we-got-here.md`, `ch02-grand-slam-offers.md`) + cập nhật ghi chú [`notes/100M-OFFERS.md`](notes/100M-OFFERS.md) để khép lại trọn vẹn 18/18 shard của cuốn `$100M Offers`.
 2. **[Ưu tiên #1b — `$100M Offers: Lost Chapters`] Biên tập dứt điểm file ngắn (~99 dòng):**
    - Hoàn thiện [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) (sửa thẻ `<u>` đứt câu, đồng nhất số `#,###`, sửa lỗi dịch `"chapter"` → `"chương"`).
 3. **[Ưu tiên #2 — `$100M Leads` & `Bonus`] Tiền xử lý & tách shard để bắt đầu biên tập:**
@@ -37,7 +37,7 @@
 
 | Ưu tiên | Tác phẩm | Bản gốc EN | Bản dịch VI đang làm việc | Định dạng | Tiến độ tổng thể | Ghi chú chính |
 |---|---|---|---|---|---|---|
-| **1a** | **$100M Offers** | [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) | Sharded (18 phần) | **6/18 `done`** (Phần I–II), **12 `draft`** | Đã hoàn thiện Phần II (`ch03`–`ch05`); tiếp theo biên tập Phần III–V (`ch06` → `90`) & đồng bộ link ảnh `00`–`ch02` |
+| **1a** | **$100M Offers** | [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) | Sharded (18 phần) | **17/18 `done`** (Phần I–IV), **1 `draft`** | Đã hoàn thiện Phần II–IV (`ch03`–`ch16`); còn duy nhất Phần V (`90`) & đồng bộ link ảnh `00`–`ch02` |
 | **1b** | **$100M Offers: Lost Chapters** | [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) | File đơn (nhỏ) | **`draft`** | Đã xóa Copyright/số trang; còn lỗi thẻ `<u>` vỡ, số `$5.000` vs `$1,000`, dịch nhầm `"chương trình"` |
 | **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch AI v1 (4,498 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
 | **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`raw`** | Bản dịch AI v1 (350 dòng); còn 4 dòng Copyright & 2 số trang rời |
@@ -58,17 +58,17 @@
 | `ch03-pricing-commodity-problem.md` | Phần II & Chương 3: Định giá — Bài toán hàng hóa thông thường (`Commodity`) | `done` | 2 | Đã biên tập hoàn chỉnh, chuẩn hóa heading `## Phần II` / `### Chương 3`, bảng biểu & link ảnh `../../assets/` |
 | `ch04-pricing-starving-crowd.md` | Chương 4: Định giá — Tìm kiếm thị trường phù hợp (Đám đông đói khát) | `done` | 3 | Đã biên tập hoàn chỉnh, bổ sung câu dịch sót, sửa lỗi số thập phân/thẻ `<u>` & link ảnh `../../assets/` |
 | `ch05-pricing-charge-what-its-worth.md` | Chương 5: Định giá — Hãy định giá xứng đáng với giá trị | `done` | 3 | Đã biên tập hoàn chỉnh, sửa hội thoại & đại từ, chuẩn hóa số thập phân & link ảnh `../../assets/` |
-| `ch06-value-equation.md` | Phần III & Chương 6: Phương trình Giá trị (`The Value Equation`) | `draft` | 2 | Đổi `"GIA SẢN ƯU ĐÃI"` ở tiêu đề Phần III về chuẩn `Grand Slam Offer`; đổi link ảnh `../../assets/` & chuốt câu chữ |
-| `ch07-free-goodwill.md` | Chương 7: Thiện ý miễn phí (`Free Goodwill`) | `draft` | 0 | Chuẩn hóa heading `### Chương 7` & chuốt câu chữ ngắn gọn |
-| `ch08-thought-process.md` | Chương 8: Tư duy xây dựng (`The Thought Process`) | `draft` | 2 | Đồng nhất tiền tố tiêu đề Phần III; đổi link ảnh `../../assets/` & chuốt câu chữ |
-| `ch09-problems-and-solutions.md` | Chương 9: Tạo `Grand Slam Offer` Phần I — Vấn đề & Giải pháp | `draft` | 4 | Dịch `VALUE OFFER` ở tiêu đề chương; đổi link ảnh `../../assets/` & chuốt câu chữ |
-| `ch10-trim-and-stack.md` | Chương 10: Tạo `Grand Slam Offer` Phần II — Cắt tỉa & Xếp chồng | `draft` | 2 | Đổi link ảnh `../../assets/`, đồng nhất thuật ngữ `Fulfillment` / `Trim & Stack` & chuốt câu chữ |
-| `ch11-enhancing-the-offer.md` | Phần IV & Chương 11: Nâng tầm `Grand Slam Offer` — Tổng quan 5 đòn bẩy | `draft` | 6 | Chuẩn hóa cặp dấu `**` lồng nhau ở tiêu đề Phần IV & Ch.11; đổi link ảnh `../../assets/` & chuốt câu chữ |
-| `ch12-scarcity.md` | Chương 12: Nâng tầm `Offer` — Sự khan hiếm (`Scarcity`) | `draft` | 1 | Đồng nhất tiêu đề `Nâng tầm Offer` (hiện là `TỐI ƯU HÓA OFFER`), sửa lỗi chính tả `"Khang Hiếm"`, đổi link ảnh `../../assets/` |
-| `ch13-urgency.md` | Chương 13: Nâng tầm `Offer` — Tính cấp bách (`Urgency`) | `draft` | 1 | Đồng nhất tiêu đề `Nâng tầm Offer`, đổi link ảnh `../../assets/` & chuốt câu chữ |
-| `ch14-bonuses.md` | Chương 14: Nâng tầm `Offer` — Quà tặng kèm (`Bonuses`) | `draft` | 1 | Đổi link ảnh `../../assets/`, kiểm tra thuật ngữ `Core Offer` / `Bonuses` & chuốt câu chữ |
-| `ch15-guarantees.md` | Chương 15: Nâng tầm `Offer` — Cam kết (`Guarantees`) | `draft` | 2 | Sửa lỗi gõ `NÂNG TẤM ƯU ĐÃI`, `"Các Loại Chính Sức Bảo Đảm"`, đổi `"bảo hành"` → `"cam kết"` theo Glossary, dọn 84 thẻ `<u>`, đổi link ảnh `../../assets/` |
-| `ch16-naming.md` | Chương 16: Nâng tầm `Offer` — Đặt tên (`Naming`) | `draft` | 3 | Đồng nhất tiêu đề `Nâng tầm Offer` (hiện là `TĂNG CƯỜNG OFFER`), đổi link ảnh `../../assets/` & chuốt câu chữ |
+| `ch06-value-equation.md` | Phần III & Chương 6: Giá trị `Offer` — Phương trình Giá trị (`The Value Equation`) | `done` | 4 | Đã biên tập hoàn chỉnh, chuẩn hóa heading `## Phần III` / `### Chương 6`, chèn đủ 4 ảnh (`03-00`, `03-06-00`..`02`) & link `../../assets/` |
+| `ch07-free-goodwill.md` | Chương 7: Thiện ý miễn phí (`Free Goodwill`) | `done` | 0 | Đã biên tập hoàn chỉnh, chuẩn hóa heading `### Chương 7` & dọn thẻ `<u>` |
+| `ch08-thought-process.md` | Chương 8: Giá trị `Offer` — Quá trình tư duy (`The Thought Process`) | `done` | 2 | Đã biên tập hoàn chỉnh, đồng nhất tiêu đề `Giá Trị Offer`, số thập phân `4.4` & link ảnh `../../assets/` |
+| `ch09-problems-and-solutions.md` | Chương 9: Giá trị `Offer` — Tạo ra `Grand Slam Offer` Phần I: Vấn đề & Giải pháp | `done` | 4 | Đã biên tập hoàn chỉnh, đặt đúng vị trí 2 ảnh Brooke Castillo (`03-09-02`, `03-09-03`), sửa lỗi gõ & link ảnh `../../assets/` |
+| `ch10-trim-and-stack.md` | Chương 10: Giá trị `Offer` — Tạo ra `Grand Slam Offer` Phần II: Cắt tỉa & Xếp chồng | `done` | 2 | Đã biên tập hoàn chỉnh, đồng nhất thuật ngữ `Fulfillment` / `Delivery Cube` / `Trim & Stack`, sửa lỗi dịch câu chuyện nhà hàng & link ảnh `../../assets/` |
+| `ch11-enhancing-the-offer.md` | Phần IV & Chương 11: Nâng tầm `Offer` — Tổng quan 5 đòn bẩy tâm lý | `done` | 6 | Đã biên tập hoàn chỉnh, chuẩn hóa heading `## Phần IV` / `### Chương 11` (sửa dấu `**` lồng nhau), số `0.001%` & 6 link ảnh `../../assets/` |
+| `ch12-scarcity.md` | Chương 12: Nâng tầm `Offer` — Sự khan hiếm (`Scarcity`) | `done` | 1 | Đã biên tập hoàn chỉnh, đồng nhất tiêu đề `Nâng Tầm Offer`, sửa sạch lỗi `"khang hiếm"` & lỗi dịch `"M&A"`, cập nhật link ảnh `../../assets/` |
+| `ch13-urgency.md` | Chương 13: Nâng tầm `Offer` — Tính cấp bách (`Urgency`) | `done` | 1 | Đã biên tập hoàn chỉnh, đồng nhất tiêu đề `Nâng Tầm Offer`, sửa lỗi gõ & cập nhật link ảnh `../../assets/` |
+| `ch14-bonuses.md` | Chương 14: Nâng tầm `Offer` — Quà tặng kèm (`Bonuses`) | `done` | 1 | Đã biên tập hoàn chỉnh, khôi phục 5 dòng hoa hồng liên kết bị dịch sót, đồng nhất `Core Offer` / `Splinter Stack` / `38.95 USD` & link ảnh `../../assets/` |
+| `ch15-guarantees.md` | Chương 15: Nâng tầm `Offer` — Cam kết (`Guarantees`) | `done` | 2 | Đã biên tập hoàn chỉnh, xóa sạch 84 thẻ `<u>`, sửa lỗi gõ tiêu đề, đổi toàn bộ `"bảo hành/bảo hiểm"` → `"Cam kết"` theo Glossary & link ảnh `../../assets/` |
+| `ch16-naming.md` | Chương 16: Nâng tầm `Offer` — Đặt tên (`Naming`) | `done` | 3 | Đã biên tập hoàn chỉnh, đồng nhất tiêu đề `Nâng Tầm Offer`, công thức `M-A-G-I-C`, sửa lỗi gõ/sai số (`12 tháng`) & 3 link ảnh `../../assets/` |
 | `90-execution-your-first-100k.md` | Phần V: Thực thi — `$100,000` đầu tiên của bạn & Lời kết | `draft` | 1 | Sửa lỗi gõ `"BIẾT ĐIỀU NÀY"` → `"BIẾN ĐIỀU NÀY"`, đổi link ảnh `../../assets/` & chuốt câu chữ đoạn kết |
 
 > **Phụ bản ưu tiên #1b:** [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) (L1–99, trạng thái `draft` — gỡ thẻ `<u>` vỡ, sửa số `$5.000` → `$5,000`, sửa `"chương trình"` → `"chương"`).
