@@ -1,14 +1,14 @@
 # TRANSLATION_STATUS.md — Bảng Điều Phối Tiến Độ Dịch Thuật & Biên Tập
 
 > **Branch làm việc:** `translate`
-> **Quy chuẩn bắt buộc:** [`_bmad/custom/knowledge/translation-guide.md`](_bmad/custom/knowledge/translation-guide.md) | **Quy trình phiên chat:** [`AGENTS.md`](AGENTS.md)
+> **Quy chuẩn bắt buộc:** [`_bmad/custom/knowledge/translation-guide.md`](_bmad/custom/knowledge/translation-guide.md) | **Skill thực thi:** [`.agents/skills/book-translation/SKILL.md`](.agents/skills/book-translation/SKILL.md) | **Quy tắc repo:** [`AGENTS.md`](AGENTS.md)
 
 ## Quy Ước Trạng Thái
 
-- `done` — Đã hoàn thành hiệu đính câu chữ, chuẩn hóa tiêu đề Markdown, định dạng số `#,###`, dọn rác OCR và chèn đủ ảnh minh họa.
-- `reviewed` — Đã biên tập hoàn chỉnh và vượt qua lượt kiểm duyệt độc lập (`bmad-review`).
+- `done` — Đã hoàn thành hiệu đính câu chữ, chuẩn hóa tiêu đề Markdown, định dạng số `#,###`, dọn rác OCR, chèn đủ ảnh minh họa và vượt qua `book_tools.py audit --strict` (`0 errors`).
+- `reviewed` — Đã đạt `done` và vượt qua thêm lượt kiểm duyệt độc lập (`bmad-review`).
 - `draft` — Đang biên tập dở (mới sửa sơ bộ tiêu đề/câu chữ hoặc mới xóa Copyright), cần rà soát hoàn thiện theo chuẩn.
-- `raw` — Bản dịch máy thô v1 (`c3ef972`), chưa chuẩn hóa tiêu đề `######`, chưa dọn OCR/Copyright hoặc chưa trích xuất hình ảnh.
+- `raw` — Bản dịch máy thô ban đầu, chưa chuẩn hóa tiêu đề `######`, chưa dọn OCR/Copyright hoặc chưa trích xuất hình ảnh.
 
 ---
 
@@ -24,11 +24,11 @@
 ## Việc Kế Tiếp Ưu Tiên (Next Up)
 
 1. **[Ưu tiên #1b — `$100M Offers: Lost Chapters`] Biên tập dứt điểm file ngắn (~99 dòng):**
-   - Hoàn thiện [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) (sửa thẻ `<u>` đứt câu, đồng nhất số `#,###`, sửa lỗi dịch `"chapter"` → `"chương"`).
+   - Hoàn thiện [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) đối chiếu với [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) (sửa 21 lỗi thẻ `<u>` & số `$5.000` mà `book_tools.py audit` đã chỉ ra, sửa lỗi dịch `"chapter"` → `"chương"`).
 2. **[Ưu tiên #2 — `$100M Leads` & `Bonus`] Tiền xử lý & tách shard để bắt đầu biên tập:**
    - Chạy `clean-ocr` và `bmad-shard-pro` cho [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) & [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md), trích xuất ảnh từ [`pdf/100M-LEADS-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Alex-Hormozi_en.pdf) và biên tập từng chương.
 3. **[Tùy chọn — `$100M Offers`] Chạy kiểm duyệt độc lập (`bmad-review`):**
-   - Đã hoàn tất **18/18 shard (`done`)** của [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) và đã xuất bản gộp nguyên cuốn tại [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md).
+   - Đã hoàn tất **18/18 shard (`done`, `0 audit errors`)** của [`vi/100M-OFFERS-Alex-Hormozi_vi/`](vi/100M-OFFERS-Alex-Hormozi_vi/100M-OFFERS-Alex-Hormozi_vi.md) và đã xuất bản gộp nguyên cuốn tại [`vi/100M-OFFERS-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Alex-Hormozi_vi.md).
 
 ---
 
@@ -36,22 +36,22 @@
 
 | Ưu tiên | Tác phẩm | Bản gốc EN | Bản dịch VI đang làm việc | Định dạng | Tiến độ tổng thể | Ghi chú chính |
 |---|---|---|---|---|---|---|
-| **1a** | **$100M Offers** | [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) & [`vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md`](vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1.md) | Sharded (18 phần) + File gộp | **18/18 `done` (100%)** | Đã hoàn thiện trọn bộ Phần I–V (`00` → `90`), xuất file gộp đơn nguyên cuốn & hoàn tất [`notes/100M-OFFERS.md`](notes/100M-OFFERS.md) |
-| **1b** | **$100M Offers: Lost Chapters** | [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) | File đơn (nhỏ) | **`draft`** | Đã xóa Copyright/số trang; còn lỗi thẻ `<u>` vỡ, số `$5.000` vs `$1,000`, dịch nhầm `"chương trình"` |
-| **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch AI v1 (4,498 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
-| **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`raw`** | Bản dịch AI v1 (350 dòng); còn 4 dòng Copyright & 2 số trang rời |
-| **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en.md`](en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch AI v1 (3,343 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
+| **1a** | **$100M Offers** | [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Alex-Hormozi_vi/`](vi/100M-OFFERS-Alex-Hormozi_vi/100M-OFFERS-Alex-Hormozi_vi.md) & [`vi/100M-OFFERS-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Alex-Hormozi_vi.md) | Sharded (18 phần) + File gộp | **18/18 `done` (100%)** | Đã hoàn thiện trọn bộ Phần I–V (`00` → `90`, `0 audit errors`), xuất file gộp đơn nguyên cuốn & hoàn tất [`notes/100M-OFFERS.md`](notes/100M-OFFERS.md) |
+| **1b** | **$100M Offers: Lost Chapters** | [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`draft`** | Đã xóa Copyright/số trang; còn 21 lỗi `audit` (thẻ `<u>` vỡ, số `$5.000` vs `$1,000`, dịch nhầm `"chương trình"`) |
+| **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch thô (4,498 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
+| **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`raw`** | Bản dịch thô (350 dòng); còn 4 dòng Copyright & 2 số trang rời |
+| **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en.md`](en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch thô (3,343 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
 | **4** | **Gym Launch Secrets** | [`en/Gym-Launch-Secrets-Alex_Hormozi_en/`](en/Gym-Launch-Secrets-Alex_Hormozi_en/Gym-Launch-Secrets-Alex_Hormozi_en.md) | [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi/`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) | Sharded (32 phần) | **13/32 `done`**, **3 `draft`**, **16 `raw`** | Tạm xếp sau 3 cuốn `$100M`; đã xong Mở đầu & Ch.1–11; Ch.12–14 `draft`; Ch.15–Phụ lục `raw` |
 
 ---
 
 ## Chi Tiết Từng Shard — Ưu Tiên #1: `$100M Offers`
 
-> Mọi tên file shard khớp **1-đối-1** giữa `en/100M-OFFERS-Alex-Hormozi_en/<file>` và `vi/100M-OFFERS-Alex-Hormozi_vi_v2.0.1/<file>`.
+> Mọi tên file shard khớp **1-đối-1** giữa `en/100M-OFFERS-Alex-Hormozi_en/<file>` và `vi/100M-OFFERS-Alex-Hormozi_vi/<file>`.
 
-| Shard File | Nội dung | Trạng thái | Ảnh đã chèn | Ghi chú cần xử lý ở bản `v2.0.1` |
+| Shard File | Nội dung | Trạng thái | Ảnh đã chèn | Ghi chú hoàn thiện |
 |---|---|---|---|---|
-| `00-frontmatter-and-start-here.md` | Mở đầu, Lời cảm ơn, Mục lục & Bắt đầu từ đây | `done` | 1 | Đã đồng bộ link ảnh `../../assets/` & toàn bộ tên Phần/Chương tại Mục lục |
+| `00-frontmatter-and-start-here.md` | Mở đầu, Lời cảm ơn, Mục lục & Bắt đầu từ đây | `done` | 1 | Đã đồng bộ link ảnh `../../assets/`, dọn sạch thẻ `<u>` & toàn bộ tên Phần/Chương tại Mục lục |
 | `ch01-how-we-got-here.md` | Phần I & Chương 1: Cách chúng ta đến được đây | `done` | 4 | Đã chuẩn hóa heading `## Phần I` / `### Chương 1`, số `1,500,000 USD` / `4,400,000 USD`, sửa lỗi dấu `_` lẻ & 4 link ảnh `../../assets/` |
 | `ch02-grand-slam-offers.md` | Chương 2: Grand Slam Offers | `done` | 2 | Đã chuẩn hóa heading `### Chương 2` / `####`, sửa ký tự lỗi OCR (*"khoảnh khắc"*), nối dòng đứt & 2 link ảnh `../../assets/` |
 | `ch03-pricing-commodity-problem.md` | Phần II & Chương 3: Định giá — Bài toán hàng hóa thông thường (`Commodity`) | `done` | 2 | Đã biên tập hoàn chỉnh, chuẩn hóa heading `## Phần II` / `### Chương 3`, bảng biểu & link ảnh `../../assets/` |
@@ -70,7 +70,7 @@
 | `ch16-naming.md` | Chương 16: Nâng tầm `Offer` — Đặt tên (`Naming`) | `done` | 3 | Đã biên tập hoàn chỉnh, đồng nhất tiêu đề `Nâng Tầm Offer`, công thức `M-A-G-I-C`, sửa lỗi gõ/sai số (`12 tháng`) & 3 link ảnh `../../assets/` |
 | `90-execution-your-first-100k.md` | Phần V: Thực thi — `100,000 USD` đầu tiên của bạn & Lời kết | `done` | 1 | Đã biên tập hoàn chỉnh, sửa lỗi gõ `"BIẾT ĐIỀU NÀY"`, chuẩn hóa heading `## Phần V`, dọn thẻ `<u>` & link ảnh `../../assets/` |
 
-> **Phụ bản ưu tiên #1b:** [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi_v2.md) (L1–99, trạng thái `draft` — gỡ thẻ `<u>` vỡ, sửa số `$5.000` → `$5,000`, sửa `"chương trình"` → `"chương"`).
+> **Phụ bản ưu tiên #1b:** [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) (L1–99, trạng thái `draft` — gỡ thẻ `<u>` vỡ, sửa số `$5.000` → `$5,000`, sửa `"chương trình"` → `"chương"`).
 
 ---
 

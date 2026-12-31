@@ -22,10 +22,6 @@ Ngay sau khi thâu tóm, họ sẽ cắt bỏ các kênh mang lại khách hàng
 
 Khi ông ấy phân tích các con số, mọi thứ lại càng trở nên hiển nhiên hơn. Đó chính là Nguyên lý Pareto (80/20) được nâng lên một tầm cao mới. 20% khách hàng tạo ra 80% doanh thu. Nếu bạn thay thế 80% khách hàng còn lại bằng toàn những 'cá mập' chi mạnh tay đó, bạn sẽ nhân 5 (5x) quy mô doanh nghiệp. Đây không phải là chuyện nhỏ, đặc biệt là với các tập đoàn quy mô tỷ đô. Tôi tự hỏi làm thế nào mình có thể áp dụng phương pháp này cho toàn bộ danh mục đầu tư của chúng tôi. Kể từ đó, nó đã trở thành một cột trụ trong phương pháp gia tăng giá trị (VAM - Value Acceleration Method) tại acquisition.com.
 
-Copyright © 2021 by ACQUISITION.COM LLC. KHÔNG ĐƯỢC PHÉP SAO CHÉP, PHÂN PHỐI.
-
-1
-
 ## **Tìm Kiếm Khách Hàng Đúng Chuẩn**
 
 Trước đó, tôi đã đề cập đến việc chọn đúng thị trường (market). Đó là một quyết định chiến lược kinh doanh cực kỳ quan trọng. Lựa chọn một chân dung khách hàng mục tiêu (avatar) hoàn hảo chính là một nhánh nhỏ nằm trong quyết định lớn lao đó. Đây là lúc chúng ta cần phải đào sâu hơn, làm rõ chính xác mình đang phục vụ ai, và quan trọng hơn hết là: *chúng ta không phục vụ ai*.
@@ -50,20 +46,9 @@ Có bốn bước để thiết lập quy trình này. Tôi sẽ phác ở bên
 
    - a) _Nói ngôn ngữ của chân dung khách hàng mới._ Hãy thẳng thắn nêu rõ các yêu cầu đối với khách hàng của bạn. Định hướng toàn bộ hoạt động quảng cáo (Paid Ads/Content) nói trực diện vào họ. Bạn sẽ đẩy lùi được những khách hàng tồi và thu hút những khách hàng chất lượng. Ngừng bán hàng cho bất kỳ ai không đáp ứng đúng yêu cầu về khách hàng lý tưởng của bạn.
 
-Copyright © 2021 by ACQUISITION.COM LLC. KHÔNG ĐƯỢC PHÉP SAO CHÉP, PHÂN PHỐI.
-
-2
-
 Nghiêm túc đấy, hãy dừng lại đi. Sau đó, dồn toàn lực vào các kênh mang lại tệp khách hàng chất lượng này.
 
    - b) Tái cấu trúc Quy trình Bán hàng (Sales Process). Xem xét điều gì đã khiến những khách hàng tốt hơn này quyết định mua hàng. Lần ngược lại (reverse-engineer) quy trình mua hàng mà những khách hàng xuất sắc nhất của bạn đã trải qua. Sau đó, chủ động tái tạo lại quy trình đó.
-
-
-
-Copyright © 2021 by ACQUISITION.COM LLC. KHÔNG ĐƯỢC PHÉP SAO CHÉP, PHÂN PHỐI.
-
-3
-
 
 
 **Dưới đây là những gì đã xảy ra sau khi chúng tôi thực hiện điều đó.** Chúng tôi đã hoàn thành từ bước một đến bước ba. Chúng tôi tiến hành khảo sát. Sàng lọc ra những khách hàng chi tiêu mạnh nhất. Tìm ra điểm chung của họ. Và rồi thực hiện hành động. Hãy xem kết quả dưới đây:
@@ -81,13 +66,7 @@ Copyright © 2021 by ACQUISITION.COM LLC. KHÔNG ĐƯỢC PHÉP SAO CHÉP, PHÂN
 
 ## **Kết quả từ bước 1-3 về hành vi mua hàng của khách hàng:**
 
-Sau khi phân tích dữ liệu, chúng tôi nhận thấy 78% khách hàng tốt nhất của mình đã tiêu thụ <u>ÍT NHẤT HAI nội dung dạng dài (long form content)</u> _trước_ khi quyết định mua hàng. Điều này đồng nghĩa với việc nếu 
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-4 
-
-chúng tôi chốt sale qua điện thoại với những ai chưa từng làm điều này, tỷ lệ chốt thành công sẽ thấp hơn hẳn.
+Sau khi phân tích dữ liệu, chúng tôi nhận thấy 78% khách hàng tốt nhất của mình đã tiêu thụ <u>ÍT NHẤT HAI nội dung dạng dài (long form content)</u> _trước_ khi quyết định mua hàng. Điều này đồng nghĩa với việc nếu chúng tôi chốt sale qua điện thoại với những ai chưa từng làm điều này, tỷ lệ chốt thành công sẽ thấp hơn hẳn.
 
 **Bước 4b: Tái tạo ngược quy trình mua hàng. Hành động:** Đội ngũ của tôi sau đó đã tái hiện lại trải nghiệm mua hàng "lý tưởng" này. Kể từ thời điểm đó, chúng tôi chủ động "nhồi" hai nội dung giá trị cao dạng dài vào hành trình của mọi **Lead** (Khách hàng tiềm năng). Đồng thời, chúng tôi đẩy mạnh tổng sản lượng **Content** (Nội dung) sản xuất ra. Chưa hết, chúng tôi còn tổng hợp danh sách các nội dung "đỉnh cao nhất mọi thời đại" để trang bị cho đội ngũ sales. Họ sẽ tự tay chọn ra 2 đến 3 nội dung phù hợp nhất để gửi cho từng **Prospect** (Khách hàng triển vọng). Bằng cách đó, chúng tôi _buộc_ họ phải đi qua đúng cái phễu mua hàng đã từng tạo ra những khách hàng xuất sắc nhất. Lưu ý: Đây không phải là những bài pitch bán hàng trá hình, mà hoàn toàn là nội dung trao giá trị trước (value-in-advance content) một cách chân thành. (Hy vọng bài viết này cũng vậy).
 
@@ -109,15 +88,7 @@ Nói cho bạn dễ hình dung, các đối thủ cạnh tranh của Gym Launch 
 
 Khi bạn thu hẹp phạm vi tập trung, ngắn hạn bạn sẽ phục vụ ít khách hàng hơn. Điều này đồng nghĩa doanh thu có thể sụt giảm trong chốc lát (do chi phí chuyển đổi). Nhưng về lâu dài, bạn sẽ gặt hái biên lợi nhuận và tỷ lệ giữ chân bền vững hơn rất nhiều. Trừ khi bạn định bỏ cuộc, bằng không hà cớ gì lại không chọn giải pháp dài hạn đúng đắn?
 
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-5 
-
 **Cách áp dụng chương trình này để kiếm thêm nhiều **Leads** chất lượng cao *ngay lập tức***
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-6 
 
 Bạn có ba việc phải làm ngay sau chương trình này để <u>gia tăng lượng **Leads**: Đầu tiên, khảo sát</u> khách hàng hiện tại của bạn. Tiếp theo, dùng dữ liệu đó để xác định những đặc điểm nào là dấu hiệu dẫn dắt (leading indicators) của nhóm khách hàng giá trị cao. Cuối cùng, sử dụng thông tin này để tinh chỉnh thông điệp quảng cáo (**messaging**), đồng thời thiết kế lại một quy trình sales dành riêng cho họ.
 
@@ -126,8 +97,3 @@ Về lâu dài, chiến lược này sẽ vừa nâng cao chất lượng lẫn 
 Phát triển kinh doanh suy cho cùng chỉ xoay quanh hai việc: bán hàng cho nhiều khách hàng hơn hoặc làm cho mỗi khách hàng có giá trị cao hơn. Chương trình này giải quyết trọn vẹn cả hai. Bạn có thêm khách hàng nhờ **Marketing** được cá nhân hóa sâu sắc. Và bạn tối đa hóa giá trị từng khách hàng bằng cách chỉ tập trung bán hàng cho phân khúc đỉnh nhất. Nghe có vẻ như đang "gian lận" vì nó quá hiển nhiên. Nhưng phần tuyệt vời nhất ở đây là – *chẳng ai thèm làm cả*. Làm chuẩn bước này sẽ đóng vai trò như một đòn bẩy nhân đôi sức mạnh cho toàn bộ nội dung còn lại trong cuốn sách này.
 
 Giờ thì chúng ta đã rõ mình đang săn lùng ai rồi chứ? Liệu còn cách nào khác để scale (mở rộng quy mô) chân dung khách hàng (**avatar**) của chúng ta nữa không? Ngắn gọn là – Có. Và chúng ta sẽ cùng mổ xẻ nó trong chương tiếp theo.
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-7
-

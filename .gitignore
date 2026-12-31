@@ -1,3 +1,21 @@
+# IDE & OS
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
+# Environment & secrets
 .env
+.env.*
+
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Legacy translation chunk caches & scratch outputs
+cache/
+chunks_cache_*/
+_bmad-output/
