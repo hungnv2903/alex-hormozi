@@ -66,8 +66,6 @@ _<u>OceanofPDF.com</u>_
 
 _“It’s hard to be poor with leads bangin’ down your door” - Hormozi family jingle_ 
 
-
-
 You have to sell stuff to make money. It seems simple enough, but everyone tries to skip to the ‘make money’ part. It doesn’t work. I tried. You need _all_ the pieces. You need the stuff to sell - an offer. You need people to sell it to - leads. Then you gotta get those people to buy it - sales. Once you put all those in place, _then_ you can make money _._ 
 
 My first book, _$100M Offers,_ covers the first step and gives you the _stuff_ . It answers the age old question _“What should I sell?.”_ Answer - an offer so good people feel stupid saying no. But strangers can only buy your stuff if they know you exist. This takes leads. “Leads” mean a lot of different things to a lot of different 
@@ -119,10 +117,6 @@ To answer a question I got after releasing my first book: "Why do your books loo
 $100M Leads is about getting strangers to show interest in the stuff you sell. And once I transfer that skill to you, it’s your turn to use it. 
 
 With that out of the way…let's get rich, shall we? 
-
-
-
-
 
 _<u>OceanofPDF.com</u>_ 
 
@@ -294,8 +288,6 @@ A few minutes later, I asked with anticipation, “Was that a sale??”
 
 “Yep.” _Dang, she is a pro_ . 
 
-
-
 _I even snapped a picture of Leila closing our first sale because it felt so momentous._ 
 
 Within days, we were doing $1000 per day in online fitness sales. We also got the cash up front with almost no risk of refunds. _This was working_ . But, we were still _way_ short of the $150,000. 
@@ -382,8 +374,6 @@ In the next 30 days, we made $215,000 _in profit_ . We covered the $150,000 in r
 
 I found the processing records from May-June 2017, the month it all happened: 
 
-
-
 We finished that first year at $6,820,000 in revenue. The next calendar year we did $25,900,000 in revenue and $17,000,000 in profit. Yea, _tens of millions_ . It was insane. Like, nuts. The company continues to this day with 4500+ gym locations and counting. And no one is more surprised than me. Something I made actually worked... _finally_ . 
 
 In 2018 we started Prestige Labs to sell supplements through our gym client base. We used Prestige Labs and the gyms as an affiliate network to generate weight loss leads for each other. In 2019, we started ALAN. A new type of software company that worked leads for local businesses. In 2020, we founded Acquisition.com as a holding company for our business interests. In 2021, we sold 75% of ALAN to a bigger company. I’m not allowed to say for how much, but ALAN did $12,000,000 in revenue in the prior twelve months. So you can use your imagination. We sold 66% of our supplement and gym licensing business to American Pacific Group at a $46,200,000 valuation. And that was after taking $42,000,000 in owner pay over the first 4 years. 
@@ -393,8 +383,6 @@ I share this because I can still hardly believe it. All this was because of a gi
 ###### **Important Disclaimer** 
 
 Knowing how to get leads saved my business, my reputation, and likely my life. It was the only way I stayed afloat. It was the reason I kept getting second, third, fourth, and fifth chances. 
-
-
 
 I advertised a lot of different things, in a lot of different ways. I advertised to get member leads for local gyms. I advertised to get online weight loss leads for Leila. I advertised to get gym owner leads to sell business services. I advertised to get affiliate leads for our supplement company. I advertised to get agency leads for our software. And so on. Getting leads has been my _get out of jail free_ card with no expiration date. And at this point, it’s faded and worn with use. 
 
@@ -409,8 +397,6 @@ _<u>OceanofPDF.com</u>_
 ###### **The Problem This Book Solves** 
 
 _“Leads, lots of leads.”_ 
-
-
 
 ###### **You have a problem:** 
 
@@ -436,8 +422,6 @@ That’s it. I grow our portfolio companies with this exact framework. _$100M Le
 
 - 4) Reliably (think ‘from lots of places’). 
 
-
-
 ###### **Bottom line** : All else being equal…when you double your leads, <u>you double your business.</u> 
 
 This book shows you how to transform your business into a leadgetting machine. Once you apply its models, you _instantly_ increase lead flow. And, like cash flow, when leads flow, it’s hard not to make money. This book will solve your “not getting enough leads” problem for good. 
@@ -460,11 +444,7 @@ I don't sell coaching, masterminds, courses, or anything like that… I invest. 
 
 But don’t believe me yet... _we just met_ . 
 
-
-
 ###### **My Business Model** 
-
-
 
 ###### <u>My business model is simple:</u> 
 
@@ -510,17 +490,11 @@ So, we go from getting your first lead all the way to building a $100,000,000+ l
 
 ###### <u>Section V: We wrap up with a one-page advertising plan you can use to get more leads</u> _<u>today</u>_ <u>.</u> 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 #### **Section II: Get Understanding** 
 
 ###### _Advertising. Simplified._ 
-
-
 
 In this section, we cover three things to make sure advertising does exactly what we want it to do. 
 
@@ -535,8 +509,6 @@ _<u>OceanofPDF.com</u>_
 _“If you cannot explain something in simple terms, then you don’t understand it.”_ 
 
 - _Dr. Richard Feynman, Nobel Prize Winner in Physics_ 
-
-
 
 I’ll let you in on a little secret. This book started because somebody asked me what a lead was. You’d think it would be simple, but I couldn’t give a straight answer. And after six months of trying to figure it out, I was more confused than before. It became clear _I didn't know as much about leads as I thought_ . My search for a _clear_ definition of “a lead” snowballed into the massive project that became _$100M Leads._ All this to say, we’ve got to agree on what the heck a lead is before we dive head first into getting them... 
 
@@ -579,8 +551,6 @@ _<u>OceanofPDF.com</u>_
 ###### **Engage Your Leads: Offers and Lead Magnets** 
 
 _“I don’t do drugs. I am drugs” - Salvador Dali_ 
-
-
 
 _April 2016._ 
 
@@ -652,15 +622,9 @@ Seeing Leila’s calendar stacked with appointments filled me with joy. _It’s 
 
 I learned an important lesson. _They didn't want my webinar. But they did want my case study._ This accidental discovery showed me how getting leads actually works…you have to _give people something they want._ The best part is - it’s easier than you think. 
 
-
-
 ###### **Lead Magnets Get Leads to Engage** 
 
-
-
 **Offers** are what you promise to give in exchange for something of value. Often, a business promises to give its product or service in exchange for money. This is a _core offer._ If you advertise your core offer, then you go straight for the sale–the direct path to money. Advertising your core offer might be all you need to get leads to engage. Try this way first. 
-
-
 
 Sometimes, though, people want to know more about your offer before they buy. This is common for businesses that sell more expensive stuff. If that’s you, then you’ll often get more leads to engage by advertising with a lead magnet first. A **lead magnet** is a <u>complete solution to a narrow problem. It’s typically</u> a lower-cost or free offer to see who is interested in your stuff. And, once solved, it reveals another problem _solved by your core offer_ . This is 
 
@@ -671,8 +635,6 @@ Think of it like salty pretzels at a bar. If somebody eats the pretzels, they’
 So your lead magnet should be valuable enough on its own that you _could_ charge for it. And, after they get it, they should want _more_ of what you offer. This gets them one step closer to buying your stuff. _<u>A person who pays with their time now is more likely to pay with their money later.</u>_ 
 
 Good lead magnets get more engaged leads and customers than a core offer alone, and do it for less money. So let’s make a lead magnet, shall we? 
-
-
 
 ###### **Seven Steps To Creating an Effective Lead Magnet** 
 
@@ -698,10 +660,6 @@ Here’s a simple example we can walk through together…this book is a lead mag
 
 The first step is picking the problem to solve. I use a simple model to figure this out. I call it the Problem-Solution cycle. You can see it below. 
 
-
-
-
-
 Every problem has a solution. Every solution reveals more problems. This is the never-ending cycle of business (and life). And, smaller problem-solution cycles sit inside larger problemsolution cycles. So how do we pick the right problem to solve? 
 
 We start by picking a problem that’s narrow _and_ meaningful. Then, solve it. And, like we just learned, when we solve one problem, a new problem reveals itself. Here comes the important part- _if we can solve that new problem with our core offer, we’ve got a winner._ This is because we solve this new problem _in exchange for money._ That’s it. Don’t overthink it. 
@@ -717,8 +675,6 @@ There are three types of lead magnets and each offers a different type of soluti
 First, if your audience has a problem they don’t know about, your lead magnet would make them aware of it. Second, you could solve a recurring problem for a short amount of time with a sample 
 
 or trial of your core offer. Third, you can give them one step in a multi-step process that solves a bigger problem. All three solve one problem and reveal others. So your three types are: 1) Reveal Problems, 2) Samples and Trials, and 3) One Step Of A Multi-Step Process. 
-
-
 
 - 1) **Reveal Their Problem** . Think “diagnosis.” These lead magnets work great when they reveal problems <u>that get worse the longer you wait.</u> 
 
@@ -736,8 +692,6 @@ or trial of your core offer. Third, you can give them one step in a multi-step p
 
    - Example: Food, cosmetics, medicine, or any other _consumable_ s. Consumables, by nature, have limited uses and solve recurring problems... with recurring use. So single serving, “fun sized,” etc. samples are great lead magnets. It’s how Costco sells more food than other stores–they give out samples! 
 
-
-
 - 3) **One Step Of A Multi-Step Process** . When your core offer has steps, you can give one valuable step for free and the rest when they buy. This works great when your core offer solves a more complex problem. 
 
    - Example: This book. I help you get to $1,000,000+ per year in profit. Then you’ll have new problems we can help you solve, and scale from there. 
@@ -750,11 +704,7 @@ and sacrifice of doing it all. So you offer financial services to solve all that
 
 <u>Action Step: Pick how you want to solve your narrowly defined</u> problem. 
 
-
-
 ###### **Step 3: Figure out how to deliver it** 
-
-
 
 There are unlimited ways to solve problems. But my favorite lead magnets solve them with: software, information, services, and physical products. And each of those works great with the three types of lead magnets from step two. I’ll show you what I’ve done to attract gym owners using each lead magnet type. 
 
@@ -782,8 +732,6 @@ I make as many versions of a lead magnet as I can and rotate them. This keeps th
 
 ###### **Step 4: Test What To Name It** 
 
-
-
 David Ogilvy said, “When you have written your headline, you have spent 80 cents of your (advertising) dollar.” What that means is, five times more people read your headline than any other part of 
 
 your promotion. They read it and make a snap decision to read further… or not. Like Ogilvy hints, leads have to notice your lead magnet _before_ they can consume it. Like it or not, this means how we present it matters more than anything. For example, improving the headline, name, and display of your lead magnet can 2x, 3x, or 10x your engagement. It’s _that_ important. Besides, if no one shows interest in your lead magnet, no one will ever know how good it is. You can’t leave it to chance. So listen up. Here’s what you do next - **<u>you test</u>** <u>.</u> 
@@ -792,15 +740,9 @@ The three things you’ll want to test are the headline, the image(s), and the s
 
 ###### **<u>Headline Tests</u>** 
 
-
-
 <u>Round I: Advertising</u> ✔ vs. Promotion 
 
-
-
 <u>Round II: Advertising vs. Leads</u> ✔ 
-
-
 
 <u>Round III: Marketing vs. Leads</u> ✔ 
 
@@ -808,31 +750,21 @@ The three things you’ll want to test are the headline, the image(s), and the s
 
 ✔ Real vs. Cartoon 
 
-
-
 ###### **<u>Subheadlines</u>** 
 
 Round I: 
-
-
 
 “How to get more people to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
 Round II: 
 
-
-
 How to get more strangers to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
 ###### **<u>Round III:</u>** 
 
-
-
 “How to get as many leads as you darn well please” “How to get strangers to want to buy your stuff” ✔ 
 
 **<u>Round IV:</u>** 
-
-
 
 “Get strangers to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
@@ -849,10 +781,6 @@ And if you have any following at all, you can run polls like these. You don't ne
 Bonus Points: If people respond to the poll _<u>and</u>_ ask when they can get their hands on it, you have a mega winner. 
 
 ###### **Step 5: Make it easy for them to consume** 
-
-
-
-
 
 People prefer to do things that take less effort. So if we want more people to take us up on our lead magnet, and consume it, we gotta make it easy. You can see 2x, 3x, and even 4x+ increases in take rates _and_ consumption simply by making it easier to consume. 
 
@@ -910,8 +838,6 @@ _“Our Black Friday promotion ends at midnight. There are only four hours left.
 
 _“Through Friday, I’ll also throw in a free hat to anyone who buys more than three books. So if you wanna look slick in an Acquisition.com hat, buy now.”_ 
 
-
-
 **c) Fraternity Party Planner (my favorite) - Make Up A Reason** . Fraternities don’t need a reason to party - but they sure make up some doozies. “John got his wisdom teeth removed…kegger!” “Margherita Monday!” “Toga Tuesdays” “Thirsty Thursday!” etc. Your reason doesn’t even have to make sense, _and it will still_ get more people to act. In fact, Harvard ran an experiment showing that people were more likely to let someone cut in line _if they only gave a reason_ . The number of people that let others cut _increased_ if the reason made sense (like scarcity and urgency). But _any reason_ still works better than _no reason_ . So I always try to include one. Think ‘the stuff you say’ after the word _because_ . Examples: 
 
 - _Because…_ moms know best. 
@@ -968,23 +894,15 @@ So, more people show interest in our stuff. We make more money from them. And we
 
 We’ve armed ourselves with a powerful lead magnet. Now, I’ll show you the four ways we can advertise it. In other words, now that we have “the stuff,”–we gotta tell people about it. Let’s get some leads. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 #### **Section III: Get Leads** 
 
 _The Core Four Advertising Methods._ 
 
-
-
 We get engaged leads by letting people know about our stuff. And there are two types of people we let know: people who know us and people who don’t. And there are two paths of letting them know about it: one-to-one and one-to-many. Those combine into the four basic ways one person can let other people know about anything. Let’s break down how we can use those four ways to get us leads. 
 
 ###### **Two Types of Audiences: Warm and Cold** 
-
-
 
 **Warm audiences** are _people who gave you permission to contact them._ Think “people who know you” - aka - friends, family, followers, current customers, previous customers, contacts, etc. 
 
@@ -994,15 +912,11 @@ The difference matters because it changes _how_ we advertise to them.
 
 ###### **Two Ways To Communicate: One to One (Private), One to Many (Public)** 
 
-
-
 We can contact people 1-to-1 or 1-to-many. Another way of thinking about this is private or public communication. Private communication is when only one person gets a message at a time. Think “phone call” or “email.” If you announce something publicly, many people can get it at the same time. Think “social media posts” or “billboards” or “podcasts.” 
 
 Now, automation can make this _seem_ confusing. Don’t let it. Automation just means some of the work is done by machines. The nature of the communication stays the same. Email, for instance, is one-to-one. Emailing a 10,000 person list “once” is more like oneto-one _really fast_ by a machine. Automation, which we cover later, is one of the many ways we can get leads on steroids. Like audiences, the difference between public and private communication matters because they change _how_ we advertise. 
 
 ###### **Section III Outline: Get Leads** 
-
-
 
 Combining warm and cold audiences with 1-to-1 and 1-to-many leads us to the only four ways we can let anyone know about anything: the core four. I combined them below for you. 
 
@@ -1020,10 +934,6 @@ Once you do, you will have your own “get out of jail free” card to carry aro
 
 So if you aren’t getting as many leads as you want, you’re not doing the core four with enough skill or with enough volume. We cover all this stuff in lots of detail. How they work. How to do them. When to do them. And show how to measure your progress along the way. This simplifies the overly confused world of advertising into four core _<u>actions</u>_ <u>. Either do them and get as many</u> leads as you darn well please, or get crushed by those who do. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#1 Warm Outreach** 
@@ -1031,8 +941,6 @@ _<u>OceanofPDF.com</u>_
 How To Reach Out To People You Know 
 
 _“The world belongs to those who can keep doing without seeing the result of their doing.”_ 
-
-
 
 _May 2013. Starting out._ 
 
@@ -1058,12 +966,6 @@ Only six people said yes. Six. Two high school friends. One college friend. And 
 
 I emailed everyone fitness plans and we got to work. We texted during the week to keep tabs on progress. Thankfully, they were all friends of mine, so they gave it their all. They encouraged me more than anyone in the beginning. A decade later, I still have their before and after pictures. 
 
-
-
-
-
-
-
 And this is where the decision to skip business school started coming back to haunt me. A few months into this, I was less sure of myself. My ‘pile’ of money didn’t look as big without new money coming in every month. And it started turning into a real problem. So, after twelve weeks of the “pay a charity period,” I asked them to pay me instead. I was the charity now. Ha. I worried they’d be upset to pay me instead, but they didn’t seem to mind. 
 
 Once they got results, I asked them to send their friends over. To my surprise, I got another five or six clients from their referrals. I asked the referrals to pay me directly. Again, none of them minded. That little business made about $4000 per month and replaced the income from my first job. It gave me enough money to live on (and some). My savings started to grow again. Sigh of relief. 
@@ -1075,8 +977,6 @@ So if you’re starting, you don’t need a lot. All you need is a tax ID, a ban
 But, that last part - a way to communicate with people - is the most important part. It's how you get leads. So even though I had no idea I was doing warm reach outs, one of the _core four,_ it’s how I got my first leads. I _still_ get leads this way (just with bigger numbers). And I’ll show you how you can too. 
 
 ###### **How Warm Reach Outs Work** 
-
-
 
 Warm reach outs are when you make one-to-one contact with your warm audience - aka - the people who know you. It’s the cheapest and easiest way to find people interested in the stuff you sell. It’s super effective–and most businesses don’t do it. Don’t be like most businesses. Also, you _do_ have a warm audience, even if you don’t know it. Everybody knows somebody. So your personal contacts are the easiest place to start. 
 
@@ -1112,8 +1012,6 @@ Warm reach outs are a fantastic way to get your “First Five Clients” _For an
 
 **(Step 1) “But I don’t have any leads…” → Everyone Has A List** 
 
-
-
 You know other humans. Let me prove it to you. 
 
 - Grab your phone. Inside you have contacts. _Each contact has subscribed to communication from you_ . They have given you the means _and permission_ to contact them. 
@@ -1148,8 +1046,6 @@ And you will reach out to them up to three times. Once per day for three days* o
 
 *Once per week with physical mail. 
 
-
-
 **(Step 5): “What do I say when they respond?” → Act like a human.** 
 
 _Now we can break the ice without sounding icky._ 
@@ -1176,15 +1072,11 @@ The **ACA** framework is great because it helps you talk to anyone. It just so h
 
 People love talking about themselves. So let them. They also love to be complimented, so do that too. And if people feel good when talking to you, they’ll like and trust you more. _You want people to like and trust you more._ Besides, it’s solid practice to find the good in everyone anyway. Speaking of practice, this will take practice. And that’s OK. 
 
-
-
 **(Step 6) “How do I know if they’re interested?” → Make them an offer.** 
 
 Get through a ‘normal’ amount of conversation. Think 3-4 exchanges if on the phone or messaging and 3-4 minutes if in person. Then, you’ll make them an offer to see if they’re interested. 
 
 When I make an offer from scratch, I refer to the value equation. If you’re wondering ‘what’s the value equation?’ - it was the core concept of my first book _$100M Offers._ Value, as I define it, has four elements: 
-
-
 
 1) Dream Outcome: what the person wants to happen, the way they want it to happen 
 
@@ -1218,8 +1110,6 @@ So let’s do just that with a real-life offer:
 
 _...By the way, do you know anybody who is_ (describe their struggles) _looking to_ (dream outcome) _in_ (time delay) _? I’m taking on five case studies for free, because that’s all I can handle. I just want to get some testimonials for my service/product. I help them_ (dream outcome) _without_ (effort and sacrifice). _It works. I even guarantee people get_ (dream outcome) _or I work with them until they do. I just had a girl named XXX work with me_ (dream outcome) _even though she_ (describe the same struggle your contact has). _I also had another guy who_ (dream outcome) _and it was his first time. I’d just like more testimonials to show it works across different scenarios. Does anyone you like come to mind?_ (Pause if on the phone) …and if they say no… _Haha, well…does anyone you_ _<u>hate come to mind?</u>_ (ha) This helps break any awkwardness. 
 
-
-
 There’s an important feature here. _<u>We’re not asking them to buy anything. We’re asking if they know anyone</u>_ <u>. And of the people who</u> say yes, most say _they_ are interested. This entire thing is engineered to boost _their_ perceived likelihood of achievement. It’s why we show struggles _and_ results from people like them who have struggles like theirs. But, we let _them_ connect the dots. Since you didn’t ask them to buy anything, you don’t come off as pushy. Some people will show interest in your stuff. Some will refer you to those who might. Some will do both. In all three outcomes, you win. And you win _without pushing anything on anyone._ 
 
 If you have even less time or space to deliver it, just use the value elements back to back: 
@@ -1228,13 +1118,7 @@ _I help_ (ideal customer) _get_ (dream outcome) _in_ (time period) _without_ (ef
 
 Note: These work well for emails, texts, direct messages, calls, and in-person. Just fill in the blanks. 
 
-
-
-
-
 **(Step 7) “How do I get them to say yes?” → Make it easy for them to say yes. Make it free.** 
-
-
 
 After people show interest, make your offer easy to say yes to. I like to start with the easiest offer enhancer in the world - FREE: 
 
@@ -1243,8 +1127,6 @@ And don’t try to look advanced if you’re not. <u>People aren’t dumb.</u> J
 _Since I’m only taking on five people, I can give you all the attention you need to get brag-worthy results. And I’ll give it all for free so long as you promise to: 1) Use it 2) Give me feedback and 3) Leave a killer review if you think it deserves one. Does that sound fair?_ 
 
 This sets reasonable expectations upfront. And boom. Now, you’re just helping people for free. Winning. 
-
-
 
 My recommendation - whenever you launch a new product or service - <u>make the first five free. The exact number matters less</u> than knowing why you benefit from it. Here’s why: 
 
@@ -1270,11 +1152,7 @@ And if that’s not awesome enough, free customers can make you money in three o
 
 - 3) Their testimonials bring in paying customers. 
 
-
-
 So no matter what, you win. 
-
-
 
 ###### <u>What if they say no?</u> 
 
@@ -1290,13 +1168,7 @@ they don’t buy from you, they’ll give you the ammo to get the next person to
 
 And remember, failure is a requisite for success. It’s part of the process. So rack up failures as fast as you can. Get them out of the way to start paying down your “no tax.” If you get thousands of nos, you will get your yeses, I promise. I always tell myself: Yeses give me opportunity. Nos give me feedback. Either way, I win. 
 
-
-
-
-
 **(Step 8) “What Do I Do Once I’ve Reached Out To Everyone?” → Start Back At The Top** 
-
-
 
 After reaching out to all the leads on one platform, switch to the platform you have the second most leads on. After you reach out to those leads, go to the platform you have the third most leads on and so forth. 
 
@@ -1308,11 +1180,7 @@ So, let’s make our first dollar.
 
 **(Step 9) “But I can’t work for free forever…” → Start Charging.** 
 
-
-
 This is important. This is your litmus test to know when you’re “good enough” to charge. _<u>Once people start referring, start charging.</u>_ When that happens, swap out _‘… free…’_ in the script above to _‘80% off_ for the next five’. Then ‘ _60% off_ for the next five.’ Then ‘ _40% off_ for the next five,’ and so forth. The “I increase my prices every five” rule also adds urgency because prices _actually_ go up. And if you’re curious, you don’t have to stop raising your price. Feel free to keep raising it by 20% every five until you find your sweet spot. It’s your business. You can do what you want. Charge more as you get more experienced - a nice reward. 
-
-
 
 **(Step 10) “But what do I do from here?” →Keep your list warm.** 
 
@@ -1342,11 +1210,7 @@ I’ll end step 10 here because I break down this “give-ask” process in the 
 
 Now let’s look at this in ten lines because it took ten pages to get here. 
 
-
-
 ###### **Benchmarks: How well am I doing?** 
-
-
 
 Warm reach outs should get about one in five contacts to engage. So one hundred warm reach outs should get about twenty replies. Of the twenty who reply, another one in five _ish_ will take you up on your free offer. So, four people. Of the four who take your free offer now, you should be able to convert _one_ into some sort of paid offer later. Hooray - money. 
 
@@ -1364,10 +1228,6 @@ $2000/wk x 52 weeks = $104,000…bingo.
 
 Which, as of this writing, is still two times the median household income in the US. Not bad. 
 
-
-
-
-
 You’ll learn more in the first ten days of _doing_ 100 reach outs than you did from everything you’ve ever read or watched. Get that 
 
 learning done as fast as you can. Remember, _we want to get rich, not just “get by.”_ 
@@ -1380,17 +1240,11 @@ The first is time. When you're starting out, getting new customers should take t
 
 The second limiter is the number of people who know you. You’ll eventually “run out.” Don’t worry though. We can get more. A lot more. Now we _add_ the second of the core four advertising activities: posting free content. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#2 Post Free Content Part I** 
 
 How To Build An Audience To Get Engaged Leads _No one’s ever complained about getting too much value._ 
-
-
 
 _January 2020_ 
 
@@ -1436,8 +1290,6 @@ I saw another headline. _“With an Insane $3.5 Billion Worth, Dwayne Johnson’
 
 Dwayne “The Rock” Johnson was now a multi-billionaire. And he never even talked about business! _What am I doing wrong?_ 
 
-
-
 _A few months later… at a famous friend’s house…_ 
 
 Up to this point, I stayed behind the scenes for the most part. I did not want to be famous. I wanted to be rich. And I succeeded at that. But seeing these successes chipped away at my beliefs. Could building a personal brand be _that_ powerful? Simple answer - yes. But, I wanted my privacy… 
@@ -1470,8 +1322,6 @@ Simple. Not easy. Over the next six months I put out _ten times_ the content. An
 
 ###### **How Building An Audience Works - You Post Great Free Content** 
 
-
-
 Warm reach outs don’t get a lot of engaged leads for the time we invest. If we want to reach ten people, we have to repeat ourselves ten times. Lots of effort. By posting free content, we can say it once and reach all ten. So, posting free content can get a lot more engaged leads for the time we invest. Hooray. 
 
 The people who think it’s valuable become part of your warm audience. If they think other people will find it valuable, they share it. And if the people they share it with like it, they become part of your warm audience too. Rinse and repeat. The sharing can go on infinitely.  The more they share your stuff, the larger your warm audience gets. And once in a while, you’ll make them an offer. If your offer has enough value, they’ll take it. When they do, you make money. And the bigger the audience, the more money you make _._ Look at it this way: 
@@ -1491,8 +1341,6 @@ That being said - A bigger audience means more engaged leads. More engaged leads
 This chapter covers only two topics. First, we demystify audiencegrowing content by showing it’s all made of the same basic units. A content unit has three components - Hook, retain, and reward. Second, how linking basic units together will make audiencegrowing content for any platform or media type. The next chapter (Post Free Content Part II) shows you how to weaponize this content to make money. But for now, you can’t monetize content until you know how to make it. 
 
 ###### **The Content Unit - Three Components** 
-
-
 
 All audience-growing content does one thing - it rewards the people consuming it. And a person can only get rewarded by the content if they: 
 
@@ -1516,8 +1364,6 @@ Let’s dive into each of the things we do to create a content unit. This way yo
 
 **1) Hook:** They cannot be rewarded unless we first get their attention. 
 
-
-
 _The objective_ : We give them a reason to redirect their attention from whatever they are doing towards us. If we do that, we’ve hooked them. The effectiveness of your hook is measured by the percentage of people who start consuming your content. So if you hook attention well, _many_ people will have a reason to consume your content. If you do a poor job, _few_ people will have a reason to consume your content. Remember, this is a competition for attention. We have to beat every alternative they have to win theirs. Make yourself the best option. 
 
 We increase the percentage of people who pick our content by picking _topics_ they find interesting, _headlines_ that give them a 
@@ -1540,8 +1386,6 @@ It’s a simple story other people can relate to. This makes it an interesting t
 
 - b) <u>Recent Past: Do stuff, then talk about what you did (or what</u> happened). Any time you speak with somebody, there’s a chance your audience can get value from it. Look at your calendar for the last week. Look at all your meetings. Look at all your social interactions. Look at all your conversations with warm reach outs. _There’s gold in these conversations_ . Tell stories from them that would serve your audience. For example: 
 
-
-
    - i) This tweet came from a meeting I had with a portfolio CEO that was just copying the same offer everyone else in his market was making and was getting subpar results. 
 
    - ii) This means taking notes, recordings, and other records to make that stuff easy to access. But it also means a free, easy, and valuable stash of content. 
@@ -1557,8 +1401,6 @@ It’s a simple story other people can relate to. This makes it an interesting t
 - e) <u>Manufactured: Turn your ideas into reality.</u> Pick a topic people find interesting. Then, learn about it, make it, or do it. Then, show it to the world. This costs the most time and effort since you have to create the experience versus talking about one you already had. But, it can have the biggest payouts. 
 
    - i) Example manufactured experience: _I lived on $100 for a month. Here’s how._ Now I don’t live that way, but I could manufacture that experience then make content about it. 
-
-
 
 **Action Step** : Life happens–profit by sharing yours. 
 
@@ -1606,8 +1448,6 @@ A meta-analysis of news revealed headline components that drove the most interes
 
 ###### <u>Format example:</u> 
 
-
-
 This meme communicates the point better than I can with words. All four images above are…well…images. But, they have a different look and feel. This is because formatting depends on the audience you want to hook _and_ the platform your audience is on. 
 
 <u>Bottom Line: You’ve gotta make your content look like</u> _what they expect will reward them._ Otherwise, no matter how good it is, betterlooking content will hook them before yours even has a chance. 
@@ -1618,13 +1458,9 @@ This concludes the “hook” step of our content unit. _Always_ following these
 
 ###### **2) Retain** 
 
-
-
 My favorite driver of retention is _curiosity_ . It’s my favorite because, if done correctly, people will wait _years._ People want to know what happens… _next_ . For example, I get messages daily, for years now, about when I will release a book on sales. 
 
 My favorite way to get the audience curious is to embed questions in their minds. Unresolved questions can be explicit or implicit. You can directly ask the question. Or, the question can be implied. My three favorite ways to embed questions are: lists, steps, and stories. 
-
-
 
 - a) <u>Lists: Lists are things, facts, tips, opinions, ideas, etc. presented</u> one after the other. Good lists in free content also follow a theme. Think “Top 10 Mistakes” or “5 Biggest Money Makers” and so on. Giving the number of listed items in your headline, or in the first few seconds of your content, tells people what to expect. And in my experience, this retains more of the audience's attention for longer. 
 
@@ -1658,8 +1494,6 @@ You can use lists, steps, and stories on their own or interweave them. For examp
 
 ###### **3) Reward** 
 
-
-
 Anyone can think of cool hooks and organize their content using lists, steps, or stories. But the real question is - is it good? Does it satisfy the reason they watched to begin with? Does it make people want to share it? <u>How good your content is depends on how often it rewards your audience in the time it takes them to consume it. Think</u> _value per second_ . For example, the same person who gets bored three seconds into a ten-second video may also binge a 900-page book. And that same person may binge a television series for eight hours straight. So there is no such thing as too long, only _too boring_ . 
 
 Now, we can’t guarantee a specific reward. But, we can increase the chance reward happens by: 
@@ -1688,15 +1522,9 @@ If you recall from earlier, the smallest amount of material it takes to hook, re
 
 For example, a single step in a five-step list might be a content unit. When we link all five together, we have a longer piece of content. Here’s a visual to drive it home. 
 
-
-
-
-
 Shorter content hooks, retains, rewards fewer times. Longer content does it more times. And doing it more times takes more skill because you have to string more “good” content units in a row. For example, a new comedian typically will only get a few minutes on stage to perform their “bit.” Only a master comic gets an hour. It takes practice to reward attention just often enough to keep it for that long. So, start small, then build from there. Even if you start with longer content, which is fine, I suggest starting with shorter versions. You’ll 
 
 have an easier go of it. Many successful authors with epic-length novels started by writing…you guessed it…short stories. 
-
-
 
 Once you understand how to make a content unit, all you have to do is _more_ . Then, your audience will grow. And once your audience grows big enough, you may want to monetize it. I had too much to say to fit into one chapter, so we’ll talk about how to monetize the audience in the next one. 
 
@@ -1710,8 +1538,6 @@ _<u>OceanofPDF.com</u>_
 
 _“Give-give-give, give-give-give, until they ask”_ 
 
-
-
 The point of this chapter is to show you how to monetize your warm audience. First, we talk about how we can make offers and not be a spam monster - mastering the give : ask ratio. Then we’ll talk about the two offer strategies to monetize the audience. After that, I’ll talk about how to scale your output so you can grow a bigger audience faster and make even more money. Then, I’ll share a bunch of lessons I’ve learned in building my own audience that I wish I had known sooner. Finally, I’ll wrap this up with how you can take action on everything _today_ . 
 
 ###### **Mastering the Give : Ask ratio** 
@@ -1722,11 +1548,7 @@ Thankfully, the give : ask ratio has been well-studied. Television averages 13 m
 
 So what do growing platforms do? They display lots of content without many advertisements at all. In short, they give give give… give give give…give give give…give give give…maybe ask. They dramatically over give and under ask. Why? Because the more you reward your audience, the bigger it gets. So if you want to grow an audience, give far far more than you ask. 
 
-
-
 And now that I have some experience with it, I’ve got a slight tweak on the traditional give-ask strategy that puts it on steroids: _<u>Give until they ask.</u>_ 
-
-
 
 People are always waiting for you to ask for money. And when you don’t, they trust you more. They share your stuff more. You grow faster, etc. But I’m not some altruistic saint. I’m here to make money. After all, I wouldn’t be a good businessman if I weren’t making any. 
 
@@ -1738,17 +1560,11 @@ let the audience self-select when they’re ready to give you money. That’s wh
 
 **Action Step:** Give give give give give give _until they ask_ 
 
-
-
 **How To Make Money From Content: Ask** 
-
-
 
 To be clear, I think you should use the _give until they ask_ strategy. But, if you need to pay rent, feed your family, etc., I get it. Sometimes you gotta ask. So let’s talk about how to do that without sounding like a nincompoop. 
 
 Think of ‘asks’ as commercials. You _interrupt this program with a very important message_ . Since you are the one providing the value, you interrupt your own content with commercials about the stuff you sell. But, since it’s your audience, you pay the cost of potential loss of trust, slowing growth, and of course, the time it took you to gather the audience in the first place. But money-wise, it’s free. Now, I use two strategies to weave promotions into content: integrated offers and intermittent offers. Let’s cover both. 
-
-
 
 <u>Integrated: You can advertise in every piece of content so long as</u> you keep your give : ask ratio high. You will continue to grow your warm audience _and_ get engaged leads. Win-win. 
 
@@ -1757,10 +1573,6 @@ For example, if I make an hour-long podcast, having 3 x 30-second ads means I’
 On the flip side, I had a friend who had a podcast that blew up quickly. Eager to monetize his new audience, he started making offers (asking) too frequently - _in-_ the content. His podcast not only stopped growing, it actually shrank! Don’t be like that. Don’t kill your golden goose. It’s a balancing act. Over-give to protect your most valuable asset - the goodwill of your audience. 
 
 **Action step** : I most commonly integrate the ‘asks’ - aka - CTAs after a valuable moment or the end of the content piece. Consider trying one of those places first - and make sure your audience growth doesn’t slow. Then add in the second and so forth. 
-
-
-
-
 
 <u>Intermittent: The second way you can monetize is through</u> intermittent asks. Here’s how it works. You make many pieces of content of pure ‘gives’ then occasionally make an ‘ask’ piece. Example: You make 10 ‘give’ posts, and on the 11th, you promote your stuff. 
 
@@ -1778,15 +1590,11 @@ _things (increase perceived likelihood of achievement): 1) I will hand you your 
 
 After you make your ask, get back to providing value. 
 
-
-
 *^This box is an example of an integration. 
 
 **Action Step One** : Pick whether you integrate it or make an intermittent ask. Then, pick whether you’ll advertise your core offer or lead magnet. If you’re not sure, do the lead magnet. It’s lower risk. 
 
 ###### **How to Scale It** 
-
-
 
 After you start asking, you’re gonna start getting leads and making money. But you don't want to stop there, do you? Didn’t think so. Cool, so let’s talk about scale. 
 
@@ -1826,11 +1634,7 @@ There are two opposing strategies to scale your warm audience. They both follow 
 
 If you already have a sizable business, scale up faster and reap the rewards of an asset that only gets better with time. I said it before and I’ll say it again. The best day to start posting content was the day you were born. The second best day is today. Don’t wait like I did. 
 
-
-
 **Action Step** : Pick an approach. Start posting. Then, go up the scaling steps over time. 
-
-
 
 ###### **Why You Should Make Content (even if it’s not your primary advertising strategy)** 
 
@@ -1898,8 +1702,6 @@ You compare the growth between months:
 
 Remember, we can only control inputs. Measuring outputs is only useful if we are consistent with inputs. So, pick the posting cadence you want to stick with on a particular platform. Then pick your ‘ask’ cadence on that platform (how you will direct people to become engaged leads). Then, start, and…Do. Not. Stop. 
 
-
-
 For reference, I posted a new podcast twice a week for four years before even getting picked up on the Top 100 list. Because I did the same thing every week for years, I knew I could trust the feedback. In the beginning, it didn't grow much. It took time for me to get better. And I knew I had to make more, over a long time, for that to happen. 
 
 So if your listeners go from ten to fifteen in a month, that’s progress baby! Even with small absolute numbers, that’s fifty percent monthly growth! It’s why I like to measure both the absolute and relative growth and pick the one that makes me feel better (ha!). As my friend Dr. Kashey says, “The more ways you measure, the more ways you can win.” Be consistent. Measure a lot. Adapt to feedback. Be a winner. 
@@ -1909,8 +1711,6 @@ To close the loop, in its <u>fifth year, my podcast-</u> _The_ Game _,_ became a
 ###### **Your First Post** 
 
 You’ve probably been providing value to other humans knowingly or unknowingly for a while. So the first post you make, _you can make an ask._ My hope is that it gets you your first engaged lead. If it doesn’t, you need to give for a while, then make an ask once you’ve earned the right to. To show you that I’m not making this up, below you can find my first business post ever. Is it ideal? No. I had no idea what I was doing. Should you copy it, probably not. Main point: don’t be afraid of what other people think. If someone won’t speak at your funeral, you shouldn’t care about their opinion while you’re alive. Honor the few who believe in you by having courage. 
-
-
 
 Whenever I read this, I just think “you goon.” But hey, I was trying. And for that, I’m proud. 
 
@@ -1942,27 +1742,17 @@ Posting free content is less predictable than, but complementary to, warm reach 
 
 Let’s fill out our daily action commitment for our first platform. 
 
-
-
 ###### **Next Up** 
 
 First, we start with warm outreach. We reach out to every person we have permission to contact. Second, we post publicly about the successes and lessons we have from our first clients. We post testimonials. We provide value. Then occasionally ask. We commit to doing both of these activities every day. 
 
 With these two methods alone can eventually build a six- or sevenfigure business. But you may want to go faster. So we venture from warm audiences who know us, to cold audiences who don’t. We begin _reaching out to strangers_ . This begins the third step in our advertising journey: cold outreach. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **Free Goodwill** 
 
 _“He who said money can’t buy happiness hasn’t given enough away.” – Unknown_ 
-
-
-
-
 
 People who give without expectation live longer, happier lives _and_ make more money. So if we’ve got a shot at that during our time together, darn it, I’m gonna try. 
 
@@ -1992,8 +1782,6 @@ Your gift costs no money and less than 60 seconds to make real, but can change a
 
 **To get that ‘feel good’ feeling and help this person for real, all you have to do is….and it takes less than 60 seconds…leave a review.** 
 
-
-
 <u>If you are on audible</u> - hit the three dots in the top right of your device, click rate & review, then leave a few sentences about the book with a star rating. 
 
 <u>If you are reading on kindle or an e-reader - scroll to the bottom of</u> the book, then swipe up and it will prompt a review for you. 
@@ -2002,15 +1790,11 @@ Your gift costs no money and less than 60 seconds to make real, but can change a
 
 ###### <u>If all fails, scan this QR code</u> 
 
-
-
 If you feel good about helping a faceless entrepreneur, you are my kind of people. Welcome to #mozination. You’re one of us. 
 
 I’m that much more excited to help you get more leads than you can possibly imagine. You’ll love the tactics I’m about to share in the coming chapters. Thank you from the bottom of my heart. Now, back to our regularly scheduled programming. 
 
 - Your biggest fan, Alex 
-
-
 
 PS - Fun fact: If you provide something of value to another person, it makes you more valuable to them. If you’d like goodwill straight from another entrepreneur - and you believe this book will help them - send this book their way. 
 
@@ -2021,8 +1805,6 @@ _<u>OceanofPDF.com</u>_
 How To Reach Out To Strangers To Get Engaged Leads 
 
 _“Quantity has a quality all of its own” - Napoleon Bonaparte_ 
-
-
 
 _July 2020._ 
 
@@ -2142,8 +1924,6 @@ takes a long time. At least, it did for me.
 
 ###### **How Cold Outreach Works** 
 
-
-
 At some point, you’ll want one of two things. Either, you’ll want to grow faster than you currently are. Or, you’ll want to increase the predictability of your lead flow… 
 
 Here’s how we can do that. We advertise to people who don’t know us. Cold audiences. And like before, we can contact them publicly or privately. In this chapter, we focus on private one-toone communication with cold outreach. For added context, cold outreach sits atop the foundation of warm outreach. So think of this as the more advanced cousin of warm outreach, no longer limited by your warm audience. 
@@ -2184,15 +1964,11 @@ Now that we got that out of the way, the order we solve these problems is:
 
 **<u>The Result</u>** <u>. We find lots of ways to contact the most qualified</u> strangers. We reach out to a lot of them in a lot of ways a lot of times. Then, we overwhelm them with value upfront to get them to show enough interest to move forward. 
 
-
-
 Cold outreach is a numbers game. The more people you reach out to the more engaged leads you get. Once we figure out how much outreach it takes to engage a lead, then we only have one thing to do… _more_ . Let’s go hunting! 
 
 As there are three new problems strangers introduce, I’ve divided this chapter into three steps. One step per problem. First, we get a targeted list of leads. Next, we need to know what to say to get them to reply. Third, we make up for a lower response rate by increasing the volume and type of our reach out attempts. 
 
 ###### **<u>Problem #1: “But how do I contact them?”</u> →Build a List** 
-
-
 
 Up until this point, from warm reach outs and posting free content, you’ve had to accept the leads that came to you from your warm audience. No more. With cold outreach, unlike any other way of advertising, we get to be as specific as we want. Only want to talk to hedge fund managers managing over $1B? Done. You can do that. Only want to speak with golf apparel retail store owners over $3M in sales? Done. Only want to talk to influencers who get over 50,000 unique page views per month? Done. Now _we_ get to pick our targets rather than them picking us. 
 
@@ -2213,8 +1989,6 @@ So I work my way from the most accessible leads to the least accessible leads. H
 **Action Step:** Find your scraping tool by searching “outbound leads scraping tool” or “database lead scraping.” Find brokers the same way. With a few clicks, you’ll find what you’re looking for. Put your first 1000 names together. If you have more time than 
 
 money, you might want to start at step three since it only costs time. 
-
-
 
 ###### **<u>Problem #2: “I have my list, but what do I say to them?”</u> →Personalize, Then Give Big Fast Value** 
 
@@ -2242,8 +2016,6 @@ This comes in handy for personal subject lines on emails, the first few messages
 
 **Action step:** Do a little research on each lead before you send them a message. We can do this ourselves, pay people to do it for us, or use software. Batch this work. Then, use your notes to figure out the first thing you’ll open with to _feel more familiar._ 
 
-
-
 - **b) They Don’t Trust Us→Big Fast Value.** The key difference between people who know you and strangers is…strangers give you far less time to prove your worth. And, they need a lot more incentive to move towards you. So make your life easier by “giving away the farm.” We’re not trying to tickle their interest, <u>we’re trying to blow their minds in under thirty seconds.</u> 
 
 Like warm reach outs, you can directly make your offer, or offer a lead magnet, or both. It gives the person a strong reason to respond. 
@@ -2264,21 +2036,13 @@ Once we have our list of names, personal info, and our big sexy lead magnet, we 
 
 - **a) Automated Delivery.** To the extent that we can, automating delivery unlocks huge scale as someone doesn’t need to literally communicate the message to the prospect. This means you get more engaged leads per unit of time (even if fewer engage by overall percentage). Remember, you have far more people who don’t know you than people who do. So you don’t have to worry _as much_ about ‘burning through an audience.’ Here’s what the difference between manual and automated delivery looks like. 
 
-
-
 <u>Manual Examples: A live person can say a script to someone over the</u> phone. You can send a personal voice memo to each lead. A person can write a handwritten letter to every person on the list. If it takes a person time to convey the message each time, it’s manual. 
 
-
-
 <u>Automated Examples: We can send a pre-recorded voice memo to</u> someone’s direct messages. We can send a pre-recorded voicemail to someone’s voicemail box. We can send templated emails to an inbox or a templated text to someone’s phone. We can send a pre-recorded video. Etc. You record your message one time and then send the same message to everyone. 
-
-
 
 **<u>b) Automate Distribution</u>** <u>. Once we have our messages prepared, we</u> gotta distribute them. And there’s no award for who works the 
 
 hardest, only for who gets the best results. Although one leads to the other. And as you build your skills, you will find ways to automate portions of the work. I encourage you to automate when ethical and available. 
-
-
 
 <u>Manual examples: Dial each phone number. Click send on each email,</u> direct message, text, etc. 
 
@@ -2288,13 +2052,9 @@ Generally speaking, you sacrifice personalization for scale. You get a higher re
 
 For example, if there are only 1000 hedge fund managers who meet your criteria, you’re gonna wanna personalize every one of them. On the other hand, if you’re targeting women 25-45 trying to lose weight, there are tens of millions of them. So you can get away with less personalization. But…if you personalize…you’ll get even more (wink). 
 
-
-
 **Action Step.** Embrace new technology. Allocate ten to twenty percent of your effort towards brand new untested technology. For example, if you make phone calls five days per week, try out a new dialer or tech one of the days and see how it does compared to your standard dialer. 
 
 **<u>c) Follow up. More times. More ways.</u>** There are two more ways you can get more from your list of names. 
-
-
 
 First, you try to contact them more than once. Shocker. But wanna know something crazy, most people don’t. Here’s a different way to think about it. Imagine you really needed to get a hold of your parents because something important came up. What would you do? You’d 
 
@@ -2312,8 +2072,6 @@ And once you do get them booked for an appointment, expect more than one convers
 
 **Action Step:** Contact each lead multiple times in multiple ways. 
 
-
-
 Second, once you finish contacting your list, start back at the top again. This actually works for three reasons _._ 
 
 One, because they simply may not have seen your first series of messages. Only a fool would think one hundred percent of people see what you put out one hundred percent of the time. So we make up for that discrepancy with follow up. 
@@ -2328,15 +2086,11 @@ Everything may be right except the timing. So the more times we contact them, th
 
 **Action Step.** After you’ve attempted to contact them multiple times, multiple ways, wait three to six months. Then, do it again. 
 
-
-
 ###### **Three Problems Strangers Create→Solved** 
 
 I wrote the book in this order to build on itself. Start with warm reach outs. Get some reps. Post some content to grow your warm audience. Get even more reps. Then, you’ll be ready for cold reach outs. 
 
 And now, we solved the three core problems cold audiences create: finding the right list of people, getting them to pay attention to you, and getting them to engage. Victory! 
-
-
 
 **Benchmarks–How well am I doing?** 
 
@@ -2353,8 +2107,6 @@ Let’s say I make 100 cold calls per day. And, let’s say I get a twenty perce
 Let’s say you send 100 personalized emails per day. From there, thirty percent open our email. From there, 10% reply showing interest. That means we’d have three engaged leads (30% x 10% = 3%). The numbers will vary but <u>shoot for 3% of your list turning into engaged leads. Here’s a sample from a new campaign for a</u> very niche high ticket service business in our portfolio. It shows a 
 
 4% lead engagement rate. And presumably, a third of them convert into sales. That would net us one new customer per one hundred outreach attempts. 
-
-
 
 ###### <u>Direct Message Example</u> 
 
@@ -2388,8 +2140,6 @@ Let’s imagine we have a team doing cold calls:
 
 That’s how cold outreach works. Then, you just add bodies. It is boring and tedious, but brutally effective. 
 
-
-
 ###### **This Sounds Hard, Why Bother?** 
 
 Most people dramatically underestimate the amount of volume it takes to use cold outreach. They also underestimate how long it takes. But there are seven _enormous_ benefits to using cold outreach: 
@@ -2414,23 +2164,13 @@ the camera or relying on me being super ridiculously good looking (ha!). I don�
 
 - 7) <u>Hard to copy. Even if someone wants to copy your entire cold</u> outreach system, they’ll often need to learn how to do each step. And, many steps are invisible. They don't know how you scrape your lists. They don't know how you personalize your messages. They don’t know what softwares you use to distribute the messages etc. On top of that, they’d still need to learn how to hire, train, and operate a team of people who can do each step. Once you have a head start, it compounds with time. It becomes very hard to catch you. 
 
-
-
 ###### **Your Turn** 
 
 If you recall our advertising checklist this kicks off your journey to get more engaged leads with cold outreach. You start this as you run out of people to advertise to, or, because you just want more. Here’s a sample. 
 
-
-
-
-
 ###### **Next Up** 
 
 Now that you have set your commitment for this cold outreach method, we move onto the last thing a single person can do to advertise: run paid ads. 
-
-
-
-
 
 _<u>OceanofPDF.com</u>_ 
 
@@ -2439,8 +2179,6 @@ _<u>OceanofPDF.com</u>_
 How To Publicly Advertise to Strangers 
 
 _Advertising is the only casino where, with enough skill, you become the house._ 
-
-
 
 _June 2013._ 
 
@@ -2488,8 +2226,6 @@ The “6 week challenge” became the biggest promotion in the gym industry. _Fo
 
 ###### **How Paid Ads Work** 
 
-
-
 Paid ads are a way to advertise one-to-many to cold audiences. People who don’t know you. Paid ads work by paying another person or business to put your offer in front of _their_ audience. Think of it like renting eyeballs or earballs. And because you don’t need to spend time building an audience, paid ads are the fastest way to get the most people to see your stuff– You trade money for reach. _A considerable advantage when you know what you’re doing_ . Ads are riskier. But, when done right, they can get you more leads than any other method. 
 
 With warm and cold outreach we have to do more stuff to reach more people. To reach more people with free content, we depend on the platform or audience sharing it if they feel like it. Paid ads are different. The reach is _guaranteed_ . But getting your money back isn’t. So it’s a game of efficiency rather than reach. Let me explain: 
@@ -2516,8 +2252,6 @@ Paid ads give us four new problems to solve. Let’s break them down together:
 
 **Step 1: “But where do I advertise?” → Find a platform where these four things are true** 
 
-
-
 Platforms distribute content to an audience. If you’re not familiar with any available platforms, I invite you to come join me on planet earth. If you’ve ever consumed content, which you have, you’ve directly or indirectly used a platform and been a member of its audience. And wherever there’s an audience, you can usually advertise. So if you want to become a great entrepreneur, you have to learn about them. Here’s what I look for in a platform I want to advertise on: 
 
 - I've used it and gotten value from it as a consumer. So I have some idea how it works. 
@@ -2530,13 +2264,9 @@ Platforms distribute content to an audience. If you’re not familiar with any a
 
 ...And yes, platforms change all the time, but these principles stay the same. 
 
-
-
 **Action Steps:** Start with one platform that meets the four requirements. And start watching, listening, or reading ads on the platform as a first step to learning how to make one. 
 
 **Step #2: “But how do I get the right people to see it?” → Target them** 
-
-
 
 So if we start with the entire world, which we kinda do, we need to be a bit more specific. For example, if you choose a platform that has 100,000,000 users, you’ve already cut out 99% of the world– right off the bat. And, if everyone who buys from you speaks English, you also want to _exclude_ the audiences within the platform who don't. If that’s half the platform’s users, you’re already at 99.5% of the world excluded. Specific is good. 
 
@@ -2551,8 +2281,6 @@ platforms will make lookalike audiences for you so long as you upload their mini
 - 2) <u>Target with factors of your choosing. Targeting options include:</u> age, income, gender, interests, time, location, etc. For example, if you know no one over forty-five or below twenty-five has ever bought your thing, then exclude anyone outside that range. _<u>on</u>_ 
 
 - If you sell car parts then show your ad _<u>during</u>_ car shows and car channels. If only people with pets buy your thing, then include pets as an interest. Basic filters on top of the platformgenerated lookalike audience are a simple way to get more of the right people to see your ads. End result: more efficient ads. 
-
-
 
 The more filters you use, the more specific the list. The more specific the list, the more efficient your ads but the faster you will “burn” through it. However, this specificity sets you up to get more wins early on. The wins from smaller specific audiences now give 
 
@@ -2640,8 +2368,6 @@ Ex: An ad with…
 
 Now, this isn’t an exhaustive list. _Far_ from it. I show you these to pull back the curtain. This way, you can see the infinite ways advertisers cut through the noise, so you can too. 
 
-
-
 **Action Step:** I’m always impressed with the clever and innovative ways advertisers call out their prospects. So instead of muting or hitting “skip ad” _look for the call outs_ . Become a student of the game. My goal is that for the rest of your life when you see an ad _you turn up the volume._ 
 
 Now, once they’ve noticed our ad, it leads us to the second chunk of the ad–we need to get them interested… 
@@ -2651,8 +2377,6 @@ Now, once they’ve noticed our ad, it leads us to the second chunk of the ad–
 A good advertisement, paid or not, uses clear and simple ways to answer the question: _why should I be interested in your thing?_ It tells people why they should want your lead magnet or offer. Now, there are a million ways to do this, but I’ll share with you my What-Who- 
 
 When Framework. This mental framework hinges on knowing the value equation forwards _and backwards_ . So all you have to do is know eight key things about your own product or service: how it fulfills each element of value for your prospect, and how it helps them avoid their hidden costs (remember those?). Think of them like carrots vs sticks. How your offer delivers more good stuff _and_ less bad stuff. Then think of the perspectives of the people who would experience them (Who). And finally, what time period (When) they’d have these experiences (positive or negative). 
-
-
 
 In the words of David Ogilvy “The customer isn’t a moron. She’s your wife.” So you know what that means? _Write to her_ . Ads cause the prospect to think questions to themselves. And a good ad answers those questions at precisely the time they think it. So if you can answer what they’re thinking with your ad, using the words they’d use, you’ve won. 
 
@@ -2678,8 +2402,6 @@ the things they love and continue suffering from the things they hate. Or worse,
 
 Those are the 8 key elements. Now we fully understand <u>The What</u> – how we deliver the four value elements, and how we avoid their four opposites. We now go to the next W - <u>The Who.</u> 
 
-
-
 **Who** : Humans are primarily status driven. And the status of one human comes from how the other humans treat them. So if your product or service changes how other people treat your customer, which it does in some way, it _pays_ to show how. And talking about the value elements from someone else’s perspective shows all the ways it'll improve the status of your customer. So we want to outline two groups of people. The first group is the people gaining status, your customers. The second group is the people giving it to 
 
 them: Spouse, Kids, Parents, Extended Family, Colleagues, Bosses, Friends, Rivals, Competitors, etc. 
@@ -2691,8 +2413,6 @@ Let’s do business examples. If I said something was risk free, I want to spell
 And, we can apply each new <u>who perspective to each value driver.</u> This is how you get so many different stories, examples, angles, etc., to describe the benefits (more carrot and less stick). 
 
 That leads me to the third lens of the What-Who-When framework - <u>The When.</u> 
-
-
 
 **When** : People often only think of how their decisions affect the here and now. But if we want to be extra compelling (and we do), we should also explain what their decisions led to in the past _and_ what their decisions _could_ lead to in the future. We do this by getting them to visualize through their own timeline (past–present– future). This way, we help them to see the consequences of their decision (or indecision) _right now_ . 
 
@@ -2708,8 +2428,6 @@ If I continued on with the weight loss thing, I might talk about how:
 
 _Their spouse_ (WHO) _will perceive how fast_ (WHAT) _they fit into ‘that suit your wife loves that didn’t fit but does now’ in the future_ (WHEN). _Or, how their kids_ (WHO) _month after month_ (WHEN) _got more interested in eating healthy and tagging along during workouts_ (WHAT). _Or, how they_ (WHO) _catch a look at themselves in a reflection in the mall in a few months_ (WHEN) _and realize ‘stuff actually fits me in this store’_ (WHAT). 
 
-
-
 When we combine: 
 
 - everything we can to get the prospect going _toward_ the four value drivers, while also getting them _away from_ their opposites 
@@ -2722,8 +2440,6 @@ When we combine:
 
 Also - since you asked - the only difference between long ads and short ads is how many angles we have time to cover from the copywriting framework. Longer ads use more. Shorter ads use fewer. So add or take away based on the platform, but keep the callouts (the first few seconds) and CTAs (what to do next) the same. 
 
-
-
 **Action Steps:** Get as many advertising angles with your offer as you can with the What-Who-When framework. 
 
 **<u>What:</u>** Know the eight key things about your own product or service. How it fulfills each element of value, and how it helps avoid their opposites _._ 
@@ -2731,8 +2447,6 @@ Also - since you asked - the only difference between long ads and short ads is h
 **<u>Who:</u>** Show how the eight key things about your product or service can change _your prospect’s_ status. Then, show how _the people they know_ give status to the prospect when they buy your thing or take status away if they don’t. 
 
 **<u>When:</u>** Get the prospect to see the consequences of buying and not buying through their past, present, and future. Especially through their change in status with people they know. This way, we help them to see the value of their decision (or indecision) at this very moment. 
-
-
 
 I also include a few more ad tips and tricks that have served me well in the lessons at the end of the chapter. But even if you never use them, there’s only one more thing you’ll need to turn these interested folks into engaged leads… 
 
@@ -2748,8 +2462,6 @@ _Use.._ acquisition.com/training
 
 Note: This comes from a guy who spent $370,000 on a single word domain <u>Acquisition.com. So, I may overvalue easy domains, but I</u> don’t think I do. I think everyone else _under_ values them. Just my two cents. 
 
-
-
 Beyond these basics which most still forget, you can also use all the tactics like urgency, scarcity, and bonuses from “Step 7” from the “engage your leads” chapter to make even stronger CTAs. They apply here, and everywhere else you tell your audience to do something. 
 
 So we can now pick a platform to advertise on, target who we show our ads to, make the ads they see, and tell them what to do next. All we have to do now is get their contact information. 
@@ -2757,8 +2469,6 @@ So we can now pick a platform to advertise on, target who we show our ads to, ma
 ###### **Step #4 “How do I get their info?” → Get Permission To Contact Them** 
 
 After they take the action–Get. Their. Contact. Information **.** My favorite way to get contact information is a simple landing page. Don’t overthink it. The simpler your landing page, the easier it is to test. Focus on the words and the image. Here are my three favorite templates. Pick one and start testing. 
-
-
 
 <u>And make your landing pages match your ads. People click an ad</u> because you promised them some benefit. So carry that same look and language over to your landing page. Make sure what you promised in your ad is what you deliver. This sounds simple, but a lot of people forget, and waste money until they remember it. You don’t want to end up with some Frankenstein experience where everything looks different. You want a continuous experience from “click to close.” 
 
@@ -2846,13 +2556,9 @@ Efficient paid ads make more money than they cost. If that sounds painfully obvi
 
 **Gross profit** is important in general because it's the actual money you use to acquire customers, pay rent, cover payroll, and... everything else to run your business. 
 
-
-
 So if you’ve ever heard me say “I’m getting 3 to 1 on this” I refer to my LTGP-to-CAC ratio. I compare how much I made against how much I spent. So if LTGP is greater than CAC, you have profitable advertising. If it’s lower than CAC, you’re losing money. 
 
 _What's a good LTGP to CAC ratio?_ Every business I invest in that struggles to scale has at least one thing in common - their LTGP to CAC ratio was _less than_ 3 to 1. As soon as I get it above 3 to 1 (either through decreasing CAC or increasing LTGP), they take off. _This is a pattern I personally observed, not a rule._ 
-
-
 
 You have two big levers to improving LTGP:CAC: 
 
@@ -2880,8 +2586,6 @@ But… if your customer spends more than it costs you to get _<u>and</u>_ fulfil
 
 I pick thirty days because any business can get interest free money for thirty days in the form of a credit card. And if we make more than the cost to get and fulfill the customer in the first thirty days, we square our balance. Now, we have zero debt and a new customer which we can keep profiting from forever. Then, we repeat the process. Money is no longer your bottleneck. This is the key to limitless scale. _I repeat the same image above so you can reference it._ 
 
-
-
 Let’s see client financed acquisition in action: 
 
    - Say we have a $15 per month membership that costs us $5 to deliver. That leaves us $10 gross profit left over. 
@@ -2896,11 +2600,7 @@ Let’s see client financed acquisition in action:
 
 - ($100 LTGP) / ($30 CAC)  = 3.3 LTGP / 1 CAC →  3.3:1 Our ads make money. Hooray. 
 
-
-
 But wait…there’s a problem. You spent $30 in ads and only got $10 back. Ten bucks trickles in, one month at a time, until you finally break even…two. months. later. That’s tough! Make no mistake, you should 100% make that trade. But, now we have a _cash flow_ problem. 
-
-
 
 Here’s the way I fix it- _I immediately sell them more stuff_ 
 
@@ -2944,8 +2644,6 @@ Once you have put all these pieces together, it’s time to send it. Spend money
 
 If you recall our advertising checklist, you’ll need to pick each line to fill out your action card. This kicks off your journey in paid ads to get more engaged leads. <u>Sample Paid Ads Checklist:</u> 
 
-
-
 ###### **Paid Ads Part II Conclusion** 
 
 Paid ads are the fastest way to scale how many leads you get. We spent the lion’s share of this chapter talking about efficiency. Because once you understand how ads really make money, it becomes much easier to win. I’ve been very successful with paid ads, but it wasn’t because I was the most creative or had the best copy. It was because I knew the numbers. So follow the steps outlined. 
@@ -2956,17 +2654,11 @@ And once we have all that, we scale it. We expect to lose more times than we win
 
 Paid ads is the last of the core four ways a single person can let other people know about their stuff. But before we transition to the second half of the book, I wanna show you how to put these strategies on steroids. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **Core Four On Steroids: More Better New** 
 
 _“If at first you don’t succeed, use force.”_ 
-
-
 
 I surveyed the fifty or so faces of the group. All entrepreneurs looking to scale their businesses. Each hungry for the “missing link” that would flood them with engaged leads. After finishing a presentation on lead generation, _I opened up the floor for Q&A_ : 
 
@@ -3036,8 +2728,6 @@ So let’s start with the one I actually do first: _More_ .
 
 ###### **More** 
 
-
-
 You’ve done some advertising by now. And you know the advertising that you do works to some degree. So the next obvious 
 
 thing you can do to get more engaged leads is - _more_ . _A lot more._ Crank up the volume to your max capacity. 
@@ -3082,17 +2772,9 @@ Example primary actions: direct response media ads, direct mail, seminar, podcas
 
 100 days straight of running those paid ads. Use the daily budget we calculated together in the paid ads chapter. Aim for Client Financed Acquisition. 
 
-
-
 _Here’s some inspiration from someone in #Mozination following the rule of 100:_ 
 
-
-
 **Better** 
-
-
-
-
 
 Getting better gets you more leads for the same effort. We want that. And you can only get better by doing one thing–testing. So you do more and more… _until it breaks_ . Then, you make it _better_ . In other words, if you do _more_ for long enough, your CAC will eventually get too high to sustain. So you make a tweak and see if it improves. If it does, keep doing it. If it doesn’t, toss it out. Thousands of these tiny tests separate the winners from the beginners. 
 
@@ -3136,23 +2818,11 @@ In every company I own, I set up a testing schedule. Every Monday we run one spl
 
 You continue to allocate effort to make things better. But, at a certain point, the effort you put into making it better brings lower and lower returns. At some point, it makes more sense to invest your effort into something that will bring higher returns. Only at this point, do we try something _new_ . 
 
-
-
-
-
 **New** 
-
-
-
-
 
 So after you’ve improved your marketing efforts through ‘more’ and ‘better’ the only thing you have left is - ‘new places in new ways.’ In simple terms– _new_ . And if you think your business can’t possibly get any bigger, let me show you _why_ it can. Then, I’ll show you _how_ it can. 
 
-
-
 Most business owners look only at the platform and tiny community they market in. And usually, there are only three or four big companies marketing in their niche. So, they assume those companies _must_ split the _entire_ market between them. This is exactly what the entrepreneur in my intro story did. Think for a moment about how ridiculous this is. I call this problem: **The Size Of The Pie Fallacy** . Here’s a drawing to illustrate how the market is, in fact, much bigger than most assume. 
-
-
 
 **The Size Of The Pie Fallacy** . A smal <mark>l business uses one of the core four, on one platform, in one specific way, with a very</mark> _<mark>same same</mark>_ <mark>targeted audience. And in that space, advertising the way, there may only be a handful of other competitors.</mark> 
 
@@ -3167,8 +2837,6 @@ and forms of content). For example, on Instagram you can make stories, messenger
 And if you're curious, the order I pick my next ‘new’ comes down to one thing: what will get me the most leads for the amount of work? That is the rule. And nine times out of ten, it goes like this: 
 
 New placements→New Platforms→New Core Four. 
-
-
 
 <u>Bottom Line: No matter how you advertise, you could do it in new</u> ways (different styles of content) or in new places (think other platforms). Then finally, do a new core four activity altogether. And, you guessed it, each of them gets us what we want - more leads. 
 
@@ -3200,10 +2868,6 @@ But remember, you only need to do <u>one to get engaged leads. So,</u> just pick
 
 If you follow the steps in this book, you’ll run out of hours in the day. You won’t be able to do any more, any better… let alone add anything new! So you’ll need help on your journey to the land of endless leads. You’ll need allies. Those allies come in four different flavors. And since there are more of them than there are of you, they’re the key to getting there. So let’s go get them. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 #### **Section IV: Get Lead Getters** 
@@ -3212,13 +2876,9 @@ Get people who get you more leads
 
 _“Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.”              - Archimedes_ 
 
-
-
 ###### **Building A $100M Lead Machine Is All About Leverage** 
 
 An old lady can lift a semi-truck with a long enough lever. The strongest man in the world, without one, _can’t_ . The length of the lever determines how much someone can lift. This is leverage. We can use the principle of leverage in advertising. Let me explain: 
-
-
 
 Someone with internet can send a message to millions of people at once. Someone writing postcards by hand _can’t_ . The internet allows us to reach more people for the same time spent. So, it’s higher leverage. 
 
@@ -3226,11 +2886,7 @@ That means leverage boils down to how much we get for the time we spend getting 
 
 And we want _leads. Lots of leads._ 
 
-
-
 **Lead Getters Give You Leverage** 
-
-
 
 People can find out about the stuff we sell from two sources. _We_ can let them know using the core four. Or, _other people_ can let them know using the core four. I call these other people **lead getters** . When other people do it for us, we save time. That means we get more engaged leads for less work. Leverage baby. 
 
@@ -3238,31 +2894,21 @@ People can find out about the stuff we sell from two sources. _We_ can let them 
 
 **Scenario #1: You are the lead getter.** You do the core four all day everyday by yourself. You get enough leads to pay the bills. 
 
-
-
 ###### **Work: HIGH Leads: LOW Leverage: LOW** 
 
 **Scenario #2: You get a lead getter.** You get a lead getter to do the core four on your behalf. Now, the lead getter brings enough leads to pay the bills without you advertising. You work less than scenario #1 and get the same number of leads. 
-
-
 
 **Work: LOW. Leads: LOW. Leverage: HIGH.** 
 
 **Scenario #3: You get lots of lead getters.** You spend all your time getting other lead getters. Your leads go up every time you get another one. You work all day everyday, but you get way more leads than you did when it was just you. You work more than scenario #2 but get _way_ more leads. 
 
-
-
 **Work: HIGH. Leads: HIGH. Leverage: HIGHER.** 
 
 **Scenario #4: You get a lead getter who gets lead getters.** You recruit somebody who recruits other people to advertise on your behalf. They get more lead getters every month. You only had to work to get the first lead getter _once_ , but his leads continue climbing without you working. You works less than scenario #3, and you get more leads each and every month. 
 
-
-
 **Work: LOW. Leads: HIGH. Leverage: HIGHEST.** 
 
 <u>Now you’ve got the makings of a</u> _<u>$100M Leads</u>_ <u>machine.</u> 
-
-
 
 ###### **Outline of The “Lead Getters” Section** 
 
@@ -3288,17 +2934,11 @@ Once you do understand the four lead getters, you can build a lead getting machi
 
 And since we already use the core four to get customers, let’s start with something we can do right now–get those customers to refer more customers. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#1 Customer Referrals - Word of Mouth** 
 
 - _“The best source of new work, is the work on your desk” - Charlie Munger_ 
-
-
 
 _October 2019._ 
 
@@ -3354,8 +2994,6 @@ Those two years were insane. The amount of money we were making didn't make sens
 
 _**A few months later**_ 
 
-
-
 I stood on stage and looked out over the 700+ gym owner audience. Everyone paid $42,000 to be there. All wore black “Gym Lord” t-shirts and stick-on mustaches. It. Was. Nuts. 
 
 I was mid-presentation, explaining how excellent service generates leads through word of mouth. All the while, I obsessed over whether the money we made during two weeks without running paid ads was a fluke. Feeling confident, I paused the presentation. _Time to find out_ : 
@@ -3380,8 +3018,6 @@ purchasing decisions. As well they should. So to play at higher levels, we need 
 
 In this chapter, I explain how to get the lowest cost, highest profit, and best quality leads out there: referrals. 
 
-
-
 ###### **How Referrals Work** 
 
 A referral happens when somebody, a referrer, sends an engaged lead to your business. Anyone can refer, but the best referrals come from your customers. So this chapter focuses on getting more referrals from your customers. 
@@ -3398,15 +3034,11 @@ in cash upfront. Lovely.
 
 But what does this stuff really mean? Check this out…imagine you had an LTGP to CAC ratio of 4 to 1. That means it costs twentyfive percent of your lifetime gross profit of one customer to get another. Not bad. But now _imagine if every customer brought you two more customers._ You’d now have an LTGP to CAC ratio of 12 to 1– you’d use just over 8.3% of your lifetime gross profit to get a new customer. So you get three customers for the price of one. Now we’re talking. Hooray. What a deal! On top of that, _referrals are exponential_ . Let me explain. 
 
-
-
 The number of engaged leads you get from the core four depends on _how much_ you do them. The inputs to outputs have pretty linear relationships. If you do 100 reach outs you get engaged leads. If 
 
 you double it, your leads roughly double. If you spend $100 on ads, you get engaged leads. If you double it, your leads roughly double. So no matter how well you advertise, how much you get depends on how much you do. And that’s great. But with word of mouth, we can do even better. With word of mouth, one customer brings two. Two bring four. Four bring eight. And so forth. It’s not linear, it’s _exponential_ . 
 
 _Nothing scales like word of mouth._ Want to know why so few people scale by word of mouth? They lose customers faster than they get them. Look at the referral growth equation to see it in action. Referrals (in) minus churned customers (out). 
-
-
 
 - If referrals are greater than churn: you grow without any other advertising (yay!) 
 
@@ -3420,13 +3052,9 @@ spend that much more money on ads, do that many more reach outs, or post that mu
 
 On the other hand, small businesses barely scrape by because they have about the same customers exiting as they do entering. A hamster wheel of death. Here’s why… 
 
-
-
 ###### **Two Reasons Most Businesses Don’t Get Referrals** 
 
 Most businesses don’t get referrals for two reasons. First, their product isn’t as good as they think it is. Second, they don’t ask for them. 
-
-
 
 <u>Problem #1: The Product Isn’t Good Enough</u> 
 
@@ -3439,8 +3067,6 @@ I like to ask myself: “Why are my customers too embarrassed to tell everyone t
 In fact, most of the stuff I pay for, kind of sucks. My pool guy forgets stuff half the time. My landscapers make tons of noise at the worst hours. My cleaners routinely put my clothes in my wife's closet (I guess that’s what I get for extra schmedium t-shirts). The list goes on. 
 
 Business owners wonder why they don’t get referrals. The answer is right in front of them. _They're just not good enough._ Let me show you how I think about it: 
-
-
 
 Price is what you charge. Value is what they get. <u>The difference between price and value is</u> **<u>goodwill</u>** <u>.</u> 
 
@@ -3466,8 +3092,6 @@ There are six ways I get referrals by giving more value. And it just so happens 
 
 6. Call to Action → Tell Them What To Buy Next 
 
-
-
 **1. Call outs → Sell Better Customers.** We want to sell better customers because they get the most value from our products. Customers that get the most value have the most goodwill.  And the customers that have the most goodwill are most likely to refer. Yes, it’s that simple. Let me give you a real-life example: 
 
 We have a portfolio company that did public relations for generic small businesses. They had a lot of sales, but they had a lot of churn. 
@@ -3480,11 +3104,7 @@ The results: The company broke through its plateau. They grew for the first time
 
 **Action Step:** _Increase the quality of the prospect, and you’ll increase the quality of the product._ Figure out what your most successful customers have in common. Use those similarities to target a new audience that has the greatest chance of getting the most value. Then, sell only people who meet those new criteria. Set yourself up to build more goodwill. More goodwill means more referrals. 
 
-
-
 **2. Dream Outcome→Set Better Expectations:** The fastest, easiest, and cheapest way to make your product remarkable - make it better than they expect. And that's easier than you might think because _<u>you</u>_ set the expectations. 
-
-
 
 Have you ever had a stranger tell you a new movie was awesome? Then you go see it and think ‘that wasn’t as good as I expected.’ On the flip side, have you ever had someone tell you a movie was terrible, then you ended up seeing it anyways and thought ‘That wasn’t as bad as I expected.’ Our expectations of an experience can _dramatically_ affect the experience itself. We can increase goodwill by lowering expectations. It gives us room to overdeliver. 
 
@@ -3493,8 +3113,6 @@ In the beginning, I promised everything and the kitchen sink to get people to bu
 Customer expectations are fickle. That’s why we set the expectations for them. And if we set those expectations, then we can exceed them. 
 
 **Action Step:** Slowly lower the promises you make when making offers. Keep lowering them until your close rates lower. At that point, stop. This maximizes how many customers you get _and_ the goodwill you build with them. Maximized customers and more goodwill means more referrals. 
-
-
 
 ###### **3. Increase Perceived Likelihood of Achievement → Get More People Better Results:** 
 
@@ -3518,11 +3136,7 @@ Step #3: Look at the _actions_ they had in common.
 
 Step #6: Match the conditions of your guarantee to the actions that <u>get the best results to get more people to do them.</u> 
 
-
-
 **Action Steps:** Figure out what the best people did. Then get everyone to do it. Make your guarantees around the actions that create the most success. More success. More goodwill. More referrals. 
-
-
 
 **4. Decrease Time Delay→Make Faster Wins:** I define a “win” as any positive experience a customer has. Faster wins increase their perception of speed, increase the likelihood they’ll stick, and increase how much they trust you. Triple win. To make wins _feel_ faster, we give them wins _more often_ . 
 
@@ -3546,8 +3160,6 @@ Here’s five ways I make wins happen faster in the real world:
 
 early. More customer wins means more goodwill. And more goodwill means more referrals. 
 
-
-
 **5. Decrease Effort & Sacrifice → Keep Making Your Stuff Better:** If the customer does less stuff they hate to benefit from your product, you’ve made it better. If the customer gives up fewer things they love to benefit from your product, you’ve made it better. And there’s no such thing as a perfect product. You can _always_ make it better. And the easier you make it for them to benefit, the more goodwill you get, and the more likely they’ll refer. Here’s my process to keep making my stuff better. 
 
 - Step #1:Use customer service data, surveys, and reviews to find the most common problem with your product. 
@@ -3563,8 +3175,6 @@ early. More customer wins means more goodwill. And more goodwill means more refe
 Step #6:Move to the next most common problem and repeat the process. Do this until the end of time. 
 
 **Action Step:** Keep making your stuff better. Survey. Make changes. Implement. Measure. Repeat. I run this process every month. Set this as a recurring monthly process. A product that takes less effort and fewer sacrifices means more goodwill. And more goodwill means more referrals. 
-
-
 
 - **6.Call To Action→ Tell Them What To Buy Next:** If you have an amazing product, they’ll want more. You have to satisfy their desire to buy. If you don’t, they’ll still buy… but _from someone else_ . Don’t let that happen. Sell them again. You can either sell them a new thing or more of the thing they just bought. In either case, you’ll get even more goodwill and extend the lifetime of the customer. And besides, the more stuff they can buy, the more stuff they can refer their friends to. 
 
@@ -3598,8 +3208,6 @@ Now, I’ve tried _a lot_ of referral strategies. Most failed. And I struggled u
 
 <u>Case Study #1: Dropbox gave free storage to customers</u> _and_ free storage to the friends they referred. The referral program went viral and they <u>39 x'd their business in fifteen months.</u> 
 
-
-
 <u>Case Study #2: Paypal gave $10 in credit to customers</u> _and_ $10 to the friends they referred. Within two years, the program helped them reach a million users, and six years later, they hit 100 million users. They still use it today. 
 
 So how do we harness the same viral growth in our own small businesses? We do what they did. We ask for it. 
@@ -3620,15 +3228,11 @@ Ex: This works great for spouses because they both basically get the benefit. Al
 
 Ex: We sell $500 programs. Our cost to get a customer is $200. For every friend someone refers, we give them $100 cash, and give their friend $100 off signing up. Good for up to 3 friends. This worked really well for my local businesses. 
 
-
-
 - 3) <u>Ask For A Referral Right When They Buy: On the sales contract or</u> checkout page, ask for some names and phone numbers of _people they’d like to do this with_ . Show them how _they_ will get better results when they do it with a friend. 
 
 Ex: I had a new salesman come into one of my portfolio companies and shatter all the sales records for an upcoming event. We didn’t know what was going on. So I hopped on the phone with him - _how are you selling more tickets than everyone else_ ? He shrugged and said, “I’m doing the same thing as everyone else. I just make sure I ask them who else they’d want to have come with them. Then ask them to introduce me.” <u>Half his sales were referrals. So simple, and</u> yet <u>no one does it.</u> 
 
 Scripting example: _People who do our program with someone else tend to get 3x the results. Who else could you do this program with?_ 
-
-
 
 - 4) <u>Add Referrals As A Negotiation Chip: On top of that, you can ask</u> for referrals as a way to negotiate a lower price. In other words, if someone wants to pay $400 and your price is $500, you can give them the discount _in exchange for_ an introduction to three friends. You can ethically charge a different price for the same thing because you changed the terms of the sale. 
 
@@ -3664,8 +3268,6 @@ You can still use the three-way introduction with this tactic. Then text a pictu
 
 PS - You can also sell the gift cards at ninety percent off as purchasable gifts (only for friends of customers). The referrer looks like they spent a lot of money, and you get paid to get new <u>customers. I can hardly think of a better way to make money.</u> Again, the only limit is your creativity. 
 
-
-
 ###### **Conclusion** 
 
 Referrals aren’t an advertising method you can “do.” It’s not one trick or hack (although we learned some of those). _It’s a way of doing business_ . And it starts with _you_ . 
@@ -3684,17 +3286,11 @@ Next Up…
 
 So now we have to figure out how to scale a team. It looks like we’ll have to call out potential teammates, show them the value of joining the team, then ask them to join. Wait… that sounds familiar. But seriously, if you really want a $100M leads machine, buckle up. The most valuable chapter in the book is coming up next - _employees_ . For real, this isn’t a boring chapter, and you’re gonna need them if you wanna make the _big money_ . 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#2 Employees** 
 
 _“If you want to go fast, go alone. If you want to go far, go together” - African Proverb_ 
-
-
 
 _June 2021._ 
 
@@ -3748,8 +3344,6 @@ Don't get me wrong–- _employees take work_ . They just take less time and work
 
 ###### **Why Employees Make You Wealthy** 
 
-
-
 _For your business to run without you, other people need to run it._ 
 
 <u>Scenario #1: Imagine you have a business that makes $5,000,000</u> per year in revenue and $2,000,000 in profit. And, to make that profit, you have to work around the clock. In this situation, you basically have a high paying job. But let’s say you're OK with working all hours and knowing your business would burn down if you took a vacation. Vacations are for losers anyways (kidding *cough* sort of…). We still have another important thing to look at… 
@@ -3798,8 +3392,6 @@ These new beliefs about talent not only made a much healthier culture in my busi
 
 Remember the core four? Well, they work for getting employees too. Imagine that. By changing the frame from “letting potential customers know about your stuff” to “letting potential employees know about your stuff” it _immediately_ turns into something you already know how to do. But some people also have the opposite problem–they already know how to get employees just fine but still struggle to get customers. _Employees are just other people you let know about your stuff._ So you do the same thing! 
 
-
-
 _Line up the actions to get employees with the actions to get customers. It’s the same stuff!_ 
 
 ###### **<u>Customers → Employees</u>** 
@@ -3825,8 +3417,6 @@ your flow by pausing to take notes while you go. Once you’ve got everything pu
 **Step Two - Demonstrate** : _<u>You do it in front of them.</u>_ Just like your parents taught you how to tie your shoes. You sit down and walk them through the checklist step by step. This may take a while depending on how many steps it takes to complete the thing. If they stop you, or slow you down to understand something, adjust your checklist for that. Now you have the <u>second draft ready for</u> them to try. 
 
 **Step Three - Duplicate** : _<u>They do it in front of you</u>_ <u>. Now it’s their</u> turn. They follow the same checklist you followed. Except this time, they’re the one doing, and you’re the one observing. We just want them to _duplicate_ what we did. So if the checklist is right, the outcome will be the same. And if the checklist is off–you’ll find out fast! Fix your checklist until it’s right. Then, have them follow it until they get it right. And once they nail it _,_ you now have a bonafide lead-getter on your payroll. Congratulations! 
-
-
 
 After you train your first few employees this way, you’ll have worked out the kinks for that job and it’s pretty smooth sailing 
 
@@ -3908,23 +3498,15 @@ this method you will: treat them well, don’t burn them out, and give them what
 
 In the land of overflowing leads, you’ll need allies. Employees are among the most powerful of these allies. We talked about: how they make you wealthy, how they work, how getting them works, how to get them, how to get them getting you leads, how to keep them getting you leads, and how to know you’re doing a good job. And once you’ve built a system for getting people who get you leads (doing the core four on your behalf), you just need to do more. 
 
-
-
 ###### **The Next Lead Getter…** 
 
 The next stop on our advertising journey leads us to agencies. Yes, you can pay people to shortcut your path. I have paid zillions of dollars to agencies and I believe I’ve finally *cracked* the code on how to create a win for all parties. For us, so we’re not dependent on them forever. For them, so they can make more profit and provide more value to their customers. They’ve been key to many breakthroughs I’ve had, so you won’t want to skip this next one… 
-
-
-
-
 
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#3 Agencies** 
 
 _“Everything is for sale”_ 
-
-
 
 ###### _Summer 2016._ 
 
@@ -4038,11 +3620,7 @@ Remember, you only get a _fraction_ of the agency’s attention, so results get 
 
 **Action Step:** When you find an agency to work with (next step) set terms with them and deadlines for yourself. Use the template above as your guide. And feel OK with negotiating a bit to make it work. 
 
-
-
 ###### **How to Pick The Right Agency** 
-
-
 
 After working with tons of bad agencies, and a handful of good ones, I created a list of what all the good ones had in common. Now it isn’t the last word on what makes a good agency, but it is useful stuff that’s worked for me. 
 
@@ -4078,8 +3656,6 @@ After working with tons of bad agencies, and a handful of good ones, I created a
 
    - …if an agency checks those boxes, they’re worth considering. 
 
-
-
 **Action step:** Even if an agency agrees to your terms, talk with a few more before you make a decision. Compare them using the checklist above, and then pick the best one for you. 
 
 ###### **Conclusion** 
@@ -4108,27 +3684,17 @@ The better you get, the cheaper it becomes, and the more money you make. Funny, 
 
 Now that we know how to profit from the high risk world of agencies, we explore the lead-getter that’s made me the most money. We recruit an army of businesses who can get us even more leads - _affiliates_ . 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#4 Affiliates and Partners** 
 
 _“Nothing makes friends like money”_ 
 
-
-
 _December 1st, 2018_ 
 
 I had no idea how the Prestige Labs launch would go. I had no idea if our clients would like it. I had no idea if the technology we built would work. I had no idea if payouts would happen on time. I had no idea if our warehouse would mess up orders. 
 
 But I did know over a year of preparation went into this launch. We put everything we had into creating a top-tier product. We spent over $1,000,000 custom-building affiliate software and training. And - we bought $3,000,000 in inventory for sales that may never happen. It took _every_ business skill I had to make Prestige Labs real. And, in just a few hours, we would roll it out to our gym owner affiliates. I felt like a kid on Christmas Eve. And if it didn’t work, _it wouldn’t be for lack of effort._ 
-
-
-
-
 
 ###### _Launch day…_ 
 
@@ -4152,13 +3718,9 @@ BOOM! $92,000 on Wednesday.
 
 We did over $450,000 in sales the fourth week _alone_ . The trend continued. $429,000…$383,000…$411,000…$452,000. We averaged more than 300 orders per day across 400+ active affiliates. Orders just kept coming in. Check out the snapshot of our internal report below. It shows, from left to right, revenue by _<u>week</u>_ <u>. I couldn’t believe the results. Sometimes, I still can’t.</u> 
 
-
-
 The best part is, _I didn’t advertise or sell any of the products at all._ No paid ads. No sales team. Nothing. The affiliates did everything– and the affiliate machine I built still prints money to this day. So if that sounds like something you’re interested in, hang tight, because I’m gonna show you exactly how I built it. 
 
 ###### **How Affiliates Work** 
-
-
 
 An **affiliate** is a lead-getter. They are an independent business that tells their audience to buy _your_ stuff. Affiliates seem like referrals on the outside, but are much different under the hood. First, they have their own businesses and do their own advertising. Second, they agree to offer _your_ stuff to _their_ engaged leads in exchange for money, free stuff, or both. 
 
@@ -4170,11 +3732,7 @@ Each affiliate you get adds another _stream_ of leads and customers. So recruiti
 
 Compare these two scenarios: 
 
-
-
 <u>Scenario #1: You sell ten</u> _<u>customers</u>_ per month worth $10,000 each. Your business caps at $100,000 per month. In twelve months you’ve made 1.2 million. Assuming no other advertising, your business _plateaus_ . Low-Leverage. 
-
-
 
 <u>Scenario #2: For the same effort, you sell ten</u> _<u>affiliates</u>_ per month. Each month, those affiliates bring you _one_ of those $10,000 customers. Now, every single month you add an _extra_ $100,000 in 
 
@@ -4274,13 +3832,7 @@ Potential affiliates become actual affiliates when they understand and agree to 
 
 I do that by getting them to invest. I prefer they invest their time, their money, _and_ in the product itself. Any can work. But, nine times out of ten, _if they pay, they’ll pay attention_ . Here are the two ways I get my affiliates invested and winning: make them a customer, and make them an expert. Let’s dive into each. 
 
-
-
 **<u>Way #1: Make Them A Customer</u>** <u>:</u> Make them buy and preferably use the product to keep affiliate status. This is the lowest barrier investment that’s worked for me. I’ve found the more money an affiliate invests in your product, the more money they make. This should make sense. If they don’t believe in your stuff enough to buy it, they probably shouldn’t sell it. You can tell them I said so. 
-
-
-
-
 
 **<u>Way #2: Make Them An Expert:</u>** I make them pay for the onboarding and training that certifies them as a product expert. If you have them buy a product to become an affiliate, you can have them use that as credit towards a certification. As in, the certification _comes with_ the products they bought. Now, aside from actually making the affiliate useful, certifying them does two things. First, it covers some of the costs of advertising. Second, it 
 
@@ -4291,8 +3843,6 @@ means I can afford proper onboarding and training of every. single. affiliate.
 **Action Step** : Make your affiliates customers, experts, or both (my favorite way).  If you don't get enough people to start, lower the commitment. If you don't get enough people to follow through, raise it. 
 
 ###### **Step 4: Figure Out What To Pay Them** 
-
-
 
 The first biggest problem to solve with affiliates is getting them bought in. But the second biggest problem is how to _keep them bought in._ And no matter how you slice it, keeping your affiliates 
 
@@ -4338,8 +3888,6 @@ affiliates, incentivize rising stars, etc. Or, I suppose, we can just plain pock
 
 For example, if 20% of sales come from tier 1, 20% from tier 2, and 60% from tier 3, your blended payout is $30 instead of your maximum allowable CAC of $40. This means your LTGP : CAC ratio just improved from 3:1 to 4:1. And often, cutting marketing costs by 33% can translate into 10% to 20% more net profit at the end of the year. A massive jump. 
 
-
-
 **Action step:** Figure out what you want to pay your affiliates for so that you can plan out how much to pay them, with what, and how often. 
 
 ###### **Step 5: Get Them Advertising – Launch** 
@@ -4351,8 +3899,6 @@ Here’s how launches work:
 Affiliates advertise your lead magnet or core offer to their audience _before they can buy it_ . They post. They do warm outreach. They run paid ads. They may even do cold outreach. They do as much advertising as they can until the day of launch. When the product is available, they sell it to all the engaged leads they assembled. Some sell one-on-one, some pitch to the whole group. And others simply make the product available. 
 
 So if you’re gonna do launches to activate your affiliates, which you should, you may as well do them right. I use the whispertease-shout method. I can’t remember where I first heard this, but the name stuck. Let’s launch. 
-
-
 
 Before we get launching, remember: _good launches have the work done ahead of time._ So do all the work for them. Then, they can plug and play. Let’s break down each launch phase. And, I’ll give an example of my book launch to drive each point home. Note: this is how you launch _anything,_ not just affiliates. I put it in the affiliates section because I haven’t found a better way to activate affiliates than launches. 
 
@@ -4366,23 +3912,17 @@ _For example during the whisper phase of my book launch_ : I posted content, rea
 
 **Action Step** : Start whispering every four to six weeks until you get sixty days out. Then whisper every two to three weeks until you get thirty days out. Then, start teasing… 
 
-
-
 **<u>Tease</u>** <u>:</u> _Think “Elements Of Value.”_ It’s time to start satisfying all the curiosity you created during the whisper phase. Reveal your product, make the date of the launch public, and start _<u>showing</u>_ the elements of value. Use the What-Who-When Framework from the paid ads chapter. 
 
 _For example during my book launch, the tease phase_ : I was more specific and revealed more “hard” information about the book. I started advertising how the book satisfied the dream outcome of limitless leads. Of doing less work, and getting it done faster than they could imagine. I also showed dozens of examples using the book to its potential. 
 
 **Action Step** : Start teasing once per week until fourteen days out. Then tease twice per week until three days out. Three days out, it’s time to shout from the rooftops. 
 
-
-
 **<u>Shout:</u>** _Think “Call to Action.”_ Give specific actions for the audience to take when the product launches. Now you start pounding the audience with bonuses, scarcity, urgency, and guarantees around being “the first ones.” You shout to get as many people exposed to your offer as you can. 
 
 _For example during my book launch, the shout phase_ : I gave specific calls to action. Short, sweet, clear reminders to register for the book launch. I reminded everyone of the exclusive bonuses only for people who bought during the launch. 
 
 **Action Step** : Shout at least twice a day starting three days out. On the day of, start shouting every few hours until two hours out. Then shout every thirty minutes until you launch the product. 
-
-
 
 **Action Step** : Get your affiliates to launch. Set them up with everything they need to do the whisper-tease-shout right. They do the advertising. You get the engaged leads. _Everyone_ gets paid. 
 
@@ -4391,8 +3931,6 @@ _For example during my book launch, the shout phase_ : I gave specific calls to 
 The strategy we use to _start_ them advertising differs from the one we use to _keep_ them advertising. In an ideal world, you sell an affiliate once and they send engaged leads for life. Integration gets us there. 
 
 I’ve got three ways you can integrate your product into their offer. I order these from easiest to hardest. First, you can get them to _<u>give away your lead magnet</u>_ with every purchase of their stuff. Second, you can get them to _<u>sell your lead magnet separately</u>_ to their audience. Third, you can get them to directly _<u>sell your core offer</u>_ <u>.</u> 
-
-
 
 _They give away your lead magnet for free, which makes their core offer more valuable for no extra cost. Then, you upsell your core offer and every offer thereafter._ 
 
@@ -4406,10 +3944,6 @@ _They give away your lead magnet for free, which makes their core offer more val
 
 <u>What I did. We’d get gym affiliates to give away a free nutrition</u> consult to every new member. Then, we’d upsell our products at the consult. They can market that they have nutrition consults included to get more leads and they could charge more for the added value. And we get the opportunity to sell those leads. Everybody wins. 
 
-
-
-
-
 _They sell their core offer. Then, they upsell your lead magnet. Then, you upsell your core offer and every offer thereafter._ 
 
 **2) Affiliates Sell Your Lead Magnet** . Basically, the affiliate can sell anything of yours that turns their customers into your customers. It could be a book, an event, a service, software, a sample product, etc. Also, giving affiliates all the cash from selling 
@@ -4419,8 +3953,6 @@ a lead magnet _you fulfill_ becomes all profit and no work for them– an attrac
 <u>Example: They sell each of those things we gave away for free in the step above. They sell your massage at a discounted price. They</u> sell your assessment (which you could do 1-1 or in a group format like a workshop). They sell part one of your multi-step solution. 
 
 <u>What I did. The gyms would sell a nutrition consult with us and</u> keep the money. They’d maybe charge $99 or $199 to sell an hour of our time. If we were clever, we’d let them keep all the money. If we do, they’ll send us even more leads. Then, we’d upsell our products during the consult. 
-
-
 
 - _…then you split the money. Either you split the upfront cash, all_ 
 
@@ -4472,11 +4004,7 @@ Chiropractors want new patients. And a portfolio company of ours teaches them to
 
 **Integrate** : Long term, the chiropractor convinces the gym owner to include one to two adjustments with every new membership the gym signs up. This increases the value of the gym membership compared to the guy down the street. And, it shows the gym prioritizes its members health and safety (a big concern for beginners). Win win. Now, every new gym member becomes a lead for the chiropractor to follow up with. They repeat this process with thirty gyms, and get more patients than they can handle. 
 
-
-
 ###### **Costs and Returns** 
-
-
 
 _“Affiliates can’t work for my business” the loser said._ 
 
@@ -4546,10 +4074,6 @@ Remember, _advertising always works_ , it’s only a matter of efficiency. So on
 
 Advertise your affiliate offer until you get ten to twenty affiliates. Get results with those affiliates and use their feedback to work the kinks out of your offer, terms, launches, and integration strategy. Then, scale like crazy by turning their results into your first batch of affiliate lead magnets. 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **Section IV Conclusion: Get Lead Getters** 
@@ -4587,8 +4111,6 @@ _<u>OceanofPDF.com</u>_
 _“It’s not the end. It’s not even the beginning of the end. But it is, perhaps, the end of the beginning”_ 
 
 _-Winston Churchill_ 
-
-
 
 _June 2017. Three months after we lost it all, again, and switched Gym Launch to licensing._ 
 
@@ -4678,8 +4200,6 @@ _<u>OceanofPDF.com</u>_
 
 _If some is good, more is better._ 
 
-
-
 _June 2014._ 
 
 When I launched my first gym, I used the same paid ads I used at Sam’s gym from way back. And they worked, for a while. Over time, the costs started creeping up. I got less leads for the same money. But, I still needed more customers. I wasn’t sure what to do. 
@@ -4748,8 +4268,6 @@ If you want to take your advertising to the next level - <u>work until the job i
 
 ###### **How I Make Open To Goal Work For Myself** 
 
-
-
 If I had to pick the three habits that best served me in my life - they would be: 
 
 - 1) <u>Waking up early (4-5 am)–Pro tip, this actually means</u> _going to bed early_ … 
@@ -4766,8 +4284,6 @@ Waking up early, getting right to work, and working 8 hours straight has been my
 
 _“Do more than they do, and you will have more than they have.”_ 
 
-
-
 Since my job is usually to “get more customers” in most of my companies, advertising is what I focus on. This book, for example, was written exclusively in that open to goal time block. Why? Because it’s an asset that can bring me more companies. 
 
 So, if you’re gonna follow my high ROI habit stack, then you’re gonna want a clear action plan for that time. This is the simplest advertising plan I can give you. 
@@ -4780,11 +4296,7 @@ _<u>OceanofPDF.com</u>_
 
 **Step #2:** Pick Rule of 100 or Open To Goal. Commit To Your Daily Advertising Actions 
 
-
-
 **Step #3:** Fill Out The Advertising Checklist For That Daily Action 
-
-
 
 **Step #4:** Do this daily action until you have enough money to afford paying someone else to do it. 
 
@@ -4806,10 +4318,6 @@ Many skip planning, or worse, they write a one hundred page plan that never gets
 
 minutes. And once the naked truth stares back at you, all you have left is to _do it_ . 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **The Roadmap - Putting it All Together** 
@@ -4821,8 +4329,6 @@ _“A leader must aim high, see big, judge widely, thus setting himself apart fr
 _- Charles de Gaulle,_ 
 
 _French President During World War II_ 
-
-
 
 To get to where you want to go, it pays to know what lies ahead. So in this chapter, I describe the phases you will go through as you scale your advertising. Acquisition.com uses this roadmap to scale our portfolio companies from a few million a year, all the way to $100,000,000+. These levels will help you identify where you are on the advertising totem pole so you know what to do to get to the next level. 
 
@@ -4860,8 +4366,6 @@ more of the right people invested in winning. This is how we crossed $100M+ then
 
 <u>Primary Action: Get battle-hardened executives and department</u> heads to take over new advertising activities and channels. 
 
-
-
 **Level 7:** I’ll come back and edit this chapter once I cross a billion. I promise, I’ll send the lessons as soon as I have them. You have my word. 
 
 <u>Last Points: I know this looks clean. But it never is. Real business</u> is _messy_ . It takes _a lot_ to find what audiences, lead magnets, methods, and platforms work best. And you can only find out what works if you try. So you have to try a lot of different things, a lot of different ways, for a long enough time to know for sure. 
@@ -4869,8 +4373,6 @@ more of the right people invested in winning. This is how we crossed $100M+ then
 _Nobody_ can ever know the absolute best thing to do. But I do know this: the more you advertise, the more people find out about the stuff you sell. The more people who know about the stuff you sell, the more people will buy it. This is the key to the _$100M Leads_ Machine. 
 
 ###### **The $100M+ Lead Machine** 
-
-
 
 Let’s look into your future. Your business makes $100,000,000+ annual revenue. It’s great to have a clear picture of what the $100M machine looks like. Let’s have a look, shall we? First and foremost, your advertising fires on all cylinders… 
 
@@ -4895,12 +4397,6 @@ Let’s look into your future. Your business makes $100,000,000+ annual revenue.
 - And… _<u>you have more engaged leads than you can possibly handle.</u>_ 
 
 How long does this take? For business owners who know what to do–anywhere from five to ten years. Building something great, even if you know exactly what to do, takes time. And so many like to trumpet “overnight success,” but looking behind the curtain tells a different story. It took my wife and I _more than ten years of our best effort,_ to cross the first $100M in net worth. So the bigger your goals, the longer your time horizons need to be. You want to play games where if you wait, you win. 
-
-
-
-
-
-
 
 _<u>OceanofPDF.com</u>_ 
 
@@ -4951,8 +4447,6 @@ As I promised in the beginning, the result of these bullets is more, better, che
 Also, since you are one of the few who actually finish what you start, I want to leave you with a parting gift: a fable that has gotten me through my hardest times. 
 
 ###### **The Many Sided Die** 
-
-
 
 Imagine you and a friend play a dice-rolling game. You are each given one die. One of the die has 20 sides. The other has 200. On each die, only one side is green. And the rest, are red. 
 
@@ -5010,8 +4504,6 @@ _<u>OceanofPDF.com</u>_
 
 _If it’s free, it’s for me!_ 
 
-
-
 I’m gonna give you a bunch of free stuff in a second - so stay tuned. 
 
 Dr. Kashey (my editor) and I spent over 3,500 hours on this book. We wrote 650+ pages and 19 drafts with varying frames, themes, and points of focus. But ultimately, the changes left only the most distilled ‘need to knows’ inside. We went through 127 pages of hand drawn models to carve out the few that made it into the book. All that to say - I hope this work results in you growing the business of your dreams. 
@@ -5046,9 +4538,6 @@ And last, thank you again. Please be one of those givers and **share this with o
 
 Hope to meet you and your company soon. Ad astra. 
 
-
-
 Alex Hormozi, Founder, Acquisition.com 
 
-_<u>OceanofPDF.com</u>_ 
-
+_<u>OceanofPDF.com</u>_

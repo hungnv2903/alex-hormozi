@@ -23,8 +23,9 @@
 
 ## Việc Kế Tiếp Ưu Tiên (Next Up)
 
-1. **[Ưu tiên #2a — `$100M Leads`] Tiền xử lý & tách shard để bắt đầu biên tập:**
-   - Chạy `clean-ocr` và `bmad-shard-pro` cho [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) & [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md), trích xuất ảnh từ [`pdf/100M-LEADS-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Alex-Hormozi_en.pdf) và biên tập từng chương.
+1. **[Ưu tiên #2a — `$100M Leads`] Tiếp tục biên tập & trích xuất ảnh từ `ch05` trở đi (`5/20 done`):**
+   - Đã tách xong 20 shard khớp 1-đối-1 giữa [`en/100M-LEADS-Alex-Hormozi_en/`](en/100M-LEADS-Alex-Hormozi_en/100M-LEADS-Alex-Hormozi_en.md) & [`vi/100M-LEADS-Alex-Hormozi_vi/`](vi/100M-LEADS-Alex-Hormozi_vi/100M-LEADS-Alex-Hormozi_vi.md), hoàn thành `00-frontmatter-and-start-here.md` → `ch03-leads-alone-arent-enough.md` (`11` ảnh minh họa, `0 audit errors`).
+   - Nhiệm vụ kế tiếp: Biên tập & trích xuất ảnh từ [`pdf/100M-LEADS-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Alex-Hormozi_en.pdf) cho `ch05-warm-outreach.md` (Chương 5) và các chương Phần III (`ch05`–`ch12`).
 2. **[Ưu tiên #2b — `$100M Leads: Bonus`] Dọn OCR & biên tập dứt điểm file ngắn (~350 dòng):**
    - Chạy `clean-ocr` và biên tập hoàn chỉnh [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) đối chiếu với [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) & [`pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf).
 3. **[Tùy chọn — `$100M Offers` & `Lost Chapters`] Chạy kiểm duyệt độc lập (`bmad-review`):**
@@ -38,7 +39,7 @@
 |---|---|---|---|---|---|---|
 | **1a** | **$100M Offers** | [`en/100M-OFFERS-Alex-Hormozi_en/`](en/100M-OFFERS-Alex-Hormozi_en/100M-OFFERS-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Alex-Hormozi_vi/`](vi/100M-OFFERS-Alex-Hormozi_vi/100M-OFFERS-Alex-Hormozi_vi.md) & [`vi/100M-OFFERS-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Alex-Hormozi_vi.md) | Sharded (18 phần) + File gộp | **18/18 `done` (100%)** | Đã hoàn thiện trọn bộ Phần I–V (`00` → `90`, `0 audit errors`), xuất file gộp đơn nguyên cuốn & hoàn tất [`notes/100M-OFFERS.md`](notes/100M-OFFERS.md) |
 | **1b** | **$100M Offers: Lost Chapters** | [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`done` (100%)** | Đã trích xuất ảnh bìa `00-cover.png`, khôi phục 4 khung `Pro Tip` / `READ THIS` bị OCR bỏ sót từ PDF, chuẩn hóa số `#,###`, dọn sạch thẻ `<u>` & đạt `0 audit errors` |
-| **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en.md`](en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch thô (4,498 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
+| **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en/`](en/100M-LEADS-Alex-Hormozi_en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi/`](vi/100M-LEADS-Alex-Hormozi_vi/100M-LEADS-Alex-Hormozi_vi.md) | Sharded (20 phần) | **5/20 `done`**, **15 `raw`** | Đã tách 20 shard 1-đối-1 EN/VI; xong Phần I & Ch.3 (`00`, `ch01`–`ch03`, 11 ảnh, khôi phục 4 khung `Pro Tip`/`Author Note`/`GOLDEN TICKET`, `0 audit errors`); kế tiếp làm `ch04`–`90` |
 | **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`raw`** | Bản dịch thô (350 dòng); còn 4 dòng Copyright & 2 số trang rời |
 | **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en.md`](en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch thô (3,343 dòng); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
 | **4** | **Gym Launch Secrets** | [`en/Gym-Launch-Secrets-Alex_Hormozi_en/`](en/Gym-Launch-Secrets-Alex_Hormozi_en/Gym-Launch-Secrets-Alex_Hormozi_en.md) | [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi/`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) | Sharded (32 phần) | **13/32 `done`**, **3 `draft`**, **16 `raw`** | Tạm xếp sau 3 cuốn `$100M`; đã xong Mở đầu & Ch.1–11; Ch.12–14 `draft`; Ch.15–Phụ lục `raw` |
@@ -71,6 +72,37 @@
 | `90-execution-your-first-100k.md` | Phần V: Thực thi — `100,000 USD` đầu tiên của bạn & Lời kết | `done` | 1 | Đã biên tập hoàn chỉnh, sửa lỗi gõ `"BIẾT ĐIỀU NÀY"`, chuẩn hóa heading `## Phần V`, dọn thẻ `<u>` & link ảnh `../../assets/` |
 
 > **Phụ bản ưu tiên #1b:** [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) — **`done`** (`0 audit errors`, đã chèn ảnh bìa `../assets/images/100m-offers-lost-chapters/00-cover.png`, khôi phục đủ 4 khung `Pro Tip` & `READ THIS` từ PDF gốc, chuẩn hóa số `#,###` và dọn sạch thẻ `<u>`).
+
+---
+
+## Chi Tiết Từng Shard — Ưu Tiên #2: `$100M Leads`
+
+> Mọi tên file shard khớp **1-đối-1** giữa `en/100M-LEADS-Alex-Hormozi_en/<file>` và `vi/100M-LEADS-Alex-Hormozi_vi/<file>`.
+
+| Shard File | Nội dung | Trạng thái | Ảnh đã chèn | Ghi chú tiến độ & tồn đọng |
+|---|---|---|---|---|
+| `00-frontmatter-and-start-here.md` | Mở đầu, Lời cảm ơn, Mục lục & Phần I: Bắt đầu từ đây | `done` | 2 | Đã chèn bìa `00-cover.png` & sơ đồ `01-00.png`, khôi phục 2 hộp `Pro Tip` từ PDF, sửa ngôi trích dẫn gửi Leila, chuẩn hóa Mục lục & số `#,###` (`0 audit errors`) |
+| `ch01-how-i-got-here.md` | Chương 1: Tôi đã đến đây bằng cách nào? | `done` | 3 | Đã chèn đủ 3 ảnh (`01-01-00`..`02`), sửa lỗi đảo ngôi hội thoại Alex–Leila & các lỗi dịch sai, chuẩn hóa số `#,###` (`0 audit errors`) |
+| `ch02-the-problem-this-book-solves.md` | Chương 2: Vấn đề mà cuốn sách này giải quyết | `done` | 4 | Đã chèn đủ 4 ảnh (`01-02-00`..`03`), khôi phục 2 hộp `Author Note` & `GOLDEN TICKET` từ PDF, chuẩn hóa số `#,###` (`0 audit errors`) |
+| `ch03-leads-alone-arent-enough.md` | Phần II & Chương 3: Chỉ có `Leads` thôi là chưa đủ | `done` | 2 | Đã chèn sơ đồ `02-00.png` & hình vẽ `02-03-00.png`, đồng nhất thuật ngữ `Engaged Leads`, sửa lỗi chính tả (`0 audit errors`) |
+| `ch04-engage-your-leads-lead-magnets.md` | Chương 4: Thu hút `Leads` tương tác — `Offer` và `Lead Magnet` | `done` | 17 | Quy trình 7 bước tạo `Lead Magnet`; cần trích xuất ảnh PDF (trang 44–73), khôi phục các hộp `Pro Tip` (nếu có), chuẩn hóa heading `######`, số `#,###` & thẻ `<u>` |
+| `ch05-warm-outreach.md` | Phần III & Chương 5: `#1` Tiếp cận ấm (`Warm Outreach`) | `raw` | 0 | Ma trận `Core Four` & quy trình 10 bước `A-C-A`; cần trích xuất ảnh PDF (trang 74–108) & biên tập toàn diện |
+| `ch06-post-free-content-part-1.md` | Chương 6: `#2` Đăng nội dung miễn phí — Phần I | `raw` | 0 | Đơn vị nội dung `Hook – Retain – Reward`; cần trích xuất ảnh PDF (trang 109–130) & biên tập toàn diện |
+| `ch07-post-free-content-part-2.md` | Chương 7: `#2` Đăng nội dung miễn phí — Phần II | `raw` | 0 | Tỷ lệ `Give:Ask`, lồng ghép `CTA` & 7 bài học làm nội dung; cần trích xuất ảnh PDF (trang 131–152) & biên tập |
+| `ch08-free-goodwill.md` | Chương 8: Thiện ý miễn phí (`Free Goodwill`) | `raw` | 0 | Lời nhắn ngắn nhờ độc giả đánh giá sách & mã QR (trang 153–156) |
+| `ch09-cold-outreach.md` | Chương 9: `#3` Tiếp cận lạnh (`Cold Outreach`) | `raw` | 0 | Tạo danh sách, cá nhân hóa, trao giá trị lớn tức thì & tự động hóa sản lượng (trang 157–189) |
+| `ch10-run-paid-ads-part-1.md` | Chương 10: `#4` Quảng cáo trả phí (`Paid Ads`) — Phần I: Tạo mẫu quảng cáo | `raw` | 0 | Cấu trúc `Call Out + Value + CTA` & trang đích thu thập thông tin (trang 190–218) |
+| `ch11-run-paid-ads-part-2.md` | Chương 11: `#4` Quảng cáo trả phí (`Paid Ads`) — Phần II: Bài toán tài chính | `raw` | 0 | 3 giai đoạn mở rộng ngân sách, `LTV:CAC` & `Client-Financed Acquisition` (trang 219–233) |
+| `ch12-core-four-more-better-new.md` | Chương 12: Nhân bội sức mạnh Bộ tứ cốt lõi — Nhiều hơn, Tốt hơn, Mới hơn | `raw` | 0 | Quy tắc 100 (`Rule of 100`) & khung mở rộng `More – Better – New` (trang 234–250) |
+| `ch13-customer-referrals.md` | Phần IV & Chương 13: `#1` Khách hàng giới thiệu — Truyền miệng (`Word of Mouth`) | `raw` | 0 | Đòn bẩy `Lead Getters`, 6 cách nâng giá trị vượt kỳ vọng & 7 cách chủ động xin `Referral` (trang 251–288) |
+| `ch14-employees.md` | Chương 14: `#2` Nhân sự (`Employees`) | `raw` | 0 | Bộ tứ cốt lõi nội bộ, đào tạo `Ghi chép – Làm mẫu – Nhân bản` & tính `ROI` nhân sự (trang 289–306) |
+| `ch15-agencies.md` | Chương 15: `#3` Đơn vị dịch vụ quảng cáo (`Agencies`) | `raw` | 0 | Chiến lược thuê `Agency` để học quy trình & chuyển giao về nội bộ (trang 307–320) |
+| `ch16-affiliates-and-partners.md` | Chương 16: `#4` Đối tác liên kết (`Affiliates & Partners`) & Tổng kết Phần IV | `raw` | 0 | 6 bước xây dựng mạng lưới `Affiliate`, 3 nghiên cứu điển hình & tổng kết Phần IV (trang 321–357) |
+| `ch17-advertising-in-real-life-open-to-goal.md` | Phần V & Chương 17: Quảng cáo trong thực tế — Làm đến khi đạt mục tiêu (`Open To Goal`) | `raw` | 0 | Kỷ luật định mức hàng ngày (`Open To Goal`) & Checklist Quảng cáo một trang (trang 358–373) |
+| `ch18-the-roadmap.md` | Chương 18: Lộ trình — Kết nối mọi mảnh ghép | `raw` | 0 | 6 cấp độ xây dựng Cỗ máy `Leads` `$100M+` (trang 374–380) |
+| `90-a-decade-in-a-page-and-cta.md` | Chương 19: Một thập kỷ thu gọn trong một trang giấy & Lời kêu gọi hành động | `raw` | 0 | Đúc kết 10 năm bài học kinh doanh, ẩn dụ viên xúc xắc nhiều mặt & `CTA` cuối sách (trang 381–390) |
+
+> **Phụ bản ưu tiên #2b:** [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) — **`raw`** (file đơn ngắn ~350 dòng, sẽ dọn OCR, trích xuất ảnh từ [`pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf) và biên tập trực tiếp không cần tách shard).
 
 ---
 

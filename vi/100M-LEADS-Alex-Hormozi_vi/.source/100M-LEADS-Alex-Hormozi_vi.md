@@ -435,11 +435,7 @@ Tôi không bán các khóa coaching (huấn luyện), mastermind, khóa học h
 
 Nhưng đừng vội tin tôi ngay... _chúng ta chỉ mới vừa gặp nhau thôi_ mà.
 
-
-
 ###### **Mô hình kinh doanh của tôi** 
-
-
 
 ###### <u>Mô hình kinh doanh của tôi rất đơn giản:</u> 
 
@@ -485,17 +481,11 @@ Thế nên, chúng ta sẽ đi từ việc kiếm chiếc Lead đầu tiên cho 
 
 ###### <u>Phần V: Chúng ta khép lại bằng một bản kế hoạch quảng cáo một trang duy nhất mà bạn có thể áp dụng để thu về nhiều Leads hơn</u> _<u>ngay hôm nay</u>_ <u>.</u> 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 #### **Phần II: Thấu Hiểu** 
 
 ###### _Quảng cáo. Đơn giản hóa._ 
-
-
 
 Trong phần này, chúng ta sẽ bao quát ba yếu tố để đảm bảo quảng cáo làm đúng chính xác những gì chúng ta muốn. 
 
@@ -510,8 +500,6 @@ _<u>OceanofPDF.com</u>_
 _“Nếu bạn không thể giải thích một điều gì đó bằng những thuật ngữ đơn giản, thì bạn chưa thực sự hiểu nó.”_ 
 
 - _Tiến sĩ Richard Feynman, Người đoạt giải Nobel Vật lý_ 
-
-
 
 Tôi sẽ bật mí cho bạn một bí mật nhỏ nhé. Cuốn sách này bắt đầu chỉ vì có ai đó hỏi tôi Lead rốt cứa là gì. Nghe có vẻ đơn giản, nhưng tôi lại chẳng thể đưa ra một câu trả lời thẳng thắn. Và sau sáu tháng cố gắng tìm hiểu, tôi còn thấy rối rắm hơn lúc trước. Rõ ràng là _tôi không hiểu về Leads nhiều như mình tưởng_. Cuộc săn lùng một định nghĩa _rõ ràng_ về “một Lead” đã lăn cầu tuyết thành một dự án khổng lồ mang tên _\$100M Leads_. Nói tóm lại là, chúng ta phải thống nhất được quái giò Lead là cái gì trước khi cắm đầu cắm cổ đi kiếm chúng... 
 
@@ -554,8 +542,6 @@ _<u>OceanofPDF.com</u>_
 ###### **Tương tác với khách hàng tiềm năng: Gói ưu đãi (Offers) và Quà tặng thu hút (Lead Magnets)** 
 
 _“Tôi không chơi thuốc lắc. Tôi chính là thuốc lắc.” - Salvador Dali_ 
-
-
 
 _Tháng 4 năm 2016._ 
 
@@ -627,15 +613,9 @@ Nhìn lịch trình của Leila đặc kín các cuộc hẹn mà lòng tôi n�
 
 Tôi rút ra một bài học xương máu. *Họ chẳng thèm cái webinar của tôi chút nào. Nhưng họ lại cực kỳ thèm cái case study.* Phát hiện tình cờ này đã chỉ cho tôi cách kiếm lead thực chiến thực sự diễn ra như thế nào… bạn phải *cho người ta thứ họ muốn.* Điều tuyệt vời nhất là - mọi thứ dễ dàng hơn bạn tưởng rất nhiều. 
 
-
-
 ###### **Lead Magnets giúp tạo tương tác từ khách hàng (Get Leads to Engage)** 
 
-
-
 **Offers (Gói ưu đãi)** là những gì bạn cam kết trao đi để đổi lại một giá trị tương ứng. Thông thường, một doanh nghiệp sẽ cam kết cung cấp sản phẩm hoặc dịch vụ của mình để đổi lấy tiền. Đây được gọi là **Core Offer (Gói ưu đãi cốt lõi)**. Nếu bạn quảng cáo gói ưu đãi cốt lõi của mình, tức là bạn đang nhắm thẳng đến việc bán hàng – con đường ngắn nhất dẫn đến tiền. Quảng cáo core offer có thể là tất cả những gì bạn cần để câu tương tác từ leads. Hãy thử cách này trước tiên. 
-
-
 
 Tuy nhiên, đôi khi khách hàng muốn tìm hiểu kỹ hơn về ưu đãi của bạn trước khi quyết định rút hầu bao. Điều này rất phổ biến ở các doanh nghiệp bán sản phẩm có giá trị cao. Nếu bạn rơi vào trường hợp này, việc chạy quảng cáo bằng một **lead magnet** trước thường sẽ giúp bạn thu hút lượng tương tác cao hơn nhiều. **Lead magnet (Quà tặng thu hút)** là một <u>giải pháp trọn vẹn cho một vấn đề ngách. Nó thường</u> là một ưu đãi miễn phí hoặc giá rẻ nhằm lọc ra những ai thực sự quan tâm đến sản phẩm của bạn. Và một khi vấn đề đó được giải quyết, nó sẽ hé lộ ra một vấn đề tiếp theo *được giải quyết bởi core offer của bạn*. Điều này cực kỳ quan trọng vì những leads quan tâm đến các ưu đãi giá rẻ hoặc miễn phí *ở thời điểm hiện tại* sẽ có xu hướng cao hơn rất nhiều trong việc mua một core offer giá trị cao hơn *về sau*. 
 
@@ -644,8 +624,6 @@ Hãy tưởng tượng nó giống như đĩa bánh quy mặn ở quán bar vậ
 Vì vậy, Lead Magnet (nam châm thu hút khách hàng) của bạn phải đủ giá trị để bạn hoàn toàn _có thể_ tính phí cho nó. Và sau khi nhận được, khách hàng phải muốn có _thêm_ những gì bạn đang cung cấp. Điều này giúp họ tiến thêm một bước gần hơn tới quyết định mua hàng của bạn. _<u>Một người chịu bỏ thời gian ra lúc này sẽ có xu hướng sẵn sàng bỏ tiền ra mua hàng vào lần sau.</u>_ 
 
 Những Lead Magnet chất lượng sẽ thu hút được nhiều khách hàng tiềm năng và khách hàng thực sự gắn kết hơn so với việc chỉ dùng Core Offer (sản phẩm/dịch vụ cốt lõi) đơn thuần, mà chi phí lại thấp hơn. Vậy thì, hãy cùng tạo ra một Lead Magnet ngay thôi nào! 
-
-
 
 ###### **Bảy bước để tạo ra một Lead Magnet hiệu quả** 
 
@@ -671,10 +649,6 @@ Dưới đây là một ví dụ đơn giản mà chúng ta có thể cùng mổ
 
 Bước đầu tiên là chọn ra vấn đề cần giải quyết. Tôi sử dụng một mô hình đơn giản để làm việc này. Tôi gọi nó là chu kỳ Vấn đề - Giải pháp (Problem-Solution Cycle). Bạn có thể nhìn hình minh họa bên dưới. 
 
-
-
-
-
 Mọi vấn đề đều có giải pháp. Và mọi giải pháp lại lộ ra những vấn đề mới. Đây là chu kỳ không bao giờ kết thúc trong kinh doanh (và cả cuộc sống). Hơn nữa, những chu kỳ vấn đề - giải pháp nhỏ hơn luôn nằm lồng ghép bên trong các chu kỳ lớn hơn. Vậy làm thế nào để chọn đúng vấn đề cần giải quyết? 
 
 Chúng ta bắt đầu bằng việc chọn một vấn đề vừa mang tính thu hẹp (narrow) _vừa_ mang tính thiết thực (meaningful). Sau đó, hãy giải quyết nó. Và như chúng ta vừa tìm hiểu, khi giải quyết xong một vấn đề, một vấn đề mới sẽ xuất hiện. Phần quan trọng nhất đây rồi—_nếu chúng ta có thể giải quyết vấn đề mới đó bằng Core Offer của mình, thì chúng ta đã nắm chắc phần thắng._ Lý do là vì chúng ta sẽ giải quyết vấn đề mới này _để đổi lấy tiền._ Chỉ đơn giản vậy thôi. Đừng phức tạp hóa vấn đề lên. 
@@ -688,8 +662,6 @@ Chúng ta bắt đầu bằng việc chọn một vấn đề vừa mang tính t
 Có ba loại Lead Magnet và mỗi loại mang đến một dạng giải pháp khác nhau. 
 
 Thứ nhất, nếu đối tượng mục tiêu của bạn đang gặp một vấn đề mà họ không hề hay biết, Lead Magnet của bạn sẽ giúp họ nhận thức được điều đó. Thứ hai, bạn có thể giải quyết một vấn đề lặp đi lặp lại trong một khoảng thời gian ngắn thông qua bản dùng thử (sample hoặc trial) của Core Offer. Thứ ba, bạn có thể trao cho họ một bước trong một quy trình nhiều bước nhằm giải quyết một vấn đề lớn hơn. Cả ba loại này đều giải quyết một vấn đề và làm lộ ra các vấn đề khác. Tóm lại, 3 loại Lead Magnet của bạn gồm: 1) Vạch trần vấn đề (Reveal Problems), 2) Hàng mẫu và Dùng thử (Samples and Trials), và 3) Một bước trong quy trình nhiều bước (One Step Of A Multi-Step Process). 
-
-
 
 - 1) **Vạch trần vấn đề của họ** . Hãy nghĩ đến việc “chẩn đoán bệnh”. Những Lead Magnet này phát huy tác dụng cực kỳ tốt khi chúng phơi bày những vấn đề <u>càng để lâu sẽ càng trở nên trầm trọng hơn.</u> 
 
@@ -707,8 +679,6 @@ Thứ nhất, nếu đối tượng mục tiêu của bạn đang gặp một v�
 
    - Ví dụ: Thực phẩm, mỹ phẩm, dược phẩm, hoặc bất kỳ sản phẩm _tiêu dùng_ nào khác. Bản chất của hàng tiêu dùng là có số lần sử dụng giới hạn và giải quyết các vấn đề lặp đi lặp lại... thông qua việc sử dụng liên tục. Vì vậy, các mẫu dùng thử dùng một lần, kích cỡ nhỏ (fun-sized), v.v. là những Lead Magnet tuyệt vời. Đó là cách Costco bán được nhiều thực phẩm hơn các cửa hàng khác—họ cho khách hàng ăn thử sản phẩm! 
 
-
-
 - 3) **Một bước trong quy trình nhiều bước** . Khi Core Offer của bạn gồm nhiều bước, bạn có thể tặng miễn phí một bước có giá trị và các bước còn lại sẽ được bán khi họ thanh toán. Cách này cực kỳ hiệu quả khi Core Offer của bạn giải quyết một vấn đề phức tạp hơn. 
 
    - Ví dụ: Cuốn sách này. Tôi giúp bạn đạt mức lợi nhuận từ 1.000.000 USD+/năm trở lên. Sau đó, bạn sẽ gặp những vấn đề mới mà chúng tôi có thể giúp bạn giải quyết để tiếp tục scale doanh nghiệp từ đó. 
@@ -718,8 +688,6 @@ Thứ nhất, nếu đối tượng mục tiêu của bạn đang gặp một v�
    - Ví dụ: Bạn tặng các khóa học tài chính, cẩm nang, bảng tính (calculator), biểu mẫu (template) miễn phí, v.v. Chúng có giá trị đến mức mọi người thực sự có thể tự làm lấy tất cả. Tuy nhiên, chúng cũng phơi bày thời gian, công sức và sự đánh đổi nếu tự làm một mình. Nhờ đó, bạn có thể chào bán các dịch vụ tài chính để giải quyết toàn bộ những rắc rối đó. 
 
 <u>Hành động cần làm: Lựa chọn cách bạn muốn giải quyết vấn đề đã được khoanh vùng hẹp của mình.</u> 
-
-
 
 ###### **Bước 3: Xác định cách thức bàn giao**
 
@@ -749,23 +717,15 @@ Tôi tạo ra càng nhiều phiên bản của một **Lead Magnet** càng tốt
 
 ###### **Bước 4: Kiểm tra và đặt tên (Test What To Name It)** 
 
-
-
 David Ogilvy từng nói: “Khi bạn viết xong tiêu đề (headline), bạn đã tiêu tốn 80 xu trong mỗi đô-la (quảng cáo) của mình.” Điều đó có nghĩa là, số lượng người đọc tiêu đề của bạn cao gấp năm lần so với bất kỳ phần nào khác trong chiến dịch quảng cáo. Họ đọc nó và đưa ra quyết định chớp nhoáng: đọc tiếp… hoặc bỏ qua. Đúng như ngụ ý của Ogilvy, **Leads** phải chú ý đến **Lead Magnet** của bạn _trước khi_ họ tiêu thụ nó. Dù bạn có thích hay không, điều này có nghĩa là cách chúng ta trình bày quan trọng hơn bất cứ thứ gì khác. Ví dụ, việc cải thiện tiêu đề, tên gọi và hình thức hiển thị của **Lead Magnet** có thể nhân đôi (2x), nhân ba (3x), hoặc gấp mười lần (10x) mức độ tương tác (engagement). Nó vô cùng quan trọng. Hơn nữa, nếu không ai thể hiện sự quan tâm đến **Lead Magnet** của bạn, sẽ chẳng ai biết nó tuyệt vời đến mức nào. Bạn không thể phó mặc cho may rủi. Vậy nên hãy lắng nghe đây. Đây là việc bạn cần làm tiếp theo - **<u>bạn tiến hành kiểm tra (test)</u>**<u>.</u>
 
 Ba yếu tố bạn sẽ muốn kiểm tra lần lượt là: tiêu đề, hình ảnh và tiêu đề phụ (subheadline). Tiêu đề là quan trọng nhất. Thế nên, nếu bạn chỉ kiểm tra một thứ duy nhất, hãy kiểm tra nó. Ví dụ, tôi từng chẳng có chút manh mối nào về việc nên đặt tên cuốn sách này là gì. Thế nên đây là cách tôi làm để tìm ra cái tên nào sẽ mang lại hiệu quả tốt nhất - **tôi đã test**. Kết quả có lẽ sẽ khiến bạn ngạc nhiên y như tôi vậy.
 
 ###### **<u>Kiểm tra tiêu đề (Headline Tests)</u>** 
 
-
-
 <u>Vòng I: Advertising</u> ✔ vs. Promotion 
 
-
-
 <u>Vòng II: Advertising vs. Leads</u> ✔ 
-
-
 
 <u>Vòng III: Marketing vs. Leads</u> ✔ 
 
@@ -773,31 +733,21 @@ Ba yếu tố bạn sẽ muốn kiểm tra lần lượt là: tiêu đề, hình
 
 ✔ Thực tế (Real) vs. Hoạt hình (Cartoon) 
 
-
-
 ###### **<u>Tiêu đề phụ (Subheadlines)</u>** 
 
 Vòng I: 
-
-
 
 “How to get more people to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
 Vòng II: 
 
-
-
 “How to get more strangers to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
 ###### **<u>Vòng III:</u>** 
 
-
-
 “How to get as many leads as you darn well please” “How to get strangers to want to buy your stuff” ✔ 
 
 **<u>Vòng IV:</u>** 
-
-
 
 “Get strangers to want to buy your stuff” “How to get strangers to want to buy your stuff” ✔ 
 
@@ -814,10 +764,6 @@ Và nếu bạn đã có sẵn một lượng người theo dõi nhất định,
 Điểm cộng thêm (Bonus Points): Nếu mọi người vừa tham gia khảo sát _<u>vừa</u>_ hỏi khi nào họ có thể sở hữu nó, thì bạn đã nắm trong tay một siêu phẩm thực thụ. 
 
 ###### **Bước 5: Giúp họ tiêu thụ nội dung một cách dễ dàng nhất (Make it easy for them to consume)** 
-
-
-
-
 
 Mọi người luôn thích làm những việc tốn ít công sức hơn. Vì vậy, nếu chúng ta muốn nhiều người hơn nữa đón nhận **Lead Magnet** của mình và tiêu thụ nó, chúng ta phải làm cho nó thật dễ dàng. Bạn có thể chứng kiến tỷ lệ nhận tài nguyên _cũng như_ tỷ lệ tiêu thụ tăng vọt 2x, 3x, hoặc thậm chí là 4x+ chỉ đơn giản bằng cách làm cho nó dễ tiếp thu hơn. 
 
@@ -1573,109 +1519,55 @@ May mắn thay, tỷ lệ cho đi và kêu gọi đã được nghiên cứu r�
 
 Vậy các nền tảng đang phát triển làm gì? Họ hiển thị vô số **Content** mà hầu như chẳng có mấy quảng cáo. Tóm lại là: Cho, cho, cho… cho, cho, cho… cho, cho, cho… cho, cho, cho… rồi họa may mới ngỏ lời. Họ cho đi cực kỳ nhiều và đòi hỏi cực kỳ ít. Tại sao? Bởi vì bạn càng thưởng cho khán giả của mình bao nhiêu, họ càng lớn mạnh bấy nhiêu. Thế nên, nếu bạn muốn mở rộng tệp khán giả, hãy cho đi gấp nhiều, rất nhiều lần so với những gì bạn đòi hỏi ở họ. 
 
-
-
 Và giờ đây, khi đã có ít nhiều kinh nghiệm, tôi đã tinh chỉnh đôi chút chiến lược "cho - xin" truyền thống để đẩy nó lên một tầm cao mới: _<u>Cho đến khi họ phải chủ động lên tiếng.</u>_ 
-
-
 
 Mọi người luôn thấp thỏm chờ đợi bạn mở miệng đòi tiền. Và khi bạn không làm thế, họ lại càng tin tưởng bạn hơn. Họ chia sẻ nội dung của bạn nhiều hơn. Bạn phát triển nhanh hơn, v.v. Nhưng tôi không phải một vị thánh sống thiện nguyện. Tôi ở đây để kiếm tiền. Suy cho cùng, nếu không kiếm ra tiền thì tôi đâu phải là một doanh nhân giỏi. 
 
-
-
 Thế nên, rất đơn giản. Nếu bạn cho đi đủ nhiều, _mọi người sẽ bắt đầu tự tìm đến bạn_. Việc cứ nhận mãi mà chẳng đền đáp gì khiến người ta thấy áy náy. Đó là cốt lõi trong văn hóa và DNA của chúng ta. Họ sẽ truy cập website, nhắn tin trực tiếp (DM), gửi email cho bạn, v.v., để xin được nhận thêm. Không chỉ vậy, khi áp dụng chiến lược này, bạn sẽ thu hút được những khách hàng _tuyệt vời nhất_. Họ chính là những "thần tài" phóng khoáng nhất. Dù đã bỏ tiền mua hàng, họ vẫn cảm thấy mình là người hời hơn trong giao dịch. Và tuyệt vời nhất là, nếu bạn quảng cáo theo cách này, _tốc độ tăng trưởng của bạn sẽ không bao giờ chậm lại_. Khi dùng chiến lược này, bạn hãy _cho đi công khai, ngỏ lời kín đáo_. Bạn để khán giả tự phất cờ khi họ đã sẵn sàng móc hầu bao cho bạn. Đó là lý do tại sao, theo quan điểm của tôi, _cho đến khi họ phải lên tiếng_ chính là chiến lược đỉnh cao nhất. Nhưng nếu bạn đang ngứa ngáy muốn bán hàng ngay, tôi hiểu mà. Giờ thì hãy bàn về cách ngỏ lời sao cho chuẩn. Đã làm thì phải làm cho tới. 
-
-
 
 <u>Đúc kết: Khoảnh khắc bạn bắt đầu đòi tiền cũng chính là</u> khoảnh khắc bạn tự tay bóp méo tốc độ tăng trưởng của mình. Vậy nên, bạn càng kiên nhẫn bao nhiêu, bạn càng hái được nhiều quả ngọt bấy nhiêu khi cuối cùng cũng cất lời đề nghị. 
 
-
-
 **Hành động ngay:** Cho, cho, cho, cho, cho, cho _cho đến khi họ phải lên tiếng_ 
-
-
 
 **Cách kiếm tiền từ Content: Ngỏ lời** 
 
-
-
 Nói cho rõ ràng nhé, tôi vẫn khuyên bạn nên xài chiến lược _cho đến khi họ phải lên tiếng_. Nhưng nếu bạn đang bận trả tiền thuê nhà, nuôi miệng, nuôi gia đình, v.v., tôi hiểu hết. Đôi khi bạn buộc phải mở lời xin tiền. Vậy nên, hãy bàn xem làm thế nào để làm việc đó mà trông không ngớ ngẩn như một gã hề. 
-
-
 
 Hãy xem các lời đề nghị (**Asks**) giống như những đoạn quảng cáo trên tivi. Bạn đang _tạm dừng chương trình này lại để truyền tải một thông điệp cực kỳ quan trọng_. Vì bạn là người cung cấp giá trị, bạn tự ngắt quãng nội dung của chính mình bằng những đoạn quảng cáo về món đồ bạn đang bán. Nhưng vì đó là sân nhà của bạn, cái giá phải trả là nguy cơ mất dần lòng tin, tốc độ tăng trưởng chững lại, và dĩ nhiên là cả thời gian bạn đã bỏ ra để gầy dựng tệp khán giả ngay từ đầu. Tuy nhiên, tính về mặt tiền bạc thì nó hoàn toàn miễn phí. Hiện tại, tôi đang dùng hai chiến lược để lồng ghép các chương trình khuyến mãi vào nội dung: Ưu đãi lồng ghép (**integrated offers**) và ưu đãi ngắt quãng (**intermittent offers**). Hãy cùng mổ xẻ cả hai. 
 
-
-
 <u>Lồng ghép (Integrated): Bạn có thể quảng cáo trong mọi mẩu content miễn là</u> bạn duy trì tỷ lệ cho : nhận ở mức cao. Bạn sẽ vừa tiếp tục mở rộng được tệp khán giả ấm (**warm audience**), vừa thu hút được những **Leads** tiềm năng đầy tương tác. Một mũi tên trúng hai đích. 
-
-
 
 Chẳng hạn, nếu tôi làm một tập podcast dài một tiếng, việc chèn 3 quảng cáo mỗi quảng cáo 30 giây đồng nghĩa với việc tôi có 58,5 phút cho đi đổi lấy 1,5 phút ngỏ lời. Vượt xa tỷ lệ chuẩn 3:1. 
 
-
-
 Ngược lại, tôi có một người bạn sở hữu kênh podcast phất lên như diều gặp gió. Háu đá muốn kiếm tiền từ lượng khán giả mới toe, cậu ta bắt đầu tung ra các lời đề nghị (ngỏ lời) quá thường xuyên - _ngay trong_ nội dung. Kết quả là podcast của cậu ta không những ngừng tăng trưởng mà thực sự thụt lùi! Đừng dại dột làm thế. Đừng tự tay bóp chết con ngỗng đẻ trứng vàng. Mọi thứ cần phải có sự cân bằng. Hãy cho đi vượt mức để bảo vệ tài sản giá trị nhất của bạn - sự thiện cảm từ khán giả. 
-
-
 
 **Hành động ngay:** Tôi thường lồng ghép các lời đề nghị (**Asks**) - hay còn gọi là **CTA** (Lời kêu gọi hành động) - ngay sau một khoảnh khắc đắt giá hoặc ở phần cuối của mẩu content. Hãy thử nghiệm một trong các vị trí đó trước - và đảm bảo rằng tốc độ tăng trưởng khán giả của bạn không bị chậm lại. Sau đó mới tính đến việc chèn thêm vị trí thứ hai và cứ thế tiếp tục. 
 
-
-
-
-
 <u>Ngắt quãng (Intermittent): Cách thứ hai để bạn kiếm tiền là thông qua</u> các lời đề nghị ngắt quãng. Cơ chế hoạt động như sau: Bạn sản xuất hàng loạt nội dung thuần "cho đi", sau đó thỉnh thoảng mới xen kẽ một mẩu content "ngỏ lời". Ví dụ: Bạn làm 10 bài viết "cho đi", đến bài thứ 11 thì bắt đầu quảng bá sản phẩm của mình. 
-
-
 
 Sự khác biệt giữa cách thứ nhất và cách thứ hai phụ thuộc vào nền tảng bạn chơi. Trên các nền tảng video ngắn (**short-form**), phương pháp ngắt quãng sẽ chiếm ưu thế. Còn trên các nền tảng nội dung dài (**long-form**), các bài lồng ghép thường là cược tốt nhất của bạn. 
 
-
-
 Khi bạn cất lời đề nghị, bạn sẽ quảng cáo một là _**Core Offer** (Sản phẩm cốt lõi),_ hai là _**Lead Magnet** (Mồi nhử khách hàng)_ . Chỉ vậy thôi. Đừng phức tạp hóa vấn đề. 
-
-
 
 <u>Ví dụ về Lead Magnet: Nếu tôi vừa bàn về cách kiếm thêm</u> **Leads** trong một bài đăng/video/podcast/v.v., tôi sẽ chốt lại bằng câu: “Tôi còn 11 mẹo nữa đã giúp tôi làm được điều này. Hãy ghé trang web của tôi để tải về một bản đồ họa trực quan đẹp mắt nhé.” Và miễn là tôi có một tệp khán giả đang khao khát có thêm nhiều leads, cách này sẽ khiến một số họ tương tác. Sau đó, trang cảm ơn hiển thị ngay sau trang đăng ký nhận **Lead Magnet** sẽ trưng ra **Paid Offer** (Sản phẩm trả phí) kèm theo video giải thích cách thức hoạt động. Bạn sẽ được cộng điểm thưởng nếu **Lead Magnet** của bạn thực sự liên quan đến nội dung dùng để quảng cáo nó. 
 
-
-
 <u>Ví dụ về Offer: Bạn cũng có thể "đánh thẳng vào yết hầu" với Core Offer</u> của mình và chốt sale trực tiếp luôn. Con đường ngắn nhất dẫn đến tiền. Chúng ta sẽ áp dụng lại mô hình offer từ chương trước: 
-
-
 
 _“Tôi đang tìm kiếm 5 (đối tượng cụ thể - **avatar**) để giúp họ đạt được (kết quả mơ ước) trong vòng (khoảng thời gian cam kết). Điểm tuyệt vời nhất là bạn không phải (bỏ ra công sức và sự hy sinh). Và nếu bạn không đạt được (kết quả mơ ước), tôi sẽ làm ngay hai điều (nhằm tăng độ tin cậy): 1) Hoàn lại 100% tiền cho bạn 2) Đồng hành làm việc cùng bạn cho đến khi làm được mới thôi. Tôi làm vậy vì tôi muốn mọi người có một trải nghiệm tuyệt vời nhất với chúng tôi và vì tôi cực kỳ tự tin mình sẽ giữ đúng lời hứa. Nếu nghe có vẻ hợp lý, hãy nhắn tin trực tiếp (DM) cho tôi / đặt lịch gọi / bình luận bên dưới / trả lời email này / v.v.”_ 
 
-
-
 Sau khi đã cất lời đề nghị, hãy quay trở lại với sứ mệnh cung cấp giá trị. 
-
-
 
 *^Ô văn bản này chính là một ví dụ điển hình về việc lồng ghép (integration). 
 
-
-
 **Hành động số Một**: Chọn xem bạn sẽ lồng ghép offer hay tạo ra các lời đề nghị ngắt quãng. Sau đó, chọn tiếp xem bạn sẽ quảng cáo **Core Offer** hay **Lead Magnet**. Nếu còn lăn tăn chưa chắc chắn, cứ phang **Lead Magnet** cho tôi. Rủi ro thấp hơn nhiều. 
-
-
 
 ###### **Cách Scale (Mở rộng quy mô) hệ thống** 
 
-
-
 Một khi bạn đã bắt đầu cất lời đề nghị, bạn sẽ bắt đầu gom về **Leads** và bỏ túi tiền. Nhưng chắc là bạn không muốn dừng lại ở đó đâu nhỉ? Tôi đoán thế. Tuyệt, vậy giờ chúng ta hãy bàn về chuyện scale. 
-
-
 
 Có hai chiến lược đối lập nhau để mở rộng tệp khán giả ấm của bạn. Cả hai đều tuân theo các bước tiến triển lần lượt. Một là tiếp cận theo chiều sâu rồi mới đến chiều rộng (**depth-then-width**). Hai là tiếp cận theo chiều rộng rồi mới đến chiều sâu (**width-then-depth**). Cả hai cách đều đúng cả. Cơ chế hoạt động của chúng như sau: 
 
-
-
 **<u>Chiều sâu rồi đến chiều rộng (Depth then width):</u>** Khai thác tối đa một nền tảng trước, rồi mới chuyển sang nền tảng tiếp theo. 
-
-
 
 <u>Bước số 1: Đăng tải nội dung lên một nền tảng phù hợp.</u> 
 
@@ -1773,8 +1665,6 @@ Bạn so sánh mức độ tăng trưởng giữa các tháng với nhau:
 
 Hãy nhớ rằng, chúng ta chỉ có thể kiểm soát các yếu tố đầu vào (inputs). Việc đo lường đầu ra (outputs) chỉ có ích khi chúng ta duy trì đầu vào một cách nhất quán. Vì vậy, hãy chọn tần suất đăng bài mà bạn muốn bám sát trên một nền tảng cụ thể. Sau đó, chọn tần suất “kêu gọi hành động” (*ask* cadence) trên nền tảng đó (cách bạn định hướng mọi người trở thành các *engaged leads*). Tiếp theo, bắt đầu, và… Đừng. Bao. Giờ. Dừng. Lại. 
 
-
-
 Để bạn dễ hình dung, tôi đã đặn đều sản xuất một podcast mới hai lần một tuần suốt bốn năm trời trước khi lọt vào Top 100. Nhờ làm đúng một việc đó đều đặn mỗi tuần trong nhiều năm, tôi biết rằng mình có thể tin tưởng vào những phản hồi nhận được. Giai đoạn đầu, nó không tăng trưởng là bao. Tôi cần thời gian để trở nên giỏi hơn. Và tôi biết mình phải sản xuất nhiều hơn nữa, trong một khoảng thời gian dài, thì điều đó mới xảy ra. 
 
 Thế nên, nếu lượng thính giả của bạn tăng từ mười lên mười lăm người trong một tháng, đó là cả một sự tiến bộ đấy bạn tôi ơi! Ngay cả với những con số tuyệt đối nhỏ nhoi đó, thì đó vẫn là mức tăng trưởng hàng chục phần trăm mỗi tháng! Đó là lý do tôi thích đo lường cả tăng trưởng tuyệt đối lẫn tương đối, rồi chọn cái nào khiến tôi cảm thấy phấn khởi hơn (ha!). Như người bạn của tôi, Tiến sĩ Kashey, từng nói: “Bạn càng có nhiều cách đo lường, bạn càng có nhiều cửa thắng.” Hãy nhất quán. Đo lường thật nhiều. Thích ứng với phản hồi. Hãy là người chiến thắng. 
@@ -1784,8 +1674,6 @@ Chốt lại vấn đề, vào <u>năm thứ năm, podcast của tôi -</u> _The
 ###### **Bài đăng đầu tiên của bạn** 
 
 Có thể bạn đã và đang tạo ra giá trị cho những người khác, dù bạn có ý thức được điều đó hay không, trong một khoảng thời gian khá dài rồi. Thế nên, ngay ở bài đăng đầu tiên, _bạn hoàn toàn có quyền đưa ra lời kêu gọi (ask)._ Tôi kỳ vọng nó sẽ mang lại cho bạn *engaged lead* đầu tiên. Nếu chưa được, bạn cần tiếp tục cho đi trong một thời gian, rồi hãy cất lời kêu gọi một khi bạn đã thực sự xứng đáng. Để chứng minh là tôi không bịa ra mấy thứ này, bạn có thể xem bài đăng kinh doanh đầu tiên trong đời của tôi ở ngay bên dưới. Nó có lý tưởng không? Không hề. Tôi chẳng có chút manh mối nào về việc mình đang làm. Bạn có nên copy theo nó không? Chắc là không rồi. Điểm chính ở đây là: đừng sợ người khác nghĩ gì. Nếu ai đó không buồn đến dự đám tang của bạn, thì bạn việc gì phải bận tâm đến ý kiến của họ khi bạn hãy còn sống. Hãy trân trọng và thể hiện sự dũng cảm vì một nhúm người hiếm hoi thực sự tin tưởng bạn. 
-
-
 
 Mỗi khi đọc lại bài này, tôi chỉ muốn thốt lên “đồ ngốc ạ.” Nhưng này, ít ra tôi đã dám thử. Và vì điều đó, tôi cảm thấy tự hào. 
 
@@ -2209,10 +2097,6 @@ Nếu bạn nhớ lại checklist quảng cáo của chúng ta, đây chính là
 
 Sau khi đã cam kết thực hiện phương pháp **Cold Outreach** (tiếp cận lạnh), chúng ta sẽ bước sang công cụ quảng cáo cuối cùng mà một cá nhân có thể tự làm: Chạy **Paid Ads** (Quảng cáo trả phí). 
 
-
-
-
-
 _<u>OceanofPDF.com</u>_ 
 
 ###### **#4 Chạy Paid Ads Phần I: Cách Tạo Ra Một Mẫu Quảng Cáo** 
@@ -2220,8 +2104,6 @@ _<u>OceanofPDF.com</u>_
 Cách Quảng Cáo Công Khai Đến Những Người Lạ Hoắc 
 
 _Quảng cáo là sòng bạc duy nhất mà nếu có đủ kỹ năng, bạn chính là nhà cái._ 
-
-
 
 _Tháng 6 năm 2013._ 
 
@@ -2267,8 +2149,6 @@ Anh ngắt lời tôi. “Làm tốt lắm, Hormozi. _Làm lại lần nữa đi
 
 ###### **Paid Ads Hoạt Động Như Thế Nào** 
 
-
-
 **Paid Ads** là hình thức quảng cáo một-đến-nhiều nhắm vào các **cold audience** (tệp khán giả lạnh) – những người chưa hề biết đến bạn. Bản chất của Paid Ads là trả tiền cho một cá nhân hoặc doanh nghiệp khác để đưa **Core Offer** (Sản phẩm cốt lõi) của bạn xuất hiện trước mặt khán giả của _họ_. Hãy nghĩ đơn giản đó là việc đi thuê “con mắt” hoặc “cỗ tai” của người khác. Vì bạn không cần mất thời gian gầy dựng tệp khán giả từ đầu, Paid Ads là con đường ngắn nhất để đưa sản phẩm tiếp cận đại đa số người dùng – Bạn dùng tiền để đổi lấy **Reach** (Độ phủ). _Đây là lợi thế cực kỳ lớn khi bạn biết mình đang làm gì_. Quảng cáo luôn đi kèm rủi ro. Nhưng nếu làm đúng cách, nó sẽ mang về cho bạn lượng **Leads** khủng hơn bất kỳ phương pháp nào khác. 
 
 Với **warm outreach** (tiếp cận ấm) và cold outreach, chúng ta phải làm rất nhiều việc thủ công để tiếp cận thêm nhiều người. Để tiếp cận nhiều người hơn bằng **Content** (Nội dung) miễn phí, chúng ta phụ thuộc vào việc nền tảng hoặc khán giả có chịu chia sẻ nó hay không. Paid Ads thì khác. **Reach** là thứ được _đảm bảo 100%_. Nhưng việc lấy lại được tiền vốn thì không. Thế nên, đây là cuộc chơi của **Efficiency** (Hiệu suất) chứ không chỉ là độ phủ. Để tôi giải thích: 
@@ -2293,8 +2173,6 @@ Paid Ads đẻ ra cho chúng ta 4 bài toán mới cần giải quyết. Hãy c�
 
 **Bước 1: “Nhưng tôi biết quảng cáo ở đâu bây giờ?” → Tìm một nền tảng thỏa mãn 4 yếu tố sau** 
 
-
-
 Các nền tảng mạng xã hội sinh ra là để phân phối **Content** đến khán giả. Nếu bạn chưa quen thuộc với bất kỳ nền tảng nào đang tồn tại, tôi xin mời bạn quay trở lại hành tinh Trái Đất này sống chung với loài người. Nếu bạn từng tiêu thụ nội dung – chắc chắn là có – thì bạn đã trực tiếp hoặc gián tiếp sử dụng một nền tảng và đóng vai trò là khán giả của nó. Và ở đâu có khán giả, ở đó có đất chèn quảng cáo. Do đó, muốn trở thành một doanh nhân xuất sắc, bạn buộc phải am hiểu về chúng. Dưới đây là những tiêu chí tôi tìm kiếm ở một nền tảng trước khi quyết định chi tiền chạy quảng cáo: 
 
 - Tôi đã từng sử dụng và nhận được giá trị từ nó với tư cách là một người tiêu dùng. Nhờ đó tôi mới nắm được cách vận hành của nó.
@@ -2307,13 +2185,9 @@ Các nền tảng mạng xã hội sinh ra là để phân phối **Content** đ
 
 ...Và đúng vậy, các nền tảng có thể thay đổi liên tục, nhưng những nguyên tắc cốt lõi này thì không bao giờ đổi. 
 
-
-
 **Hành động ngay:** Hãy bắt đầu với một nền tảng duy nhất đáp ứng đủ 4 tiêu chí trên. Đồng thời, hãy bắt đầu quan sát, lắng nghe hoặc đọc các **Paid Ads** trên nền tảng đó như bước đầu tiên để học cách tự tay tạo ra một quảng cáo. 
 
 **Bước #2: "Nhưng làm sao để đúng đối tượng nhìn thấy nó?" → Khoanh vùng mục tiêu (Target)** 
-
-
 
 Nếu chúng ta bắt đầu với toàn bộ thế giới – nghe thì có vẻ như vậy – thì chúng ta cần phải cụ thể hóa hơn nữa. Ví dụ, nếu bạn chọn một nền tảng có 100.000.000 người dùng, bạn đã loại bỏ được 99% dân số thế giới ngay từ vạch xuất phát. Và nếu tất cả khách hàng mua hàng của bạn đều nói tiếng Anh, bạn sẽ muốn *loại trừ* những đối tượng trên nền tảng không dùng ngôn ngữ này. Nếu nhóm đó chiếm một nửa số người dùng, bạn đã loại trừ được 99,5% thế giới. Cụ thể hóa chính là chìa khóa thành công. 
 
@@ -2464,8 +2338,6 @@ Nếu tôi tiếp tục lấy ví dụ về việc giảm cân, tôi có thể n
 
 _Bạn đời của họ_ (WHO) _sẽ nhận thấy họ nhanh chóng_ (WHAT) _vừa vặn với “chiếc vest mà vợ/chồng bạn cực thích, trước đây mặc không vừa nhưng giờ thì vừa in” trong tương lai_ (WHEN). _Hoặc, con cái của họ_ (WHO) _hết tháng này sang tháng khác_ (WHEN) _ngày càng hào hứng hơn với việc ăn uống lành mạnh và lẽo đẽo đi tập cùng bố mẹ_ (WHAT). _Hoặc, cách mà họ_ (WHO) _tình cờ nhìn thấy hình phản chiếu của mình qua tấm kính trong trung tâm thương mại vài tháng sau đó_ (WHEN) _và nhận ra “đồ ở cửa hàng này giờ mình mặc vừa thật rồi”_ (WHAT). 
 
-
-
 Khi chúng ta kết hợp: 
 
 - mọi thứ có thể để thúc đẩy khách hàng tiềm năng tiến _về phía_ 4 yếu tố giá trị, đồng thời giúp họ tránh xa những mặt đối lập của chúng; 
@@ -2478,8 +2350,6 @@ Khi chúng ta kết hợp:
 
 Ngoài ra — nhân tiện bạn vừa hỏi — điểm khác biệt duy nhất giữa **ad** (quảng cáo) dài và **ad** ngắn nằm ở việc chúng ta có thời gian để truyền tải bao nhiêu góc độ dựa trên khung **copywriting**. **Ad** dài dùng nhiều góc độ hơn. **Ad** ngắn dùng ít hơn. Vì vậy, hãy tùy chỉnh độ dài ngắn dựa trên nền tảng hiển thị (**platform**), nhưng hãy giữ nguyên phần **callout** (vài giây đầu tiên) và **CTA** (hành động tiếp theo). 
 
-
-
 **Hành động cần làm:** Khai thác càng nhiều góc độ quảng cáo cho **Core Offer** của bạn càng tốt bằng khung What-Who-When. 
 
 **<u>What (Cái gì):</u>** Nắm rõ 8 yếu tố cốt lõi của sản phẩm hoặc dịch vụ. Sản phẩm đáp ứng từng thành tố giá trị như thế nào, và cách nó giúp khách hàng tránh xa mặt đối lập ra sao. 
@@ -2487,8 +2357,6 @@ Ngoài ra — nhân tiện bạn vừa hỏi — điểm khác biệt duy nhất
 **<u>Who (Ai):</u>** Cho thấy 8 yếu tố cốt lõi đó có thể thay đổi vị thế của _khách hàng tiềm năng_ ra sao. Sau đó, chứng minh cách mà _những người xung quanh họ_ sẽ công nhận vị thế của họ khi họ mua hàng, hoặc tước đi sự tôn trọng đó nếu họ không mua. 
 
 **<u>When (Khi nào):</u>** Giúp khách hàng tiềm năng nhìn thấy hệ quả của việc mua và không mua hàng xuyên suốt quá khứ, hiện tại và tương lai của họ. Đặc biệt là thông qua sự thay đổi về vị thế của họ trước những người quen biết. Bằng cách này, chúng ta giúp họ nhận ra giá trị từ quyết định (hoặc sự do dự) của họ ngay tại thời điểm này. 
-
-
 
 Tôi cũng sẽ chia sẻ thêm một vài mẹo và thủ thuật quảng cáo đã mang lại hiệu quả tuyệt vời cho tôi ở phần bài học cuối chương. Nhưng ngay cả khi bạn không bao giờ dùng đến chúng, thì chỉ còn một bước duy nhất nữa để bạn biến những người đang quan tâm này thành các **engaged leads** thực thụ… 
 
@@ -2504,8 +2372,6 @@ _Hãy dùng.._ acquisition.com/training
 
 Lưu ý: Đây là lời khuyên từ một kẻ đã chi tận 370.000 USD chỉ để mua một tên miền một chữ cái <u>Acquisition.com. Thế nên, có thể tôi đang đánh giá quá cao các tên miền dễ nhớ, nhưng tôi không nghĩ vậy. Tôi nghĩ tất cả mọi người ngoài kia đang đánh giá thấp_ chúng thì có. Chỉ là chút ý kiến cá nhân thôi. 
 
-
-
 Ngoài những điều cơ bản mà phần lớn mọi người vẫn hay quên này, bạn cũng có thể áp dụng tất cả các chiến thuật như tính cấp bách (**urgency**), sự khan hiếm (**scarcity**), và quà tặng từ “Bước 7” trong chương “chăm sóc **lead**” để tạo ra những **CTA** mạnh mẽ hơn nữa. Chúng áp dụng rất tốt ở đây, và ở bất cứ nơi nào bạn muốn kêu gọi khán giả hành động. 
 
 Giờ đây, chúng ta đã có thể chọn nền tảng để chạy **ad**, nhắm mục tiêu đúng đối tượng hiển thị, tạo ra **ad** và bảo họ phải làm gì tiếp theo. Việc duy nhất còn lại phải làm lúc này là lấy thông tin liên hệ của họ. 
@@ -2513,8 +2379,6 @@ Giờ đây, chúng ta đã có thể chọn nền tảng để chạy **ad**, n
 ###### **Bước #4 “Làm sao để lấy thông tin của họ?” → Xin phép được liên hệ** 
 
 Ngay sau khi họ thực hiện hành động — Hãy. Lấy. Thông. Tin. Liên. Hệ. Của. Họ. Cách yêu thích của tôi để thu thập thông tin là dùng một **landing page** đơn giản. Đừng phức tạp hóa vấn đề. **Landing page** càng đơn giản, việc **test** (thử nghiệm) càng dễ dàng. Hãy tập trung vào câu chữ và hình ảnh. Dưới đây là 3 mẫu **template** yêu thích của tôi. Hãy chọn lấy một mẫu và bắt đầu **test**. 
-
-
 
 <u>Và hãy đảm bảo landing page phải đồng bộ với ad của bạn. Mọi người click vào ad vì bạn đã hứa hẹn mang lại một lợi ích nào đó. Vì vậy, hãy mang nguyên giao diện và ngôn từ đó sang landing page. Hãy chắc chắn rằng những gì bạn hứa hẹn trên ad chính là những gì bạn trao đi. Nghe thì có vẻ đơn giản, nhưng rất nhiều người quên mất, để rồi cứ ném tiền qua cửa sổ cho đến khi họ nhớ ra điều này. Bạn chắc chắn không muốn tạo ra một trải nghiệm chắp vá kiểu Frankenstein mà mọi thứ lộn xộn, khác biệt hoàn hảo. Bạn cần một trải nghiệm liền mạch từ lúc “click cho đến khi chốt đơn.” </u>
 
@@ -3101,8 +2965,6 @@ Có sáu cách giúp tôi có thêm các lượt giới thiệu thông qua việ
 
 6. Kêu Gọi Hành Động (Call to Action) → Nói Cho Họ Biết Nên Mua Gì Tiếp Theo
 
-
-
 **1. Gọi Tên Đối Tượng (Call outs) → Bán Hàng Cho Những Khách Hàng Tốt Hơn.** Chúng ta muốn nhắm đến những khách hàng chất lượng hơn bởi vì họ là những người nhận được nhiều giá trị nhất từ sản phẩm. Những khách hàng nhận được nhiều giá trị nhất sẽ có mức độ thiện chí cao nhất. Và những ai có thiện chí cao nhất chính là người sẵn sàng giới thiệu khách hàng mới nhiều nhất. Vâng, đơn giản thế thôi. Để tôi lấy cho bạn một ví dụ thực tế:
 
 Chúng tôi có một công ty trong danh mục đầu tư chuyên cung cấp dịch vụ quan hệ công chúng (PR) cho các doanh nghiệp nhỏ nói chung. Họ chốt được rất nhiều đơn hàng, nhưng tỷ lệ khách hàng rời bỏ (churn) cũng cao không kém.
@@ -3115,11 +2977,7 @@ Kết quả: Công ty đã phá vỡ bức tường giới hạn. Họ tăng tr�
 
 **Bước Hành Động:** _Nâng cao chất lượng của khách hàng tiềm năng (prospect), đồng thời bạn cũng sẽ nâng tầm chất lượng sản phẩm._ Hãy tìm ra điểm chung của những khách hàng thành công nhất của bạn. Sử dụng những điểm tương đồng đó để nhắm đến một tệp khán giả mới – những người có xác suất cao nhất nhận được giá trị tối đa. Sau đó, chỉ bán hàng cho những ai thỏa mãn các tiêu chí mới đó. Hãy chủ động xây dựng nhiều thiện chí hơn. Thiện chí lớn hơn đồng nghĩa với lượng giới thiệu nhiều hơn.
 
-
-
 **2. Kết Quả Trong Mơ (Dream Outcome) → Thiết Lập Kỳ Vọng Tốt Hôn:** Cách nhanh nhất, dễ nhất và rẻ nhất để làm cho sản phẩm của bạn trở nên đáng kinh ngạc – chính là khiến nó vượt trên cả mong đợi của họ. Việc này dễ hơn bạn tưởng đấy, bởi vì _<u>chính bạn</u>_ là người đặt ra kỳ vọng cơ mà.
-
-
 
 Đã bao giờ có một người lạบอก bạn rằng một bộ phim mới ra mắt cực kỳ đỉnh chưa? Rồi khi bạn đi xem và tự nhủ ‘nó có hay ho như mình tưởng đâu’. Ngược lại, có bao giờ ai đó chê bai một bộ phim là thảm họa, nhưng bạn vẫn liều mạng đi xem để rồi nhận ra ‘Thực ra nó không tệ đến thế’. Kỳ vọng của chúng ta về một trải nghiệm có thể _tác động mạnh mẽ_ đến chính trải nghiệm đó. Chúng ta hoàn toàn có thể bồi đắp thiện chí bằng cách hạ thấp kỳ vọng xuống. Nó chừa cho chúng ta khoảng trống để vượt trên mong đợi (overdeliver).
 
@@ -3128,8 +2986,6 @@ Hồi đầu mới làm, tôi hứa hẹn đủ thứ trên đời, kể cả c�
 Kỳ vọng của khách hàng vốn rất dE thay đổi. Đó là lý do tại sao chúng ta phải là người thiết lập kỳ vọng cho họ. Và một khi chúng ta đã chủ động đặt ra những kỳ vọng đó, chúng ta sẽ dễ dàng vượt qua chúng.
 
 **Bước Hành Động:** Hãy từ từ hạ bớt những lời hứa hẹn của bạn mỗi khi tung ra các **Core Offer**. Cứ giảm dần cho đến khi tỷ lệ chốt đơn (close rate) của bạn bắt đầu sụt giảm. Đến lúc đó thì dừng lại. Cách này giúp bạn tối đa hóa số lượng khách hàng thu về _cũng như_ lượng thiện chí xây dựng được trong lòng họ. Khách hàng tối đa cộng với thiện chí gia tăng chắc chắn sẽ đẻ ra nhiều lượt giới thiệu hơn.
-
-
 
 ###### **3. Tăng Xác Suất Đạt Được (Increase Perceived Likelihood of Achievement) → Mang Lại Kết Quả Tốt Hơn Cho Nhiều Người Hơn:**
 
@@ -3151,11 +3007,7 @@ Bước #3: Nhìn nhận lại những _hành động_ mà họ làm giống nha
 
 Bước #6: Gắn các điều khoản trong chính sách bảo hành của bạn với những hành động <u>mang lại kết quả tốt nhất, nhằm thúc đẩy nhiều người thực hiện chúng hơn.</u> 
 
-
-
 **Hành động cần làm:** Tìm ra những việc mà nhóm khách hàng xuất sắc nhất đã làm. Sau đó, bắt tất cả mọi người làm theo. Thiết kế các chính sách bảo hành xoay quanh những hành động tạo ra nhiều thành công nhất. Càng nhiều thành công, càng nhiều thiện cảm (**goodwill**), càng nhiều **referrals**. 
-
-
 
 **4. Giảm độ trễ thời gian → Tạo ra chiến thắng nhanh hơn:** Tôi định nghĩa "chiến thắng" là bất kỳ trải nghiệm tích cực nào mà khách hàng có được. Những chiến thắng nhanh sẽ nâng cao cảm nhận của họ về tốc độ, tăng khả năng họ gắn bó lâu dài, và củng cố niềm tin dành cho bạn. Một mũi tên trúng ba đích. Để khách hàng _cảm nhận_ được chiến thắng đến nhanh hơn, chúng ta hãy trao cho họ chiến thắng _thường xuyên hơn_. 
 
@@ -3175,8 +3027,6 @@ Dưới đây là năm cách tôi áp dụng để tạo ra chiến thắng nhan
 
 **Hành động cần làm:** Chia nhỏ các mục tiêu thành những bước nhỏ nhất có thể. Giao tiếp thường xuyên ở mức hợp lý (ngay cả khi không có tiến độ mới, hãy cứ cập nhật cho họ). Lên mốc thời gian có độ co giãn thoải mái. Bàn giao sớm. Càng nhiều chiến thắng của khách hàng đồng nghĩa với càng nhiều thiện cảm. Và càng nhiều thiện cảm đồng nghĩa với càng nhiều **referrals**. 
 
-
-
 **5. Giảm nỗ lực & sự hy sinh → Không ngừng hoàn thiện sản phẩm:** Nếu khách hàng phải làm ít việc mà họ ghét hơn để nhận giá trị từ sản phẩm của bạn, tức là bạn đã làm cho sản phẩm tốt lên. Nếu khách hàng phải từ bỏ ít thứ họ yêu thích hơn để dùng sản phẩm của bạn, tức là bạn đã làm cho nó tốt hơn. Sẽ không có cái gọi là sản phẩm hoàn hảo. Bạn _luôn luôn_ có thể làm cho nó tốt hơn nữa. Và sản phẩm càng dễ sử dụng, bạn càng nhận được nhiều thiện cảm, và khả năng họ giới thiệu bạn bè càng cao. Dưới đây là quy trình tôi dùng để không ngừng nâng cấp sản phẩm của mình. 
 
 - Bước #1: Sử dụng dữ liệu chăm sóc khách hàng, các bản khảo sát và đánh giá để tìm ra vấn đề phổ biến nhất của sản phẩm. 
@@ -3192,8 +3042,6 @@ Dưới đây là năm cách tôi áp dụng để tạo ra chiến thắng nhan
 Bước #6: Chuyển sang vấn đề phổ biến tiếp theo và lặp lại quy trình. Hãy làm điều này mãi mãi. 
 
 **Hành động cần làm:** Không ngừng hoàn thiện sản phẩm. Khảo sát. Thay đổi. Triển khai. Đo lường. Lặp lại. Tôi chạy quy trình này mỗi tháng. Hãy biến nó thành một chu kỳ hằng tháng. Một sản phẩm đòi hỏi ít nỗ lực và sự hy sinh hơn sẽ mang lại nhiều thiện cảm hơn. Và nhiều thiện cảm hơn nghĩa là nhiều **referrals** hơn. 
-
-
 
 - **6. Kêu gọi hành động (Call To Action) → Nói cho họ biết phải mua gì tiếp theo:** Nếu bạn có một sản phẩm tuyệt vời, họ sẽ muốn nhiều hơn thế. Bạn phải thỏa mãn khao khát mua sắm của họ. Nếu không, họ vẫn sẽ mua thôi... nhưng là _từ một ai đó khác_. Đừng để điều đó xảy ra. Hãy bán hàng cho họ một lần nữa. Bạn có thể bán một sản phẩm mới hoặc bán thêm sản phẩm họ vừa mua. Dù theo cách nào, bạn cũng sẽ nhận thêm thiện cảm và kéo dài vòng đời khách hàng (**LTV**). Hơn thế nữa, họ càng mua nhiều sản phẩm, họ càng có nhiều thứ để giới thiệu cho bạn bè. 
 
@@ -4490,9 +4338,6 @@ Cuối cùng, một lần nữa xin cảm ơn bạn. Hãy là một người cho
 
 Hy vọng có dịp sớm được gặp bạn và doanh nghiệp của bạn. Ad astra (Hướng tới những vì sao). 
 
-
-
 Alex Hormozi, Nhà sáng lập, Acquisition.com 
 
 _<u>OceanofPDF.com</u>_
-
