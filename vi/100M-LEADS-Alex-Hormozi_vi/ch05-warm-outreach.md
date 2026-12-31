@@ -5,344 +5,433 @@ summary: Tổng quan ma trận Bộ tứ cốt lõi (Core Four) và quy trình 1
 group: 'Phần III: Thu hút Leads — Bộ tứ cốt lõi (Get Leads)'
 ---
 
-#### **Phần III: Thu Thập Leads (Get Leads)**
+## **Phần III: Thu Hút `Leads` (`Get Leads`)**
 
-_Bốn Phương Pháp Quảng Cáo Cốt Lõi (The Core Four Advertising Methods)._
+*Bộ Tứ Phương Pháp Quảng Cáo Cốt Lõi (`The Core Four Advertising Methods`).*
 
-Chúng ta thu hút các **engaged leads** bằng cách cho mọi người biết về sản phẩm của mình. Và có hai nhóm đối tượng mà chúng ta thông báo: những người đã biết chúng ta và những người chưa biết. Thêm vào đó, có hai con đường để tiếp cận họ: một-chọi-một và một-chọi-nhiều. Sự kết hợp này tạo ra bốn cách cơ bản để một người có thể quảng bá bất cứ thứ gì cho người khác. Hãy cùng mổ xẻ cách chúng ta tận dụng bốn cách này để mang về **leads**.
+![Bản đồ lộ trình Phần III: Thu hút Leads — Bộ tứ cốt lõi](../../assets/images/100m-leads/03-00.png)
 
-###### **Hai Nhóm Đối Tượng: Ấm (Warm) và Lạnh (Cold)**
+Chúng ta thu hút các `Engaged Leads` (khách hàng tiềm năng có tương tác) bằng cách làm cho thị trường biết đến sản phẩm hoặc dịch vụ của mình. Có đúng hai nhóm người mà chúng ta cần truyền thông tới: những người *đã biết* chúng ta và những người *chưa biết* chúng ta. Đồng thời, có đúng hai con đường để truyền thông điệp tới họ: một-đối-một (`one-to-one`) và một-đối-nhiều (`one-to-many`). Khi ghép chéo hai trục này lại với nhau, chúng ta có trọn bộ bốn phương thức cơ bản nhất để bất kỳ ai có thể quảng bá bất cứ thứ gì cho người khác. Hãy cùng mổ xẻ cách vận dụng bốn phương thức này để kéo `Leads` về cho doanh nghiệp của bạn.
 
-**Warm audiences (Khách hàng ấm)** là _những người đã cho phép bạn liên hệ với họ._ Hãy nghĩ đến "những người biết bạn" – hay còn gọi là – bạn bè, người thân, người theo dõi, khách hàng hiện tại, khách hàng cũ, danh 
-bạ, v.v.
+#### **Hai Nhóm Tệp Khách Hàng: Tệp Ấm (`Warm`) và Tệp Lạnh (`Cold`)**
 
-**Cold audiences (Khách hàng lạnh)** là _những người chưa cho phép bạn liên hệ với họ._ Hãy nghĩ đến "người lạ" – hay còn gọi là – tệp khán giả của người khác, mua danh bạ, tự tạo danh bạ, trả tiền cho các nền tảng để tiếp cận, v.v.
+![Phân biệt tệp khách hàng ấm (Warm) và tệp khách hàng lạnh (Cold)](../../assets/images/100m-leads/03-01.png)
 
-Sự khác biệt này cực kỳ quan trọng vì nó quyết định _cách thức_ chúng ta quảng cáo đến họ.
+**Tệp khách hàng ấm (`Warm Audiences`)** là *những người đã cho phép bạn liên hệ với họ*. Hãy nghĩ đơn giản là “những người đã biết bạn” — bao gồm bạn bè, người thân, người theo dõi trên mạng xã hội, khách hàng hiện tại, khách hàng cũ, danh bạ liên lạc cá nhân, v.v.
 
-###### **Hai Cách Thức Giao Tiếp: Một-chọi-một (Riêng tư), Một-chọi-nhiều (Công khai)**
+**Tệp khách hàng lạnh (`Cold Audiences`)** là *những người chưa từng cho phép bạn liên hệ với họ*. Hãy nghĩ đơn giản là “người lạ” — tức là tệp khán giả của người khác: mua danh sách liên hệ, tự thu thập danh sách liên hệ, trả tiền cho các nền tảng để tiếp cận người dùng của họ, v.v.
 
-Chúng ta có thể liên hệ với mọi người theo hình thức 1-chọi-1 hoặc 1-chọi-nhiều. Một cách nghĩ khác là giao tiếp riêng tư hoặc công khai. Giao tiếp riêng tư là khi chỉ có một người nhận được thông điệp tại một thời điểm. Hãy nghĩ đến "cuộc gọi điện thoại" hoặc "email". Nếu bạn thông báo một cách công khai, rất nhiều người có thể nhận được thông tin cùng một lúc. Hãy nghĩ đến "bài đăng mạng xã hội", "bảng quảng cáo ngoài trời" hay "podcast".
+Sự phân biệt này cực kỳ quan trọng bởi nó làm thay đổi hoàn toàn *cách thức* chúng ta triển khai quảng cáo tới từng nhóm.
 
-Giờ thì, công nghệ tự động hóa (**automation**) có thể làm mọi thứ trở nên _rối rắm_. Đừng để điều đó đánh lừa bạn. Tự động hóa đơn giản chỉ có nghĩa là một phần công việc được thực hiện bởi máy móc. Bản chất của giao tiếp vẫn không thay đổi. Email, ví dụ, bản chất là 1-chọi-1. Gửi email cho 10.000 người "cùng một lúc" thực chất giống như việc 1-chọi-1 được thực hiện _cực kỳ nhanh_ bởi máy móc. Tự động hóa – thứ mà chúng ta sẽ bàn kỹ ở phần sau – là một trong rất nhiều cách giúp chúng ta tăng tốc **leads** như dùng doping. Giống như các nhóm đối tượng, sự khác biệt giữa giao tiếp công khai và riêng tư rất quan trọng vì chúng định hình _cách_ chúng ta chạy quảng cáo (**advertising**).
+#### **Hai Phương Thức Giao Tiếp: Một-Đối-Một (Riêng Tư) và Một-Đối-Nhiều (Công Khai)**
 
-###### **Tóm Tắt Phần III: Thu Thập Leads**
+![Hai phương thức giao tiếp: Một-đối-một (Riêng tư) và Một-đối-nhiều (Công khai)](../../assets/images/100m-leads/03-02.png)
 
-Kết hợp giữa **warm audiences** và **cold audiences** với hình thức 1-chọi-1 và 1-chọi-nhiều, chúng ta sẽ có bốn con đường duy nhất để quảng bá bất cứ thứ gì cho bất kỳ ai: **bốn phương pháp cốt lõi (the core four)**. Tôi đã tổng hợp chúng lại cho bạn dưới đây:
+Chúng ta có thể liên hệ với thị trường theo hướng `1-đối-1` hoặc `1-đối-nhiều`. Hiểu theo một cách khác trực quan hơn, đó là **giao tiếp riêng tư** và **giao tiếp công khai**. Giao tiếp riêng tư là khi tại một thời điểm chỉ có duy nhất một người nhận được thông điệp — chẳng hạn như một cuộc gọi điện thoại hoặc một bức email. Ngược lại, khi bạn phát đi thông báo công khai, hàng loạt người có thể tiếp nhận thông điệp ấy cùng một lúc — chẳng hạn như bài đăng mạng xã hội, biển bảng quảng cáo ngoài trời (`billboards`) hay chương trình `podcast`.
 
-- 1-chọi-1 với Warm Audience = **Warm Outreach** (Tiếp cận khách hàng ấm)
+Nhiều người dễ bị công nghệ tự động hóa (`automation`) làm cho bối rối ở điểm này. Đừng để nó đánh lừa bạn. Tự động hóa đơn thuần chỉ là giao bớt một phần thao tác tay chân cho máy móc xử lý, còn *bản chất cốt lõi* của kênh giao tiếp vẫn giữ nguyên không đổi. Lấy email làm ví dụ: bản chất của email vẫn là giao tiếp `1-đối-1`. Việc bấm gửi email cho danh sách `10,000` người “cùng một lúc” thực chất là máy móc đang thực hiện hành vi giao tiếp `1-đối-1` *với tốc độ cực nhanh* mà thôi. Tự động hóa — chủ đề chúng ta sẽ đào sâu ở các chương sau — chính là một trong những đòn bẩy giúp nhân bội lưu lượng `Leads` lên gấp nhiều lần. Cũng giống như việc phân loại tệp khách hàng, ranh giới giữa giao tiếp riêng tư và giao tiếp công khai đóng vai trò sống còn vì nó quyết định *cách thức* chúng ta quảng cáo.
 
-- 1-chọi-nhiều với Warm Audience = Đăng nội dung (**Posting Content**)
+#### **Đề Cương Phần III: Thu Hút `Leads`**
 
-- 1-chọi-1 với Cold Audience = **Cold Outreach** (Tiếp cận khách hàng lạnh)
+![Ma trận Bộ Tứ Cốt Lõi (Core Four)](../../assets/images/100m-leads/03-03.png)
 
-- 1-chọi-nhiều với Cold Audience = Quảng cáo trả phí (**Paid Ads**)
+Kết hợp hai tệp khách hàng (ấm và lạnh) với hai phương thức giao tiếp (`1-đối-1` và `1-đối-nhiều`), chúng ta thu được **bốn con đường duy nhất** để làm cho bất kỳ ai biết tới bất cứ thứ gì: **Bộ tứ cốt lõi (`The Core Four`)**. Tôi tổng hợp gọn lại ngay dưới đây cho bạn:
 
-Đây là *toàn bộ* 4 việc duy nhất bạn có thể làm để quảng bá sản phẩm mình đang bán cho người khác. Và mỗi phương pháp sẽ đưa bạn tiến thêm một bước gần hơn tới "vương quốc" ngập tràn **leads**. Tôi sẽ nhắc lại **the core four** xuyên suốt phần còn lại của cuốn sách – vì vậy hãy nắm thật chắc chúng. Thực tế, hãy biến chúng thành bản năng của bạn.
+- `1-đối-1` tới Tệp khách hàng ấm (`Warm Audience`) = **Tiếp cận ấm (`Warm Outreach`)**
+- `1-đối-nhiều` tới Tệp khách hàng ấm (`Warm Audience`) = **Đăng nội dung miễn phí (`Posting Content`)**
+- `1-đối-1` tới Tệp khách hàng lạnh (`Cold Audience`) = **Tiếp cận lạnh (`Cold Outreach`)**
+- `1-đối-nhiều` tới Tệp khách hàng lạnh (`Cold Audience`) = **Quảng cáo trả phí (`Paid Ads`)**
 
-Một khi làm được điều đó, bạn sẽ nắm trong tay chiếc "thẻ miễn-tờ-lịch-ra-tù" có thể mang theo suốt đời. Nó sẽ cho bạn vô số cơ hội để thành công trong kinh doanh *cho đến hết cuộc đời này*. Hoặc ít ra, nó đã làm được điều đó với tôi.
+Đây là *bốn hoạt động duy nhất* bạn có thể làm để thị trường biết tới thứ bạn đang bán. Mỗi phương pháp sẽ đưa chúng ta tiến sát thêm một bước dài tới miền đất ngập tràn `Leads`. Tôi sẽ nhắc đi nhắc lại **Bộ tứ cốt lõi (`Core Four`)** xuyên suốt phần còn lại của cuốn sách — vì vậy hãy nắm thật chắc từng mảnh ghép. Thậm chí hãy biến chúng thành máu thịt và bản năng của chính bạn.
 
-Thế nên, nếu bạn chưa nhận được số lượng **leads** như mong muốn, nghĩa là bạn chưa thực hiện **the core four** với đủ kỹ năng hoặc đủ khối lượng. Chúng ta sẽ mổ xẻ tất cả những điều này thật chi tiết. Cách chúng vận hành. Cách làm thế nào để thực hiện. Khi nào nên làm. Và chỉ cho bạn cách đo lường tiến độ trên chặng đường đó. Điều này sẽ giúp đơn giản hóa thế giới quảng cáo vốn đang quá ư rối rắm thành bốn *<u>hành động</u>* cốt lõi. *<u>Hoặc là làm chúng và lấy về bao nhiêu **leads** tùy thích, hoặc là bị nghiền nát</u>* bởi những kẻ đang làm điều đó.
+Một khi đã làm chủ trọn vẹn bộ tứ này, bạn sẽ luôn nắm trong tay tấm “kim bài miễn tử” mang theo suốt cuộc đời. Nó trao cho bạn vô số cơ hội làm lại và chiến thắng trên thương trường *cho tới tận cuối đời* — ít nhất thì nó đã làm được đúng điều đó cho tôi.
 
-_<u>OceanofPDF.com</u>_
+Bởi vậy, nếu hiện tại bạn chưa thu hút được lượng `Leads` dồi dào như mong muốn, nguyên nhân chỉ có một: bạn chưa triển khai Bộ tứ cốt lõi với **đủ kỹ năng** hoặc **đủ sản lượng (`volume`)**. Trong Phần III này, chúng ta sẽ bóc tách tường tận mọi ngóc ngách: cơ chế vận hành của từng phương pháp, quy trình thực thi từng bước, thời điểm áp dụng phù hợp và các chỉ số đo lường tiến độ dọc đường. Toàn bộ thế giới quảng cáo vốn bị thổi phồng rắc rối bấy lâu nay sẽ được tinh gọn thành bốn **hành động cốt lõi**. Hoặc xắn tay thực hiện chúng để kéo về bao nhiêu `Leads` tùy thích, hoặc đứng nhìn mình bị nghiền nát bởi những đối thủ dám làm điều đó.
 
-###### **#1 Warm Outreach**
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Khóa Huấn Luyện Bổ Trợ — Khung Ma Trận Bộ Tứ Cốt Lõi (`The Core Four Framework`)**
+>
+> Tôi đã ghi hình một buổi huấn luyện trực tiếp giải thích hậu trường hơn `50` lần đập đi xây lại để đúc kết ra khung ma trận `2 x 2` tối giản này. Trong đó, tôi hướng dẫn chi tiết cách ứng dụng khung Bộ tứ cốt lõi để thu hút tối đa lượng `Leads` và thiết lập hệ thống mục tiêu hành động ngay trong doanh nghiệp của bạn. Bạn có thể xem hoàn toàn miễn phí tại: **Acquisition.com/training/leads**, hoặc quét trực tiếp mã QR ngay bên dưới nếu ngại gõ phím.
 
-Cách Tiếp Cận Những Người Bạn Quen Biết
+![Mã QR truy cập khóa huấn luyện miễn phí về Bộ tứ cốt lõi tại Acquisition.com/training/leads](../../assets/images/100m-leads/03-04.png)
 
-_“Thế giới thuộc về những người có thể tiếp tục hành động ngay cả khi chưa thấy kết quả.”_
+---
 
-_Tháng 5 năm 2013. Khởi đầu._
+### **Chương 5: `#1` Tiếp Cận Ấm (`Warm Outreach`)**
 
-Lần thứ ba trong ngày hôm đó, tôi lôi điện thoại ra và kiểm tra tài khoản ngân hàng. _$51,128.13_. Tôi khẽ thở phào nhẹ nhõm. Thật kỳ diệu khi bao năm làm việc và tích cóp lại có thể hiển thị gọn lỏn trên một chiếc màn hình nhỏ xíu như vậy. Cảm thấy phấn chấn đôi chút, tôi lướt mạng xã hội để tìm thêm chút dopamine. Mấy đứa bạn đại học đang nộp hồ sơ vào trường kinh doanh. Thư trúng tuyển ngập tràn trên bảng tin của tôi. Và thế là, tôi cũng bắt đầu nộp hồ sơ cao học quản trị kinh doanh (MBA).
+*Cách Tiếp Cận Những Người Đã Quen Biết Bạn*
 
-Tôi đứng trước một ngã rẽ: Hoặc là nghỉ việc để đi học MBA, hoặc là nghỉ việc để khởi nghiệp.
+> *“Thế giới thuộc về những người đủ bền bỉ tiếp tục hành động ngay cả khi chưa nhìn thấy thành quả từ việc mình làm.”*
 
-Tờ đơn đăng ký nhìn chằm chằm vào tôi – _Bằng MBA của Harvard sẽ giúp ích gì cho các mục tiêu ngắn hạn và dài hạn của bạn?_
+![Vị trí của Tiếp cận ấm (Warm Outreach) trong ma trận Bộ tứ cốt lõi](../../assets/images/100m-leads/03-05-00.png)
 
-Câu hỏi đó đã thay đổi cuộc đời tôi. Tôi mất ba ngày để tìm cách trả lời nó. Đến cuối ngày thứ ba, tôi nhận ra một sự thật phũ phàng – _nó chẳng giúp được gì cả_. Khoản nợ 150.000 đô-la tiền học phí và hai năm mất thu nhập _sẽ chẳng_ giúp gì cho việc khởi nghiệp của tôi cả. Ít nhất là không bằng việc xắn tay vào làm kinh doanh và tự mày mò trong hai năm. _Tôi hoàn toàn có thể kiếm được số tiền tương đương vào thời điểm ra trường mà lại không phải gánh đống nợ ngập đầu_. Hoặc ít ra, tôi cứ tự nhủ với bản thân như vậy.
+*Tháng 5 năm 2013. Vạch xuất phát.*
 
-Thế là tôi nghỉ việc và bắt tay vào khởi nghiệp. Tôi thành lập công ty Impetus Group LLC. Xong. Tôi mở tài khoản ngân hàng doanh nghiệp. Xong. Tôi tạo tài khoản thương gia để xử lý thanh toán. Xong. Vẫn chưa có một cắc nào đổ vào tài khoản, nhưng ít ra tôi thấy mình "ra ngô ra khoai" rồi.
+Lần thứ ba trong ngày hôm đó, tôi rút điện thoại ra kiểm tra số dư tài khoản ngân hàng. *`$51,128.13`*. Tôi khẽ thở phào nhẹ nhõm. Thật kỳ lạ khi bao nhiêu năm cày cuốc và chắt bóp lại có thể gói gọn vừa vặn trên một màn hình nhỏ xíu đến vậy. Tâm trạng phấn chấn lên đôi chút, tôi chuyển sang lướt mạng xã hội kiếm thêm vài liều *dopamine*. Bạn bè thời đại học của tôi đang rầm rộ nộp hồ sơ vào các trường kinh doanh danh tiếng. Thư báo trúng tuyển phủ kín bảng tin. Thấy vậy, tôi cũng bắt đầu làm hồ sơ đăng ký cao học quản trị kinh doanh (`MBA`).
 
-_Impetus Group LLC. (cứ đọc to cái tên này lên xem nào...)_
+Trước mắt tôi là hai ngã rẽ rõ rệt: hoặc nghỉ việc để đi học trường kinh doanh, hoặc nghỉ việc để tự mở doanh nghiệp riêng.
 
-Người đầu tiên tôi khoe về công ty mới đã hỏi rằng: “Impotence à? (Liệt dương á?)” _Chúa ơi, mình đúng là đồ ăn hại. Thảo nào cái tên này lại chưa ai đăng ký_. Tôi lập tức đổi tên thành ‘The Free Training Project’ (Dự án Huấn luyện Miễn phí). Một cái tên nghe đỡ hãm hơn chưa? Xong. Tôi chính thức bước vào thương trường.
+Dòng câu hỏi luận trên tờ đơn đăng ký nhìn chằm chằm vào tôi: *“Tấm bằng MBA tại Harvard sẽ giúp ích gì cho các mục tiêu ngắn hạn và dài hạn của bạn?”*
 
-Nhưng tôi vướng phải một vấn đề lớn – tôi mù tịt về quảng cáo hay bán hàng. Tuy nhiên, tôi biết chắc chắn một điều: tôi cần khách hàng. Thế là, tôi cứ hỏi bất cứ ai có thể. Tôi gọi điện, nhắn tin SMS và nhắn tin Facebook cho một loạt người quen.
+Câu hỏi ấy đã xoay chuyển hoàn toàn cuộc đời tôi. Suốt ba ngày liền tôi vắt óc tìm câu trả lời, để rồi tới cuối ngày thứ ba, tôi nhìn thẳng vào sự thật trần trụi: *nó chẳng giúp được gì cả*. Gánh khoản nợ vay `$150,000` cộng thêm hai năm trời không một đồng thu nhập *chẳng thể nào* giúp tôi khởi nghiệp tốt hơn việc nhảy thẳng ra mở công ty ngay bây giờ và tự lăn lộn tìm đường trong hai năm ấy. *Đến lúc bạn bè cầm tấm bằng tốt nghiệp bước ra khỏi cổng trường, mình hoàn toàn có thể kiếm được số tiền tương đương mà chẳng phải gánh một xu nợ nần nào.* Ít nhất thì lúc đó tôi đã tự trấn an bản thân như vậy.
 
-_“Ê, ông/cô có biết ai đang muốn tập tành để lấy lại vóc dáng không? Tôi đang huấn luyện miễn phí trong mười hai tuần đây. Chưa hết, tôi còn thiết kế hẳn một thực đơn dinh dưỡng cá nhân hóa và danh sách đi chợ giùm họ nữa. Điều kiện duy nhất là họ phải quyên góp cho một quỹ từ thiện tùy chọn và cho phép tôi sử dụng câu chuyện thành công của họ.”_
+Thế là tôi nộp đơn nghỉ việc và bắt tay thực hiện từng thủ tục khởi sự kinh doanh. Thành lập pháp nhân `Impetus Group LLC`? Xong. Mở tài khoản ngân hàng doanh nghiệp? Xong. Thiết lập cổng thanh toán chấp nhận thẻ (`merchant account`)? Xong. Dù chưa có nổi một đồng doanh thu nào chảy vào túi, nhưng ít ra cảm giác cũng ra dáng “chính quy” lắm rồi.
 
-Chỉ có sáu người đồng ý. Sáu người. Hai đứa bạn cấp ba. Một đứa bạn đại học. Và ba người do họ giới thiệu.
+*`Impetus Group LLC`… (bạn cứ thử đọc to cái tên ấy bằng tiếng Anh mà xem…)*
 
-Tôi gửi email kế hoạch tập luyện cho từng người và chúng tôi bắt tay vào việc. Chúng tôi nhắn tin qua lại trong tuần để theo dõi tiến độ. May mắn thay, toàn là bạn bè nên ai nấy đều cố gắng hết sức. Ở giai đoạn đầu, họ chính là những người cổ vũ tôi nhiều nhất. Một thập kỷ trôi qua, tôi vẫn giữ những bức ảnh trước và sau khi tập của họ.
+Người đầu tiên nghe tôi hào hứng khoe tên công ty mới liền trố mắt hỏi lại: *“Impotence á? (Bất lực / Liệt dương á?)”* Trời đất ơi, mình đúng là thảm họa đặt tên. Thảo nào tra tên miền thấy còn trống nguyên chưa ai thèm lấy! Ngay lập tức tôi đổi phăng tên dự án thành *‘The Free Training Project’* (*Dự án Huấn luyện Miễn phí*). Một cái tên không còn gây hiểu lầm tai hại nữa? Xong. Tôi chính thức bước vào thương trường.
 
-Và đây là lúc quyết định bỏ học MBA bắt đầu quay lại "ám" tôi. Vài tháng sau, tôi bắt đầu hoài nghi bản thân. “Núi” tiền của tôi trông bớt hoành tráng đi hẳn khi chẳng có đồng nào mới đổ vào mỗi tháng. Và tình hình nhanh chóng biến thành một vấn đề thực sự. Thế là, sau mười hai tuần "thời kỳ trả tiền cho từ thiện", tôi bảo họ trả tiền cho tôi thì đúng hơn. Giờ thì tôi chính là quỹ từ thiện đây. Ha. Tôi cứ sợ họ sẽ khó chịu khi phải trả tiền cho mình, nhưng hình như họ chẳng mặn mà phàn nàn gì cả.
+Ngặt nỗi tôi vấp ngay phải một bài toán nan giải: tôi mù tịt về quảng cáo lẫn bán hàng. Thứ duy nhất tôi biết chắc là mình cần có khách hàng. Vậy nên tôi cứ mở miệng hỏi thăm khắp mọi nơi có thể — gọi điện, nhắn tin `SMS` và gửi tin nhắn Facebook cho hàng loạt người quen của mình:
 
-Một khi đã đạt được kết quả, tôi nhờ họ giới thiệu bạn bè tới tập. Thật bất ngờ, tôi có thêm năm hoặc sáu khách hàng nữa từ những lời giới thiệu đó. Tôi yêu cầu những khách hàng mới này trả tiền trực tiếp cho mình. Một lần nữa, chẳng ai phàn nàn gì cả. Công việc kinh doanh nhỏ đó kiếm được khoảng 4.000 đô-la mỗi tháng và thay thế hoàn toàn nguồn thu nhập từ công việc đầu tiên của tôi. Nó mang lại cho tôi đủ tiền để trang trải cuộc sống (và dư ra một chút). Khoản tiết kiệm của tôi bắt đầu sinh sôi trở lại. Thở phào nhẹ nhõm.
+*“Này, bạn có biết ai đang muốn tập luyện lấy lại vóc dáng không? Mình đang nhận huấn luyện miễn phí trong `12 tuần`. Chưa hết, mình còn lên riêng cho họ thực đơn dinh dưỡng cá nhân hóa kèm danh sách đi chợ chi tiết. Điều kiện duy nhất là họ quyên góp một khoản tùy tâm cho quỹ từ thiện do chính họ tự chọn và cho phép mình sử dụng đánh giá chứng thực (`Testimonial`) kết quả của họ.”*
 
-Nếu việc kinh doanh này nghe có vẻ đơn giản, thì đúng là nó đơn giản thật. Tôi gửi email lịch trình tập cho khách hàng và họ nhắn tin hỏi tôi những thắc mắc dọc đường. Thế thôi.
+Chỉ có vỏn vẹn sáu người gật đầu đồng ý. Đúng sáu người: hai người bạn thời cấp ba, một người bạn đại học và ba người nữa do chính họ giới thiệu sang.
 
-Cho nên, nếu bạn chỉ mới bắt đầu, bạn chẳng cần phải chuẩn bị quá nhiều thứ. Tất cả những gì bạn cần là mã số thuế, một tài khoản ngân hàng, một cổng thanh toán, và một kênh để giao tiếp với mọi người.
+Tôi gửi giáo án tập luyện qua email cho từng người rồi cả nhóm bắt tay vào guồng ngay. Suốt các ngày trong tuần, chúng tôi nhắn tin trao đổi liên tục để bám sát tiến độ. May mắn thay, vì đều là chỗ bạn bè quen biết nên ai nấy đều dốc hết sức tập luyện nghiêm túc. Trong những ngày chập chững đầu tiên ấy, chính họ là những người tiếp thêm lửa động viên cho tôi nhiều hơn bất kỳ ai khác. Một thập kỷ trôi qua, tôi vẫn còn lưu giữ nguyên vẹn loạt ảnh so sánh vóc dáng trước và sau khi tập (`before and after`) của họ.
 
-Nhưng, vế sau cùng – kênh giao tiếp với mọi người – lại là phần quan trọng nhất. Đó chính là cách bạn tạo ra **Leads** (Khách hàng tiềm năng). Dù lúc đó tôi chẳng biết quái gì về **Warm Outreach** (Tiếp cận tệp ấm) – một trong **Core Four** (Bốn trụ cột cốt lõi) – nhưng đó chính là cách tôi kiếm được những khách hàng đầu tiên của mình. Đến tận bây giờ, tôi *vẫn* kiếm khách hàng bằng cách này (chỉ là với quy mô lớn hơn thôi). Và tôi sẽ chỉ cho bạn cách làm thế nào để bạn cũng có thể làm được điều đó.
+![Loạt ảnh kết quả trước và sau khi tập của nhóm khách hàng đầu tiên năm 2013](../../assets/images/100m-leads/03-05-01.png)
 
-###### **Warm Outreach Hoạt Động Như Thế Nào?**
+Nhưng cũng chính từ giai đoạn này, quyết định từ bỏ giảng đường `MBA` bắt đầu quay lại ám ảnh tôi. Vài tháng trôi qua, sự tự tin ban đầu vơi dần. “Kho tiền tích cóp” ngày nào nhìn chẳng còn dày dặn mấy nữa khi mỗi tháng cứ vơi đi mà chẳng có đồng thu nhập mới nào bù vào. Tình thế nhanh chóng trở thành mối đe dọa sống còn. Bởi vậy, ngay khi khép lại `12 tuần` của giai đoạn “quyên góp từ thiện”, tôi đề nghị họ chuyển sang đóng phí trực tiếp cho tôi. Giờ thì chính tôi là quỹ từ thiện cần cứu trợ đây! Ha. Tôi từng nơm nớp lo họ sẽ phật ý khi bị chuyển sang thu phí, nhưng hóa ra chẳng một ai phàn nàn lấy nửa lời.
 
-**Warm Outreach** (Tiếp cận tệp ấm) là khi bạn liên hệ 1-1 với **tệp ấm** (warm audience) của mình – hay nói cách khác – là những người đã biết bạn. Đây là cách rẻ nhất và dễ dàng nhất để tìm ra những ai đang quan tâm đến thứ bạn bán. Phương pháp này cực kỳ hiệu quả, thế mà hầu hết các doanh nghiệp lại chẳng thèm làm. Đừng trở thành số đông ngoài kia. Thêm nữa, bạn *chắc chắn* đang sở hữu một tệp ấm, ngay cả khi bạn không nhận ra điều đó. Ai mà chẳng quen biết một vài người. Vì vậy, các mối quan hệ cá nhân chính là điểm xuất phát dễ dàng nhất.
+Khi nhóm đầu tiên này lột xác ngoạn mục, tôi nhờ họ giới thiệu thêm bạn bè sang tập. Thật bất ngờ, tôi có thêm năm, sáu khách hàng mới từ lời giới thiệu của họ, và với nhóm khách mới này tôi thu phí trực tiếp ngay từ ngày đầu. Một lần nữa, chẳng ai thắc mắc hay từ chối cả. Mô hình kinh doanh nhỏ gọn ấy mang về đều đặn khoảng `$4,000` mỗi tháng — thay thế trọn vẹn mức lương từ công việc đi làm thuê đầu đời của tôi, đủ trang trải chi phí sinh hoạt hàng tháng mà vẫn dư ra một khoản tích lũy. Số dư tiết kiệm trong ngân hàng bắt đầu nhích tăng trở lại. Một tiếng thở phào nhẹ nhõm nữa.
 
-Các hình thức tiếp cận tệp ấm thường là gọi điện, nhắn tin SMS, email, tin nhắn trực tiếp (Direct Message), tin nhắn thoại, v.v. Và như chúng ta đã học ở Phần II, bạn sẽ quảng cáo một trong hai thứ: Hoặc là bạn giới thiệu về **Lead Magnet** (Nam châm hút khách – thứ gì đó miễn phí nhưng giá trị), hoặc là bạn chào bán **Core Offer** (Sản phẩm cốt lõi – món hàng chính bạn đang kinh doanh).
+Nếu bạn thấy mô hình kinh doanh này nghe đơn giản đến lạ, thì sự thật đúng là nó chỉ có vậy. Tôi gửi kế hoạch tập luyện qua email, khách hàng nhắn tin hỏi tôi những khúc mắc phát sinh dọc đường. Toàn bộ vận hành gói gọn đúng bấy nhiêu.
 
-Khi mới bắt đầu làm Warm Outreach, lượng Leads tương tác thu về sẽ không đáng kể so với thời gian bạn bỏ ra. Bạn phải tự tay làm mọi thứ và cá nhân hóa từng tin nhắn. Nhưng cũng chính vì thế, nó lại mang tính *đáng tin cậy* tuyệt đối. Chắc như bắp mọc đằng Đông lặn đằng Tây, *kiểu gì nó cũng hiệu quả*.
+Cho nên nếu bạn đang ở vạch xuất phát, bạn hoàn toàn không cần chuẩn bị thứ gì cầu kỳ đồ sộ. Tất cả những gì bạn cần chỉ là một mã số thuế, một tài khoản ngân hàng, một phương thức nhận thanh toán và một kênh liên lạc để trò chuyện với con người.
 
-<u>Lưu ý: Tiếp cận tệp ấm luôn phát huy tác dụng dù bạn có</u> 100 hay 1.000.000 mối quan hệ. Thế nên khi doanh nghiệp phát triển lớn mạnh, bạn sẽ ứng dụng tự động hóa và nhân sự để tối ưu hóa hiệu suất. Mọi hệ thống đều bắt đầu từ quy mô nhỏ – do chính bạn làm – nhưng chúng có thể scale-up (*mở rộng quy mô*) _triệt để lên các cấp độ cao hơn_. Tôi sẽ trình bày chi tiết cách vận hành và mở rộng các hệ thống này lên tệp khán giả lớn hơn ở Phần IV.
+Và mảnh ghép cuối cùng ấy — **kênh liên lạc với con người** — chính là mắt xích quan trọng bậc nhất. Đó là con đường mang `Leads` về cho bạn. Thời điểm ấy tôi thậm chí còn chẳng hề biết khái niệm **`Warm Outreach` (tiếp cận ấm)** — mảnh ghép đầu tiên trong **Bộ tứ cốt lõi (`Core Four`)** — là gì, nhưng chính nó đã mang lại những khách hàng đầu đời cho tôi. Cho tới tận hôm nay, tôi *vẫn* thu hút `Leads` bằng đúng phương pháp này (chỉ khác là ở quy mô con số lớn hơn rất nhiều). Và ngay sau đây, tôi sẽ chỉ cho bạn cách làm y hệt như vậy.
 
-###### **10 Bước Thực Hiện Warm Outreach**
+---
 
-Warm Outreach là phương pháp đỉnh cao để có được "Năm Khách Hàng Đầu Tiên" *cho bất kỳ sản phẩm hoặc dịch vụ mới nào.* Dành cho các cao nhân: Hãy nghĩ đến việc tái kích hoạt khách hàng cũ và các dòng sản phẩm mới. Dưới đây là quy trình thực hiện:
+#### **Cơ Chế Vận Hành Của Tiếp Cận Ấm (`Warm Outreach`)**
 
-**Bước 1:** Lập danh sách của bạn
+![Sơ đồ cơ chế Tiếp cận ấm: Kết nối 1-đối-1 trực tiếp tới người đã biết bạn](../../assets/images/100m-leads/03-05-02.png)
 
-**Bước 2:** Chọn nền tảng
+Tiếp cận ấm (`Warm Outreach`) là hoạt động chủ động kết nối `1-đối-1` với tệp khách hàng ấm của bạn — tức là những người vốn đã biết bạn là ai. Đây là con đường rẻ nhất và dễ thực hiện nhất để tìm ra những người đang quan tâm tới sản phẩm/dịch vụ bạn cung cấp. Phương pháp này hiệu quả đáng kinh ngạc — ấy vậy mà đại đa số doanh nghiệp ngoài kia lại bỏ qua không làm. Đừng đi vào vết xe đổ của số đông ấy. Hơn nữa, *chắc chắn* bạn đang sở hữu sẵn một tệp khách hàng ấm, ngay cả khi chính bạn chưa nhận ra. Bất kỳ ai trên đời cũng quen biết một số người nhất định, nên danh bạ mối quan hệ cá nhân luôn là bàn đạp khởi đầu thuận lợi nhất.
 
-**Bước 3:** Cá nhân hóa thông điệp
+Hoạt động tiếp cận ấm thường diễn ra dưới dạng cuộc gọi điện thoại, tin nhắn `SMS`, email, tin nhắn trực tiếp trên mạng xã hội (`DM`), tin nhắn thoại (`voicemail`), v.v. Và đúng như nguyên lý chúng ta đã nắm ở Phần II, khi liên hệ bạn chỉ quảng bá một trong hai thứ: hoặc giới thiệu cho họ biết về `Lead Magnet` (một giải pháp miễn phí nhưng giàu giá trị), hoặc giới thiệu thẳng về `Core Offer` (sản phẩm/dịch vụ chính bạn đang bán).
 
-**Bước 4:** Tiến hành tiếp cận
+Ở giai đoạn mới bắt đầu triển khai tiếp cận ấm, lượng `Engaged Leads` thu về trên mỗi giờ bỏ ra thường chưa cao vì bạn phải tự tay làm thủ công mọi khâu và cá nhân hóa từng tin nhắn một. Thế nhưng chính đặc điểm thủ công ấy lại khiến phương pháp này trở nên **đáng tin cậy tuyệt đối**. Chắc chắn như mặt trời mọc đằng Đông rồi lặn đằng Tây — *cứ làm là chắc chắn ra kết quả*.
 
-**Bước 5:** Hâm nóng mối quan hệ
+*Lưu ý:* Tiếp cận tệp khách hàng ấm luôn phát huy hiệu quả dù danh sách của bạn chỉ vỏn vẹn `100` liên hệ hay lên tới `1,000,000` liên hệ. Khi quy mô doanh nghiệp lớn dần, bạn sẽ kết hợp thêm tự động hóa và đội ngũ nhân sự để tối ưu hiệu suất. Mọi hệ thống vĩ đại đều bắt đầu từ quy mô nhỏ bé do chính tay bạn vận hành, rồi mới *nhân rộng lên quy mô khổng lồ*. Tôi sẽ hướng dẫn chi tiết cách mở rộng các hệ thống này cho tệp khán giả lớn ở Phần IV.
 
-**Bước 6:** Nhờ họ giới thiệu bạn bè
+---
 
-**Bước 7:** Tung ra lời đề nghị dễ chối từ nhất
+#### **Quy Trình 10 Bước Triển Khai Tiếp Cận Ấm (`Warm Outreach`)**
 
-**Bước 8:** Bắt đầu từ những người thân cận nhất
+Tiếp cận ấm là vũ khí tuyệt hảo để chinh phục “Năm Khách Hàng Đầu Tiên” *cho bất kỳ sản phẩm hay dịch vụ mới nào*. *(Gợi ý dành cho những chủ doanh nghiệp đã có nền tảng vững: hãy ứng dụng ngay quy trình này để tái kích hoạt tệp khách hàng cũ hoặc ra mắt dòng sản phẩm mới).* Dưới đây là lộ trình `10 bước`:
 
-**Bước 9:** Bắt đầu thu tiền
+- **Bước 1:** Gom toàn bộ danh sách liên hệ của bạn
+- **Bước 2:** Chọn một nền tảng bắt đầu
+- **Bước 3:** Cá nhân hóa thông điệp mở lời
+- **Bước 4:** Bắt tay liên hệ đều đặn
+- **Bước 5:** Làm ấm cuộc trò chuyện (`A-C-A`)
+- **Bước 6:** Mở lời khéo léo qua câu hỏi nhờ giới thiệu bạn bè
+- **Bước 7:** Đưa ra lời chào hàng dễ gật đầu nhất thế giới (Miễn phí)
+- **Bước 8:** Quay lại từ đầu trên nền tảng kế tiếp
+- **Bước 9:** Bắt đầu thu phí
+- **Bước 10:** Giữ cho danh sách liên hệ luôn ấm
 
-**Bước 10:** Giữ cho danh sách luôn "ấm"
+##### **(Bước 1) “Nhưng tôi làm gì có `Leads` nào đâu…” → Ai Cũng Đều Có Sẵn Một Danh Sách**
 
-**(Bước 1) “Nhưng tôi làm gì có Leads nào đâu…” → Ai Cũng Có Sẵn Một Danh Sách Cả**
+![Danh bạ liên lạc sẵn có chính là nguồn Leads đầu tiên của bạn](../../assets/images/100m-leads/03-05-03.png)
 
-Bạn có giao du với những con người bằng xương bằng thịt khác chứ. Để tôi chứng minh cho mà thấy nhé.
+Bạn chắc chắn có quen biết những con người bằng xương bằng thịt khác trên đời. Để tôi chứng minh ngay cho bạn thấy:
 
-- Cầm điện thoại lên. Trong đó có danh bạ của bạn. *Mỗi một liên hệ đều từng đồng ý nhận thông tin từ bạn*. Họ đã trao cho bạn phương tiện *và cả sự cho phép* để bạn liên hệ với họ.
+- Hãy cầm điện thoại của bạn lên và mở mục Danh bạ. *Mỗi một số liên lạc lưu trong đó đều đã tự nguyện đăng ký kết nối giao tiếp với bạn.* Chính họ đã trao cho bạn cả phương thức *lẫn sự cho phép* để liên hệ với họ.
+- Hãy mở *tất cả* các tài khoản email bạn từng sử dụng suốt nhiều năm qua và xuất toàn bộ sổ địa chỉ liên hệ ra. *Bingo!* Nhìn xem cả kho `Leads` đang nằm chờ sẵn kìa.
+- Giờ hãy truy cập vào toàn bộ tài khoản mạng xã hội của bạn: nhìn vào danh sách người theo dõi (`followers`), người đăng ký (`subscribers`), bạn bè, kết nối đồng nghiệp, hay bất kỳ tên gọi nào giới trẻ đặt cho chúng thời nay… *Eureka* — bạn lại vừa tìm thấy thêm cả đống `Leads` nữa!
 
-- Mở *tất cả* các tài khoản email mà bạn từng sử dụng qua nhiều năm nay. Lọc ra danh sách liên hệ và danh bạ từ mỗi tài khoản. Bingo! Nhìn đống Leads kìa.
+Hãy cộng gộp toàn bộ số liên hệ từ **tất cả** các nền tảng lại với nhau. Tôi nói nghiêm túc đấy — *hãy tính ra một con số tổng cụ thể*. Gộp chung danh bạ điện thoại, email, mạng xã hội và các nền tảng khác lại, chắc chắn bạn có dư dả người để bắt đầu. Với rất nhiều bạn đọc ở đây, con số ấy sẽ chạm mốc **`1,000 Leads` đầu tiên** ngay lập tức. Nhìn xem kìa! Mới phút trước còn than thở *“Tôi chẳng có `Lead` nào cả”* — xì, vừa tìm ra cả mớ ngay trước mắt đó thôi.
 
-- Giờ thì lướt qua tất cả các trang mạng xã hội của bạn. Nhìn xem những người theo dõi, người đăng ký, bạn bè, mối quan hệ kết nối, hay bất cứ cái tên nào mà giới trẻ gọi họ ngày nay...eureka – bạn lại vớ thêm được khối Leads nữa!
+*Và nếu bạn đang toát mồ hôi hột vì sợ cảnh phải đi bắt chuyện chào mời người quen, cứ thả lỏng đi. Bạn sẽ cực kỳ thích thú với kịch bản tôi sắp chỉ cho bạn ngay dưới đây.*
 
-Cộng tất cả các mối quan hệ từ <u>mọi nền tảng lại với nhau. Nói thật đấy,</u> _hãy tính ra con số cụ thể đi._ Chỉ tính riêng điện thoại, email, mạng xã hội và các nền tảng khác, bạn đã có thừa thãi danh bạ để bắt đầu rồi. Với phần lớn các bạn, đây sẽ chính là 1.000 Leads đầu tiên trong đời. Thấy chưa nào! Cứ hay kêu “Tôi chẳng có Leads nào.” Phẻo. Vừa mới moi ra được khối kìa.
+##### **(Bước 2) “Nhưng tôi chẳng biết bắt đầu từ đâu…” → Chọn Một Nền Tảng Duy Nhất**
 
-_Và nếu bạn đang sợ hãi vì nghĩ mình phải đi nói chuyện với thiên hạ. Cứ bình tĩnh. Bạn sẽ thích mê thứ tôi chuẩn bị bày ra cho bạn ngay sau đây thôi._
+Hãy chọn nền tảng mà bạn đang có số lượng liên hệ đông đảo nhất — danh bạ điện thoại, email, mạng xã hội, thư tay, chim bồ câu đưa thư… kênh nào cũng được, miễn là nơi tập trung nhiều liên hệ nhất của bạn. Cứ bắt đầu từ đó trước, đằng nào về sau bạn cũng sẽ lần lượt đi hết tất cả các kênh thôi.
 
-###### **(Bước 2) “Nhưng tôi chẳng biết bắt đầu từ đâu…” → Chọn một nền tảng**
+##### **(Bước 3) “Nhưng tôi biết nói câu gì bây giờ?” → Cá Nhân Hóa Lời Chào Mở Đầu**
 
-Hãy chọn nền tảng mà bạn có nhiều kết nối nhất. Số điện thoại, email, mạng xã hội, thư tay, chim bồ câu đưa thư, v.v. Sao cũng được. Cứ chọn nơi nào có đông danh bạ nhất. Kiểu gì thì trước sau gì bạn cũng sẽ phủ sóng hết tất cả thôi.
+Hãy lấy một thông tin thực tế bạn biết về người đó làm lý do tự nhiên để hỏi thăm. Nếu chưa nắm rõ dạo này họ ra sao, bạn chỉ cần lướt nhanh trang cá nhân mạng xã hội của họ vài chục giây để cập nhật tin tức trước khi nhắn.
 
-###### **(Bước 3) “Nhưng tôi phải nói gì đây?” → Cá nhân hóa lời chào**
+Đừng hành xử cứng nhắc kỳ quặc. Hãy cư xử tinh tế và trả đủ “phí giao tiếp xã giao” thông thường. Hãy nhớ rằng ở bước này bạn *chưa hề* mở miệng xin xỏ hay chào bán bất cứ thứ gì — bạn đơn thuần chỉ đang hỏi thăm chân thành và trao đi sự quan tâm. *Vậy nên… cứ thoải mái thả lỏng đi.*
 
-Hãy dùng một thông tin bạn biết về đối phương làm lý do chính để bắt chuyện. Nếu bạn không có nhiều thông tin cá nhân, hãy lướt qua trang cá nhân mạng xã hội của họ để tìm hiểu đôi chút trước đã.
+*Ví dụ:* *“Mới thấy ảnh gia đình bạn vừa đón thêm em bé! Chúc mừng nhé! Trộm vía bé ngoan không? Dạo này sức khỏe bạn thế nào rồi?”*
 
-Đừng có làm mấy trò kỳ cục. Hãy tích lũy "vốn xã hội" của mình đi. Hãy nhớ rằng, bạn chưa hề đòi hỏi gì cả. Bạn chỉ đang thăm hỏi và trao đi giá trị thôi. _Nên… cứ thả lỏng ra._
+##### **(Bước 4) “Tiếp theo làm gì nữa?” → Liên. Hệ. Đều. Đặn. Một. Trăm. Người. Mỗi. Ngày.**
 
-_Ví dụ: Nghe nói bạ vừa sinh em bé à! Chúc mừng nhé! Bé dạo này thế nào rồi? Còn cậu ra sao?_
+> *“Muốn nhận được thứ mình khao khát, trước hết bạn phải xứng đáng với thứ mình khao khát đã.”* — Charlie Munger
 
-**(Bước 4) “Giờ thì sao nữa?” → Tiếp. Cận. Một. Trăm. Người. Mỗi. Ngày.**
+Giờ hãy bắt tay gửi tin nhắn hỏi thăm đã cá nhân hóa tới **`100` người mỗi ngày** — thông qua gọi điện, nhắn tin `SMS`, gửi email, nhắn tin mạng xã hội, gửi bưu thiếp, v.v.
 
-_“Để có được thứ mình muốn, bạn phải xứng đáng với nó.” - Charlie Munger_
+Với mỗi người liên hệ, hãy kiên trì nhắn tối đa tới **ba lần**: mỗi ngày một lần liên tiếp trong ba ngày*, hoặc dừng ngay khi họ phản hồi — tùy điều kiện nào đến trước.
 
-Bây giờ, hãy tiếp cận 100 người mỗi ngày bằng các tin nhắn được cá nhân hóa. Bạn sẽ gọi điện, nhắn tin, gửi email, nhắn tin qua mạng xã hội, gửi bưu thiếp, v.v.
+*\*Đối với thư tín vật lý gửi qua đường bưu điện, tần suất nhắc lại là mỗi tuần một lần.*
 
-Và bạn sẽ liên hệ với họ tối đa ba lần. Mỗi ngày một lần trong ba ngày* hoặc cho đến khi họ phản hồi. Tùy theo điều kiện nào đến trước.
+> **Mẹo chuyên gia (`Pro Tip`): Giật Phăng Miếng Băng Cá Nhân Ngay Đi (`Rip Off The Bandaid`)**
+>
+> Tin nhắn liên hệ đầu tiên bao giờ cũng là bước nặng nề nhất và ngốn của bạn nhiều thời gian đắn đo nhất. Tới người thứ hai, bạn chỉ còn mất vài phút. Tới người thứ ba, thao tác rút xuống chỉ còn tính bằng giây. Hãy bình thản chấp nhận chuyện thời gian đầu mình làm còn vụng về lóng ngóng — ai mới tập làm điều mới mẻ chẳng trải qua giai đoạn ấy, đó chính là cơ chế học hỏi tự nhiên của con người. Mỗi khi đứng trước một việc mới đầy bỡ ngỡ, tôi luôn nhắc mình nhớ câu ngạn ngữ phương Đông này: *“Mọi việc đều phải khó khăn trước khi trở nên dễ dàng.”*
 
-*Mỗi tuần một lần đối với thư tín vật lý (bưu thiếp/thư giấy).
+##### **(Bước 5) “Khi họ nhắn lại thì tôi trả lời sao?” → Hãy Trò Chuyện Tự Nhiên Như Một Con Người Bình Thường**
 
-**(Bước 5): “Họ phản hồi thì tôi nói gì?” → Cư xử như một con người bình thường.**
+*Giờ là lúc chúng ta phá băng tự nhiên mà không hề mang mùi gượng gạo hay chèo kéo bán hàng.*
 
-_Giờ thì chúng ta có thể phá băng mà không bị gượng gạo hay lộ vẻ chèo kéo._
+Hãy phản hồi họ theo đúng khung hội thoại **`A - C - A`**:
 
-Hãy trả lời bằng mô hình **A** - **C** - **A**:
+- **`A` — `Acknowledge` (Ghi nhận):** Nhắc lại ý chính họ vừa chia sẻ bằng ngôn từ của chính bạn. Bước này chứng minh bạn đang thực sự lắng nghe họ.
+  - *Ví dụ:* *“Một nách hai nhóc tì, lại còn đảm đương công việc kế toán nữa…”*
+- **`C` — `Compliment` (Khen ngợi):** Dành lời khen chân thành cho điều họ vừa kể, tốt nhất là gắn liền với một phẩm chất đáng quý trong con người họ.
+  - *Ví dụ:* *“…Trời, đúng chuẩn siêu nhân mẹ bỉm luôn! Chăm chỉ đáng nể thật sự! Vừa cáng đáng công việc toàn thời gian vừa chăm hai bé…”*
+- **`A` — `Ask` (Đặt câu hỏi dẫn dắt):** Hỏi tiếp một câu hỏi mở để khéo léo lái mạch trò chuyện sang hướng bạn mong muốn — cụ thể ở đây là xoay dần về chủ đề gần với `Offer` của bạn. Chẳng hạn:
+  - *Tâm lý trị liệu / Huấn luyện cuộc sống (`Life Coaching`):* *“…Quay cuồng như thế thì bạn có còn chút thời gian nào dành riêng cho bản thân không?”*
+  - *Thể hình / Giảm cân:* *“…Bận rộn cỡ đó thì trong tuần bạn có thu xếp đi tập tành gì được không?”*
+  - *Dịch vụ dọn dẹp nhà cửa:* *“…Ở nhà hiện có ai phụ giúp bạn việc dọn dẹp nhà cửa cho đỡ vất vả không?”*
 
-- **<u>A</u>** <u>cknowledge (Công nhận): Ghi nhận những gì họ nói. Diễn đạt lại bằng từ ngữ của bạn.</u> Điều này thể hiện bạn đang lắng nghe chủ động.
+Khung **`ACA`** lợi hại ở chỗ nó giúp bạn trò chuyện mượt mà với bất kỳ ai trong đời sống. Và tình cờ thay, nó *cũng* là cây cầu hoàn hảo để dẫn dắt câu chuyện sang thứ bạn đang kinh doanh: bạn vừa hiểu thêm về hoàn cảnh thực tế của người đối diện, *vừa* tự nhiên hướng cuộc hội thoại tiến sát tới `Offer` của mình.
 
-_Ví dụ: Hai đứa nhóc luôn. Lại còn làm kế toán nữa chứ…_
+Ai trên đời cũng thích được nói về bản thân mình — vậy hãy mở đường cho họ chia sẻ. Ai cũng thích nhận lời khen chân thành — vậy hãy hào phóng khen ngợi họ. Khi người đối diện cảm thấy vui vẻ, dễ chịu mỗi lúc trò chuyện cùng bạn, thiện cảm và sự tin tưởng họ dành cho bạn sẽ tăng lên rõ rệt. *Mà trong kinh doanh, bạn luôn muốn thị trường yêu mến và tin tưởng mình nhiều hơn.* Hơn thế nữa, rèn thói quen nhìn ra điểm tốt đẹp ở mỗi người vốn dĩ cũng là một cách tu dưỡng tuyệt vời. Tất nhiên kỹ năng giao tiếp này cần thời gian cọ xát mới nhuần nhuyễn được — cứ bình tĩnh luyện dần, chuyện đó hoàn toàn bình thường.
 
-- **<u>C</u>** <u>ompliment (Khen ngợi): Khen họ bất cứ điều gì họ chia sẻ. Nếu có thể, hãy gắn nó với một phẩm chất tốt đẹp.</u>
+> **Mẹo chuyên gia (`Pro Tip`): Với Kênh Email, Hãy Đi Thẳng Vào Trọng Tâm Nhanh Hơn**
+>
+> Khi liên hệ qua email, bạn vẫn mở đầu bằng `2–3 câu` chào hỏi cá nhân hóa để người nhận thấy rõ bạn thực sự dành thời gian tìm hiểu về họ chứ không gửi thư rác hàng loạt. Nhưng ngay sau phần mở lời đó, bạn sẽ chuyển ý đi thẳng vào lời giới thiệu `Offer` hoặc `Lead Magnet` (phần chúng ta học ngay ở Bước 6 dưới đây). Với kênh email hoặc tin nhắn thoại (`voicemail`), nhịp độ giao tiếp không qua lại tức thì như nhắn tin chat, nên bạn sẽ gộp trọn các bước mở lời và đặt vấn đề vào chung một lượt gửi.
 
-   - _Ví dụ: …Ồ! Siêu nhân thật đấy! Chăm chỉ quá cơ! Vừa gánh vác công việc toàn thời gian vừa nuôi hai con nhỏ..._
+##### **(Bước 6) “Làm sao biết họ có hứng thú hay không?” → Đưa Ra Một Lời Chào Hàng (`Offer`) Gián Tiếp**
 
-- **<u>A</u>** <u>sk (Đặt câu hỏi): Đặt thêm một câu hỏi khác. Dắt dắt cuộc trò chuyện theo bất kỳ hướng nào bạn muốn.</u> Trong trường hợp này, hãy lái nó về chủ đề gần gũi với **Core Offer** (Sản phẩm cốt lõi) của bạn. Ví dụ:
+Sau khi đã trò chuyện qua lại đủ nhịp tự nhiên — khoảng `3–4` lượt tin nhắn/lời thoại nếu nhắn tin hoặc gọi điện, hay khoảng `3–4 phút` nếu gặp mặt trực tiếp — bạn sẽ khéo léo đưa ra `Offer` để thăm dò sự quan tâm của họ.
 
-   - Trị liệu/Life Coaching: … _Cậu có thời gian dành riêng cho bản thân không?_
+Mỗi khi thiết kế một `Offer` mới từ con số không, kim chỉ nam tôi luôn quy chiếu là **Phương trình Giá trị (`The Value Equation`)** — khái niệm xương sống trong cuốn sách đầu tay *$100M Offers* của tôi. Theo định nghĩa đó, giá trị của bất kỳ lời chào hàng nào đều được cấu thành từ bốn biến số:
 
-   - Thể hình/Giảm cân: ... _Cậu có thời gian để tập luyện không?_
+![Phương trình Giá trị (The Value Equation)](../../assets/images/100m-leads/03-05-04.png)
 
-   - Dịch vụ vệ sinh: ... _Cậu có ai phụ giúp dọn dẹp nhà cửa gọn gàng không?_
+1. **Kết quả mơ ước (`Dream Outcome`):** Điều khách hàng thực sự khao khát đạt được, theo đúng cách họ mong muốn nó diễn ra.
+   - Hãy nêu bật kết quả tốt đẹp nhất mà sản phẩm/dịch vụ của bạn mang lại. Bạn sẽ ghi điểm cộng cực lớn nếu kết quả minh chứng ấy đến từ những khách hàng có hoàn cảnh tương đồng với chính người bạn đang trò chuyện.
+2. **Khả năng đạt được kết quả theo cảm nhận (`Perceived Likelihood of Achievement`):** Mức độ tin tưởng trong tâm trí khách hàng rằng họ thực sự sẽ chạm tay tới mục tiêu nếu dùng giải pháp của bạn.
+   - Hãy lồng ghép các con số kết quả thực tế, đánh giá từ khách hàng cũ, giải thưởng, lời bảo chứng của chuyên gia, chứng chỉ chuyên môn và các hình thức *xác thực từ bên thứ ba*. Bên cạnh đó, một lời **Cam kết (`Guarantee`)** mạnh mẽ cũng tạo ra sức nặng niềm tin khổng lồ.
+3. **Độ trễ thời gian (`Time Delay`):** Khoảng thời gian khách hàng tin rằng mình phải chờ đợi kể từ lúc mua hàng cho tới khi thấy kết quả.
+   - Hãy mô tả rõ khách hàng *bắt đầu* thấy chuyển biến đầu tiên nhanh đến mức nào, tần suất họ cảm nhận tiến bộ dọc đường ra sao, và tổng thời gian để cán đích kết quả tối đa là bao lâu.
+4. **Nỗ lực và Sự đánh đổi (`Effort & Sacrifice`):** Những vất vả, khó chịu họ phải cắn răng chịu đựng cộng với những thú vui quen thuộc họ buộc phải từ bỏ trên hành trình chinh phục kết quả.
+   - Hãy chỉ rõ những thói quen yêu thích nào họ vẫn được giữ nguyên (hoặc thậm chí được tận hưởng thêm) mà vẫn ra kết quả; đồng thời nêu bật những phiền toái đáng ghét nào họ được giải thoát hoàn toàn mà vẫn chạm đích thành công.
 
-Mô hình **ACA** cực kỳ tuyệt vời vì nó giúp bạn trò chuyện được với bất kỳ ai. Và tình cờ thay, nó _cũng_ rất hữu ích để hé lộ cho mọi người biết về những gì bạn đang cung cấp. Điều này có nghĩa là bạn vừa có thể tìm hiểu về đối phương, _vừa_ khéo léo dẫn dắt cuộc trò chuyện hướng về **Core Offer** của mình.
+Mục tiêu tối thượng của Phương trình Giá trị là **tối đa hóa hai biến số tử số** và **tối thiểu hóa hai biến số mẫu số**. Nói nôm na, toàn bộ nhiệm vụ của bạn lúc này chỉ là cho người đối diện thấy rõ bốn điều:
 
-Mọi người rất thích nói về bản thân họ. Vậy cứ để họ làm điều đó. Họ cũng thích được khen ngợi, nên hãy cứ làm thế. Và nếu mọi người cảm thấy thoải mái khi trò chuyện với bạn, họ sẽ yêu mến và tin tưởng bạn hơn. _Bạn chắc chắn muốn mọi người yêu mến và tin tưởng mình hơn rồi._ Hơn nữa, việc tìm kiếm điểm tốt ở tất cả mọi người cũng là một bài luyện tập vững chắc. Nhân tiện nói về việc luyện tập, chuyện này sẽ cần phải luyện tập đấy. Và điều đó hoàn toàn bình thường.
+- Bạn đang nắm đúng thứ họ khao khát
+- Họ được cam kết chắc chắn sẽ đạt được nó
+- Với tốc độ nhanh đến khó tin
+- Mà gần như chẳng phải nhọc công động tay hay từ bỏ bất kỳ điều gì họ yêu thích
 
-**(Bước 6) “Làm sao để biết họ có quan tâm hay không?” → Hãy đưa ra một lời đề nghị (Offer).**
+Nghe “dễ ợt” phải không? Hiển nhiên đó là trạng thái lý tưởng tuyệt đối, và nhiệm vụ của chúng ta là thiết kế giải pháp tiệm cận sát mức lý tưởng ấy nhất có thể mà tuyệt đối không nói dối hay thổi phồng quá sự thật.
 
-Trò chuyện qua lại ở mức độ "bình thường". Hãy tính khoảng 3-4 lượt tương tác nếu gọi điện hoặc nhắn tin, và 3-4 phút nếu gặp trực tiếp. Sau đó, bạn sẽ đưa ra một lời đề nghị để xem họ có hứng thú hay không.
+Giờ hãy lắp ghép bốn biến số ấy vào một kịch bản chào hàng thực chiến ngoài đời:
 
-Khi tôi tạo ra một **Offer** từ con số không, tôi dựa vào **Value Equation** (Phương trình giá trị). Nếu bạn đang tự hỏi 'Value Equation là gì?' - đó chính là khái niệm cốt lõi trong cuốn sách đầu tay của tôi _-$100M Offers._ Theo định nghĩa của tôi, Giá trị có bốn yếu tố:
+*“…À nhân tiện hỏi nhỏ chút, bạn có quen ai đang [mô tả nỗi trăn trở / khó khăn giống họ] mà muốn [Kết quả mơ ước] trong vòng [Độ trễ thời gian] không? Đợt này mình đang nhận kèm miễn phí đúng `5` suất làm nghiên cứu điển hình (`case study`), vì quỹ thời gian của mình cũng chỉ kham nổi tối đa bấy nhiêu thôi. Mục tiêu của mình chỉ là thu thập thêm vài đánh giá chứng thực (`Testimonial`) thực tế cho sản phẩm/dịch vụ mới. Giải pháp bên mình giúp họ đạt [Kết quả mơ ước] mà không phải chịu cảnh [Nỗ lực và Sự đánh đổi]. Phương pháp này hiệu quả thực sự — thậm chí mình còn cam kết rõ là khách sẽ đạt [Kết quả mơ ước], bằng không mình sẽ đồng hành làm việc cùng họ tới khi nào đạt được mới thôi. Vừa rồi mình mới hỗ trợ một chị tên là XXX chạm mốc [Kết quả mơ ước], mặc dù trước đó chị ấy cũng vướng đúng cảnh [mô tả lại nỗi khó khăn y hệt người bạn đang trò chuyện]. Rồi một anh khác chưa từng có kinh nghiệm bao giờ cũng đạt được [Kết quả mơ ước] ngay lần đầu áp dụng. Giờ mình chỉ muốn gom thêm vài câu chuyện thành công ở nhiều hoàn cảnh đa dạng hơn để làm tư liệu chứng minh thôi. Nghe qua thì bạn có nảy ra người quen nào quý mến mà phù hợp không?”* *(Ngừng lại chờ họ trả lời nếu đang nói chuyện điện thoại)* …và nếu họ ngẫm nghĩ rồi đáp là không nhớ ra ai… *“Haha, thế còn… người nào bạn ghét cay ghét đắng thì sao, có nảy ra ai không?”* (cười). Câu đùa nhẹ nhàng cuối cùng này giúp xua tan sạch mọi cảm giác ngại ngùng nếu có.
 
-1) Dream Outcome (Kết quả mong ước): điều mà người ta muốn xảy ra, theo cách họ muốn nó xảy ra
+> **Mẹo chuyên gia (`Pro Tip`): Nghệ Thuật Ngầm Khẳng Định Khả Năng Đạt Kết Quả (`Implied Perceived Likelihood of Achievement`)**
+>
+> Nếu tinh ý, bạn sẽ nhận ra trong kịch bản điền chỗ trống phía trên, *ngoài lời cam kết (`Guarantee`) ra* thì không hề có ô trống riêng nào ghi chữ “khả năng đạt kết quả theo cảm nhận”. Lý do là bởi **chính cách chúng ta kể câu chuyện kết quả của khách hàng cũ đã gánh trọn vai trò ấy rồi**. Chẳng ai lại đi nói vỗ mặt một cách thô thiển rằng: *“Này, rõ ràng tôi dư sức giúp được bạn vì tôi vừa giúp thành công một người có hoàn cảnh y chang bạn đấy!”* Thay vào đó, chúng ta *ngầm truyền tải* thông điệp ấy bằng cách khéo léo chọn kể đúng trường hợp khách hàng cũ có xuất phát điểm và rào cản sát sườn nhất với người đang ngồi trước mặt. Bạn càng kinh doanh lâu năm, kho câu chuyện thành công của bạn càng dày dặn và đa dạng — giúp bạn dễ dàng rút ra một tấm gương “đo ni đóng giày” khớp hoàn hảo với từng đối tượng trò chuyện. Và một khi bạn đã có trong tay *một* câu chuyện chứng thực khớp hoàn hảo, thứ duy nhất tuyệt vời hơn thế chỉ có thể là *cả một núi* câu chuyện chứng thực như vậy!
 
-   - Nêu bật những kết quả tuyệt vời nhất mà sản phẩm của bạn có thể đem lại. Sẽ ghi điểm cực lớn nếu những kết quả đó xuất hiện ở những người có hoàn cảnh giống hệt người bạn đang trò chuyện cùng.
+Có một cơ chế tâm lý cực kỳ đắt giá nằm ẩn trong kịch bản trên: **Chúng ta hoàn toàn không hỏi mua hay chèo kéo họ rút ví. Chúng ta chỉ hỏi xem *họ có quen biết ai* phù hợp không.** Và điều thú vị là trong số những người hào hứng đáp lại, phần lớn sẽ tự nhận luôn rằng *chính họ* đang quan tâm muốn thử! Toàn bộ đoạn thoại được thiết kế có chủ đích nhằm đẩy *khả năng đạt kết quả theo cảm nhận* trong lòng họ lên cao nhất — thông qua việc nêu trúng nỗi trăn trở *kèm theo* kết quả thực tế của những người có hoàn cảnh giống hệt họ, rồi để *tự họ* xâu chuỗi và liên hệ vào bản thân mình. Vì bạn không hề mở lời gạ bán cho họ, bạn không bao giờ mang tiếng chèo kéo khó chịu. Sẽ có người lập tức giơ tay xin đăng ký cho chính họ. Sẽ có người nhiệt tình giới thiệu bạn bè sang cho bạn. Thậm chí có người làm cả hai. Ở bất kỳ kịch bản nào trong ba kết quả ấy, bạn đều thắng — *thắng đẹp mà không cần ép uổng bất cứ ai*.
 
-- 2) Perceived Likelihood of Achievement (Xác suất đạt được theo cảm nhận): họ nghĩ khả năng mình đạt được mục tiêu là bao nhiêu phần trăm
+Trong trường hợp kênh giao tiếp giới hạn không gian hoặc bạn cần truyền tải cô đọng hơn nữa, chỉ cần nối liền các thành tố của Phương trình Giá trị thành một câu tuyên bố gãy gọn:
 
-   - Đưa vào kết quả thực tế, đánh giá (reviews), giải thưởng, sự chứng thực, chứng chỉ, và các hình thức _bảo chứng từ bên thứ ba (3rd party validation)._ Ngoài ra, các chính sách bảoمان (guarantees) cũng có sức nặng vô cùng lớn.
+*“Mình giúp [chân dung khách hàng lý tưởng] đạt được [Kết quả mơ ước] trong vòng [khoảng thời gian] mà không cần phải [Nỗ lực và Sự đánh đổi], đồng thời [bổ sung yếu tố gia tăng khả năng đạt kết quả theo cảm nhận — xem ngay Mẹo chuyên gia bên dưới].”*
 
-- 3) <u>Time Delay (Độ trễ thời gian): họ tin rằng sẽ mất bao lâu để có kết quả sau khi mua</u>
+*Lưu ý:* Cả hai mẫu kịch bản dài và ngắn này đều áp dụng cực kỳ mượt mà cho email, tin nhắn `SMS`, tin nhắn mạng xã hội (`DM`), gọi điện thoại lẫn trò chuyện trực tiếp. Bạn chỉ việc điền đúng thông tin doanh nghiệp mình vào chỗ trống.
 
-   - Miêu tả tốc độ mọi người _bắt đầu_ nhận được kết quả, tần suất họ đạt được kết quả khi bắt đầu, và mất bao lâu để đạt được kết quả tối ưu nhất.
+> **Mẹo chuyên gia (`Pro Tip`): `11` Tuyệt Chiêu Gia Tăng Khả Năng Đạt Kết Quả Theo Cảm Nhận**
+>
+> Muốn nhiều người tin tưởng và lập tức hưởng ứng `Offer` của bạn hơn, hãy lồng ghép một hoặc nhiều yếu tố bảo chứng niềm tin dưới đây vào thông điệp của bạn:
+>
+> 1. **Bằng chứng tự thân:** Chứng minh chính chúng ta đã trực tiếp làm được kết quả mà họ đang khao khát (câu chuyện thành công của chính bạn).
+> 2. **Bằng chứng đồng cảnh ngộ:** Đưa ra kết quả thực tế từ những khách hàng *có xuất phát điểm giống hệt họ* (các đánh giá chứng thực — `Testimonials`).
+> 3. **Quy mô số lượng đánh giá hài lòng áp đảo:** Cho thấy tổng số lượng phản hồi tích cực đồ sộ mà bạn đã nhận được (ví dụ hàng trăm, hàng ngàn đánh giá `5 sao`).
+>    - *a.* Nếu mới khởi nghiệp chưa kịp gom nhiều bài đánh giá, chỉ riêng con số tổng lượng người bạn đã hỗ trợ thành công cũng phát huy tác dụng rất tốt.
+> 4. **Chứng chỉ, bằng cấp hoặc chứng nhận kiểm định từ tổ chức thứ ba uy tín:** Khẳng định năng lực chuyên môn chính thống của bạn.
+> 5. **Số liệu thống kê và nghiên cứu khoa học:** Trích dẫn dữ liệu khách quan hậu thuẫn trực tiếp cho kết quả bạn muốn họ tin tưởng.
+> 6. **Sự bảo chứng từ giới chuyên gia đầu ngành:** Những tên tuổi có uy tín trong lĩnh vực đứng ra xác nhận năng lực của bạn.
+> 7. **Một cơ chế mới mẻ / đặc tính độc đáo mà họ chưa từng thử qua trước đây:** Giúp họ hiểu vì sao những lần thử phương pháp cũ trước kia thất bại, còn lần này với cơ chế mới thì hoàn toàn có cơ sở để thành công.
+> 8. **Sự đồng hành hoặc khuyên dùng từ người nổi tiếng:** Kích hoạt tâm lý bắc cầu *“Thần tượng của mình đã tin tưởng họ, vậy mình cũng có thể yên tâm đặt niềm tin”*.
+> 9. **Đưa ra lời Cam kết (`Guarantee`) đạt kết quả rõ ràng:** Chứng minh chính chúng ta cũng sẵn sàng đặt cược quyền lợi của mình vào cuộc chơi (`skin in the game`) chứ không đẩy hết rủi ro cho khách hàng.
+> 10. **Độ sắc bén khi gọi tên nỗi đau hiện tại của họ:** Bạn mô tả hoàn cảnh và nỗi trăn trở thầm kín của họ càng chi tiết, càng trúng tim đen bao nhiêu, niềm tin trong họ càng lớn bấy nhiêu (kích hoạt suy nghĩ: *“Người này hiểu rõ vấn đề của mình tới tận chân tơ kẽ tóc thế này thì chắc chắn phải nắm được cách giải quyết!”*).
+> 11. **Trình diễn trực tiếp kết quả ngay trước mắt họ (`live demo`) — hoặc cho xem bản ghi thực tế khoảnh khắc kết quả diễn ra:**
+>    - *a. Ví dụ thực tế:* Một đơn vị dịch vụ quảng cáo (`Agency`) bật ngay đoạn ghi âm cuộc gọi thực tế mà khách hàng tiềm năng chủ động gọi đến hỏi mua gói tập cho chủ phòng gym nghe ngay trong buổi tư vấn: *“Nếu bên tôi kéo về những cuộc gọi hỏi mua nét như thế này mỗi ngày, đội ngũ của anh có sẵn sàng nhấc máy chốt đơn không?”* Đoạn ghi âm ấy trình diễn sống động đầu ra cuối cùng của dịch vụ quảng cáo — bởi sâu thẳm chủ doanh nghiệp đâu có khao khát khái niệm trừu tượng mang tên “`Leads`”, thứ họ thực sự muốn là **khách hàng mua hàng**, chẳng qua họ không biết diễn đạt yêu cầu cách nào khác mà thôi.
 
-- 4) Effort and Sacrifice (Nỗ lực và Sự hy sinh): Những điều tồi tệ họ phải chịu đựng và những thứ tốt đẹp họ phải từ bỏ trong cuộc chiến giành lấy kết quả.
+##### **(Bước 7) “Làm sao để họ gật đầu đồng ý?” → Hãy Khiến Việc Nói “Đồng Ý” Trở Nên Dễ Nhất Thế Giới: Làm Miễn Phí**
 
-   - Cho họ thấy những điều tốt đẹp họ vẫn được tiếp tục làm, hoặc có cơ hội làm, mà vẫn đạt được kết quả. Đồng thời, chỉ cho họ thấy những phiền toái họ có thể vứt bỏ, hoặc né tránh được, mà kết quả vẫn nằm trong tầm tay.
+![5 suất đầu tiên hoàn toàn miễn phí — Đòn bẩy xóa bỏ mọi rào cản từ chối](../../assets/images/100m-leads/03-05-05.png)
 
-Mục tiêu là tối đa hóa hai yếu tố đầu và tối thiểu hóa hai yếu tố sau. Vậy tất cả những gì bạn phải làm lúc này là cho ai đó thấy:
+Ngay khi người đối diện bộc lộ sự quan tâm, hãy biến lời chào hàng của bạn thành một cơ hội dễ gật đầu đến mức không cần đắn đo. Vũ khí gia tăng sức hút `Offer` đơn giản mà uy lực nhất thế giới tôi luôn khuyên dùng ở vạch xuất phát chính là — **MIỄN PHÍ (`FREE`)**.
 
-Bạn có chính xác thứ họ muốn
+Và làm ơn đừng cố gồng mình tỏ vẻ doanh nghiệp lão luyện tầm cỡ nếu bạn chỉ mới bắt đầu. **Con người tinh ý lắm, không ai ngốc đâu.** Cứ chân thành, minh bạch và nói thẳng thắn như sau:
 
-Họ được đảm bảo sẽ nhận được nó
+*“Vì đợt này mình chỉ nhận đúng năm người thôi, nên mình có thể dồn trọn tâm sức kèm cặp sát sao để giúp bạn đạt kết quả xuất sắc đáng đem đi khoe khắp nơi. Mình sẽ hỗ trợ bạn toàn bộ hoàn toàn miễn phí, chỉ cần bạn hứa với mình ba điều nhỏ này: 1) Thực sự áp dụng nghiêm túc, 2) Cho mình nhận xét góp ý thẳng thắn trong quá trình làm, và 3) Viết tặng mình một bài đánh giá thật chất lượng nếu bạn thấy kết quả xứng đáng. Thỏa thuận vậy sòng phẳng chứ?”*
 
-Nhanh một cách điên cuồng
+Lời giao kèo ngắn gọn ấy thiết lập kỳ vọng rõ ràng ngay từ đầu cho cả hai phía. Và *bùm* — giờ đây vị thế của bạn đơn giản là một người tốt bụng đang trao giá trị giúp đỡ người khác miễn phí. Thắng tuyệt đối.
 
-Không tốn một ngón tay nhúng vào hay phải từ bỏ bất cứ thứ gì họ yêu thích
+> **Mẹo chuyên gia (`Pro Tip`): Chồng Chất Những Cái Gật Đầu Nhỏ Để Tạo Đà Khởi Đầu (`Stack “Yeses” To Build Early Momentum`)**
+>
+> Thời mới chập chững khởi nghiệp, tôi từng sợ toát mồ hôi mỗi khi phải mở miệng đề cập tới chuyện thu tiền. Bởi vậy, như bạn đã đọc trong câu chuyện đầu chương, tôi đề nghị huấn luyện miễn phí với điều kiện duy nhất là học viên quyên góp một khoản tiền cho quỹ từ thiện họ tự chọn. Cách làm ấy vẫn buộc họ phải bỏ tiền túi ra cam kết nghiêm túc với kết quả của chính mình, nhưng việc mở lời bảo họ làm từ thiện (lại còn được khấu trừ thuế) giúp tâm lý tôi lúc đó thấy an toàn và nhẹ nhõm hơn gấp bội. Nhân tiện bật mí luôn: đó chính là giao dịch bán hàng đầu tiên trong cuộc đời tôi! Nhìn lại mới thấy, thứ tôi cần nhất ở vạch xuất phát là gom thật nhanh những cái gật đầu đồng ý (`YESES`) ít áp lực để lấy đà tự tin. Chính những cái gật đầu đầu đời ấy đã đặt viên gạch xây nên doanh nghiệp đầu tiên của tôi — và chúng cũng sẽ làm được điều tương tự cho doanh nghiệp của bạn.
 
-Chuyện nhỏ phải không nào? Hiển nhiên, đó là kịch bản lý tưởng. Chúng ta phải tiến càng gần đến mức đó càng tốt mà không cần phải nói dối hay phóng đại.
+Lời khuyên chân thành của tôi là: bất cứ khi nào bạn tung ra một sản phẩm hay dịch vụ mới toanh, **hãy miễn phí cho năm khách hàng đầu tiên**. Con số chính xác là `5`, `3` hay `10` người không quan trọng bằng việc bạn thấu hiểu bốn lợi ích cốt lõi mình thu về từ nước cờ này:
 
-Vậy hãy làm điều đó với một **Offer** thực chiến ngoài đời thực:
+1. **Tích lũy số giờ bay thực chiến:** Bạn được rèn phản xạ mở lời chào `Offer` liên tục cho tới khi miệng lưỡi trơn tru tự nhiên. Cảm giác hồi hộp căng thẳng cũng tan biến khi trong thâm tâm bạn biết rõ mình chỉ đang giúp người ta… miễn phí… ít nhất là ở hiện tại *(nháy mắt)*.
+2. **Khách hàng bao dung hơn hẳn:** Phải nhìn thẳng vào sự thật là ở thời điểm mới bắt đầu, kỹ năng cung ứng sản phẩm/dịch vụ của bạn nhiều khả năng còn khá non tay. Khi chưa thu của khách một đồng nào, họ sẽ rộng lượng và thông cảm hơn rất nhiều trước những thiếu sót ban đầu.
+3. **Hoàn thiện sản phẩm tốc độ cao:** Chính vì lúc đầu làm còn dở, bạn càng phải tìm cách giỏi lên thật nhanh — mà **con đường duy nhất để bớt dở là bắt tay làm thật nhiều**. Có vài “tình nguyện viên thử nghiệm” giúp bạn phát hiện và gọt giũa hết các lỗi vặt trong quy trình luôn tốt hơn vạn lần việc đem sản phẩm lỗi đi bán đại trà. Tôi cam đoan bạn sẽ học được cả kho bài học vô giá từ những khách hàng miễn phí đầu tiên này. Dù trước mắt chưa cầm tiền mặt trên tay, nhưng xét về đường dài, chính bạn mới là người lời to nhất trong thương vụ này.
+4. **Hiệu ứng đòn bẩy sau khi nhận giá trị:** Khi khách hàng thực sự nhận được kết quả tốt — đặc biệt lại hoàn toàn miễn phí — xác suất họ tự nguyện làm ba việc sau sẽ cao vọt:
+   - *a.* Để lại đánh giá tích cực và lời chứng thực (`Testimonials`) sáng giá.
+   - *b.* Góp ý chi tiết giúp bạn nâng cấp sản phẩm.
+   - *c.* Giới thiệu bạn bè và người thân sang cho bạn.
 
-_...Nhân tiện đây, cậu có biết ai đang_ (miêu tả nỗi đau/vấn đề của họ) _mà đang muốn_ (dream outcome) _trong vòng_ (time delay) _không? Tớ đang nhận làm 5 case study (ca nghiên cứu) hoàn toàn miễn phí, vì tớ chỉ kham nổi bấy nhiêu thôi. Tớ chỉ muốn gom vài lời chứng thực (testimonials) cho dịch vụ/sản phẩm của mình. Tớ giúp họ_ (dream outcome) _mà không cần_ (effort and sacrifice). _Hiệu quả thực tế luôn. Tớ thậm chí còn bảo đảm mọi người sẽ đạt được_ (dream outcome) _hoặc tớ sẽ đồng hành làm cùng cho đến khi đạt được thì thôi. Tớ vừa có một bạn tên là XXX làm việc cùng và đã đạt_ (dream outcome) _dù bạn ấy từng_ (miêu tả đúng nỗi đau mà người bạn đang nói chuyện gặp phải). _Tớ cũng có một anh khách hàng khác đã_ (dream outcome) _và đó là lần đầu tiên của anh ấy. Tớ chỉ muốn có thêm nhiều testimonial để chứng minh nó hiệu quả trong nhiều hoàn cảnh khác nhau thôi. Cậu có chợt nghĩ ra ai phù hợp không?_ (Dừng lại nếu đang gọi điện) …và nếu họ bảo là không… _Haha, ồ… thế cậu có chợt nghĩ ra ai_ _<u>mà cậu ghét không?</u>_ (ha) Điều này giúp phá vỡ mọi sự gượng gạo.
+Chưa dừng lại ở đó, những khách hàng miễn phí ban đầu còn trực tiếp đẻ ra tiền mặt cho bạn qua ba luồng chuyển đổi sau:
 
-Có một điểm mấu chốt rất quan trọng ở đây. _<u>Chúng ta không bắt họ mua gì cả. Chúng ta đang hỏi xem họ có biết ai không.</u>_ <u>Và trong số những người trả lời có, phần lớn lại chính là những người bày tỏ sự quan tâm.</u> Toàn bộ kịch bản này được thiết kế để khuếch đại _xác suất đạt được theo cảm nhận (perceived likelihood of achievement)_ của họ. Đó là lý do tại sao chúng ta đưa ra các nỗi đau _cùng với_ kết quả từ những người giống họ, có nỗi đau giống họ. Nhưng chúng ta để _hính họ_ tự nối các điểm lại với nhau. Vì bạn không đòi hỏi họ phải mua bất cứ thứ gì, bạn sẽ không bị mang tiếng là chèo kéo. Sẽ có người bày tỏ sự quan tâm đến sản phẩm của bạn. Sẽ có người giới thiệu bạn cho những ai cần. Sẽ có người làm cả hai. Trong cả ba kịch bản, bạn đều là người chiến thắng. Và bạn thắng _mà chẳng cần nài ép ai mua thứ gì._
+1. Chính họ tự nguyện nâng cấp thành khách hàng trả phí về sau.
+2. Họ giới thiệu (`Referrals`) những khách hàng trả phí mới đến thẳng cho bạn.
+3. Câu chuyện chứng thực (`Testimonials`) của họ trở thành tư liệu quảng cáo kéo về hàng loạt khách hàng trả phí khác.
 
-Nếu bạn có ít thời gian hoặc không gian hơn để truyền tải, hãy dùng các yếu tố giá trị nối tiếp nhau:
+![Ba con đường khách hàng miễn phí chuyển hóa thành dòng tiền thực tế](../../assets/images/100m-leads/03-05-06.png)
 
-_Tôi giúp_ (khách hàng lý tưởng) _đạt được_ (dream outcome) _trong vòng_ (khoảng thời gian) _mà không cần_ (nỗ lực và sự hy sinh) _và_ (tăng xác suất đạt được theo cảm nhận – hãy xem mẹo chuyên gia bên dưới).
+Đằng nào bạn cũng nắm chắc phần thắng trong tay.
 
-Lưu ý: Cách này phát huy tác dụng rất tốt cho email, tin nhắn văn bản, tin nhắn trực tiếp (direct messages), cuộc gọi và cả khi gặp trực tiếp. Chỉ cần điền vào các chỗ trống.
+> **Mẹo chuyên gia (`Pro Tip`): Áp Dụng “Phương Pháp Bản Lề” Khi Xin Lời Giới Thiệu (`Apply the “Hinge Method” to Referrals`)**
+>
+> Mỗi khi nhờ khách hàng giới thiệu người quen, hãy luôn thiết lập **một cuộc kết nối ba bên (`three-way introduction`)**. Tuyệt chiêu yêu thích nhất của tôi khi gặp trực tiếp là mượn điện thoại của khách hàng (với sự đồng ý của họ), chụp chung một tấm ảnh selfie hai anh em thật tươi, rồi dùng máy họ gửi tấm ảnh đó vào nhóm tin nhắn chung gồm số của người bạn được giới thiệu *và* số điện thoại cá nhân của tôi. Nếu làm việc trực tuyến từ xa, tôi chụp ảnh màn hình cuộc gọi video của hai người rồi làm y hệt. Trong trường hợp không tiện chụp ảnh, tối thiểu hãy nhờ *chính khách hàng* là người chủ động tạo nhóm chat hoặc email ba bên để mở lời giới thiệu bạn.
 
-**(Step 7) “Làm sao để họ nói đồng ý?” → Hãy khiến việc nói "có" trở nên dễ dàng. Biến nó thành miễn phí.**
+##### **Nếu tặng miễn phí mà họ vẫn từ chối thì sao?**
 
-Sau khi mọi người đã bày tỏ sự quan tâm, hãy làm cho lời đề nghị của bạn dễ dàng nhận được cái gật đầu. Tôi rất thích bắt đầu bằng công cụ gia cường **Offer** dễ nhất trên đời - MIỄN PHÍ:
+Rất nhiều khi, thứ đắt đỏ nhất trong gói giải pháp bạn cung cấp không nằm ở con số trên bảng giá — mà nằm ở **những chi phí ẩn (`hidden costs`)**. Chi phí ẩn chính là quỹ thời gian, công sức nhọc nhằn và những sự hy sinh đánh đổi mà khách hàng buộc phải gánh chịu để thu về kết quả từ sản phẩm của bạn — nói cách khác chính là **phần mẫu số của Phương trình Giá trị**. Nếu bạn đem cho không biếu không sản phẩm của mình mà vẫn chật vật mãi chẳng ai chịu nhận, nguyên nhân chỉ nằm ở một trong ba chỗ: hoặc thị trường không khao khát kết quả đó (`Dream Outcome`), hoặc họ không tin bạn làm được (`Perceived Likelihood of Achievement`), *hoặc* chi phí ẩn để sử dụng nó (`Time Delay`, `Effort & Sacrifice`) đang quá cao. Tóm gọn lại: **món đồ “miễn phí” của bạn đang có cái giá quá đắt**. Hãy truy tìm và triệt tiêu bằng được những chi phí ẩn ấy — ngay khi gỡ bỏ được chúng, bạn sẽ mở khóa một tầng giá trị khổng lồ mà về sau bạn hoàn toàn có thể định giá thu tiền rất cao.
 
-Và đừng cố tỏ ra mình là bậc thầy cao siêu nếu thực chất không phải vậy. <u>Mọi người không hề ngu ngốc.</u> Cứ thành thật và giữ mọi thứ thật đơn giản:
+Muốn phát hiện chính xác chi phí ẩn nằm ở đâu… *cứ mở miệng hỏi thẳng*. Khi một người từ chối lời đề nghị miễn phí của bạn, hãy hỏi họ câu này:
 
-_“Vì mình chỉ nhận đúng năm người, nên mình có thể dồn toàn bộ sự tập trung để giúp bạn đạt được kết quả xứng đáng để khoe với đời. Và mình sẽ làm điều đó hoàn toàn miễn phí, miễn là bạn hứa: 1) Sử dụng nó, 2) Cho mình xin góp ý, và 3) Để lại một bài đánh giá thật tâm huyết nếu bạn thấy nó đáng giá. Nghe vậy công bằng chứ?”_
+*“Mình cần thay đổi hoặc hỗ trợ thêm điều gì để bạn thấy việc trải nghiệm giải pháp này là hoàn toàn xứng đáng với thời gian của bạn?”*
 
-Cách này giúp thiết lập những kỳ vọng hợp lý ngay từ đầu. Và bụp. Giờ thì bạn đang giúp người khác hoàn toàn miễn phí. Quá đỉnh.
+Câu trả lời thật lòng của họ trao ngay cho bạn cơ hội tháo gỡ đúng nút thắt đang cản bước họ. Nếu bạn xử lý êm đẹp rào cản đó ngay tại chỗ, khả năng cao họ sẽ đổi ý nhận lời. Mà kể cả khi người đó vẫn không tham gia, câu trả lời của họ cũng nạp sẵn cho bạn “đạn dược” sắc bén để thuyết phục thành công người kế tiếp.
 
-Lời khuyên của tôi – bất cứ khi nào bạn tung ra một sản phẩm hoặc dịch vụ mới – <u>hãy làm miễn phí cho năm người đầu tiên. Con số chính xác là bao nhiêu không quan trọng bằng việc bạn hiểu tại sao mình lại hưởng lợi từ đó</u>. Dưới đây là lý do:
+Hãy luôn khắc cốt ghi tâm quy luật này: thất bại là điều kiện tiên quyết của thành công, là một phần tất yếu của cuộc chơi. Bởi vậy, hãy gom đủ định mức thất bại càng nhanh càng tốt! Cứ xông lên nhận hết những cái lắc đầu để thanh toán dứt điểm khoản **“thuế từ chối” (`“no tax”`)** của bạn. Tôi cam đoan với bạn: nếu bạn đủ lì lợm đi qua hàng ngàn lời từ chối, chắc chắn những cái gật đầu đồng ý sẽ xuất hiện. Tôi luôn tự nhủ với chính mình câu thần chú này: **Lời đồng ý trao cho tôi cơ hội kiếm tiền. Lời từ chối trao cho tôi bài học cải tiến. Kết cục nào tôi cũng thắng.**
 
-1. Bạn có cơ hội cọ xát và cảm thấy thoải mái hơn khi đưa ra lời đề nghị (**Offer**) với người khác. Nó sẽ giúp bạn bớt căng thẳng khi biết rằng mình đang giúp đỡ... miễn phí... tạm thời là thế (nháy mắt).
+> **Ghi chú của tác giả (`Author Note`): Câu Chuyện Giữa Warren Buffett và Benjamin Graham**
+>
+> Trước khi trở thành nhà đầu tư vĩ đại nhất thời đại chúng ta, chàng trai trẻ Warren Buffett từng tìm gặp thần tượng của mình là huyền thoại Benjamin Graham và xin được làm việc cho ông hoàn toàn *không nhận lương*. Bạn có biết câu trả lời phũ phàng của Graham lúc ấy là gì không? *“Cậu đòi giá đắt quá (`You're overpriced`).”*
+>
+> Graham nhìn thấu bản chất bài toán chi phí ngay lập tức: khoản chi đắt đỏ nhất khi nhận một nhân sự mới toanh không phải là tờ séc trả lương hàng tháng, mà là quỹ thời gian quý báu ông phải bỏ ra để cầm tay chỉ việc cho Buffett. Xét cho cùng, chính Graham mới là người phải bỏ sức “làm việc” cho Buffett! Tương tự hệt như vậy, những khách hàng đầu tiên thực chất đang “làm việc” giúp bạn — họ đang bỏ thời gian đào tạo và rèn tay nghề miễn phí cho bạn đấy! Bởi vậy, bổn phận của bạn là phải kéo giảm tối đa mọi phiền hà, rủi ro và chi phí ẩn cho họ. *Hãy thấu hiểu tận gốc các chi phí ẩn trong sản phẩm của mình.*
+>
+> *Tái bút:* Tất nhiên bằng sự kiên trì bền bỉ, cuối cùng Buffett vẫn thuyết phục được Graham gật đầu nhận lời đề nghị làm việc miễn phí ấy. Và phần còn lại đã đi vào lịch sử.
 
-2. Bạn có lẽ vẫn còn non tay (tính đến thời điểm này). Mọi người sẽ bao dung hơn rất nhiều khi bạn chưa thu một đồng nào.
+> **Mẹo chuyên gia (`Pro Tip`): Học Nghề Trước Đã, Kiếm Tiền Tính Sau (`Learning or Earning`)**
+>
+> Nếu ngoài kia có ai đó rao giảng khuyên bạn *“Đừng tự hạ thấp giá trị bản thân bằng cách đi làm miễn phí lúc mới khởi đầu”*, hãy bảo họ trật tự đi. Đúng, bản thân bạn với tư cách một con người thì vô giá và độc nhất vô nhị thật đấy — nhưng thứ sản phẩm/dịch vụ non nớt bạn vừa mang ra bán thì *chưa* đâu! Nó *chưa hề* có giá trị thực chứng trên thị trường vì bạn mới chỉ vừa đặt chân lên vạch xuất phát. Mục tiêu tối thượng của giai đoạn mở màn là **học nghề (`learn`) chứ chưa phải kiếm tiền (`earn`)**. Một khi tay nghề đã cứng cáp và có kết quả thực chứng, tiền bạc tất yếu sẽ đổ về. Nhưng ai cũng phải tập bò cho vững trước khi đòi chạy nước rút. Đừng đánh tráo hai mục tiêu này với nhau — cứ học cho giỏi trước đi, tiền chắc chắn sẽ tới, *tôi hứa đấy*.
 
-3. Vì bạn còn non tay, bạn cần học cách để bớt "gà" đi. <u>Bạn chỉ có thể giỏi lên bằng cách làm nhiều hơn. Tốt nhất là nên có vài</u> "chú chuột bạch" để xử lý hết mấy hạt sạn. Tôi hứa là bạn sẽ học được khối thứ từ những người mà bạn giúp miễn phí đấy. Dù bây giờ có thể bạn chưa cảm nhận được điều đó, nhưng bạn mới là người nhận được món hời lớn hơn trong cuộc giao dịch này.
+##### **(Bước 8) “Khi đã liên hệ hết sạch danh sách trên một kênh thì làm gì tiếp?” → Quay Lại Từ Đầu Trên Nền Tảng Kế Tiếp**
 
-4. Nếu mọi người nhận được giá trị, đặc biệt là hoàn toàn miễn phí, họ sẽ có xu hướng cao hơn rất nhiều trong việc:
+![Quét cạn từng nền tảng rồi quay lại từ đầu theo vòng lặp kỷ luật](../../assets/images/100m-leads/03-05-07.png)
 
-###### a. Để lại những đánh giá tích cực và lời chứng thực (**Testimonial**).
+Ngay sau khi đã liên hệ hết toàn bộ danh bạ trên nền tảng đầu tiên, hãy chuyển ngay sang nền tảng có lượng liên hệ đông thứ hai của bạn. Khai thác hết nền tảng thứ hai thì bước tiếp sang nền tảng đông thứ ba, và cứ thế cuốn chiếu lần lượt.
 
-b. Đưa ra phản hồi cho bạn.
+Giả sử bạn kỷ luật làm đúng từng chữ quy trình này — bởi cảnh túng thiếu nghèo túng rõ ràng khổ sở hơn chuyện đi giúp người khác miễn phí gấp vạn lần. Nếu gộp mọi nền tảng lại bạn có `1,000 Leads`, định mức `100` người mỗi ngày sẽ cho bạn `10 ngày` làm việc ròng rã — cộng thêm các lượt nhắn bám đuổi (`follow-ups`) là tròn khoảng một tháng tập trung cao độ. Tôi dám lấy uy tín ra cam đoan với bạn: đi hết vòng lặp một tháng ấy, *chắc chắn sẽ có từ năm người trở lên gật đầu nhận gói giải pháp miễn phí của bạn*, và một số người trong đó sẽ chuyển đổi thành khách hàng trả tiền. Nếu bạn phục vụ họ tận tâm và tạo ra kết quả xuất sắc, họ sẽ giới thiệu bạn bè sang — và những người bạn được giới thiệu ấy sẽ trở thành khách hàng trả phí ngay từ đầu.
 
-###### c. Giới thiệu bạn bè và người thân cho bạn.
+Giờ thì cùng bước sang khâu thu về đồng doanh thu đầu tiên nào.
 
-Và nếu điều đó chưa đủ tuyệt vời, những khách hàng miễn phí vẫn có thể mang lại tiền cho bạn theo ba cách khác:
+##### **(Bước 9) “Nhưng tôi đâu thể làm không công mãi được…” → Bắt Đầu Thu Phí**
 
-- 1) Họ chuyển đổi thành khách hàng trả phí.
+![Lộ trình tăng giá bậc thang sau mỗi 5 khách hàng: Miễn phí → Giảm 80% → Giảm 60%...](../../assets/images/100m-leads/03-05-08.png)
 
-- 2) Họ giới thiệu cho bạn những khách hàng trả phí khác (**Referrals**).
+Đây là cột mốc chuyển giao cực kỳ quan trọng — là tờ “giấy quỳ tím” khách quan nhất cho biết chính xác thời điểm năng lực của bạn đã “đủ chín” để thu tiền: **Ngay khi khách hàng miễn phí bắt đầu chủ động giới thiệu người quen cho bạn, hãy bắt đầu thu phí.**
 
-- 3) Những lời chứng thực của họ sẽ thu hút thêm khách hàng trả phí.
+Khi tín hiệu vàng ấy xuất hiện, hãy thay cụm từ *“…hoàn toàn miễn phí…”* trong kịch bản ở Bước 6 bằng *“…ưu đãi giảm `80%` cho `5` suất tiếp theo”*. Đủ `5` khách đó rồi thì nâng lên *“giảm `60%` cho `5` suất tiếp theo”*, rồi *“giảm `40%` cho `5` suất tiếp theo”*, cứ thế tịnh tiến đều đặn. Quy tắc **“cứ mỗi `5` khách hàng lại nhích giá lên một nấc”** đồng thời tạo ra **tính cấp bách (`Urgency`) và sự khan hiếm thật `100%`** — bởi mức giá của bạn *thực sự* tăng lên sau mỗi đợt chứ không phải chiêu trò dọa suông. Và nếu bạn thắc mắc khi chạm mốc `100%` giá gốc rồi có cần dừng lại không, thì câu trả lời là *không hề*! Bạn hoàn toàn có quyền tiếp tục tăng giá thêm `20%` sau mỗi `5` khách hàng mới cho tới khi chạm tới ngưỡng tối ưu (`sweet spot`) của thị trường. Đây là doanh nghiệp của riêng bạn — bạn toàn quyền quyết định luật chơi. Tay nghề càng dày dặn, kết quả tạo ra càng lớn thì mức phí thu về càng cao — một phần thưởng quá đỗi xứng đáng.
 
-Nên dù thế nào đi nữa, bạn vẫn là người thắng cuộc.
+> **Mẹo chuyên gia (`Pro Tip`): Thu Nhiều Tiền Mặt Trả Trước Hơn & Chốt Nhiều Đơn Hơn → Kết Hợp Trả Trước Trọn Gói + Cam Kết (`Prepay + Guarantee`)**
+>
+> Đưa ra lời Cam kết (`Guarantee`) luôn giúp tăng tỷ lệ khách mua hàng vì nó đảo ngược rủi ro khỏi vai người mua. Nhưng dưới đây là một biến tấu cực kỳ thông minh giúp bạn vừa chốt được nhiều cái gật đầu hơn, *vừa* thu về cục tiền mặt trả trước dày hơn hẳn:
+>
+> **Chỉ áp dụng chính sách Cam kết kết quả cho những khách hàng thanh toán trọn gói một lần ngay từ đầu (`pay up front`).** Lý giải hoàn toàn hợp tình hợp lý với khách hàng như sau: *“Thực tế cho thấy những khách hàng đầu tư trọn gói ngay từ đầu luôn có mức độ cam kết hành động nghiêm túc hơn hẳn. Nhờ sự cam kết đó, chúng tôi mới đủ cơ sở đảm bảo chắc chắn đầu ra cho họ. Vì vậy, nếu bạn muốn đi kèm gói Cam kết bảo vệ kết quả của chúng tôi, bạn có thể chọn phương án thanh toán trọn gói ngay hôm nay.”*
+>
+> Một cách diễn đạt tuyệt hay khác mà tôi học được từ người bạn thân — Tiến sĩ Trevor Kashey: ngay sau khi khách hàng đã đồng ý mua, hãy hỏi họ câu chốt hạ này: ***“Bạn muốn hôm nay trả ít tiền hơn, hay muốn được bảo lãnh hoàn lại toàn bộ `100%` số tiền của mình?”*** Trong đó, “hôm nay trả ít tiền hơn” là phương án trả góp từng đợt (số tiền đóng ban đầu thấp nhưng không kèm cam kết hoàn tiền); còn “được hoàn lại toàn bộ tiền” là phương án thanh toán trả trước `100%` đi kèm đặc quyền Cam kết đảm bảo đạt đúng kết quả mong muốn.
+>
+> - *Ví dụ:* Phương án **“Trả ít hôm nay”** = `$2,000`/tháng trong `3 tháng` = tổng `$6,000` *(không kèm Cam kết)*.
+> - Hoặc phương án **“Bảo lãnh hoàn tiền `100%`”** = thanh toán trọn gói `$6,000` trả trước một lần *đi kèm đầy đủ Cam kết*.
+>
+> Khi đặt lên bàn cân theo đúng khung so sánh này, đại đa số khách hàng đều tự nguyện chọn phương án thanh toán trọn gói một lần để nhận đặc quyền Cam kết! Vậy nên đằng nào bạn cũng dự định cung cấp Cam kết cho khách hàng, tội gì không biến chính lời Cam kết ấy thành đòn bẩy khuyến khích khách hàng thanh toán đủ `100%` tiền mặt ngay từ ngày đầu.
 
-###### <u>Lỡ họ từ chối thì sao?</u>
+##### **(Bước 10) “Rồi về lâu dài tôi duy trì thế nào?” → Giữ Cho Danh Sách Của Bạn Luôn Ấm**
 
-Thường thì phần đắt đỏ nhất trong thứ bạn bán không nằm ở mức giá – mà nằm ở chi phí ẩn. **Chi phí ẩn** chính là thời gian, công sức và sự đánh đổi mà họ phải bỏ ra để thu về kết quả từ thứ bạn bán. Nói cách khác, đó chính là <u>phần đáy của phương trình giá trị (**Value Equation**). Nếu bạn chật vật không thể cho không</u> món đồ của mình, điều đó có nghĩa là hoặc người ta không muốn nó (kết quả mơ ước), hoặc họ không tin bạn (khả năng đạt được trong nhận thức), _hoặc_ chi phí ẩn (thời gian, công sức và sự đánh đổi) quá cao. Tóm lại, món đồ “miễn phí” của bạn đang _quá đắt đỏ_. Vậy nên, hãy tìm ra những chi phí ẩn đó. Một khi làm được, bạn sẽ mở khóa thêm nhiều giá trị nữa – thứ mà sau này bạn hoàn toàn có thể thu phí.
+Hãy đều đặn trao giá trị hữu ích cho danh sách liên hệ của bạn qua email, mạng xã hội và các kênh nội dung để giữ cho mối quan hệ luôn ấm áp. Một danh sách được nuôi dưỡng ấm thường xuyên sẽ luôn ở trạng thái sẵn sàng hưởng ứng những đợt tiếp cận ấm của bạn trong tương lai. Chúng ta sẽ mổ xẻ chi tiết cách thức trao giá trị qua nội dung ngay ở chương kế tiếp (Chương 6).
 
-Để thấu hiểu về chi phí ẩn… _hãy hỏi_. Thế nên, khi ai đó nói “không”, hãy hỏi lý do:
+Sau một thời gian đều đặn trao giá trị — hoặc bất cứ khi nào bạn muốn lọc nhanh xem trong tệp đang có ai phát sinh nhu cầu thực tế — hãy thả vào danh sách của mình mẫu **“Email `9` chữ” (`9-word email`)** kinh điển vượt thời gian của huyền thoại marketing Dean Jackson:
 
-_“Tôi phải làm gì để bạn thấy tiếp tục nhận nó là hoàn toàn xứng đáng?”_
+> *“Bạn có còn đang tìm cách [khao khát gói gọn trong vài chữ] không?”*
+> *(“Are you still looking to [4-word desire]?”)*
 
-Câu trả lời của họ sẽ cho bạn cơ hội để giải quyết vấn đề của họ. Và nếu bạn giải quyết được vấn đề đó, có thể họ sẽ mua hàng từ bạn. Ngay cả khi họ không mua, họ cũng đã cung cấp cho bạn "đạn dược" để chốt những khách hàng tiếp theo.
+Không chèn ảnh màu mè. Không trình bày rườm rà. Không gắn đường link nào hết. Chỉ vỏn vẹn một câu hỏi ngắn gọn như tin nhắn người quen hỏi thăm nhau. Chấm hết. Mẫu câu hỏi mộc mạc này thực sự là “cỗ máy in tiền” mỗi khi cần kích hoạt `Leads` chủ động lên tiếng tương tác — và đây luôn là một trong những chiêu đầu tiên tôi triển khai ngay khi vừa rót vốn đầu tư vào bất kỳ doanh nghiệp mới nào. Dưới đây là vài ví dụ minh họa:
 
-Và hãy nhớ rằng, thất bại là điều kiện cần để thành công. Nó là một phần của cuộc chơi. Thế nên, hãy tích lũy thật nhiều thất bại càng nhanh càng tốt. Trải quáchúng đi để bắt đầu "trả góp" cho "khoản thuế từ lời từ chối" của bạn. Nếu bạn nhận được hàng ngàn cái lắc đầu, bạn chắc chắn sẽ nhận được cái gật đầu đồng ý, tôi hứa đấy. Tôi luôn tự nhủ rằng: Lời đồng ý mang lại cho tôi cơ hội. Lời từ chối mang lại cho tôi bài học. Dù thế nào đi nữa, tôi vẫn thắng.
+*Bạn có còn đang tìm cách…*
+- *…mua ngôi nhà mơ ước không?*
+- *…kéo thêm `Leads` bán hàng không?*
+- *…làm săn chắc bắp tay không?*
+- *…mở cửa hàng trực tuyến không?*
+- *…xây kênh YouTube riêng không?*
 
-**(Bước 8) “Tôi phải làm gì sau khi đã tiếp cận tất cả mọi người?” → Quay trở lại từ đầu**
+Bạn nắm được tinh thần rồi đấy — cứ lấy đúng khung câu hỏi ấy lắp vào ngành của bạn mà triển khai ngay. Bạn quăng câu hỏi thăm dò ra để xem những cánh tay nào chủ động hồi âm lại — đó chính là các **`Engaged Leads` nóng hổi nhất**, và *nhóm người vừa phản hồi này phải được xếp làm ưu tiên số một cho các cuộc trò chuyện tiếp cận ấm ngay lập tức*.
 
-Sau khi đã tiếp cận toàn bộ các **Leads** trên một nền tảng, hãy chuyển sang nền tảng có số lượng **Leads** nhiều thứ hai. Sau khi tiếp cận xong nhóm đó, hãy sang nền cứ tiếp tục với nền tảng có lượng **Leads** nhiều thứ ba, và cứ thế tiếp tục.
+Tôi sẽ khép lại Bước 10 tại đây vì toàn bộ nhịp điệu “Trao giá trị — Đưa lời kêu gọi” (`Give–Ask`) sẽ được phân tích trọn vẹn trong chương tiếp theo. Điều cốt tử bạn cần khắc ghi lúc này là: **một danh sách khách hàng ấm là khối tài sản vô giá**, bởi nó là mạch nguồn cung cấp `Engaged Leads` ổn định và *không ngừng sinh sôi lớn dần theo năm tháng*. Chỉ cần bạn đối đãi tử tế và trao giá trị thật cho tệp khán giả của mình, chính họ sẽ nuôi sống doanh nghiệp của bạn suốt đời.
 
-Giả sử bạn tuân thủ điều này một cách tuyệt đối, bởi vì nghèo đói tồi tệ hơn việc đi giúp người khác miễn phí rất nhiều. Nếu tổng số **Leads** trên tất cả các nền tảng của bạn là 1,000, bạn sẽ có mười ngày làm việc cật lực. Tính cả thời gian chăm sóc lại (**Follow-ups**), đó sẽ là một tháng làm việc. Đến lúc này, tôi hứa với bạn, _sẽ có từ năm người trở lên chấp nhận lời đề nghị miễn phí của bạn._ Và một số người trong số họ sẽ chuyển đổi thành khách hàng trả phí. Nếu bạn làm tốt việc của mình, họ sẽ giới thiệu bạn bè, và những người đó cũng sẽ trở thành khách hàng trả phí.
+---
 
-Nào, giờ thì kiếm đồng đô-la đầu tiên thôi.
+#### **Tóm Tắt Checklist Quảng Cáo Hàng Ngày**
 
-**(Bước 9) “Nhưng tôi không thể làm việc không công mãi được…” → Bắt đầu thu phí.**
+Giờ hãy gói gọn toàn bộ `10 trang` hướng dẫn vừa rồi vào một bảng kiểm duy nhất gồm `10 dòng` trực quan dưới đây:
 
-Điều này rất quan trọng. Đây chính là "quỳ tím" thử nghiệm để biết khi nào bạn đã “đủ trình” để thu phí. _<u>Một khi mọi người bắt đầu giới thiệu khách hàng (**Referrals**), hãy bắt đầu thu phí.</u>_ Khi điều đó xảy ra, hãy thay thế cụm _‘… miễn phí…’_ trong kịch bản trên thành _‘giảm 80% cho năm người tiếp theo’_. Rồi đến _‘giảm 60% cho năm người tiếp theo’_. Rồi _‘giảm 40% cho năm người tiếp theo’_, và cứ thế tiếp tục. Quy tắc “tăng giá sau mỗi năm khách hàng” này cũng tạo ra tính khốc liệt của sự khan hiếm (**Urgency**) vì giá cả thực sự _đang tăng lên_. Và nếu bạn tò mò, bạn không nhất thiết phải dừng việc tăng giá lại. Hãy cứ thoải mái tiếp tục tăng thêm 20% sau mỗi nhóm năm người cho đến khi bạn tìm được mức giá hoàn hảo của mình (**Sweet spot**). Đó là doanh nghiệp của bạn. Bạn muốn làm gì chẳng được. Cứ thu phí cao hơn khi bạn đã có nhiều kinh nghiệm hơn – một phần thưởng xứng đáng.
+![Bảng kiểm thực thi Tiếp cận ấm hàng ngày (Warm Reach Outs Daily Checklist)](../../assets/images/100m-leads/03-05-09.png)
 
-**(Bước 10) “Nhưng từ đây tôi phải làm gì tiếp?” → Giữ cho danh sách của bạn luôn "nóng" (**Warm list**).**
+| Hạng mục | Nội dung thực thi chuẩn (`Warm Reach Outs Daily Checklist`) |
+|---|---|
+| **Ai làm (`Who`):** | Chính bạn |
+| **Chào cái gì (`What`):** | Miễn phí cho `5` khách hàng đầu tiên (`First five free`) |
+| **Ở kênh nào (`Where`):** | Điện thoại / Email / Thư tay / `SMS` / Tin nhắn mạng xã hội (`DM`)... |
+| **Tới ai (`To Whom`):** | Danh bạ mối quan hệ sẵn có của bạn (`Your Contacts`) |
+| **Khi nào (`When`):** | `4 tiếng` đồng hồ đầu tiên mỗi sáng vừa thức dậy |
+| **Tại sao (`Why`):** | Để có khách hàng đầu tiên hoặc xin lời giới thiệu (`intros`) |
+| **Bằng cách nào (`How`):** | Tin nhắn hỏi thăm cá nhân hóa kết hợp khung hội thoại `A-C-A` |
+| **Sản lượng bao nhiêu (`How Much`):** | `100` lượt liên hệ mỗi ngày |
+| **Bám đuổi mấy lần (`How Many`):** | Nhắn nhắc lại thêm `2 lần` nữa sau lần đầu tiên (tối đa `3 lần` nếu chưa phản hồi) |
+| **Duy trì bao lâu (`How Long`):** | Cho tới khi nào có đủ khách hàng thì thôi |
 
-Hãy cung cấp giá trị đều đặn cho danh sách của bạn qua email, mạng xã hội, v.v. để giữ cho họ luôn tương tác (nóng). Một danh sách "nóng" sẽ luôn trong trạng thái sẵn sàng cho những đợt tiếp cận ấm (**Warm outreach**) trong tương lai. Chúng ta sẽ bàn chi tiết cách trao giá trị đó ở chương tiếp theo. Một khi bạn đã cho đi giá trị trong một thời gian, hoặc nhận ra ai là người đang thực sự cần giá trị, hãy thăm dò danh sách của bạn bằng mẫu “email 9 chữ” kinh điển của Dean Jackson:
+---
 
-_Bạn còn đang tìm kiếm [mong muốn 4 từ]?_
+#### **Chỉ Số Định Chuẩn (`Benchmarks`): Làm Sao Biết Tôi Đang Làm Tốt Hay Chưa?**
 
-Không hình ảnh. Không rườm rà. Không đường link. Chỉ một câu hỏi thuần tuý. Không gì khác nữa. Thông điệp này chính là "máy in tiền" để kéo **Leads** vào tương tác. Và đây cũng là một trong những việc đầu tiên tôi làm khi đầu tư vào một doanh nghiệp mới. Dưới đây là vài ví dụ:
+![Phễu tỷ lệ chuyển đổi chuẩn trên mỗi 100 lượt Tiếp cận ấm](../../assets/images/100m-leads/03-05-10.png)
 
-_Bạn còn đang tìm kiếm_
+Theo định chuẩn thực tế, trung bình cứ `5` người bạn chủ động tiếp cận ấm thì sẽ có khoảng `1` người hồi âm trò chuyện (`20%`). Như vậy, `100` lượt tiếp cận ấm sẽ mang về khoảng `20` cuộc hội thoại phản hồi. Trong `20` người chịu trò chuyện ấy, tiếp tục có khoảng *xấp xỉ* `1/5` gật đầu nhận gói trải nghiệm miễn phí của bạn — tức là khoảng **`4` người**. Và từ `4` khách hàng trải nghiệm miễn phí hôm nay, bạn hoàn toàn có thể chuyển đổi ít nhất **`1` người** sang mua gói trả phí về sau. *Tuyệt vời — tiền chính thức chảy về túi!*
 
-_<u>…ngôi nhà trong mơ?</u>_
+Khung định chuẩn này giúp bạn dự báo chính xác lượng khách hàng thu về trên mỗi `100` lượt tiếp cận ấm (trong ví dụ cơ sở trên là `1` khách hàng trả phí trên mỗi `100` lượt liên hệ). Tất nhiên tỷ lệ thực tế sẽ dao động cao thấp tùy thuộc vào độ hấp dẫn của `Offer` và mức độ uy tín sẵn có của bạn trong mắt người quen. Nhưng có một định luật bất di bất dịch: **chỉ cần đẩy đủ sản lượng (`volume`), *chắc chắn bạn sẽ có khách hàng***. Và bạn càng lặp lại đủ nhiều, các chỉ số chuyển đổi của bạn càng tăng vọt theo độ chín tay nghề — tất cả chỉ đòi hỏi sự nỗ lực bền bỉ. Dọc hành trình ấy, bạn còn thấu hiểu sâu sắc điều gì thực sự chạm tới sự quan tâm của thị trường, họ coi trọng giá trị nào và cách mở lời chào `Offer` sao cho mượt nhất. Kho tri thức thực chiến ấy đáng giá hàng triệu đô la — vừa học nghề vừa kiếm ra tiền, một mũi tên trúng hai đích!
 
-_<u>…thêm khách hàng tiềm năng?</u>_
+Chỉ riêng một quy trình tiếp cận ấm mộc mạc này thôi — *chưa cần bất kỳ kênh quảng cáo phức tạp nào khác* — đã dư sức đưa bạn cán mốc thu nhập **`$100,000+` mỗi năm**. Nghe khó tin phải không? Hãy nhìn thẳng vào phép toán dòng tiền dưới đây:
 
-_<u>…săn chắc bắp tay?</u>_
+Giả sử chỉ có đúng `1%` danh sách liên hệ quyết định mua một gói sản phẩm/dịch vụ trị giá `$400` thông qua *duy nhất* hoạt động tiếp cận ấm:
 
-_<u>…mở cửa hàng online?</u>_
+- `500` lượt tiếp cận mỗi tuần (`100` lượt/ngày × `5` ngày) = **`5` khách hàng mới mỗi tuần**
+- Sản phẩm giá `$400` → `5` khách hàng/tuần × `$400` = **`$2,000`/tuần**
+- `$2,000`/tuần × `52` tuần = **`$104,000`/năm**… *Bingo!*
 
-_<u>…làm kênh YouTube?</u>_
+Tính tại thời điểm tôi viết cuốn sách này, mức thu nhập `$104,000`/năm ấy vẫn cao gấp đôi thu nhập trung vị của một hộ gia đình tại Mỹ. Hoàn toàn không tệ chút nào cho bước khởi đầu.
 
-Bạn hiểu ý tôi rồi đấy. Cứ "copy và dán" rồi triển khai thôi. Bạn đặt câu hỏi để xem ai là người phản hồi – hay nói cách khác là những **Leads** có độ tương tác cao (**Engaged leads**). Và _những phản hồi này phải là ưu tiên hàng đầu cho các chiến dịch Warm outreach._
+> **Mẹo chuyên gia (`Pro Tip`): Hãy Gia Nhập Các Cộng Đồng Cùng Thực Hành**
+>
+> Muốn rút ngắn tốc độ học hỏi nhanh hơn nữa, hãy tham gia vào những cộng đồng quy tụ những người đang trực tiếp triển khai cùng phương pháp quảng cáo với bạn. Đó là môi trường tuyệt vời để khích lệ tinh thần lẫn nhau và cập nhật những mẹo tối ưu mới nhất ngoài thực chiến. Tuy nhiên có một nguyên tắc sống còn: **tuyệt đối đừng làm bất cứ trò gì mập mờ, lách luật hay thiếu đàng hoàng**. Ngoài kia không thiếu những kẻ vỗ ngực tự hào vì mấy chiêu trò lách ranh giới pháp lý hay spam bất chấp — đừng bao giờ biến mình thành hạng người đó. Mọi mánh khóe chụp giật sớm muộn gì cũng quay lại quật ngã chính bạn. Hãy kinh doanh đàng hoàng, chính trực ngay từ đầu và kỹ năng này sẽ nuôi sống bạn bền vững suốt cả cuộc đời.
 
-Tôi xin phép dừng bước 10 ở đây vì tôi sẽ mổ xẻ chi tiết quy trình “cho đi – đặt câu hỏi” này ở chương sau. Điểm cốt lõi là một danh sách khách hàng "nóng" là một tài sản khổng lồ, bởi vì nó là nguồn cung cấp **Leads** tương tác đều đặn và _không ngừng tăng trưởng_. Nếu bạn đối xử tốt với họ, tệp khán giả của bạn sẽ nuôi sống bạn mãi mãi.
+![Chia sẻ của Alex Hormozi: Bạn có thể đạt mức đủ giỏi ở hầu hết mọi kỹ năng chỉ sau 20 giờ tập trung cao độ — vấn đề là đa số mọi người mất hàng năm trời trì hoãn giờ đầu tiên](../../assets/images/100m-leads/03-05-11.png)
 
-###### **Tóm tắt Checklist Quảng cáo**
+Bạn sẽ vỡ ra nhiều bài học thực chất chỉ trong **`10 ngày` đầu tiên *trực tiếp bắt tay làm* `100` lượt tiếp cận mỗi ngày** hơn toàn bộ sách vở, khóa học hay video bạn từng đọc và xem suốt từ trước tới nay cộng lại. Hãy lao vào hoàn thành khóa huấn luyện thực địa ấy càng sớm càng tốt. Hãy luôn nhớ mục tiêu của chúng ta: **chúng ta làm kinh doanh để trở nên giàu có thực sự, chứ không phải chỉ kiếm ăn lặt vặt “đủ sống qua ngày”.**
 
-Giờ thì hãy nhìn lại toàn bộ qua mười dòng tóm tắt, bởi vì chúng ta đã phải mất tận mười trang mới đi đến được đây.
+---
 
-###### **Điểm chuẩn: Tôi đang làm tốt đến mức nào?**
+#### **Tiếp Theo Là Gì?**
 
-Các chiến dịch **Warm outreach** nên đạt tỷ lệ khoảng một trong năm người liên hệ chịu tương tác. Vậy nên, một trăm lượt **Warm outreach** sẽ mang lại khoảng hai mươi câu trả lời. Trong số hai mươi người phản hồi đó, lại có khoảng _xấp xỉ_ một trong năm người nhận lời đề nghị miễn phí của bạn. Tức là bốn người. Trong bốn người nhận lời đề nghị miễn phí đó, bạn sẽ có thể chuyển đổi được _một_ người sang dạng trả phí nào đó về sau. Chúc mừng – tiền về.
+Phương pháp tiếp cận ấm có hai giới hạn tự nhiên mà sớm muộn bạn cũng chạm phải.
 
-Bộ khung này cho phép bạn dự đoán số lượng khách hàng mình sẽ thu về trên mỗi 100 lượt **Warm outreach**. Theo ví dụ trên, bạn sẽ kiếm được một khách hàng cho mỗi 100 lượt tiếp cận. Những con số này sẽ dao động tùy thuộc vào giá trị ưu đãi của bạn và mức độ họ tin tưởng bạn. Nhưng dù thế nào đi nữa, chỉ cần đạt đủ khối lượng (**Volume**), _bạn chắc chắn sẽ có khách hàng_. Và bạn càng làm nhiều, các con số thống kê của bạn sẽ càng đẹp lên. Tất cả chỉ cần sự nỗ lực. Bạn cũng sẽ học hỏi được rất nhiều về điều gì khiến khán giả của bạn tương tác: họ coi trọng điều gì và cách tung ra các **Offer** cho họ. Kiến thức này có thể kiếm cho bạn hàng triệu đô-la. Vừa được học vừa được kiếm tiền – quá hời còn gì.
+Giới hạn thứ nhất là **quỹ thời gian cá nhân**. Ở giai đoạn mới khởi nghiệp, hoạt động tìm kiếm khách hàng mới bắt buộc phải chiếm phần lớn thời gian trong ngày của bạn — hãy xác định tối thiểu **`4 tiếng` đồng hồ mỗi ngày**. Đó phải là việc đầu tiên bạn lao vào làm ngay khi vừa mở mắt thức dậy, và tuyệt đối không dừng tay cho tới khi hoàn thành đủ định mức trong ngày. Hãy trân trọng và tận hưởng giai đoạn cày cuốc ấy — một ngày không xa, chính những giờ phút miệt mài này sẽ trở thành chương tự hào nhất trong câu chuyện thành công bạn kể lại cho thế hệ sau. Với riêng cuộc đời tôi, nó đã diễn ra đúng như vậy.
 
-Chỉ riêng quy trình này thôi cũng có thể giúp bạn kiếm hơn 100.000 USD mỗi năm mà không cần làm gì thêm. Nghe có vẻ điên rồ đúng không? Hãy nhìn vào bài toán dòng tiền này:
+Giới hạn thứ hai là **tổng số người quen biết bạn**. Đến một thời điểm nhất định, bạn cũng sẽ khai thác “cạn dần” danh bạ sẵn có. Nhưng đừng mảy may lo lắng — chúng ta hoàn toàn có thể mở rộng tệp người biết đến mình thêm rất nhiều, *nhiều hơn gấp bội*. Giờ là lúc chúng ta *cộng hưởng thêm* hoạt động quảng cáo thứ hai trong Bộ tứ cốt lõi: **Đăng nội dung miễn phí (`Posting Free Content`)**.
 
-Giả sử 1% danh sách liên hệ của bạn mua một **Core Offer** trị giá 400 USD bằng cách *chỉ* sử dụng phương pháp **Warm Outreach** (Tiếp cận khách hàng ấm).
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Khóa Huấn Luyện Bổ Trợ Chuyên Sâu — Tiếp Cận Ấm (`Warm Reach Outs`)**
+>
+> Nếu bạn tâm đắc với phương pháp này, tôi đã quay sẵn một học phần phân tích chuyên sâu không giấu nghề về hàng loạt chiến lược biến tấu đa dạng trong Tiếp cận ấm — giúp bạn mang về từ khách hàng đầu tiên cho tới khách hàng thứ hàng vạn của mình. Nếu thấy hữu ích, hãy truy cập ngay **Acquisition.com/training/leads**. Và phòng khi bạn cần thêm một lý do để hành động ngay: nó hoàn toàn miễn phí! Hy vọng bạn sẽ tận dụng triệt để kho vũ khí này để kéo về dồi dào lượng `Leads` mình cần. Nếu ngại gõ đường dẫn, hãy quét ngay mã QR bên dưới.
 
-500 lượt tiếp cận mỗi tuần = 5 khách hàng mỗi tuần 
-
-Sản phẩm 400 USD → 5 khách hàng mỗi tuần x 400 USD/người = 2.000 USD/tuần 
-
-2.000 USD/tuần x 52 tuần = 104.000 USD… chuẩn xác. 
-
-Tính đến thời điểm viết cuốn sách này, con số đó vẫn gấp đôi thu nhập hộ gia đình trung bình tại Mỹ. Không tồi chút nào.
-
-Bạn sẽ học được nhiều điều hơn chỉ sau mười ngày *thực chiến* 100 lượt tiếp cận so với tất cả những gì bạn từng đọc hay xem trước đây. Hãy hoàn thành bài học thực tế đó nhanh nhất có thể. Hãy nhớ rằng, *chúng ta muốn làm giàu, chứ không phải chỉ để “sống qua ngày”.*
-
-###### **Bước Tiếp Theo Là Gì?**
-
-**Warm Outreach** có hai hạn chế.
-
-Thứ nhất là thời gian. Khi mới bắt đầu, việc tìm kiếm khách hàng mới đáng lẽ phải chiếm phần lớn thời gian của bạn. Hãy nghĩ đến con số tối thiểu bốn tiếng mỗi ngày. Đó phải là việc đầu tiên bạn làm khi thức dậy. Và bạn không nên dừng lại cho đến khi đạt được mục tiêu của mình. Hãy đón nhận khối lượng công việc đó. Nó sẽ trở thành một phần câu chuyện mà bạn kể lại vào một ngày nào đó. Với tôi thì đúng là như vậy.
-
-Hạn chế thứ hai là số lượng người biết đến bạn. Cuối cùng thì bạn cũng sẽ “cạn kiệt” danh sách này. Nhưng đừng lo. Chúng ta có thể kiếm thêm. Thậm chí là nhiều hơn thế rất nhiều. Bây giờ, chúng ta sẽ *bổ sung* hoạt động quảng cáo cốt lõi thứ hai trong bốn hoạt động chính: Đăng tải **Content** (Nội dung) miễn phí.
-
-_<u>OceanofPDF.com</u>_
-
+![Mã QR truy cập khóa huấn luyện miễn phí về Tiếp cận ấm tại Acquisition.com/training/leads](../../assets/images/100m-leads/03-05-12.png)
