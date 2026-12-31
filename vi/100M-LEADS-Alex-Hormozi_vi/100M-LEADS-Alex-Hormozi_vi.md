@@ -19,7 +19,7 @@
 
 - [Phần III & Chương 5: #1 Tiếp Cận Ấm (Warm Outreach)](./ch05-warm-outreach.md) — Tổng quan ma trận Bộ tứ cốt lõi (Core Four) và quy trình 10 bước tiếp cận tệp mối quan hệ sẵn có theo khung hội thoại A-C-A.
 - [Chương 6: #2 Đăng Nội Dung Miễn Phí — Phần I](./ch06-post-free-content-part-1.md) — Cơ chế xây dựng tệp khán giả trung thành thông qua Đơn vị Nội dung 3 thành phần: Mồi câu chú ý (Hook), Giữ chân (Retain) và Phần thưởng (Reward).
-- [Chương 7: #2 Đăng Nội Dung Miễn Phí — Phần II (Chuyển Đổi Khán Giả)](./ch07-post-free-content-part-2.md) — Làm chủ tỷ lệ Cho–Xin (Give:Ask), lồng ghép CTA xen kẽ vs tích hợp, mở rộng quy mô sản xuất nội dung và 7 bài học thực chiến.
+- [Chương 7: #2 Đăng Nội Dung Miễn Phí — Phần II](./ch07-post-free-content-part-2.md) — Làm chủ tỷ lệ Cho–Xin (Give:Ask), lồng ghép CTA xen kẽ vs tích hợp, mở rộng quy mô sản xuất nội dung và 7 bài học thực chiến.
 - [Chương 8: Thiện Ý Miễn Phí (Free Goodwill)](./ch08-free-goodwill.md) — Lời nhắn ngắn của tác giả nhờ độc giả chia sẻ cuốn sách và để lại đánh giá chân thực để lan tỏa giá trị cho cộng đồng doanh nhân.
 - [Chương 9: #3 Tiếp Cận Lạnh (Cold Outreach)](./ch09-cold-outreach.md) — Cách biến người hoàn toàn xa lạ thành Engaged Leads: xây dựng danh sách, cá nhân hóa, trao giá trị lớn tức thì và tự động hóa số lượng lớn.
 - [Chương 10: #4 Quảng Cáo Trả Phí (Paid Ads) — Phần I: Tạo Mẫu Quảng Cáo](./ch10-run-paid-ads-part-1.md) — Quy trình 4 bước thiết kế quảng cáo trả phí hiệu quả: chọn nền tảng, cấu trúc Call Out + Value + CTA và trang đích thu thập thông tin liên hệ.
