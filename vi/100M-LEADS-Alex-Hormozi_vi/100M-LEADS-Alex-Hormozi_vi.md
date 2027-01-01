@@ -23,7 +23,7 @@
 - [Chương 8: Thiện Ý Miễn Phí (Free Goodwill)](./ch08-free-goodwill.md) — Lời nhắn ngắn của tác giả nhờ độc giả chia sẻ cuốn sách và để lại đánh giá chân thực để lan tỏa giá trị cho cộng đồng doanh nhân.
 - [Chương 9: #3 Tiếp Cận Lạnh (Cold Outreach)](./ch09-cold-outreach.md) — Cách biến người hoàn toàn xa lạ thành Engaged Leads: xây dựng danh sách, cá nhân hóa, trao giá trị lớn tức thì và tự động hóa số lượng lớn.
 - [Chương 10: #4 Quảng Cáo Trả Phí (Paid Ads) — Phần I: Tạo Mẫu Quảng Cáo](./ch10-run-paid-ads-part-1.md) — Quy trình 4 bước thiết kế quảng cáo trả phí hiệu quả: chọn nền tảng, cấu trúc Call Out + Value + CTA và trang đích thu thập thông tin liên hệ.
-- [Chương 11: #4 Quảng Cáo Trả Phí (Paid Ads) — Phần II: Bài Toán Tài Chính](./ch11-run-paid-ads-part-2.md) — Ba giai đoạn mở rộng ngân sách quảng cáo, chỉ số chuẩn LTV:CAC và mô hình Thu hút khách hàng do khách hàng tự tài trợ (Client-Financed Acquisition).
+- [Chương 11: #4 Quảng Cáo Trả Phí (Paid Ads) — Phần II: Bài Toán Tài Chính](./ch11-run-paid-ads-part-2.md) — Ba giai đoạn mở rộng ngân sách quảng cáo, chỉ số chuẩn LTGP:CAC và mô hình Thu hút khách hàng do khách hàng tự tài trợ (Client-Financed Acquisition).
 - [Chương 12: Nhân Bội Sức Mạnh Bộ Tứ Cốt Lõi — Nhiều Hơn, Tốt Hơn, Mới Hơn](./ch12-core-four-more-better-new.md) — Quy tắc 100 (Rule of 100) và nguyên tắc mở rộng quy mô quảng cáo theo đúng trình tự: tăng sản lượng (More), tối ưu hiệu suất (Better), rồi mới mở kênh mới (New).
 
 ### Phần IV: Xây dựng đội ngũ mang Leads về cho bạn (Get Lead Getters)

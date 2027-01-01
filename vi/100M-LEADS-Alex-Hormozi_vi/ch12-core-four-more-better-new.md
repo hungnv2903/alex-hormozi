@@ -5,198 +5,229 @@ summary: 'Quy tắc 100 (Rule of 100) và nguyên tắc mở rộng quy mô qu�
 group: 'Phần III: Thu hút Leads — Bộ tứ cốt lõi (Get Leads)'
 ---
 
-###### **Core Four On Steroids (Bốn trụ cột cốt lõi nhân đôi sức mạnh): More Better New (Nhiều hơn - Tốt hơn - Mới hơn)**
+### **Chương 12: Nhân Bội Sức Mạnh Bộ Tứ Cốt Lõi — Nhiều Hơn, Tốt Hơn, Mới Hơn (`More, Better, New`)**
 
-_“Nếu lần đầu không thành công, hãy dùng vũ lực.”_
+*“Nếu lần đầu chưa thành công, hãy dùng thêm lực.”*
 
-Tôi đảo mắt nhìn khoảng năm mươi gương mặt trong phòng. Toàn là các nhà sáng lập đang tìm cách mở rộng quy mô doanh nghiệp. Ai cũng khao khát tìm ra “mảnh ghép còn thiếu” để bơm vào doanh nghiệp của họ một dòng thác **Leads** tương tác. Sau khi kết thúc bài thuyết trình về **Lead Generation** (Tạo khách hàng tiềm năng), _tôi mở phiên hỏi đáp (Q&A)_:
+![Sơ đồ tổng quan Bộ tứ cốt lõi tăng lực cực đại: More (Nhiều hơn) — Better (Tốt hơn) — New (Mới hơn)](../../assets/images/100m-leads/03-12-00.png)
 
-Chủ doanh nghiệp đầu tiên lên tiếng: *"Tôi có cảm giác mình đã bão hòa thị trường rồi. Tôi không nghĩ chúng ta có thể làm lớn hơn ở ngách bác sĩ chỉnh xương (chiropractor) được nữa đâu."*
+Tôi đưa mắt nhìn khoảng 50 gương mặt trong khán phòng. Tất cả đều là những doanh nhân đang muốn mở rộng quy mô kinh doanh. Ai nấy đều khao khát tìm ra “mắt xích còn thiếu” để mở toang cánh cửa đón dòng thác `Engaged Leads` ồ ạt đổ về. Sau khi kết thúc bài thuyết trình về tạo khách hàng tiềm năng (`Lead Generation`), *tôi mở phần hỏi đáp (`Q&A`)*:
 
-*"Doanh thu hiện tại của anh là bao nhiêu?"* – tôi hỏi.
+Chủ doanh nghiệp đầu tiên lên tiếng: *“Tôi cứ có cảm giác mình đã bão hòa thị trường rồi. Tôi không nghĩ chúng tôi còn có thể lớn hơn được nữa trong ngách phòng khám chỉnh xương (`chiropractor`).”*
 
-*"2.000.000 USD một năm."*
+*“Doanh thu của anh đang là bao nhiêu?”* — tôi hỏi.
 
-*"Và anh chi bao nhiêu cho quảng cáo?"*
+*“\$2,000,000 một năm.”*
 
-*"Khoảng 30.000 USD một tháng trên Facebook."*
+*“Và anh chi bao nhiêu cho quảng cáo?”*
 
-*"Tỷ lệ chuyển đổi từ lượt click đến khi chốt đơn là bao nhiêu?"*
+*“Khoảng \$30,000 một tháng trên Facebook.”*
 
-*"Tôi không biết."*
+*“Tỷ lệ chuyển đổi từ lúc nhấp chuột tới khi chốt đơn là bao nhiêu?”*
 
-*"Vậy là anh không đo lường tổng lưu lượng chuyển đổi (throughput) à?"*
+*“Tôi không biết.”*
 
-*"Chắc là không."*
+*“Vậy anh không đo lường toàn bộ lưu lượng chuyển đổi à?”*
 
-*"Được rồi... Anh còn quảng cáo trên nền tảng nào nữa không?"*
+*“Chắc là không.”*
 
-*"Không có."*
+*“Được rồi… Anh còn chạy quảng cáo trên nền tảng nào khác không?”*
 
-*"Anh sản xuất bao nhiêu content dành riêng cho mấy ông bác sĩ chỉnh xương?"*
+*“Không.”*
 
-*"Không có."*
+*“Anh sản xuất bao nhiêu nội dung miễn phí cho các bác sĩ chỉnh xương?”*
 
-*"Anh làm bao nhiêu chiến dịch Cold Outreach (Tiếp cận lạnh)?"*
+*“Không.”*
 
-*"Không có."*
+*“Anh thực hiện bao nhiêu lượt tiếp cận lạnh (`Cold Outreach`)?”*
 
-*"Và với 30.000 USD anh bỏ ra, trên MỘT nền tảng duy nhất, cho một doanh nghiệp trị giá hai triệu đô, lại đi bão hòa nổi cái thị trường bác sĩ chỉnh xương trị giá 15,1 TỶ USD á? Anh nghe thấy có hợp lý không vậy?"*
+*“Không.”*
 
-Một chủ doanh nghiệp thứ hai nhanh nhẩu chêm vào trước khi ông kia kịp trả lời: *"Nếu điều này giúp ích cho anh – tôi cũng làm trong ngách bác sĩ chỉnh xương, và tuần trước tôi đã đốt 30.000 USD tiền quảng cáo rải trên TỨC LÀ BỐN nền tảng đấy..."*
+*“Vậy \$30,000 anh chi trên **một** nền tảng duy nhất, cho một doanh nghiệp \$2,000,000, đã đủ làm bão hòa cả ngành chỉnh xương trị giá \$15.1 tỷ rồi sao? Nghe có hợp lý không?”*
 
-*"Anh còn cảm thấy ngách của mình bị bão hòa nữa không?"* – tôi hỏi.
+Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã chen vào: *“Nếu điều này giúp ích cho anh — tôi cũng làm trong ngách bác sĩ chỉnh xương đây, và tuần trước tôi vừa chi \$30,000 tiền quảng cáo trên tận **bốn** nền tảng…”*
 
-***
+*“Anh còn thấy ngách của mình bão hòa nữa không?”* — tôi hỏi.
 
-###### **Anh ta đã ngộ ra vấn đề.**
+---
 
-Tôi có những cuộc trò chuyện thế này mỗi ngày với các chủ doanh nghiệp đang muốn phát triển. Thông thường, họ đã tìm ra cách kiếm đủ khách hàng từ <u>một nền tảng để đạt mức doanh thu 1M - 3M USD (triệu đô) mỗi năm. Nhưng nó vẫn chưa</u> thực sự ổn định hoàn toàn. Doanh thu của họ vẫn trồi sụt thất thường. Tuy nhiên, họ đã nắm được “cốt lõi” những việc cần làm và gặt hái được một số thành công nhất định. Chính tại thời điểm này, họ đụng phải một bức tường vì nghĩ rằng mình không thể kiếm thêm tiền được nữa. Họ mặc định rằng mình đã “vét cạn” thị trường. Tôi không đùa đâu nhé. Tôi từng trò chuyện với một chủ doanh nghiệp khác kiếm được khoảng 3.000.000 USD mỗi năm trong ngách giảm cân. Anh ta lo sợ rằng việc tăng ngân sách quảng cáo vượt quá 40.000 USD mỗi tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung bối cảnh, nền tảng đó có hơn 1 tỷ người dùng hoạt động mỗi ngày. Và anh ta đang bán sản phẩm giảm cân... ở Mỹ... một thị trường trị giá 60 tỷ USD. Thật ngớ ngẩn.
+#### **Anh Ta Đã Ngộ Ra.**
 
-Ngoài kia có nhiều **Leads** hơn mức bạn có thể tưởng tượng. Tôi đã sử dụng một bộ khung (framework) để khai mở những nguồn **Leads** đó hết lần này đến lần khác, và giờ thì đến lượt bạn cũng có thể áp dụng nó.
+Tôi có những cuộc trò chuyện y hệt thế này mỗi ngày với các doanh nhân muốn bứt phá. Thông thường, họ đã tìm được cách kiếm đủ khách hàng từ **một nền tảng** để chạm mốc doanh thu **\$1,000,000 – \$3,000,000 mỗi năm**. Doanh thu vẫn chưa hoàn toàn ổn định, lúc lên lúc xuống. Nhưng họ đã nắm được “đại ý” việc cần làm và nếm chút thành công ban đầu. Chính tại thời điểm đó, họ đâm vào bức tường và đinh ninh mình chẳng thể kiếm thêm tiền được nữa. Họ mặc định mình đã “vắt cạn” thị trường. Tôi không đùa đâu. Tôi từng nói chuyện với một doanh nhân khác kiếm khoảng \$3,000,000/năm trong ngành giảm cân. Anh ta lo nếu tăng ngân sách vượt quá \$40,000/tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung: nền tảng ấy có hơn **1 tỷ người dùng hoạt động mỗi ngày**. Và anh ta đang bán sản phẩm giảm cân… tại Mỹ… một thị trường trị giá **\$60 tỷ**. Thật ngớ ngẩn.
 
-###### **Cách để có thêm nhiều Leads hơn nữa: More Better New (Nhiều hơn - Tốt hơn - Mới hơn)**
+Ngoài kia còn nhiều `Leads` hơn bất cứ điều gì bạn có thể tưởng tượng. Tôi đã dùng đi dùng lại một khung tư duy để mở khóa những nguồn `Leads` đó — và giờ đến lượt bạn.
 
-Đầu tiên, bạn tiếp cận những người đã biết đến bạn. Sau đó, bạn bắt đầu làm nội dung miễn phí (free content). Tiếp theo, bạn chủ động tiếp cận những người chưa quen biết (Cold Outreach). Cuối cùng, bạn bắt đầu chạy quảng cáo trả phí (**Paid Ads**). Đây là cách bạn thực thi bộ 4 trụ cột (**Core Four**) để thu hút các khách hàng tiềm năng thực sự quan tâm (**engaged leads**). Thực tế, một cá nhân đơn lẻ không thể làm cách nào khác ngoài những việc này để đạt được kết quả đó.
+---
 
-Nhưng điều gì sẽ xảy ra nếu bạn đang áp dụng cả bốn trụ cột trên mà vẫn chưa thu về số lượng khách hàng tiềm năng tương tác như mong muốn? Đừng lo lắng! Có hai cách để tăng tốc *bất kỳ* trụ cột nào trong số đó nhằm tự mình kiếm thêm nhiều khách hàng tiềm năng tương tác hơn nữa. Tôi luôn áp dụng những cách này mỗi khi muốn thúc đẩy lượng **lead** đổ về cho một công ty trong danh mục đầu tư của mình. Chúng rất dễ nhớ: **Nhiều hơn, Tốt hơn, Mới hơn** (**More, Better, New**).
+#### **Cách Thu Hút Thêm Nhiều `Leads` Hơn Nữa: Nhiều Hơn, Tốt Hơn, Mới Hơn (`More, Better, New`)**
 
-Nói một cách đơn giản:
+Đầu tiên, bạn tiếp cận những người đã biết mình (`Warm Outreach`). Sau đó, bạn bắt đầu đăng nội dung miễn phí (`Post Content`). Kế tiếp, bạn tiếp cận những người chưa biết mình (`Cold Outreach`). Cuối cùng, bạn chạy quảng cáo trả phí (`Paid Ads`). Đó là cách bạn vận hành **Bộ tứ cốt lõi (`Core Four`)** để thu về `Engaged Leads`. Và thực sự không còn cách nào khác mà một cá nhân có thể *tự làm một mình*.
 
-- 1) Bạn có thể làm **nhiều hơn** những gì đang làm hiện tại.
-- 2) Bạn có thể làm những việc đang làm **tốt hơn**.
-- 3) Bạn có thể làm nó ở một nơi **mới hơn**.
+Nhưng nếu bạn đang làm Bộ tứ cốt lõi mà vẫn chưa có đủ số lượng `Engaged Leads` mong muốn thì sao? Đừng lo! Có ba cách để khuếch đại *bất kỳ* trụ cột nào trong Bộ tứ cốt lõi nhằm tự mình kéo thêm thật nhiều `Engaged Leads`. Tôi dùng công thức này mỗi khi muốn tăng dòng `Engaged Leads` cho một công ty trong danh mục đầu tư. Rất dễ nhớ: **Nhiều hơn, Tốt hơn, Mới hơn (`More, Better, New`).**
 
-Và, đúng như câu chuyện với anh chàng chủ **agency** ở phần đầu, đó *chính xác là những gì tôi đã hỏi anh ấy*: Cậu có thể quảng cáo nhiều hơn không? Cậu có thể quảng cáo tốt hơn không? Cậu có thể quảng cáo ở một nơi mới hơn không?
+Nói ngắn gọn:
 
-Vì vậy, hãy bắt đầu với phương án mà tôi thường thực hiện đầu tiên: **Nhiều hơn** (*More*).
+1. Bạn có thể làm **nhiều hơn (`More`)** những gì đang làm hiện tại.
+2. Bạn có thể làm những gì đang làm **tốt hơn (`Better`)**.
+3. Bạn có thể làm việc đó ở một nơi **mới (`New`)**.
 
-###### **Nhiều hơn**
+Và hệt như câu chuyện ở đầu chương với anh chủ `Agency`, đó *chính xác là những gì tôi hỏi anh ta*: Anh có thể quảng cáo nhiều hơn không? Anh có thể quảng cáo tốt hơn không? Anh có thể quảng cáo ở nơi mới không?
 
-Đến thời điểm này, bạn đã tiến hành một số hình thức quảng cáo. Và bạn biết rằng những nỗ lực đó đang mang lại hiệu quả ở mức độ nhất định. Vì vậy, bước hiển nhiên tiếp theo để thu về nhiều khách hàng tiềm năng tương tác hơn chính là – **nhiều hơn**. *Nhiều hơn nữa.* Hãy đẩy công suất hoạt động lên mức tối đa.
+Hãy bắt đầu bằng bước tôi luôn làm đầu tiên: **Nhiều hơn (`More`).**
 
-Ngay cả khi không có bất kỳ cải tiến nào, nếu bạn nhân đôi nguồn lực đầu vào, bạn sẽ thu về lượng **lead** tương tác nhiều hơn. Hãy tăng gấp đôi số lượng tin nhắn tiếp cận, đăng gấp đôi số lượng nội dung, chạy gấp đôi số quảng cáo, nhân đôi ngân sách quảng cáo, v.v. Bạn sẽ không phải hối hận đâu. Trừ khi, tất nhiên, bạn là kẻ ghét tiền.
+---
 
-Vì vậy, mặc dù chúng ta sẽ luôn tập trung vào việc thử nghiệm để trở nên *tốt hơn* (chúng ta sẽ bàn đến điều này trong phần tới), nhưng <u>sự gia tăng lớn nhất thường đến</u> từ việc quảng cáo *nhiều hơn*.
+#### **Nhiều Hơn (`More`)**
 
-<u>Dưới đây là cách tôi thực hiện</u> *<u>nhiều hơn</u>*<u>: Quy tắc 100</u>
+![Minh họa bước More: Tăng gấp nhiều lần khối lượng hành động quảng cáo đầu vào](../../assets/images/100m-leads/03-12-01.png)
 
-Quy tắc 100 rất đơn giản. Bạn quảng bá sản phẩm/dịch vụ của mình bằng cách thực hiện 100 hành động cốt lõi mỗi ngày, liên tục trong một trăm ngày. Chỉ vậy thôi. Tôi ít khi hứa suông, nhưng đây là một ngoại lệ. Nếu bạn thực hiện 100 hành động cốt lõi mỗi ngày, duy trì liên tục trong 100 ngày, bạn chắc chắn sẽ có thêm nhiều khách hàng tiềm năng tương tác. Hãy cam kết tuân thủ quy tắc 100 và bạn sẽ không bao giờ phải lo thiếu đói khách hàng nữa.
+Tới lúc này, bạn đã bắt đầu quảng cáo và biết nó có hiệu quả ở một mức độ nhất định. Vậy nên bước hiển nhiên tiếp theo để có thêm `Engaged Leads` là — **làm nhiều hơn. *Nhiều hơn rất nhiều.*** Đẩy công suất lên mức tối đa bạn chịu được.
 
-Dưới đây là cách áp dụng quy tắc này vào từng trụ cột trong bộ 4 trụ cột (**Core Four**):
+Ngay cả khi chẳng cải tiến gì thêm, chỉ cần nhân đôi đầu vào, bạn sẽ nhận về nhiều `Engaged Leads` hơn. Gửi gấp đôi lượt tiếp cận, đăng gấp đôi nội dung, chạy gấp đôi số quảng cáo, nhân đôi ngân sách quảng cáo… Bạn sẽ không bao giờ hối hận — trừ phi bạn ghét tiền.
 
-###### <u>Tiếp cận khách hàng ấm (Warm Reach Outs):</u>
+Dù chúng ta vẫn luôn thử nghiệm để làm *tốt hơn* (sẽ bàn ngay sau đây), **những bước nhảy vọt lớn nhất thường đến từ việc quảng cáo *nhiều hơn*.**
 
-100 lượt tiếp cận mỗi ngày.
+##### **Cách Tôi Làm *Nhiều Hơn*: Quy Tắc 100 (`The Rule of 100`)**
 
-Ví dụ về hành động cốt lõi: gửi email, nhắn tin, nhắn tin qua mạng xã hội (direct message), gọi điện, v.v.
+Quy tắc 100 cực kỳ đơn giản: bạn quảng bá sản phẩm của mình bằng cách thực hiện **100 hành động cốt lõi mỗi ngày, liên tục trong 100 ngày.** Chỉ vậy thôi. Tôi hiếm khi hứa hẹn, nhưng riêng điều này tôi xin hứa: nếu bạn làm 100 hành động cốt lõi mỗi ngày suốt 100 ngày liền, chắc chắn bạn sẽ có thêm `Engaged Leads`. Cam kết theo Quy tắc 100 và bạn sẽ không bao giờ phải chịu cảnh đói khách nữa.
 
-###### <u>Đăng tải nội dung (Content):</u>
+Áp dụng Quy tắc 100 vào từng trụ cột của Bộ tứ cốt lõi sẽ trông như sau:
 
-100 phút mỗi ngày sản xuất nội dung.
+- **Tiếp cận ấm (`Warm Reach Outs`):**
+  - **100 lượt tiếp cận mỗi ngày.**
+  - Hành động cốt lõi ví dụ: gửi email, nhắn tin SMS, tin nhắn trực tiếp (`DM`), gọi điện…
+- **Đăng nội dung miễn phí (`Post Content`):**
+  - **100 phút mỗi ngày sản xuất nội dung.**
+  - Đăng ít nhất 1 bài/ngày trên một nền tảng. Khi cứng tay hơn, đăng nhiều hơn nữa.
+  - Hành động cốt lõi ví dụ: video ngắn/dài, bài viết, podcast, infographic…
+- **Tiếp cận lạnh (`Cold Reach Outs`):**
+  - **100 lượt tiếp cận mỗi ngày.**
+  - Hành động cốt lõi ví dụ: gửi email, nhắn tin SMS, tin nhắn trực tiếp (`DM`), gọi lạnh (`cold call`), phát tờ rơi…
+  - *Như mọi hình thức tiếp cận lạnh khác, hãy kỳ vọng tỷ lệ phản hồi thấp hơn — nên hãy tận dụng tự động hóa.*
+- **Quảng cáo trả phí (`Paid Ads`):**
+  - **100 phút mỗi ngày sản xuất mẫu quảng cáo trả phí.**
+  - Hành động cốt lõi ví dụ: quảng cáo phản hồi trực tiếp, gửi thư bưu điện trực tiếp, hội thảo, đặt suất quảng cáo trên podcast…
+  - Chạy quảng cáo liên tục **100 ngày**. Dùng ngân sách hàng ngày ta đã tính cùng nhau ở Chương 11. Hướng tới mục tiêu **`Client-Financed Acquisition`** *(Khách hàng tự tài trợ chi phí thu hút)*.
 
-Đăng ít nhất một bài mỗi ngày lên một nền tảng. Khi bạn đã cứng tay hơn, hãy đăng nhiều hơn nữa.
+> **Mẹo chuyên gia (`Pro Tip`): Nhiều Quảng Cáo Hơn Nghĩa Là Quảng Cáo Tốt Hơn Nghĩa Là Nhiều `Leads` Hơn**
+>
+> Facebook từng rà soát tài khoản của toàn bộ nhà quảng cáo trên nền tảng và phát hiện ra một sự thật cực kỳ thú vị: **nhóm `0.1%` nhà quảng cáo đứng đầu thử nghiệm lượng mẫu sáng tạo (`creative`) nhiều gấp 11 lần so với phần còn lại.** Rất nhiều khi vấn đề không phải là bạn *không thể* `Scale` quảng cáo có lãi — mà chỉ là bạn không thể `Scale` một mẫu quảng cáo *tầm thường* có lãi mà thôi. Cách duy nhất để tìm ra những mẫu quảng cáo *xuất sắc* là sản xuất số lượng nhiều gấp 11 lần. Thành công luôn để lại dấu vết. Hãy làm đúng điều nhóm `0.1%` làm để nhận về kết quả của nhóm `0.1%`.
 
-Ví dụ về hành động cốt lõi: video ngắn và dài, bài viết, podcast, hình ảnh thông tin trực quan (infographics), v.v.
+*Dưới đây là một chút cảm hứng từ một thành viên cộng đồng `#Mozination` đang kiên trì thực hiện Quy tắc 100:*
 
-<u>Tiếp cận khách hàng lạnh (Cold Outreach):</u>
+![Ảnh thực tế từ một thành viên #Mozination ghi chép vạch đếm hoàn thành 100 hành động Quy tắc 100 ngay trong ngày đầu tiên](../../assets/images/100m-leads/03-12-02.png)
 
-100 lượt tiếp cận mỗi ngày.
+---
 
-Ví dụ về hành động cốt lõi: gửi email, nhắn tin, nhắn tin trực tiếp, gọi điện lạnh (cold call), phát tờ rơi, v.v.
+#### **Tốt Hơn (`Better`)**
 
-*Giống như tất cả các hình thức quảng cáo lạnh khác, hãy chuẩn bị tinh thần cho tỷ lệ phản hồi thấp hơn, vì vậy hãy sử dụng tự động hóa.*
+![Minh họa bước Better: Cải thiện chất lượng và hiệu suất chuyển đổi trên cùng một mức nỗ lực](../../assets/images/100m-leads/03-12-03.png)
 
-<u>Quảng cáo trả phí (Paid Ads):</u>
+Làm *tốt hơn* giúp bạn thu về nhiều `Leads` hơn với cùng một lượng công sức. Ai cũng muốn điều đó. Và chỉ có đúng một cách để làm tốt hơn: **thử nghiệm (`testing`).** Vậy nên bạn cứ làm *nhiều hơn* và *nhiều hơn nữa*… **cho tới khi hệ thống bắt đầu “gãy”.** Rồi bạn tối ưu nó cho *tốt hơn*. Nói cách khác, khi bạn đẩy sản lượng đủ lâu, `CAC` sớm muộn cũng tăng cao đến mức khó trụ nổi. Lúc ấy bạn tinh chỉnh một yếu tố và xem kết quả có cải thiện không. Nếu có — giữ lại. Nếu không — vứt bỏ. Hàng nghìn bài thử nghiệm nhỏ như thế chính là thứ phân tách người chiến thắng với kẻ mới nhập cuộc.
 
-100 phút mỗi ngày sản xuất nội dung quảng cáo trả phí.
+Mọi hành động một `Lead` thực hiện trước khi trở thành khách hàng đều là một điểm “rơi rụng” tiềm năng (`drop-off point`). Vì thế, **tôi dồn lực thử nghiệm nhiều nhất ở bước nào có nhiều `Leads` rơi rụng nhất.** Tôi gọi đó là **“nút thắt cổ chai” (`constraints`)**. Đây là nơi một cải tiến nhỏ nhất mang lại cú nhảy vọt kết quả lớn nhất — nơi chúng ta tối ưu đồng tiền hiệu quả nhất. Ví dụ, nếu phễu của bạn có 3 bước:
 
-Ví dụ về hành động cốt lõi: quảng cáo truyền thông phản hồi trực tiếp (direct response media), gửi thư trực tiếp (direct mail), tổ chức hội thảo, đặt chỗ trên podcast, v.v.
+- `30%` Đăng ký để lại thông tin (`Optin`)
+- `5%` Nộp đơn đăng ký tư vấn (`Apply`) ← ***Đây là nút thắt cổ chai** vì có tỷ lệ rơi rụng lớn nhất.*
+- `50%` Đặt lịch hẹn (`Schedule`)
 
-Chạy quảng cáo trả phí liên tục trong 100 ngày. Hãy sử dụng mức ngân sách hàng ngày mà chúng ta đã tính toán cùng nhau trong chương quảng cáo trả phí. Hãy hướng tới mục tiêu Thu Hồi Khách Hàng Bằng Ngân Sách Của Khách Hàng (Client Financed Acquisition).
+Giờ tạm quên nút thắt đi một lát, hãy tưởng tượng chúng ta cải thiện riêng lẻ từng bước thêm `+5%`:
 
-*Dưới đây là một chút nguồn cảm hứng từ một thành viên trong cộng đồng #Mozination đang tuân thủ quy tắc 100:*
+- `30% → 35%` (`Optin`) = tăng **`16%`** lượng `Leads` (`1.16x`)
+- `5% → 10%` (`Apply`) = tăng **`100%`** lượng `Leads` (`2x`)
+- `50% → 55%` (`Schedule`) = tăng **`10%`** lượng `Leads` (`1.1x`)
 
-**Tốt hơn**
+Kết quả chênh lệch một trời một vực! Cải thiện nút thắt cổ chai rõ ràng thắng áp đảo. Vì vậy, **hãy tập trung vào nút thắt cổ chai.** Và một lần nữa, nếu chưa chắc bước nào là nút thắt lớn nhất, cứ tìm chỗ có tỷ lệ `Leads` rời đi cao nhất. Bạn sẽ thu về phần thưởng lớn nhất từ thay đổi nhỏ nhất.
 
-Làm cho mọi thứ tốt hơn sẽ giúp bạn thu về nhiều **lead** hơn với cùng một mức độ nỗ lực. Chúng ta đều muốn điều đó. Và bạn chỉ có thể trở nên tốt hơn bằng cách duy nhất – thử nghiệm. Vì vậy, bạn cứ làm nhiều hơn nữa… *cho đến khi nó bắt đầu chững lại hoặc gặp trục trặc*. Sau đó, bạn cải tiến nó cho *tốt hơn*. Nói cách khác, nếu bạn làm *nhiều hơn* đủ lâu, chi phí thu hút khách hàng (**CAC** - Customer Acquisition Cost) của bạn cuối cùng sẽ trở nên quá cao và không thể duy trì được. Lúc đó, bạn hãy tinh chỉnh một chút xem nó có cải thiện được tình hình không. Nếu có, hãy tiếp tục. Nếu không, hãy dẹp nó sang một bên. Hàng ngàn những bài thử nghiệm nhỏ bé như vậy chính là ranh giới phân định giữa người chiến thắng và kẻ mới bắt đầu.
+##### **Cách Tôi Làm *Tốt Hơn*: Thử Nghiệm 1 Thứ / Tuần / Nền Tảng**
 
-Mọi hành động mà một khách hàng tiềm năng thực hiện trước khi họ chính thức trở thành khách hàng đều là một điểm “rơi rụng” tiềm năng (**drop-off point**). Do đó, *tôi tiến hành thử nghiệm nhiều nhất ở bất kỳ bước nào mà lượng khách hàng tiềm năng rơi rụng nhiều nhất*. Tôi gọi những điểm này là “nút thắt cổ chai” (**constraints**). **Constraint** là những điểm mà chỉ cần một cải tiến nhỏ nhất cũng có thể tạo ra cú hích lớn nhất cho kết quả đầu ra. Đó là lý do tại sao chúng vô cùng quan trọng. Chúng ta sẽ thu về hiệu quả tối đa với chi phí bỏ ra thấp nhất (**bang for our buck**). Ví dụ, nếu quy trình của bạn có ba bước:
+Tôi chỉ thử nghiệm **một yếu tố mỗi tuần trên mỗi nền tảng**, vì bốn lý do lớn:
 
-30% Đăng ký nhận thông tin (**Optin** - để lại thông tin liên hệ)
-5% Nộp đơn/Đăng ký tham gia (**Apply**) ← *Đây là điểm thắt cổ chai vì có tỷ lệ rớt đài lớn nhất.*
-50% Đặt lịch hẹn (**Schedule**)
+1. **Nếu thử quá nhiều thứ cùng lúc trên một nền tảng**, bạn sẽ chẳng bao giờ biết chắc chính xác thứ gì mới thực sự hiệu quả.
+2. **Các bước trong phễu ảnh hưởng lẫn nhau.** Một thay đổi *đơn lẻ* ở bước này có thể làm biến đổi bước khác. Ví dụ: sửa bước 1 giúp nhiều người `optin` hơn nhưng lại khiến *ít* người `apply` hơn — thế là hỏng bét. Nếu đổi cả hai bước cùng lúc, bạn sẽ chẳng bao giờ phát hiện ra điều đó. Đổi một thứ một lần thì *mọi chuyện rõ như ban ngày*. Đổi một mớ cùng lúc thì… chúc bạn may mắn mò kim đáy bể.
+3. **Nó buộc bạn phải ưu tiên thứ tạo ra nhiều `Engaged Leads` nhất.** Bạn có thể nghĩ ra vô hạn bài thử nghiệm, nhưng thời gian lại hữu hạn. Nếu mỗi tuần mỗi nền tảng chỉ làm một bài thử “lớn”, đừng phí phạm nó vào việc đổi màu nút bấm từ đỏ sang đỏ tươi.
+4. **Có lẽ quan trọng nhất: bạn chạy thử đủ lâu để có dữ liệu đáng tin cậy.** Ngắn quá thì thiếu dữ liệu; dài quá thì phí thời gian lẽ ra dùng để gỡ nút thắt tiếp theo. Với quy mô đội ngũ và ngân sách của tôi, **một tuần** thường là vừa đủ.
 
-Nhưng tạm thời hãy bỏ qua điểm thắt cổ chai đó một chút. Hãy tưởng tượng chúng ta cải thiện độc lập từng bước lên 5%:
+Ở mọi công ty tôi sở hữu, tôi đều thiết lập sẵn lịch thử nghiệm cố định. Mỗi thứ Hai hàng tuần, chúng tôi tung ra một bài thử nghiệm phân tách (`split test`) cho từng nền tảng và để nó chạy trọn một tuần. Đến thứ Hai tuần sau, chúng tôi làm ba việc:
 
-30 + 5% → 35% Optin = Tăng 16% lượng **lead** (1.16x)
-5 + 5% → 10% Apply = Tăng 100% lượng **lead** (2x)
-50 + 5% → 55% Schedule = Tăng 10% lượng **lead** (1.1x)
+1. **Xem kết quả** và chọn ra phiên bản chiến thắng cho từng nền tảng.
+2. **Ghi chép lại kết quả (cực kỳ quan trọng)** vào một cuốn sổ nhật ký chung. Nhờ vậy, lần sau làm lại ta xuất phát từ vô số bài học cải tiến đã tích lũy chứ không phải bắt đầu lại từ con số 0.
+3. **Thiết kế bài thử nghiệm tiếp theo** để đánh bại phiên bản “tốt nhất” hiện tại. Nếu sau **bốn lần thử (tức một tháng)** vẫn không thắng nổi phiên bản hiện hành, chúng tôi chuyển sang nút thắt cổ chai kế tiếp.
 
-Chúng ta nhận lại những kết quả hoàn toàn khác biệt! Cải thiện điểm thắt cổ chai rõ ràng mang lại chiến thắng áp đảo. Vì vậy, *hãy tập trung vào các điểm thắt cổ chai*. Và một lần nữa, nếu bạn không chắc bước nào là điểm nghẽn lớn nhất, hãy tìm bước có nhiều khách hàng tiềm năng rời đi nhất. Bạn sẽ nhận được phần thưởng lớn nhất chỉ với sự cải thiện nhỏ nhất.
+Bạn tiếp tục đầu tư nỗ lực để làm mọi thứ tốt hơn. Nhưng tới một ngưỡng nào đó, công sức bạn bỏ vào tối ưu hóa sẽ đem lại lợi tức ngày càng thấp. Khi đó, rót cùng lượng công sức ấy vào một hướng khác sinh lời cao hơn sẽ khôn ngoan hơn hẳn. Chỉ tới lúc này, chúng ta mới bắt đầu thử cái **mới (`New`).**
 
-<u>Dưới đây là cách tôi tối ưu hóa để tốt hơn:</u> *Tôi thử nghiệm một yếu tố mỗi tuần cho mỗi nền tảng*. Và tôi làm điều đó vì bốn lý do lớn sau:
+> **Mẹo chuyên gia (`Pro Tip`): Phần Đầu Phễu Quan Trọng Hơn Phần Cuối Phễu *(đa số trường hợp)***
+>
+> Nhìn chung, những bước có tỷ lệ chuyển đổi *thấp nhất* thường nằm ngay ở phần đầu phễu, còn những bước tỷ lệ cao hơn nằm ở phía sau. Chẳng hạn: chỉ `1%` người xem nhấp vào quảng cáo, nhưng sau đó tới `30%` sẵn sàng để lại thông tin liên hệ. Đó là lý do (phần lớn thời gian) bạn sẽ dành nhiều công sức tối ưu phần đầu phễu hơn phần cuối — và chuyện đó hoàn toàn bình thường. Chính những bước ấy mới là nút thắt mang lại lợi nhuận lớn nhất cho cải tiến nhỏ nhất: câu `Call Out`, các yếu tố giá trị (`Value elements`), `Offer`, `CTA`, tiêu đề trang đích, tiêu đề phụ, hình ảnh… Cứ đi dọc theo đúng hành trình mà `Lead` sẽ nhìn thấy và hành động.
 
-- 1) Nếu bạn thử nghiệm nhiều thứ cùng lúc trên một nền tảng, bạn sẽ chẳng bao giờ thực sự hiểu được cái gì đã mang lại hiệu quả.
-- 2) Các bước có sự tác động qua lại lẫn nhau. Một thay đổi *đơn lẻ* có thể ảnh hưởng đến kết quả ở các bước khác. Ví dụ, nếu bạn thay đổi bước một, và có nhiều người **optin** hơn, nhưng lại *ít* người **apply** hơn, thì đó là điều không ổn (*no bueno*). Nhưng bạn sẽ không thể nhận ra điều đó nếu thay đổi cả hai bước cùng lúc. Nếu bạn thực hiện một thay đổi duy nhất, *bạn có thể thấy rõ chuyện gì đã xảy ra*. Còn nếu bạn thay đổi một loạt thứ cùng lúc… chúc bạn may mắn trong việc tìm ra cái gì hiệu quả (hoặc cái gì gây hỏng việc).
-- 3) Nó buộc bạn phải ưu tiên xem cái gì sẽ mang lại cho bạn nhiều khách hàng tiềm năng tương tác nhất. Bạn có thể làm vô số các bài thử nghiệm. Nhưng thời gian là có hạn. Vì vậy, bạn phải chọn lọc các bài kiểm tra một cách khôn ngoan. Ví dụ, nếu bạn chỉ thực hiện một bài kiểm tra “lớn” mỗi tuần trên mỗi nền tảng, đừng lãng phí nó vào việc đổi màu nút bấm từ đỏ sang đỏ tươi.
-- 4) Có lẽ quan trọng nhất là bạn cần chạy thử nghiệm đủ lâu để xem mình có thực sự đạt được sự cải thiện hay không. Ngắn quá thì không đủ dữ liệu. Dài quá thì bạn lãng phí thời gian vốn có thể dùng để cải thiện điểm nghẽn tiếp theo. Với quy mô đội ngũ của tôi và số tiền tôi chi cho quảng cáo, một thời hạn một tuần thường là đủ.
+> **Mẹo chuyên gia (`Pro Tip`): *Tốt Hơn, Nhiều Hơn, Mới Hơn* (`Better, More, New`)**
+>
+> Khi tư vấn cho các doanh nghiệp có **lợi nhuận dưới \$1,000,000/năm**, tôi thường khuyên họ làm **`More`** trước — vì họ chưa có đủ sản lượng đầu vào để sự thay đổi vài phần trăm tạo ra khác biệt lớn. Nhưng một khi bạn đã vượt mốc **\$1,000,000 lợi nhuận mỗi năm**, việc tối ưu cho **`Better`** lại trở thành nước đi chi phí thấp nhất, lợi nhuận cao nhất. Vì thế, khi doanh nghiệp đã đủ lớn, tôi đảo ngược thứ tự từ *“Nhiều hơn, Tốt hơn, Mới hơn”* sang ***“Tốt hơn, Nhiều hơn, Mới hơn.”***
 
-Trong mọi công ty tôi sở hữu, tôi đều thiết lập một lịch trình thử nghiệm cụ thể. Thứ Hai hàng tuần, chúng tôi chạy một bài kiểm tra phân tách (**split test**) cho mỗi nền tảng. Chúng tôi cho nó thời gian một tuần. Và vào thứ Hai tuần tiếp theo, chúng tôi làm ba việc:
+---
 
-- 1) Xem xét kết quả và chọn ra yếu tố chiến thắng cho bài kiểm tra của từng nền tảng.
-- 2) Sau đó (rất quan trọng), chúng tôi ghi chép lại kết quả thử nghiệm vào một nhật ký lưu trữ chung. Nhờ vậy, lần tới khi làm một việc gì đó, chúng tôi sẽ xuất phát từ hàng vạn bước tiến phía trước chứ không phải bắt đầu lại từ vạch xuất phát.
-- 3) Đưa ra bài kiểm tra tiếp theo để đánh bại phiên bản “tốt nhất” hiện tại. Nếu chúng tôi không thể đánh bại phiên bản đang chạy sau *bốn lần thử (hoặc một tháng)*, chúng tôi sẽ chuyển sang điểm thắt cổ chai tiếp theo.
+#### **Mới Hơn (`New`)**
 
-Bạn tiếp tục phân bổ nỗ lực để làm cho mọi thứ tốt hơn nữa. Tuy nhiên, đến một thời điểm nhất định, công sức bạn bỏ ra để tối ưu hóa sẽ đem lại lợi ích giảm dần (**lower and lower returns**). Khi đạt đến ngưỡng đó, việc dồn sức đầu tư vào một hướng đi mới mang lại tỷ suất sinh lời cao hơn sẽ hợp lý hơn nhiều. Chỉ khi ở thời điểm này, chúng ta mới bắt đầu thử một thứ gì đó **mới** (**New**).
+![Minh họa bước New: Mở rộng sang định dạng, vị trí hiển thị và nền tảng mới](../../assets/images/100m-leads/03-12-04.png)
 
-###### **Mới hơn**
+Sau khi đã đẩy mạnh cả `More` lẫn `Better`, thứ duy nhất còn lại cho bạn chính là: **“những nơi mới theo những cách mới”** — gọi gọn là **`New`**. Và nếu bạn vẫn nghĩ doanh nghiệp mình không thể nào lớn hơn được nữa, hãy để tôi chỉ cho bạn *tại sao* nó vẫn còn dư địa khổng lồ, rồi chỉ luôn *cách* mở rộng.
 
-Vì vậy, sau khi bạn đã tối ưu hóa nỗ lực Marketing thông qua "làm nhiều hơn" (**more**) và "làm tốt hơn" (**better**), lựa chọn duy nhất còn lại là: "khám phá vùng đất mới theo cách mới" (**new places in new ways**). Nói một cách đơn giản – chính là yếu tố **mới** (**new**). Và nếu bạn nghĩ rằng doanh nghiệp của mình không thể phát triển lớn hơn được nữa, hãy để tôi chỉ cho bạn *lý do vì sao* nó vẫn có thể. Sau đó, tôi sẽ hướng dẫn bạn *cách thức* để thực hiện điều đó.
+![Ảo tưởng về kích cỡ chiếc bánh (Size of Pie Fallacy): Cách mọi người tưởng tượng thị trường chỉ bị chia nhỏ bởi 1–3 đối thủ](../../assets/images/100m-leads/03-12-05.png)
 
-Hầu hết các chủ doanh nghiệp chỉ chăm chăm nhìn vào nền tảng và cộng đồng nhỏ hẹp nơi họ đang làm Marketing. Thông thường, trong ngách của họ chỉ có khoảng ba hoặc bốn ông lớn đang thực hiện việc này. Thế là họ mặc định rằng những công ty đó *chắc chắn* phải chia nhau *toàn bộ* miếng bánh thị trường. Đây chính xác là những gì nhà sáng lập trong câu chuyện mở đầu của tôi đã làm. Hãy thử nghĩ xem điều này vô lý đến mức nào. Tôi gọi đây là ảo tưởng: **Hội chứng ảo tưởng về kích cỡ chiếc bánh** (**The Size Of The Pie Fallacy**). Dưới đây là một hình minh họa cho thấy thị trường thực tế lớn hơn rất nhiều so với những gì phần lớn mọi người vẫn tưởng.
+Phần lớn chủ doanh nghiệp chỉ chăm chăm nhìn vào đúng nền tảng và cộng đồng nhỏ bé nơi họ đang làm tiếp thị. Thường thì ở đó chỉ có ba hoặc bốn ông lớn, nên họ mặc định chừng ấy công ty đã chia nhau *toàn bộ* thị trường rồi. Y hệt suy nghĩ của anh doanh nhân trong câu chuyện đầu chương. Nghĩ kỹ một giây xem điều đó nực cười tới mức nào! Tôi gọi căn bệnh này là: **Ảo tưởng về kích cỡ chiếc bánh (`The Size Of The Pie Fallacy`).** Hình vẽ tiếp theo sẽ cho bạn thấy thị trường thực sự rộng lớn gấp bội những gì đa số lầm tưởng.
 
-**Hội chứng ảo tưởng về kích cỡ chiếc bánh** (**The Size Of The Pie Fallacy**). Một doanh nghiệp nhỏ sử dụng một trong bốn phương pháp cốt lõi (**core four**), trên một nền tảng duy nhất, theo một cách thức cụ thể, với một đối tượng mục tiêu rập khuôn như một. Và trong không gian đó, với cách làm đó, có thể chỉ có một nhúm đối thủ cạnh tranh khác.
+![So sánh giữa góc nhìn hạn hẹp (1 phương pháp, 1 nền tảng, 1 định dạng) và bức tranh thực tế khổng lồ trên cả 4 trụ cột Bộ tứ cốt lõi](../../assets/images/100m-leads/03-12-06.png)
 
-Họ lầm tưởng rằng **mẩu không gian tí xíu trên thế giới rộng lớn mà họ** đang chạy quảng cáo chính là toàn bộ thị trường khả dụng! Đây là lý do tại sao phần lớn các doanh nghiệp mãi nhỏ bé. Khi chạm trần tăng trưởng (**plateau**), họ nghĩ rằng chẳng còn **Leads** (khách hàng tiềm năng) nào để khai thác nữa. Họ tin rằng bản thân đã đạt đến giới hạn tối đa có thể. Bởi vì với nhiều người, việc nói rằng *"Tôi đã đạt kích cỡ tối đa rồi"* dễ chịu hơn rất nhiều so với việc thừa nhận *"Khả năng làm quảng cáo của tôi kém hơn mình tưởng."* Lập luận sai lầm này khiến các doanh nghiệp ở khắp mọi nơi nghèo đi nhiều hơn mức đáng có.
+**Ảo tưởng về kích cỡ chiếc bánh (`The Size Of The Pie Fallacy`).** Một doanh nghiệp nhỏ chỉ dùng **một** trụ cột trong Bộ tứ cốt lõi, trên **một** nền tảng, theo **một** cách duy nhất, nhắm tới một tệp khán giả y chang nhau. Trong cái góc hẹp ấy, với đúng kiểu quảng cáo ấy, có thể chỉ có lác đác vài đối thủ cạnh tranh.
 
-**Khi nào nên làm cái mới (new):** Khi lợi tức (**returns**) bạn nhận được từ việc làm-nhiều-hơn ↔ làm-tốt-hơn thấp hơn những gì bạn có thể thu về từ một vị trí hiển thị mới (**new placement**) hoặc một cách thức chạy quảng cáo mới (**new way of advertising**).
+Họ ngộ nhận rằng **mảnh đất tí hon** họ đang chạy quảng cáo chính là toàn bộ thị trường! Đó là lý do đa số doanh nghiệp cứ nhỏ mãi. Hễ chạm ngưỡng chững lại (`plateau`), họ liền kết luận chẳng còn `Leads` nào để khai thác nữa — rằng mình đã đạt kích cỡ tối đa. Bởi với nhiều người, thốt ra câu *“Mình đã to hết cỡ rồi”* dễ chịu hơn nhiều so với tự thừa nhận: *“Kỹ năng quảng cáo của mình chưa giỏi như mình tưởng.”* Lối ngụy biện này giữ cho doanh nhân khắp nơi nghèo lâu hơn đáng lẽ họ phải thế.
 
-Vẫn còn rất nhiều mẩu sự chú ý (và lượng **Leads** tiềm năng) khác đang nằm *ngay bên trong thế giới tí xíu mang tên “đăng tải nội dung” (**post content*).* Họ có thể khai thác thêm các vị trí hiển thị mới (vì nhiều nền tảng có rất nhiều vị trí và định dạng nội dung khác nhau). Ví dụ, trên Instagram, bạn có thể làm stories, tin nhắn quảng cáo (**messenger ads**), và bài viết. Trên YouTube, bạn có thể làm video shorts **mới**, video dài, bài đăng cộng đồng, v.v. Hoặc, họ có thể bổ sung thêm một **nền tảng mới**. Họ chuyển từ tin nhắn Instagram sang tin nhắn Facebook. Họ chuyển từ video ngắn YouTube sang video ngắn Instagram (**reels**). V.v. Và một khi đã khai thác cạn kiệt những thứ đó, họ có thể bổ sung hoàn toàn một hoạt động mới thuộc nhóm bốn phương pháp cốt lõi (**core four activity**).
+**Khi nào nên làm `New`:** Khi lợi tức thu về từ `More ↔ Better` thấp hơn lợi tức bạn có thể nhận được từ một vị trí hiển thị mới hoặc một cách quảng cáo mới.
 
-Và nếu bạn tò mò, thứ tự tôi chọn cho yếu tố "mới" tiếp theo chỉ xoay quanh một điều duy nhất: cái gì sẽ mang lại cho tôi nhiều **Leads** nhất với lượng công việc bỏ ra tương ứng? Đó chính là quy tắc. Và cứ chín lần thì có tới mười lần, thứ tự sẽ diễn ra như sau:
+Ngay bên trong vũ trụ nhỏ mang tên *“Đăng nội dung miễn phí”* thôi cũng đã có vô số mảnh sự chú ý (và `Leads` tiềm năng) chưa được chạm tới. Bạn có thể thêm **vị trí hiển thị mới (`new placements`)** vì mỗi nền tảng đều có nhiều định dạng khác nhau: trên Instagram có *Stories*, *Messenger ads*, *Posts*; trên YouTube có *Shorts*, video dài, bài đăng cộng đồng… Hoặc bạn thêm một **nền tảng mới (`new platform`)**: mở rộng từ Instagram sang Facebook, từ YouTube Shorts sang Instagram Reels… Và khi đã khai thác cạn kiệt chừng đó, bạn mới bổ sung hẳn một **hoạt động Bộ tứ cốt lõi mới (`new core four activity`)**.
 
-Vị trí hiển thị mới (**New placements**) → Nền tảng mới (**New Platforms**) → Hoạt động cốt lõi mới (**New Core Four**).
+Nếu bạn tò mò tôi chọn thứ tự cho bước `New` thế nào, nguyên tắc chỉ có một: *cái gì mang lại nhiều `Leads` nhất trên cùng một lượng công sức bỏ ra?* Và **chín lần trên mười**, thứ tự luôn là:
 
-**Điểm mấu chốt (Bottom Line):** Dù bạn quảng cáo theo cách nào đi nữa, bạn vẫn có thể thực hiện nó bằng những cách mới (các phong cách nội dung khác nhau) hoặc ở những nơi chốn mới (chẳng hạn như các nền tảng khác). Và cuối cùng, hãy triển khai hẳn một hoạt động cốt lõi mới trong **core four**. Và bạn đoán xem, mỗi lựa chọn đó đều mang lại cho chúng ta thứ mình muốn – nhiều **Leads** hơn.
+**Vị trí hiển thị mới (`New Placements`) → Nền tảng mới (`New Platforms`) → Hoạt động Bộ tứ cốt lõi mới (`New Core Four`).**
 
-Giờ thì, thực tế sẽ khó hơn rất nhiều, đó là lý do tại sao tôi tận dụng triệt để 'làm nhiều hơn, làm tốt hơn' trước tiên. Nhưng đến một thời điểm nhất định, bạn bắt buộc phải mở rộng sang các vị trí hiển thị, nền tảng và hoạt động cốt lõi "mới" để nhiều người hơn biết đến sản phẩm của bạn.
+![Trục độ khó tăng dần từ dễ đến khó: Vị trí hiển thị mới × Nền tảng mới × Hoạt động Bộ tứ cốt lõi mới](../../assets/images/100m-leads/03-12-07.png)
 
-**Bước hành động (Action Step):** Hãy vắt kiệt 'nhiều hơn, tốt hơn' trước. Một khi bạn không thể làm gì thêm, không thể làm tốt hơn được nữa (nghĩa là lợi tức thu về thấp hơn việc bạn đổ *cùng nguồn lực đó sang một nền tảng mới*), hãy thử làm cái **mới** (**new**). Hãy áp dụng thứ tự phác thảo sau:
+> **Điểm mấu chốt:** Dù đang quảng cáo bằng cách nào, bạn luôn có thể làm theo cách mới (định dạng nội dung khác) hoặc ở nơi mới (nền tảng khác). Cuối cùng mới mở thêm một hoạt động Bộ tứ cốt lõi mới. Và đoán xem — mỗi bước ấy đều đem lại thứ chúng ta muốn: **nhiều `Leads` hơn.**
 
-Vị trí hiển thị mới, nền tảng mới, hoạt động cốt lõi mới thuộc **core four**. Cho nó chạy. Đo lường hiệu quả. Và phóng mô hình (**scale up**) từ đó bằng cách lặp lại công thức làm-nhiều-hơn – làm-tốt-hơn. Sau đó, cứ thế rửa sạch và lặp lại (**rinse and repeat**).
+Trên thực tế, làm `New` khó hơn nhiều, nên tôi luôn vắt kiệt `More` và `Better` trước. Nhưng tới đúng thời điểm, bạn bắt buộc phải mở rộng sang vị trí hiển thị, nền tảng và trụ cột `Core Four` mới để đưa sản phẩm tới nhiều người hơn nữa.
 
-###### **Tóm tắt: "Nhiều hơn - Tốt hơn - Mới hơn" (More Better New)**
+> **Bước hành động (`Action Step`):** Vắt kiệt `More` và `Better` trước tiên. Khi không thể làm thêm hay làm tốt hơn nữa *(nghĩa là lợi tức thấp hơn so với đổ cùng nguồn lực đó sang nền tảng mới)*, hãy thử **`New`** theo thứ tự: **vị trí hiển thị mới → nền tảng mới → hoạt động Bộ tứ cốt lõi mới**. Triển khai, đo lường hiệu quả, rồi `Scale` lên tiếp bằng `More – Better`. Cứ thế lặp lại đúng chu trình ấy.
 
-Đầu tiên, bạn làm *nhiều hơn rất nhiều* các hoạt động quảng cáo đang mang lại hiệu quả cho đến khi nó "hỏng" thì thôi. Sau đó, *điểm gãy tiếp theo sẽ lộ rõ*. Tiếp theo, bạn duy trì mức độ quảng cáo đó trong lúc quay lại khắc phục điểm nghẽn (**constraint**) và tối ưu hóa nó để trở nên *tốt hơn*. Vậy nên thực ra, *tốt hơn* và *nhiều hơn* hỗ trợ cho nhau nhiều hơn là hoạt động độc lập. Câu hỏi đầu tiên tôi thường tự hỏi trước khi đầu tư vào một công ty đang cần gia tăng số lượng khách hàng là: "Điều gì đang ngăn cản họ làm gấp mười lần những gì họ đang làm hiện tại?" Đôi khi, chẳng có gì cản trở cả – thế là chúng ta cứ thế làm **nhiều hơn**. Những lúc khác, chúng ta cần phải làm cho một thứ gì đó trở nên **tốt hơn** trước đã. Vậy nên hãy trả lời câu hỏi đó và bạn sẽ biết phải làm gì tiếp theo.
+---
 
-Chỉ khi bạn đã vắt kiệt "nhiều hơn – tốt hơn", những lợi tức thực sự mới xuất hiện từ việc làm cái **mới**. Đầu tiên, hãy bắt đầu với các vị trí hiển thị quảng cáo mới trên một nền tảng quen thuộc. Thứ hai, hãy chọn các vị trí hiển thị bạn đã quen thuộc nhưng trên một nền tảng mới. Sau đó, một khi đã nắm bắt được nền tảng mới đó, hãy áp dụng các vị trí hiển thị mới trên đó. Khi đã khai thác cạn kiệt, bạn có thể bổ sung thêm một hoạt động cốt lõi mới (**core four activity**) chồng lên trên những gì bạn đang làm hiện tại. Điều đó mang lại cho bạn cách làm đơn giản, mang tính *thực chiến* của tôi, nơi tôi biến **core four** thành **core four** phiên bản cường hóa (**on steroids**) để thu về thậm chí nhiều **Leads** hơn nữa.
+#### **Tóm Tắt: *Nhiều Hơn, Tốt Hơn, Mới Hơn* (`More, Better, New`)**
 
-###### **Kết luận**
+Trước hết, bạn làm **nhiều hơn rất nhiều** hoạt động quảng cáo đang hiệu quả cho tới khi nó “gãy”. Khi ấy, *điểm rơi rụng tiếp theo sẽ tự lộ diện*. Bạn giữ nguyên mức sản lượng cao đó trong lúc quay lại gỡ nút thắt cổ chai (`constraint`) để làm nó **tốt hơn**. Thành ra `Better` và `More` song hành với nhau hơn là tách rời. Câu hỏi đầu tiên tôi luôn tự đặt ra trước khi đầu tư vào một công ty cần thêm khách hàng là: *“Điều gì đang ngăn cản họ làm gấp 10 lần những gì họ đang làm hiện tại?”* Đôi khi chẳng có gì cản trở cả — thế là ta cứ làm **`More`**. Lúc khác, ta cần tối ưu cho **`Better`** trước. Trả lời xong câu đó, bạn sẽ biết ngay việc phải làm tiếp theo.
 
-**Quảng cáo** là *quá trình làm cho được biết đến*. Đó là những gì chúng ta làm để những người lạ biết về những thứ chúng ta bán. Giờ thì, chúng ta đã giải quyết được vấn đề "sản phẩm" bằng **Lead Magnet** (mồi nhủ khách hàng) hoặc **Core Offer** (Sản phẩm cốt lõi). Nhưng để biến họ thành những **Leads** thực sự gắn kết (**engaged leads**), bạn phải **nói cho họ biết về nó**. Vì vậy, chúng ta đã dành phần này để đi qua bốn cách duy nhất mà một cá nhân có thể quảng cáo – để người khác biết về sản phẩm của họ. Và để làm được điều đó, bạn phải đánh đổi thời gian, tiền bạc, hoặc cả hai. Khi làm vậy, bạn có thể quảng cáo tới những người đã biết bạn (khách hàng ấm - **warm**) hoặc quảng cáo tới những người hoàn toàn xa lạ (khách hàng lạnh - **cold**). Bạn có thể quảng cáo một cách công khai (**content/ads**) hoặc kín đáo (**outreach** - tiếp cận trực tiếp).
+Chỉ sau khi đã khai thác kiệt `More – Better`, lợi tức thực sự mới đến từ **`New`**. Đầu tiên là vị trí hiển thị mới trên nền tảng quen thuộc. Thứ hai là vị trí quen thuộc trên một nền tảng mới. Rồi khi đã thành thạo nền tảng mới ấy, hãy khai thác thêm các vị trí hiển thị mới trên nó. Cạn kiệt hết nữa thì bổ sung hẳn một hoạt động Bộ tứ cốt lõi mới chồng lên những gì đang chạy. Đó là cách đơn giản, *thực chiến nhất* của tôi để đẩy Bộ tứ cốt lõi lên trạng thái “tăng lực cực đại” (*on steroids*) và mang về nhiều `Leads` hơn nữa.
 
-Về việc khi nào nên làm gì? Bất cứ khi nào xây dựng một doanh nghiệp, tôi đều suy nghĩ theo cách này – sau khi tôi thực hiện **warm outreach** để tạo nguồn khách hàng ban đầu – nếu tôi có nhiều thời gian hơn tiền bạc, tôi chuyển sang đăng tải nội dung (**content**). Nếu tôi có nhiều tiền hơn thời gian, tôi chọn **cold outreach** hoặc chạy quảng cáo trả phí (**paid ads**).
+---
 
-Nhưng hãy nhớ rằng, bạn chỉ cần làm **một** phương pháp để có được những **Leads** tương tác. Vì vậy, hãy chọn lấy một cái. Sau đó, *khai thác tối đa nó* (**max it out**). Làm nhiều hơn. Làm tốt hơn. Làm cái mới. Và, tất cả các phương pháp quảng cáo sẽ bổ trợ, cộng dồn cho nhau (**compound together**). Tiền bạc, hệ thống và kinh nghiệm bạn tích lũy được từ phương pháp trước sẽ giúp bạn làm chủ phương pháp tiếp theo. Một doanh nghiệp vừa đăng tải nội dung miễn phí vừa chạy quảng cáo trả phí sẽ thu được nhiều lợi ích hơn từ cả quảng cáo *lẫn* nội dung của họ so với một doanh nghiệp chỉ làm một trong hai. Một doanh nghiệp vừa làm **cold outreach** vừa sản xuất nội dung sẽ gặt hái được nhiều hơn từ hoạt động tiếp cận lạnh *đồng thời* chăm sóc khách hàng ấm tốt hơn so với những bên chỉ làm đơn phương. Mọi sự kết hợp của bốn hoạt động cốt lõi (**core four**) đều thúc đẩy lẫn nhau theo một cách nào đó.
+#### **Kết Luận Phần III**
 
-**Và xin chia sẻ thêm một chút cá nhân, tôi đã thử qua tất cả.** Tôi xây dựng doanh nghiệp đầu tiên của mình dựa trên việc đăng tải nội dung và **warm outreach**. Tôi xây dựng chuỗi phòng tập gym của mình từ nội dung miễn phí và **paid ads**. Tôi xây dựng Gym Launch từ **paid ads** và **cold outreach**. Tôi xây dựng Prestige Labs từ các đối tác liên kết (**affiliates** - chúng ta sẽ đề cập ở Phần IV). Tôi xây dựng ALAN từ **paid ads** và **affiliates** (cũng ở Phần IV). Tôi xây dựng Acquisition.com từ việc đăng tải nội dung. Có rất nhiều con đường để thu hút **engaged leads**. Nếu bạn làm chủ được một con đường, bạn sẽ đủ sức nuôi sống bản thân đến hết cuộc đời. *Tất cả các phương pháp đều hiệu quả nếu bạn thực sự làm.*
+**Quảng cáo** là *quá trình làm cho người khác biết đến mình*. Đó là cách chúng ta nói cho người lạ biết về thứ mình bán. Chúng ta đã giải quyết bài toán “sản phẩm” bằng `Lead Magnet` hoặc `Offer`. Nhưng để biến người lạ thành `Engaged Leads`, bạn phải *kể cho họ nghe*. Vậy nên trọn vẹn Phần III đã đi qua **bốn cách duy nhất** mà một cá nhân tự mình quảng cáo được: đánh đổi thời gian, tiền bạc, hoặc cả hai. Bạn có thể quảng cáo tới người quen (`warm`) hoặc người lạ (`cold`); làm công khai (`content`/`ads`) hoặc riêng tư (`outreach`).
 
-###### **Tiếp theo**
+Nên làm cái nào khi nào? Mỗi khi gây dựng một doanh nghiệp mới, tư duy của tôi luôn như sau: sau khi làm `Warm Outreach` để tạo tệp khách hàng hạt giống đầu tiên — nếu có nhiều thời gian hơn tiền, tôi chuyển sang **`Post Content`**. Nếu có nhiều tiền hơn thời gian, tôi chọn **`Cold Outreach`** hoặc **`Paid Ads`**.
 
-Nếu bạn làm theo từng bước trong cuốn sách này, sẽ có lúc bạn thấy 24 tiếng một ngày là không đủ. Bạn sẽ chẳng thể làm thêm được gì, hay làm tốt hơn được nữa... chứ đừng nói đến chuyện triển khai cái mới! Vì vậy, trên hành trình tiến đến vùng đất của những nguồn **Leads** vô tận, bạn sẽ cần đến sự trợ giúp. Bạn cần những đồng minh. 
+Nhưng hãy nhớ: bạn chỉ cần làm **một** phương pháp thôi là đã có `Engaged Leads`. Chọn một cái rồi **khai thác kịch trần nó**: làm nhiều hơn, làm tốt hơn, làm mới. Và cả bốn phương pháp đều **cộng hưởng** với nhau. Tiền bạc, hệ thống và kinh nghiệm từ phương pháp trước sẽ giúp bạn làm chủ phương pháp sau. Một doanh nghiệp vừa đăng nội dung miễn phí vừa chạy `Paid Ads` sẽ thu về hiệu quả từ cả quảng cáo *lẫn* nội dung cao hơn bên chỉ làm một trong hai. Một doanh nghiệp vừa làm `Cold Outreach` vừa đăng nội dung sẽ đạt hiệu quả tiếp cận lạnh tốt hơn *đồng thời* chăm sóc tệp ấm tốt hơn. Mọi sự kết hợp trong Bộ tứ cốt lõi đều nâng đỡ lẫn nhau.
 
-Những người đồng minh ấy chia làm 4 nhóm khác nhau. Và vì số lượng của họ áp đảo bạn, họ chính là chìa khóa giúp bạn vươn tới đích. Giờ thì, hãy đi chiêu mộ họ thôi nào.
+**Và chia sẻ thật với bạn: tôi đã làm tất cả.** Tôi xây doanh nghiệp đầu tiên bằng đăng nội dung và `Warm Outreach`. Tôi xây chuỗi phòng gym bằng nội dung miễn phí và `Paid Ads`. Tôi xây Gym Launch bằng `Paid Ads` và `Cold Outreach`. Tôi xây Prestige Labs bằng mạng lưới đối tác liên kết (`Affiliates` — sẽ học ở Phần IV). Tôi xây ALAN bằng `Paid Ads` và `Affiliates` (cũng ở Phần IV). Tôi xây Acquisition.com bằng đăng nội dung miễn phí. Có vô số con đường để kiếm `Engaged Leads`. Làm chủ được một con đường thôi là bạn đủ sống sung túc cả đời. **Mọi phương pháp đều hiệu quả — miễn là bạn chịu làm.**
 
-_<u>OceanofPDF.com</u>_ 
+---
 
+#### **Tiếp Theo**
+
+Nếu bạn làm đúng từng bước từ đầu sách tới giờ, sẽ tới lúc bạn hết sạch giờ trong ngày. Bạn không thể làm nhiều hơn, không thể làm tốt hơn… chứ đừng nói tới mở thêm cái mới! Lúc ấy, trên hành trình tiến về miền đất của nguồn `Leads` vô tận, bạn sẽ cần sự trợ giúp. Bạn sẽ cần **đồng minh**. Những đồng minh ấy có bốn hình thái khác nhau. Và vì số lượng của họ đông hơn bạn rất nhiều, họ chính là chìa khóa đưa bạn tới đích. Nào, cùng đi chiêu mộ họ thôi!
+
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Khóa Đào Tạo Bổ Sung — Nhiều Hơn, Tốt Hơn, Mới Hơn (`More, Better, New`)**
+>
+> Đây là một trong những chủ đề tôi tâm đắc nhất về mở rộng quy mô doanh nghiệp. Các CEO trong danh mục đầu tư của chúng tôi đều đánh giá đây là một trong những khung tư duy tạo tác động mạnh mẽ nhất tôi từng trao cho họ. Nếu muốn xem video tôi trực tiếp mổ xẻ khung chiến lược này, bạn có thể nhận hoàn toàn miễn phí tại: **Acquisition.com/training/leads**. Và như thường lệ, bạn có thể quét mã QR ngay bên dưới nếu ngại gõ phím.
+
+![Quà tặng miễn phí: Khóa đào tạo bổ sung More, Better, New tại Acquisition.com/training/leads](../../assets/images/100m-leads/03-12-08.png)
+
+![Mã QR truy cập khóa đào tạo More, Better, New miễn phí tại Acquisition.com/training/leads](../../assets/images/100m-leads/03-12-09.png)
