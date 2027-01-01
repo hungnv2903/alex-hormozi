@@ -5,131 +5,110 @@ summary: Đúc kết 10 năm bài học kinh doanh cốt lõi trên một trang 
 group: 'Phần V: Bắt tay hành động (Get Started)'
 ---
 
-###### **Một Thập Kỷ Thu Nhỏ Trong Một Trang Giấy**
+### **Chương 19: Một Thập Kỷ Thu Gọn Trong Một Trang Giấy (`A Decade in a Page`)**
 
-_“Sự đơn giản chính là đỉnh cao của sự tinh tế” - Leonardo Da Vinci_
+*“Sự đơn giản là đỉnh cao của sự tinh tế.”* — Leonardo da Vinci
 
-Chúng ta đã đi qua một hành trình dài. Và tôi tin việc tổng hợp lại những gì đã học vào một nơi sẽ giúp kiến thức ngấm sâu hơn. Thế nên tôi đã phác thảo nhanh bản danh sách "trên mặt lưng khăn giấy" này để nhắc lại chúng ta đã học gì và vì sao.
+Chúng ta đã đi qua rất nhiều kiến thức. Gom mọi thứ vào một chỗ sẽ giúp thấm sâu hơn — nên tôi viết nhanh bản tóm tắt “sau mặt giấy ăn” này để nhắc lại ta đã học gì và vì sao:
 
-- 1) Cách định nghĩa lại khái niệm "lead" từ thời điểm này trở đi. Giờ thì bạn đã biết mình thực sự săn lùng thứ gì: những leads có sự tương tác thực sự (**engaged leads**), chứ không phải những chiếc lead rác.
+1. **Định nghĩa lại `Lead` từ hôm nay:** thứ bạn thực sự săn lùng là **`Engaged Leads`**, không phải danh sách liên hệ suông.
+2. **Cách biến `Leads` thành `Engaged Leads`** bằng một `Offer` hoặc `Lead Magnet` — và cách tạo ra chúng.
+3. **Bộ tứ cốt lõi (`Core Four`)** — bốn cách duy nhất để người khác biết tới thứ bạn bán:
+   - **a)** Tiếp cận người quen (`Warm Outreach`): *hỏi xem họ có biết ai không.*
+   - **b)** Đăng nội dung miễn phí (`Post Content`): *Hook – Retain – Reward. Trao đi cho tới khi họ chủ động hỏi.*
+   - **c)** Tiếp cận người lạ (`Cold Outreach`): *danh sách, cá nhân hóa, giá trị lớn thật nhanh, sản lượng lớn.*
+   - **d)** Quảng cáo trả phí (`Paid Ads`): *nhắm mục tiêu, `Call Out`, khung `What – Who – When`, `CTA`, `Client-Financed Acquisition`.*
+4. **Khuếch đại Bộ tứ cốt lõi:** **`More – Better – New` (Nhiều hơn – Tốt hơn – Mới hơn)**
+   - **a)** Điều gì ngăn bạn làm gấp 10 lần khối lượng hiện tại? Giải quyết nó.
+   - **b)** Tìm nút thắt cổ chai (`constraint`), thử nghiệm tới khi gỡ thông, rồi lại làm *nhiều hơn* tới khi gặp nút thắt kế tiếp.
+5. **Bốn nhóm `Lead Getters`:** *Khách hàng (`Customers`), Nhân sự (`Employees`), Đơn vị dịch vụ (`Agencies`), Đối tác liên kết (`Affiliates`).*
+   - **a)** Khiến khách hàng giới thiệu thêm khách hàng.
+   - **b)** Để nhân sự `Scale` quảng cáo thay bạn.
+   - **c)** Thuê `Agency` để học kỹ năng mới.
+   - **d)** Ra mắt và tích hợp mạng lưới `Affiliate`.
+6. **Quảng cáo ngoài đời thực:** *Quy tắc 100 (`Rule of 100`) và Làm đến khi đạt mục tiêu (`Open To Goal`).*
+   - **a)** Kế hoạch quảng cáo 5 bước trên một trang giấy để kéo `Leads` *ngay hôm nay*.
+7. **Bảy cấp độ nhà quảng cáo** và bức tranh cỗ máy `$100M Leads` ngoài đời thực.
 
-- 2) Cách biến leads thành **engaged leads** bằng một **Offer** hoặc **Lead Magnet**. Và cách tạo ra chúng.
+Đúng như lời hứa đầu sách, kết quả của những điều trên là lượng `Engaged Leads` **nhiều hơn, chất lượng hơn, rẻ hơn và đáng tin cậy hơn**. Mong cuốn sách này thực sự hữu dụng với bạn, giúp bạn biết cách kéo về nhiều `Leads` hơn hiện tại và xé tan màn sương bí ẩn quanh nghề kiếm khách.
 
-- 3) Bộ tứ cốt lõi (**Core Four**) - bốn con đường duy nhất để thông báo cho thế giới biết về thứ chúng ta đang bán:
-   - a) Cách tiếp cận những người đã quen biết chúng ta: _hỏi xem họ có biết ai không (**warm outreach**)_
-   - b) Cách đăng bài công khai: _thu hút (**hook**), giữ chân (**retain**), thưởng (**reward**). Cho đi cho đến khi họ phải lên tiếng hỏi mua._
-   - c) Cách tiếp cận người lạ: _danh sách, cá nhân hóa, giá trị lớn chớp nhoáng, số lượng lớn (**volume**)_
-   - d) Cách chạy **paid ads** tới người lạ: _nhắm mục tiêu, lời kêu gọi trực diện (**callouts**), mô hình What-Who-Whens, **CTAs**, khách hàng tự tài trợ chi phí mua lại (**client financed acquisition**)_
+Và vì bạn là một trong số ít người thực sự đọc tới tận trang cuối, tôi tặng bạn một món quà chia tay: **câu chuyện ngụ ngôn đã dìu tôi qua những giai đoạn khó khăn nhất.**
 
-- 4) Tối đa hóa Bộ tứ cốt lõi: _Làm nhiều hơn, tốt hơn, mới hơn (**More Better New**)_
-   - a) Điều gì đang cản trở ta làm gấp 10 lần khối lượng hiện tại? Sau đó tìm cách giải quyết điểm nghẽn đó.
-   - b) Truy lùng điểm nghẽn trong hoạt động quảng cáo. Thử nghiệm liên tục cho đến khi thông nghẽn. Tiếp tục làm _nhiều hơn_ cho đến khi một điểm nghẽn mới xuất hiện.
+---
 
-- 5) Bốn cỗ máy kiếm lead (**Four Lead Getters**): _Khách hàng, Nhân viên, Agency và Affiliates_
-   - a) Cách kích hoạt khách hàng giới thiệu khách hàng mới
-   - b) Cách để nhân viên tự scale quảng cáo thay bạn
-   - c) Cách "bắt tay" agency để lĩnh hội những kỹ năng mới
-   - d) Cách tung ra và tích hợp mạng lưới affiliates
+#### **Viên Xúc Xắc Nhiều Mặt (`The Many Sided Die`)**
 
-- 6) Khi thực chiến quảng cáo ngoài đời thực: _Quy tắc 100 và Mở để Chạm Mục Tiêu (**Open to Goal**)_
-   - a) Kế hoạch quảng cáo 5 bước trên một trang giấy để hốt leads _ngay lập tức_.
+![Hình vẽ minh họa viên xúc xắc nhiều mặt](../../assets/images/100m-leads/05-19-00.png)
 
-- 7) Bảy cấp độ nhà quảng cáo và cỗ máy _$100M leads_ bằng xương bằng thịt.
+Hãy tưởng tượng bạn và một người bạn cùng chơi trò tung xúc xắc. Mỗi người cầm một viên: một viên có **20 mặt**, viên kia có **200 mặt**. Trên mỗi viên chỉ có **duy nhất một mặt xanh**, tất cả các mặt còn lại đều là **màu đỏ**.
 
-Đúng như cam kết ban đầu, thành quả của những gạch đầu dòng này là lượng **engaged leads** nhiều hơn, chất lượng hơn, rẻ hơn và uy tín hơn. Tôi kỳ vọng cuốn sách này mang lại giá trị thực tiễn cho bạn. Mong rằng sau khi khép lại những trang này, bạn đã nắm được cách tự tay bẫy về nhiều leads hơn hiện tại. Và hy vọng tôi đã vén tấm màn bí mật đằng sau nghệ thuật săn lead.
+Mục tiêu rất đơn giản: ***tung ra mặt xanh nhiều nhất có thể.***
 
-Thêm nữa, vì bạn là một trong số ít những người dám đọc đến tận trang cuối cùng, tôi muốn gửi tặng bạn món quà chia tay: một ngụ ngôn đã vực tôi dậy qua những giai đoạn đen tối nhất cuộc đời.
+Luật chơi:
+- *Bạn không nhìn thấy viên xúc xắc có bao nhiêu mặt — chỉ thấy lần tung ra đỏ hay xanh.*
+- *Nếu tung ra **xanh**: một mặt đỏ trên xúc xắc sẽ **chuyển thành xanh**, và bạn được tung tiếp.*
+- *Nếu tung ra **đỏ**: không có gì xảy ra, và bạn vẫn được tung tiếp.*
+- *Trò chơi chỉ kết thúc khi bạn **dừng tung**. Và nếu dừng tung, bạn **thua**.*
 
-###### **Con Xúc Sắc Nhiều Mặt**
+##### **Bạn sẽ làm gì?**
 
-Hãy tưởng tượng bạn và một người bạn đang chơi một trò chơi tung xúc sắc. Mỗi người được phát một con xúc sắc. Một con có 20 mặt. Con kia có tới 200 mặt. Trên mỗi con, chỉ có duy nhất một mặt màu xanh. Tất cả các mặt còn lại đều là màu đỏ.
+*Bạn cứ tung tiếp.* Tung ra đỏ → nhặt lên tung tiếp. Thấy người khác tung ra xanh → nhặt lên tung tiếp. Chính bạn tung ra xanh → nhặt lên tung tiếp. Trong đầu chỉ vang đúng một câu: *“Càng tung nhiều, càng ra nhiều mặt xanh.”* Ban đầu thi thoảng mới trúng xanh một lần. Nhưng càng nhiều mặt đỏ hóa xanh, tỷ lệ trúng càng dày. Đủ số lần tung, trúng xanh trở thành *quy luật* chứ không còn là ngoại lệ nữa.
 
-Mục tiêu của trò chơi rất đơn giản: _Tung ra mặt xanh nhiều nhất có thể._
+##### **Còn người bạn của bạn làm gì?**
 
-Luật chơi như sau:
+Cậu ấy tung vài lần toàn dính đỏ. Thấy bạn tung ra xanh, cậu ta liền càu nhàu chắc xúc xắc của bạn ít mặt hơn — lý do *duy nhất* khiến bạn trúng xanh trước cậu ta. Có thể đúng thế, nhưng bạn cũng đã tung nhiều hơn cậu ta cả đống lần mà!
 
-- _Bạn không biết mình có bao nhiêu mặt. Bạn chỉ biết mình tung ra màu đỏ hay màu xanh._
+Cậu ta bực bội tung thêm vài lượt nữa và cũng trúng một mặt xanh — nhưng lại than mất thời gian quá lâu. Cậu ta dành nhiều thời gian soi bạn và kêu ca hơn là thực sự chơi. Trong khi đó, bạn đã bước vào **chuỗi xanh liên tiếp**. *“Sướng thế, dễ ăn quá! Lần nào cũng xanh! Trò này gian lận rồi, chơi làm gì nữa?”* — nói xong cậu ta **bỏ cuộc.**
 
-- _Nếu bạn tung ra màu xanh – Một trong những mặt đỏ của bạn sẽ chuyển thành màu xanh, và bạn được tung tiếp._
+---
 
-_Nếu bạn tung ra màu đỏ – Không có chuyện gì xảy ra, và bạn được tung tiếp._
+Vậy rốt cuộc ai cầm viên 20 mặt, ai cầm viên 200 mặt? Nếu hiểu trò chơi, bạn sẽ thấy: một khi tung đủ số lần, ***viên xúc xắc bạn được phát chẳng quan trọng chút nào.***
 
-_Trò chơi kết thúc khi bạn dừng tung. Và nếu bạn dừng tung, bạn thua._
+- Viên ít mặt có thể ra xanh sớm hơn.
+- Viên nhiều mặt có thể ra xanh muộn hơn.
+- Nhưng viên xúc xắc nào có mặt xanh thì *luôn có cơ hội ra xanh*… **miễn là bạn chịu tung nó.**
 
-###### <u>Bạn làm gì?</u>
+Ai trong chúng ta cũng được phát một viên xúc xắc nhiều mặt. Nhìn sang người khác, bạn chẳng hề biết đó là lần tung thứ **`100`** hay lần thứ **`100,000`** của họ. Bạn không biết lúc mới bắt đầu họ tệ cỡ nào — bạn chỉ thấy họ giỏi thế nào *ở hiện tại*. Nhưng nếu hiểu luật chơi, bạn cũng biết điều đó chẳng quan trọng.
 
-_Bạn tiếp tục tung._ Khi tung ra màu đỏ, bạn nhặt con xúc sắc lên và tung lại. Khi người khác tung ra màu xanh, bạn nhặt con xúc sắc của mình lên và tung lại. Khi chính bạn tung ra màu xanh, bạn nhặt con xúc sắc lên và tung lại. Bạn cứ lặp đi lặp lai trong đầu một câu duy nhất: "Càng tung nhiều, càng trúng nhiều mặt xanh." Ban đầu, lâu lâu bạn mới tung trúng màu xanh một lần. Nhưng khi ngày càng có nhiều mặt đỏ chuyển thành màu xanh, tỷ lệ trúng sẽ dày hơn. Chỉ cần tung đủ nhiều, việc ra mặt xanh sẽ trở thành quy luật chứ không phải ngoại lệ.
+Học quảng cáo y hệt trò tung xúc xắc nhiều mặt này. Bạn không thể biết hiệu quả hay không trước khi thử. Ban đầu khả năng cao là toàn tung ra đỏ. Nhưng đủ số lần thử, **chắc chắn bạn sẽ tung trúng xanh.** Càng làm nhiều càng dễ hơn. Bất kể có bao nhiêu đối thủ hay xúc xắc bao nhiêu mặt, chỉ có **hai điều chắc chắn tuyệt đối**:
 
-###### <u>Còn người bạn của bạn thì sao?</u>
+1. **Tung càng nhiều, bạn càng giỏi.**
+2. **Nếu bỏ cuộc, bạn chắc chắn thua.**
 
-Cậu ấy tung vài lần và lần nào cũng dính màu đỏ. Cậu ta thấy bạn tung ra mặt xanh liền phàn nàn rằng chắc chắn xúc sắc của bạn có ít mặt hơn. Cậu ấy tự suy diễn, đó là _cách duy nhất_ để bạn có thể ra mặt xanh trước cậu ta. Và mặc dù đúng là bạn ra mặt xanh trước, nhưng bạn cũng đã tung nhiều hơn cậu ta rất nhiều lần. Vậy thực tế là gì?
+Đây là lời hứa cuối cùng của tôi dành cho bạn:
 
-Dù thế nào đi nữa, cậu ta bực bội tung thêm vài lần nữa và cũng trúng được một mặt xanh. Nhưng rồi cậu ta lại bắt đầu lằn nhằn về việc tốn quá nhiều thời gian. Cậu ta dành phần lớn thời gian để nhìn bạn và phàn nàn thay vì thực sự chơi. Trong khi đó, bạn đã bước vào chuỗi thắng liên tiếp. _Cậu thì sướng rồi, mọi thứ dễ dàng quá nhỉ_, cậu ta tự nhủ. _Lần nào cậu cũng ra màu xanh! Trò chơi này bịp bợm, chơi bời gì nữa?_ Cậu ta bỏ cuộc.
+> **Bạn không thể thua nếu bạn không bỏ cuộc.**
 
-***
+---
 
-Vậy ai là người cầm con xúc sắc 20 mặt? Ai cầm con xúc sắc 200 mặt? Nếu bạn thực sự hiểu trò chơi này, bạn sẽ nhận ra một khi đã tung đủ số lần, _<u>con xúc sắc bạn được phát hoàn toàn không quan trọng.</u>_
+#### **Quà Tặng Miễn Phí & Lời Kêu Gọi Hành Động (`Free Goodies: Calls To Action`)**
 
-- Con xúc sắc ít mặt hơn có thể ra màu xanh sớm hơn.
+*Đã miễn phí thì phải lấy hết!*
 
-- Con xúc sắc nhiều mặt hơn có thể ra màu xanh muộn hơn.
+![Lộ trình sách $100M Leads — Bạn đang ở chặng cuối: Bonus — Calls To Action](../../assets/images/100m-leads/05-19-01.png)
 
-- Nhưng, một con xúc sắc có mặt xanh thì _luôn luôn_ có cơ hội ra màu xanh… _miễn là bạn chịu tung nó._
+Tiến sĩ Kashey (biên tập viên của tôi) và tôi đã bỏ ra hơn **`3,500` giờ** cho cuốn sách này — viết hơn **`650` trang**, qua **`19` bản thảo** khác nhau, chắt lọc từ **`127` trang** sơ đồ vẽ tay để giữ lại đúng phần cốt lõi nhất. Tôi chỉ mong cuốn sách này giúp bạn xây dựng doanh nghiệp trong mơ của mình.
 
-Con xúc sắc nào rồi cũng sẽ chạm đến chuỗi thắng (mặt xanh) của riêng mình nếu được tung đủ số lần.
+Nhìn lại cuộc đời, những cuốn sách này sẽ nằm trong số điều tôi tự hào nhất. Tôi sẽ không thể viết nhiệt huyết đến vậy nếu nghĩ chẳng ai đọc. Sự ủng hộ tích cực của bạn tạo nên khác biệt rất lớn. Từ tận đáy lòng, cảm ơn bạn đã cho tôi cơ hội làm công việc mình thấy có ý nghĩa. Tôi mãi mãi biết ơn.
 
-Tất cả chúng ta đều được phát một con xúc sắc vô số mặt. Và nhìn sang những người chơi khác, bạn hoàn toàn không thể biết đó là lần tung thứ 100 hay lần thứ 100.000 của họ. Bạn không biết những người chơi khác "cừ" ra sao khi họ bắt đầu, bạn chỉ có thể thấy họ đang làm tốt thế nào _ở hiện tại_. Nhưng, nếu bạn hiểu rõ luật chơi, bạn cũng sẽ biết rằng _điều đó chẳng có nghĩa lý gì._
+Nếu bạn mới gia nhập cộng đồng **`#mozination`**: chào mừng! Chúng ta tin vào tham vọng lớn đi đôi với sự hào phóng và kiên nhẫn. Mục tiêu cá nhân của tôi là: *ra đi khi không còn gì giữ lại chưa trao đi.*
 
-Một vài người bắt đầu chơi từ sớm. Những người khác bắt đầu muộn hơn nhiều. Số còn lại thì ngồi ngoài lề đường và càu nhàu về việc những người kia quá may mắn. Chắc là vậy thật, nhưng họ may mắn hơn vì họ chịu chơi. Và khi họ tung phải màu đỏ – chuyện chắc chắn sẽ xảy ra – họ không bỏ cuộc. Họ tiếp tục tung.
+Thêm vài món quà cuối cùng dành cho bạn:
 
-Học cách chạy quảng cáo cũng giống như trò chơi xúc sắc nhiều mặt này vậy. Bạn sẽ không bao giờ biết nó có hiệu quả hay không cho đến khi thực sự thử nghiệm. Và khi bắt đầu làm Paid Ads, khả năng cao là bạn sẽ dính toàn màu đỏ trong những lần tung đầu tiên. Nhưng nếu bạn cố gắng đủ số lần, _bạn chắc chắn sẽ trúng mặt xanh_. Và _khi_ nó đã chạy ra đơn, bạn sẽ có cơ hội cao hơn để làm cho nó _tiếp tục_ hiệu quả. Càng làm nhiều, mọi thứ càng trở nên dễ dàng hơn. Bạn bắt đầu thấu hiểu quy luật của trò chơi. Bất kể có bao nhiêu đối thủ hay con xúc sắc bạn cầm trên tay có bao nhiêu mặt, bạn chỉ cần nhớ hai chân lý bất biến:
+1. **Nếu còn loay hoay không biết *bán cho ai*:** tôi có phát hành một chương tặng kèm mang tên *“Your First Avatar”* (Chân dung khách hàng đầu tiên của bạn). Tải miễn phí tại **Acquisition.com/avatar**.
+2. **Nếu còn loay hoay không biết *bán cái gì*:** tìm *“Alex Hormozi”* và cuốn **`$100M Offers`** trên Amazon hoặc các nhà sách — bản điện tử luôn để mức giá rẻ nhất nền tảng cho phép.
+3. **Nếu gặp khó trong việc *khiến khách mua hàng*:** cuốn sách tiếp theo của tôi bàn về thuyết phục và bán hàng (`$100M Sales` hoặc `Persuasion`). Cứ tìm tên tôi để xem đã xuất bản chưa.
+4. **Nếu muốn làm việc tại `Acquisition.com`** hoặc các công ty trong danh mục: chúng tôi rất thích tuyển từ `#mozination`. Xem toàn bộ vị trí đang mở tại **Acquisition.com/careers/open-jobs**.
+5. **Nếu doanh nghiệp bạn đạt `EBITDA` (lợi nhuận) trên `$1,000,000`/năm:** chúng tôi rất muốn đầu tư giúp bạn `Scale` nhanh hơn vì tránh được hết các lỗi tôi từng vấp. Gửi thông tin nhanh gọn tại **Acquisition.com**.
+6. **Tải toàn bộ tài liệu và video đào tạo miễn phí** đi kèm cuốn sách này tại: **Acquisition.com/training/leads**.
+7. **Nếu thích nghe podcast:** podcast của tôi nằm trong top 5 khởi nghiệp và top 15 kinh doanh tại Mỹ. Tìm *“Alex Hormozi”* trên mọi ứng dụng hoặc truy cập **Acquisition.com/podcast**.
+8. **Nếu thích xem video dài:** chúng tôi dồn rất nhiều nguồn lực làm video đào tạo miễn phí chất lượng hơn cả khóa học trả phí — tìm *“Alex Hormozi”* trên YouTube.
+9. **Nếu thích video ngắn:** xem nội dung cô đọng ra đều mỗi ngày tại **Acquisition.com/media**.
 
-- 1) Bạn tung càng nhiều, bạn càng giỏi lên.
+Và cuối cùng, xin cảm ơn bạn thêm lần nữa. Hãy là người cho đi hào phóng và **chia sẻ cuốn sách này tới các doanh nhân khác bằng cách để lại một bài đánh giá (`review`)**. Điều đó cực kỳ ý nghĩa với tôi. Tôi đang gửi nguồn năng lượng xây dựng doanh nghiệp từ chính chiếc bàn làm việc của mình — tôi ngồi ở đó suốt nên năng lượng nhiều lắm đấy! Chúc cho khát vọng của bạn luôn lớn hơn mọi chướng ngại.
 
-- 2) Nếu bạn bỏ cuộc, bạn cầm chắc phần thua.
+Hẹn sớm gặp bạn và doanh nghiệp của bạn. *Ad astra* *(Hướng tới những vì sao).*
 
-Thế nên, đây là lời hứa cuối cùng của tôi dành cho bạn:
+![Chữ ký tay của Alex Hormozi](../../assets/images/100m-leads/05-19-02.png)
 
-##### **<u>Bạn sẽ không thể thua nếu bạn không bỏ cuộc.</u>**
-
-_<u>OceanofPDF.com</u>_
-
-#### **Quà tặng miễn phí: Lời kêu gọi hành động (Call To Action)**
-
-_Cái gì miễn phí là cứ phải nhận hết!_
-
-Tôi sắp sửa tặng bạn cả đống thứ hay ho đây – nên hãy nán lại một chút nhé.
-
-Tiến sĩ Kashey (biên tập viên của tôi) và tôi đã dành hơn 3.500 giờ cho cuốn sách này. Chúng tôi đã viết hơn 650 trang và trải qua 19 bản thảo với các góc nhìn, chủ đề và trọng tâm khác nhau. Nhưng cuối cùng, qua bao lần chắt lọc, chỉ những cốt lõi "phải-biết" mới được giữ lại. Chúng tôi đã duyệt qua 127 trang bản vẽ tay để chọn ra những mô hình xuất sắc nhất đưa vào sách. Nói tóm lại – tôi hy vọng tác phẩm này sẽ giúp bạn xây dựng được doanh nghiệp trong mơ của mình.
-
-Khi nhìn lại cuộc đời mình, những cuốn sách này sẽ luôn là điều khiến tôi cảm thấy tự hào nhất. Tôi sẽ không thể viết với tất cả nhiệt huyết ấy nếu tôi nghĩ sẽ chẳng có ai đọc nó. Và dẫu tôi vẫn luôn nỗ lực để trở thành một người có thể làm việc hết mình bất kể thiên hạ có quan tâm hay không, thì thú thật là tôi vẫn chưa đạt đến cảnh giới đó. Sự ủng hộ và năng lượng tích cực của bạn thực sự tạo nên sự khác biệt rất lớn đối với tôi. Vì vậy, từ tận đáy lòng, cảm ơn bạn đã cho phép tôi được làm công việc mà tôi thấy có ý nghĩa này. Tôi mãi mãi biết ơn vì điều đó.
-
-Nếu bạn là thành viên mới của cộng đồng #mozination, chào mừng bạn. Chúng ta tin vào những hoài bão lớn lao, và đi kèm với hoài bão đó là sự cho đi cùng tính kiên nhẫn. Và với tinh thần hào phóng ấy, tôi có một mục tiêu cá nhân: _ra đi khi không còn gì để cất giấu hay trao lại nữa_.
-
-Thế nên, nếu bạn vẫn đang đồng hành cùng tôi ở đây, xin cảm ơn bạn. Tôi muốn gửi tặng thêm cho bạn một vài món quà nữa:
-
-- 1) **Nếu bạn đangật lộn để tìm ra** **<u>khách hàng mục tiêu là ai</u>** , tôi đã phát hành một chương mang tên "Chân dung khách hàng đầu tiên của bạn" (Your First Avatar) nằm giữa cuốn sách này và cuốn trước. Hãy coi nó như một bài hát "single" trích từ một album âm nhạc vậy. Bạn có thể nhận nó miễn phí tại **<u>Acquisition.com/avatar.</u>** Chỉ cần điền email của bạn và chúng tôi sẽ gửi nó sang ngay.
-
-- 2) **Nếu bạn đang đau đầu không biết nên bán cái gì** , bạn có thể lên Amazon hoặc bất kỳ hiệu sách nào và tìm từ khóa "Alex Hormozi" cùng cuốn $100M Offers. Nó sẽ chỉ cho bạn hướng đi đúng đắn. Phiên bản kỹ thuật số được bán với mức giá rẻ nhất mà nền tảng cho phép tôi niêm yết dưới dạng một cuốn sách.
-
-- 3) **Nếu bạn đang gặp khó khăn trong việc thuyết phục người khác mua hàng, cuốn sách tiếp theo của tôi sẽ viết về nghệ thuật thuyết phục và bán hàng (Persuasion & Sales).** Nó có thể đã ra mắt hoặc chưa tính đến thời điểm bạn đọc những dòng này. Nó sẽ có tên là $100M Sales _hoặc_ Persuasion. Tôi vẫn chưa quyết định xong. Nhưng bạn cứ tìm tên tôi để xem có đầu sách nào khác đã xuất bản vào lúc bạn đọc cuốn này không nhé.
-
-- 4) **Nếu bạn muốn làm việc tại Acquisition.com** hoặc tại một trong các công ty trong danh mục đầu tư của chúng tôi – chúng tôi cực kỳ thích tuyển dụng những nhân sự thuộc cộng đồng #mozination. Chúng tôi thích làm điều này vì chúng tôi nhận ra khoản đầu tư sinh lời tốt nhất chính là đầu tư vào những con người tuyệt vời. Hãy truy cập **<u>Acquisition.com/careers/open-jobs</u>** <u>, bạn có thể xem</u> toàn bộ các vị trí đang tuyển dụng tại tất cả các công ty và hệ sinh thái của chúng tôi.
-
-- 5) **Nếu công ty của bạn đang đạt mức EBITDA (lợi nhuận trước thuế, lãi vay và khấu hao) trên 1 triệu USD** , chúng tôi rất muốn đầu tư vào doanh nghiệp của bạn để giúp bạn bứt phá quy mô (scale). Thật là một niềm hạnh phúc lớn lao khi biết rằng các công ty trong danh mục đầu tư của chúng tôi đã phát triển lớn mạnh và nhanh hơn doanh nghiệp của tôi rất nhiều _vì họ đã tránh được những sai lầm mà tôi từng vấp phải_. Nếu bạn muốn chúng tôi "soi" thử bộ máy bên trong xem có thể hỗ trợ gì không, hãy ghé thăm **<u>Acquisition.com</u>** <u>. Việc gửi thông tin rất nhanh chóng và</u> dễ dàng.
-
-- 6) Để nhận các tài liệu sách tải về miễn phí và các khóa huấn luyện qua video đi kèm cuốn sách này, hãy truy cập <u>Acquisition.com/training/leads.</u>
-
-- 7) **Nếu bạn thích nghe podcast và muốn nghe thêm nhiều nội dung hữu ích**, podcast của tôi (tính đến thời điểm viết sách này) hiện nằm trong top 5 về khởi nghiệp và top 15 về kinh doanh tại Mỹ. Bạn có thể tìm nghe bằng cách gõ từ khóa “Alex Hormozi” trên bất kỳ nền tảng podcast nào, hoặc truy cập **<u>Acquisition.com/podcast</u>**. Tại đây, tôi chia sẻ những câu chuyện thực tế thú vị, những bài học giá trị và các mô hình tư duy cốt lõi mà tôi áp dụng mỗi ngày. 
-
-- 8) **Nếu bạn thích xem video**, chúng tôi đã đầu tư rất nhiều nguồn lực vào các chương trình đào tạo miễn phí dành cho tất cả mọi người. Mục tiêu của chúng tôi là làm cho nó vượt trội hơn bất kỳ khóa học trả phí nào ngoài kia, và tôi sẽ để bạn tự quyết định xem chúng tôi có làm được điều đó hay không. Bạn có thể tìm xem video trên YouTube hoặc các nền tảng video khác bằng cách tìm kiếm “Alex Hormozi”. 
-
-- 9) **Và nếu bạn thích video ngắn (short-form video)**, hãy ghé qua xem các nội dung "ăn liền" được chúng tôi sản xuất đều đặn mỗi ngày tại **<u>Acquisition.com/media</u>**. Bạn sẽ thấy toàn bộ các kênh chúng tôi đang có mặt và có thể chọn theo dõi nền tảng mình yêu thích nhất. 
-
-Cuối cùng, một lần nữa xin cảm ơn bạn. Hãy là một người cho đi hào phóng và **giúp tôi chia sẻ cuốn sách này đến các doanh nhân khác bằng cách để lại một bài đánh giá**. Điều đó có ý nghĩa vô cùng lớn với tôi. Tôi đang gửi đến bạn nguồn năng lượng mạnh mẽ để xây dựng và phát triển doanh nghiệp từ chính chiếc bàn làm việc của mình—nơi tôi dành phần lớn thời gian ngồi đó, nên năng lượng ấy chắc chắn sẽ không hề ít chút nào. Chúc cho khát vọng của bạn luôn lớn hơn mọi chướng ngại vật trên đường đi. 
-
-Hy vọng có dịp sớm được gặp bạn và doanh nghiệp của bạn. Ad astra (Hướng tới những vì sao). 
-
-Alex Hormozi, Nhà sáng lập, Acquisition.com 
-
-_<u>OceanofPDF.com</u>_
+**Alex Hormozi**, Nhà sáng lập `Acquisition.com`

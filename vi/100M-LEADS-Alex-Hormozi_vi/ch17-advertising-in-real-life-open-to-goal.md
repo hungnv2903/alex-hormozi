@@ -5,213 +5,216 @@ summary: Mở đầu Phần V, nâng cấp Quy tắc 100 thành kỷ luật làm
 group: 'Phần V: Bắt tay hành động (Get Started)'
 ---
 
-#### **Phần V: Bắt đầu** 
+## **Phần V: Bắt Tay Hành Động (`Get Started`)**
 
-_“Đó chưa phải là hồi kết. Thậm chí đó còn chẳng phải là khởi điểm của hồi kết. Nhưng có lẽ, đó là hồi kết của sự khởi đầu.”_ 
+*“Đây chưa phải hồi kết. Thậm chí chưa phải khởi đầu của hồi kết. Nhưng có lẽ, đây là hồi kết của sự khởi đầu.”* — Winston Churchill
 
-_-Winston Churchill_ 
+![Lộ trình sách $100M Leads — Bạn đang ở Phần V: Get Started (Kế hoạch, Lộ trình, Con xúc xắc nhiều mặt)](../../assets/images/100m-leads/05-00-00.png)
 
-_Tháng 6 năm 2017. Ba tháng sau khi chúng tôi mất trắng tất cả – một lần nữa, và chuyển đổi mô hình Gym Launch sang hình thức cấp phép bản quyền (licensing)._ 
+*Tháng 6 năm 2017. Ba tháng sau khi chúng tôi lại mất trắng tất cả lần nữa, và chuyển `Gym Launch` sang mô hình cấp phép bản quyền (`licensing`).*
 
-“Này Leila, em nghĩ sao về cái này?” Tôi hỏi. 
+*“Này Leila, em nghĩ sao về cái này?”* — tôi hỏi.
 
-“Gì thế anh?” 
+*“Gì thế anh?”*
 
-Tôi đưa điện thoại cho cô ấy. 
+Tôi đưa điện thoại cho cô ấy.
 
-_Vợ chồng anh chị Hormozi thân mến, chúng tôi trân trọng kính mời anh chị tham gia một sự kiện riêng tư dành cho các doanh nhân có doanh thu từ tám con số trở lên. Hãy cho tôi biết nếu anh chị quan tâm nhé._ 
+*“Thân gửi anh chị Hormozi, chúng tôi trân trọng mời anh chị tham dự buổi gặp mặt riêng tư dành cho các doanh nhân đạt doanh thu tám con số trở lên. Báo tôi biết nếu anh chị quan tâm nhé.”*
 
-“Nghe hay phết” cô ấy nói. “...nhưng doanh thu mình đã đạt mức tám con số đâu anh?” 
+*“Nghe xịn đấy,”* cô ấy nói. *“… nhưng mình đã kiếm tới tám con số đâu anh?”*
 
-Tôi làm bộ như không nghe thấy. “Em có muốn đi không?” 
+Tôi vờ như không nghe thấy. *“Em có muốn đi không?”*
 
-“Chắc chắn rồi. Nó có bao gồm trong phí cố vấn của chúng ta không?” 
+*“Có chứ. Khoản này có nằm trong phí cố vấn không anh?”*
 
-“Đợi tí, anh hỏi lại xem.” 
+*“Đợi tí, anh hỏi.”*
 
-Một email phản hồi tới ngay sau đó: 
+Email phản hồi tới ngay sau đó:
 
-_Không, đây là khoản phí phát sinh. Đây là sự kiện diễn ra trong hai ngày, giới hạn mười người tại một khu nghỉ dưỡng riêng tư._ 
+*“Không, đây là khoản phí riêng. Sự kiện hai ngày, giới hạn 10 người tại một khu nghỉ dưỡng biệt lập.”*
 
-“Dẹp” tôi nói. 
+*“Không có bao gồm rồi,”* tôi bảo.
 
-“Hừm. Mình kham nổi tiền đi không ta?” _Đau ví thật._ 
+*“Hừm. Mình kham nổi tiền đi không?”* *Đau thật.*
 
-“Ai quan tâm chứ? Chúng ta không thể không đi được.” 
+*“Quan tâm làm gì? Ta không kham nổi việc **không** đi.”*
 
-_10 ngày, một chuyến bay dài, và một cú lái xe ngắn ngủi sau đó…_ 
+*10 ngày, một chuyến bay dài và một chặng lái xe ngắn sau đó…*
 
-Chúng tôi đã đến nơi. Buổi gặp mặt của những “đứa trẻ ngầu lòi”. Tôi chỉ có duy nhất một mục tiêu: mang lại càng nhiều giá trị càng tốt cho tất cả mọi người có mặt trong phòng. Nhưng ngay khoảnh khắc bước chân vào cửa, tôi biết mình hoàn hảo "lệch pha" so với đẳng cấp ở đây. Tôi nhận ra hầu như tất cả mọi người. Họ là những nhân vật đình đám trong giới quảng cáo. 
+Chúng tôi đã có mặt. Buổi họp mặt của “những đứa trẻ ngầu lòi”. Tôi chỉ mang đúng một mục tiêu: trao đi nhiều giá trị nhất có thể cho mọi người trong phòng. Nhưng ngay giây phút bước qua cửa, tôi biết mình lệch hẳn đẳng cấp. Tôi nhận ra gần như tất cả họ — toàn những cái tên nổi đình nổi đám trong giới quảng cáo.
 
-Họ từng diễn thuyết tại những sân khấu khổng lồ. Ký tặng mỏi tay. Kiếm hàng triệu đô. Còn tôi thì sao? Tôi không phải là một doanh nhân tám con số. Tôi chỉ là một thằng nhóc đến từ Baltimore, đang bỏ tiền ra để hít chung bầu không khí với họ mà thôi. 
+Họ diễn thuyết trên những sân khấu lớn, ký tặng người hâm mộ, kiếm hàng triệu đô. Còn tôi? Tôi chưa phải doanh nhân tám con số. Tôi chỉ là thằng nhóc đến từ Baltimore bỏ tiền ra hít chung bầu không khí với họ thôi.
 
-Khi mọi người đã ổn định chỗ ngồi, chúng tôi có một buổi trao đổi ngắn về nội dung hành chính rồi nhanh chóng bước vào vấn đề chính. Cách làm việc này đối lập hoàn toàn với những sân khấu hoành tráng, hệ thống âm thanh bùng nổ, đèn chớp nhoáng và những màn kịch tính thường thấy ở các sự kiện "thực thụ". 
+Ổn định chỗ ngồi xong, cả nhóm trao đổi nhanh vài thủ tục rồi vào thẳng việc — đối lập hoàn toàn với mấy sân khấu rầm rộ, đèn chớp loa gào thường thấy ở các sự kiện “bình thường”.
 
-Diễn giả đầu tiên đã sẵn sàng. Anh ta buộc tóc búi củ tỏi kiểu nam (‘man bun’) và mặc đồ yoga rộng thùng thình. Trông anh ta chẳng khác gì một tên hippie. Nhưng rồi, anh ta mở đầu bằng tuyên bố mình *chỉ* kiếm được 3.000.000 USD mỗi tháng… *đùa đấy à!?* Tôi cảm thấy mình chẳng khác nào một kẻ lừa đảo. Những con số được anh ta thốt ra với thái độ dửng dưng như không khiến tôi chết trân. *Làm thế nào mà khả thi được cơ chứ?* 
+Diễn giả đầu tiên bước lên. Anh ta búi tóc `man bun`, mặc đồ rộng kiểu tập yoga, trông y hệt dân *hippie*. Vậy mà câu mở đầu anh ta buông ra là: công ty mình *chỉ* đang kiếm **`$3,000,000` mỗi tháng**… *Thật không đấy!?* Tôi thấy mình như kẻ mạo danh. Con số ấy được nói ra nhẹ tênh khiến đầu tôi nổ tung. *Sao có thể như thế được?*
 
-Anh ta tiếp tục bài diễn thuyết của mình bằng đủ mọi thuật ngữ kinh doanh, quảng cáo và công nghệ phức tạp. Anh ta chỉ vào những biểu đồ và đồ thị chóng cả mặt. Tôi đến đây để học thêm về quảng cáo, nhưng lại thấy mình ngày càng ngu ngốc hơn sau mỗi giây trôi qua. Tôi chỉ nhận ra đủ số từ để hiểu rằng mình chẳng biết mẹ gì về chúng cả. Bài thuyết trình của anh ta vượt xa tầm hiểu của tôi. Tôi bắt đầu túa mồ hôi hột. Leila siết chặt tay tôi. Cả hai chúng tôi đều cảm thấy áp lực và hoàn toàn đuối sức. 
+Anh ta tiếp tục bắn hàng tràng thuật ngữ kinh doanh, quảng cáo, công nghệ rồi chỉ vào những biểu đồ chóng mặt. Tôi tới đây để học quảng cáo mà càng nghe càng thấy mình ngu đi từng giây. Tôi nhận ra vừa đủ từ để hiểu rằng mình chẳng biết quái gì cả. Bài nói vượt hẳn tầm tôi. Mồ hôi lạnh túa ra. Leila nắm chặt tay tôi. Cả hai đều căng thẳng và choáng ngợp.
 
-Anh ta kết thúc bài chia sẻ và cuối cùng cũng mở phiên hỏi đáp (Q&A). *Tuyệt vời.* Nhưng các câu hỏi đặt ra vẫn ở cái tầm cao ngất ngưởng y như bài thuyết trình của anh ta. *Xong đời, mình vẫn tiêu đời rồi.* Lúc ấy, một giọng nói ngập ngừng vang lên: “Ờ thì… Thế anh đang tham gia các khóa học nào để học được mấy thứ này vậy?” *Đúng ý tôi rồi đây.* Tôi nhoài người về phía trước. Tay lăm lăm cây bút. Câu trả lời của anh ta đã thay đổi cuộc đời tôi: 
+Cuối cùng anh ta cũng mở phần hỏi đáp (`Q&A`). *Tuyệt vời.* Nhưng các câu hỏi vẫn ở cái tầm trên mây y hệt bài nói. *Thôi xong, tiêu rồi.* Rồi bỗng một giọng run run cất lên: *“Ờ… thế anh đang học khóa học nào để biết hết mấy thứ đó vậy?”* *Trúng tim đen rồi đây!* Tôi nhoài người tới trước, bút cầm sẵn trên tay. Câu trả lời của anh ta đã thay đổi cả cuộc đời tôi:
 
-“Đến thời điểm này, tôi chẳng mong đợi học được điều gì mới từ các khóa học nữa. Tôi buộc phải học qua hành động. Và tôi ‘hành động’ bằng cách trích một phần doanh thu của mình để thử nghiệm các chiến dịch mới, kênh mới, trang landing page mới, hoặc đơn giản là những ý tưởng điên rồ. Và tôi rút ra bài học sau mỗi lần thử nghiệm, thế nên số tiền đó hoàn toàn xứng đáng. Bất cứ khi nào một trong những thử nghiệm này mang lại chiến thắng – và *chắc chắn* là có – thì đó là một cú hích lớn. Tôi học được một điều tuyệt vời và kiếm được nhiều tiền hơn gấp bội số tiền đã bỏ ra. Nó nâng tầm doanh nghiệp của tôi và quan trọng hơn hết là nâng tầm chính bản thân tôi. Vậy nên, cho dù là 1%, 5%, hay 10%, hãy trích *một phần ngân sách quảng cáo của bạn* sang một bên để thử những cái mới mà không cần kỳ vọng phải thu lời ngay lập tức. Hãy coi đó là khoản đầu tư cho giáo dục của chính mình.” 
+> *“Tới mức này tôi chẳng mong học được gì mới từ các khóa học nữa. Tôi phải **học qua hành động**. Và tôi hành động bằng cách **trích một phần trăm doanh thu** để thử nghiệm chiến dịch mới, kênh mới, trang mới, hay thậm chí những ý tưởng điên rồ. Lần thử nào tôi cũng học được điều gì đó, nên tiền bỏ ra rất đáng. Hễ một thử nghiệm trúng lớn — và chắc chắn sẽ có cái trúng — đó là bước ngoặt khổng lồ. Tôi học được thứ cực hay và kiếm lại gấp nhiều lần số đã chi. Nó nâng tầm doanh nghiệp và quan trọng hơn là nâng tầm **chính tôi**. Dù là `1%`, `5%` hay `10%`, hãy để riêng một phần ngân sách quảng cáo để thử cái mới mà **không kỳ vọng hoàn vốn ngay**. Coi đó là học phí cho bản thân đi.”*
 
-Tôi cảm thấy một luồng điện chạy dọc sống lưng, như thể có một vị thần phán xử vừa gột sạch mọi quỷ quẹt trong người tôi. Anh ta đã ban cho tôi "đặc ân" được thất bại. 
+Một luồng ớn lạnh chạy dọc sống lưng, như thể con quỷ phán xét vừa rời khỏi người tôi. Anh ta vừa trao cho tôi **quyền được thất bại.**
 
-_<u>Chẳng có phép màu nào ở đây cả. Nếu anh ta làm được, tôi cũng làm được.</u>_ 
+***Chẳng có phép màu nào ở đây cả. Anh ta làm được thì tôi cũng làm được.***
 
-*** 
+---
 
-Tuần tiếp theo, tôi *tăng gấp ba lần* ngân sách quảng cáo của mình. Vâng, có hơi liều lĩnh một chút. Nhưng tư duy của tôi đã thay đổi hoàn toàn. Tôi sẽ kiếm được nhiều tiền hơn, hoặc là trở nên giỏi giang hơn:
+Tuần kế tiếp, tôi **nhân ba** ngân sách quảng cáo. Hơi máu liều thật — nhưng tư duy của tôi đã hoàn toàn đổi khác. Hoặc kiếm nhiều hơn, hoặc giỏi hơn:
 
-Doanh nghiệp của chúng tôi nhảy vọt từ 400.000 USD vào tháng Sáu lên 780.000 USD vào tháng Bảy. Ngay sau đó, chi phí để có được khách hàng (CAC) tăng quá cao. Thế là tôi thử nghiệm các tệp khán giả (audiences) mới. Hầu hết đều thất bại. Rồi một cú hit xuất hiện. Bùm, chúng tôi băng băng vượt qua mốc 1 triệu USD, lên 1,2 triệu USD rồi 1,5 triệu USD mỗi tháng.
+- Tháng Sáu **`$400,000`** → tháng Bảy **`$780,000`**.
+- Sau đó `CAC` tăng quá cao. Tôi thử các tệp khán giả mới. Đa số thất bại. Rồi một tệp trúng đậm → vọt qua `$1,000,000` → **`$1,200,000`** → **`$1,500,000`/tháng**.
+- Tiếp theo, tôi nhận ra mình *chẳng hề chăm sóc lại* `Engaged Leads`. Thử email: xịt. Thử gọi điện: xịt. Thử bắn tin nhắn SMS hàng loạt: **BÙM!** Tháng sau vọt lên **`$1,800,000`**.
+- Từ đó chúng tôi thử nghiệm `Paid Ads` điên cuồng — tăng mạnh số lượng lẫn chất lượng sản xuất → vượt **`$2,500,000`/tháng**.
+- Rồi tung chương trình `Affiliate`, chồng thêm **`$1,500,000`/tháng** nữa → xuyên thủng **`$4,000,000`/tháng**.
+- Nhiều năm sau, danh mục đầu tư của chúng tôi đạt hơn **`$16,000,000`/tháng**.
 
-Sau đó, tôi nhận ra rằng chúng tôi hoàn toàn… không hề chăm sóc lại những khách hàng tiềm năng đã tương tác (engaged leads). Chúng tôi thử nghiệm email. Không khả quan. Chúng tôi thử nghiệm gọi điện (phone calls). Chẳng ăn thua. Tôi bèn chuyển sang nhắn tin hàng loạt (text blasts). Đoàng, doanh thu tháng tiếp theo phóng vọt lên 1,8 triệu USD.
+Cứ thử nghiệm tới khi thấy thứ hiệu quả. Hành động ồ ạt. Tập trung cao độ. Dồn gấp đôi lực vào nó tới khi nó gãy. Rồi lại thử nghiệm tìm nước đi kế tiếp và dồn gấp đôi vào *thứ đó*. Những cú nhảy như thế là con đường duy nhất mở khóa doanh nghiệp bạn mơ ước — và có khi tiêu diệt luôn con quỷ hoài nghi trong đầu bạn.
 
-Từ đà đó, chúng tôi càn quét các chiến dịch quảng cáo trả phí (Paid Ads) như vũ bão. Chúng tôi làm ra nhiều quảng cáo hơn _đồng thời_ đầu tư mạnh tay hơn vào chất lượng sản xuất (production value). Bùm. Doanh thu vượt mốc 2,5 triệu USD mỗi tháng.
+Từ giờ trở đi: ***Bạn chỉ có thắng hoặc học.***
 
-Tiếp theo, chúng tôi tung ra chương trình đối tác liên kết (Affiliates program) và bỏ túi thêm 1,5 triệu USD mỗi tháng _cộng dồn_ vào đó. Nhờ vậy, chúng tôi phá vỡ mốc 4 triệu USD mỗi tháng. Nhiều năm sau, hệ sinh thái của chúng tôi hiện đang mang về hơn 16.000.000 USD mỗi tháng.
+#### **Hồi Kết Của Sự Khởi Đầu**
 
-Vì vậy, hãy cứ thử nghiệm liên tục cho đến khi tìm ra thứ gì đó hiệu quả. Hành động quyết liệt (massive action). Giữ vững sự tập trung. Đánh cược gấp đôi (double down) vào nó cho đến khi khai thác triệt để. Sau đó lại tiếp tục thử nghiệm để tìm ra chiến lược tiếp theo, và lại nhân đôi quy mô với _thứ đó_. Việc dấn thân vào những bước nhảy vọt này là con đường duy nhất để mở khóa doanh nghiệp bạn hằng mơ ước và cuộc đời đi kèm với nó. Và biết đâu, bạn cũng sẽ tiêu diệt luôn cả con quỷ hoài nghi trong đầu.
+Tốc độ kiếm nhiều tiền phụ thuộc vào tốc độ bạn học kỹ năng kiếm nhiều tiền. Kéo thêm `Engaged Leads` bằng kỹ năng quảng cáo là điểm xuất phát tuyệt vời. Thật ra dù bạn đang kiếm bất kỳ mức nào, thêm `Engaged Leads` đều giúp bạn kiếm nhiều hơn. Buồn thay, kỹ năng đó *cần thời gian*. Tôi kể trải nghiệm của mình để **rút ngắn nhiều năm** dò dẫm cho bạn. Tới lúc biến nó thành hiện thực rồi.
 
-Thế nên, từ bây giờ…
+#### **Tổng Quan Phần “Bắt Tay Hành Động”**
 
-_Bạn chỉ có thắng hoặc rút ra bài học._
+Phần cuối cùng gồm ba chương ngắn gọn, súc tích:
 
-###### **Lời Kết Cho Điểm Khởi Đầu**
+- **Chương 17 — Quảng cáo trong thực tế:** Quy tắc quảng cáo lớn nhất của tôi và kế hoạch quảng cáo **trên một trang giấy** bạn có thể dùng ngay hôm nay.
+- **Chương 18 — Lộ trình:** Bản đồ `Scale` từ những `Leads` đầu tiên tới cỗ máy `$100M Leads`.
+- **Chương 19 — Một thập kỷ trên một trang giấy:** Cô đọng toàn bộ sách thành vài gạch đầu dòng, kèm câu chuyện ngụ ngôn đã dìu tôi qua những ngày tăm tối nhất.
 
-Tốc độ kiếm được nhiều tiền của bạn phụ thuộc vào việc bạn học các kỹ năng kiếm tiền nhanh đến mức nào. Có được nhiều khách hàng tiềm năng tương tác hơn thông qua kỹ năng quảng cáo chính là một bước khởi điểm tuyệt vời để kiếm thêm nhiều tiền. Trên thực tế, nếu bạn đang kiếm được _bất kỳ_ khoản tiền nào, việc có thêm nhiều leads tương tác sẽ càng giúp bạn kiếm được nhiều hơn nữa. Và đáng buồn thay, _những kỹ năng đó cần có thời gian để học._ Vì vậy, tôi chia sẻ những trải nghiệm của mình để giúp bạn rút ngắn _nhiều năm_ mày mò. Để thu hẹp khoảng cách giữa "không có đồng nào" và "tiền ngập túi". Đã đến lúc biến nó thành hiện thực.
+---
 
-###### **Khung Nội Dung Của Phần “Bắt Đầu”**
+### **Chương 17: Quảng Cáo Trong Thực Tế — Làm Đến Khi Đạt Mục Tiêu (`Open To Goal`)**
 
-Chương cuối này gồm ba chương nhỏ. Chúng ngắn gọn và súc tích, giống như khoảng thời gian chúng ta đồng hành cùng nhau vậy.
+*Nếu một chút là tốt, thì nhiều hơn còn tốt hơn.*
 
-<u>Trong chương đầu tiên, Quảng cáo trong đời thực – Tôi sẽ vạch ra quy</u> tắc quảng cáo lớn nhất của mình. Sau đó, tôi sẽ trao cho bạn kế hoạch quảng cáo một trang cá nhân hóa để bạn có thể bắt đầu thu hút thêm nhiều leads tương tác _ngay hôm nay_.
+![Kế hoạch của bạn (Your Plan): Bước 1 → Bước 5](../../assets/images/100m-leads/05-17-00.png)
 
-<u>Trong chương tiếp theo, Tổng hòa tất cả – Tôi sẽ phác thảo lộ trình</u> để mở rộng quy mô từ vài khách hàng tiềm năng đầu tiên cho đến khi vận hành trơn tru cỗ máy _100M Leads_.
+*Tháng 6 năm 2014.*
 
-<u>Cuối cùng, Một thập kỷ trong tầm tay – Tôi sẽ cô đọng mọi thứ</u> chúng ta đã học thành các gạch đầu điểm nhấn để cho thấy chúng ta đã tiến xa đến nhường nào trong hành trình này. Sau đó, để tiễn bạn lên đường, tôi sẽ chia sẻ một câu chuyện ngụ ngôn đã vực tôi dậy qua cả những thời điểm khó khăn nhất.
+Khi mở phòng gym đầu tiên, tôi dùng lại đúng mẫu quảng cáo trả phí từng chạy cho phòng gym của Sam. Ban đầu rất ổn. Rồi chi phí nhích dần lên — cùng tiền đó nhưng ít `Leads` hơn. Tôi vẫn cần thêm khách mà chưa biết làm sao.
 
-_<u>OceanofPDF.com</u>_
+Tôi hỏi một người thầy điều hành chuỗi tiệm nhuộm da (`tanning salons`). Ông bảo: *“Trước khi có Internet màu mè, **phát tờ rơi** đánh sập thị trường cho tụi tôi. Cậu thử đi.”* Thế là làm. Chúng tôi in **`300` tờ**, đi cài lên xe quanh phòng gym. Qua một ngày: im re. Ngày hôm sau điện thoại reo. *Cuối cùng cũng tới!*
 
-###### **Quảng cáo trong đời thực: Sẵn sàng chinh phục mục tiêu**
+*“Này, anh cài tờ rơi lên xe tôi à—”* Tim tôi đập thình thịch. *Thành công rồi!*
 
-_Nếu một chút là tốt, thì nhiều hơn chắc chắn sẽ tốt hơn._
+*“—Vâng đúng rồi! Em giúp được gì—?”* Chưa kịp nói hết câu, đầu dây bên kia đã cắt ngang:
 
-_Tháng 6 năm 2014._
+*“—Ừ, anh làm xước chiếc Mercedes của tôi rồi đấy…”* *Thôi xong.* *“… anh phải đền tiền—”* Tôi hoảng quá cúp máy luôn. Ông ta gọi lại — tôi để mặc cho reo. Sau đó không thấy gọi nữa. Đó là cuộc gọi **duy nhất** tôi nhận từ đợt phát tờ rơi. Không một `Lead`. Trắng tay.
 
-Khi mở phòng gym đầu tiên, tôi áp dụng đúng những mẫu quảng cáo trả phí mà tôi từng dùng tại phòng gym của Sam từ thủa nào. Và chúng vẫn hiệu quả, ít nhất là trong một thời gian. Theo thời gian, chi phí bắt đầu leo thang. Số lượng leads thu về ít đi với cùng một số tiền bỏ ra. Nhưng tôi vẫn cần thêm khách hàng. Tôi hoang mang chẳng biết phải làm gì.
+Vũ trụ: `1`. Alex: `0`.
 
-Tôi bèn cầu cứu một người cố vấn – người đang vận hành một chuỗi các tiệm tắm nắng (tanning salons) – để xin lời khuyên. Ông ấy bảo: "Trước khi có mấy thứ internet hào nhoáng này, phát tờ rơi từng là vũ khí hạng nặng của chúng tôi, cậu nên thử cách đó xem." Thế là, chúng tôi làm theo. Chúng tôi in 300 tờ. Suốt ngày hôm sau, chúng tôi đi cài chúng vào cần gạt nước ô tô ở các khu vực sát phòng gym. Một ngày trôi qua. Im lìm. Ngày tiếp theo, điện thoại reo lên. _Cuối cùng thì!_
+*Vài tuần sau*
 
-“Này, anh kẹp tờ rơi vào xe tôi phải không–” Tim tôi đập thình thịch. _Nó hiệu quả rồi!_
+Tôi ngồi ườn ở sảnh phòng gym *chờ khách tự rơi vào lòng*. Chán nản và bực bội, tôi gọi lại cho vị sư phụ đã bày trò phát tờ rơi.
 
-“–Vâng, đúng vậy! Tôi có thể giúp gì cho–?” Nhưng chưa kịp nói hết câu, hắn đã cướp lời.
+*“Chào Alex, dạo này sao rồi?”*
 
-“–Ừ, anh làm xước xát hết chiếc Mercedes của tôi rồi đấy…” _Tiêu rồi._ “...anh sẽ phải đền–” Tôi hoảng loạn cúp máy. Hắn gọi lại lần nữa. Tôi mặc kệ cho chuông reo. Hắn không bao giờ gọi lại nữa. Đó cũng là cú điện thoại duy nhất tôi nhận được từ đợt phát tờ rơi đó. Không leads. Không gì cả.
+*“Dạ không ổn lắm.”*
 
-Vũ trụ: 1. Alex: 0.
+*“Sao thế?”*
 
-_Vài tuần sau_
+*“Em đi phát tờ rơi như anh chỉ rồi.”*
 
-Tôi ngồi thẫn thờ ở sảnh phòng gym _chờ khách hàng tự rơi vào đùi._ Cảm thấy chán ngán và có chút bực dọc, tôi gọi cho người cố vấn – “bậc thầy” đã hiến kế phát tờ rơi.
+*“À hay đấy, được bao nhiêu `Leads`?”*
 
-“Chào Alex - dạo này thế nào rồi?”
+*“Không được cái nào.”*
 
-“Dạ, không được ổn lắm ạ.”
+*“Hừm… lạ nhỉ.”* Ông khựng lại. *“Quy mô thử nghiệm của cậu bao nhiêu?”*
 
-“Sao vậy có chuyện gì à?”
+*“Ý anh là sao?”*
 
-“Chúng tôi đã đi phát tờ rơi như lời anh dặn.”
+*“Thì cậu phát bao nhiêu tờ?”*
 
-“Ồ thế à, cậu thu về được bao nhiêu leads từ đống đó?”
+*“Em phát `300` tờ.”* — tôi đáp đầy ấm ức.
 
-“Dạ, không có cái nào.”
+*“Trời ơi, có `300` tờ á? Số bé thế sao biết được gì… Tôi thử nghiệm bằng **`5,000` tờ**. Tìm ra mẫu thắng rồi thì chúng tôi phát **`5,000` tờ *mỗi ngày*, suốt một tháng trời…**”*
 
-“Hừm… nghe lạ nhỉ.” Ông ngập ngừng. “Quy mô thử nghiệm của cậu là bao nhiêu?”
+*Năm nghìn tờ?* Ông ấy *thử nghiệm* gấp gần **17 lần** toàn bộ “chiến dịch” của tôi — chỉ trong **một ngày**. Tôi chợt thấy mình y hệt kẻ đi gym đúng một buổi rồi chê tập gym chẳng tác dụng. Mà tôi cực kỳ *ghét* kiểu người đó.
 
-“Ý anh là sao ạ?”
+*“… Cậu mong tỷ lệ phản hồi bao nhiêu?”* — ông cười khẩy. *“Nửa phần trăm là tạm ổn. Một phần trăm là thắng lớn. Với `300` tờ thì `0.5%` là… một người rưỡi. Sao biết nổi mẫu nào thắng?”*
 
-“Ý tôi là, cậu đã phát đi bao nhiêu tờ?”
+Tôi câm nín. Ông ấy nói đúng hoàn toàn. *Tôi thấy mình như thằng ngốc.*
 
-“Em phát 300 tờ.” Tôi đáp với giọng điệu đầy ấm ức.
+Chắc ông chẳng nhớ cuộc gọi ấy đâu, nhưng nó hằn mãi trong đầu tôi. Tôi tự thề sẽ **không bao giờ để thiếu nỗ lực trở thành lý do thất bại** của mình. Lỗi có thể tại `Offer`, tại `Copy`, tại hình ảnh, tại tệp khách, tại kênh, tại nền tảng, tại vị trí mặt trăng… nhưng ***tuyệt đối không phải tại nỗ lực của tôi.***
 
-“Trời ạ, cậu chỉ phát có 300 tờ thôi á? Làm sao mà biết được thứ gì hiệu quả với một con số nhỏ tí xíu thế… Tôi thường thử nghiệm với 5.000 tờ. Rồi khi tìm ra mẫu chiến thắng, chúng tôi quất đều đặn 5.000 tờ mỗi ngày, liên tục trong suốt một tháng…”
+`300` tờ rơi tội nghiệp đó dạy tôi bài học khổng lồ: tôi làm đúng việc nhưng chưa đủ số lần. Tôi thiếu đúng một chữ: **sản lượng (`volume`).**
 
-_Năm nghìn_ ư? Ông ấy _thử nghiệm_ với số lượng lớn gấp gần mười bảy lần toàn bộ “chiến dịch” của tôi. Và ông ấy làm điều đó chỉ trong _một ngày duy nhất_. Lúc đó, tôi thấy mình giống hệt kẻ mở mồm ra chê tập thể dục không hiệu quả chỉ sau đúng một buổi duy nhất đến phòng gym. Và tôi cực kỳ _ghét_ thể loại người đó.
+Neil Strauss từng nói: *“Thành công rốt cuộc chỉ là làm điều hiển nhiên trong một khoảng thời gian dài bất thường, mà không tự ảo tưởng rằng mình thông minh hơn người.”* Làm đúng mà sai liều lượng vẫn thất bại. Đa số mọi người — kể cả tôi — *dừng lại quá sớm*.
 
-“...Cậu nghĩ mình sẽ nhận được phản hồi kiểu gì cơ chứ?” Ông cười lớn. “Nếu đạt nửa phần trăm, thế là ổn. Đạt một phần trăm, đó là một chiến thắng. Với 300 tờ rơi, nửa phần trăm chỉ vỏn vẹn một người rưỡi. Với ngần đó dữ liệu thì đố ai mà kết luận được nó có hiệu quả hay không đấy.”
+Người ta đánh giá thấp khủng khiếp lượng đầu vào cần để quảng cáo chạy được. Chiến dịch tờ rơi của tôi chỉ bằng **`1/1,500`** khối lượng thực sự cần! Tôi nghe câu này hoài: *“Alex ơi, 6 tuần qua em tiếp cận `100` người mà chốt được có 1 khách, không hiệu quả.”* Câu trả lời: *“Bạn mới làm **`1/42`** khối lượng yêu cầu thôi. Là `100` người **mỗi ngày**, không phải `100` người rải đều 6 tuần.”*
 
-Tôi câm nín. Ông ấy nói hoàn toàn chính xác. _Tôi cảm thấy mình thật ngu ngốc._
+Quảng cáo là trò chơi **đầu vào – đầu ra**. Đầu vào là nỗ lực quảng cáo; đầu ra là `Engaged Leads`. Chấm hết. Giờ bạn đã biết rõ phải làm gì (`Core Four`), chỉ cần đẩy *nhiều hơn* và *tốt hơn*. Khởi đầu là Quy tắc 100 — còn khi nó thành chuyện thường ngày, đã tới lúc lên đời bằng…
 
-Tôi cá là ông ấy đã quên béng cuộc gọi đó rồi. Nhưng nó thì hằn sâu trong tâm trí tôi. Tôi tự hứa với bản thân sẽ _không bao giờ_ để sự hời hợt trong nỗ lực trở thành lý do khiến _bất cứ điều gì_ thất bại. Vấn đề có thể đến từ chỗ khác. Do Core Offer. Do Copywriting (lời văn quảng cáo). Do hình ảnh. Do tệp khách hàng mục tiêu. Do kênh truyền thông. Do nền tảng. Hoặc thậm chí do vị trí của mặt trăng. Nhưng _tuyệt đối không phải do nỗ lực của tôi._
+#### **Quy Tắc 100 Phiên Bản Tăng Lực — Làm Đến Khi Đạt Mục Tiêu (`Open To Goal`)**
 
-300 tờ rơi thảm hại đó đã dạy cho tôi một bài học nhớ đời. Tôi đã làm đúng việc, nhưng lại làm chưa đủ số lượng. Tôi đã thiếu thứ mà người ta có thể gói gọn trong đúng một từ: Khối lượng (Volume).
+Một chuỗi phòng gym cực kỳ thành công cho phép các quản lý kinh doanh tự chọn lịch làm việc — chỉ kèm một điều kiện: **mỗi ngày phải chốt được 5 hội viên mới, *bằng mọi giá*.** Xong trước trưa thì về sớm; mất 18 tiếng thì cứ làm đủ 18 tiếng. Họ gọi đó là lịch làm việc **`open-to-goal` (làm đến khi đạt mục tiêu)**.
 
-Neil Strauss từng nói: “Thành công đơn giản là làm những việc hiển nhiên trong một khoảng thời gian dài đến mức phi thường, mà không tự ảo tưởng rằng mình thông minh hơn người.” Hành động đúng đắn nhưng thực hiện với liều lượng sai lầm thì kết quả vẫn là thất bại. Hầu hết mọi người, kể cả tôi trước đây, đều _bỏ cuộc quá sớm_. Chúng ta làm _chưa đủ đô_.
+Tôi thấy giới doanh nhân và sales xuất chúng ở mọi ngành đều dùng một biến thể của `open-to-goal`. Nó giống Quy tắc 100 nhưng dành cho “người lớn”: bạn không chỉ cam kết làm đủ *số lần*, mà cam kết **làm cho tới khi chạm đúng *kết quả* — bất chấp mọi điều kiện.** Có khi chỉ cần làm 50 lần là xong; có khi như tờ rơi, phải làm 5,000 lần mỗi ngày suốt nhiều *năm*.
 
-Đa số mọi người đánh giá thấp một cách trầm trọng khối lượng công việc cần thiết để vận hành một chiến dịch quảng cáo hiệu quả. Những gì họ làm thậm chí chưa bằng một nửa hay một phần ba so với yêu cầu tối thiểu. Thậm chí, họ làm ít hơn một cách thảm hại. Khối lượng nỗ lực tôi bỏ ra cho chiến dịch tờ rơi chỉ bằng 1/1500 mức tối thiểu cần có – _chỉ là lúc đó tôi không hề biết điều đó._
+Muốn đưa quảng cáo lên tầm cao mới: **hãy làm cho tới khi xong việc.** Quên chuyện *“cố hết sức”* đi — hãy làm *đúng thứ cần phải làm*.
 
-Tôi nghe câu này suốt. “Alex à, sáu tuần qua tôi đã tiếp cận 100 người mà chỉ chốt được đúng một khách hàng, quảng cáo chẳng hiệu quả gì cả.” Câu trả lời là: “Bạn mới chỉ làm bằng 1/42 khối lượng công việc được yêu cầu. Đáng lẽ phải là 100 người mỗi ngày, chứ không phải 100 người rải rác theo thời gian.”
+#### **Cách Tôi Vận Hành `Open To Goal` Cho Chính Mình**
 
-Hầu hết mọi người không hiểu rằng quảng cáo là một trò chơi của đầu vào (inputs) và đầu ra (outputs). Trong mắt họ, kết quả đầu ra là thứ nằm ngoài tầm kiểm soát. Đầu vào với sự nỗ lực nhỏ giọt mang lại kết quả đầu ra èo uột và không đáng tin cậy về số lượng engaged leads. Chúng ta sẽ chấm dứt tình trạng đó ngay bây giờ. Đầu vào của bạn là nỗ lực quảng cáo. Đầu ra chính là engaged leads. Chấm hết. Giờ đây, chúng ta đã nắm cực kỳ rõ ràng những việc bạn cần làm (Core Four – Bốn trụ cột cốt lõi). Và như chúng ta đã học khi tối ưu hóa Core Four – Bạn chỉ cần bỏ vào _nhiều hơn_ và làm nó _tốt hơn_ trước đây. Chúng ta bắt đầu với Quy tắc 100 (Rule of 100) – nhưng khi bạn đã biến điều đó thành tiêu chuẩn thông thường, bạn đã sẵn sàng nâng tầm cuộc chơi với…
+![Danh sách việc cần làm vui nhộn: Thức dậy ✓, Quảng cáo ✓, Kiếm tiền ✓, Đánh răng ✓, Dọn giường ✗](../../assets/images/100m-leads/05-17-01.png)
 
-###### **Quy tắc 100 phiên bản "đô con" – Sẵn sàng chinh phục mục tiêu**
+Nếu phải chọn ba thói quen sinh lời nhất đời mình:
 
-Một chuỗi phòng gym cực kỳ thành công từng cho phép các quản lý kinh doanh tự lên lịch làm việc cho chính họ. Nhưng có một điều kiện — họ phải chốt được năm hội viên mới mỗi ngày, _bằng mọi giá_. Vì vậy, nếu hoàn thành nhiệm vụ trước bữa trưa, họ có thể về sớm. Nhưng nếu mất tới 18 tiếng, thì cũng phải chịu. Họ gọi kiểu lịch làm việc này là “làm theo định mức” (open-to-goal).
+1. **Dậy sớm (`4–5` giờ sáng)** — *mẹo nhỏ: thực ra nghĩa là **đi ngủ sớm**…*
+2. **Bắt tay vào việc ngay lập tức** — Không nghi lễ, không rườm rà. Uống cà phê rồi làm luôn.
+3. **Không họp trước buổi trưa** — Không bị cắt ngang. Hoàn toàn tập trung tuyệt đối.
 
-Tôi nhận thấy những doanh nhân và nhân viên kinh doanh ưu tú ở mọi ngành nghề đều áp dụng các biến thể của mô hình “làm theo định mức” này. Đơn giản vì nó giống như quy tắc 100… nhưng dành cho những tay chơi tầm cỡ. Bạn không chỉ cam kết thực hiện một hành động với số lượng lần cụ thể… mà bạn cam kết làm việc cho đến khi đạt được một số lượng kết quả nhất định — bằng mọi giá. Điều này giúp bạn khai mở một mức độ nỗ lực hoàn toàn mới mà trước đó bạn chưa từng nhận ra mình có. Đôi khi, bạn chỉ cần làm một việc năm mươi lần để đạt kết quả mong muốn. Hoặc, giống như việc phát tờ rơi, bạn phải làm năm nghìn lần, mỗi ngày, trong nhiều _năm_ trời.
+Chẳng có phép màu nào ở việc *dậy sớm* cả — phép màu nằm ở **một mạch làm việc dài không bị gián đoạn ngay sau một giấc ngủ dài ngon giấc.** Đều đặn mỗi. ngày. một. Làm sao mà thua nổi? Chỉ sau khi xong khối việc trọng tâm đó tôi mới đi dập lửa, họp hành và xử lý sự vụ hàng ngày.
 
-Nếu bạn muốn nâng tầm hoạt động quảng cáo của mình — <u>hãy làm việc cho đến khi hoàn thành công việc. Từ bỏ tư duy “cố gắng hết sức đi.” Thay vào đó, hãy làm</u> những gì bắt buộc phải làm. Và đôi khi, điều đó có nghĩa là mức "tốt nhất" của bạn cần phải tốt hơn nữa.
+Dậy sớm, làm ngay và cày thẳng **8 tiếng liên tục** là chuỗi thói quen (`habit stack`) có `ROI` cao nhất đời tôi. Nếu thấy quá tải lúc mới thử, cứ giảm bớt vài tiếng rồi tăng dần. Những ngày khó khăn, tôi hay tự nhắc:
 
-###### **Cách Tôi Áp Dụng Mô Hình "Làm Theo Định Mức" Cho Bản Thân**
+*“Làm nhiều hơn họ làm, bạn sẽ có nhiều hơn họ có.”*
 
-Nếu phải chọn ra ba thói quen mang lại cho tôi nhiều lợi ích nhất trong đời — đó sẽ là:
+![Bài đăng của Alex Hormozi: Mỗi khi xuống tinh thần và nghĩ "mình cố làm gì nữa?", tôi tự nhắc: "Đây chính là chỗ đa số bỏ cuộc, và là lý do họ không thắng."](../../assets/images/100m-leads/05-17-02.png)
 
-- 1) <u>Thức dậy sớm (4-5 giờ sáng) — Mẹo nhỏ, điều này thực chất có nghĩa là</u> _đi ngủ sớm_…
+Cuốn sách này cũng được viết **hoàn toàn** trong khung giờ `open-to-goal` ấy — vì nó là một tài sản kéo thêm nhiều công ty về cho tôi. Giờ bạn sẽ cần một kế hoạch hành động siêu gọn cho khung giờ đó.
 
-- 2) Bắt tay vào việc ngay lập tức — Không nghi thức. Không lề thói. Tôi uống cà phê và lao vào làm việc.
+#### **Checklist Quảng Cáo Trên Một Trang Giấy (`One Page Advertising Checklist`)**
 
-- 3) Không có cuộc họp nào trước giờ trưa — Không bị ngắt quãng. Không gì cả. Thời gian làm việc tập trung tuyệt đối.
+- **Bước `#1`:** Chọn loại `Engaged Lead` bạn muốn kéo về: **Khách hàng (`Customers`), `Affiliates`, Nhân sự (`Employees`) hay `Agencies`.**
+- **Bước `#2`:** Chọn **Quy tắc 100 (`Rule of 100`)** hoặc **`Open To Goal`**. Cam kết thực hiện hành động quảng cáo mỗi ngày.
 
-Nói cho rõ, tôi không nghĩ việc dậy sớm có phép màu nào cả. Nhưng tôi tin rằng có phép màu trong một khoảng thời gian dài làm việc không bị gián đoạn ngay sau một giấc ngủ dài không bị quấy rầy. Rốt cuộc, đó là những giờ làm việc năng suất nhất liên tiếp mà tôi có thể tạo ra… không có gì ngáng đường tôi cả… Vào Mọi. Single. Ngày. Làm sao bạn có thể thua được?
+![Bảng Quy tắc 100: 100/ngày × 100 ngày cho cả 4 trụ cột Core Four (Warm/Cold Reach Outs, Minutes of Content, Dollars of Paid Ads)](../../assets/images/100m-leads/05-17-03.png)
 
-Và vì tôi nắm rất rõ những gì mình có thể làm trong một ngày, tôi đặt ra mục tiêu hằng ngày cho phù hợp. Sau đó, chỉ khi đã hoàn thành khối lượng công việc chuyên tâm — tôi mới đi dập lửa, trò chuyện với mọi người và giải quyết các vấn đề thường nhật khác.
+- **Bước `#3`:** Điền vào bảng kiểm quảng cáo cho hành động hàng ngày đó:
 
-Dậy sớm, lao vào làm việc ngay, và làm việc suốt 8 tiếng đồng hồ là “chuỗi thói quen” (habit stack) mang lại ROI cao nhất của tôi. Vượt xa mọi thứ khác. Nếu bạn chọn thử nó, tôi hy vọng nó sẽ phục vụ bạn tốt như nó đã từng giúp ích cho tôi (hoặc thậm chí tốt hơn). Và đối với những ai đang nghĩ “Khoan đã! Thế là làm việc hơn mười hai tiếng một ngày đấy!” Bạn nói đúng. Tôi chơi là để thắng. Nhưng nếu ban đầu điều đó khiến bạn quá tải, tôi hiểu mà. Hãy giảm bớt đi vài tiếng rồi tăng dần lên. Có những ngày rất khoai, nhưng tôi luôn thích tự nhủ rằng:
+![Bảng kiểm Quảng cáo hàng ngày (Advertising Daily Checklist)](../../assets/images/100m-leads/05-17-04.png)
 
-_“Làm nhiều hơn những gì họ làm, và bạn sẽ có nhiều hơn những gì họ có.”_
+| Hạng mục | Nội dung điền chuẩn (`Advertising Daily Checklist`) |
+|---|---|
+| **Ai làm (`Who`):** | Chính bạn |
+| **Chào cái gì (`What`):** | `Offer` hoặc `Lead Magnet` của bạn |
+| **Ở đâu (`Where`):** | Nền tảng (`Platform`) |
+| **Tới ai (`To Whom`):** | Tệp khán giả / Danh sách (`Audience / List`) |
+| **Khi nào (`When`):** | 8 giờ làm việc đầu ngày (`First 8 Hours`) |
+| **Tại sao (`Why`):** | Thu về `X` `Engaged Leads` hoặc `Lead Getters` |
+| **Bằng cách nào (`How`):** | `Warm/Cold Outreach`, `Content`, `Ads` |
+| **Số lượng (`How Much`):** | `100` hoặc cho tới khi đạt mục tiêu |
+| **Bám đuổi (`How Many`):** | Số lần nhắc lại / tiếp thị lại (`Retargeted`) |
+| **Duy trì (`How Long`):** | `100` ngày hoặc cho tới khi đạt mục tiêu |
 
-Vì công việc của tôi ở hầu hết các công ty thường là “tìm thêm khách hàng”, nên quảng cáo là thứ tôi tập trung vào. Cuốn sách này chẳng hạn, được viết hoàn toàn trong khung giờ làm việc theo định mức đó. Tại sao? Bởi vì nó là một tài sản có thể mang lại cho tôi nhiều công ty hơn.
+- **Bước `#4`:** Làm đều đặn hành động hàng ngày đó cho tới khi **đủ tiền thuê người làm thay**.
+- **Bước `#5`:** Tới lúc đó, quay lại Bước `#1`. Đổi mục tiêu sang **`Employees`**. Lặp lại Bước `1–4` cho tới khi đủ đội ngũ trợ giúp — rồi lại `Scale` tiếp!
 
-Vì vậy, nếu bạn định làm theo chuỗi thói quen ROI cao của tôi, bạn sẽ cần một kế hoạch hành động rõ ràng cho khoảng thời gian đó. Đây là kế hoạch quảng cáo đơn giản nhất mà tôi có thể trao cho bạn.
+#### **Kết Luận Chương 17**
 
-_<u>OceanofPDF.com</u>_
+Quá nhiều trang giấy, quá nhiều ý tưởng — nhưng bạn vẫn chưa có thêm `Lead` nào. Vì sao? **Đọc sách không tạo ra `Leads`… *quảng cáo* mới tạo ra.** Chấm hết.
 
-###### **Checklist Quảng Cáo Trên Một Trang**
+Đa số hoặc bỏ qua việc lập kế hoạch, hoặc tệ hơn là viết bản kế hoạch dài 100 trang chẳng bao giờ mở ra. Hãy gom toàn bộ kế hoạch hành động vào **đúng một trang giấy**. Nó không chừa chỗ cho bao biện, xao nhãng hay ảo tưởng. Bạn chỉ mất khoảng 5 phút điền xong — và khi sự thật trần trụi nằm ngay trước mắt, việc duy nhất còn lại là ***làm đi.***
 
-**Bước #1:** Chọn loại **Leads** tiềm năng muốn tiếp cận: Khách hàng (Customers), Đối tác liên kết (Affiliates), Nhân viên (Employees), hoặc Đại lý/Agency (Agencies).
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Bản Tải Về Checklist Quảng Cáo (`Downloadable Advertising Checklist`)**
+>
+> Bạn có thể xem thêm video hướng dẫn và tải mẫu bảng kiểm về tự điền tại: **Acquisition.com/training/leads**. Và như thường lệ, quét mã QR bên dưới nếu ngại gõ phím!
 
-**Bước #2:** Chọn Quy tắc 100 (Rule of 100) hoặc Làm theo định mức (Open To Goal). Cam kết thực hiện các hành động quảng cáo hằng ngày của bạn.
+![Quà tặng miễn phí: Downloadable Advertising Checklist tại Acquisition.com/training/leads](../../assets/images/100m-leads/05-17-05.png)
 
-**Bước #3:** Điền vào Checklist Quảng Cáo cho hành động hằng ngày đó.
-
-**Bước #4:** Thực hiện hành động này hằng ngày cho đến khi bạn kiếm đủ tiền để thuê người khác làm thay mình.
-
-**Bước #5:** Khi đã làm được điều đó, quay lại bước 1. Biến nhân viên thành loại Lead mục tiêu mới của bạn. Và lặp lại các bước 1-4 cho đến khi bạn có được sự trợ giúp cần thiết. Sau đó, tiếp tục scale.
-
-###### **Kết Luận**
-
-Nhiều trang quá. Quá trời ý tưởng. Chúng ta sắp đi đến cuối chặng đường rồi. Nhưng bạn vẫn chẳng có thêm Lead nào cả. Vấn đề nằm ở đâu? Trả lời: Đọc sách không làm mọi người hứng thú với thứ bạn bán… _quảng cáo mới làm được điều đó._ Nếu bạn không nói cho ai biết về thứ mình bán, thì chẳng ai thèm quan tâm đến thứ bạn bán cả. Chấm hết.
-
-Chương này đã vạch ra kế hoạch quảng cáo theo cách đơn giản nhất có thể:
-
-- Làm việc theo hình thức “làm theo định mức” (open to goal).
-
-- Lên cấu trúc cho ngày mới để hiện thực hóa mô hình open to goal.
-
-- Tạo ra _và_ cam kết với mục tiêu đó bằng checklist quảng cáo một trang duy nhất.
-
-Nhiều người bỏ qua việc lên kế hoạch, hoặc tệ hơn, họ viết một bản kế hoạch dài cả trăm trang mà chẳng bao giờ được dùng đến. Thế nên, hãy dẹp ngay cái trò lãng phí thời gian khủng khiếp là viết ra mấy trang giấy nhảm nhí đó đi. Hãy tận dụng sức mạnh của việc bày biện các bước hành động trên _một trang giấy duy nhất_. Nó không để lại không gian cho những lời ngụy biện, sự xao nhãng và ảo tưởng. Bạn hoặc là đã làm, hoặc là chưa làm. Bạn có thể hoàn thành checklist quảng cáo một trang của mình trong khoảng năm phút. Và một khi sự thật trần trụi phơi bày trước mắt, việc duy nhất bạn cần làm là — _hành động_.
-
-_<u>OceanofPDF.com</u>_
-
+![Mã QR tải Advertising Checklist miễn phí tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-09.png)

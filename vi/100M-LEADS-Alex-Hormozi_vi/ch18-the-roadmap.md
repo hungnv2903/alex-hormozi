@@ -5,79 +5,70 @@ summary: Lộ trình 6 cấp độ từ con số 0 lên Cỗ máy thu hút Leads
 group: 'Phần V: Bắt tay hành động (Get Started)'
 ---
 
-###### **Lộ Trình — Kết Nối Mọi Thứ Lại Với Nhau**
+### **Chương 18: Lộ Trình — Kết Nối Mọi Mảnh Ghép**
 
-Từ con số không đến $100.000.000
+*Từ con số `0` đến **`$100,000,000`**.*
 
-_“Một nhà lãnh đạo phải đặt mục tiêu cao, nhìn nhận lớn, phán đoán rộng rãi, qua đó tách mình ra khỏi những người bình thường chỉ tranh luận trong những khuôn khổ hẹp hòi.”_
+*“Một nhà lãnh đạo phải đặt mục tiêu cao, nhìn rộng, phán đoán xa — nhờ vậy mới tách mình khỏi những người bình thường chỉ tranh cãi trong khuôn khổ chật hẹp.”* — Charles de Gaulle, Tổng thống Pháp trong Thế chiến II
 
-_- Charles de Gaulle,_
+![Biểu tượng bản đồ lộ trình tăng trưởng từ 0 lên $100,000,000+](../../assets/images/100m-leads/05-18-00.png)
 
-_Tổng thống Pháp trong Thế chiến thứ II_
+Muốn tới đích, phải biết phía trước có gì. Chương này phác họa từng chặng đường bạn sẽ đi qua khi `Scale` quảng cáo. `Acquisition.com` dùng chính lộ trình này để đưa các công ty trong danh mục từ vài triệu đô/năm vươn lên **`$100,000,000+`**. Các cấp độ này giúp bạn xác định đúng vị trí hiện tại để biết cần làm gì bước lên nấc tiếp theo.
 
-Để đến được nơi bạn muốn, việc nắm rõ những gì đang chờ phía trước là vô cùng đáng giá. Vì vậy, trong chương này, tôi sẽ phác thảo các giai đoạn bạn sẽ phải trải qua khi scale hoạt động quảng cáo của mình. Acquisition.com sử dụng lộ trình này để scale các công ty trong danh mục đầu tư của chúng tôi từ mức vài triệu một năm, vươn lên mốc hơn $100.000.000+. Những cấp độ này sẽ giúp bạn xác định vị trí của mình trên "bảng vàng" quảng cáo để biết phải làm gì nhằm tiến lên nấc thang tiếp theo.
+- **Cấp độ 1 — *Bạn bè biết thứ bạn bán.*** Để có những `Engaged Leads` đầu tiên, bạn đưa ra **1 `Offer`**, cho **1 `Avatar`**, trên **1 nền tảng**. Ngay khoảnh khắc có `Engaged Leads` là bạn bắt đầu kiếm được tiền. Với tôi, chặng này khởi đầu bằng việc nhắn hỏi *mọi người* tôi quen biết.
+  - **Hành động chính:** Tiếp cận ấm (`Warm Outreach`).
 
-**Cấp độ 1:** _Bạn bè của bạn biết về thứ bạn bán._ Để bắt đầu thu hút các Lead tiềm năng, bạn đưa ra một Core Offer duy nhất, cho một chân dung khách hàng (avatar) duy nhất, trên một nền tảng (platform) duy nhất. Khoảnh khắc bạn có được Leads, cũng chính là khoảnh khắc bạn bắt đầu kiếm được tiền. Đối với tôi, việc này bắt đầu bằng việc tiếp cận _tất cả_ những người tôi quen biết.
+- **Cấp độ 2 — *Bạn **liên tục** cho mọi người quen biết về thứ bạn bán.*** Bạn nắm rõ chính xác lượng đầu vào cần để tạo ra một `Engaged Lead` từ kênh đã chọn. Nhờ `Scale` đầu vào đó, bạn có khách hàng *đều đặn* — bằng cách đẩy tối đa năng suất cá nhân. Riêng tôi hồi đó kết hợp `Warm Outreach` với `Paid Ads` (dùng `case study` làm `Lead Magnet`). Nhưng nhìn lại, tôi ước mình bắt đầu bằng **đăng nội dung miễn phí** — nên tôi khuyên bạn làm thế.
+  - **Hành động chính:** Làm `Warm Outreach` và đăng nội dung miễn phí *đều đặn* nhiều nhất có thể.
 
-<u>Hành động chính: Cold/Warm Outreach (Tiếp cận trực tiếp ấm).</u>
+- **Cấp độ 3 — *Bạn thuê nhân sự giúp quảng cáo nhiều hơn.*** Bạn đã chạm trần năng suất cá nhân, nhưng chưa chạm trần nền tảng. Muốn thêm `Engaged Leads` chỉ có một cách: **làm nhiều hơn**. Tôi thuê một người quay dựng video (`videographer`) và một chuyên viên chạy quảng cáo (`media buyer`) để gánh bớt phần lớn việc `Paid Ads`.
+  - **Hành động chính:** Tuyển nhân sự quảng cáo sinh lời thay bạn.
 
-**Cấp độ 2:** _Bạn_ _<u>liên tục</u> cho tất cả những người mình quen biết biết về thứ bạn bán._ Bạn nắm lòng các đầu vào (inputs) chính xác để thu hút Lead từ phương pháp quảng cáo đã chọn. Và bằng cách scale các đầu vào đó, bạn thu về lượng khách hàng _đều đặn_. Tuy nhiên, nguồn khách hàng ổn định này đến từ việc tối đa hóa năng suất làm việc cá nhân của bạn. Đối với tôi, ngoài việc tiếp cận tệp quan hệ ấm (warm outreach), tôi tối đa hóa năng suất cá nhân bằng Paid Ads (Chạy quảng cáo trả phí), sử dụng case study làm Lead Magnet (Quà tặng thu hút Lead). Nhưng nhìn lại, tôi ước gì mình đã bắt đầu bằng việc đăng tải nội dung miễn phí (Content). Vậy nên tôi khuyên bạn nên làm thế.
+- **Cấp độ 4 — *Sản phẩm đủ tốt để có `Referrals` đều đặn.*** Bạn tiếp tục tích lũy thiện chí (`Goodwill`), đặt mục tiêu tối thiểu **`25%`** khách hàng đến từ lời giới thiệu. Giờ bạn đã đủ nền tảng để đẩy mạnh quảng cáo lần nữa — nhưng phải nghiêm túc xây đội ngũ bài bản hơn. Đây là lúc tôi phát hiện quảng cáo bị tắt mà tuần nào vẫn chốt đều khách giới thiệu, nên tôi dồn lực nâng cấp sản phẩm **mỗi hai tuần** theo góp ý khách hàng và tung chương trình `Referral` cực mạnh.
+  - **Hành động chính:** Tập trung vào sản phẩm cho tới khi có `Referrals` đều đặn, rồi mới `Scale` quảng cáo với đội ngũ lớn hơn. *(Đây là chỗ đa số sẩy chân: để chất lượng sản phẩm trượt dốc và không bao giờ gượng lại nổi.)*
 
-<u>Hành động chính: Thực hiện warm outreach và đăng tải thật nhiều</u> content _một cách đều đặn_ nhất có thể.
+- **Cấp độ 5 — *Quảng cáo ở nhiều nơi hơn, nhiều cách hơn, với nhiều người hơn.*** Trước tiên mở rộng sang tệp khán giả mới trên nền tảng mạnh nhất. Tiếp theo phủ kín mọi vị trí hiển thị và định dạng nền tảng đó hỗ trợ. Khi đội ngũ đã ra kết quả ổn định, tiếp tục mở rộng đội hình để bổ sung: **một nền tảng mới, một `Lead Getter` mới, hoặc một hoạt động Bộ tứ cốt lõi mới.** Riêng tôi “một công đôi việc”: mở rộng `Paid Ads` để săn thêm `Affiliates` tiềm năng — mở đường cho cả hệ thống `Affiliate` về sau.
+  - **Hành động chính:** Quảng cáo sinh lời bằng ít nhất **hai phương pháp** trên nhiều nền tảng.
 
-**Cấp độ 3:** _Bạn thuê nhân viên giúp mình quảng cáo nhiều hơn._ Bạn đã đẩy các đầu vào quảng cáo cá nhân chạm trần, nhưng chưa khai thác hết nền tảng. Và nếu bạn muốn có thêm nhiều Leads hơn nữa, thì chỉ có một cách duy nhất. Làm nhiều hơn nữa. Đối với tôi, tôi đã thuê một quay phim (videographer) và một chuyên gia chạy quảng cáo (media buyer) để gánh vác phần lớn khối lượng công việc liên quan đến paid ads.
+- **Cấp độ 6 — *Tuyển những “chiến tướng” thực thụ.*** Các giám đốc điều hành tự xây và phát triển từng phòng ban chuyên trách cho mỗi phương pháp/nền tảng **mà không cần bạn**. Lúc này bạn không tìm *tiềm năng* nữa — bạn tìm những nhà lãnh đạo dày dạn chuyên môn đúng thứ mình cần. Chúng tôi từng chững lại đúng ở cấp độ này.
+  - Tôi mất 3 năm mới ngộ ra hai điều: cần những giám đốc điều hành cựu binh khớp đúng bài toán của mình, và cần cơ chế đãi ngộ đủ mạnh để họ gắn bó. Tới lúc hiểu ra thì tôi đã bán mấy công ty ấy rồi. Sang `Acquisition.com`, tôi mới thấm sức mạnh của việc “mở rộng chiếc bánh” để kéo người giỏi thực sự vào cùng chiến thắng — nhờ vậy danh mục vượt **`$100,000,000+`**, rồi **`$200,000,000+`** và xa hơn nữa.
+  - **Hành động chính:** Tuyển các giám đốc và trưởng bộ phận dày dạn trận mạc tiếp quản các kênh và hoạt động quảng cáo mới.
 
-<u>Hành động chính: Thuê nhân sự để quảng cáo mang lại lợi nhuận</u> thay cho bạn.
+> **Mẹo chuyên gia (`Pro Tip`): Tuyển Kinh Nghiệm, Đừng Tuyển Tiềm Năng (`Hire Experience, Not Potential`)**
+>
+> Tôi thử làm `Cold Outreach` hai lần đều xịt, tới lần thứ ba mới thắng. Khác biệt lớn nhất: **người tôi thuê cầm trịch.** Lần đầu thuê người ngoài có kinh nghiệm → xịt. Lần hai đôn người nội bộ chưa có kinh nghiệm → cũng xịt. Lần ba chọn người nội bộ *có kinh nghiệm* → thắng lớn! Với cỗ máy đông người và vận hành phức tạp, người dẫn dắt cực kỳ quan trọng. Hãy chọn người **giỏi hơn bạn**: *nếu trong buổi phỏng vấn bạn không học được gì từ họ, bạn đang chọn sai người rồi.*
 
-**Level 4** : _Sản phẩm của bạn đã đủ tốt để tạo ra lượng khách hàng giới thiệu (referrals) đều đặn._ Bạn tiếp tục xây dựng thiện cảm và đặt mục tiêu có ít nhất 25% khách hàng đến từ các lời giới thiệu. Lúc này, bạn đã sẵn sàng để tăng tốc ngân sách quảng cáo (**Paid Ads**) một lần nữa. Nhưng để làm được điều đó, bạn phải tính đến việc tuyển dụng một đội ngũ bài bản hơn để hiện thực hóa nó.
+- **Cấp độ 7:** Tôi hứa sẽ quay lại cập nhật chương này ngay khi cán mốc **`$1,000,000,000`**! Cứ yên tâm, có bài học là tôi gửi ngay.
 
-Đây là lúc tôi nhận ra dù đã tắt các chiến dịch quảng cáo, tôi vẫn đều đặn có khách hàng giới thiệu mỗi tuần. Thế là, tôi dồn toàn lực vào kênh referrals. Tôi xây dựng thiện cảm với khách hàng bằng cách dùng chính phản hồi của họ để cải tiến sản phẩm cứ sau mỗi hai tuần. Đồng thời, tôi tung ra một chương trình giới thiệu mạnh mẽ với những phần thưởng cực kỳ hấp dẫn.
+**Lưu ý cuối:** Nghe trên giấy thì gọn gàng lắm, nhưng đời thực luôn **lộn xộn**. Bạn phải thử nghiệm *rất nhiều* để biết tệp khán giả, `Lead Magnet`, phương pháp và nền tảng nào hiệu quả nhất. Không ai biết trước đáp án hoàn hảo tuyệt đối đâu — nhưng tôi chắc chắn một điều: **bạn càng quảng cáo nhiều, càng nhiều người biết tới thứ bạn bán; càng nhiều người biết, càng nhiều người mua.** Đó là chìa khóa của cỗ máy `$100M Leads`.
 
-<u>Hành động cốt lõi:</u> Tập trung vào sản phẩm cho đến khi bạn có lượng referrals đều đặn, sau đó tiếp tục mở rộng quy mô quảng cáo với một đội ngũ lớn mạnh hơn. Đây là "cái bẫy" khiến phần lớn mọi người sập bẫy: Họ lơ là chất lượng sản phẩm và chẳng bao giờ gượng dậy nổi.
+---
 
-**Level 5:** _Bạn quảng cáo ở nhiều nơi hơn, bằng nhiều hình thức hơn và tiếp cận nhiều người hơn._ Đầu tiên, bạn mở rộng sang các tệp khán giả mới trên nền tảng sở trường của mình. Tiếp theo, bạn triển khai quảng cáo trên mọi vị trí hiển thị (**placements**) và định dạng truyền thông mà nền tảng đó hỗ trợ. Và khi đội ngũ của bạn đã tạo ra kết quả ổn định, hãy tiếp tục mở rộng nhân sự để lấn sân sang: _một nền tảng mới, một lead-getter mới, hoặc một hoạt động trong bộ tứ cốt lõi (**Core Four**)._
+#### **Cỗ Máy `$100M+ Leads` Trông Như Thế Nào?**
 
-Riêng tôi, tôi đã "một tên trúng hai đích". Tôi mở rộng quảng cáo trả phí (**Paid Ads**) để tiếp cận thêm các đối tác liên kết tiềm năng (**affiliates**). Điều này đã dọn đường cho các chương trình affiliate của tôi sau này.
+![Đường cong tăng trưởng Tiền theo Thời gian (Money vs Time)](../../assets/images/100m-leads/05-18-01.png)
 
-<u>Hành động cốt lõi:</u> Chạy quảng cáo sinh lời bằng ít nhất hai phương pháp trên nhiều nền tảng khác nhau.
+Hãy thử nhìn về tương lai khi doanh nghiệp bạn đạt doanh thu **`$100,000,000+`/năm**. Mọi xi-lanh quảng cáo đều cháy hết công suất:
 
-**Level 6:** _Bạn tuyển dụng những "sát thủ" thực thụ._ Các giám đốc điều hành của bạn sẽ tự tay phát triển các phòng ban chuyên trách về một phương pháp hoặc nền tảng quảng cáo nào đó mà không cần bạn nhúng tay vào. Lúc này, bạn không đi tìm tiềm năng. Bạn đang săn lùng những nhà lãnh đạo dày dạn kinh nghiệm, am hiểu tường tận thứ bạn cần. Chúng tôi đã chững lại ở mức này.
+- Đội truyền thông sản xuất hàng tấn nội dung miễn phí ở mọi định dạng, trên nhiều nền tảng.
+- Bạn đều đặn đưa ra `Offer` cho tệp khán giả ấm để kéo thêm khách hàng lẫn `Affiliates`.
+- Tệp khán giả cuồng nhiệt khiến *bất cứ thứ gì* bạn tung ra đều **có lãi ngay lập tức**.
+- Nhiều đội ngũ đang chạy và `Scale` `Paid Ads` sinh lời trên đa nền tảng.
+- Đội `Cold Outreach` đều đặn mang về khách hàng mới.
+- Một quản lý `Affiliate` liên tục ra mắt và tích hợp các đối tác mới.
+- Các chuyên viên và công ty tuyển dụng liên tục kéo thêm `Lead Getters` mới.
+- Sản phẩm xuất sắc tới mức **`1/3` khách hàng** tự mang thêm khách mới về cho bạn.
+- Ban điều hành dẫn dắt toàn bộ đà tăng trưởng đó *không cần tới bạn*.
+- Và… **bạn có nhiều `Engaged Leads` hơn mức có thể xử lý xuể.**
 
-Tôi mất tới ba năm để ngộ ra hai điều. Một là, tôi cần những cựu binh điều hành có kinh nghiệm thực chiến khớp với bài toán của mình. Và hai là, họ cần những cơ chế đãi ngộ mạnh mẽ hơn. Nhưng khi tôi kịp nhận ra điều đó, tôi đã bán sạch các công ty ấy rồi. Đến khi thành lập Acquisition.com, tôi mới thấm thía sức mạnh của việc "làm chiếc bánh to lên" để kéo thêm nhiều nhân tài cùng chung chí hướng vào cuộc chơi. Đó là cách chúng tôi vượt mốc doanh thu danh mục đầu tư từ $100M+ lên $200M+ và xa hơn thế nữa.
+Mất bao lâu để đạt tới đó? Với những chủ doanh nghiệp *biết rõ mình đang làm gì*: **`5–10` năm**. Dù nắm trọn bản đồ, xây một thứ vĩ đại vẫn cần thời gian. Người ta hay tung hô *“thành công sau một đêm”*, nhưng vén màn hậu trường ra lại là chuyện khác. Vợ chồng tôi mất **hơn 10 năm dốc toàn lực** mới vượt mốc tài sản ròng **`$100,000,000`** đầu tiên. Mục tiêu càng lớn, tầm nhìn càng phải dài. Hãy chọn những cuộc chơi mà *càng kiên nhẫn, bạn càng thắng.*
 
-<u>Hành động cốt lõi:</u> Chiêu mộ các giám đốc và trưởng bộ phận dày dạn sương gió để tiếp quản các hoạt động và kênh quảng cáo mới.
+![Bài đăng của Alex Hormozi: Khởi nghiệp không dành cho người yếu tim. Gánh nặng thì lớn mà con đường thì dài.](../../assets/images/100m-leads/05-18-02.png)
 
-**Level 7:** Tôi sẽ quay lại chỉnh sửa chương trình này ngay khi cán mốc một tỷ đô. Tôi hứa sẽ chia sẻ lại những bài học đó ngay khi nắm trong tay. Chắc chắn là vậy.
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Khóa Hướng Dẫn Bổ Sung — `Scale` Từ `$0` Lên `$100M+` (`Scaling from $0 to $100M+`)**
+>
+> Đôi khi nghe lại câu chuyện thực tế từng giai đoạn sẽ giúp bạn dễ hình dung hơn nhiều. Nếu biết trước chặng tiếp theo có gì, bạn sẽ chuẩn bị sẵn ngay từ hôm nay. Tôi đã quay riêng một buổi hướng dẫn miễn phí tại: **Acquisition.com/training/leads**. Và như thường lệ, quét mã QR bên dưới nếu ngại gõ phím!
 
-<u>Lời kết:</u> Tôi biết nghe qua thì có vẻ mượt mà. Nhưng thực tế thì không bao giờ. Kinh doanh thực chiến luôn _hỗn độn_. Bạn phải bỏ ra _rất nhiều_ công sức để tìm ra tệp khán giả, **Lead Magnet**, phương pháp và nền tảng nào mang lại hiệu quả cao nhất. Và bạn chỉ có thể tìm ra đáp án bằng cách lao vào thử nghiệm. Vì vậy, bạn phải thử rất nhiều cách khác nhau, trên nhiều mặt trận khác nhau, đủ lâu để có được câu trả lời chắc chắn.
+![Quà tặng miễn phí: Scaling from $0 to $100M+ tại Acquisition.com/training/leads](../../assets/images/100m-leads/05-18-03.png)
 
-_Không ai_ có thể đoán trước được đâu là con đường hoàn hảo tuyệt đối. Nhưng tôi biết chắc điều này: bạn quảng cáo càng nhiều, càng có nhiều người biết đến sản phẩm của bạn. Càng nhiều người biết, càng có nhiều người mua. Đó chính là chìa khóa vận hành cỗ máy _$100M Leads_.
-
-###### **Cỗ máy triệu đô Leads ($100M+ Lead Machine)**
-
-Hãy phóng tầm mắt nhìn vào tương lai của bạn. Doanh nghiệp của bạn đạt doanh thu hàng năm từ $100.000.000 trở lên. Thật tuyệt khi có một bức tranh rõ ràng về hình thù của cỗ máy trăm triệu đô này trông sẽ như thế nào, phải không? Trước hết, hoạt động quảng cáo của bạn phải vận hành trơn tru ở mọi xi-lanh...
-
-- Đội ngũ truyền thông của bạn phủ sóng hàng tấn **content** miễn phí, dưới mọi định dạng, trên vô số nền tảng.
-
-- Bạn thường xuyên tung ra các **Offer** (lời đề nghị) cho tệp khán giả ấm (**Warm Audience**) để thu hút thêm khách hàng hoặc affiliates.
-
-- Tệp khán giả cuồng nhiệt của bạn khiến _bất cứ thứ gì_ bạn tung ra cũng có thể tạo ra lợi nhuận _ngay lập tức_.
-
-- Bạn có các đội ngũ đang vận hành và scale các chiến dịch **Paid Ads** sinh lời trên đa nền tảng.
-
-- Đội ngũ tiếp cận lạnh (**Cold Outreach**) mang về cho bạn đều đặn khách hàng mới.
-
-- Bạn có một quản lý affiliate (**affiliate manager**) lo toàn bộ khâu ra mắt và tích hợp các đối tác mới.
-
-- Bạn có đội ngũ tuyển dụng và các **agency** tuyển dụng liên tục mang về những lead-getter mới.
-
-- Sản phẩm của bạn đỉnh đến mức cứ 1/3 khách hàng lại tự động mang về cho bạn những khách hàng mới.
-
-- Đội ngũ điều hành tự tay chèo lái toàn bộ sự tăng trưởng này mà không cần đến bạn.
-
-- Và... _<u>bạn ngập chìm trong lượng leads chất lượng đến mức xử lý không xuể.</u>_
-
-Mất bao lâu để đạt được điều này? Với các chủ doanh nghiệp biết rõ mình đang làm gì – từ 5 đến 10 năm. Xây dựng một thứ vĩ đại, dù bạn nắm rõ bản đồ trong tay, vẫn cần có thời gian. Rất nhiều kẻ thích hô hào về "thành công sau một đêm", nhưng vén bức màn thực tế lên thì lại là câu chuyện hoàn toàn khác. Vợ chồng tôi đã mất _hơn 10 năm dốc toàn lực_ để vượt qua mốc tài sản ròng $100M đầu tiên. Vì vậy, mục tiêu càng lớn, tầm nhìn thời gian bạn bỏ ra càng phải dài. Hãy tham gia những trò chơi mà càng kiên nhẫn, bạn càng nắm chắc phần thắng.
-
-_<u>OceanofPDF.com</u>_
-
+![Mã QR truy cập khóa hướng dẫn miễn phí Scaling from $0 to $100M+ tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-09.png)
