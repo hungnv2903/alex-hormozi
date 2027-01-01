@@ -23,8 +23,8 @@
 
 ## Việc Kế Tiếp Ưu Tiên (Next Up)
 
-1. **[Ưu tiên #3 — `$100M Money Models`] Khởi tạo & tách shard sách tiếp theo (`3,343` dòng, `260 audit errors`):**
-   - Chạy `clean-ocr` + `bmad-shard-pro` tách 1-đối-1 EN/VI và biên tập lần lượt từng chương kèm trích xuất ảnh từ [`pdf/100M-MONEY-MODELS-Alex-Hormozi_en.pdf`](pdf/100M-MONEY-MODELS-Alex-Hormozi_en.pdf).
+1. **[Ưu tiên #3 — `$100M Money Models`] Bắt đầu Phần III (`Upsell Offers`) với shard `08-upsell-offers-intro-and-classic-upsell.md` (`7 audit errors`):**
+   - Đã hoàn tất trọn bộ **Mở đầu, Phần I & Phần II (`00`–`07` — 8/20 `done`, `35` ảnh PNG duy nhất / `36` lượt chèn, `0 audit errors`)**. Bước kế tiếp: đọc song song EN/VI của `08-upsell-offers-intro-and-classic-upsell.md`, trích ảnh từ PDF và kiểm định đạt `0 errors`.
 2. **[Ưu tiên #4 — `Gym Launch Secrets`] Siết audit `draft` & hoàn thiện 16 shard `raw` còn lại:**
    - Rà soát hoàn thiện 15 shard `draft` (`00a`, `00b`, `ch01`–`ch04`, `ch06`–`ch14`) và biên tập `ch15`–`92` (`518 audit errors`, `3 warnings`).
 3. **[Tùy chọn — `$100M Offers`, `Lost Chapters`, `$100M Leads` & `Bonus`] Chạy kiểm duyệt độc lập (`bmad-review`) hoặc đúc kết ghi chú (`notes/100M-LEADS.md`):**
@@ -40,7 +40,7 @@
 | **1b** | **$100M Offers: Lost Chapters** | [`en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md`](en/100M-OFFERS-Lost-Chapters-Alex-Hormozi_en.md) | [`vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md`](vi/100M-OFFERS-Lost-Chapters-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`done` (100%)** | Đã trích xuất ảnh bìa `00-cover.png`, khôi phục 4 khung `Pro Tip` / `READ THIS` bị OCR bỏ sót từ PDF, chuẩn hóa số `#,###`, dọn sạch thẻ `<u>` & đạt `0 audit errors` |
 | **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en/`](en/100M-LEADS-Alex-Hormozi_en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi/`](vi/100M-LEADS-Alex-Hormozi_vi/100M-LEADS-Alex-Hormozi_vi.md) & [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | Sharded (20 phần) + File gộp | **20/20 `done` (100%)** | Đã hoàn thiện trọn bộ **Phần I–V** (`00` → `90`, `172` ảnh PNG, khôi phục đủ hộp `Pro Tip`/`Author Note`/`FREE GIFT`, `0 audit errors` cả shard & file gộp `549,818` ký tự) |
 | **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`done` (100%)** | Phát hiện & thay thế cả 2 file EN/VI cũ bị lưu nhầm bản `$100M Offers` bằng đúng 24 trang [`pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf) (*The Bonus Chapters: Section A*), trích `2` ảnh PNG (`00-00-01.png`, `01-00-01.png`), khôi phục `4` khung ảnh `Pro Tip`/`Author Note`, `0 audit errors` |
-| **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en.md`](en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | File đơn (chờ shard) | **`raw`** | Bản dịch thô (3,343 dòng); `260 audit errors` (`1 copyright`, `220 <u>`, `39` số `#.###`); khi bắt đầu làm sẽ chạy `clean-ocr` + `bmad-shard-pro` + trích xuất ảnh |
+| **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en/`](en/100M-MONEY-MODELS-Alex-Hormozi_en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi/`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | Sharded (20 phần) | **8/20 `done`**, **12 `raw`** | Đã hoàn thiện trọn bộ **Mở đầu, Phần I & Phần II (`00`–`07`)** (`35` ảnh PNG duy nhất / `36` lượt chèn, `0 audit errors`); tổng còn `175 audit errors`, `0 warnings` |
 | **4** | **Gym Launch Secrets** | [`en/Gym-Launch-Secrets-Alex_Hormozi_en/`](en/Gym-Launch-Secrets-Alex_Hormozi_en/Gym-Launch-Secrets-Alex_Hormozi_en.md) | [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi/`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) | Sharded (32 phần) | **1/32 `done`**, **15 `draft`**, **16 `raw`** | Tạm xếp sau 3 cuốn `$100M`; theo chuẩn `audit --strict` (`0 errors`), chỉ `ch05` đạt `done`; 12 shard từng đánh dấu `done` trước khi siết audit (`00a`, `00b`, `ch01`–`ch04`, `ch06`–`ch11`) hạ về `draft` cùng `ch12`–`ch14`; tổng `518 audit errors`, `3 warnings` |
 
 ---
@@ -102,6 +102,35 @@
 | `90-a-decade-in-a-page-and-cta.md` | Chương 19: Một thập kỷ thu gọn trong một trang giấy & Lời kêu gọi hành động | `done` | 3 | Đã trích 3 ảnh PNG mới (`05-19-00`..`02`: viên xúc xắc, lộ trình Bonus & chữ ký tay), sửa lỗi gõ (`"đangật lộn"`…), chuẩn hóa số `#,###`, hoàn tất **100% `$100M Leads`** (`0 audit errors`) |
 
 > **Phụ bản ưu tiên #2b:** [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) — **`done`** (`0 audit errors`, đã thay thế cả 2 file EN/VI cũ bị lưu nhầm bản `$100M Offers` bằng đúng nội dung 24 trang [`pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf`](pdf/100M-LEADS-Bonus-Alex-Hormozi_en.pdf), chèn `2` ảnh PNG [`00-00-01.png`](assets/images/100m-leads-bonus/00-00-01.png) & [`01-00-01.png`](assets/images/100m-leads-bonus/01-00-01.png), và khôi phục đầy đủ `4` khung ảnh `Pro Tip` / `Author Note`).
+
+---
+
+## Chi Tiết Từng Shard — Ưu Tiên #3: `$100M Money Models`
+
+> Mọi tên file shard khớp **1-đối-1** giữa `en/100M-MONEY-MODELS-Alex-Hormozi_en/<file>` và `vi/100M-MONEY-MODELS-Alex-Hormozi_vi/<file>`.
+
+| Shard File | Nội dung | Trạng thái | Ảnh đã chèn | Ghi chú tồn đọng cần lưu ý |
+|---|---|---|---|---|
+| `00-frontmatter-and-start-here.md` | Mọi Người Nói Gì, Mục Lục & Bắt Đầu Từ Đây | `done` | 5 | Đã trích `5` ảnh PNG (`00-cover`, `00-00-01`..`04`), sửa đảo ngôi lời đề tặng Leila, chuẩn hóa Mục lục & xóa sạch `<u>`, gỡ code fence hỏng, sửa lỗi OCR (`Doμπh`, `các sáu`), chuẩn hóa số `#,###` (`0 audit errors`) |
+| `01-what-is-a-money-model.md` | Phần I: Mô Hình Kiếm Tiền (`Money Model`) Là Gì? | `done` | 4 | Đã trích `4` ảnh PNG (`01-00-01`..`04` gồm sơ đồ lộ trình, hình vẽ tay chuỗi Offer, 4 loại Offer & QR), sửa tiêu đề `"MÔ HỎNG"`→`"Mô Hình"`, sửa lỗi OCR (`Vết rồi`, `vui vẻóc ví`, `chỉăm chăm`, `#### quầy.`) & dịch sai (`Core Offer`→`Offer`), dọn `<u>` & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `02-attraction-offers-intro-and-win-your-money-back.md` | Phần II: Mở đầu `Attraction Offers` & Hoàn Tiền Nếu Đạt Mục Tiêu | `done` | 6 | Đã trích `6` ảnh PNG (`02-01-01`..`04` gồm lộ trình Phần II, thang Free–Discount, biểu tượng nam châm, doodle `Win Your Money Back` & 2 mã QR `02-00-qr-32`, `02-00-qr-41`), sửa dịch sai (`Core Offer`→`Offer`, `follow-up offer`), dọn `<u>` & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `03-giveaways.md` | `Giveaways` (Chương Trình Tặng Quà) | `done` | 3 | Đã trích `3` ảnh PNG (`02-02-01` doodle 3 bước, `02-02-02` ví dụ Skool.com, `02-02-qr-50`), sửa 2 bẫy `"chương trình"`→`"chương"`, lỗi ký tự lạ (`bình화`), lỗi gõ (`Thìn thầm`), dọn `<u>`/bold lồng & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `04-decoy-offer.md` | `Decoy Offer` (Ưu Đãi Mồi Nhử) | `done` | 3 | Đã trích `3` ảnh PNG (`02-03-01` bản FREE!, `02-03-02` bản 91% OFF!, `02-03-qr-57`), sửa lỗi dịch thuật/Glossary (`bảo hành`→`cam kết`, `buộc phải giới thiệu về mặt pháp lý`), dọn `13` thẻ `<u>` & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `05-buy-x-get-y-free.md` | `Buy X Get Y Free` (Mua X Tặng Y Miễn Phí) | `done` | 9 | Đã trích `8` ảnh PNG duy nhất (`02-04-01`..`07`, `02-04-qr-65`, lặp lại `02-04-04` thành `9` lượt chèn gồm ảnh mặt tiền *Boot Factory* & các doodle áo/tất), sửa dịch sai (`Core Offer`→`Offer`), dọn `5` thẻ `<u>` & bold lỗi, chuẩn hóa số `#,###` (`$1,800`, `$6.67`) (`0 audit errors`) |
+| `06-pay-less-now-or-pay-more-later.md` | `Pay Less Now or Pay More Later` (Trả Ít Hơn Bây Giờ) | `done` | 2 | Đã trích `2` ảnh PNG (`02-05-01` doodle Pay Later vs Pay Now, `02-05-qr-70`), sửa lỗi gõ (`Trả Ít Hôn`, `đồng dụ`, `bìnhh thường`), sửa dịch sai (`Core Offer`→`Offer`, `bảo hành`→`cam kết`), dọn `9` thẻ `<u>` (`0 audit errors`) |
+| `07-free-goodwill-offer-and-conclusion.md` | `Free Goodwill Offer` & Kết Luận `Attraction Offers` | `done` | 4 | Đã trích `4` ảnh PNG (`02-06-01`..`04` gồm minh họa tặng sách, đánh giá 5 sao, chữ ký tay & nam châm kết Phần II), dọn `4` thẻ `<u>`, sửa lỗi OCR (`_<$100M`) & chuẩn hóa số `#,###` (`$50,000`, `$1,000`, `$2,000`, `$10,000,000`, `€1,500`), hoàn tất **Phần II** (`0 audit errors`) |
+| `08-upsell-offers-intro-and-classic-upsell.md` | Phần III: Mở đầu `Upsell Offers` & `The Classic Upsell` | `raw` | 0 | `7 audit errors` (`5 <u>`, `2 #.###`) |
+| `09-menu-upsell.md` | `Menu Upsell` (Upsell Dạng Thực Đơn) | `raw` | 0 | `27 audit errors` (`25 <u>`, `2 #.###`) |
+| `10-anchor-upsell.md` | `Anchor Upsell` (Upsell Mỏ Neo) | `raw` | 0 | `3 audit errors` (`3 <u>`) |
+| `11-rollover-upsell-and-conclusion.md` | `Rollover Upsell` & Kết Luận `Upsell Offers` | `raw` | 0 | `11 audit errors` (`8 <u>`, `3 #.###`) |
+| `12-downsell-offers-intro-and-payment-plan.md` | Phần IV: Mở đầu `Downsell Offers` & `Payment Plan Downsells` | `raw` | 0 | `13 audit errors` (`11 <u>`, `2 #.###`) |
+| `13-trial-with-penalty.md` | `Trial With Penalty` (Dùng Thử Kèm Điều Kiện) | `raw` | 0 | `5 audit errors` (`5 <u>`) |
+| `14-feature-downsells-and-conclusion.md` | `Feature Downsells` & Kết Luận `Downsell Offers` | `raw` | 0 | `30 audit errors` (`30 <u>`) |
+| `15-continuity-offers-intro-and-bonus.md` | Phần V: Mở đầu `Continuity Offers` & `Continuity Bonus Offers` | `raw` | 0 | `12 audit errors` (`8 <u>`, `4 #.###`) |
+| `16-continuity-discount-offers.md` | `Continuity Discount Offers` (Giảm Giá Định Kỳ) | `raw` | 0 | `7 audit errors` (`7 <u>`) |
+| `17-waived-fee-offer-and-conclusion.md` | `Waived Fee Offer` & Kết Luận `Continuity Offers` | `raw` | 0 | `6 audit errors` (`6 <u>`) |
+| `18-make-your-money-model.md` | Phần VI: Thiết Kế Mô Hình Tiền Tệ (`Money Model`) | `raw` | 0 | `27 audit errors` (`15 <u>`, `12 #.###`) |
+| `90-ten-years-in-ten-minutes-and-free-goodies.md` | Mười Năm Trong Mười Phút, Suy Nghĩ Cuối Cùng & Quà Tặng | `raw` | 0 | `27 audit errors` (`26 <u>`, `1 #.###`) |
 
 ---
 

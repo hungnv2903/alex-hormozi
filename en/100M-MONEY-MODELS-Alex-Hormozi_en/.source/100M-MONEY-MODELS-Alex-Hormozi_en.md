@@ -1,5 +1,3 @@
-
-
 ## **What People Have Said About Alex Hormozi** 
 
 “Alex is my husband.” - Leila Hormozi 
@@ -35,8 +33,6 @@ referred to herein as the “Company”) have not made any guarantees that the s
 The Company’s representatives are professionals, and their results are not typical of the average individual. Background, education, effort, and dedication of individuals and business owners will affect their overall experience. Any examples shared in this book are merely illustrative and not guarantees of a return on businesses or other result. Each reader’s results may vary. The Company does not warrant the performance, effectiveness, or applicability of any sites listed or linked in this book. All links are for informational purposes only and are not warranted for content, accuracy, or any other implied or explicit purpose. All the information provided in this book pertaining to running a business and business strategies is educational only and not specific guarantees of success. Even though reasonable precaution has been taken in the preparation of this book, the Company does not assume any liability for errors and/or omissions. This book is published without warranty or guarantee of any kind, either expressed or implied. The Company is not liable for any damages, regardless of whether arising directly or indirectly from the use and/or misuse of this book. Readers agree to release and hold harmless the Company and its members, employees, agents, representatives, affiliates, subsidiaries, successors, and assignees (collectively “Agents”) from and against any and all claims, liabilities, losses, causes of actions, costs, lost profits, lost opportunities, indirect, special, incidental, consequential, punitive, or any other damages whatsoever and expenses (including, without limitation, court costs and attorney’s fees) (“Losses”) asserted against, resulting from, imposed upon or incurred by any of the Agents as a result of, or arising out of the reader’s use and/or misuse of this book. This book is intended for informational and educational purposes only. 
 
 HYPOTHETICAL PERFORMANCE RESULTS HAVE MANY INHERENT LIMITATIONS, SOME OF WHICH ARE DESCRIBED BELOW. NO REPRESENTATION IS BEING MADE THAT ANY BUSINESS WILL OR IS LIKELY TO ACHIEVE PROFITS OR LOSSES SIMILAR TO THOSE SHOWN OR DESCRIBED. IN FACT, THERE ARE FREQUENTLY SHARP DIFFERENCES BETWEEN HYPOTHETICAL PERFORMANCE RESULTS AND THE ACTUAL RESULTS SUBSEQUENTLY ACHIEVED BY ANY PARTICULAR BUSINESS. ONE OF THE LIMITATIONS OF HYPOTHETICAL PERFORMANCE RESULTS IS THAT THEY ARE GENERALLY PREPARED WITH THE BENEFIT OF HINDSIGHT. IN ADDITION, HYPOTHETICAL BUSINESS DOES NOT INVOLVE FINANCIAL RISK, AND NO HYPOTHETICAL BUSINESS RECORD CAN COMPLETELY ACCOUNT FOR THE IMPACT OF FINANCIAL AND OTHER RISK IN ACTUAL BUSINESS. FOR EXAMPLE, THE ABILITY TO WITHSTAND LOSSES OR TO ADHERE TO A PARTICULAR BUSINESS STRATEGY IN SPITE OF BUSINESS LOSSES ARE MATERIAL POINTS WHICH CAN ALSO ADVERSELY AFFECT ACTUAL BUSINESS RESULTS. THERE ARE NUMEROUS OTHER FACTORS RELATED TO THE MARKETS IN GENERAL OR TO THE IMPLEMENTATION OF ANY SPECIFIC BUSINESS PROGRAM, WHICH CANNOT BE FULLY ACCOUNTED FOR IN THE PREPARATION OF HYPOTHETICAL PERFORMANCE. When used herein, this “book” means this book, its contents, and all information and ideas contained therein. 
-
-Copyright © 2025 by Bumble IP, LLC and distributed via license by Acquisition.com, LLC. 
 
 Reproduction or translation of any part of this work beyond that permitted by Section 107 or 108 of the 1976 United States Copyright Act without the permission of the copyright owner 
 
@@ -88,10 +84,6 @@ It’s a rare and wonderful thing to have the smartest man you’ve met call you
 
 _The world breaks everyone and afterward many are strong at the broken places. - Ernest Hemingway_ 
 
-
-
-
-
 _Where I slept at my first gym: my “concrete bedroom.”_ 
 
 I stared at the ceiling in the dark, alone. I had no one to go to. It sounds cool when you tell the story later, but it didn’t feel that way. I was terrified. 
@@ -104,11 +96,7 @@ Kids partied all night in the parking garage above me. They’d race over the st
 
 I finally gave up trying to sleep at night. I settled for midday naps—in the utility closet. Then, in the dead of night, I worked. _I had to make money_ . 
 
-
-
 My gym sat across the street from a large storage unit business. The owner became one of my few members…only out of convenience. A few 
-
-
 
 weeks after he joined, he pulled me aside after his workout. “I’ve been doing a little math,” he said, “It looks like you’re struggling.” I tried to hide my embarrassment, but I failed. “Alright kid. Let’s grab breakfast tomorrow.” I hesitated, thinking about my bank account. Before I could answer, he said “...don’t worry. My treat.” Relief. 
 
@@ -162,8 +150,6 @@ The next morning we met at the local diner at around 5 AM.
 
 - give you a hint…” He pointed towards the lock on the door. “Right…a lock!” 
 
-
-
 “Yea, and not one of those flimsy locks kids use on their lockers. Those won’t fit anyway. Besides, any goon with bolt cutters can get through ‘em in a second…but not one of these bad boys.” He tapped the lock to emphasize his point. 
 
 “Yeesh, it looks like it. Where do you even get one of those?” 
@@ -195,8 +181,6 @@ The next morning we met at the local diner at around 5 AM.
 - “Uh, I really don’t know.” 
 
 “Well, what you store is valuable, right? At least, valuable to you in some way. I mean, if it wasn’t, you’d send it all to the dump! So…you’re gonna want some insurance in case something bad happens. Now, I already give $500 of free insurance to all customers. But if you have one of the special locks _only I offer_ , I’ll bump it to $100,000, for only an _extra_ $10 per month.” He puffed up with pride. 
-
-
 
 “Dang. And all that adds up to 127 bucks?” 
 
@@ -237,8 +221,6 @@ After brief introductions, we dove in.
 - put $3,000 down for a lease and run a few day’s worth of ads. I sell customers in the empty building. Then the cash from those sign-ups goes toward more ads, equipment, paint, flooring, furniture, signage, and whatever else the location needs. Doing it this way, I’ve opened up a new location every six months with no debt.” 
 
    - “Wow—so cool! Explain it to me in a bit more detail, would you?” 
-
-
 
 His business was making a million bucks a month. Those numbers blew my mind. _And he wants to hear how -I- advertise?_ I beamed with pride. 
 
@@ -282,8 +264,6 @@ _Well, at least he doesn’t think I suck._ “Ok, what should I do?”
 
 “You shouldn’t be running gyms. You should be showing other gym owners how to do what you just showed me.” 
 
-
-
 I hated the idea of giving up on what I took years to build. But…he made _a lot more money_ than I did. I figured, if I ignored his advice, I may as well burn my money. So, I took his advice. 
 
 *** 
@@ -293,10 +273,6 @@ Over the next nine months, I closed down my newest gym and sold my other five. T
 Over the next five years I took over $43,000,000 in owner distributions. Then, I sold 66% of the company at $46,200,000 in an all-cash deal. With that deal, I crossed a $100M net worth at age 31. And to be clear, no one was more surprised than me. 
 
 From there, my wife and I founded our family office Acquisition.com to invest in businesses we know how to grow. Our portfolio at the time of this writing does over $200,000,000 per year in annual revenue. It spans brick & mortar chains, software, services, and ecommerce. Even though we work in many different industries, our companies all grow using the same principles I share in this book. 
-
-
-
-
 
 ### **So What’s In It For You?** 
 
@@ -310,8 +286,6 @@ Also, I want to make something clear, _these are my private notes._ If it’s he
 
 <u>This is my cookbook for making money.</u> 
 
-
-
 ### **How This Book Is Structured** 
 
 This book teaches you _one_ insanely profitable thing: **how to build a $100M Money Model.** With a $100M Money Model, _you make so much money in the first thirty days that the cost of getting more customers will never be a problem again_ . With so many customers, you’ll be forced to work on _everything else_ in your business to just keep up! A problem for another book to solve (winky face). 
@@ -319,8 +293,6 @@ This book teaches you _one_ insanely profitable thing: **how to build a $100M Mo
 #### <u>Book Outline</u> 
 
 Start Here: _You just finished it._ Section I: What’s a Money Model? _Coming up next…_ Section II: Attraction Offers Section III: Upsell Offers Section IV: Downsell Offers Section V: Continuity Offers Section VI: Make Your Money Model That’s it. Easy peasy. Let’s get to it. 
-
-
 
 #### **Pro Tip: Faster, Deeper Learning By Reading & Listening At The Same Time** 
 
@@ -336,19 +308,13 @@ I figured I’d put this “hack” early on. This way you’d have a chance to 
 
 I get distracted easily. So I need little tricks to keep my attention. This one helps me alot: Finish chapters. Don’t stop in the middle. Completing a chapter gives you positive reinforcement. It keeps you going. So, if you meet a tough chapter, finish it so you can start fresh on the next one. 
 
-
-
 # **SECTION I: WHAT’S A MONEY MODEL?** 
 
 _“Hormozi has the highest return on advertising of any business using our advertising tracking platform...by a mile. He has the biggest discrepancy we’ve seen between dollars spent and dollars earned. And we only work with businesses spending at least $250,000 per year on marketing or more, so these are the cream of the crop marketers and his numbers are in the stratosphere by comparison.” - Alex Becker, CEO, Hyros.com_ 
 
-
-
 _December 2019._ 
 
 “Hello sir, can I have your ID so I can look up your reservation?” the car rental agent said, smiling. I already had my ID ready and slid it across the 
-
-
 
 #### counter. 
 
@@ -390,11 +356,7 @@ _December 2019._
 
 As I walked away, I glanced at the receipt and it stopped me in my tracks. I could only laugh at myself. I came for a $19/day car and I left paying $100/day. A 5x difference! And that’s the power of a well designed Money Model. They knew everything I wanted (and things I didn’t even know I would want). And when they offered them to me, I happily bought them. 
 
-
-
 ### **A Money Model Happened** 
-
-
 
 A Money Model is a _sequence of offers_ . At their core, we find every opportunity to solve a customer’s problem…and then offer to solve it. For that reason, Money Models tend to have many offers in a specific order. If you offer the right thing when customers realize they need it, you can make _as many offers as you like_ . 
 
@@ -417,8 +379,6 @@ So yeah, I paid more, _but it also solved more problems._ Let’s break down the
 …And all those things cost money _I was happy to pay._ 
 
 The rental car company thought out every nuance. They told me about the problem, then _made their solution available to me._ They offered solutions 
-
-
 
 for higher fees and hassles I might have had later for smaller fees in total _right now_ . 
 
@@ -452,8 +412,6 @@ But it doesn’t have to be that way. There’s plenty of money. You just have t
 
 In traditional business, the slow drip of profits from lots of customers _eventually_ pays for a _single_ customer. This ‘drip’ starves the business of cash. It means they can only get lots of customers through advertising… _if they already have lots of customers!_ Big companies (or small companies with investors) can do this because they have the money to burn. 
 
-
-
 Think about it this way. If you spend $100 in advertising to get a customer and make $500 in profit from them, that’s a great deal. You should take it all day. But what if it takes you two years to make your cash back? It’s a great business…if you already have tons of cash in the bank. Otherwise, _you’re gonna run out of money_ . That leaves you with two options: 
 
 Option #1: Wait two years to get paid and pray you don’t run out of money. 
@@ -470,13 +428,9 @@ If you make more offers, and people buy them, you make more money. If you make m
 
 But what if you make your customers twice as valuable, you get twice as many of them, and get those customers at twice the speed?… _your business grows 8x faster_ . And if you triple them… _your business grows 27x faster._ See where I’m going with this? You can get really big, really profitable, really fast… _with just a few changes_ . And that’s exactly what I’m gonna show you how to do. 
 
-
-
 ### **Next Up** 
 
 Money Models are a sequence of offers. Different offers solve different problems. So if you want to win, you have to figure out what to offer _next_ . To figure that out, you’ve gotta understand _The Four Offer Types_ … 
-
-
 
 ### **The Four Types of Offers That Make Money Models** 
 
@@ -496,11 +450,7 @@ There are four types of offers: Attraction Offers, Upsell Offers, Downsell Offer
 
 4. **Continuity Offers** keep people buying. 
 
-
-
 If you look at great businesses, you’ll see different versions of these offers as core components of their money-making engine. You can use one, two, multiples of one, or all four together. You can combine them however you 
-
-
 
 want. But, when I look at _my_ most profitable businesses, I used all four. And here’s why: 
 
@@ -526,8 +476,6 @@ Each chapter has six elements:
 
 6. A **summary** . All the important points about the Money Model. Plus, some extra thoughts sprinkled in about how to make the 
 
-
-
 #### Money Model more profitable. 
 
 ### **Important Notes:** 
@@ -546,8 +494,6 @@ Alright. Before I release this pile of gold nuggets I need to make a few things 
 
 6. **Be Transparent.** State the facts. And if the facts aren’t compelling, change reality to make them compelling or learn to frame them in a way that is. Don’t lie. You’ll short-change 
 
-
-
 yourself long-term. And unlike credit card debt, you can’t file bankruptcy to erase a bad reputation. Once you have a bad one, it sticks for life. 
 
 7. **Any Offer Can Be Used On Its Own, At Any Time, in Any Order.** A business works as long as it makes a profit. Most offers in this book could meet that minimum requirement _on their own_ . When used in the right sequence, and at the right time, they make a _$100M Money Model_ . I’ve got big dreams, and I bet you do too. So, we’re gonna use ‘em all. 
@@ -562,29 +508,17 @@ Most businesses spend too much to get customers and make too little from them. _
 
 If you want a more in depth look at how we think through layering different offers, go to acquisition.com/training/money. It’s free and publicly available. My goal is to earn your trust. And trust is built brick by brick. Allow this training to be the first of many bricks. Enjoy. You can also scan the QR code if you hate typing. 
 
-
-
-
-
 # **SECTION II: ATTRACTION OFFERS** 
 
 _How to turn eyeballs into money._ 
-
-
 
 Attraction Offers generate leads _and_ convert them into customers. They turn advertising into money by offering something free or at a discount. We do this because everyone wants a great deal. In a great deal, customers get _far_ more value than the price they pay. Strangers can only take your word on the value. But, they absolutely understand the price. For that reason, discounts make _anything_ a great deal to just about _anyone_ . And, the greater the discount, the better the deal. The greatest discount of all being _free_ . 
 
 So first off, any time I say “free” you can also use “discount” or “$1.” Any time I use “discount” you can also use “free” or “$1” and so on. They exist on a continuum because they all discount a product to some level— even if you discount it by 100%! 
 
-
-
-
-
 If you can imagine a way to use a discount or a free offer...then you can do it. After that, I’ll let you use your noggin to exchange them as you see fit. 
 
 #### **So How Do You Make Money By Offering Free Stuff?** 
-
-
 
 Think about it this way—people look for one thing and then buy another by accident _all the time_ . Attraction Offers get them to do it _on purpose_ . But what’s a better deal than free stuff? _More and better free stuff._ One free thing is awesome. Two free things are awesomer. And, maybe to get those two free things, _they have to buy one_ . That’s how we make money on free <u>stuff.</u> 
 
@@ -602,19 +536,11 @@ In this section, I go over my five favorite ways to make money by offering free 
 
 Let’s make some money. 
 
-
-
 **FREE GIFT: Bonus Tutorial On Attraction Offers** I made a free video for you on how attraction offers work. If you want it, just go to acquisition.com/training/money. There’s no opt-in required. Enjoy. You can also scan the QR code if you hate typing. 
-
-
-
-
 
 ### **Win Your Money Back** 
 
 _If you do x within y time within z rules, you can get it free._ 
-
-
 
 _June 2013._ 
 
@@ -636,8 +562,6 @@ Danny replied, “I figured he wasn’t gonna buy anyways, so I sold him.” “
 
 “Dude, marketing his before and after pictures brought in _thirteen_ referrals!” 
 
-
-
 “That’s insane. Now we’re talking.” 
 
 “Yea, I know. I offer this to everyone now. The results are way better and people love the offer. And all the free advertising they do for us gets their friends and family to join too. I’m making more money than ever.” 
@@ -657,8 +581,6 @@ To ‘Win Your Money Back’ the person has three options: Get Results, Take Act
 <u>Results: Here, no matter what they do, if the customer gets the result, they</u> win their money back. For example: Making $X a month, Getting Y customers, Losing Z lbs etc. _Basically, they bet on their own ability to reach the goal._ 
 
 <u>Actions:</u> Here, you hold them accountable for _doing_ actions instead of _getting_ results. No matter what results they get, if the customer does what you ask, they win their money back. For example: attend all sessions, calls, meetings, log progress, take pictures, do assigned homework, etc. _Here, they bet on their ability to follow directions._ 
-
-
 
 <u>Actions</u> _<u>and</u>_ <u>Results: Here, you hold customers accountable to following</u> directions and getting results. If they do both, they win their money back. Often, people wanting to achieve a goal have too few skills to do it. Even if they did bet on themselves, they’d fail. By setting a good goal for them _and_ showing how they reach it, they have a fighting chance. _Here they bet on their ability to follow directions and that your directions will get them the result._ 
 
@@ -698,8 +620,6 @@ Send 100 messages per day.
 
 Get a free car if you: 
 
-
-
 Buy a new car from us. 
 
 Drive the car 1,000,000 miles. 
@@ -724,8 +644,6 @@ This offer has generated over $1 billion in sales industry-wide. It works. I hav
 
 **Only Offer “Win Your Money Back” If You Feel Ok With Giving Money Back!** Refunds are a part of doing business. However, when advertised well, the Win Your Money Back offer gets tons of extra customers. And when you give satisfied customers a great follow-up offer, _you make plenty of profit._ This more than outweighs the refunds. From the data we’ve collected from thousands of gyms, about 10% of all customers will ask for their money back. If you can’t stomach it, don’t do this. 
 
-
-
 **Offer Store Credit Instead of Cash.** If you don’t want to offer cash back, you can offer store credit instead. My testing showed offering store credit and cash back got the same number of customers. So you might as well offer store credit. But, if you still want to advertise it as ‘free,’ pair it with an <u>unconditional satisfaction guarantee. Adding the unconditional guarantee</u> never materially affected the number of people who wanted their money back. Check with legal counsel in your area. 
 
 **Don’t Take Blood Money.** If someone doesn’t want me to have their money, I want it less than they do. As a personal rule, if a customer asks for a refund—entitled or not— _I give it to them._ Just focus on getting the next customer. 
@@ -743,8 +661,6 @@ This offer has generated over $1 billion in sales industry-wide. It works. I hav
 - You have a product or service that costs $200 dollars per month. 
 
 - A customer wins $600 of credit. <u>Avoid</u> giving them three free months _up front_ . 
-
-
 
 - Instead apply the $600 over 12 months → ($600/12 months = $50/mo discount). 
 
@@ -768,15 +684,11 @@ This offer has generated over $1 billion in sales industry-wide. It works. I hav
 
 _I know you’re trying to hit this short-term goal, but what’s your long-term goal?...okay that’s great to hear. You get that it’s not about this program but about your long-term results. Tell ya what, to show you how much I want you to hit that long-term goal, I’ll credit this program toward the next one whether you hit the short-term goal or not—how’s that sound?”_ 
 
-
-
 **At The End Of The Program, Let The “Losers” Win.** If someone refuses your first upsell _and_ fails the challenge, you can _<u>still</u>_ upsell them again. Here’s how: act like they won. I say something like: 
 
 _“Don’t worry about it. You started. That’s the biggest victory of all. And even though you didn’t hit your short-term goal, you met ours—which was finishing what you started. To show you that we’re in this for the long haul, we’ll credit your entire deposit towards staying with us long term. That way you get your money back and we can still hit your goal. How does that sound?”_ 
 
 You’ll turn that frown upside down and they’ll love you for it. Remember — <u>we don’t get customers to make a sale, we make sales to get customers.</u> 
-
-
 
 **The Win Your Money Back Offer Has A Simple Structure With Lots Of Flexibility.** At its heart, you offer a product or service and a way for customers to get their money back if they actually use it. Then, if they use it the way you suggest, they will get good enough results and stay open to more offers and/or longer term commitments. 
 
@@ -808,23 +720,15 @@ Win Your Money Back is magical for businesses that require their customers to pu
 
 - To make more sales and keep more customers, make everyone a winner in private. That way, everyone stays surprised and grateful 
 
-
-
 when you make your Upsell Offer. 
 
 #### **FREE GIFT: Win Your Money Back Offers Video Training** 
 
 I’ve made a tremendous amount of money with this offer and I have more details and stories I couldn’t reasonably fit in the book. If you want that, I made a free video for you, no opt-in required. To watch it, just go to acquisition.com/training/money. You can also scan the QR code if you hate typing. 
 
-
-
-
-
 ### **Giveaways** 
 
 _Many will enter…many will win._ 
-
-
 
 **Disclaimer** : Sweepstakes and giveaways are heavily regulated. Main reason: they’re exceptionally powerful. And, when done wrong, can become illegal lotteries—we don’t want that. Jail time—no bueno. Make sure you follow all the local advertising laws. This description is in no way a guarantee of lawfulness. I take no responsibility for anything you do or don’t do as a result of reading this chapter. Whew—ok—got that outta the way. 
 
@@ -837,8 +741,6 @@ I hopped on the phone with the owner of a fitness certification business to talk
 “It’s pretty simple. We advertise a full-ride scholarship to our entire program. People apply with their contact information and then answer a few questions. We ask stuff like ‘Why should we pick you for the full-ride scholarship?’ The best answer gets a full-ride. But we also do something more…” 
 
 “Nice, keep going…” I said. 
-
-
 
 “We give out partial scholarships.” 
 
@@ -870,8 +772,6 @@ And then it hit me.
 
 He presented this as an education offer and as a fitness offer. But it’s so much more. I’m gonna show you how to use it in _any_ business. Free Giveaways generate many leads who show interest in _<u>your most expensive product.</u>_ What could be better? 
 
-
-
 ### **Description** 
 
 Giveaway Offers advertise a chance to win a big prize in exchange for contact information and whatever else you want. Then, after picking a winner, you offer everyone else the big prize at a discounted price. Giveaways also go by names like “scholarship” and “sweepstakes” and “raffles” etc. They all mean “enter for a chance to win.” To run a Giveaway Offer you: 
@@ -898,8 +798,6 @@ Remember, leads entered the Giveaway because they found the Grand Prize interest
 
 **Ask For Contact Information.** In exchange for a chance to win, ask for permission to contact them any way you please for follow-up promotions. 
 
-
-
 Beyond that, I survey for prize _eligibility_ and then ask them to take _qualifying actions_ . 
 
 **Eligibility** . I ask if they’re a fit for my products. Like _‘Do you own a vet clinic?’_ or more character/need-based questions like _‘Why should you be selected?’_ 
@@ -913,8 +811,6 @@ Beyond that, I survey for prize _eligibility_ and then ask them to take _qualify
 Once people enter the Free Giveaway, it may help to think of the countdown like a mini-product launch. So check out the Affiliates and Partners chapter of _$100M Leads_ for a detailed look on launches. 
 
 **Announce The Grand Prize Winner And Start Contacting Everyone Else.** Announce the Grand Prize winner publicly, then message everyone else who qualifies for your core offer privately. The beauty is— _everybody else qualifies for your promotional offer_ . Notify them by text, email, and direct messages. In that message, ask them to schedule a call because they qualified for something else. If you need a reason—just say you found their answers/story so compelling you felt obligated to give them something just for entering. Think of your promotional offer like a “participation trophy.” 
-
-
 
 To make sure they redeem, add another deadline. Make claiming your promotional offer (the scholarship, gift card, dollars off, store credit, vouchers, etc.) expire in seven days. The second countdown works like the first: show the benefits, more social proof, and more valuable stuff about your offer. Give them a way to book a call to claim the promotional offer. 
 
@@ -932,8 +828,6 @@ To make sure they redeem, add another deadline. Make claiming your promotional o
 
 **Consulting Offer—Free 16-Week Turnaround Giveaway** Grand Prize: 16-Week Turnaround—$12,000 retail price Promotional Offer: $6,000 Partial Scholarship 
 
-
-
 ### **Important Notes:** 
 
 **Consult Legal Counsel About How To Structure Your Giveaway.** I’m not legal counsel, but I do consider these no-brainers because of the way I like to do business: somebody actually has to win the Grand Prize. Make the Grand Prize, and qualifications to win, clear in the rules. Make clear that more than one person can win a prize. Ask your legal counsel about the rest. 
@@ -950,17 +844,11 @@ When you have an awesome thing to give away _and_ you advertise it properly, the
 
 **Give Away Two Prizes For Twice The Leads.** If you give away one prize, that’s fine. But if you give away two grand prizes, you can get twice the leads (or more). Here’s how. Just tell everyone that if someone they refer wins the grand prize, they win one too. That way, they get endless ‘entries’ into the contest by referring their friends. This gets more people to refer (and work together). This also provides a sneaky benefit. Referrers are invested in the success of their referrals. This keeps quality high. Here’s an example I did for Skool.com, a platform I co-own for people to build and monetize communities. 
 
-
-
-
-
 **Scarcity, Scarcity, Scarcity.** Limit your giveaway by time, number of entries, or both. You can run giveaways for a specific amount of time (ex: seven days), a specific number of entries (ex: 5,000 entries), or both. I like both. I match how many people I let enter the giveaway with the number of people I have the time and resources to connect with inside seven days. Any more would be a waste. 
 
 **Urgency, Urgency, Urgency.** I add urgency in three places—to enter, to claim, to use. Make how long they have to <u>enter clear in the advertisements.</u> Once you announce the winner(s), let them know how long they have to <u>claim. When they do, schedule their call the same day or the next day (if</u> you can). Once you let people know what they won, tell them how long they have to use it. I like hours, but I have gone up to five days. In short, _always have deadlines._ 
 
 **Have Downsells Available.** Some won’t or can’t buy your promotional offer, even with the discount or bonus. And that’s okay. Here’s how I approach it: at the start of the call, let them know they qualified for two prizes. And that you’ll help them find which way makes the most sense for 
-
-
 
 them. Then, present your promotional offer first—aka, the discount on the Grand Prize thing. If they take it, great. If not, then offer the same discount <u>by percentage on any other product you have that makes sense for them.</u> 
 
@@ -986,21 +874,13 @@ them. Then, present your promotional offer first—aka, the discount on the Gran
 
 - If somebody says no to your core offer, have another product or service to discount. It may suit the lead better. 
 
-
-
 #### **FREE GIFT: Giveaways Bonus Training** 
 
 Giveaways are one of the strongest attraction offers on earth. They’re so good they need to be regulated. I mean—who doesn’t want somethin’ for nothin’, right? I made a free video training that covers the topic in depth. If you love this stuff as much as me, you can check it out at acquisition.com/training/money. As always, you can also scan the QR code if you hate typing. Enjoy. 
 
-
-
-
-
 ### **Decoy Offer** 
 
 _Which one do you think will get you the best results?_ 
-
-
 
 _June 2014._ 
 
@@ -1015,8 +895,6 @@ _The 5-Day $5 VIP Tanning Pass_ .
 “You see, the beauty of the 5-Day Pass is everyone thinks they can get tan in five days. And they can. But, it’s never as tan as they want to get. And if they try to ‘speed things up’...they’ll burn. So, when someone comes in with a pass, we ask them how tan they wanna get. As soon as they say they want to get a few shades darker, we give them ‘the turkey talk’.” 
 
 “What’s the turkey talk?” I asked. 
-
-
 
 John smiled and continued. “Say a Thanksgiving turkey takes three hours to cook. We all know what happens if you double the temperature to cook it in half the time—you burn it! It takes at least five to ten sessions to get the color they want _without burning_ . And since they gotta take some time between sessions, it always takes more than five days. Once they realize that we say: 
 
@@ -1056,8 +934,6 @@ _A few weeks later…_
 
 “We got about eight out of ten people to take the $399 option. We’re crushing it.” 
 
-
-
 #### “Awesome—let’s scale it!” 
 
 *** 
@@ -1073,10 +949,6 @@ Here are the steps to make a Decoy Offer:
 1. Advertise a lesser, smaller, or simpler version of your premium offer as a decoy. 
 
 2. When leads engage, offer both options, but emphasize the premium one. 
-
-
-
-
 
 ### **Examples** 
 
@@ -1101,8 +973,6 @@ _<u>Premium Option:</u>_ Two times per week floats for 6 weeks, 1–1 consulting
 _<u>Attraction Offer</u>_ <u>: “Free 21-Day Transformation”</u> **<u>OR</u>** “$21 21-Day Transformation.” 
 
 _<u>Decoy Option:</u>_ Workouts done in a Skool.com group once a day. A general nutrition plan. Can watch recordings. No support. No guarantee. 
-
-
 
 _<u>Premium Option</u>_ <u>: Unlimited workouts, a personalized nutrition plan, 1–</u> 1 accountability, results guaranteed (or you get another 21 days free). 
 
@@ -1130,8 +1000,6 @@ They all mean the same thing. It’s worth testing to see which one converts bet
 
 **If Possible, Present The Premium Offer First.** In a perfect world, they take the premium offer immediately. The decoy offer stays in your back 
 
-
-
 pocket. If they come in specifically asking for the decoy option up front… 
 
 **Get Them To Give You Permission To Sell Them.** If they ask to hear about your decoy, you are legally required to present it, or you prefer to present it first, here’s how I like to do it: 
@@ -1152,8 +1020,6 @@ From a selling perspective, you want to talk to the lead as if you already know 
 
 - Decoy Offers advertise something free or discounted. Then, when leads ask to learn more, you _also_ present a more valuable premium offer. 
 
-
-
 - Make the premium option _<u>far</u>_ more valuable than the decoy option by adding more features, benefits, bonuses, and guarantees. 
 
 - Strip down your Decoy Offer as much as reasonable. 
@@ -1170,25 +1036,15 @@ From a selling perspective, you want to talk to the lead as if you already know 
 
 Decoy Offers are one of the most flexible attraction offers. You just need to know more about your customer’s problem than they do. They’re also easy to train people to sell. I’ve run them in a number of different industries. If you want to nerd out on the topic, I made a full video breakdown for you. You can check it out at acquisition.com/training/money. As always, you can also scan the QR code if you hate typing. 
 
-
-
-
-
 ### **Buy X Get Y Free** 
 
 _Buy one puppy, get two puppies free!_ 
-
-
 
 _Downtown Nashville 2020._ 
 
 Bars and shops at this popular tourist destination went in and out of business all the time, but one store reigned supreme: _Boot Factory_ . Their neon sign cut through the visual clutter on the street like a hot knife through butter. A cowboy boot bigger than my car—directing me to the front door. There was no mistaking what they wanted me to do. So of course, I obeyed. And as I got closer, I could make out their offer: 
 
 **_<u>BUY 1 PAIR GET TWO PAIR FREE</u>_** 
-
-
-
-
 
 A decade passed since I’d been to Nashville. But, I remembered the sign and the buy-one-get-two-free offer like it was yesterday. As a kid on bar crawls, I thought the offer was dumb. “How could they give away so much stuff and stay in business?” But now, with some offer-making under my belt, I could appreciate it. 
 
@@ -1202,13 +1058,7 @@ In Buy X Get Y Free Offers, when customers buy something, they get other stuff f
 
 But, by selling more than one thing at once, you can turn Discount Offers into even stronger _Free Offers._ When you have more than one item, you can make the discount value large enough that it covers the price of more stuff. For example, I could sell three t-shirts for $10 each for a total of $30 _or_ I could sell one t-shirt for $30 and give two away free. It’s the same price, but _<u>way more free stuff!</u>_ 
 
-
-
-
-
 And if I wanted to offer a discount (rather than _only_ reframe the price) I could do this. I could sell three t-shirts for $6.67 each for a total of $20 (33% discount) _or_ keeping the same discount, I could sell one t-shirt for $20 and give two away free. <u>It’s the same price, but</u> _<u>way more free stuff again!</u>_ 
-
-
 
 _Boot Factory_ took the first option. They tripled the price of one pair of boots and added value…in more boots. And an expensive pair of boots with two free pairs gets _Boot Factory_ more customers than selling one pair at a fair price. Plus, if you can include _free_ then it attracts even more customers. 
 
@@ -1221,8 +1071,6 @@ _Boot Factory_ took the first option. They tripled the price of one pair of boot
 - Buy X Get Y Free Offer: Buy One Pair For $600, Get Two Pairs for Free 
 
 - End Result: They still buy three pairs of $200 boots for a total of $600 
-
-
 
 #### **3 Versions: 18 Months Of Services AKA “3 Pairs Of Boots”** 
 
@@ -1238,29 +1086,17 @@ Everyone pays the same price for the same amount of service. <u>But, the third o
 
 **Buy X Get Y Free Works Better If You Have More Free Stuff Than Paid Stuff.** 
 
-
-
 See second example. Buy ten get two free is not as strong as buy two get ten free. This seems obvious, but again, people don’t do it. To make it work better, give more free than you ask people to buy. Just play with the pricing until it makes sense for you. ‘Buy one get two’ instead of ‘buy two get one’. 
 
 **The Free Things Can Be Different From The Paid Things.** 
-
-
-
-
 
 When people first start doing offers like this, they match the free and paid stuff. But you can mix and match whatever you want. Just make sure the value of the _different_ free stuff still makes the offer compelling. Ex: Let’s say socks have a $10 value. If they buy one shirt for $10 but get $20 of free socks, it may seem like a better deal. 
 
 **More Free Cheaper Things Can Work Better Than Fewer Free Expensive Things.** 
 
-
-
 Revisiting the t-shirt example. Let’s say I could only afford to give one shirt away for free, but for the same cost I could give them three pairs of socks. I’d probably test “Buy 1 Shirt Get 1 Shirt Free” against “Buy 1 Shirt, Get _<u>3</u>_ Socks Free.” Socks cost less than a shirt but people still see “buy one thing get <u>three</u> things free.” Sometimes _, more_ cheaper things work better than _fewer_ expensive things. 
 
 **Rather Than Offer a 33% Discount, Try Buy One Get Two Free.** 
-
-
-
-
 
 Even though it can be structured to accomplish the same thing, free drives more interest than a discount. More people know the value of _free_ than the value of one shirt. For example, rather than sell $10 shirts for $6.67 each (33% off), you may get more interest (and make more money) by offering “buy one shirt for $20 get two free.” Test it. 
 
@@ -1271,8 +1107,6 @@ Even though it can be structured to accomplish the same thing, free drives more 
 **Don’t Worry. Prepaid Customers Keep Buying Stuff. So, Keep Selling It To Them.** A lot of people don’t want to make more offers to customers who prepay for stuff. This is a mistake. Speaking from experience, these are people who spend the most money. Give them other offers to buy, and they will. After all, they may have prepaid months ago. Their wallets have been ‘refreshed’ with new money that is dying to make it into your pocket. Don’t get in the way! 
 
 **If Customers Only Buy Once, Make Them Buy Big.** The _Boot Factory_ in my story catered to tourists that want to fit in the local cowboy bars. This 
-
-
 
 means most of their customers made _one_ purchase. Ever. For that reason, it makes sense to make that purchase as large as possible. Just provide the value to back it up. If you only have one shot, you may as well make it count! 
 
@@ -1298,21 +1132,13 @@ means most of their customers made _one_ purchase. Ever. For that reason, it mak
 
 - Keep selling customers who prepay long durations, they are the most likely customers to buy again! 
 
-
-
 #### **FREE GIFT: Buy X Get Y Free Video Course** 
 
 Buy X Get Y Free get lots of cash and lots of customers. You just need to know your math. I made a free video for you giving a few more creative ways to use it. You can watch the video fo’ free at acquisition.com/training/money. Scan the QR code if you hate typing. 
 
-
-
-
-
 ### **Pay Less Now or Pay More Later** 
 
 _Time is money. - Benjamin Franklin_ 
-
-
 
 _June 2016._ 
 
@@ -1323,8 +1149,6 @@ The registration page said, “You can put your credit card down for $0, and get
 I decided on the first option. I wanted to see if my reading speed doubled before paying for anything. The whole training I expected him to sell me more stuff. But he simply provided value. After two hours, using his tactics, my reading speed doubled. _Impressive_ . The training had been true to the promise. He earned his $297. 
 
 After that, he talked about how I could learn to read even faster with his eight-week training program. I was satisfied with my results, so I chose not to take the upsell. He taught me a skill I still use to this day. But, the true value came from learning a brand new Attraction Offer. 
-
-
 
 ### **Description** 
 
@@ -1350,8 +1174,6 @@ Whether they choose to _pay now_ or _pay later_ , you’ve got customers, and li
 
 <u>Pay Later: $0 Lawn Cut + Hedges then $599 after. Pay Now: $369 Lawn Cut + Hedges + Lawn Treatment. Upsell: $199 per month lawncare services.</u> 
 
-
-
 The rep comes to the house, makes the estimate, and offers both options, then upsells after the work is done. 
 
 #### **Physical Products: 14-Day Clothing Trial** 
@@ -1374,8 +1196,6 @@ _*Customers must return the product in like-new condition before billing to qual
 
 **If More Than 10% Of ‘Pay Later’ People Cancel Their Payment** . You promised too much, the guarantee conditions are too low, or the price is too 
 
-
-
 high. Note: No matter how well you deliver, _some_ people will cancel their payment. That’s okay. Factor it in your costs of doing business and live your life. 
 
 **This Works For Recurring Revenue Businesses Too.** You just give them the option to pay a higher ongoing rate 30 days later _or_ they pay less today and keep the lower rate for good. Plus, add in some bonuses. 
@@ -1391,8 +1211,6 @@ I used to do _a lot_ of nutrition consultations. People would interrupt me all t
 - Pay Less Now Or Pay More Later Offers give people a choice to pay full-price later OR pay a discounted price _with_ additional bonuses… _if they pay now._ 
 
 - The _Pay Later_ option has a delayed payment with a conditional guarantee. 
-
-
 
    - Have clear criteria to qualify for the guarantee and easy ways to measure it. 
 
@@ -1414,15 +1232,9 @@ I used to do _a lot_ of nutrition consultations. People would interrupt me all t
 
 This is one of the most creative offers I’ve ever seen or used. It does exceptionally well with digital products and short duration services. These can be scary effective and also ‘feel good.’ It’s super easy to teach salesmen as well. If you want to learn more about them I made a deeper training for you free at acquisition.com/training/money. Scan the QR code for easy fast access. 
 
-
-
-
-
 ### **Free Goodwill Offer** 
 
 _He who said money can’t buy happiness hasn’t given enough away._ 
-
-
 
 _“I became a quadriplegic in 2018 and was living on welfare until I found your content and book…I made $50,000 the following 12 months as a freelancer.”_ - Danny W. 
 
@@ -1436,8 +1248,6 @@ Most people do, in fact, judge a book by its cover. So here’s my ask on behalf
 
 **…one more entrepreneur like Thomas support their family. In Thomas’s own words:** _“After ten years, I got laid off my 9–5 job. But then I found your book and opened a tour guide business in Colorado. Fast forward two years and we have 5 employees! I literally took what I learned and built my dream. Now my kids and wife are happier than ever.”_ 
 
-
-
 **…one more employee like Miguel’s have more meaningful work. In Miguel’s own words:** _“I received the book as a gift and decided to pass it on to my six employees. Since then, our business has undergone a remarkable transformation and continues to grow on a monthly basis. Not only that, but I also gave it to my independent contractor trainers. Thank you.”_ 
 
 **Your review helps…one more entrepreneur like Simon transform their life. In Simon’s own words:** “ _I’m just a normal guy from Germany and I couldn’t get a client to save my life. Then I bought_ $100M Leads _. After reading the Cold Outreach chapter I started the Rule of 100. I expected to mayyybe get 1-2 clients...But then...I booked 8 meetings in 7 days...I closed 4 of them and earned my first 500€ from one of the clients. It has been 3 months now and my career couldn’t be better. Your book was the only book I needed. I recommend it to everybody!!”_ 
@@ -1447,10 +1257,6 @@ Most people do, in fact, judge a book by its cover. So here’s my ask on behalf
 **Your review helps…one more entrepreneur like Mohan flee his country and get out of debt. In Mohan’s own words** _: “As a struggling Indian immigrant trying to get to Ireland. I made so little money I would die before I paid off my debt. I tutored on the side where I could. Then I read the_ $100M Offers _and quit my job 11 days later. I did the same work but learned how to make offers this time. Clients were happy to pay. Sometimes even €1500 when I give some bonuses. I make a livable income now. And finally found what I love to do. I moved to Germany now and my debt is almost paid. Thank you, Alex.”_ 
 
 **If you tell yourself you’ll do it later, insead, please do it now. It takes less than 60 seconds to change someone’s life forever.** 
-
-
-
-
 
 <u>If you are on Audible</u> **—** hit the three dots in the top right of your device, click rate & review, then leave a few sentences about the book with a star rating. 
 
@@ -1462,17 +1268,11 @@ If you feel good about helping a faceless entrepreneur, you are my kind of peopl
 
 I’m that much more excited to help you make more money than you can possibly imagine. You’ll love the tactics I’m about to share in the coming chapters. Thank you from the bottom of my heart. Now, back to our regularly scheduled programming. 
 
-
-
 - Your biggest fan, Alex 
-
-
 
 ### **Attraction Offers Conclusion** 
 
 _Extra! Extra! Hear All About It!_ 
-
-
 
 The point of Attraction Offers is to turn strangers into customers. And, to do it in a way that gets more cash up front. Ideally, we get enough cash to cover the cost of the customer and the cost to deliver our thing _multiple times over._ That way we can pay ourselves back _and_ get our next customer. 
 
@@ -1480,29 +1280,17 @@ I showed you the five most powerful Attraction Offers I’ve seen and used: Win 
 
 After using Attraction Offers, we’ve got more customers. And now that we got ‘em, we need to boost our 30-day profits by selling them more stuff. This leads us to the next component of a _$100M Money Model_ —Upsell Offers: _What to offer next._ 
 
-
-
 # **SECTION III: UPSELL OFFERS** 
 
 _Do you want fries with that? - McDonald’s Famous Upsell_ 
 
-
-
 With an Attraction Offer in place, you’ve got customers and cash. If we did a good job, we’ve turned a profit too. Nice! Now we want to maximize 30-day profits. So what do we do? Answer: make more money. To do that, we make Upsell Offers. And when it comes down to it, Upsells just mean _whatever we offer next._ 
 
-
-
 ### **How Upsells Work** 
-
-
 
 When an offer solves a problem, another appears. You _upsell_ the solution to the problem your offer reveals. So, every offer opens the door to an upsell…even upsells! Often, upsells make the majority of the profit. They make or break a Money Model. Let me show you how much. 
 
 Let’s say a burger shop makes $0.25 in profit on a $2.00 burger. If it was the only offer they had, they’d have to sell ~10,000 burgers a day to cover costs and _barely_ eek out a “living.” Good luck. But, they have more offers beyond just the burger. They ask _“Do you want fries with that?”_ If they say yes, they profit another $0.75 and ask _“Do you want to make it a meal?”_ which adds a drink. If someone says yes, they profit an _extra_ $1.75. Their profit goes from $0.25 to $2.00— _an 8x increase_ . And on top of that, they offer a third upsell _“Do you want to supersize your meal for just a buck more?”_ This takes profit from measly $0.25 to a massive $3.00— _a 11.6x increase._ And now this little burger place actually has a chance at succeeding. 
-
-
-
-
 
 I show this basic (and common!) example to point out one thing—your first offer _doesn’t always_ make the profit. In other words, _the thing you sell the most isn’t always the thing you make the most profit on_ . You make it on the second, third, and in the case of the burger business, fourth offers and beyond. If McDonald’s didn’t upsell fries and soda, there wouldn’t be a McDonald’s. If you want to win, you have to figure out your version of _“Do you want fries with that?”_ If you don’t, others will. 
 
@@ -1522,8 +1310,6 @@ In summary, Upsells tend to offer:
 
 - _Better_ versions of it (think quality)— _Why have mystery meat when you can have sirloin?_ 
 
-
-
 _New_ or complementary stuff (think different)— _Do you want fries and a soda with that burger?_ 
 
 #### **I Use Four Simple And Brutally Effective Upsell Offers:** 
@@ -1542,15 +1328,9 @@ And with just a few tweaks, you can fit them into your business today. **Warning
 
 If you want to make more profit per customer, you gotta sell them more stuff. Knowing the right time, way, and stuff to sell is key. I’ve learned my fair share of lessons doing it the wrong way. I hope I can help you avoid those mistakes and get it right the first time. I made you an additional training on this chapter you can watch for free at acquisition.com/training/money. QR code for easy fast access. 
 
-
-
-
-
 ### **The Classic Upsell** 
 
 _You Can’t Have X Without Y!_ 
-
-
 
 #### _Summer 2016._ 
 
@@ -1565,8 +1345,6 @@ He was a premier fur coat dealer, a fourth-generation business savant, and a chi
 A sheepish grin appeared. “Yeah. And that’s not even the best part, my son came up with something genius.” His son would be the _fifth-generation owner._ 
 
 “Tell me about it.” I asked. 
-
-
 
 “We advertise free earmuffs with coat storage. And get this. When customers come to get their muffs and store their coats he says, _‘Great. And we’ll store those as well for $30. You don’t want to store anything else do you?’_ And of course, they say no.” 
 
@@ -1592,8 +1370,6 @@ The Classic Upsell relies on knowing more about your customer’s problem than t
 
 First purchase: Car Wash 
 
-
-
 Upsell: Sealant 
 
 _You’re not gonna wanna do the wash without sealant. You get way more for your money._ 
@@ -1618,8 +1394,6 @@ _You can’t out-exercise a bad diet…so you’re gonna want our course on nutr
 
 **Surprise And Delight.** Let’s say you have four bonuses you save to add to get people who are on the fence to buy. Add one at a time. If they say yes before you add them, still give them all four. It will surprise and delight them. And, it guarantees you still sell the same thing to everyone so no one feels left out later. 
 
-
-
 **Sell More When They’re Buying More—Hyper Buying Cycle** . Most buyers enter a “hyper buying” cycle when they decide to do something new. It’s a short window of time when they are the most excited about a new thing they’re gonna do. This is when they spend a huge chunk of money in a short period of time. Think weddings, starting new hobbies, having babies, moving to new places, and so on. If you have a business that caters to these sorts of problems, don’t shy away from Upsell Offers. _Embrace it...and keep making offers._ 
 
 **Use Free Bonuses To Create Problems Upsell Offers Solve.** Bonuses solve problems. That’s what makes them valuable. And because of the problem-solution cycle, they can also reveal them. Upsells can solve that new problem. The ear muffs, for example, cost materials and labor. But they were able to ‘give them for free’ by getting customers to pay $30 to store something _they just got for free_ . 
@@ -1632,13 +1406,9 @@ _You can’t out-exercise a bad diet…so you’re gonna want our course on nutr
 
 **Make Sure You Book-A-Meeting-From-A-Meeting (BAMFAM).** The more times you can upsell, the more people you will upsell. If you upsell 
 
-
-
 more people, you make more money. Since you want that…end every appointment by scheduling the next appointment. Don’t let them leave without booking! As my big fancy public CEO friend Sharran says: “A customer should know the next time they see you—and why— _before they leave._ ” So if you agree to meet again, _agree on why and when right then._ 
 
 **Upsell As Many Times As It Makes Sense To.** The rental car agency had lots of upsells. The burger place had lots of upsells. My gyms had lots of upsells. Gym Launch had lots of upsells. Offer as many solutions as there are problems you can solve. Don’t be shy. If you can solve it, offer to. The second worst thing that happens is they say no. _The worst thing is if they would’ve said yes but you never asked._ 
-
-
 
 ### **How To Upsell** **_More Of The Same Thing_** 
 
@@ -1653,8 +1423,6 @@ B - Medium - $8 _(Rather than the rational price of $7)_
 C - Large  - $9 
 
 <u>Result: More people take large. People who will take the small option</u> will always take the small option. People who take the large will 
-
-
 
 always take the large. _But the people who normally take medium will now probably take the large._ 
 
@@ -1680,8 +1448,6 @@ Large - $9
 
 - Increase the chance customers take upsells by giving them access to it as soon as possible. 
 
-
-
 - Give away bonuses that create an upsell opportunity. A great way to make more cash. 
 
 - To get more chances to upsell customers, make BAMFAM a way of life. 
@@ -1696,15 +1462,9 @@ Large - $9
 
 The first upsell everyone should learn is the classic upsell. There are a bunch of tiny tips that can make a big difference. I made a video training to make sure you didn’t miss any of tiny details. You can watch it for free at acquisition.com/training/money. QR code for easy fast access. 
 
-
-
-
-
 ### **Menu Upsell** 
 
 _You don’t need that…you need this_ 
-
-
 
 #### _December 2013_ . 
 
@@ -1713,8 +1473,6 @@ People kept joining the gym like normal, but nobody cared about my supplements. 
 On a particularly rough day, I had nineteen nutrition consults, and nobody bought anything. It was miserable. Then, appointment number twenty came in. She had a nice purse and a big diamond ring on her hand. _If I can’t sell her, I should just quit trying._ But then I remembered… _I’ve got $5,000 in inventory on that shelf—I’ve gotta figure this out!_ 
 
 We went through her nutrition consultation and I started getting nervous. I got so nervous I forgot my script. And rather than blabbing about science 
-
-
 
 stuff, I just asked “You’ve got a protein shake for breakfast, do you like chocolate or vanilla?” 
 
@@ -1743,8 +1501,6 @@ _August 2014._
 Now, I closed sales left and right. Bing bang boom. Now it wasn’t exactly big stuff, but I was selling consistently. Every month I’d start another group of challengers. And like clockwork, I’d upsell $5,000 to $10,000 worth of supplements. Not bad for a day’s work! 
 
 But one day, I had a lady who just wouldn’t stop asking questions. She kept wanting more information. How to take them. How many. When. What times. What if she was working. What if she was at home. What if she was at the gym. She was relentless. I was gonna be late for my next consult. So finally, I just wrote step-by-step instructions on the back of some scratch 
-
-
 
 paper. _Take one of these at night. Take two of these after lunch. Drink this after your workout. Yada yada yada._ 
 
@@ -1776,8 +1532,6 @@ I said “Sorry, I just ran out. But honestly, you can get something close at th
 
 “Thank you so much for helping me out.” She seemed so grateful. It felt good. So I continued _unselling_ . 
 
-
-
 “This other thing, same story. Again, not as good, but it’ll get you through the first month.” She seemed so happy. I couldn’t stop myself now. I started unselling stuff _I wasn’t going to sell her anyways._ 
 
 “You’re not trying to gain weight, right?” I joked. 
@@ -1806,8 +1560,6 @@ Last, I make buying easy by asking if they want to use the <u>card on file.</u>
 
 _Unselling._ You unsell by telling customers what they don’t need so that you can emphasize what they do. Here, instead of asking **_<u>if</u>_** they want to buy it or not, you explain **_<u>what they don’t need</u>_** as a way to **_<u>get them excited about what they do.</u>_** Unsells vary based on the customer’s needs. When some options work best, you can cross out the rest. After telling them what they <u>don’t need…</u> 
 
-
-
 _Prescription Upsell._ We tell them what they do need. Prescription Upsells work well when offering a choice is inconvenient and you have only one thing that solves the problem. Prescription upselling has two important components. First, you have to explain how it integrates with offers they already bought. Second, you personalize and detail how to maximize its value. Here, instead of asking **_<u>if</u>_** they want to buy it or not, you explain **_<u>how to use it</u>_** as if they already have. Again, we remove the option of not buying to lower the chance they don’t buy. And once I have told them exactly how they’re going to use everything… 
 
 _A/B Upsell._ We ask them their preferences. A/B Upsells work for _multiple offers that solve the same problem_ . You make A/B Upsells by asking their preference. Instead of asking **_<u>if</u>_** customers wanted to buy a product, yes or no, we ask which product they **_<u>prefer:</u>_** A or B. Either choice results in an upsell. Basically, when you give people the option to not buy, some don’t buy. So, I give the option to pick between buying two similar things. Once they know what they’re buying and how they’re gonna use it, I suggest the easiest way for them to pay… 
@@ -1821,8 +1573,6 @@ _Card On File._ A cherry on top of all this upsell goodness. I literally ask, �
 #### <u>Massage Therapist</u> 
 
 - _<u>Unsell:</u>_ We have a lymphatic massage available, but you’re not pregnant or just out of surgery right? So we can cross that out. _<u>Prescribe:</u>_ Since your shoulder hurts we’ll heat you up first, then hit your trigger points, and after that, we’ll do some dynamic stretches. 
-
-
 
 - _<u>A/B:</u>_ So would you rather do it before work or on the way home? _<u>Card On File:</u>_ Wanna just use the card on file? 
 
@@ -1844,8 +1594,6 @@ _Card On File._ A cherry on top of all this upsell goodness. I literally ask, �
 
 - _<u>A/B:</u>_ Would you rather have direct message or phone support? Okay great. And would you like to start today or Monday? _<u>Card On File:</u>_ Awesome. Wanna just use the card on file? 
 
-
-
 **Pro Tip:** “Card On File” for first purchases— _What card do you wanna to use?_ 
 
 ### **Important Notes:** 
@@ -1859,10 +1607,6 @@ _Card On File._ A cherry on top of all this upsell goodness. I literally ask, �
 **Employees Love Unselling.** Employees often _like_ helping customers “game the system.” _Let them._ Encourage employees to help customers game the system on purpose. Your employees have inside knowledge, so allow them to show customers how to get the most value out of what you have to offer. Everyone wins. 
 
 **_See “The ‘Economist’ Play” below for a visual explanation._** 
-
-
-
-
 
 ### **If You Have Two Options And Want People To Buy Both** 
 
@@ -1882,8 +1626,6 @@ C- Digital + Print Subscription: $125/year
 
 Result: Customers now took the C - Digital + Print option $125/year. **Bottom Line:** Present three options. Option A, Option B, and Option C (Both)…but you make the price of (C) the same as the more expensive option (B). So long as you price the options to preserve _and sell both_ . your margins, you make the customer’s choice easy 
 
-
-
 ### **Summary Points** 
 
 Menu Upsells work best when you have multiple offers available. Menu Upsells combine up to four tactics: 
@@ -1902,17 +1644,11 @@ Menu Upsells work best when you have multiple offers available. Menu Upsells com
 
 I rarely make commands. Just do it. Watch it. I can teach a masterclass on this upsell. It’s made me millions. That’s it. Just go to acquisition.com/training/money. Yes, it’s free. No, you won’t be sorry. QR code for easy fast access. 
 
-
-
-
-
 ### **Anchor Upsell** 
 
 _The only thing worse than making a $1,000 offer to a person with a $100 budget…_ 
 
 _is making a $100 offer to someone with a $1,000 budget._ 
-
-
 
 _2016. After Starting Gym Launch, But Before Making Money._ 
 
@@ -1923,8 +1659,6 @@ So, I budgeted $500 for a suit—a big purchase at the time. I walked into the s
 “How’s it look? How do you feel?” 
 
 I smiled. _I felt cool_ . Like a rich guy. It was nice. He talked about some accessories but I didn’t listen much. I was ‘too cool’ to listen now (ha!). _This is gonna be awesome_ . He turned to talk to an employee. I flipped the price tag over so I could see it… 
-
-
 
 … _$16,000._ My face turned red. All I could think was _my friend asked the owner to make time for me and I can’t even afford anything here._ I felt horrified. I kept my head down to try and hide my shock. I took a breath and looked up. I failed. He had seen me blush. 
 
@@ -1956,8 +1690,6 @@ Basically, if you present your main offer, _some_ people will buy it. Duh. But, 
 
 Anchor Upsells work best when the lower-price offer has the same _core functions_ as the premium one. For instance, I didn’t care about the designer that much. I just needed a suit. So, compared to the $16,000 suit, the $2,200 suit was a _way better deal_ . 
 
-
-
 Anchor Upsells also have two amazing bonuses. First, anchored customers spend more than they normally would. Second, s _ome customers still buy the super expensive thing._ 
 
 Here are the steps: 
@@ -1984,8 +1716,6 @@ _Premium Anchor:_ Get my cell phone number, fancy mulch, natural pest control, b
 
 _Main Offer:_ Get my team’s number, generic mulch, normal pest control, bi-weekly yard maintenance—$200 per week 
 
-
-
 #### <u>Physical Product: A Painting</u> 
 
 _Premium Anchor:_ Super protective packaging + 20 year insurance + gift wrapped = $1,000 
@@ -2007,8 +1737,6 @@ _Main Offer:_ New issues only + on time = $19/mo
 **A Proper Anchor Gets “The Gasp.”** When you do an anchor upsell correctly, customers will have mini panic attacks. I call this “The Gasp.” Gasps used to really stress me out. But then I realized something huge. The bigger the gasp, the more they bought. 
 
 **Once You Get The Gasp—Come To The Rescue.** In the story, I gave “The Gasp.” Then, the sales pro saved my ego by asking if I cared about the designer. When I said no, he presented the next suit. Key point: he already had the 1/8th price suit pulled before my reaction. He _knew_ I would probably gasp. And if your customers don’t gasp, then they probably find your premium offer reasonable…so just ask them if they wanna use the card 
-
-
 
 on file (ha! Go for it!). Just don’t do a gasp of your own when they say yes. You’re welcome. You can buy me a beer later. 
 
@@ -2036,21 +1764,13 @@ on file (ha! Go for it!). Just don’t do a gasp of your own when they say yes. 
 
 - After anchoring, offering the primary features for a fifth of the price makes the main offer a _great deal._ It gives them ‘basically the same thing’ for _way_ less. 
 
-
-
 **FREE GIFT: Anchor Upsell Training** 
 
 This thing can help you make insane amounts of profit overnight. Truly life changing. I made an additional video for you on it. Don’t worry, it’s free. Watch it at acquisition.com/training/money. I put a QR code for easy fast access. 
 
-
-
-
-
 ### **Rollover Upsell** 
 
 _Wanna just roll it forward?_ 
-
-
 
 _June 2014._ 
 
@@ -2067,8 +1787,6 @@ That’s when my friend Justin posted how he added _another_ hundred members to 
 “Yeah,” he said. 
 
 “Then how do you deal with all the free time you have to give away?” “Free time? Ha! I just _roll over_ their winnings into a year long membership.” 
-
-
 
 “What?” 
 
@@ -2104,8 +1822,6 @@ Second, to rescue upset customers as a better alternative to a refund. Third, to
 
 Fourth, to upsell regular customers. 
 
-
-
 <u>For the</u> _<u>what,</u>_ remember, you can upsell _more of what they just got_ , _something better_ , or _something new and different_ . To make money: Roll their credit over to something more expensive. 
 
 <u>For the</u> _<u>how,</u>_ you can apply all or part of the discount up front or spread it over time. 
@@ -2126,8 +1842,6 @@ The person pays $200 for teeth cleaning but doesn’t think their teeth got whit
 
 You find competitors’ upset customers and credit the customers’ old purchases with them towards a new purchase with you. Roll over the amount they owe with them as credit towards a longer agreement with you. 
 
-
-
 Ex: _“Hi John, I saw your negative review on their product and it really upset me. To make it up to you, I’ll credit whatever payments you have left with them to switch to ours. This way, you don’t lose a thing and you start getting the benefits now. Fair enough?”_ 
 
 **Membership** : _Spread First Purchase Over a Term_ 
@@ -2144,19 +1858,13 @@ Somebody buys a small block of service or membership time. As soon as they do, y
 
 **Previous Customers Are Still Customers. Upsell Them.** Reach out to old customers (6+ months since last purchase). Look at how much they paid before. Decide how much you’re willing to roll over. Offer it. Actually do this. I called these “winback campaigns.” I made personalized videos for 200 past customers offering them $4,000 of credit to return. We got about 20% to take the offer. One day of recording videos got us an extra ~$1,900,000 of annual revenue. Worth It. 
 
-
-
 **Add Urgency To Rollover Upsells. Make Them One-Time Only.** If you’re spicy, make the moment you present the offer the time to take it. A once-in-a-customer-lifetime offer. _They don’t get to sleep on it._ And yes, I know they might not expect it. That’s the point! You want to surprise and delight. So if they want the credit, they’ve gotta take it _now_ . If not, no big deal. They can still pay full price later. 
 
 **How To Price Your Rollover Upsell.** To make money on a discounted offer, you must have profit left after you discount it. Since I prefer to make a profit, I try to make the upsell offer at least four times more than their rollover credit. So even if I apply the whole amount of the first purchase, it discounts 25% _at most_ . Remember, the rules of discounting apply. Bigger discounts make you less profit per sale, but they get more sales. 
 
 **You Don’t Need To Credit The Entire Amount Of Their First Purchase** . You can roll over as much or as little of the first purchase you choose. I roll over whatever amount I think would incentivize them to buy the next thing. Test to find the sweet spot. 
 
-
-
 **My “Famous” Gift Card Play.** You can use the Rollover Upsell as an Attraction Offer for new _and_ current customers by advertising gift cards for 90%+ off. Ex: $200 Gift Cards for $20. Limit them to two per customer and say _they can only use them on other people._ They buy them as gifts and give them to their friends. This makes it a great holiday offer. 
-
-
 
 When customers buy the gift card, ask them who they want to make it out to and if they’ll make an introduction. Then, when they come in, roll their gift card over. Make the _value_ of the gift card 20% of the price of whatever you want to sell next. In our example, we sell a $200 gift card for $20. Then, apply that $200 value to an offer with at least a $1,000 price tag. People pay you to refer their friends. It’s pretty great. Plus, you get some pocket change from unused gift cards. 
 
@@ -2176,21 +1884,13 @@ When customers buy the gift card, ask them who they want to make it out to and i
 
 - To get more takers, add urgency. Make your Rollover Upsell a onetime only offer. 
 
-
-
 #### **FREE GIFT: Rollover Upsell Training** 
 
 This is the upsell I use most frequently. It has elegant urgency built in + goodwill. I made a video for you going over some of the scripting so you can see me do it. It’s free. No opt-in required. Watch it at acquisition.com/training/money. I put a QR code for easy fast access. 
 
-
-
-
-
 ### **Upsell Offers Conclusion** 
 
 _Solve rich people problems, they pay better._ 
-
-
 
 Anytime you offer something _next_ , you upsell. Upsells play a key role in Money Models by getting more cash from customers _faster_ than you otherwise would have. And if your Attraction Offer already covers the costs of getting customers and delivering— _more money ain’t a bad thing._ 
 
@@ -2198,13 +1898,9 @@ I showed you the four most powerful Upsells I use: The Classic Upsell, Menu Upse
 
 But, as you know, business isn’t all sunshine and rainbows. Sometimes, _people say no_ . This leads us to the next component of a _$100M Money Model_ —Downsell Offers: _what to do when they say no…_ 
 
-
-
 # **SECTION IV: DOWNSELL OFFERS** 
 
 _What to offer when they say no._ 
-
-
 
 In the last section, we used Upsell Offers to get people to buy more stuff. If we did a good job, we’ve turned a profit too. Another step forward! Awesome…but what if they say no? → _We downsell them._ 
 
@@ -2213,8 +1909,6 @@ Downselling tweaks the original offer to find the highest value solution _for th
 I downsell in two ways. I change how they pay or _<u>what they get</u>_ <u>.</u> For how they pay, I balance how much they pay now with how much they pay over time. For what they get, I change quantity, quality, or offer something different. 
 
 First, we cover my rules of downselling— _they apply to all my downsell processes._ Then, when we dive into individual offers, you can hit the ground running and downsell like a pro. 
-
-
 
 #### **How Not To Downsell—A Real Story From A Friend.** 
 
@@ -2226,11 +1920,7 @@ People lower the price to close a sale. But even if you close this one sale, the
 
 ### **The Rules of Downselling** 
 
-
-
 **Remember, They Said No To** **_This_ Offer, Not** **_All_ Offers.** Sometimes (a lotta times) people say no… _and that’s OK_ . Just because they rejected _this offer_ does not mean they rejected _you_ . It hurts when someone rejects you. I get it. But see it for what it is—an opportunity to find out what they really 
-
-
 
 want, and profit from it. Instead of hiding your head in the sand, stand your ground and make another offer. _No means no for this thing, not no for everything._ 
 
@@ -2250,8 +1940,6 @@ I use three simple and brutally effective downsell processes:
 
 Payment Plan Downsells ( _how they pay_ ) 
 
-
-
 Trial With Penalty ( _how they pay_ ) Feature Downsells ( _what they get_ ) 
 
 These downsell processes boost 30-day profit even further. They do it by making even more sales when customers would have said no. And I love them because with just a couple tweaks, you can fit them into your business and reap the rewards today. 
@@ -2260,15 +1948,9 @@ These downsell processes boost 30-day profit even further. They do it by making 
 
 People say no. Don’t get flustered. Get focused. Know what you’re going to offer next. I made a video to go over this chapter in detail for you. Enjoy it free at acquisition.com/training/money. I put a QR code for easy fast access. 
 
-
-
-
-
 ### **Payment Plan Downsells** 
 
 _How much can you put down today?_ 
-
-
 
 _August 2013._ 
 
@@ -2289,8 +1971,6 @@ The next morning a lead walked in and I went through my normal pitch. She said �
 - “Yeah, I do.” 
 
 “What if you do three payments and just put a third down today?” 
-
-
 
 “I still can’t do it.” 
 
@@ -2317,8 +1997,6 @@ This chapter maximizes how much money you make from payment plans and minimizes 
 When most people think “downsell,” they think of a lower amount, lower quality, cheaper, and so on. Fair enough. But I like to downsell by offering the same product again. I know it sounds crazy, but hear me out _._ Instead of offering a different thing, I spread the cost by charging some of it up front and putting the rest into scheduled payments. I call this a Payment Plan Downsell. Let’s go over how they work. 
 
 Many people reject offers because they “cost too much.” Sometimes true. But in response to this, business owners and other sales professionals will immediately discount or sell cheaper stuff _just to get people to say yes_ . However, a _huge_ percentage of the time “it costs too much” _really means_ 
-
-
 
 “this costs too much _<u>up front</u>_ <u>.” In other words, people think discounts work</u> because people pay less for the product. But when you peel it back a layer, it’s really because they pay less _in the moment._ So Payment Plans get the best of both worlds. They get more buyers because customers pay less in the moment. But they also boost your profits because customers still pay full price over time. 
 
@@ -2352,8 +2030,6 @@ If they say no, I start downselling. But, even still. I try to get paid first…
 
 **Step 2) Offer 3rd-Party Financing, Credit Card, and Layaway Options.** 
 
-
-
 <u>3rd-Party Financing: This means another company pays me now and the</u> customer has a payment plan _with that other company._ Car dealers do this all the time. The dealer gets money from the financing company today, and the customer pays the financing company tomorrow. 
 
 **Note** : It takes work to get 3rd-party financing set up. But, totally worth the effort. 
@@ -2370,8 +2046,6 @@ If they can’t do those...I pause to make sure they actually want it.
 
 **Step 4) Check To See If They Still Want The Thing.** No payment plan will satisfy a customer who doesn’t want the thing. So, make sure the person actually wants your thing before putting more effort into selling it. I might say something like _“Got it. So money is tight right now. Real quick. I want to make sure. On a scale from 1–10 how bad do you wanna do this?”_ If they say 8 or above, keep offering payment plans and say “ _Awesome. Don’t worry. We’re gonna figure out a way to make this happen for you.”_ If they say 7 or below, ask _“Why not a 10?”_ and then, say something like _“You’re right. I think we may have something that could be a better fit for you.”_ Then you sell them something different (Feature Downsells—a little later). 
 
-
-
 **Step 5) Offer To Split Into Three Payments.** If they said 8–10 on the scale, I downsell from half down to a third down. I offer a three-payment option: ⅓ now and ⅓ on the next two paychecks—or—⅓ now and ⅓ the next two months. 
 
 **Step 6) Offer Evenly Spread Payments.** If they still can’t manage it, I evenly spread payments over the rest of their service. For instance, Gym Launch was sixteen weeks long, so I charged them each week (sixteen times in total). If that still creates problems, I move to step 7. 
@@ -2387,8 +2061,6 @@ This Payment Plan Downsell process makes up to _nine_ offers. And if you think t
 Then, if they say they can’t afford it, say the more they put down now, the lower their monthly payments. _“If you can’t afford it up front, I totally get it. We’ll simply adjust the down payment until you get a monthly rate you like.”_ This still incentivizes bigger down payments to get their monthly payments lower. If they still say no, ask if they still want the product. If they do, pull your chair to their side of the table and walk them through the options. The sale becomes a team effort. Straightforward. 
 
 **Payment Plans Have Built-In Upsells** : Make periodic offers for the original paid-in-full-discount during their payment plan. If they pay off the balance, they can still get the original ‘prepay discount.’ This works exceptionally well. Customers forget they have the option. So when we give it to them, some jump at the opportunity. Also, give your sales guys the same bonus to close the balance to incentivize follow up. And remember _, if_ 
-
-
 
 _you give people the option to pay slower, they will pay slower. If you incentivize them to pay faster, they will pay faster._ So if you want them to pay faster, give them a good reason to. 
 
@@ -2407,8 +2079,6 @@ _you give people the option to pay slower, they will pay slower. If you incentiv
 I already present pricing in order of most cash up front to least. It just so happens this also makes customers more valuable over the long term. So start high (fewer bigger payments) and work your way down. 
 
 **Bottom Line:** Changing how customers pay can have a _massive_ difference in how long they stay. We go in more depth on continuity and churn in Section V: Continuity Offers. 
-
-
 
 ### **Summary Points** 
 
@@ -2436,21 +2106,13 @@ I already present pricing in order of most cash up front to least. It just so ha
 
 At the end of all this, if someone _still_ refuses to pay anything, then we offer them a Free Trial in exchange for their card. But it’s not an ordinary Free Trial. I do it in a special way. It took me years to perfect it. So that’s where we go next. _You’re gonna love it_ . 
 
-
-
 #### **FREE GIFT: Downsell Offers Video Training** 
 
 Properly designed payment plans almost always make you more sales and more money. I recorded myself actually doing the step downs so you can model them for whatever you sell. For those of you who like to learn in multiple formats (which I recommend), you can watch it at acquisition.com/training/money. I put a QR code for easy fast access. 
 
-
-
-
-
 ### **Trial With Penalty** 
 
 _If you do X, Y, Z, I’ll let you start for free._ 
-
-
 
 _Spring 2018._ 
 
@@ -2476,8 +2138,6 @@ Gym Launch was scaling fast. With 100 employees and counting, Leila needed bette
 
 “Yep!” she smirked. “And now I can actually use the complicated software too.” 
 
-
-
 _Lightbulb moment._ 
 
 “Wait…you said no. Then, they downsold you a free trial on the condition that they could _penalize_ you if you _didn’t_ use it?” 
@@ -2499,8 +2159,6 @@ Ideally, the terms should be things that make excellent customers. So, they’ll
 So Trial With Penalty isn’t “here’s my thing—see if you like it.” It’s _“here’s my thing, you get it for free_ _<u>so long as you do this stuff…which</u> makes you a perfect fit for my next offer. And if you don’t, then you have to pay for it.”_ 
 
 To do a Trial With Penalty downsell, you must consider what they have to do to avoid the fee, and how you charge them. Normally, you get one chunk of people to buy your main offer. So, offer that first. And the rest, you’ll get on this downsell. Let’s say you normally close three of ten people on your Attraction Offer. And now you downsell _another_ four on a Trial With Penalty. Then, after the trial finishes, upsell three of them. You go from three sales to six sales— _doubling_ your customers! If you only have one 
-
-
 
 offer, you lose everyone who says no. Downselling trials with a penalty gives people another chance to say yes. 
 
@@ -2532,8 +2190,6 @@ I’m still irritated at the _thousands_ of customers I’ve lost on free trials
 
 - Attend Onboarding, which is three, sixty-minute Zoom calls (upsell opportunities) Do the homework 
 
-
-
 Activate your employer profile 
 
 Get your employees set up by the end of the third call 
@@ -2548,45 +2204,27 @@ _Otherwise, you pay the fee._
 
 **How To Downsell The Trial.** Here’s a graphic to show how I downsell a Trial with Penalty in five steps. 
 
-
-
 **Offer The Trial Last.** If someone makes it clear they don’t want your first offer, then downsell the Trial With Penalty. Here’s how it might sound: _“Hmmm...that sure is a pickle. I’ll tell ya what. How about we just get ya started for free, would you be okay with that? We can just help you_ 
 
-
-
 _out, and if you like it, you can stay. Let me get your ID and we can get the process started—fair enough?”_ 
-
-
 
 **Always Get A Credit Card.** Record their info, hold onto the ID, and motion for their credit card saying. _“What card do you wanna use?”_ <u>They have to leave a card. If they balk, just say</u> _“That’s just how we’ve always done it.”_ If they still refuse, wish them a lovely day and show them out. 
 
 **Pro Tip:** If someone doesn’t agree to put their card down _and_ do the work, I won’t sell them. They complain more and they convert less. Not worth the hassle. 
 
-
-
 **Always Sell Staying And Paying.** Ask directly: _“If this program got you the result, will you stay long-term?”_ You want them to agree to staying long-term if you get them results. If they say no, there’s no point in giving them a trial. 
 
 Then, we frame the conversation as if they’ll stay long-term, even if we haven’t started billing them yet. So if they say ‘no,’ but want more explanation, say something like this: _“I don’t want you to try it. I want you_ 
-
-
 
 _to get results. And out of integrity, I want to set realistic goals. You are not going to hit your long-term goals during this trial. But, you will establish habits that will help you get there. And we’re gonna help you do that for free. But if you wanna get to your long-term results, you’re gonna have to stay on after. I just wanna make sure that you’re not looking for a quick fix —because I can’t ethically promise you that.”_ 
 
 Once they agree, move on. 
 
-
-
 **Explain the fees** **_after_ getting their card.** I say something like: _“We will do our part so long as you do yours. That’s fair right? So now I just ask that you bet on yourself—if you miss or skip any stuff, your results will suffer. We charge to keep you on track. If you miss, no big deal. You’ll get dinged a little fee but it’ll get you back on track. If you follow through, you get all this for free. So this is the best way we can get you amazing results and keep it free for you. Best of both worlds.”_ 
 
 **Note:** If you explain the fees _before_ you get the card, you will get more resistance. So explain _after_ with a _‘this is just how we’ve always done it’_ attitude. People still have to agree to the fees, but you’ll get a higher take rate doing it this way. I always have customers initial separately next to the fee clauses to force my sales guys to explain them. 
 
-
-
-
-
 **Make Check-ins Required.** First, we explain _all_ criteria so they understand the costs and benefits of adhering. Then, we draw attention to check-ins (our upsell opportunities): _“Yep, and you agree to attend each of the three check-ins. The first we do X so that you can [benefit one], the second we do Y so that you can [benefit two]…, the third we do Z so that you can [benefit three]… Obviously we charge if you miss these because it’s the only way we can get you results.”_ 
-
-
 
 **How I Upsell From A Trial.** When someone takes a trial, one of three things happen: they like it, they hate it, or they don’t use it. Here’s how I upsell them from each scenario. 
 
@@ -2599,8 +2237,6 @@ Once they agree, move on.
 **Tweak Your Trial To Get The Most Customers.** If no one takes your Trial, lower the requirements or penalties. If people take your Trial but don’t follow through, emphasize explaining how fees help them and make sure you include sales meetings as mandatory. If people don’t stay on the back end, better emphasize the value of staying and paying, get better at delivering, and make sure what you sell on the back end _makes sense_ with what you sell on the front end. If you start printing money, don’t stop. 
 
 **Let People Make Up For Goofs.** People often get discouraged after getting billed. But, you can offer an opportunity to ‘make it up.’ This does a great job of getting people back on track and converting. But, if they miss that, you’re justified in billing them. 
-
-
 
 **Just Call It A Trial** . Even though the Trial With Penalty has some ‘special features,’ you should just call it a Free Trial. Otherwise, people may get scared and confused. No one wants to be penalized. And if they ask you why you do Free Trials this way just reply with _“This is just how we’ve always done it”_ or _“People get the best results this way.”_ 
 
@@ -2622,8 +2258,6 @@ Once they agree, move on.
 
 - You can break fees up by criteria or you can charge a lump fee. I like breaking them up. 
 
-
-
 - You make money by getting people results and turning them into customers, not nickeling and diming people with fees. 
 
 - Use mid-trial check-ins to make more offers. If they love it, give them more of what they love. If they have problems with it, swap it for what makes sense for them. If they aren’t using it, offer them the ability to make it up to avoid the fees. 
@@ -2632,15 +2266,9 @@ Once they agree, move on.
 
 Not all businesses can do free trials. But if you can, it’s a helluva downsell. There’s obviously right and wrong ways to do them and right and wrong businesses to do them in. I made a free video for you covering this chapter and as many details as I could. You can watch it at acquisition.com/training/money. I put a QR code for fast easy access. 
 
-
-
-
-
 ### **Feature Downsells** 
 
 _Why don’t we try this instead?_ 
-
-
 
 _I can’t remember when in 2019._ 
 
@@ -2674,8 +2302,6 @@ _Huh…_ “We’re talking about a high-ticket product, right?”
 
 “Ahhhh…so they only see the value of the guarantee _after_ you remove it. And that also explains why so many more are buying the main thing. Clever.” Then I followed up, “...how do the numbers break down?” 
 
-
-
 “Before, I only had one full-price option. So if 100 people got on a call, 25 bought. Now, 35 people buy the main thing and 40 take the downsell.” 
 
 “So it upped your full-price buyers, total close rate, _and_ up front cash. Nice!” 
@@ -2697,8 +2323,6 @@ All features have a price and a value. If you remove something the price goes do
 For instance, if you remove stuff they hate, and lower the price a lot, they get a _better deal_ . If you remove stuff they love, and lower the price a little, they get a _worse deal_ . Both get people to buy. In the story, customers loved the guarantee. _The guarantee had far more value than its price._ So even if they said no at first, removing the guarantee instantly showed its value. The customers saw the higher-price offer as _a better deal._ So, after seeing the downsell option, they bought the first offer. 
 
 People will see the value in the thing you removed _after they see the difference in price_ . As in, people weigh how much money they save against how much value they lose. So, clever Feature Downselling gets customers to “re-upsell” themselves on the more expensive offers. This means you want to _remove features from highest to lowest value._ Since people want 
-
-
 
 more value for their money, this incentivizes customers to make the highest <u>value purchase for them.</u> 
 
@@ -2731,8 +2355,6 @@ Feature Downsells have a simple formula: take something away, lower the price, a
 - <u>Location Availability: This one location vs. all locations we own Cancellations: Reschedule fees vs. free</u> 
 
 - <u>Speed Of Response: Reply in minutes vs. hours vs. days etc.</u> 
-
-
 
 - <u>Speed Of Delivery: Wait in line vs. priority, same day/next day</u> vs. next week etc. 
 
@@ -2768,8 +2390,6 @@ Terms: Unconditional vs. Only if you do XYZ
 
 <u>Done-For-You to Do-It-Yourself Product Downsell:</u> 
 
-
-
 - <u>Chiropractor:</u> _Instead of chiropractic adjustments, let’s start you with some tools you can use to do it yourself at home?_ Then, you’d sell at home massage tools, foam rollers, mats, etc. 
 
 - <u>Painter:</u> _If you can’t afford me painting your house, why don’t I just give you the paint and let you lease one of our spray machines for a daily rate?_ 
@@ -2788,8 +2408,6 @@ Terms: Unconditional vs. Only if you do XYZ
 
 **Name Your Feature Combinations.** Name the most expensive combination after a status your customer would find aspirational, such as “The Whale Package,” “The Total Transformation,” “High Roller” etc. 
 
-
-
 Look at airlines. Make your version of First Class → Business Class → Economy. 
 
 **I Name My Cheapest Combination “The Minimum.”** I like it because it implies they have to get _at least_ that thing. If someone rejects all other packages, I just say “so nothing more than the minimum package then?” to get them to say no to say yes (like the Classic Upsell). 
@@ -2806,13 +2424,9 @@ Look at airlines. Make your version of First Class → Business Class → Econom
 
 **Feature Downsell** **<u>Current Customers.</u>** Customers who use all the features they pay for keep paying longer than people who don’t. So once 
 
-
-
 you see a customer isn’t using a feature, offer a lower price—only paying for the features they use. They’ll either tell you they want to keep it and might start using it again—or—they’ll be happy you gave them a _better deal_ . It takes work, but it beats them canceling. <u>Fun fact: Customers who</u> we’ve downsold into a lower package _just for them_ have the second highest value of all my customers. When people have a product they like at a price they find fair, they keep paying. 
 
 **Barter With Reviews, Testimonials, And Referrals.** Bartering is the oldest form of exchange. My sharp rock for your rabbit skin. And I love bartering. If I get a price objection, sometimes I offer discounts in exchange for advertising. Ex: _“I’ll knock $100 off if you: 1) Leave me a review on all review sites 2) Leave me a video testimonial 3) Make a public social post at the beginning, middle, and end of our program showing your progress 4) Introduce me to two friends who you would want to do this with. Deal?”_ To me, the advertising is worth more than the $100 discount. To them, the $100 is worth less than the advertising. Win-win. 
-
-
 
 ### **Summary Points** 
 
@@ -2838,21 +2452,13 @@ you see a customer isn’t using a feature, offer a lower price—only paying fo
 
 - You can discount customers in exchange for them advertising your business. 
 
-
-
 #### **FREE GIFT: Feature Downsell Training [No Opt-in]** 
 
 Understanding features within services and products gives you a huge advantage. It can help you make your stuff super profitable _while_ staying attractive to the customer. This is one of my favorite topics and I made you an additional training that covers it. You can watch it, as always, at acquisition.com/training/money. I put a QR code for fast easy access. 
 
-
-
-
-
 ### **Downsell Offers Conclusion** 
 
 _Everybody buys something._ 
-
-
 
 Downsells give you another shot at getting a customer by turning _nos_ into _yeses._ For that reason, it’s less about having a hundred different products with the same offer, and more about <u>having a hundred different offers for the same product. But, no matter what, the offer is</u> _never the same stuff for cheaper._ We just keep tweaking the offer until we make it _the best deal for them_ . The extra cash explodes our 30-day profits and blows us past our goals. 
 
@@ -2860,13 +2466,9 @@ So we’ve used attraction offers to get customers to _buy once._ We’ve used u
 
 Next, we’ve got the final stage of a _$100M Money Model_ —Continuity Offers: _how to keep them buying for good._ 
 
-
-
 # **SECTION V: CONTINUITY OFFERS** 
 
 _You can shear a sheep for a lifetime, but you can only skin it once. - John, an early mentor_ 
-
-
 
 I’ve been a continuity guy my entire life: personal fitness, then gyms, then gym licensing, then supplements, then software, and now with Acquisition.com…lots of stuff. Needless to say, I’m a fan. Main reason: when you do continuity right, you get more customers _and_ make more money from them. Continuity Offers _provide ongoing value that customers make ongoing payments for—until they cancel_ . They boost the profit from every customer and give you one last thing to sell. Continuity Offers are awesome because you sell once, but get paid again and again. 
 
@@ -2875,8 +2477,6 @@ Let me explain.
 Let’s say you offer a $1,000 thing to 100 people and 10 buy—you make $10,000 (10 x $1,000). 
 
 Now, let’s say you talk to the same 100 people but you make your $1,000 thing…$50 per month instead. At fifty bucks, we can get 40 out of 100 to 
-
-
 
 buy. And, if you keep those people for twenty months. _You still make $1,000 from each customer._ You go from making $10,000 now and $0 over time to $2,000 now and $40,000 over time. 
 
@@ -2898,21 +2498,13 @@ Continuity: Bonus Offers
 
 - Continuity: Discount Offers Waived Fee Offer 
 
-
-
 Now that we got that covered. You can’t get customers to stick to your continuity offer unless they’ve started…so let’s start there. 
 
 **FREE GIFT: Continuity and Continuity Offers Training** Almost every business I’ve built has been driven by continuity. It’s a snowball that grows and grows. I made a video for you that outlines more training on the topic. You can watch it free (without giving your email) at acquisition.com/training/money. Scan the QR code. 
 
-
-
-
-
 ### **Continuity Bonus Offers** 
 
 _If you like this, you’re gonna love what I have next…_ 
-
-
 
 _Fall 2019. When I learned that bonuses got more people to join continuity programs…_ 
 
@@ -2931,8 +2523,6 @@ Naturally, I investigated…
 “Okay…help me understand.” 
 
 “So we go through the normal pitch. We explain the price. Yada yada. As soon as they say they’re interested, we ask if they want to get it for free. They of course say yes. Then, I tell them that if they become a member, 
-
-
 
 we’ll make it free, which they love. And on top of that, if they become members, _they also get_ member-exclusive bonuses. Members get better class times, the tanning booth, VIP events, all sorts of cool stuff. It converts like crazy. Last, we upsell a discounted prepaid membership.” 
 
@@ -2962,8 +2552,6 @@ _Discount—lowering costs._ Remember, anything you offer for free you can also 
 
 When making Continuity Offers, I get more people to _start_ if I add more good stuff (bonuses) and take away bad stuff (discounts). And of course, it 
 
-
-
 all works better with a dash of urgency _—_ if they join _now_ . Also, you can offer the bonus as a standalone purchase, or you can _only_ make it available if they buy your continuity. Either works. 
 
 On their own, Continuity Offers get less cash now, and that makes it tough for getting customers profitably. But the way I use them, we can still hit our 30-day profit goals. Here’s how: First, I do all my big-cash Attraction, Upsell, and Downsell offers. Then, Continuity Offers get a little bit of cash from the first month’s payments. Then, I offer people who bought one month a discount on prepaying more months. This further boosts 30-day profits, giving me more cash to advertise, _and_ stacks recurring revenue. Not too shabby. 
@@ -2982,11 +2570,7 @@ _Monthly Bonuses:_ You’ll get a new dog toy every month as a member.
 
 _One-Time Bonus:_ Short-Term Accelerator costs $1,000 on its own. Get it free when you become a member for $100 per month. 
 
-
-
 _Bonus Package:_ The VIP community members enjoy first in line access to our events, longer support hours, better support reps, etc. 
-
-
 
 #### <u>Digital Product Offer</u> 
 
@@ -3012,8 +2596,6 @@ _Upgrade:_ You get a free gold membership when you buy a bronze membership (limi
 
 **Physical Bonuses on Digital Products and Digital Bonuses with Physical Products** . If I have a digital membership, I might offer a hat, shirt, or tool, etc. related to the offer. If I have a physical product or service, like a boxing gym membership, offering live stream classes can get more people to sign up. This strategy often lowers the cost of getting a customer more 
 
-
-
 than the cost of the bonus. And that’s the point. Also, if some people take the bonus and run, the lower advertising costs can still make up for it. If customers are too expensive, give it a try. 
 
 **Use Realistic Bonus Pricing.** The bigger the value-anchor on your bonus, the more compelling the offer. But, you also have to make that anchor believable. Some business owners make up ridiculous values. Don’t do this. It won’t anchor the customer and you’ll lose trust with them. This is a great opportunity to give away products you’ve sold before. You can anchor their actual prices as _real_ discounts and bonuses. 
@@ -3030,13 +2612,9 @@ Free Bonus: Become a member for $200 then you get this $1,000 program as a free 
 
 **Making Bonuses Available Only To Those Who Join.** If you want to force everyone into continuity, then offer continuity as the only option. In 
 
-
-
 other words, make the bonuses _only available_ if they join the membership. 
 
 **Pricing For Continuity vs. Up Front Cash.** For whatever reason, some people pick one-time payments over continuity… _even with higher one-time payments._ So offer a higher one-time payment option. This way some customers will make you more money _today_ while others stack recurring revenue for _tomorrow_ . We change the price depending on our goals. I’ve tested this a ton and, at least for me, the data in this range look clear. Check it out: 
-
-
 
 To get 50% to choose continuity make the standalone offer 1.33x more. Ex: $399 standalone ($266/mo) or $199/mo membership 
 
@@ -3049,8 +2627,6 @@ Ex: $599 standalone ($399/mo) or $199/mo membership
 To get 80% to choose continuity make the standalone offer 2.33x more. Ex: $699 standalone ($466/mo) or $199/mo membership 
 
 To get 90% to choose continuity make the standalone offer 2.66x more. Ex: $799 standalone ($532/mo) or $199/mo membership 
-
-
 
 The exact numbers matter less than the principle. _The smaller the standalone price compared to the continuity price, the more people buy the standalone. The larger the standalone price compared to the continuity price, the more people choose continuity._ 
 
@@ -3065,8 +2641,6 @@ The exact numbers matter less than the principle. _The smaller the standalone pr
 When it comes down to it, offering real discounts and then following up with valuable free bonuses _makes people excited_ about your offer. Then, if they agree to your continuity offer, you can further upsell blocks of time to boost your 30-day profits even more. 
 
 - With Continuity Bonuses you give the customer an awesome thing _if_ they sign up today. Typically, the bonus itself has more value than the first continuity payment. 
-
-
 
 - If you use Continuity as an attraction offer, advertise what you give away, _not_ what you sell. 
 
@@ -3092,15 +2666,9 @@ When it comes down to it, offering real discounts and then following up with val
 
 There are so many insane ways to structure bonuses to drive more continuity sales. I made a video for you that covers this chapter and other creative ways I’ve seen them used. You can watch it free at acquisition.com/training/money. Scan the QR code for fast and easy access. 
 
-
-
-
-
 ### **Continuity Discount Offers** 
 
 _If you sign up today, you get X time free._ 
-
-
 
 _Spring 2018._ 
 
@@ -3126,8 +2694,6 @@ He saw my confused look and continued.
 
 “So what did you do?” 
 
-
-
 “Well, I had a truck, took my credit card, and I gambled.” He continued. “I went to all the big apartments and said I’d do their trash for a whole year free if they contracted me to do the next five years paid. It worked good enough. They all made me their trash man before I knew it.” 
 
 “Dang,” I said. “You fronted an entire year?” 
@@ -3150,33 +2716,17 @@ To make a one-time continuity discount, you give products or services away for f
 
 If you look around, you’ll see this offer in many different industries. It works. Think internet, pool cleaning, gym memberships, landscaping, and anything rentable. I mention common ones, but you can make this work in any business so long as you know two things. First, how you’ll apply the discount—I do it four ways. And second, your cancellation policy—because people don’t always keep their commitments. 
 
-
-
 ### **Examples** 
 
 **I discount in four ways:** Up front, at the end, an even spread, or after the first month or two. 
 
-
-
-
-
 <u>Up Front.</u> You apply the discount up front and push out the term. As in, the “official” time starts after their free time ends. This works best in industries that have a successful history of enforcing contracts (cell phones, storage, real estate, equipment, or anything with collateral). Two notes: First, if you have historically high churn, then skip this one and consider the others. Second, this does not get customers profitably. It gets customers, but delays cash. So if you want more profitable options, continue on. 
-
-
 
 <u>At The End. You can apply the entire discount at the end and push out the</u> term. So long as they make every payment _on time_ …they get a bonus time equal to the value of the discount. They _earn_ their free time. 
 
-
-
-
-
 <u>Spread Over Time.</u> Apply the discount across the term. Say you give three months free for a one-year commitment. At $200 per month you’ve discounted $600. By spreading that $600 over 12 months, they get a $600/12 months = $50 discount _each month_ . You can also tell them that if they make all their payments on time, they can keep the discount for life after the term is over. 
 
-
-
 <u>After the first 1–2 payments. They pay a few times and then they get their</u> one-time discount. This way you collect a bit of cash to cover advertising and some delivery costs. I prefer to do it by presenting the offer as _“first and last month,_ ” _“last month up front,”_ or adding some sort of _activation_ 
-
-
 
 _fee_ before getting the bonus value. It also ensures the customer uses a valid form of payment…a small but important detail when you run a business. 
 
@@ -3189,8 +2739,6 @@ _fee_ before getting the bonus value. It also ensures the customer uses a valid 
 **Get 3% More Revenue For Five Extra Words.** “Yea, it’s $X _<u>plus a 3% processing fee.</u>_ ” In my life, I’ve never had anyone not buy because of a processing fee. But 3% added to your topline _for no extra work_ goes straight to your bottom line. If you run a 10% profit business, and add 3%, you just added 30% to your profit. Worth it. And this works especially well when paired with… 
 
 **Get Two Forms Of Payment.** Recurring businesses lose mountains of cash because of payment processing problems. First, customers don’t cancel but their payment information changes or expires. Second, customers max out cards or have insufficient funds. We fix both issues with the same solution. I ask them if they want a 3% discount (a pretty standard processing fee). _“Do you want to save the processing fee? …awesome. Give us a second form of payment in case anything happens to the first one.”_ If they ask why, which they rarely do, just say _“We only have the processing fee because it costs us man hours to get new payment information every_ 
-
-
 
 _month from our customers. So if you save us time, we pass the savings onto you.”_ 
 
@@ -3212,8 +2760,6 @@ Just make the cancellation fee _equal to the discount they agreed to get._ So if
 
 **Make Sure Customers Know How To Cancel.** If customers have nowhere to complain inside your business, they will definitely complain 
 
-
-
 _outside_ of your business. If you have no obvious way for them to cancel, more people will vanish _and_ complain. By having a clear way for them to contact you, then you can have a real chance to save it. _Small businesses don’t get rich by making stuff hard for their customers._ If you make it easy, you’ll suffer fewer 1-star reviews and have a chance to save them when they do—because you’ll know about it. 
 
 **If A Customer Wants To Cancel, Ask To Do An Exit Interview.** Some people like to vent. Let them. Get more angry about the problem than them. They may try to calm you down. Sometimes, they will save themselves! If they complain about something you can solve then, by golly, solve it. And if they wanted a better product, do a rollover upsell into a higher level of service if you have one to offer. I’ve had many people buy a lower cost offer and then complain because they wanted the higher cost features. So I offer higher cost features, and they buy. Yes. It happens. And yes, it works. 
@@ -3232,8 +2778,6 @@ _outside_ of your business. If you have no obvious way for them to cancel, more 
 
 - Use gift cards to give the discount to new customers and allow them to gift it to a friend or use it on themselves at a later date. You get a full priced sign-up and a referral! 
 
-
-
 - Allow customers to earn a lifetime discount _at your month of greatest churn_ to encourage customers to stick through it for a lifetime lower rate. 
 
 - Light cancellation terms get more people to sign up but more people leave. Harsher terms get fewer sign-ups but fewer leave. I prefer customers cancel by paying the discount they got with their commitment. This puts them back at the month-to-month rate. 
@@ -3246,15 +2790,9 @@ _outside_ of your business. If you have no obvious way for them to cancel, more 
 
 Like bonuses, discounts are only limited by your creativity. In this chapter I gave you the building blocks. I also made you a video covering some of the creative ways I’ve seen. As usual, you can watch it free at acquisition.com/training/money. Or, scan the QR code. Enjoy. 
 
-
-
-
-
 ### **Waived Fee Offer** 
 
 _You can sign up month-to-month with a setup fee, or I’ll waive it if you commit to a year._ 
-
-
 
 _January 2021._ 
 
@@ -3269,8 +2807,6 @@ _Yeah right._ “Monthly payments? That sounds less chill than up front. Don’t
 “I’m all ears.” 
 
 “I tell customers they have two options: _‘You can go month-to-month with a big setup fee. It covers the cost of getting you started, but you can leave whenever. Or, if you commit to a year, I’ll waive the fee.’_ And I make the fee huge, so buyers commit to avoid it. I also have them initial that they understand they can quit early if they pay the fee I waived.” 
-
-
 
 “Why such a big fee?” I asked. 
 
@@ -3302,8 +2838,6 @@ Since the offer focuses more on pricing, it looks the same in all continuity bus
 
 <u>Option A: Pay a one-time fee of $5,000</u> _plus_ $1,000 for the first month. Then pay $1,000 per month thereafter. Cancel whenever you want. 
 
-
-
 <u>Option B: Waive the $5,000 if you commit to 12 months. Pay $1,000 per</u> month. Only pay the $5,000 fee if you break your commitment early. 
 
 ### **Important Notes** 
@@ -3321,8 +2855,6 @@ Since the offer focuses more on pricing, it looks the same in all continuity bus
 **Drop The Fee After The Customer Fulfills The Commitment.** If someone stays the entirety of their commitment, then wants to cancel, they have earned their free cancellation. It doesn’t stick forever. This makes it equitable. 
 
 **I Prefer This Offer For Commitments Of One Year And Longer.** The longer the commitment, the better this works. It works especially well with 
-
-
 
 services that take a long time to work (SEO, Investing, Weight Loss, etc.). It keeps people committed _when_ they get emotional. 
 
@@ -3344,15 +2876,9 @@ services that take a long time to work (SEO, Investing, Weight Loss, etc.). It k
 
 Waived fees are so so so effective. I can’t wait for you to actually use them and see for yourself. To make sure you feel confident doing them on your own, I made you a video walking you through them. As usual, you can watch it free at acquisition.com/training/money. Or, you can scan the QR code. Enjoy. 
 
-
-
-
-
 ### **Continuity Offers Conclusion** 
 
 _The only thing better than getting someone to buy once, is getting them to buy again._ 
-
-
 
 Continuity Offers _provide ongoing value that customers make ongoing payments for_ _<u>until they cancel</u>_ <u>. Many businesses use Continuity Offers to</u> attract customers for less. But, it crashes 30-day profits. This makes profitable advertising difficult. 
 
@@ -3362,13 +2888,9 @@ Continuity Offers work with rewards or punishment. I prefer rewards. And two of 
 
 In the next section we will create our $100M Money Model by combining all four offer types: Attraction Offers, Upsell Offers, Downsell Offers, and Continuity Offers. Let’s put a bow on it. 
 
-
-
 # **SECTION VI: MAKE YOUR MONEY MODEL** 
 
 _How To Take Over Your Entire Market_ 
-
-
 
 _Looking back at the evolution of Gym Launch’s $100M Money Model today._ 
 
@@ -3381,8 +2903,6 @@ _<u>Decoy Offer:</u>_ Now that you’ve got the plan, you do it on your own for 
 Or… 
 
 _<u>Premium Offer:</u>_ We can help you implement all this stuff for $16,000 over 16 weeks. 
-
-
 
 If they took the premium option, they’d get a treasure trove of moneymaking tactics. Tactics that took me years to figure out. People bought left and right. **_And whoosh, my Decoy Offer took me to $476,000 per month in three months_** _. Not a typo._ 
 
@@ -3397,8 +2917,6 @@ I came up with a more personalized Menu Upsell with different levels of service.
 **_And wham…Menu Upsells + Feature Downsells took me to $2,300,000 per month._** _All within 14 months._ 
 
 Then we started Prestige Labs and integrated it with Gym Launch. A totally different business with its own Money Model. By month 20, we 
-
-
 
 were raking in $4,400,000 _per month_ . It was life-changing. And it *only* took a _few darn good products_ and a _$100M Money Model_ to do it. 
 
@@ -3427,8 +2945,6 @@ I break my $100M Money Model down into these stages because Money Model growth h
 - I start maximizing each customer’s long-term value _then_ 
 
 - I spend as many advertising dollars as I can to print as much money as possible. 
-
-
 
 My Money Models develop this way because I make sure _each stage pays for the next_ . We keep improving each stage until it gets _reliable_ . Also, this means financial _<u>and</u>_ operational reliability. So fair warning: when your Money Model starts working, your business starts _breaking_ . Part of the game. So I suggest you find someone who can build and lead the team that makes your vision a reality. When I did, I married her. I hope the same luck finds you. 
 
@@ -3461,8 +2977,6 @@ Full Package: $800 per week
 _Feature: Done-For-You Advertising: $300 per week Feature: Gym Sales Daily Training: $200 per week Feature: Monthly New Releases: $500 per week_ 
 
 _Feature: Original Licensing Materials with tech support: $100 per_ 
-
-
 
 _week_ 
 
@@ -3512,21 +3026,15 @@ Do you want monthly → Dog toys? → Dog vitamins?
 
 _Just the premium food then? You don’t want anything else do you?_ **Stage III Continuity Offer:** Automatic Renewal after first bulk purchase. 
 
-
-
 _After your six months, it continues month-to-month. Cancel anytime!_ 
 
 ### **Make Your Own Money Model** 
-
-
 
 **Step 1) Start With An Attraction Offer** . The goal is to turn strangers into customers and cover our costs. So, figure out what you’re going to sell. Then, figure out the best way to present it. The Attraction Offer section has my top favorites: Win Your Money Back, Giveaways, Decoy Offers, Buy X Get Y Free, Pay Less Now or Pay More Later. Then, _advertise it_ . If you get leads who turn into customers, you’re on your way. Figuring out what works best may take up to a year. If you want to learn more about advertising, make sure to check out my second book _$100M Leads._ 
 
 **Step 2) Pick An Upsell Offer** . The goal is to get 30-day profits _well above_ our costs of getting a new customer and delivering what you offer to them. Remember, once you solve a problem, another appears. Those problems also need solutions. You solve the problems your Attraction Offer creates with Upsell Offers. So pick the Upsell Offer that best matches the problem you solve and how you solve it. The Upsell Offer section gives you my four favorites: The Classic Upsell, Menu Upsell, Anchor Upsell, Rollover Upsell. Then, make your offer at their time of greatest need. 
 
 **Step 3) Pick A Downsell Offer** . The goal is to get customers who said no to your last offer to say yes to another offer. This way, you’ll sell _way more people_ than you otherwise would—so you make more total cash _from the same number of leads._ The Downsell Offer section shows you my three favorites. If you want to keep your price the same, _change how they pay_ with Payment Plan Downsells or Trials. If you want to charge less, change 
-
-
 
 _what they get_ with Feature Downsells. And best of all, you can alternate between them in the same sale. The more flexible you make your offers, the more people will buy them. 
 
@@ -3546,8 +3054,6 @@ Patience is still the fastest way to get to your goal. So you’ll need to measu
 
 **Raise Price In Stages.** Make new offers cheap at first. Then, as you get yeses, raise the price. Lots of early yeses get customer feedback and make the product better. Then, as the offer gets reliable, start raising the price. And keep raising the price until you cannot make up for the nos with the extra cash you make from the yeses. In other words, keep raising the price until you make less money. 
 
-
-
 **Simple Scales. Fancy Fails.** Get as much as you can out of what you have. Remember, it’s less about having 100 products to offer, and more about having 100 ways to offer your product. Think more ways to sell the same thing, not more things to sell. If I offer personal training, I can offer one, two, three, four etc. sessions per week. _This turns one product into many offers._ 
 
 ***IMPORTANT* Affiliate Products Can Fill Money Model Gaps.** An affiliate relationship just means you sell other peoples’ stuff for a commission. If you don’t have anything to offer, and want to start a business, you can offer somebody else’s stuff. If you have a single offer, and want to add more offers to your Money Model, you can offer somebody else’s stuff. If you have a $100M business, and want to make more money without adding the operational headache, you can offer somebody else’s stuff. In short, you can always offer somebody else’s stuff in your Money Model. Here are a few examples: 
@@ -3561,8 +3067,6 @@ Patience is still the fastest way to get to your goal. So you’ll need to measu
 **Turn Attraction Offers Into Continuity Offers With Automatic Renewal.** This makes it a two-for-one. For example, if you do a Buy 6 Months Get 6 Months Free Offer, they can roll automatically into a monthto-month subscription at the end of 12 months. This gets the benefits of Attraction and Continuity Offers. A small tip with _big_ implications. 
 
 **You Can Mix And Match Offers However You Want.** I present offers this way because that’s how I use them. But if you recall, I learned many of them from people who used them differently than me! Many of these offers you can use _anywhere_ . You can use Upsell tactics in your Attraction Offer. 
-
-
 
 You can install a Downsell process with _every_ offer. You can use a Continuity Offer to attract new customers. There are no rules. You can do whatever you want. I show you stuff one way, _but I fully expect you to use it in another._ So, start with the way I suggest it. Then, as you get better, experiment. It’s how I learned this stuff. And it’s how you’ll learn it too. 
 
@@ -3586,21 +3090,13 @@ You can install a Downsell process with _every_ offer. You can use a Continuity 
 
 - A _$100M Money Model_ eliminates cash as a bottleneck for growth. Mission accomplished. 
 
-
-
 **FREE GIFT: Make Your Own Money Model Step-By-Step Training** 
 
 Whew. There’s a lot in this chapter. It’s also, arguably, the most important one in the book. So, to make sure you don’t get stuck, I made you a video walking through this process step by step. As usual, you can watch it free (no opt-in needed) at acquisition.com/training/money. Or, you can scan the QR code. 
 
-
-
-
-
 ### **Ten Years In Ten Minutes** 
 
 _The best thing a human can do is to help another human being know more. - Charlie Munger_ 
-
-
 
 ### **Where Money Models Fit In The Grand Scheme Of Things** 
 
@@ -3613,8 +3109,6 @@ We’ve covered a lot. And I think organizing what we learned into one place hel
 1. A **Money Model** is a series of offers designed to increase how many customers you get, how much they pay, and how fast they pay it. 
 
 2. **A good Money Model** _makes more profit from a customer than it costs to get and service them in the first 30 days_ . That’s the bare minimum. 
-
-
 
 3. **A $100M Money Model** _makes more profit from one customer than it costs to get and service many customers in the first 30 days,_ which removes cash as a limiter to scaling your business. 
 
@@ -3638,8 +3132,6 @@ We’ve covered a lot. And I think organizing what we learned into one place hel
 
    - b. <u>Menu Upsells: You tell customers which options they don’t</u> need. Then, tell them what they do need _and_ how to get their value from it. _You don’t need that…you need this._ 
 
-
-
    - c. <u>Anchor Upsells: You offer your most expensive thing first. If</u> the customer balks, you offer a much-cheaper-and-stillacceptable-alternative. _No worries. If you don’t care about X, this may be a better fit for you._ 
 
    - d. <u>Rollover Upsells: You credit some or all of a customer’s</u> previous purchases toward your next offer. _Since you already spent $500, I’ll just credit that towards you staying a full year._ 
@@ -3660,8 +3152,6 @@ We’ve covered a lot. And I think organizing what we learned into one place hel
 
    - c. <u>Waived Fee Offers: First, you ask the customer to pay a</u> startup fee as part of joining a month-to-month program. Then, you offer to discount the _entire_ fee _if_ they commit 
 
-
-
 longer term. If they cancel inside the term, they pay the fee. 
 
 9. You build Money Models **one stage at a time** . 
@@ -3672,13 +3162,9 @@ longer term. If they cancel inside the term, they pay the fee.
 
 Also, since you are one of the few who actually finish what you start, I want to leave you with a parting gift: some closing remarks that got me through hard times. 
 
-
-
 ### **Final Thoughts** 
 
 _You don’t become confident by shouting affirmations in the mirror: You become confident by giving yourself a stack of undeniable proof that you are who you say you are. Outwork your self-doubt._ 
-
-
 
 An actual post I made on July 25, 2020. _Before_ I made my life public. 
 
@@ -3696,8 +3182,6 @@ _<u>#3</u> You cannot lose if you do not quit. I used to repeat that to myself o
 
 _If you feel hopeless...welcome to entrepreneurship. If you feel like you’ll never make it...you’re on the right path. If you feel like you’re a disappointment to everyone you know...Keep. Moving. Forward. Because at the end of the rainbow isn’t a pot of gold. It’s you._ 
 
-
-
 _The real you._ 
 
 _That’s been underneath all along whispering in your ear—just one more step....one more call...one more sale._ 
@@ -3714,19 +3198,13 @@ So here’s my promise: follow the lessons, the money will come.
 
 Be one of zero. 
 
-
-
 Alex Hormozi, Founder, Acquisition.com 
 
 PS - I’ve got some free goodies for you for finishing what you started. 
 
-
-
 ### **Free Goodies** 
 
 _Nom nom nom._ 
-
-
 
 Kinda like the previews after the credits finish, if you’re still with me, I wanted to give you a bunch of goodies. 
 
@@ -3735,8 +3213,6 @@ Kinda like the previews after the credits finish, if you’re still with me, I w
 2. **If you’re struggling to figure out** **<u>what</u> to sell** , you can go to Amazon or wherever you buy books and search “Alex Hormozi” and _$100M Offers_ . It should get you on the right path. 
 
 3. **If you’re struggling to get people interested in what you sell,** you can go to Amazon or wherever you buy books and search “Alex Hormozi” and _$100M Leads_ . It should get you on the right path. 
-
-
 
 4. **If your company is over $1M in EBITDA (profit)** , we’d love to help you scale. It brings so much pleasure to know companies have grown much bigger and faster than mine _because they avoided the mistakes I made_ . If you want us to take a look under the hood and see if we can help go to **<u>Acquisition.com</u>** <u>.</u> 
 
@@ -3750,7 +3226,4 @@ Kinda like the previews after the credits finish, if you’re still with me, I w
 
 9. **And if you like short-form videos** , check out the bite-sized content we pump out daily at **<u>Acquisition.com/media</u>** <u>. You’ll see</u> all the places we post and you can pick the ones you like the most. 
 
-And last, thank you again. Please be one of those givers and **share this with other entrepreneurs by leaving a review** . It would mean the world to me. I’m sending you business-building vibes from my desk. I spend a lot of time there, so it’s a lot of vibes. May your desire be greater than your obstacles. 
-
-
-
+And last, thank you again. Please be one of those givers and **share this with other entrepreneurs by leaving a review** . It would mean the world to me. I’m sending you business-building vibes from my desk. I spend a lot of time there, so it’s a lot of vibes. May your desire be greater than your obstacles.
