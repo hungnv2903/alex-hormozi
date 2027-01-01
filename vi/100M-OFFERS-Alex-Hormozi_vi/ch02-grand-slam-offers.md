@@ -96,7 +96,7 @@ Nếu bạn đang vật lộn với một hoặc cả hai vấn đề này, hãy
 
 Thực tình, tôi nghĩ _mọi_ nhà sáng lập đều phải đối mặt với những thử thách y chang nhau. 
 
-Tôi cũng muốn bạn biết rằng đó không phải lỗi của bạn. Các mô hình kinh doanh truyền thống vốn không được thiết kế để tối đa hóa lợi nhuận. Chúng được tạo ra bởi những tập đoàn lắm tiền nhiều củ, những kẻ có thể chấp nhận kinh doanh lỗ chỏng vó trong _nhiều năm trời_. Khi các mô hình này được áp dụng vào đời thực, chủ doanh nghiệp chỉ có thể thoi thóp "sống qua ngày". Thực chất họ đang "tự mua cho mình một công việc" và làm việc 100 tiếng một tuần chỉ để trốn tránh việc làm công ăn lương 40 tiếng. Một sự đánh đổi tồi tệ. Tôi đoán rằng nếu bạn cũng giống tôi, bạn khởi nghiệp là để tìm kiếm một thứ tốt đẹp hơn. 
+Tôi cũng muốn bạn biết rằng đó không phải lỗi của bạn. Các mô hình kinh doanh truyền thống vốn không được thiết kế để tối đa hóa lợi nhuận. Chúng được tạo ra bởi những tập đoàn lắm tiền nhiều của, những kẻ có thể chấp nhận kinh doanh lỗ chỏng vó trong _nhiều năm trời_. Khi các mô hình này được áp dụng vào đời thực, chủ doanh nghiệp chỉ có thể thoi thóp "sống qua ngày". Thực chất họ đang "tự mua cho mình một công việc" và làm việc 100 tiếng một tuần chỉ để trốn tránh việc làm công ăn lương 40 tiếng. Một sự đánh đổi tồi tệ. Tôi đoán rằng nếu bạn cũng giống tôi, bạn khởi nghiệp là để tìm kiếm một thứ tốt đẹp hơn. 
 
 Hãy cởi mở đón nhận. Nội dung của cuốn sách này, nếu được thực thi, có thể lột xác doanh nghiệp của bạn... một cách chớp nhoáng. 
 
