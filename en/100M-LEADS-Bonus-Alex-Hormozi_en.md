@@ -1,350 +1,491 @@
-ACQUISITION.COM TẬP I: $100M OFFERS 
+# **The Bonus Chapters**
 
-BÍ QUYẾT TẠO RA CÁC GÓI SẢN PHẨM KHÔNG THỂ CHỐI TỪ 
+If you’re getting this, it means you rock.
 
-ALEX HORMOZI 
+I can’t repay you for the effort you put in to promote the book event.
 
-**Copyright © 2021 by Alex Hormozi** 
+So consider these chapters as a small token of my appreciation.
 
-Mọi quyền được bảo lưu. Không phần nào trong ấn phẩm này được phép sao chép, phân phối hoặc truyền tải dưới bất kỳ hình thức hoặc bằng bất kỳ phương tiện nào, bao gồm photocopy, ghi âm, hoặc các phương pháp điện tử hay cơ học khác, nếu không có sự cho phép trước bằng văn bản của nhà xuất bản, ngoại trừ trường hợp trích dẫn ngắn gọn trong các bài đánh giá mang tính phản biện và một số mục đích phi thương mại khác được luật bản quyền cho phép. Mọi yêu cầu xin cấp phép vui lòng gửi về địa chỉ của nhà xuất bản bên dưới. 
+These are actually early drafts from my next book…but more on that later. ;)
 
-Ebook ISBN: 978-1-7374757-0-5 
+Here are the “two” bonus chapters as promised. (there’s an extra one in here because you guys came through so hard.)
 
-Acquisition.com, LLC 3610-2 N Josey Lane #223 
+Your #1 fan,
 
-Carrollton, TX 75007-3150 
+Alex Be one of zero.
 
-Thiết kế bìa bởi Charlotte Chan Mikkelsen 
+## **Section A: Attract**
 
-Nhiếp ảnh, Minh họa và Trình bày nội dung bởi Alex Hormozi 
+How To Get People To Engage, Who Otherwise Wouldn't, Using Free & Discount Promotions
 
-### **<u>TUYÊN BỐ MIỄN TRÁCH</u>** 
+![Free Magnet](../assets/images/100m-leads-bonus/01-00-01.png)
 
-Nội dung trong cuốn sách này nhằm cung cấp thông tin hữu ích về các chủ đề được thảo luận. Cuốn sách này không được dùng, và không nên được dùng, để chẩn đoán hoặc điều trị bất kỳ vấn đề y tế nào. Các con số trong sách mang tính lý thuyết và chỉ dùng cho mục đích minh họa. Nhà xuất bản và tác giả không chịu trách nhiệm cho bất kỳ hành động nào bạn thực hiện hay bỏ qua sau khi đọc cuốn sách này, đồng thời không chịu trách nhiệm pháp lý đối với bất kỳ thiệt hại hoặc hậu quả tiêu cực nào phát sinh từ hành động hoặc sự không hành động của bất kỳ ai đọc hoặc áp dụng thông tin trong sách này. Các tài liệu tham khảo chỉ mang tính chất cung cấp thông tin và không cấu thành sự chứng thực cho bất kỳ trang web hoặc nguồn thông tin nào khác. Người đọc cũng cần lưu ý rằng các trang web được liệt kê trong sách có thể thay đổi hoặc trở nên lỗi thời. 
+March 2016.
 
-ĐÁNH GIÁ TỪ CHUYÊN GIA 
+I stood to the side of the stage. I looked back at the thousands in the crowd. No one knew me. I was 26 at the time. Most were older than me. I checked the clock. I was up soon. My heart thumped so loud I heard it in my ears.
 
-**_“Sau khi dành một ngày làm việc với Alex, chúng tôi đã gia tăng 5 TRIỆU ĐÔ LA LỢI NHUẬN MỖI NĂM_** _mà không cần cung cấp thêm bất kỳ dịch vụ mới nào. Khi Alex nói về acquisition (hoạt động thu hút khách hàng), bạn nên lắng nghe (trừ khi bạn ghét tiền).”_ 
+The emcee read his notes to introduce me. I planned to talk about how I pre-sold each of my gyms to full capacity before opening, with no money out of pocket. I repeated my talking points in my head.
 
-BROOKE CASTILLO, CEO, LIFE COACH SCHOOL 
+Please welcome to the stage Alex Hormoziiiiiii.
 
-_“Sự nghiệp của tôi có thể chia làm hai chương: chương đầu là 15 năm húc đầu vào tường, cố gắng tìm hiểu tại sao mình lại không khai hết tiềm năng bản thân. Chương thứ hai bắt đầu khi tôi đọc ‘$100M Offers’ của Alex Hormozi. Đó là lúc tôi có sự tự tin để biết chính xác làm thế nào để đạt được thành công mà tôi vẫn hằng khao khát. Nếu bạn là một chủ doanh nghiệp đã chán ngấy việc sống dưới tiềm năng của mình, cuốn sách này sẽ nhanh chóng chỉ cho bạn thấy đó không phải lỗi của bạn; chưa từng có ai dạy bạn cách tạo ra những lời đề nghị không thể chối từ._ **_Cuốn sách này sẽ thay đổi điều đó chỉ sau vài chương_** _. Hãy xem đây là chương thứ hai trong cuộc đời bạn_ **_. Nó thực sự là một cú hích thay đổi toàn cục cuộc chơi (game changer)_** _.”_ 
+My name snapped me into focus. I was up. I stepped on stage. The bright lights shined in my eyes. One thought calmed me “At least I only have to talk about something I know.”
 
-RYAN DANIEL MORAN, NHÀ SÁNG LẬP CAPITALISM.COM 
+I began. My slides were bare. Black and white text with a few images. I felt silly seeing all the other speakers' presentations. They were all so professional. And here I was, a kid in a neon green fitness t-shirt who had been broke only a few years before.
 
-_“Chúng tôi biết đến Alex và lập tức mua sách của ông ấy. Đây thực sự là cuốn sách kinh doanh hay nhất mà tôi từng đọc. Có lẽ bài học lớn nhất tôi học được từ ông ấy là: trong kinh doanh, rất nhiều lần bạn muốn tính phí khách hàng cao hơn và gần như cảm thấy áy náy kiểu ‘ôi trời, liệu mình có làm được thế không?’. Nhưng không ai giỏi hơn Alex trong việc đóng gói và định giá sản phẩm – vừa giúp bạn tăng giá, vừa đồng thời nâng cao giá trị cho khách hàng._ **_Kể từ khi hợp tác với anh ấy... chỉ trong vòng hai tháng... doanh nghiệp của chúng tôi đã đạt mốc doanh thu $10M/năm... NHÂN ĐÔI LẬP TỨC_** _, và chỉ mới hai tháng trôi qua kể từ khi chúng tôi kết nối với anh ấy, doanh nghiệp đang trên đà chạm mốc doanh thu $23M/năm_ _. Chỉ nhờ thay đổi cách định giá, cách đóng gói sản phẩm, đồng thời mang lại kết quả tốt hơn cho khách hàng.”_ 
+So, I explained the same process I had explained to at the beginning of this book about our Free 6 Week Challenge. How it worked and the numbers behind it. I told everyone exactly what we did, and how we did it. I’m pretty sure I ended my speech with “So yea, that’s it.”
 
-ANDREW ARGUE, NHÀ SÁNG LẬP KIÊM CEO ACCOUNTINGTAX.COM 
+When I got off the stage, I exhaled a sigh of relief. As I tried to exit the venue, everyone was leaving too. To my surprise, I got mobbed. The talk transformed me from an unknown kid to someone worth listening to. People surrounded me several rows deep, firing questions.
 
-**_NGUYÊN TẮC CHỈ ĐẠO_** 
+Do you have a course? Do you have a coaching program? Can you do what you just went over at my gym? My friend has a gym, is there something of yours I can send him?
 
-**_Không có quy tắc nào cả._** 
+It was unlike anything I’d ever experienced. It took me 60 minutes to make it from the door of the venue to the men's lavatory 30 feet away. And even there, someone followed me and asked me questions while I was peeing.
 
-## **Gửi Leila:** 
+My answer remained the same “Nope. I'm only a gym owner. This is what I do. I don’t teach it. That’s not my business. Sorry.”
 
-Em là chỗ dựa trọn đời của anh: 
+For the next two days, people asked an unending stream of questions about my presentation. Every time I found myself alone, a new person would dart over “got a sec?” It felt pretty cool. No one had ever paid me that much attention. And as far as I was concerned, I didn't know anyone else liked this stuff. The marketing world was so new to me.
 
-_thuật ngữ dùng để chỉ một người (thường là phụ nữ) sẵn sàng làm mọi thứ vì người bạn đời, bạn bè hoặc gia đình của họ, ngay cả_ 
+To this day, I still don't know why folks at that conference took so much interest in me. But I was on my own. I had nothing else scheduled. And it was nice to be recognized as 'good at this'. It was my first sign that there could be more for me.
 
-_khi đối mặt với nguy hiểm._ 
+The event was my first big exposure. It also went hand in hand with what my mentor at the time had suggested I do “You should be teaching other people how to do what you do.”
 
-Anh không thể làm được điều này nếu thiếu em... và cũng chẳng muốn làm thế. 
+I walked away from the event with a pocket overflowing with business cards and tons of new contacts saved in my phone “John M - Guy with beige jacket - supplements” “Marcy-owns weight loss clinic - texas”.
 
-Em khiến mỗi ngày thức dậy đều trở nên đáng giá. Cảm ơn em vì đã luôn là chính mình một cách trọn vẹn nhất. Em là một người tuyệt vời đúng nghĩa đen. 
+Once I got home, I plugged all the names into an excel sheet. There were over 100!
 
-## **Gửi Trevor:** 
+I had no idea what I was doing, but I knew I could probably help them. So I reached out to them about a week after the event. Many were in adjacent industries like chiropractors or dentists. Some were selling supplements online. Others had online fitness businesses. I didn’t know anything about that, at the time. I just knew how to help gyms.
 
-Cậu là người bạn tốt nhất mà bất cứ ai cũng mong muốn có được. 
+Ironically, the concept of selling a course or program seemed very foreign to me. I had always sold services. But, I had no idea how I would do that here. So I created the first offer for what would later become Gym Launch by giving something away for free: me.
 
-Cảm ơn cậu đã dành hàng giờ liền cùng tôi mổ xẻ những ý tưởng để tạo nên cuốn sách này. 
+I’ll fly out to your gym. I’ll spend my own money on marketing, I’ll work your leads. I’ll close them. Then I get the cash that I collect, and I’ll give you the customers for free. I’ll show you how to sell supplements. I’ll give you my nutrition program. I’ll show you how to fulfill them. And I’ll show you how to convert them into memberships. Again, for free. I only make what I sell.
 
-Nó sẽ không thể đạt được một nửa chất lượng hiện tại nếu thiếu đi sự thôi thúc bền bỉ về tính đơn giản và rõ ràng từ cậu. 
+Sound like a Grand Slam Offer? Yep.
 
-Vô cùng biết ơn tình bạn của chúng ta. 
+I did this for 33 gyms and it took me 18 months of flying around the country to do this model. As you can imagine, it was easy to sell. After all, it was free. It’s how I made my first million dollars (outside of my gyms).
 
-Cậu khiến tôi cảm thấy bớt cô độc hơn trên thế giới này. 
+And I made it all, starting with a free offer.
 
-Nâng ly vì chúng ta sẽ trở thành những ông già cáu kỉnh trong tương lai! 
+### **Why I Use Free & Discount Promotions**
 
-MỤC LỤC 
+Whenever I get into a new market, I almost always start with something free or massively discounted. I do this for a few reasons. First, I don’t know what I’m doing yet, and don’t want to sell people something until I'm certain it’s exceptional. This gives me wiggle room and forgiveness if it’s still a little rough around the edges. Second, I like having testimonials, and the fastest easiest way to do that is work for free in exchange for testimonials. Third, if I haven’t done something before, I tend to lack conviction. So offering it for free or at some massive discount helps me actually close the first few sales (don’t be mistaken, I still had to sell people on taking that offer). Fourth, when you start for free, it’s also easy to get referrals and start generating demand.
 
-### <u>Bắt đầu từ đây</u> 
+### **Get Flow. Monetize Flow. Then Add Friction.**
 
-### <u>Phần I: Chúng ta đã đi đến đây bằng cách nào</u> 
+Given those reasons, understanding how to promote your grand slam offer is core to getting initial traction and generating your first leads. From there, you can add friction and monetize more aggressively. That being said, if I can continue to build in more grand slam offers to upsell someone over time, I will keep my front end as low as possible to keep my lead flow cranking. This is how I do business. I try to generate demand first then I figure out how to make money on it. I feel like too many people try to put the cart before the horse.
 
-1. <u>Cách chúng ta đến được đây</u> 
+In almost every industry I profit from, I begin with a standalone offer, free offer, or a discount offer. They live at the core of my “get new clients” strategy.
 
-2. <u>Grand Slam Offers (Gói ưu đãi đỉnh cao)</u> 
+So I’ll cover each of the three of those in that order. Just remember, free and discount are wrappers around the core premium offer we created.
 
-### <u>Phần II: Định giá (Pricing)</u> 
+I’m not saying you have to do this. I’m saying this is how I do it, and it has served me well. If you want to make money fast, ironically, many times it comes fastest from giving things away. Those who give the most, get the most.
 
-3. <u>Định giá: Vấn đề hàng hóa tương đương (Commodity)</u> 
+Important: The point of creating a promotion is to enhance your grand slam offer, not change it. Think of these like wrapping paper. You can wrap a gift in recycled newspaper or you can put it in a Chanel bag with matte black paper and a perfectly tied white bow. What’s inside may be the same,
 
-4. <u>Định giá: Tìm kiếm thị trường phù hợp -- Một đám đông đang đói khát</u> 
+but we are making it more inherently attractive. That is the reason for our promotional wrapper. This is especially important when entering cold markets when you must give people a reason to move towards you. It must answer what’s in it for me. We are making it more attractive to a cold audience in order to generate demand flow.
 
-5. <u>Định giá: Thu phí xứng đáng với giá trị</u> 
+Over the next three chapters we will break down Premium, Free and Discount offers in more detail.
 
-### <u>Section III: Giá trị - Kiến tạo Offer của bạn</u> 
+So - let’s learn more about how to make those offers the right way.
 
-6. <u>Giá trị Offer: Phương trình giá trị (Value Equation)</u> 
+## **Section A: Premium Promotions: Presenting Your Grand Slam Offer On Its Own**
 
-7. <u>Thiện chí miễn phí (Free Goodwill)</u> 
+Some things in life are priceless. For everything else, there’s Mastercard. - Famous Advertising Campaign
 
-8. <u>Giá trị Offer: Quá trình tư duy</u> 
+I walked into the smoothie shop where I worked. My friend sat in the back leafing through a magazine (because magazines were still a thing). I had my lunch in my hand for later, a burger and some waffle fries from next door.
 
-9. <u>Giá trị Offer: Tạo Grand Slam Offer Phần I: Vấn đề & Giải pháp</u> 
+“You wouldn't believe this,” he said. “Check this out. This dude bought a burger for $50,000. That's insane.”
 
-10. <u>Giá trị Offer: Tạo Grand Slam Offer Phần II: Cắt gọt & Chồng tầng (Trim & Stack)</u> 
+The burger had gold flakes and exotic caviars on it. But what I remembered thinking at the time was, “how much money did this guy make to be able to buy a $50,000 burger?”
 
-### <u>Phần IV: Tối ưu hóa Offer của bạn</u> 
+“Who bought it?”
 
-11. <u>Nâng cấp Offer: Tính khan hiếm (Scarcity), Tính khẩn cấp (Urgency), Quà tặng (Bonuses), Cam kết (Guarantees) và Đặt tên (Naming)</u> 
+“I don't know some hedge fund manager dude. They said he makes like $50 million dollars a year.”
 
-12. <u>Nâng cấp Offer: Tính khan hiếm (Scarcity)</u> 
+50 million dollars. The idea stunned me for a moment as I tried to wrap my head around the size of that number. That was almost $1 million dollars per week.
 
-13. <u>Nâng cấp Offer: Tính khẩn cấp (Urgency)</u> 
+When I did the math, I realized if he worked 2,000 hours in a year, he made $25,000/hr. It cost him two hours of his time to afford the burger. When I did the math on my own income of $6.75/hr. It would cost me the same two hours to afford a burger, fries, and a soda with tax from the place next door $13.50.
 
-14. <u>Nâng cấp Offer: Quà tặng (Bonuses)</u> 
+To him, given his income, it wasn't even insane, it was the same as me buying a burger.
 
-15. <u>Nâng cấp Offer: Cam kết (Guarantees)</u> 
+That’s when I realized the power of infinite returns. Basically that there is no cap on the upside, but you can only go down to zero when pricing.
 
-16. <u>Nâng cấp Offer: Đặt tên (Naming)</u> 
+Premium offers work much the same way. While everyone buys traffic on their “$6.75/hr” budget, you buy traffic with your “$25,000/hr” budget. And the best part is, you don't need nearly the volume.
 
-<u>Phần V: Thực thi để đạt $100,000 đầu tiên</u> 
+Here’s what ends up happening in reality. Let's say one business makes $100 per sale ($50 profit) and another business makes $10,000 per sale ($9,500 profit). To make equivalent amounts of profit, business #1 needs to sell 190 people at $50 profit to make $9,500. Business #2 only needs to sell one. Here’s how it would work in the real world. If you spoke to those same 190 sales that business #1 closed and offered them all the $10,000 offer instead, you would likely close about 5%.
 
-BẮT ĐẦU TỪ ĐÂY 
+Here’s the basic math:
 
-_"Lợi nhuận vượt trội thường đến từ việc đi ngược lại với trí tuệ thông thường (conventional wisdom), mà trí tuệ thông thường thì thường là đúng. Với 10% cơ hội nhận về khoản lợi nhuận gấp 100 lần, bạn nên chấp nhận ván cược đó mọi lúc. Nhưng bạn vẫn sẽ sai chín lần trên mười... Tất cả chúng ta đều biết rằng nếu bạn vung gậy thật lực để đánh bóng xa, bạn sẽ hụt bóng rất nhiều, nhưng bạn cũng sẽ ghi được những cú home-run (chạy một mạch về home). Tuy nhiên, điểm khác biệt giữa bóng chày và kinh doanh là bóng chày có phân phối kết quả bị giới hạn. Khi bạn vung gậy, dù bạn đánh bóng chuẩn đến đâu, số điểm tối đa bạn nhận được cũng chỉ là bốn. Trong kinh doanh, thỉnh thoảng, khi bạn bước lên chốt đánh bóng, bạn có thể ghi tới 1.000 điểm. Sự phân phối lợi nhuận kéo dài (long-tailed distribution) này là lý do tại sao bạn cần phải táo bạo. Những người chiến thắng lớn sẽ bù đắp cho vô số lần thử nghiệm thất bại."_ 
+5% x 190 = 9.5 sales
 
-JEFF BEZOS 
+9.5 sales x $9500 profit = $90,250
 
-Là những doanh nhân, chúng ta đặt cược mỗi ngày. Chúng ta là những con bạc – đánh cược số tiền mồ hôi nước mắt của mình vào nhân công, hàng tồn kho, tiền thuê mặt bằng, marketing, v.v., tất cả với hy vọng nhận lại khoản lợi nhuận cao hơn. Nhiều khi, chúng ta thua. Nhưng đôi khi, chúng ta thắng, và thắng LỚN. 
+Compared to:
 
-Tuy nhiên, có sự khác biệt giữa việc đánh cược trong kinh doanh và đánh cược trong sòng bạc. Ở sòng bạc, tỷ lệ cược luôn chống lại bạn. Bằng kỹ năng, bạn có thể cải thiện chúng, nhưng không bao giờ đánh bại được nhà cái. Ngược lại, trong kinh doanh, bạn có thể nâng cao kỹ năng để xoay chuyển tỷ lệ cược **về phía có lợi cho mình**. Nói một cách đơn giản, với đủ kỹ năng, chính bạn sẽ trở thành nhà cái. 
+190 sales x $50 profit = $9,500
 
-Sau khi bắt đầu viết chuỗi sách về acquisition (chiến lược thâu tóm/thu hút khách hàng), tôi nhận thấy mình không thể bàn về bất kỳ chủ đề nào khác nếu trước tiên không giải quyết vấn đề cốt lõi: **offer** (gói lời đề nghị/gói sản phẩm) – điểm khởi đầu của bất kỳ cuộc hội thoại nào nhằm bắt đầu giao dịch với khách hàng. Thứ mà bạn thực sự **cung cấp** cho họ để đổi lấy tiền của họ. Đó là nơi mọi thứ bắt đầu. 
+$90,250/$9,500 = 9.5x as profitable.
 
-Cuốn sách này nói về cách tạo ra những offer có lời. Cụ thể là cách **biến đổi một cách đáng tin cậy** ngân sách quảng cáo thành lợi nhuận (khổng lồ) bằng sự kết hợp giữa chiến lược định giá, giá trị, cam kết (guarantees) và cách đặt tên. Tôi gọi sự kết hợp hoàn hảo của các thành phần này là: một **Grand Slam Offer**. 
+As a result, using a high value offer would make your advertising 9.5x more profitable. So even though the volume is far lower, you end up making far more, even when normalized. And you only have to deal with nine or ten clients instead of 190, which makes life way easier.
 
-Tôi chọn thuật ngữ này một phần để bày tỏ sự tôn vinh đối với câu nói của nhà sáng lập Amazon - Jeff Bezos ở trên, và bởi vì, giống như một cú đánh Grand Slam trong bóng chày, Grand Slam Offer vừa cực kỳ chất lượng lại vừa rất hiếm có. Thêm vào đó, nếu kéo dài phép ẩn dụ về bóng chày, việc tạo ra một Grand Slam Offer không tốn nhiều công sức hơn việc đánh hụt bóng. Sự khác biệt được quyết định bởi kỹ năng của nhà làm marketing (marketer) và việc anh ta kết nối offer của mình tốt đến mức nào với khao khát của tệp khách hàng mục tiêu (niche). Trong kinh doanh, bạn có thể có những offer làng nhàng: những cú đánh “đơn” và “đôi” giúp trận đấu tiếp diễn, trả các hóa đơn và duy trì hoạt động. Nhưng không giống như bóng chày – nơi một cú grand slam ghi tối đa bốn điểm, một Grand Slam Offer trong thế giới kinh doanh có thể mang lại cho bạn khoản lợi nhuận gấp ngàn lần và đưa bạn đến một thế giới mà bạn không bao giờ phải làm việc nữa. Nó giống như việc bạn đánh bóng hoàn hảo đến mức chỉ trong một lần lên gậy duy nhất, bạn tự động vô địch mọi giải World Series trong một trăm năm tiếp theo. 
+That is the power of premium offers, and that is how they can crush.
 
-Phải mất nhiều năm luyện tập để khiến một việc phức tạp như đánh quả bóng ném nhanh (fastball) ở giải nhà nghề bay thẳng lên khán đài trông có vẻ dễ dàng. Tư thế, tầm nhìn, khả năng phán đoán, tốc độ bóng, tốc độ vung gậy và vị trí hông của bạn đều phải hoàn hảo. Trong marketing và acquisition (quy trình thu hút khách hàng mới), cũng có từng ấy biến số cần phải đồng bộ hóa để thực sự “đánh bóng ra ngoài sân”. Nhưng với đủ thời gian luyện tập và đủ kỹ năng, bạn có thể biến thế giới hỗn loạn của việc thu hút khách hàng – nơi chắc chắn sẽ ném những đường bóng lắt léo (curveball) vào bạn mỗi ngày – thành một giải đấu home-run derby, đánh bay hết offer này đến offer khác ra khỏi sân vận động. Đối với những người khác, thành công của bạn trông có vẻ khó tin. Nhưng với bạn, nó sẽ giống như “một ngày làm việc bình thường”. Những tay đánh bóng vĩ đại nhất mọi thời đại cũng có rất nhiều lần đánh hụt, giống như có rất nhiều offer thất bại trong bề dày thành tích của các marketer vĩ đại. Chúng ta học kỹ năng thông qua thất bại và luyện tập. Chúng ta làm điều đó với nhận thức rằng mười lần thì sẽ có chín lần sai. Chúng ta vẫn hành động một cách táo bạo, hy vọng vào cái offer mà chúng ta kết nối tốt đến mức mang lại khoản lợi nhuận lớn đời người. 
+The big caveat is that you need to:
 
-Tin vui là trong kinh doanh, bạn chỉ cần đánh trúng **một** Grand Slam Offer là có thể nghỉ hưu non vĩnh viễn. Tôi đã làm được điều này bốn hoặc năm lần trong đời. Xét về bề dày thành tích, tôi đạt tỷ suất hoàn vốn trên chi phí quảng cáo (ROI) gấp 36:1 trong suốt sự nghiệp kinh doanh của mình. Hãy coi đây là “tỷ lệ đánh bóng trung bình” trọn đời của tôi, nếu bạn muốn. Điều đó có nghĩa là cứ mỗi 1 đô la tôi chi cho quảng cáo, tôi thu lại 36 đô la, tương đương mức sinh lời 3,600%. Đó là con số **trung bình** của tôi trong suốt tám năm. Và tôi vẫn đang tiếp tục cải thiện nó. 
+1) Have something very valuable to provide (your Grand Slam Offer)
 
-Cuốn sách này là nỗ lực của tôi nhằm chia sẻ kỹ năng đó với bạn, với trọng tâm cụ thể là xây dựng các Grand Slam Offer, để bạn cũng có thể trải nghiệm mức độ thành công tương tự. Đây cũng là cuốn đầu tiên trong chuỗi sách hướng dẫn các doanh nhân đạt được sự tự do tài chính, nói theo cách bình dân là kiếm được khoản tiền “đéo thèm quan tâm” (“fuck you” money - tự do tài chính tuyệt đối). Các cuốn sách tiếp theo trong chuỗi này sẽ đào sâu hơn vào việc làm sao để có thêm khách hàng, chuyển đổi nhiều prospects (khách hàng tiềm năng) thành clients (khách hàng thực sự) hơn, làm cho những khách hàng đó có giá trị trọn đời cao hơn, cùng những bài học khác mà tôi ước gì mình đã học được sớm hơn khi mở rộng quy mô doanh nghiệp. 
+and
 
-### **Mẹo chuyên gia: Học nhanh hơn và sâu hơn bằng cách vừa đọc vừa nghe cùng lúc** 
+2) Have a selling process that demonstrates that value (covered in a future Acquisition.com book: Selling).
 
-Đây là một mẹo cuộc sống (life hack) mà tôi phát hiện ra từ lâu... Nếu bạn nghe sách nói (audiobook) trong lúc đọc ebook hoặc sách giấy, tốc độ đọc của bạn sẽ tăng lên và bạn sẽ ghi nhớ nhiều thông tin hơn. Nội dung đang được lưu trữ ở nhiều vùng não bộ hơn. Đây là cách tôi đọc hầu hết những cuốn sách đáng đọc. Tôi đã định giá các sản phẩm của mình rẻ nhất có thể theo mức cho phép của các nền tảng, thế nên đây không phải là chiêu trò để kiếm thêm .99 xu đâu – tôi hứa đấy. Nếu bạn muốn thử, hãy cứ tải phiên bản audio về và tự mình kiểm chứng. Bạn có thể thấy nó giá trị y như tôi vậy (đối với một kẻ chật vật trong việc giữ sự tập trung). Tôi đã mất hai ngày để nói ra cuốn sách này thành tiếng và thu âm nó. Tôi nghĩ mình nên đặt “mẹo” này ở đầu sách để bạn có cơ hội áp dụng nếu thấy chương đầu tiên này đủ giá trị để chiếm lấy sự chú ý của bạn. 
+### **If I lost Everything And Had To Start Over . . .**
 
-PHẦN I: CHÚNG TA ĐÃ ĐI ĐẾN ĐÂY BẰNG CÁCH NÀO 
+If I needed to make money, or make a business owner money, I would not start with a premium offer. I would add on a free or discount money model. Over time, as your reputation improves, you can remove those things. But in the beginning, they are essential for most. Earlier in my career, all my offers were free offers.
 
-SỰ THẬT PHŨ PHÀNG 
+The offer I ran with after my original free offers was this:
 
-1 
+“Apply & Book a call to see if you qualify for our services.”
 
-CÁCH CHÚNG TA ĐẾN ĐƯỢC ĐÂY 
+Not. Attractive. At. All.
 
-_"Phép thuật sẽ tìm đến những trái tim thuần khiết, ngay cả khi mọi thứ có vẻ như đã mất sạch."_ 
+But, the copy before the offer filtered for the best gym owners that understood it was expensive.
 
-MORGAN RHODES
+And remember that one of the biggest advantages with premium offers is the size of the ticket you can sell.
 
-## **_24 tháng 12, 2016. Đêm Giáng Sinh._**
+There's nothing below $0. You can't go lower. But you can go infinitely higher.
 
-Căn phòng tối đen như mực. Giày của tôi dính chặt vào sàn nhà phủ đầy nước ngọt đã khô và những mẩu kẹo vụn. Sống mũi tôi ngập tràn mùi bắp rang bơ để qua ngày. Chúng tôi đến quá muộn nên chẳng còn chỗ ngồi tử tế, đành phải chen chúc ở hàng ghế áp chót gần sát màn ảnh. Chỉ cách tôi vài hàng ghế, đoạn chiếu phim rực rỡ chiếm trọn toàn bộ tầm nhìn của tôi. Trong ánh sáng hắt ra từ màn ảnh, tôi có thể lờ mờ nhận ra khuôn mặt của gia đình Leila. Trông họ chẳng khác nào đang bị thôi miên.
+If you're new, start with a free or discount offer to get business in the door. Prove results. Then, restructure to a premium offer afterwards.
 
-Tôi thèm thuồng họ biết bao. Họ ngồi đó, đờ đẫn chìm đắm trong kỳ nghỉ lễ có trả lương dịp Giáng Sinh. *Thật sung sướng làm sao.*
+Note: You can also layer offers together - as we went over at the end of the book. Premium offers work well as the “second” offer you give after a free offer. But they'll only work if you demonstrated value in the first offer.
 
-Bất cứ ai khác thì đã bỏ lỡ mất rồi, nhưng Leila – bạn gái tôi lúc đó – quá hiểu tôi. Người khác có lẽ sẽ nghĩ tôi đang xem phim, nhưng Leila nhận ra tôi đang trân trân nhìn vô định vào màn hình, đôi mắt hoàn toàn không đuổi theo thước phim. Khuôn mặt tôi tái mét. Gò má và xương hàm hốc hác thấy rõ. Nhiều tuần chịu đựng stress mỏi mòn đã bóp nghẹt cơn thèm ăn của tôi.
+### **Goal of Premium Offers**
 
-“Anh sao thế?” cô hỏi.
+The goal of premium offers is to sell the client the best outcome available for themselves. You ask the client to buy the thing that will most likely result in them achieving the greatest outcome. That being said, this is not “better” or “worse” than any of the other offer options. It’s just different.
 
-Tôi không trả lời.
+For the following “Pros and cons” section, I’m going to flip the script. You’re gonna teach me the pros and cons of a premium offer as though we were working together. Thanks for keeping me on my toes!
 
-Cô đặt tay lên tay tôi để gây chú ý. Tôi không phản ứng. Chỉ một thoáng sau, những ngón tay cô siết chặt lấy cổ tay tôi, rồi cô nhìn tôi, đôi mắt dò xét. “Tim anh đập nhanh quá,” cô thì thầm, đầy lo lắng.
+### **Pros of Premium Offers**
 
-Không cần hỏi ý, cô bắt mạch cho tôi.
+#### **#1 Simplest math & fewest moving parts**
 
-100 nhịp một phút. Gần như gấp đôi mức bình thường của một nam thanh niên 27 tuổi có thể tạng khỏe mạnh khi đang “nghỉ ngơi” trong một căn phòng mát mẻ, tối tăm. “Có chuyện gì đang xảy ra vậy?” cô hỏi dồn dập hơn, nhưng vẫn giữ giọng thì thầm.
+Me: “Why would we do this really expensive thing? I doubt many people can afford it?”
 
-Sự thật là tôi đang sợ hãi tột cùng.
+You: “If you're only selling one core “thing,” then the math gets pretty simple. You pay $XXXX for YY Leads/Calls/Appts, and you closed Z sales @ $VVVV money. That's about it. You just look at what you spent and what you made.”
 
-*Vài giờ trước đó. . .*
+Me: Ah, okay. I get it. Having fewer things to sell makes this easier because I only sell this one expensive thing.
 
-Tôi trông như một gã khổng lồ. Tôi ngồi co ro trên chiếc ghế đồ chơi mini dành cho trẻ em. Đầu gối gần như chạm ngực, dẫu hai bàn chân tôi đã đặt áp sát xuống tấm thảm màu be cũ kỹ. Chiếc laptop nóng rực đặt trên hai đầu gối gập cao. Xung quanh tôi là búp bê và đồ chơi vương vãi. Chúng nhìn tôi với đôi mắt thao láo và nụ cười toe toét, bất động. Tôi chính là trò tiêu khiển của chúng trong suốt mấy tuần qua.
+#### **#2 Only “Quality” Customers - Decreases Operational Drag.**
 
-Tôi đang ở nhà bố mẹ Leila. Họ vừa lên chức ông bà và dùng phòng ngủ trống này làm phòng chơi mỗi khi các cháu qua thăm. Tôi không có chỗ ở. Vì vậy, họ cho phép tôi và Leila ở đó “bao lâu tùy thích”. Họ để tôi dùng phòng chơi của trẻ em làm văn phòng cho cái gọi là “công việc kinh doanh” của mình – mà ở thời điểm đó, nó có vẻ hoang đường chẳng kém gì những câu chuyện cổ tích họ vẫn kể cho đám cháu nghe trong căn phòng này.
+Me: “But we’re only going to have a handful of customers compared to a cheaper model?”
 
-Thú thật, tôi thấy mình giống như đang chơi trò đóng vai. Chỉ có điều, rủi ro là có thật. Và đây chính là cuộc đời tôi.
+You: “People who come in on premium offers are, in general, the most qualified customers. This decreases the amount of ‘sifting through the poo’ to get the best customers. We ‘skim’ with the marketing, but by doing so you pay a premium for the cream instead of all the milk.”
 
-Hai tai tôi nóng ran và đỏ bừng vì chiếc điện thoại ép sát vào tai suốt mấy tiếng đồng hồ. Tôi cứ phải đổi tay liên tục vì cánh tay mỏi nhừ khi phải giơ điện thoại lên quá lâu.
+Me: “Okay, I get it. So we’re okay with the fact that we might only sell 10 percent as much lemonade. Because the lemonade we sell will be more profitable, and our clients will be easier to deal with. That sounds like a good thing.”
 
-- “Tôi rất tiếc, anh Hormozi,” giọng nói ở đầu dây bên kia vang lên, “chúng tôi buộc phải giữ lại số tiền này trong sáu tháng tới. Chúng tôi đã phát hiện một số hoạt động bất thường, nên đây là biện pháp phòng ngừa.”
+#### **#3 No Discounts or Incentives: High Lead Quality**
 
-- “Anh đang đùa tôi đấy à, 120.000 đô-la cơ mà,” tôi gắt lên. “Một biện pháp ‘phòng ngừa’ ư!?”
+Me: So we’re not going to give any incentive?
 
-- “Tôi rất tiếc, thưa anh, đội ngũ thẩm định rủi ro của chúng tôi _–_ ”
+You: “Anyone who comes in on this type of offer is expecting to be sold. So there are very transparent intentions on both sides. It comes down to how much they believe we can solve their problem and the perceived value of our solution.”
 
-- “Ừ, tôi nghe rõ rồi,” tôi ngắt lời hắn. “Tôi không chấp nhận điều đó.”
+Me: Alright, so I may get fewer leads, but they will be way higher quality. So I should convert a higher percentage of them. Well that sounds good! I don't want to deal with crappy leads all day!
 
-- “Thưa anh, đó không phải là quyết định của tôi, đó là chính sách _–_ ”
+### **Cons of Premium Offers**
 
-- “Rồi tôi biết nói gì với nhân viên kinh doanh của mình, người có một đứa con nhỏ và một đứa nữa sắp chào đời? Anh định bảo cậu ấy rằng vợ bầu và đứa con sơ sinh sẽ không có cơm ăn chắc? Anh có trả tiền mua nhà hộ cậu ấy không?”
+#### **#1 Most Expensive Cost Per Lead/Can Take More Time To Break Even**
 
-Tôi sôi sục cả máu.
+Me: “But if these leads are more expensive, how can we afford them?”
 
-“Thưa anh _–_ ” hắn lại bắt đầu, với sự dửng dưng vô cảm, chỉ cốt để thông báo cho xong chuyện.
+You: “It costs a lot of money to get moving on this. Many don’t have the cash to drive volume with these offers. It also takes time to get the sales process down when starting out. And with each opportunity costing us so much more, we have less room for error.”
 
-“Đó không phải tiền của các anh mà đòi giữ.” Sự hung hăng của tôi nhanh chóng biến thành tuyệt vọng. “Mẹ kiếp, cứ chuyển cho tôi một nửa để tôi còn trả lương nhân viên,” tôi nài nỉ. “Hôm nay là Đêm Giáng Sinh đấy, khốn kiếp.”
+Me: “Hmmm...okay, so we need to really know what we’re doing here OR have a decent amount of money to burn learning.”
 
-“Thưa anh, chúng tôi sẽ giữ lại toàn bộ số tiền của anh trong sáu tháng tới theo đúng thỏa thuận. . .” Giọng nói đó nhỏ dần rồi mất hút.
+#### **#2 Must be a good copywriter and understand your avatar well**
 
-*Khốn thật.*
+Me: “So how much do I need to know in order to sell our $900 per month bundle?”
 
-Tôi cúp máy và kiểm tra tài khoản của mình. *$23.036.*
+You: “When getting into a new market, it can be hard to understand the inner workings of a new avatar. Their deep desires and fears. Their everyday struggles. Here’s a two-second example: I wouldn't say “working hard” in your business, I’d say “cleaning the bathrooms yet again.” Specificity is what gives copy its edge. Unless you know the real world of your avatar, it can be difficult to get them to bite without a compelling offer and great copy. Free and Discount offers give us more margin for error on your copy because the offer can push people on the fence, over the edge.”
 
-Tôi còn nợ nhân viên kinh doanh khoản hoa hồng 22.000 đô-la cho doanh số 120.000 đô-la mà rốt cuộc tôi chẳng nhận được đồng nào.
+Me: “Okay, so I need to really study these health nuts and high performance folks to know what their real desires and fears are. Okay, so I need to talk in terms of that, not our lemonade. And the more specific I can be, the more it will resonate with them and make them want to buy our more premium offer. They need to understand why it’s important not to drink lemonade that isn’t sourced from the our lemonade orchards with out alkalinity profile. Otherwise, they’ll just think we’re over priced Minute Maid. Got it.”
 
-Không cho phép bản thân có thời gian suy nghĩ thêm, tôi chuyển khoản thẳng cho cậu ta.
+#### **#3 Must be good at sales because this is a good old fashioned sale**
 
-_-$22.000 Thanh toán thành công._
+Me: Since I have no discount or anything, how am I going to get these folks to give us money when they’ve never tried it?
 
-Số dư còn lại: $1.036.
+You: “The conversion process end to end must be dialed in. The sales process will need to be structured based on the client avatar we’re pursuing. But, for now, understand that when we want to lead with premium offers, we should already have a proven process or have some cash nested away to get one figured out.”
 
-_Khốn khiếp._
+Me: Alright, got it. This is a recurring theme. I need to know what I’m doing.
 
-Tôi chụp lại màn hình tài khoản ngân hàng này vì biết chắc mình sẽ kể lại câu chuyện này vào một ngày nào đó.
+#### **#4 Least efficient way to capture a marketplace**
 
-Ánh nắng chói chang làm tôi lóa mắt khi chúng tôi bước ra khỏi suất chiếu sớm. Các gia đình ùn ùn qua lại cánh cửa xoay, tận hưởng những ký ức vui vẻ của họ. Tôi ngây như phỗng. Leila dắt tay ra xe, bàn tay cô siết chặt lấy tay tôi.
+Me: But I feel like so many fewer people will buy at this price point, even if we do make a lot of profit?
 
-- “Anh bị làm sao thế? Chuyện gì xảy ra vậy?” cô hỏi.
+You: “If we are looking for volume, a straight premium offer is going to have to hit a lot of eyeballs before getting a bite. This means we show your ads to more people for a smaller volume of results. A more valuable result, but lower volume nonetheless.”
 
-- “Số tiền đó không về nữa.”
+Me: “Okay, so we may make good money, we’re just not going to be the volume leader in the lemonade category. This is a strategic question of how we want to run the business. I understand.”
 
-- “Ý anh là sao?” cô hỏi. “Nó bị chậm trễ à?”
+#### **#5 Must have an extremely compelling offer of a result**
 
-- Tôi thở dài ngao ngán. “Họ giữ lại hết rồi.”
+Me: “So I have no discounts or trial offers to give people. How am I going to get them to say yes??”
 
-- “Họ làm thế được á!?”
+You: To optimize our conversion, we may have a small number of people raise their hands and say they are interested in your offer. As a result, you will need to make sure that you have a truly irresistible offer they are getting for their package. Packed with bonuses, creative guarantees, and premium support to merrit the higher cost.”
 
-- “Rõ là vậy,” tôi đáp với vẻ mặt lạnh lùng, cố giữ bình tĩnh trước mặt bố mẹ cô.
+Me: Okay, so all that stuff we did from Acquisition.com Volume I is paying off here. We’re going to make our offer so compelling it still feels like a deal compared to how much their getting. Okay, I may have to include some guarantees and give them more bonuses to other things they probably would like as well so this still feels like a steal. Got it.”
 
-- “Thế còn tiền hoa hồng của nhân viên thì sao?”
+### **Conclusion**
 
-- “Anh trả đủ cho cậu ta rồi. Hết sạch.” Tôi nói mà không dám nhìn thẳng vào mắt cô.
+Premium offers are powerful. They can act as standalone offers that will make you money. You don’t really need anything else. If you have clients coming in already, using this new structure will allow you to 3-5x your prices without changing your services (seriously). Read $100M Offers for more information on how to do this.
 
-Lo lắng trong lòng Leila nhanh chóng chuyển thành nỗi hoảng sợ.
+But if you’re just starting out, or your volume isn’t high enough, or your cost of acquisition is higher than you can bear currently, then you will likely want to wrap your premium offer with a free or discount wrapper.
 
-Chúng tôi ngồi im lặng suốt quãng đường về nhà. Tôi thẫn thờ nhìn ra ngoài cửa sổ. Cô nắm chặt tay tôi. Cảm giác ấy ấm áp hơn tôi tưởng tượng. *Chúng ta sẽ vượt qua được thôi.*
+So let's talk about those.
 
-_30 ngày trước đó. . ._
+## **Section A: Free Promotions**
 
-Tôi quyết định "tất tay" vào công việc kinh doanh mới mang tên “Gym Launch”. Ý tưởng thế này: Tôi sẽ bay khắp cả nước đến các phòng tập và lấp đầy khách cho họ bằng một phương pháp mới, dựa trên nền tảng một **Grand Slam Offer** mà tôi đã trau dồi hoàn hảo từ thời còn sở hữu chuỗi phòng tập của riêng mình.
+“If it’s free, it’s for me!”
 
-Trước thời điểm này, tôi đã bán 5 trong tổng số 6 phòng tập của mình. Toàn bộ số tiền bán được – thành quả của cả cuộc đời lao động – tôi đã bỏ vào một tài khoản chung với một đối tác mới. Số tiền này đáng lẽ phải là vốn mồi cho công ty mới của chúng tôi.
+Free is the most powerful offer of all time and will never expire. Why? At its base it is “something for nothing” or “value in advance.” In fact, researcher Dr. Dan Ariely demonstrated something he called the “penny gap.” Basically, he showed that 9x more people would take a free Hershey kiss than one sold for a penny. Imagine getting 9x more leads by lowering your discount from .01 to free. That's a big difference. And we're gonna harness it.
 
-*Cuối cùng thì tôi cũng sắp chạm tay vào chút thành công.*
+Most marketers have experienced this first hand. Getting a page to convert on a $1 offer versus a free offer can be a landslide of a difference. That said, making a free offer is the fastest ways to see if anyone wants your thing. Because, if your free offer doesn’t work, it just shows you that prospects either:
 
-Chuông báo thức reo lên. Tôi mơ màng quờ quạng cánh tay túm lấy bàn cạnh giường ngủ. Tôi tắt báo thức, trong khi Leila vẫn ngủ ngon lành mặc cho mớ hỗn độn xung quanh.
+1. Don't want your thing — which means you should change what you are giving away for free (or how you describe it) 2. Don't believe you. 3. Aren’t actually seeing it because you are fishing in the wrong pond. This can be a targeting issue. (Ex = running a single ladies promotion to an audience of married moms).
 
-Tôi nằm im lặng, mở tài khoản ngân hàng lên kiểm tra – một thủ tục diễn ra hàng ngày. Số dư hiển thị $300.
+A famous marketer actually tested #2 to prove the point. Once every few years he would run an offer in the newspaper that said, “For every $100 you give me I will give you $1,000 back, call 444- 444-4444.” No one ever responded. He did it to illustrate the point of believability. It's an amazing offer. But it was so good, it was unbelievable. That’s why whenever you give a crazy free offer away, you will always have to answer the next question: Why? (which we break down in Volume I and Volume II - it’s that important.
 
-Khoan đã. Không thể nào đúng được. Hôm qua trong này vẫn còn $46.000 cơ mà.
+Now, let’s break down some of the pros and cons of free offers. We’re gonna flip the script to keep it interesting. Let’s pretend we’re starting a lemonade stand together. And you are my mentor. You’ll be teaching me, the ever hungry student, all about Free promotions.
 
-Adrenaline trong người tôi trào dâng. Nhìn kỹ hơn, tôi thấy dòng chữ _“-$45.700 Thanh toán thành công.”_ Tôi phát cuồng lên.
+### **Pros of Free Offers**
 
-Số tiền từ việc bán tất cả các phòng tập của tôi đã bay sạch. Tôi kiểm tra xem tiền đã đi đâu. Nó chuyển đến tài khoản của “đối tác” tôi. Hắn ta đã rút sạch tiền.
+#### **#1 Highest Lead Volume**
 
-*Mẹ kiếp.*
+Me: “So if we want the most leads, we should lead with a free offer?”
 
-Bốn năm cuộc đời của tôi đã biến mất nhanh đến vậy đấy. Tôi chính thức trắng tay, thậm chí còn chẳng có gì để bấu víu. Không phòng tập. Không thiết bị. Không nhân viên. Không gì cả.
+You. “Exactly. If we need volume, nothing works better than free. It gets the most leads per eyeball. And that's always useful, especially in a small marketplace — like a local market. And this should make sense. If we only have X eyeballs in a market, then we want as many people to show interest as possible. Free offers get the most people possible interested in your “thing.”
 
-Tôi cảm thấy chết lặng từ trong tâm can.
+Me: “Alright. So, if I want to get the most potential leads, free is the way to go. It gets the best, middle, and worst caliber people - in one shot. Then, I get the opportunity to sell as many of them as I can.
 
-Đã vậy, xui xẻo còn chồng chất xui xẻo, cũng trong khoảng thời gian 30 ngày định mệnh đó, mẹ tôi rơi vào tình trạng nguy kịch vì một vụ tai nạn suýt chết (và vẫn phải nằm dưới sự giám sát 24/24), còn tôi thì tông nát bét chiếc xe hơi của mình trong một vụ tai nạn đối đầu ở vận tốc 100 km/h, và phần thưởng an ủi là một biên bản lái xe khi say rượu (DUI).
+#### **#2 Lowest Lead Cost**
 
-Đây đúng là họa vô đơn chí. Điểm tựa duy nhất của tôi trong giai đoạn này là bán một “offer thử thách” (challenge offer) mới cho một phòng tập và thu toàn bộ tiền mặt ngay từ đầu như là “phí” để lật ngược tình thế kinh doanh cho họ.
+Me: “So not only will we get the most volume, we’ll also get the cheapest leads??”
 
-Thế là tôi làm điều duy nhất mà tôi rành. Tôi *bán hàng*. Nhân viên kinh doanh của tôi đã mang về 120.000 đô-la chỉ trong một tháng, và tôi nợ cậu ta khoản hoa hồng 22.000 đô-la.
+You: “Yes, just by the same logic. If you pay for the same amount of eyeballs, but get a higher percentage of those people raising their hands. Your cost per raised hand is less, making Free the source of highest volume and by extension lowest cost.”
 
-Vấn đề là 120.000 đô-la đó chẳng bao giờ về tài khoản.
+Me: “Sounds like my kind of play. Groovy.”
 
-- “Chúng ta cần nói chuyện,” tôi nói khi cùng Leila bước sang căn phòng khác. Tôi lấy hết can đảm để cất lời nhưng mắt vẫn dán chặt xuống sàn nhà đầy xấu hổ.
+#### **#3 Massive Companies Become Massive & Viral By Learning To Monetize “Free”**
 
-- “Anh chẳng còn gì cả,” tôi nói với cô. “Anh là con tàu đắm rồi, em không cần phải ở lại với anh đâu.”
+Me: “But won’t this make us not legit?”
 
-Cô nắm lấy cằm tôi, kéo mặt tôi hướng về phía cô để tôi có thể nhìn thẳng vào mắt cô: “Em sẵn sàng ngủ với anh dưới gầm cầu nếu cơ sự phải thế.” Đáng lẽ tôi nên rơi những giọt nước mắt hạnh phúc, nhưng tôi kiệt quệ cảm xúc đến mức câu trả lời của tôi trông chẳng khác gì thờ ơ. *Chính mình còn chẳng buồn ở lại với mình nữa là.*
+You: “Nope. Some of the biggest companies in the world use Free front ends. They rely on how good their stuff is to get people to keep buying after they try it. Here are just a few examples:
 
-- “Chúng ta vẫn sẽ tiến hành các buổi launch (ra mắt) bắt đầu từ ngày mai chứ?” Cô hỏi. “Tất cả bạn bè của em đều nghỉ việc để làm việc này rồi.” Cô nói một cách rất thực tế, nhưng sao vẫn nhói lòng đến thế. Tôi cảm thấy hoàn toàn đánh mất chí khí. “Nghe này, mọi thứ có thể tồi tệ đến mức thảm họa đấy,”
+. . . Facebook: “Free to sign up and always will be”
 
-- “Em tin anh. Mình sẽ tìm cách giải quyết.”
+. . . YouTube: “Watch & Create Videos for Free”
 
-Lúc đó tôi chỉ còn lại hai thứ: một **Grand Slam Offer** và một chiếc thẻ tín dụng doanh nghiệp cũ có hạn mức 100.000 đô-la từ thời tôi còn làm phòng tập.
+. . . Dropbox: “Free X Storage ”
 
-Vào ngày sau lễ Giáng Sinh (hai ngày sau cú điện thoại đau đớn đến ruột gan với bên xử lý thanh toán), chúng tôi có lịch trình ra mắt sáu phòng tập mới... cùng một lúc. Tính cả vé máy bay, khách sạn, xe thuê, tiền xăng và chi phí chạy quảng cáo (tất cả nhân lên sáu lần), tôi sẽ phải tiêu tốn 3.300 đô-la *mỗi ngày* bằng số tiền mà tôi hoàn toàn không có. Đồng xu cuối cùng của tôi đã dồn để trả lương cho nhân viên kinh doanh. Tôi vẫn nhớ như in bàn tay mình run lẩy bẩy khi các chiến dịch quảng cáo được bật lên: Tắt $\rightarrow$ **BẬT**.
+. . . Uber “Free First Ride”
 
-Cứ thế đấy, tôi lao vào đống nợ với tốc độ 412 đô-la cho mỗi giờ làm việc. Cứ thế đấy, 3.300 đô-la mỗi ngày bắt đầu bị trừ khỏi tài khoản của tôi.
+. . . Netflix “Free 30 Days”
 
-- _-$3.300 . . . Giờ thì tôi chính thức trắng tay_
+. . . Free Ear Piercings (Claire’s)
 
-- _-$3.300 . . . Giờ thì tôi chính thức âm cả vào vốn lẫn lời_
+. . . Free Wax (European Wax Center)
 
-- _-$3.300 . . . Tôi đang nợ nhiều hơn cả số không âm mười nghìn đô-la_
+. . . Free Month (Public Storage)
 
-- _-$3.300 . . . Quyết định này sẽ hủy hoại tương lai của tôi đến hết cuộc đời._
+The list could go on.”
 
-Nhưng rồi mọi thứ bắt đầu khởi sắc. Dưới đây là những gì đã diễn ra trong tháng đó (tháng 1 năm 2017), theo các bản kê khai xử lý thanh toán cũ mà tôi lục lại được. Bạn có thể thấy cột mốc thời gian ở cột bên trái và doanh thu thu về tương ứng ở cột bên phải.
+Me: “Okay - so the point is, learning to profit from free offers will lower CAC and create high ROI for our business. Got it. Then what’s the downside??”
 
-Chúng tôi đã kiếm được $100.117! Vừa đủ để bù đắp khoản chi 3.300 đô-la/ngày đã vắt kiệt chiếc thẻ tín dụng. Mọi thứ thực sự đang guồng quay. Tôi khó lòng tin nổi. Tôi tung ra đường chuyền cầu may (hail mary pass), và vũ trụ đã bắt được nó. Từ chỗ đi tìm luật sư chuyên về phá sản, tôi chuyển sang bối cảnh phải đau đầu nghĩ xem nên làm gì với 3.000.000 đô-la lợi nhuận tích lũy chỉ trong vòng mười hai tháng đầu tiên. Cảm giác thật như mơ. Và ngẫm lại, đến giờ đôi khi tôi vẫn thấy nó ảo diệu thế nào.
+### **Cons of Free Offers**
 
-Đến cuối năm, chúng tôi đạt doanh thu $1.500.000+/tháng. Mười hai tháng sau đó: $4.400.000/tháng. Từng tháng một. Hai mươi bốn tháng tiếp theo, chúng tôi vượt mốc 120.000.000 đô-la doanh số, quyên góp 2.000.000 đô-la để gây quỹ hỗ trợ bình đẳng cơ hội cho các khu vực thu nhập thấp. Chúng tôi đã gặp gỡ và kết bạn với Arnold Schwarzenegger (thần tượng cả đời của tôi) và được mời làm thành viên hội đồng quản trị cho quỹ từ thiện của ông ấy – _After School All Stars_.
+#### **#1 Volume Can Be A Double-Edged Sword**
 
-*Leila và tôi gặp gỡ Arnold Schwarzenegger tại nhà riêng của ông ấy. Hiện chúng tôi đang nằm trong ban hội đồng quốc gia của quỹ từ thiện After School All Stars do ông sáng lập. Việc tạo ra những Grand Slam Offer đã mang lại cho chúng tôi cơ hội tiếp cận những con người mà trước đây chúng tôi chỉ dám mơ ước.*
+Me: “So won't all these leads create some other issues for our business? I don’t even know if I could handle calling all these people...”
 
-Mười hai tháng sau đó nữa, chúng tôi hiện đang sở hữu một danh mục đầu tư gồm bảy công ty đạt quy mô tám con số và đa tám con số trên nhiều lĩnh vực khác nhau (nhiếp ảnh, xuất bản, thể hình, tư vấn doanh nghiệp, làm đẹp) và các mô hình kinh doanh đa dạng (chuỗi cửa hàng truyền thống, phần mềm, dịch vụ, thương mại điện tử, đào tạo & giáo dục). Các công ty trong danh mục đầu tư của chúng tôi hiện tạo ra khoảng 1.600.000 đô-la *mỗi tuần* (và vẫn đang tiếp tục tăng trưởng).
+You: “For some businesses, free can attract ‘too many’ prospects. So we may need to add friction or make the offer less appealing. We also might not be able to handle the volume operationally. For example, if we have manual processes like you meeting with X people per day, it could be a problem. So we add friction. Friction increases lead quality. The more hoops someone has to go through the higher the quality becomes. So the key with free is learning to find the sweet spot on friction to maximize quality volume. Here are a few examples of friction to increase quality of prospects:
 
-Tôi kể những điều này vì thú thực chính bản thân tôi cũng khó mà tin nổi. Tất cả cơ ngơi này có được chỉ nhờ một cô gái tin tưởng tôi, một chiếc thẻ tín dụng và một **Grand Slam Offer**.
+Examples of Friction:
 
-Tôi biết mình vừa "dắt tay" bạn bay vèo từ cảnh bần hàn đến giàu sang. Và câu hỏi hiển nhiên lúc này là: *làm thế nào?* Đó chính là những gì tôi sẽ dùng phần còn lại của cuốn sách này (cùng các cuốn sách và khóa học miễn phí còn lại trong series Acquisition.com này) để mổ xẻ chi tiết.
+1) Increased Qualifications. Ex: “To take advantage of this offer you must be over 25 years old, employed, and a homeowner.” If you list out qualifications, it decreases your volume but increases your quality. This is friction you can add to your advertising at all points. You'll want to repeat the same qualifications everywhere. Think: the copy, the creative, the landing pages they see, etc.
 
-Kỹ năng tạo lập offer đã cứu tôi khỏi phá sản và có lẽ đã cứu cả mạng sống của tôi. Tôi đã mắc vô số sai lầm trong đời. Tôi đã đưa ra biết bao quyết định tồi tệ. Tôi từng làm tổn thương người khác cả vô tình lẫn cố ý. Tôi làm những việc tồi tệ với những thiện ý ban đầu. Tôi nói điều này vì tôi cũng chỉ là một con người bằng xương bằng thịt. Tôi không dám vỗ ngực nhận mình nắm giữ mọi chân lý. Tôi cũng có những con quỷ dữ trong tâm trí phải chiến đấu mỗi ngày. Nhưng bất chấp nhiều thiếu sót của bản thân, tôi vẫn xoay sở để trở nên thực sự cừ khôi ở đúng *một* thứ này... và tôi muốn chia sẻ nó với bạn. Tôi có thể dạy bạn cách xây dựng những offer đỉnh cao.
+2) Increased Information Requirement & Types of Questions: Ex: “Please fill out this 20 question application before booking a time to speak with our team.” The more required information, the more friction you add. Not only that, but the type of information you request increases the friction. For example, “First name” is not as “heavy” of an ask as a cell phone number or an income-related question. Beyond that, the format they use to answer can increase or decrease the friction. For example, multiple-choice creates less friction than open-ended long-form questions.
 
-Tôi không biết bạn là ai (vâng, chính là bạn, người đang đọc những dòng này). Nhưng tôi gửi lời cảm ơn từ tận đáy lòng. Cảm ơn bạn vì đã cho phép tôi làm một công việc mà tôi thấy có ý nghĩa. Cảm ơn bạn đã trao cho tôi tài sản giá trị nhất của mình – sự chú ý của bạn. Tôi hứa sẽ cố gắng hết sức để mang lại cho bạn tỷ suất lợi nhuận xứng đáng (ROI).
+3) Increased Number of Steps: If you make someone take more steps, fewer people will take them. Prospects will drop off at each point. So, you'll get fewer, higher quality people. And you may lose otherwise qualified people. For example: a one-step email optin will get more people than a 5-step form. This counts double if they have to certify their age, fill out a form, watch a video, then schedule themselves. That's why finding the “sweet spot” is so important. You want just enough to weed out the weirdos but not so much that you lose some lazy whales.
 
-Đây là tin vui đầu tiên dành cho bạn: nếu bạn đang đọc đến đây, tức là bạn đã nằm trong top 10 phần trăm dẫn đầu. Hầu hết mọi người mua đồ về rồi phớt lờ nó ngay lập tức. Tôi cũng xin hé lộ trước một điều: càng đi sâu vào các chương sau, những "viên kim cương" nhận được càng trở nên giá trị hơn. Cứ chờ mà xem.
+4) Forced Consumption: Forcing a prospect to consume sales material is my favorite way to increase quality. But, it cuts volume. With technology, we can force a prospect to watch a 40- minute video before any call to action appears on the page. By doing this we only allow in people who have been pre-indoctrinated. This is a good strategy when you advertise to a large audience and eyeballs are cheap. That said, in other settings the volume is just too low to justify this friction. You can also add it between steps later on once you’ve earned a little more attention from the prospect. This accomplishes the same goal, a different way. Ex: between a first and second meeting. No matter how you do it, forcing consumption cuts volume but increases lead quality.
 
-Cuốn sách này chắc chắn sẽ đem lại kết quả thực chiến.
+5) Advertisement Length: This is a close cousin of forced consumption but different enough that it’s worth outlining. The length of your ads, copy, and videos before they see the call to action increases lead quality. The simple time commitment along increases friction. Ex: Watching a two hour video instead of a 30-second video increases friction. You will get fewer clicks, but those clicks will be worth more.
 
-Thế giới này cần nhiều doanh nhân hơn nữa. Cần nhiều chiến binh hơn nữa. Cần nhiều phép màu hơn nữa. Và đó chính là những gì tôi đang chia sẻ với bạn – phép màu.
+Me: “Oh my. What a thorough answer you provided me here. I can think of a whole host of ways of using friction to dial in our lead process to get it ‘just right’ for selling our offer.”
 
-2
+#### **#2 Some people have no intention of buying.**
 
-GRAND SLAM OFFERS
+Me: “But won’t some people just be here for the free stuff and not want to buy??”
 
-_“Hãy đưa cho khách hàng một offer tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”_
+You: “Yes, this can waste resources if we are giving something away that has an actual cost. Ideally we avoid these scenarios, which is why offer design is so important. But it still always comes down to math:
 
-_– TRAVIS JONES –_
+Free Money Math
 
-Năm ấy tôi 23 tuổi và, mượn câu nói của Ruth trong phim *Ozark*, tôi chẳng biết “khỉ khô gì về mớ đời”. Nhưng ngặt nỗi tôi đang ngồi trong một phòng khách sạn penthouse ở Las Vegas cùng với mười chủ doanh nghiệp để học về marketing và bán hàng... diện trên mình chiếc áo thun “beast mode” bảnh chọe nhất (một chiếc áo tôi nhận miễn phí, và là một trong năm chiếc áo hiếm hoi tôi sở hữu lúc bấy giờ).
+If you spend $1,000 on ads
 
-Thú thật, tôi lo lắng, tự ti và nghĩ rằng mình đang mắc một sai lầm tồi tệ. Tôi đã phải trả 3.000 đô-la bằng số tiền không có sẵn để giành lấy một chỗ ngồi ở đó. Tôi biết mình cần phải học hỏi. Tất cả mọi người ở đó đều đã có doanh nghiệp... trừ tôi. Tôi đang lên kế hoạch khởi nghiệp với một phòng tập gym.
+Get 500 Leads
 
-TJ, người tổ chức sự kiện, sở hữu nhiều doanh nghiệp thành công. Trong lúc điểm qua chương trình nghị sự, tôi nhớ anh ấy có nhắc bâng quơ về việc kiếm được 1.000.000 đô-la trong năm đó.
+Half are unqualified (250)
 
-Một. Triệu. Đô-la. Tôi hoàn toàn bị thôi miên. *Mình muốn được như gã này. Mình sẽ làm bất cứ điều gì.* Vấn đề là, tôi chẳng hiểu họ đang nói cái quái gì. KPI là gì? CPL là gì? Tỷ lệ chuyển đổi là gì? Đầu óc tôi quay cuồng trong khi vẫn phải cố ra vẻ như mình đang nắm bắt mọi thứ. Nhưng thực tế là không, và tôi lại rất dở trong việc giả vờ.
+And half are qualified (250)
 
-Giữa các “phiên thảo luận”, TJ tìm đến tôi. Anh ấy nhận ra tôi đang với quá sức. TJ là một người tử tế, tò mò và chu đáo. Sau vài câu chuyện xã giao, anh ấy hỏi tôi một câu hỏi đơn giản đã thay đổi cuộc đời tôi mãi mãi...
+Compared to . . .
 
-- “Cậu có muốn biết bí quyết bán hàng là gì không?”
+$1,000 on ads
 
-- Chưa bao giờ trong đời tôi bán được thứ gì. Tôi thậm chí chưa từng đọc một cuốn sách nào về nó. Tôi chỉ mới vừa tìm hiểu thuật ngữ đó nghĩa là gì gần đây thôi (thật đấy). Tôi chồm người về phía trước, quyết tâm "tải" trọn từng âm tiết thốt ra từ miệng anh ấy thẳng vào não bộ.
+Get 200 Leads
 
-- Tôi mở cuốn sổ tay ra và nhìn anh ấy chằm chằm đầy tập trung. Tôi đã sẵn sàng đón nhận bí quyết tối thượng.
+80 percent Qualified (160)
 
-Anh ấy nhìn tôi với vẻ mặt nghiêm nghị và nói: “Hãy đưa cho khách hàng một offer tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”
+20 percent Unqualified (40)
 
-Tôi gật đầu, ghi lại, gạch chân và khoanh tròn câu nói đó. Và thế là, toàn bộ thế giới quan về việc bán hàng của tôi hoàn toàn đảo lộn.
+Which campaign was better? Our team may feel better about #2, but according to pure dollars and cents, #1 is better. So, make sure to provide value without overextending ourselves. This way, we can use the higher volume and let friction skim the cream off the top. This is how we harness the power of free.
 
-Tâm trí tôi bắt đầu phóng như bay. Tôi không cần phải quá khéo léo... hay thậm chí phải giỏi giang gì sành sỏi. Tôi chỉ cần nghĩ ra những thứ mà *bất cứ ai* cũng phải gật đầu đồng ý. Trò chơi vĩ đại nhất cuộc đời tôi đã chính thức bắt đầu.
+Me: “Got it. So - as long as the math makes sense, I’ll still probably make more sales, I’ll just have to wade through some tire kickers. But, I can create some friction to reduce those guys. And worst case, I make sure my free offer doesn’t overextend us but is still valuable enough to get them to want it. Exciting!”
 
+### **Free Brings Broke People Myth**
+
+Hopefully you saw some of the pros and cons on free from our little example. Personally, I'm a huge fan of free offers. A friend once joked to me “Everything you sell is free and yet somehow you end up making money!”
+
+Because I am such a fan of free offers, I want to take a moment and pound any limiting beliefs you have about 'free' into dust.
+
+When we showed gyms how to use free offers, they'd say... “They're all gonna be freebie seekers and not my ideal customer.”
+
+Right and wrong.
+
+We've run four independent split tests of free versus premium offers. Each test had ten representative markets.
+
+You know what was the same between both . . . the gyms’ sales closing percentage. As in, if they had 10 “free” offer respondents versus 10 “non-free” offer respondents, the close rate was the same. So being “non-free” offered no advantage in close rates or average ticket size over "free".
+
+But you wanna know what wasn't equal between the two? The volume and cost of the leads. Most times going from a non-free to a free front end decreased lead costs by five times or more.
+
+> **[Image callout: Pro Tip — Free Makes More Money]** (see original PDF page 17)
+
+That being said, I'm not saying free is for every offer, every time. But, I am saying that if you learn how to harness it, there are some ways to layer “free” into a powerful money model.
+
+Bottom line: If I only had one offer to make to convert or my family would be killed, it would be a free offer. I’d rather wade through crappy leads, then figure out how to add friction, than look at an empty calendar.
+
+Now that we’ve covered “Free”, in the next chapter we'll explore the pros and cons of Discount offers.
+
+## **Section A: Discount Promotions**
+
+“The limit does not exist!” - Cady Heron (Lindsey Lohan), Mean Girls
+
+### **Understanding Discount Offers**
+
+Fundamentally, “free” and “discount” offers operate very similarly from a money model perspective. Basically, they create a perceived value discrepancy that on its own can drive action. That being said, I personally am not a big believer in “marginal” discounts (say 5 to 25 percent off). It’s just not enough to drive real behavior in my opinion, and basically just cuts into margin.
+
+Instead, we’re going to be talking about massive discounts (50 percent or more). Those are the types of numbers that people respond to. And they drive action from a population that wouldn't otherwise act. And that’s what you have to accomplish with a free or discount offer — it has to get people who wouldn't otherwise respond--to respond.
+
+Note: most of the time when talking about discount offers, they will only make up a component of your offering, not the entire thing. While there are a handful of notable exceptions, in most instances a discount offer is a “piece of the thing,” not the “entire thing.” With hope, that makes sense. If it doesn't, the examples will illustrate it.
+
+### **Four Ways To Display Discounts**
+
+So let’s imagine we start a lemonade stand. I say to you “I want to try one of these discount offers out. What do you think? I think we’ll be able to get more people to respond to my efforts with some sort of discount, but I don't know where to start...”
+
+“Great question. You’re going to have to test it, but I’ll show you the framework that I use to test discounts. It’ll automatically get you thinking differently about how to display offers from here on out.
+
+You see, there are four ways you can display a discount. Knowing them is important. People will respond differently to the same discount displayed differently. There are probably others, but these are the four that I find most common and have been tested and used effectively. Let’s look at our own business and try all four. You’ll notice that sometimes it “fits” and other times it doesn't. Whether we are selling something premium or in higher volume, the price of the offer many times informs what will make the most sense for us.”
+
+Let’s imagine we have an ultimate lemonade bundle that is three bottles a day for $30 per day (the numbers don’t matter). Well, that’s what we’re going to promote four different ways.
+
+### **Pros of Discount Offers**
+
+Me: “But wait, so now I know to display discount offers. But why would I choose a discount offer over a free offer to get more leads, if free is the most powerful?”
+
+You: “There are a host of benefits that discounts get that free offers don’t provide. You must match the right tool for the job. Let me explain…”
+
+#### **#1 Lots of Cheap Leads Within the Law**
+
+Me: “So it’s illegal to market free stuff??”
+
+You: “Of course not, but in some countries if you have any stipulations or creative offers around “free”, they are forbidden. Discounts allow us to advertise compliantly and still generate a decent amount of lead volume. This is especially true when compared to a premium offer, the only other alternative.”
+
+Me: “Got it so it allows me to market in ways I otherwise wouldn’t and still get good lead volume”
+
+Note: If you are in a heavily regulated industry, state, or country, then a discount offer may be right for your business.
+
+#### **#2 You actually collect some money**
+
+Me: “So we collect money for people who buy the discount. But won’t that not amount to much?”
+
+You: “Correct. It won’t amount to much money, but it can still help liquidate acquisition costs. But we will never build our business to use this money as the real way we are liquidating our costs. This is just the first way for us to attract and transact with a customer.”
+
+Me: “Got it, so I can collect some cash up front that I wouldn't otherwise, which is nice, but I shouldn’t rely on it to fund my marketing efforts.”
+
+#### **#3 People Come In Expecting to Spend Some Sort of Money**
+
+Me: “So I guess the difference between these leads and free leads is that these folks at least expect to pay for something, so it won’t be a shock for them.”
+
+You: “Honestly, this is more of a mental benefit than anything in my opinion. Many business owners/employees have crazy limiting beliefs around selling and consumer-buying behavior. (Not you of course). So giving them something where they feel like the prospects are coming in or opting in ready to spend money makes them more convicted in the selling process. Close rates on the initial
+
+> **[Image callout: Pro Tip — Salesperson conviction on free vs non-free leads]** (see original PDF page 20)
+
+#### **#4 The Two-Step Sale (Probably the Biggest Benefit)**
+
+Me: So if I’m doing some sort of discount offer, I can collect their card over the phone. And it’s an easy sale. But it paves the way for me making future sales more seamless and I can charge penalties for other things I may need them to do or adhere to during the sales process.”
+
+You: “Exactly. If utilizing discount offers for lead generation, they can help eliminate things like “no-shows.” This is important when you have a service where the time/cost of the individual is real (like a doctor’s time). You want to eliminate no shows as much as possible. Utilizing a discount offer over a free offer solves this problem for the most part because people will typically show up for things they pay for (at least 85-90 percent or more). For us, if we want to use this in our lemonade business, we can set a follow up phone call in 7 days after their discounted period is over to see what they think. We can say that if they dont show up to this appt, we charge them some sort of fee to make sure they show up.
+
+We can use this strategy as a part of a two-step sales process beautifully (which in my opinion is probably the primary reason I would use discounts).”
+
+Me: So if I want people to do multiple things before I sell them something more expensive, having a discounted front end makes sure that they do it, and gives me an easy way to create initial trust to lead to future upsells seamlessly. I like it!
+
+#### **#5 Discount Offers Make Upsells Smoothe As Buttaaa**
+
+Me: “So now that I have the person’s card on file from the first transaction, I can just ask them ‘do you want to use the card you have on file’ for my next upsell? That’s so easy and seamless!”
+
+You: “ Yes, the whole point is we offer something valuable that’s not our core offer away for an insane discount with the intention of getting leads and getting a card over the phone to get the “thing” at a designated time. The prospect then comes in at that designated time and is upsold as something far more expensive after receiving the initial “thing.”
+
+An example of a two-step sale would be us giving away a heavy metals test consultation for $19, then upselling the prospect into a $2100 10 week lemonade detox plan once we meet with them. So it would look like this:
+
+Ad→ Opt in→ Phone Call for $19 Promo, Set appt→ Shows up for $19 Appt→ Gets Value→ Schedules follow up appt for $2,100 treatment program sale→ Shows up at second appt and is sold.
+
+You would be amazed at how many more people will buy when they dont have to take their card out. It’s why Amazon one click purchasing, Disney's money wristbands, and so many other institutions attempt to eliminate this friction. They know they sell less. So this is us using that to our advantage.”
+
+Me: “Got it. And it would help me get around the pesky ‘I forgot my card at home’ obstacles because I would already have the card on file!”
+
+> **[Image callout: Author Note — Two-Step Sales]** (see original PDF page 22)
+
+> **[Image callout: Pro Tip — Give Away Lower Cost Time If You Can]** (see original PDF page 22)
+
+### **Cons of Discount Offers**
+
+#### **#1 Giving Away The Farm**
+
+Me: “But aren’t we giving away the farm with this discount offer?”
+
+You: “Well, it depends what we are discounting. If we always discount our core offer, then people will become trained to buy only at discounted times. No bueno. This is why we aren’t going to use this as our business model, just a way to acquire customers. The only time where true discounts on our core offer works is if our pricing model is to wildly increase your prices during the “regular season” and live off the discounting. Clothing retailers live this model. But again — it can become a double-edged sword. That's why we’re going to “splinter” our offer into tiny pieces and just give a core component at a discount — not the whole farm.”
+
+Me: “Ah, got it. So we’re just giving a sliver away as value to get the card on file so we can upsell more later, not making our entire business.”
+
+#### **#2 Bargain Hoppers**
+
+Me: “Won’t this attract bargain hoppers like the freebie seekers?”
+
+You: “Again, this comes down to what we are giving away. This was the “issue” with Groupon way back in the day. People started to notice that these customers had no desire of buying the “main thing.” But most of the businesses that complained about this did not know how to structure their offers to automatically qualify prospects to become customers of their core service. We shouldn't see people as customers if they buy the discount. We should see them as qualified leads.
+
+But we can resolve both of these issues with intelligent offer structure, which I will cover when we hit the tactical monetization structures (Section IV: Advanced Monetization).
+
+Me: “Got it. These are really just opportunities for us to upsell, and if we structure it right, there's nothing unqualified at all about these folks. Heck, I buy discounts sometimes then want more!”
+
+### **Discount Offers Conclusion**
+
+In my opinion, discount offers can be used with great effectiveness on the front end or the back end. These can massively increase the take rate on all offers. These are wildly powerful. I cannot overstate this.
+
+In my experience, as a front-end offer, discounts tend to work better with “well understood” services — dentists, chiropractors, gyms, hair cuts, etc. People have price ranges they understand so the discounts can be attractive to them to generate inquiries. It must be something that people would value a discount off of.
+
+If a customer doesn’t know what they are getting, a discount on it doesn't really make much sense because they have nothing to compare it to. So if you’re in a well-understood market, or have a service that is well understood, discount offers can be powerful on the front end.
+
+The other main benefit is that discounts almost entirely eliminate no shows.
+
+### **Attract Section Conclusion: Brass Tacks**
+
+If you are not getting enough response, you probably need to make your front end more appealing. We need to give people who otherwise wouldn’t respond a reason to do so. Enhancing your grand slam offer with a free or discount front end is the fastest way to do that. This applies whether you are just figuring out your first acquisition channel or whether you adding an additional acquisition. Always remember - Generate Flow-->Monetize Flow-->Increase Friction. In that order. As I said in the beginning, I almost always start with a free or massively discounted offer so that I have something to benchmark and improve upon.
+
+Fundamentally, to make this process work you must know your business and your product better than your customers do. Why? Because all businesses capitalize on an information advantage. As in, we know more about our customer’s problem than they do. We capitalize on this advantage by making them aware of all the other problems they are going to encounter on their journey, then capitalizing on it through upsells. This is how you design a winning acquisition strategy.
