@@ -5,413 +5,443 @@ summary: Đòn bẩy nhân bội quy mô nhờ 4 nhóm Lead Getters, 6 cách nâ
 group: 'Phần IV: Xây dựng đội ngũ mang Leads về cho bạn (Get Lead Getters)'
 ---
 
-#### **Phần IV: Săn lùng Đội ngũ Thu hút Lead (Lead Getters)** 
+## **Phần IV: Chiêu Mộ Đội Ngũ Thu Hút `Leads` (`Get Lead Getters`)**
 
-Chiêu mộ những người mang về cho bạn nhiều **Leads** hơn.
+*Hãy tìm những người mang về cho bạn nhiều `Leads` hơn.*
 
-_“Hãy cho tôi một điểm tựa và một chiếc đòn bẩy đủ dài, tôi có thể nhấc bổng cả Trái Đất.” - Archimedes_ 
+*“Hãy cho tôi một điểm tựa và một chiếc đòn bẩy đủ dài, tôi sẽ nhấc bổng cả Trái Đất.”* — Archimedes
 
-###### **Xây dựng cỗ máy Leads trị giá 100 Triệu Đô toàn bộ nằm ở Đòn bẩy (Leverage)** 
+![Lộ trình sách $100M Leads — Bạn đang ở Phần IV: Get Lead Getters (Khách hàng, Nhân sự, Agencies, Affiliates)](../../assets/images/100m-leads/04-00-00.png)
 
-Một bà cụ có thể nhấc bổng cả một chiếc xe tải nếu có một chiếc đòn bẩy đủ dài. Người đàn ông khỏe nhất thế giới, nếu không có nó, thì _chịu thua_. Chiều dài của đòn bẩy quyết định sức nâng của một người. Đó chính là đòn bẩy. Chúng ta có thể ứng dụng nguyên lý đòn bẩy này vào hoạt động quảng cáo. Để tôi giải thích: 
+#### **Xây Dựng Cỗ Máy `$100M Leads` Toàn Bộ Nằm Ở Đòn Bẩy (`Leverage`)**
 
-Một người có kết nối internet có thể gửi thông điệp tới hàng triệu người cùng một lúc. Trong khi một người viết bưu thiếp bằng tay thì _không thể_. Internet cho phép chúng ta tiếp cận nhiều người hơn với cùng một khoảng thời gian bỏ ra. Nhờ đó, đòn bẩy cao hơn. 
+Một bà cụ có thể nhấc bổng cả chiếc xe tải đầu kéo nếu có một chiếc đòn bẩy đủ dài. Người đàn ông khỏe nhất thế giới, nếu không có đòn bẩy, thì *chịu*. Độ dài của đòn bẩy quyết định bạn có thể nâng được bao nhiêu. Đó chính là **đòn bẩy (`Leverage`)**. Chúng ta hoàn toàn có thể áp dụng nguyên lý này vào quảng cáo. Để tôi giải thích:
 
-Nói cách khác, đòn bẩy đo lường mức độ kết quả chúng ta nhận được so với thời gian bỏ ra để đạt được nó. Vì vậy, chúng ta luôn muốn tận dụng các hoạt động có đòn bẩy cao để đạt được điều mình muốn. Càng nhiều thứ ta muốn, càng tốn ít thời gian. Quá tuyệt vời. 
+![Minh họa nguyên lý Đòn bẩy: Bỏ vào 1x công sức nhưng thu về 4x kết quả](../../assets/images/100m-leads/04-00-01.png)
 
-Và thứ chúng ta muốn chính là... **Leads. Thật nhiều Leads.** 
+Một người có Internet có thể gửi thông điệp tới hàng triệu người cùng lúc. Một người viết bưu thiếp bằng tay thì *không thể*. Internet giúp ta tiếp cận nhiều người hơn trong cùng một quỹ thời gian. Tức là đòn bẩy cao hơn.
 
-**Đội ngũ Lead Getters mang lại cho bạn Đòn bẩy** 
+Nói cách khác, đòn bẩy rốt cuộc chỉ là **tỷ lệ giữa thứ bạn thu về và thời gian bạn bỏ ra**. Vì thế, chúng ta luôn muốn dùng các hoạt động có đòn bẩy cao nhất để đạt thứ mình muốn. Thu về nhiều hơn. Tốn ít thời gian hơn. Tuyệt vời.
 
-Mọi người có thể biết đến sản phẩm/dịch vụ của chúng ta từ hai nguồn. Hoặc là _chính chúng ta_ tiếp cận họ bằng **Core Four** (bốn trụ sở chính). Hoặc là, _những người khác_ làm thay chúng ta bằng **Core Four**. Tôi gọi những người đó là **Lead Getters** (những người mang lại Lead). 
+Và thứ chúng ta muốn là… **`Leads`. Thật nhiều `Leads`.**
 
-Khi người khác làm thay, chúng ta tiết kiệm được thời gian. Đồng nghĩa với việc chúng ta thu về những **Leads** thực sự quan tâm với ít công sức hơn. Đòn bẩy là đây chứ đâu, bạn tôi ơi.
+> **Mẹo chuyên gia (`Pro Tip`): Đừng Nhầm Lẫn Giữa Đòn Bẩy Và Tốc Độ (`Don't Mistake Leverage for Speed`)**
+>
+> Một người chỉ có thể di chuyển nhanh đến một giới hạn nhất định thôi. Người đang đi trước bạn `1,000` lần không phải vì họ chạy nhanh gấp `1,000` lần đâu. Họ *không thể* làm vậy. Họ chỉ đang làm những **việc khác bạn** mà thôi. Vì thế, tương lai tưởng chừng xa tít tắp kia — khi có đòn bẩy trong tay — thực chất gần bạn hơn nhiều so với bạn nghĩ.
 
-###### **Hãy tưởng tượng 4 kịch bản sau:** 
+#### **Đội Ngũ `Lead Getters` Mang Lại Đòn Bẩy Cho Bạn**
 
-**Kịch bản #1: Bạn tự thân vận động (Bạn là Lead Getter).** Bạn tự mình làm **Core Four** suốt cả ngày, ngày này qua ngày khác. Bạn kiếm đủ **Leads** để trang trải hóa đơn. 
+![Bài đăng của Alex Hormozi: Chỉ có hai nhóm người có thể cho người lạ biết về thứ bạn bán: 1) Bạn, 2) Người khác. Và số lượng người khác đông hơn bạn rất nhiều.](../../assets/images/100m-leads/04-00-02.png)
 
-###### **Khối lượng công việc: CAO | Leads: THẤP | Đòn bẩy: THẤP** 
+Khách hàng có thể biết tới thứ chúng ta bán qua hai nguồn. Hoặc *chính chúng ta* tự nói với họ bằng Bộ tứ cốt lõi (`Core Four`). Hoặc *người khác* nói với họ bằng Bộ tứ cốt lõi. Tôi gọi những người khác đó là **`Lead Getters`** *(những người đi kiếm `Leads` thay bạn)*. Khi người khác làm việc đó giúp ta, ta tiết kiệm được thời gian. Ta thu về nhiều `Engaged Leads` hơn với ít công sức hơn. Đòn bẩy là đây chứ đâu!
 
-**Kịch bản #2: Bạn có một Lead Getter.** Bạn thuê một người làm **Core Four** thay cho mình. Giờ đây, họ mang về đủ **Leads** để trang trải hóa đơn mà bạn chẳng cần động tay vào quảng cáo. Bạn làm việc ít hơn kịch bản #1 nhưng vẫn thu về số lượng **Leads** tương đương. 
+#### **Hãy Hình Dung Bốn Kịch Bản Sau:**
 
-**Khối lượng công việc: THẤP | Leads: THẤP | Đòn bẩy: CAO.** 
+**Kịch bản `#1`: Chính bạn là `Lead Getter`.** Bạn tự mình làm Bộ tứ cốt lõi suốt ngày, ngày này qua ngày khác. Bạn kiếm đủ `Leads` để trang trải hóa đơn.
 
-**Kịch bản #3: Bạn sở hữu một hệ thống Lead Getters.** Bạn dành toàn bộ thời gian để đi chiêu mộ thêm **Lead Getters**. Lượng **Leads** tăng lên mỗi khi bạn kết nạp thêm một người. Bạn cày cuốc đầu tắt mặt tối, nhưng lượng **Leads** thu về vượt trội so với khi chỉ có một mình bạn. Bạn làm việc nhiều hơn kịch bản #2 nhưng thu về lượng **Leads** _khủng_ hơn rất nhiều. 
+![Kịch bản #1: Bạn tự kiếm Leads đều đặn mỗi ngày](../../assets/images/100m-leads/04-00-03.png)
 
-**Khối lượng công việc: CAO | Leads: CAO | Đòn bẩy: CAO HƠN.** 
+**Công sức: CAO · `Leads`: THẤP · Đòn bẩy: THẤP**
 
-**Kịch bản #4: Bạn có một Lead Getter chuyên đi chiêu mộ Lead Getters khác.** Bạn tuyển một người, và người này lại tiếp tục tuyển những người khác quảng cáo thay cho bạn. Họ tự động kết nạp thêm **Lead Getters** mới mỗi tháng. Bạn chỉ phải vất vả đi chiêu mộ **Lead Getter** đầu tiên có _đúng một lần_, nhưng lượng **Leads** cứ thế tăng phi mã mà bạn chẳng cần nhúng tay vào. Khối lượng công việc giảm hơn kịch bản #3, trong khi lượng **Leads** tăng vọt đều đặn mỗi tháng. 
+**Kịch bản `#2`: Bạn có một `Lead Getter`.** Bạn tìm một người làm Bộ tứ cốt lõi thay mình. Giờ họ mang về đủ `Leads` để trả hóa đơn mà bạn chẳng cần tự chạy quảng cáo. Bạn làm ít hơn kịch bản `#1` nhưng vẫn có lượng `Leads` ngang nhau.
 
-**Khối lượng công việc: THẤP | Leads: CAO | Đòn bẩy: CAO NHẤT.** 
+![Kịch bản #2: Bạn chỉ tốn công tìm 1 Lead Getter, sau đó họ liên tục mang Leads về thay bạn](../../assets/images/100m-leads/04-00-04.png)
 
-<u>Đến đây thì bạn đã nắm trong tay cốt lõi của cỗ máy</u> _<u>$100M Leads</u>_ <u>rồi đấy.</u> 
+**Công sức: THẤP · `Leads`: THẤP · Đòn bẩy: CAO**
 
-###### **Tổng quan về Phần “Lead Getters”** 
+**Kịch bản `#3`: Bạn sở hữu rất nhiều `Lead Getters`.** Bạn dành toàn bộ thời gian đi chiêu mộ thêm các `Lead Getters`. Lượng `Leads` tăng vọt mỗi khi bạn kết nạp thêm một người mới. Bạn vẫn làm việc cả ngày, nhưng lượng `Leads` thu về *áp đảo* so với lúc chỉ có một mình. Bạn bỏ công nhiều hơn kịch bản `#2`, nhưng kết quả lớn hơn *rất nhiều*.
 
-**Lead Getters** không thuộc nhóm **“Core Four”** vì bản thân chúng không phải là việc bạn trực tiếp làm. Bạn không thể “tự đi làm” **Affiliates** (đối tác liên kết), hay “tự đi làm” **Customer Referrals** (giới thiệu khách hàng), hay “tự đi làm” **Agency**, hay “tự đi làm” **Employees** (nhân viên). Tuy nhiên, _bạn bắt buộc phải làm **Core Four** thì mới có được họ_. 
+![Kịch bản #3: Bạn liên tục chiêu mộ nhiều Lead Getters, mỗi người lại mang về một dòng Leads song song](../../assets/images/100m-leads/04-00-05.png)
 
-Họ xuất hiện từ **Warm Outreach** (tiếp cận khách hàng ấm), **Cold Outreach** (tiếp cận khách hàng lạnh), **Content** (đăng tải nội dung), và chạy **Paid Ads** (quảng cáo trả phí). Và một khi bạn đã có họ, _hính họ_ sẽ làm thay bạn. 
+**Công sức: CAO · `Leads`: CAO · Đòn bẩy: CAO HƠN**
 
-Vì vậy, **Core Four** có tính kế thừa. Bạn làm nó một lần đầu để chiêu mộ **Lead Getters**, và lần thứ hai là khi họ bắt đầu mang về những **Leads** chất lượng cho bạn. Nhưng mọi thứ không dừng lại ở đó. Thực tế là, nó không nên dừng lại. Quá trình này lặp lại liên tục: **Lead Getters** có thể đi chiêu mộ thêm **Lead Getters** khác! Nhờ vậy, chúng ta chỉ cần làm một việc một lần, nhưng **Lead Getters** có thể duy trì nó mãi mãi. 
+**Kịch bản `#4`: Bạn có một `Lead Getter` đi chiêu mộ các `Lead Getters` khác.** Bạn tuyển một người, rồi người đó lại đi tuyển những người khác quảng cáo thay bạn. Họ tự động mang thêm `Lead Getters` mới mỗi tháng. Bạn chỉ vất vả tìm người đầu tiên *đúng một lần*, nhưng lượng `Leads` vẫn leo thang liên tục mà bạn chẳng cần đụng tay. Bạn làm ít hơn kịch bản `#3`, mà mỗi tháng lại thu về nhiều `Leads` hơn.
 
-Nhưng khoan đã, chẳng phải từ nãy tôi bảo cuốn sách này viết về việc kiếm **Leads** sao? Thế rốt cuộc tôi đang cố đi kiếm **Leads** hay đi tìm **Lead Getters** đây? Câu trả lời là: **Cả hai.** 
+![Kịch bản #4: Bạn tuyển một người tuyển dụng (Recruiter) để họ liên tục chiêu mộ thêm Lead Getters, tạo nên tăng trưởng bùng nổ](../../assets/images/100m-leads/04-00-06.png)
 
-**Lead Getters** ban đầu cũng chỉ là những **Leads** bình thường, sau đó họ trở nên hứng thú với sản phẩm của bạn và trở thành những **Leads** tương tác sâu sắc giống như bất kỳ ai khác. Điểm khác biệt là họ còn khiến _những người khác_ cũng phải tò mò về sản phẩm bạn đang bán! Và lý tưởng nhất là, mọi **Leads** đều sẽ trở thành một **Lead Getter**. 
+**Công sức: THẤP · `Leads`: CAO · Đòn bẩy: CAO NHẤT**
 
-Các chương tiếp theo sẽ giải thích chi tiết _làm thế nào để người khác phải quảng cáo thay cho bạn_. Và nếu bạn muốn scale-up (mở rộng quy mô) đạt mốc 100 triệu đô trở lên, bạn buộc phải nắm vững những đối tượng sau: 
+**Giờ thì bạn đã có đầy đủ mảnh ghép của một cỗ máy `$100M Leads` rồi đấy.**
 
-**#1 Khách hàng (Customers)** - họ mua sản phẩm của bạn rồi rỉ tai người khác để mang về **Leads** cho bạn. 
+![Vòng lặp nhân bội: Bạn dùng Core Four để chiêu mộ Lead Getters, sau đó Lead Getters dùng lại Core Four để mang khách hàng về cho bạn](../../assets/images/100m-leads/04-00-07.png)
 
-**#2 Nhân viên (Employees)** - những nhân sự trong doanh nghiệp giúp bạn kiếm **Leads**. 
+#### **Tổng Quan Phần “`Lead Getters`”**
 
-**#3 Agency** - các công ty cung cấp dịch vụ giúp bạn kéo **Leads**. 
+Các `Lead Getters` không nằm trong “Bộ tứ cốt lõi (`Core Four`)” bởi họ không phải hành động bạn tự tay làm. Bạn không thể “tự làm” `Affiliates`, “tự làm” `Customer Referrals`, “tự làm” `Agencies` hay “tự làm” `Employees`. Tuy nhiên, **bạn bắt buộc phải dùng Bộ tứ cốt lõi để có được họ.** Họ đến từ tiếp cận ấm, tiếp cận lạnh, đăng nội dung miễn phí và chạy quảng cáo trả phí. Một khi bạn đã có họ trong tay, *chính họ* sẽ làm tiếp phần việc đó thay bạn.
 
-**#4 Đối tác liên kết (Affiliates)** - những cá nhân/tổ chức giới thiệu sản phẩm của bạn tới tệp khán giả của họ để mang về **Leads**. 
+Thành ra Bộ tứ cốt lõi xếp chồng lên nhau: một lần để bạn chiêu mộ `Lead Getters`, và lần thứ hai khi `Lead Getters` mang `Engaged Leads` về cho bạn. Nhưng chưa hết — lẽ ra nó *không nên* dừng lại ở đó. Quá trình cứ lặp lại mãi: **`Lead Getters` lại đi chiêu mộ thêm `Lead Getters`!** Bạn làm một lần, còn họ duy trì kết quả mãi mãi.
 
-*Cả 4 nhóm **Lead Getters** này đều giúp lan tỏa sản phẩm của _bạn_ đến người khác. Nói cách khác, cả bốn nhóm này đều mang lại đòn bẩy lớn hơn rất nhiều so với việc bạn tự mình làm lấy. 
+Khoan đã — chẳng phải cuốn sách này dạy cách kiếm `Leads` sao? Thế rốt cuộc tôi đang muốn kiếm `Leads` hay kiếm `Lead Getters`? Câu trả lời là: **Cả hai.** Ban đầu, mọi `Lead Getter` đều xuất phát là một `Lead` bình thường; rồi họ quan tâm tới thứ bạn bán và trở thành `Engaged Lead` như bao người khác. Điểm khác biệt là họ *cũng khiến người khác quan tâm tới thứ bạn bán*. Lý tưởng nhất là mọi `Lead` đều trở thành một `Lead Getter`.
 
-Một khi đã thấu đáo 4 nhóm **Lead Getters** này, bạn có thể tự tay xây dựng một cỗ máy hút **Leads** cho mọi công ty bạn khởi nghiệp trong suốt quãng đời còn lại. Tôi sẽ mổ xẻ chi tiết cách tôi tận dụng cả 4 nhóm này ra sao; sự khác biệt giữa chúng là gì; cách hợp tác; thời điểm nên dùng; các best practices (thực tiễn tốt nhất); và cách đo lường tiến độ trên chặng đường đi. Khép lại phần này, bạn sẽ nắm trọn bí quyết làm sao để người khác mang về cho bạn lượng **Leads** vượt ngoài sức tưởng tượng. 
+Các chương tiếp theo sẽ chỉ chi tiết *cách khiến người khác quảng cáo giúp bạn*. Nếu muốn `Scale` lên `$100M+`, bạn bắt buộc phải nắm vững bốn nhóm này:
 
-Và vì chúng ta đã dùng **Core Four** để có được khách hàng, hãy bắt đầu ngay với thứ chúng ta có thể làm ngay lúc này – biến những khách hàng hiện tại thành cầu nối giới thiệu thêm nhiều khách hàng mới. 
+1. **`#1` Khách hàng (`Customers`):** Họ mua sản phẩm của bạn rồi kể cho người khác để mang `Leads` về cho bạn.
+2. **`#2` Nhân sự (`Employees`):** Những người trong doanh nghiệp trực tiếp đi kiếm `Leads` giúp bạn.
+3. **`#3` Đơn vị dịch vụ (`Agencies`):** Các doanh nghiệp cung cấp dịch vụ kéo `Leads` về cho bạn.
+4. **`#4` Đối tác liên kết (`Affiliates`):** Các doanh nghiệp/cá nhân giới thiệu sản phẩm của bạn tới tệp khán giả của họ để mang `Leads` về cho bạn.
 
-_<u>OceanofPDF.com</u>_ 
+*Cả bốn nhóm `Lead Getters` này đều giúp người khác biết tới sản phẩm của **bạn**. Nói cách khác, cả bốn đều có đòn bẩy cao hơn hẳn việc bạn tự cày một mình.*
 
-###### **#1 Khách hàng giới thiệu - Truyền miệng (Word of Mouth)** 
+Một khi đã thấu hiểu cả bốn nhóm `Lead Getters`, bạn có thể dựng cỗ máy hút `Leads` cho mọi công ty mình khởi nghiệp suốt phần đời còn lại. Tôi sẽ phân tích cách tôi dùng từng nhóm, điểm khác nhau, cách phối hợp, thời điểm nên dùng, các nguyên tắc thực chiến tốt nhất và cách đo lường tiến độ. Cuối Phần IV, bạn sẽ hiểu cách khiến người khác mang về cho mình nhiều `Leads` vượt xa trí tưởng tượng.
 
-- _“Nguồn việc làm mới tốt nhất, chính là công việc đang nằm ngay trên bàn làm việc của bạn” - Charlie Munger_ 
+Và vì chúng ta vốn đã dùng Bộ tứ cốt lõi để có khách hàng, hãy bắt đầu ngay bằng thứ ta làm được lập tức: **khiến chính những khách hàng hiện tại giới thiệu thêm khách hàng mới.**
 
-_Tháng 10 năm 2019._ 
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Bài Học Nâng Cao — Khiến Người Khác Làm Thay Bạn (`Get People To Do It For You`)**
+>
+> Có lẽ đây là một trong những phần tôi tâm đắc nhất cả cuốn sách. Tôi đã mất rất nhiều thời gian mới kết hợp được mọi mảnh ghép thành một mô hình đơn giản đến thế. Nếu bạn muốn xem thêm video đào tạo chuyên sâu về cách để người khác kiếm `Leads` giúp mình và ứng dụng vào việc `Scale`, hãy truy cập: **Acquisition.com/training/leads**. Và như thường lệ, quét mã QR ngay bên dưới nếu ngại gõ phím nhé!
 
-Leila và tôi ngồi cạnh nhau trên chiếc ghế sofa trong phòng khách nhà bố mẹ cô ấy. Chiếc ghế mà cô ấy từng ngồi xem phim hồi nhỏ. Những góc bàn trà đã phai màu như mời gọi chúng tôi gác chân lên thư giãn. Chúng tôi đặt chiếc laptop lên đùi. Dây điện ngoằn ngoèo từ ghế sofa kéo tuốt ra ổ cắm ở hành lang. Tiếng mẹ kế cô ấy lục đục xoong nồi dưới bếp. Đây _hoàn toàn không phải_ là một môi trường làm việc lý tưởng. Nhưng, có gì dùng nấy vậy. 
+![Quà tặng miễn phí: Advanced Bonus - Get People To Do It For You tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-08.png)
 
-Hai năm trước, tôi mất trắng tất cả mọi thứ và gặp bố mẹ cô ấy _đúng vào cuối tuần đó…_ 
+![Mã QR truy cập khóa đào tạo miễn phí tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-09.png)
 
-_“Bố ơi, con quen anh này trên mạng. Anh ấy trắng tay và chẳng còn xu dính túi. Nhưng bố đừng lo, con đã nghỉ việc và chuyển về sống chung để giúp anh ấy thực hiện ý tưởng kinh doanh lớn tiếp theo. Nhân tiện, chúng con xin phép ở nhờ đây một thời gian nhé?”_ 
+---
 
-- … Quả là một ấn tượng đầu tiên _tuyệt vời_ đấy, Alex. 
+### **Chương 13: `#1` Khách Hàng Giới Thiệu — Truyền Miệng (`Word of Mouth`)**
 
-Nhưng rất nhiều thứ đã thay đổi kể từ lúc đó. Giờ thì chúng tôi đã là những triệu phú đô-la. Chúng tôi kiếm đủ tiền để mua đứt ngôi nhà thời thơ ấu của cô ấy bằng tiền mặt. _Tính theo tuần._ 
+*“Nguồn công việc mới tốt nhất chính là công việc đang nằm ngay trên bàn bạn.”* — Charlie Munger
 
-Leila đang lướt xem báo cáo từ các trưởng bộ phận. À đúng rồi, bây giờ chúng tôi cũng có cả ban điều hành hẳn hoi rồi đấy. 
+![Vị trí hiện tại: Khách hàng (Customers) — Nhóm đầu tiên trong 4 nhóm Lead Getters](../../assets/images/100m-leads/04-13-00.png)
 
-“Này, số liệu doanh thu tuần này có vẻ hơi chững lại đấy anh,” cô ấy nói. 
+*Tháng 10 năm 2019.*
 
-“Thế à? Mình chốt được bao nhiêu đơn rồi em?” 
+Leila và tôi ngồi cạnh nhau trên chiếc ghế sofa trong phòng khách nhà bố mẹ cô ấy — chiếc ghế mà hồi bé cô ấy vẫn ngồi xem phim. Mép bàn trà bạc màu như mời gọi chúng tôi gác chân lên. Hai đứa đặt laptop trên đùi, dây nối điện luồn ngoằn ngoèo quanh sofa tới ổ cắm ngoài hành lang. Mẹ kế cô ấy lách cách xoong nồi dưới bếp. Chỗ này *chẳng giống* môi trường làm việc chút nào, nhưng đành liệu cơm gắp mắm vậy.
 
-“Mười lăm. Mà doanh thu bắt đầu sụt từ tuần trước cơ. Phía bên anh có gì bất thường không đấy?” 
+Hai năm trước đó, tôi mất trắng tất cả và ra mắt bố mẹ cô ấy *đúng vào cuối tuần đó…*
 
-“Anh không rõ để anh kiểm tra xem.” Tôi đăng nhập vào trình quản lý quảng cáo của Facebook. Những dòng thông báo từ chối màu đỏ ngòm phủ kín màn hình. 
+*“Bố ơi, con quen anh này trên mạng. Anh ấy vừa mất sạch, không còn xu dính túi. Nhưng bố đừng lo, con nghỉ việc dọn về sống chung với anh ấy để phụ ý tưởng kinh doanh mới rồi. À nhân tiện cho tụi con ở nhờ một thời gian nhé?”*
 
-“À. Thế thì hiểu tại sao rồi” tôi lẩm bẩm. 
+… Ấn tượng đầu tiên *xuất sắc* lắm đấy, Alex.
 
-“Sao cơ? Có chuyện gì thế anh?” 
+Nhưng từ đó tới nay, nhiều thứ đã đổi thay. Giờ chúng tôi đã là triệu phú đa đô la. Tiền chúng tôi kiếm ra dư sức mua đứt ngôi nhà tuổi thơ của cô ấy bằng tiền mặt… *mỗi tuần.*
 
-“Tất cả quảng cáo đều bị khóa sạch rồi.”
+Leila đang rà soát báo cáo từ các trưởng bộ phận. Ồ phải rồi, giờ chúng tôi cũng đã có cả đội ngũ giám đốc điều hành nữa.
 
-“Ừm… đây là một vấn đề lớn đấy. Em nghĩ khi nào thì mình khôi phục lại được các chiến dịch?”
+*“Này anh, doanh số tuần này trông hơi yếu đấy,”* cô ấy nói.
 
-“Chắc phải mất một hoặc hai ngày để lên một chiến dịch mới anh ạ.”
+*“Thế à? Mình chốt được bao nhiêu đơn?”*
 
-Tôi nheo mắt nhìn vào màn hình. Có một chi tiết còn đáng báo động hơn đập thẳng vào mắt tôi: *Facebook đã từ chối các Paid Ads (quảng cáo trả phí) từ hai tuần trước.* Tôi vờ như chẳng có chuyện gì xảy ra.
+*“Mười lăm. Tuần trước cũng bắt đầu tụt rồi. Bên phía anh có thay đổi gì không?”*
 
-“Thế là tuần này mình chốt được 15 đơn, còn tuần trước là bao nhiêu nhỉ?” — Tôi hỏi.
+*“Anh không rõ. Để anh kiểm tra.”* Tôi đăng nhập vào trình quản lý quảng cáo Facebook. Hàng loạt thông báo từ chối đỏ rực phủ kín màn hình.
 
-“21 đơn anh ạ.”
+*“À. Thảo nào,”* tôi buột miệng.
 
-“Ừm, anh có một tin vui và một tin buồn.”
+*“Sao cơ? Chuyện gì thế anh?”*
 
-“Ơ… dạ… sao thế anh?”
+*“Toàn bộ quảng cáo bị tắt sạch rồi.”*
 
-“Tin buồn là… quảng cáo đã bị tắt từ hai tuần trước, thảo nào doanh số sụt giảm. Còn tin vui là… sản phẩm của chúng ta quá đỉnh nên dù chỉ dựa vào word of mouth (truyền miệng), mỗi tuần chúng ta vẫn đút túi nửa triệu đô.”
+*“Ồ… thế thì gay rồi. Anh nghĩ khi nào chạy lại được?”*
 
-“Anh bỏ bê quảng cáo suốt hai tuần á!?” — Biểu cảm trên khuôn mặt cô ấy lúc đó giống hệt câu nói: *“Anh được lắm đấy nhé!”*
+*“Chắc mất một hai ngày để lên chiến dịch mới thôi em.”*
 
-Tôi nhún vai kèm theo một nụ cười ngượng nghịu. “Nhưng em vẫn yêu anh mà, đúng không?”
+Tôi nheo mắt nhìn kỹ hơn. Một chi tiết còn đáng giật mình hơn đập vào mắt: ***Facebook đã từ chối sạch quảng cáo từ tận hai tuần trước.*** Tôi vờ như chẳng có gì nghiêm trọng.
 
-Cả hai phá lên cười vì tình huống quá ư là oái oăm đó.
+*“Tuần này mình chốt 15 đơn, vậy tuần trước bao nhiêu?”* — tôi hỏi.
 
-Hai năm ấy thực sự điên rồ. Số tiền chúng tôi kiếm được lớn đến mức vô lý. Phải nhiều năm sau chúng tôi mới thực sự ngấm được con số khủng khiếp ấy. Cả hai chỉ biết thấy biết ơn vì được đồng hành cùng nhau, qua mọi thăng trầm, với tất cả những ưu khuyết điểm. Và quãng thời gian ngẫu nhiên không chạy Paid Ads đó đã làm sáng tỏ một sự thật: *Khách hàng của chúng tôi đang tự giới thiệu cho bạn bè của họ.*
+*“21.”*
+
+*“Thế anh có một tin vui và một tin buồn.”*
+
+*“Ơ… ừm… sao anh?”*
+
+*“Tin buồn là quảng cáo bị tắt từ hai tuần trước rồi, nên doanh số mới tụt. Còn tin vui là sản phẩm của mình tốt tới mức **chỉ riêng truyền miệng (`word of mouth`) thôi mà mỗi tuần mình vẫn thu về \$500,000!**”*
+
+*“Anh bỏ quên quảng cáo suốt hai tuần liền á!?”* — Mặt cô ấy hiện nguyên dòng chữ *anh đúng là hết thuốc chữa.*
+
+Tôi nhún vai, cười trừ gượng gạo: *“Em vẫn yêu anh mà, đúng không?”*
+
+Cả hai bật cười sảng khoái trước sự phi lý đến buồn cười của toàn bộ tình huống.
+
+Hai năm đó thật điên rồ. Số tiền chúng tôi kiếm được lớn đến mức phi logic — mãi nhiều năm sau chúng tôi mới thực sự ngấm hết. Lúc đó hai đứa chỉ thấy biết ơn vì được đồng hành cùng nhau, cả ưu lẫn nhược điểm. Và khoảng lặng tình cờ không chạy `Paid Ads` ấy đã soi sáng một chân lý: **khách hàng của chúng tôi đang tự kể cho bạn bè họ nghe.**
 
 ***Vài tháng sau***
 
-Tôi đứng trên sân khấu, phóng tầm mắt nhìn xuống hơn 700 chủ phòng gym bên dưới. Ai nấy đều bỏ ra 42.000 USD để có mặt ở đó. Tất cả đều mặc áo thun đen “Gym Lord” và dán râu giả. Quá sức tưởng tượng. Thật sự là điên rồ.
+![Hình ảnh hơn 700 chủ phòng gym mặc áo thun đen Gym Lord và dán râu giả chụp cùng Alex và Leila Hormozi](../../assets/images/100m-leads/04-13-01.png)
 
-Tôi đang thuyết trình dang dở về cách một dịch vụ xuất sắc có thể tạo ra Leads (khách hàng tiềm năng) tự nhiên thông qua truyền miệng. Trong đầu tôi lúc đó cứ ám ảnh không nguôi: Liệu nửa triệu đô la kiếm được trong hai tuần không chạy quảng cáo có chỉ là ăn may? Lấy lại tự tin, tôi tạm dừng bài thuyết trình. *Đến lúc kiểm tra thực tế rồi:*
+Tôi đứng trên sân khấu nhìn xuống hơn 700 chủ phòng gym. Ai nấy đều đã trả \$42,000 để có mặt ở đây. Tất cả mặc áo thun đen *“Gym Lord”* và dán bộ râu giả. Điên. Rồ. Thật. Sự.
 
-“Này, để tôi chứng minh cho các bạn thấy điều này quan trọng thế nào: Ai ở đây biết đến Gym Launch từ một chủ phòng gym khác? Hãy giơ tay lên nào.” Ngay khi vừa dứt lời, tôi thấy hối hận ngay lập tức. *Lỡ không ai giơ tay thì sao? Lỡ sự tăng trưởng của tụi mình toàn là do ép uổng mà thành à? Sao mình lại ngu ngốc thế không biết.*
+Đang giữa bài thuyết trình về cách dịch vụ xuất sắc tạo ra `Leads` qua truyền miệng, trong đầu tôi vẫn cứ lăn tăn không biết đống tiền kiếm được suốt hai tuần tắt quảng cáo kia có phải ăn may không. Tự tin lấy lại nhịp, tôi dừng slide. *Kiểm chứng ngay thôi:*
 
-Tôi đứng đưa mắt nhìn quanh phòng, một tay giơ lên cao trông giống hệt con khỉ. Cả căn phòng chết lặng. *Tiêu rồi.*
+*“Nào, để chứng minh điều này quan trọng ra sao: ai trong khán phòng biết tới Gym Launch qua một chủ phòng gym khác? Giơ tay giúp tôi xem.”* Câu vừa ra khỏi miệng, tôi lập tức hối hận. *Nhỡ chẳng ai giơ tay thì sao? Nhỡ toàn bộ tăng trưởng đều do mình tự ép ra? Ngu quá rồi Alex.*
 
-Rồi… một vài chủ phòng gym giơ tay. *Trông hơi ê mặt nhưng tình hình này vẫn đỡ chán.* Sau đó, nhiều người giơ tay hơn. *Ơn Chúa.* Rồi nhiều hơn nữa. Rồi cả một *rừng* cánh tay giơ lên. *Trời đất ơi*. Mọi người xung quanh ngạc nhiên nhìn nhau và nhìn ra phía sau. *Gần như cả phòng đều giơ tay.* Tôi để mọi người tự thấm đẫm khoảnh khắc đó. Tôi sẽ không bao giờ quên được cảm giác ấy. Tôi biết dịch vụ của mình có tiếng tăm, nhưng không ngờ lại *khủng* đến mức này.
+Tôi đứng giơ tay cao như một con khỉ. Cả phòng im phăng phắc. *Thôi xong.*
 
-“Đó,” tôi nói, “chính là sức mạnh của word of mouth.”
+Rồi… vài chủ phòng gym giơ tay. *Không đẹp lắm, nhưng vẫn đỡ.* Rồi nhiều hơn. *Ơn Chúa.* Rồi nhiều hơn nữa. Rồi cả một **cơn sóng cánh tay** dâng lên. *Trời đất ơi.* Mọi người quay sang hai bên và ngoái lại đằng sau. ***Gần như kín cả khán phòng.*** Tôi để khoảnh khắc ấy lắng xuống cho tất cả cùng thấm. Cả đời này tôi sẽ không quên cảnh tượng ấy. Tôi biết mình có truyền miệng tốt, nhưng không ngờ lại tốt tới *cỡ này.*
 
-***
+*“Đó,”* tôi nói, *“chính là sức mạnh của truyền miệng.”*
 
-Tôi biết bạn không có mặt ở đó vào ngày Leila và tôi nhận ra mình đang đút túi hơn 500.000 USD mỗi tuần nhờ truyền miệng. Tôi biết bạn không có mặt để chứng kiến cảnh 30 triệu đô la doanh thu đến từ những lời giới thiệu. Lần đầu tiên tôi ngộ ra sức mạnh của referrals (giới thiệu khách hàng) — *nó diễn ra hoàn toàn tình cờ*. Thấy được nguồn lợi khổng lồ mang lại, tôi bắt đầu mổ xẻ xem mình đã làm đúng ở những điểm nào. Tôi muốn chắc chắn rằng mình có thể tái tạo lại nó *một cách có chủ đích*. Để truyền lại khả năng đó cho bạn, tôi phải truyền đạt cả những tư duy đã tạo ra nó. Và chính những trải nghiệm này đã định hình nên tư duy đó. *Đó là lý do tại sao tôi chia sẻ chúng.*
+---
 
-Nhiều kẻ đã sao chép Core Offer (gói sản phẩm cốt lõi), quảng cáo và Lead Magnet (mồi nhử khách hàng) của chúng tôi. Họ sao chép trang đích (landing page), email và kịch bản bán hàng. Họ sao chép mọi thứ có thể – nhưng kết quả nhận lại chẳng đi đến đâu. Họ nghĩ bí quyết nằm ở “quảng cáo”, vâng, đúng là vậy. Nhưng chiến dịch quảng cáo *đỉnh cao nhất* chính là một khách hàng hài lòng. Một sản phẩm tuyệt vời sẽ biến mỗi khách hàng thành một “thợ săn” mang Leads về cho bạn.
+Tôi biết bạn không ngồi cạnh khi Leila và tôi nhận ra mình kiếm \$500,000+/tuần chỉ nhờ truyền miệng. Bạn cũng không đứng đó chứng kiến doanh số \$30,000,000 đến từ lời giới thiệu. Lần đầu tiên tôi nhận ra sức mạnh của `Referrals` — *nó xảy ra hoàn toàn tình cờ.* Thấy nguồn lợi khổng lồ ấy, tôi mổ xẻ xem mình đã làm đúng những gì để **chủ động tái tạo lại nó có chủ đích**. Muốn truyền lại năng lực đó cho bạn, tôi phải truyền luôn niềm tin đã tạo nên nó. Chính những trải nghiệm ấy đã nhào nặn nên niềm tin của tôi. *Đó là lý do tôi kể cho bạn nghe.*
 
-Thế giới này đang mất dần lòng tin từng giây. Mỗi ngày, khách hàng ngày càng chủ động tự nghiên cứu. Họ tự trang bị thông tin để đưa ra quyết định mua sắm. Và họ hoàn toàn có quyền làm thế. Vì vậy, để chơi ở nhữngarenas (sân chơi) tầm cỡ hơn, sản phẩm của chúng ta không chỉ cần đáp ứng nhu cầu… mà còn phải tạo ra *sự trầm trồ (delight)*. Khách hàng phải nhận được *quá nhiều giá trị* đến mức họ buộc phải kể cho người khác nghe về chúng ta. Tin vui là, một khi bạn đã nắm được cách làm, mọi chuyện sẽ dễ dàng hơn bạn tưởng.
+Người ta sao chép `Offer`, quảng cáo, `Lead Magnet` của chúng tôi. Họ chép y nguyên trang đích, email, kịch bản chốt sale. Họ chép sạch mọi thứ — nhưng kết quả chẳng tới đâu. Họ tưởng tất cả nằm ở “quảng cáo”, cũng đúng thôi. Nhưng **hình thức quảng cáo đỉnh nhất chính là một khách hàng hạnh phúc.** Một sản phẩm tuyệt vời sẽ biến mọi khách hàng thành một `Lead Getter`.
 
-Trong chương này, tôi sẽ giải thích cách để có được lượng Leads với chi phí thấp nhất, lợi nhuận cao nhất và chất lượng tốt nhất: referrals (giới thiệu).
+Thế giới đang mất niềm tin từng giây. Mỗi ngày, ngày càng nhiều khách hàng tự tìm hiểu kỹ càng trước khi mua — và họ hoàn toàn nên làm thế. Muốn chơi ở sân chơi đẳng cấp cao hơn, sản phẩm của chúng ta không chỉ cần *đáp ứng*… mà còn phải ***khiến họ thích thú vỡ òa (`delight`)***. Khách hàng phải nhận được *nhiều giá trị đến mức* họ không kìm được mà đi kể cho người khác. Tin vui là: khi biết cách làm, chuyện này dễ hơn bạn tưởng.
 
-###### **Referrals Hoạt Động Như Thế Nào?**
+Trong chương này, tôi sẽ chỉ cho bạn cách kiếm được nguồn `Leads` rẻ nhất, lợi nhuận cao nhất và chất lượng đỉnh nhất: **lời giới thiệu (`Referrals`).**
 
-Một lượt referral xảy ra khi ai đó (người giới thiệu) kết nối một lead tiềm năng với doanh nghiệp của bạn. Bất kỳ ai cũng có thể giới thiệu, nhưng những referral chất lượng nhất luôn đến từ khách hàng hiện tại của bạn. Do đó, chương này sẽ tập trung vào việc làm sao để khai thác thật nhiều referrals từ tệp khách hàng sẵn có.
+![Minh họa đơn giản về truyền miệng: Một khách hàng rủ bạn "Tham gia đi!" và người bạn đáp "Ok!"](../../assets/images/100m-leads/04-13-02.png)
 
-###### **Referrals Giúp Doanh Nghiệp Phát Triển Ra Sao?**
+#### **Cơ Chế Hoạt Động Của `Referrals`**
 
-Referrals cực kỳ quan trọng vì chúng giúp doanh nghiệp của bạn bứt phá theo hai cách:
+Một lượt `Referral` diễn ra khi ai đó (người giới thiệu) gửi một `Engaged Lead` tới doanh nghiệp của bạn. Ai cũng có thể giới thiệu, nhưng những lượt giới thiệu chất lượng nhất luôn đến từ **khách hàng hiện tại**. Vì vậy, chương này tập trung hoàn toàn vào việc khai thác thật nhiều `Referrals` từ chính khách hàng của bạn.
 
-1. **Giá trị trọn đời cao hơn (LTGP cao hơn).** Khách hàng từ nguồn referral thường mua những món đắt tiền hơn và mua lặp lại nhiều lần hơn. Họ cũng có xu hướng thanh toán 100% tiền mặt ngay từ đầu. Tuyệt vời làm sao.
+#### **Cách `Referrals` Giúp Doanh Nghiệp Bứt Phá**
 
-2. **Chi phí thấp hơn (CAC thấp hơn).** Nếu một khách hàng giới thiệu cho bạn một khách hàng mới vì họ thực sự yêu thích sản phẩm của bạn, thì vị khách mới đó chẳng tốn một xu quảng cáo nào cả. Và khách hàng miễn phí lúc nào cũng rẻ hơn khách hàng tốn tiền. Vậy nên: khách hàng miễn phí = quá tuyệt.
+`Referrals` quan trọng vì chúng đẩy doanh nghiệp tăng trưởng theo hai chiều:
 
-Nhưng rốt cuộc điều này có ý nghĩa gì thực tế? Hãy nhìn vào đây… giả sử bạn có tỷ lệ LTGP trên CAC là 4 chọi 1. Điều này có nghĩa là bạn tốn 25% tổng lợi nhuận gộp trọn đời của một khách hàng để có được khách hàng đó. Không tệ. Nhưng bây giờ, *hãy thử tưởng tượng nếu mỗi khách hàng mang lại cho bạn thêm hai khách hàng nữa.* Lúc này, tỷ lệ LTGP trên CAC của bạn sẽ vọt lên 12 chọi 1 – nghĩa là bạn chỉ tốn chưa tới 8,3% lợi nhuận gộp trọn đời để có một khách hàng mới. Nói cách khác, bạn bỏ tiền mua một mà được tận ba khách hàng. Nghe bắt đầu thấy hấp dẫn rồi đấy. Tuyệt vời ông mặt trời! Chưa hết, *referrals còn có tính chất nhân luỹ thừa (exponential)*. Để tôi giải thích kỹ hơn.
+1. **Giá trị cao hơn (`LTGP` cao hơn):** Khách được giới thiệu thường mua gói đắt hơn, mua nhiều lần hơn và hay trả thẳng tiền mặt ngay từ đầu. Tuyệt vời!
+2. **Chi phí thấp hơn (`CAC` thấp hơn):** Nếu một khách hàng gửi thêm khách mới vì họ thích sản phẩm của bạn, vị khách mới đó chẳng tốn của bạn xu nào. Khách miễn phí đương nhiên rẻ hơn khách mất tiền mua. Vậy nên: khách miễn phí = cực ngon.
 
-Số lượng Leads chất lượng bạn thu về từ “bốn trụ cột chính” (Core Four: Cold Outreach, Warm Outreach, Paid Ads, Content) phụ thuộc hoàn toàn vào *mức độ* bạn đầu tư vào chúng. Lượng đầu vào và đầu ra có mối quan hệ tuyến tính khá rõ ràng. Nếu bạn thực hiện 100 cuộc tiếp cận, bạn sẽ nhận lại lượng leads tương ứng. Nếu bạn gấp đôi số lượng, leads cũng tăng lên xấp xỉ gấp đôi. Nếu bạn chi 100 USD chạy quảng cáo, bạn thu về lượng leads tương đương; gấp đôi ngân sách thì leads cũng nhân đôi. Tóm lại, dù bạn quảng cáo giỏi đến đâu, kết quả nhận được vẫn phụ thuộc vào khối lượng công việc bạn bỏ ra. Điều đó hoàn toàn bình thường. Nhưng với truyền miệng (word of mouth), chúng ta còn làm tốt hơn thế rất nhiều. Với truyền miệng, một khách hàng kéo theo hai người. Hai người kéo theo bốn. Bốn kéo theo tám. Cứ thế tiếp diễn. Nó không chạy theo đường thẳng (linear), mà bùng nổ theo hàm mũ (*exponential*).
+Ý nghĩa thực tế là gì? Thử xem nhé: giả sử tỷ lệ `LTGP:CAC` của bạn đang là `4:1` — tức bạn tốn `25%` lợi nhuận gộp trọn đời của một khách để kiếm thêm một khách mới. Không tệ. Nhưng giờ *thử tưởng tượng mỗi khách hàng mang về thêm hai khách nữa.* Tỷ lệ `LTGP:CAC` lập tức nhảy vọt lên **`12:1`** — bạn chỉ mất hơn **`8.3%`** lợi nhuận gộp trọn đời cho một khách mới. Ba khách hàng với giá của một! Giờ mới thực sự đáng bàn chứ. Chưa kể, **`Referrals` còn tăng trưởng theo hàm mũ (`exponential`).** Để tôi giải thích:
 
-*Không có gì có khả năng scale (mở rộng quy mô) đỉnh bằng word of mouth.* Bạn có muốn biết tại sao rất ít người có thể scale bằng hình thức này không? Vì họ để mất khách hàng (churn) nhanh hơn tốc độ kiếm khách mới. Hãy nhìn vào phương trình tăng trưởng từ referral để thấy nó vận hành thực tế ra sao: Referrals (đầu vào) trừ đi Khách hàng rời bỏ (đầu ra).
+![Biểu đồ Referrals = Tăng trưởng theo hàm mũ: 1 → 3 → 9 → 27 → ∞](../../assets/images/100m-leads/04-13-03.png)
 
-- Nếu referrals lớn hơn lượng khách rời bỏ: Doanh nghiệp của bạn vẫn tăng trưởng vù vù mà chẳng cần tốn một xu quảng cáo nào khác (quá đã!)
+Số lượng `Engaged Leads` bạn kiếm được từ Bộ tứ cốt lõi phụ thuộc vào *khối lượng* bạn làm — quan hệ tuyến tính khá rõ. Bạn làm 100 lượt tiếp cận thì ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Chi \$100 quảng cáo ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Nhưng với truyền miệng, ta còn làm tốt hơn nữa: một khách kéo hai. Hai kéo bốn. Bốn kéo tám. Cứ thế nhân lên. Nó không đi theo đường thẳng, nó **bùng nổ theo hàm mũ**.
 
-- Nếu referrals bằng lượng khách rời bỏ: Bạn bắt đầu phải nhờ cậy đến các hình thức quảng cáo khác mới mong doanh nghiệp phát triển (tạm ổn)
+*Không có gì `Scale` khủng bằng truyền miệng.* Muốn biết tại sao ít người làm được không? Vì họ **mất khách nhanh hơn tốc độ có khách mới**. Nhìn vào phương trình tăng trưởng `Referral`:
 
-- Nếu referrals nhỏ hơn lượng khách rời bỏ: Bạn buộc phải cắm đầu chạy quảng cáo chỉ để hòa vốn (thật tệ – đây là tình cảnh của hầu hết mọi người)
+![Phương trình Tăng trưởng Giới thiệu: % Khách giới thiệu hàng tháng − % Khách rời bỏ hàng tháng = % Tăng trưởng kép hàng tháng](../../assets/images/100m-leads/04-13-04.png)
 
-Mọi thứ trở nên cực kỳ điên rồ khi bạn nhìn vào các con số phần trăm. Nếu tỷ lệ referrals hàng tháng lớn hơn tỷ lệ khách hàng rời đi, doanh nghiệp của bạn sẽ tăng trưởng kép (compound) mỗi năm. Hãy thử tưởng tượng, nếu không có truyền miệng, bạn sẽ phải đốt thêm bao nhiêu tiền quảng cáo, thực hiện bao nhiêu cuộc outreach hay sản xuất thêm bao nhiêu content chỉ để duy trì mức tăng trưởng đó? Cuối cùng thì bạn cũng sẽ chạm trần giới hạn. Nhưng với referrals, bạn có thể duy trì đà tăng trưởng *dù quy mô doanh nghiệp có lớn đến đâu đi nữa*. Đó chính là cách những "ông lớn" như PayPal và Dropbox bứt phá để trở thành các đế chế tỷ đô. Tôi sẽ bóc tách chi tiết chiến lược của họ ở phần sau của chương.
+- Nếu `Referrals > Churn` (rời bỏ): Bạn tăng trưởng đều mà *chẳng cần quảng cáo khác* (quá đã!).
+- Nếu `Referrals = Churn`: Bạn cần thêm quảng cáo khác mới tăng trưởng nổi (tạm ổn).
+- Nếu `Referrals < Churn`: Bạn phải chạy quảng cáo liên tục chỉ để hòa vốn (chán — đây là cảnh của đa số mọi người).
 
-Trái lại, các doanh nghiệp nhỏ đang chật vật sống qua ngày bởi vì lượng khách hàng rời đi cũng xấp्सỉ lượng khách hàng bước chân vào. Một vòng xoay tử thần của loài chuột hamster. Và đây là lý do…
+Con số phần trăm mới thực sự điên rồ: hễ **tỷ lệ `Referrals` mỗi tháng lớn hơn tỷ lệ rời bỏ (`Churn`)**, doanh nghiệp bạn sẽ **tăng trưởng kép mỗi tháng**. Không có truyền miệng, bạn cứ phải đổ thêm tiền quảng cáo, gọi thêm, đăng bài thêm chỉ để giữ nguyên tốc độ tăng trưởng — sớm muộn cũng chạm trần. Còn với `Referrals`, bạn duy trì tăng trưởng *bất kể doanh nghiệp lớn cỡ nào*. Đó chính là cách PayPal và Dropbox bùng nổ thành đế chế nhiều tỷ đô. Tôi sẽ bóc tách đúng chiến lược của họ ngay phía sau.
 
-###### **Hai Lý Do Khiến Phần Lớn Doanh Nghiệp Không Có Khách Hàng Giới Thiệu (Referral)**
+Ngược lại, đa số doanh nghiệp nhỏ cứ chật vật mãi vì lượng khách rời đi xấp xỉ lượng khách bước vào — đúng một **“vòng xoay chuột hamster tử thần”**. Đây là lý do…
 
-Hầu hết các doanh nghiệp không nhận được lượt giới thiệu nào vì hai lý do. Thứ nhất, sản phẩm của họ không tốt như họ tưởng. Thứ hai, họ chẳng thèm cất lời xin giới thiệu.
+![Vòng xoay chuột hamster tử thần: Chủ doanh nghiệp cứ chạy hộc tốc kêu "Tôi cần thêm Leads!" trong khi khách vào cửa này lại rớt ra cửa kia](../../assets/images/100m-leads/04-13-05.png)
 
-<u>Vấn đề #1: Sản Phẩm Chưa Đủ Tốt</u>
+#### **Hai Lý Do Khiến Đa Số Doanh Nghiệp Không Có `Referrals`**
 
-_“Ai cũng mê sản phẩm của tụi anh, chỉ là tụi anh chưa lan tỏa được nó rộng rãi thôi!”_ - Câu cửa miệng của mọi chủ doanh nghiệp nhỏ đang sở hữu một sản phẩm kém xa so với trí tưởng tượng của họ.
+Đa số doanh nghiệp không có lời giới thiệu vì hai lý do: thứ nhất, sản phẩm của họ **không tốt như họ tưởng**; thứ hai, họ **không chịu mở lời xin**.
 
-Tôi xin phép gỡ bỏ chiếc mặt nạ tử tế trong giây lát. Nếu sản phẩm của bạn thực sự xuất sắc, thiên hạ đã tự khắc truyền tai nhau và bạn sẽ bận rộn đến mức làm không hết việc. Thế nên, nếu bạn bán hàng trực tiếp cho người tiêu dùng (B2C) mà họ không mang lại thêm khách hàng nào cho bạn, thì sản phẩm của bạn chắc chắn còn nhiều điểm cần cải thiện.
+![Bài đăng của Alex Hormozi: Bạn chưa kiếm được nhiều tiền như mong muốn vì bạn không giỏi như bạn tưởng đâu.](../../assets/images/100m-leads/04-13-06.png)
 
-Tôi hay tự vấn bản thân rằng: _“Tại sao khách hàng của mình lại thấy ngại ngùng khi phải kể với tất cả những người quen của họ về sản phẩm này?”_ Nó có thể ổn đấy, nhưng nó lại _không đáng chú ý_ (unremarkable) – nghĩa là chẳng có gì để người ta phải bận tâm nhắc đến.
+##### **Vấn Đề `#1`: Sản Phẩm Chưa Đủ Tốt**
 
-Thực tế là, phần lớn những thứ tôi phải bỏ tiền ra mua đều khá tệ. Anh thợ hồ bơi quên việc đến một nửa số lần. Đội ngũ chăm sóc cảnh quan thì làm ồn ào khủng khiếp vào những khung giờ oái oăm nhất. Nhân viên giặt ủi của tôi thì cứ tiện tay nhét quần áo của tôi vào tủ đồ của vợ tôi (chắc đó là cái giá phải trả khi tôi mặc áo thun ôm cỡ trung-nhỏ "schmedium"). Danh sách cứ thế kéo dài dằng dặc.
+*“Ai cũng thích sản phẩm của chúng tôi, chỉ là chưa nhiều người biết tới thôi!”* — câu cửa miệng của mọi chủ doanh nghiệp nhỏ có sản phẩm tệ hơn họ nghĩ.
 
-Các chủ doanh nghiệp cứ thắc mắc tại sao họ chẳng có nổi một lời giới thiệu. Câu trả lời đang phơi bày ngay trước mắt họ đó thôi. _Sản phẩm của họ đơn giản là chưa đủ tốt._ Để tôi cho bạn thấy góc nhìn của tôi về vấn đề này:
+Tôi xin bỏ chiếc mũ “người tử tế” xuống một giây nhé. Nếu sản phẩm của bạn thực sự xuất chúng, người ta đã tự biết tới nó rồi và bạn sẽ bận tới mức không kịp thở. Nên nếu bán thẳng cho người tiêu dùng mà họ chẳng giới thiệu thêm ai, sản phẩm của bạn vẫn còn rất nhiều chỗ phải cải thiện.
 
-Giá cả là số tiền bạn thu về. Giá trị là thứ họ nhận được. <u>Khoảng cách giữa giá cả và giá trị chính là</u> **<u>thiện chí (goodwill)</u>**<u>.</u>
+Tôi hay tự hỏi: *“Sao khách hàng lại ngại kể với bạn bè về sản phẩm của mình?”* Nó có thể tạm ổn, nhưng nó **nhạt nhòa (`unremarkable`)** — chẳng có gì đáng để người ta mở miệng nhắc tới.
 
-Điều này có nghĩa là giá cả không chỉ phản ánh giá trị, mà còn là thước đo để chúng ta _đánh giá_ giá trị đó. Mấy tay mọt sách kinh tế học gọi đó là ‘thặng dư người tiêu dùng’ (customer surplus). Nhưng tôi thích gọi đơn giản là thiện chí. Bạn phải tích lũy thật nhiều thiện chí. Thiện chí lớn sẽ tạo ra hiệu ứng truyền miệng (word of mouth). Truyền miệng đồng nghĩa với khách hàng giới thiệu (referral).
+Thực tế thì phần lớn dịch vụ tôi trả tiền mua đều khá tệ. Anh thợ hồ bơi quên việc hết nửa số buổi. Đội làm vườn gây ồn đúng giờ oái oăm nhất. Tiệm giặt ủi cứ nhét quần áo của tôi sang tủ vợ tôi (chắc cái tội mặc áo thun ôm cỡ trung-nhỏ *“schmedium”*). Kể hoài không hết.
 
-Có hai cách để xây dựng thiện chí với khách hàng. Một là bạn hạ giá bán, hai là bạn trao nhiều giá trị hơn. Rốt cuộc thì, nếu bạn giảm giá sản phẩm sâu đến mức nào đó, người ta sẽ xếp hàng dài để mua. Nhưng có khi bạn sẽ lỗ chổng vó. Thế nên, giảm giá xét cho cùng chỉ là giải pháp tạm thời. Bạn không thể cứ mãi giảm giá và giảm sâu như thế được mãi. Và đúng như huyền thoại Marketing Rory Sutherland từng nói: _“Thằng đần nào cũng có thể bán một món hàng với giá rẻ hơn.”_
+Chủ doanh nghiệp cứ thắc mắc sao không ai giới thiệu. Câu trả lời nằm ngay trước mũi: ***họ chưa đủ giỏi.*** Đây là cách tôi nhìn nhận bài toán đó:
 
-Vậy nên, để bồi đắp thiện chí nhằm thu hút khách hàng giới thiệu, câu hỏi chúng ta cần đặt ra không phải là làm sao để hạ giá bán, mà là làm cách nào để trao đi nhiều giá trị hơn?
+![Mối quan hệ Giá – Lợi nhuận – Giá trị: Phần chênh giữa Giá trị nhận được và Giá bán chính là Thiện chí (Goodwill) tạo nên người giới thiệu (Referrer)](../../assets/images/100m-leads/04-13-07.png)
 
-###### **Sáu Cách Để Có Thêm Khách Hàng Giới Thiệu Bằng Cách** **<u>Trao Đi Nhiều Giá Trị Hơn</u>**
+Giá là số tiền bạn thu. Giá trị là thứ khách nhận. **Khoảng chênh giữa giá bán và giá trị chính là thiện chí (`Goodwill`).**
 
-Có sáu cách giúp tôi có thêm các lượt giới thiệu thông qua việc trao đi nhiều giá trị hơn. Và tình cờ thay, chúng lại khớp hoàn hảo với các thành phần trong một mẫu quảng cáo. Quá tuyệt vời!
+Mấy mọt sách kinh tế học gọi đó là *“thặng dư người tiêu dùng”*, còn tôi gọi gọn là **thiện chí (`Goodwill`)**. Bạn muốn thật nhiều thiện chí. Nhiều thiện chí sinh ra truyền miệng. Truyền miệng sinh ra `Referrals`.
 
-1. Gọi Tên Đối Tượng (Call Outs) → Bán Hàng Cho Những Khách Hàng Tốt Hơn
+Có hai cách xây dựng thiện chí với khách hàng: **hạ giá bán** hoặc **tăng giá trị trao đi**. Hạ giá đủ thấp thì ai chẳng xếp hàng mua — nhưng bạn lỗ sấp mặt. Vậy nên hạ giá chỉ là giải pháp tạm thời. Đúng như huyền thoại tiếp thị Rory Sutherland từng nói: *“Thằng ngốc nào cũng có thể bán thứ gì đó rẻ hơn.”*
 
-2. Kết Quả Trong Mơ (Dream Outcome) → Thiết Lập Kỳ Vọng Tốt Hơn
+Thế nên để bồi đắp thiện chí và kiếm `Referrals`, câu hỏi không phải là *làm sao hạ giá*, mà là ***làm sao trao thêm nhiều giá trị hơn?***
 
-3. Tăng Xác Suất Đạt Được (Increase Perceived Likelihood of Achievement) → Mang Lại Kết Quả Tốt Hơn Cho Nhiều Người Hơn
+#### **Sáu Cách Kiếm Thêm `Referrals` Bằng Cách Trao Nhiều Giá Trị Hơn**
 
-4. Rút Ngắn Thời Gian Chờ Đợi (Decrease Time Delay) → Đạt Được Kết Quả Nhanh Hơn
+Có sáu cách tôi áp dụng — và thú vị thay, chúng khớp y chang với các thành phần của một mẫu quảng cáo:
 
-5. Giảm Thiểu Công Sức & Sự Hy Sinh (Decrease Effort and Sacrifice) → Không Ngừng Nâng Cấp Sản Phẩm
+1. **Gọi tên (`Call Outs`)** → Bán cho những khách hàng chất lượng hơn.
+2. **Kết quả mơ ước (`Dream Outcome`)** → Thiết lập kỳ vọng hợp lý hơn.
+3. **Tăng niềm tin đạt được (`Perceived Likelihood`)** → Giúp nhiều người đạt kết quả tốt hơn.
+4. **Rút ngắn thời gian chờ (`Time Delay`)** → Tạo ra những chiến thắng nhanh hơn.
+5. **Giảm nỗ lực & hy sinh (`Effort & Sacrifice`)** → Không ngừng cải tiến sản phẩm.
+6. **Kêu gọi hành động (`Call to Action`)** → Chỉ rõ cho họ nên mua gì tiếp theo.
 
-6. Kêu Gọi Hành Động (Call to Action) → Nói Cho Họ Biết Nên Mua Gì Tiếp Theo
+##### **1. `Call Outs` → Bán Cho Khách Hàng Chất Lượng Hơn**
 
-**1. Gọi Tên Đối Tượng (Call outs) → Bán Hàng Cho Những Khách Hàng Tốt Hơn.** Chúng ta muốn nhắm đến những khách hàng chất lượng hơn bởi vì họ là những người nhận được nhiều giá trị nhất từ sản phẩm. Những khách hàng nhận được nhiều giá trị nhất sẽ có mức độ thiện chí cao nhất. Và những ai có thiện chí cao nhất chính là người sẵn sàng giới thiệu khách hàng mới nhiều nhất. Vâng, đơn giản thế thôi. Để tôi lấy cho bạn một ví dụ thực tế:
+![Bán cho khách hàng tốt hơn: Khách phù hợp sẵn sàng chi trả và có thiện chí cao vượt trội](../../assets/images/100m-leads/04-13-08.png)
 
-Chúng tôi có một công ty trong danh mục đầu tư chuyên cung cấp dịch vụ quan hệ công chúng (PR) cho các doanh nghiệp nhỏ nói chung. Họ chốt được rất nhiều đơn hàng, nhưng tỷ lệ khách hàng rời bỏ (churn) cũng cao không kém.
+Ta muốn bán cho khách hàng chất lượng hơn vì họ nhận được nhiều giá trị nhất từ sản phẩm. Ai nhận nhiều giá trị nhất thì có nhiều thiện chí nhất. Ai nhiều thiện chí nhất thì chịu khó giới thiệu nhất. Đơn giản thế thôi. Ví dụ thực tế:
 
-Thế là họ bị dậm chân tại chỗ. Doanh số chững lại suốt nhiều năm liền.
+Một công ty trong danh mục đầu tư của chúng tôi làm dịch vụ quan hệ công chúng (`PR`) cho doanh nghiệp nhỏ nói chung. Bán rất chạy, nhưng tỷ lệ rời bỏ (`Churn`) cũng cao khủng khiếp. Suốt nhiều năm họ dậm chân tại chỗ.
 
-Để xem chúng tôi có thể làm gì, nhóm đã phân tích nhóm khách hàng có tỷ lệ rời đi thấp nhất để tìm điểm chung giữa họ - và quả nhiên là có. Tất cả đều nằm trong một ngách thị trường cụ thể và đang có nhu cầu huy động vốn từ các nhà đầu tư. Giải pháp lúc này đã rành rành ra đấy – hãy săn lùng thêm thật nhiều khách hàng kiểu này! Nhưng nhà sáng lập lại vô cùng lo lắng – nhóm khách hàng này chỉ chiếm vỏn vẹn mười lăm phần trăm tổng doanh số của anh ta. Nếu anh ta thay đổi đối tượng mục tiêu mà thất bại, anh ta sẽ mất đi tám mươi lăm phần trăm doanh thu (!). Thế nhưng tình hình hiện tại là doanh nghiệp cũng chẳng thể phát triển nổi. Một tình thế tiến thối lưỡng nan cho bất kỳ nhà khởi nghiệp nào. Tuy nhiên, sau khi nghiên cứu kỹ lưỡng dữ liệu nhiều lần, anh ta đã đồng ý _thay đổi phần nhắm mục tiêu (call outs) trong quảng cáo sao cho khớp với nhóm khách hàng hẹp hơn và “khớp hoàn hảo” này._
+Chúng tôi soi nhóm khách có tỷ lệ rời bỏ thấp nhất xem có điểm chung không — và có thật. Tất cả đều nằm trong một ngách cụ thể và đang muốn gọi vốn từ nhà đầu tư. Giải pháp quá rõ: tìm thêm đúng nhóm này! Nhưng nhà sáng lập rất lo: nhóm ấy chỉ chiếm `15%` doanh thu. Đổi hướng nhắm mục tiêu mà hỏng thì mất trắng `85%` doanh thu(!). Ngặt nỗi giữ nguyên cũng chẳng tăng trưởng nổi. Sau nhiều lần mổ xẻ dữ liệu, anh ta đồng ý **đổi câu `Call Out` quảng cáo sang đúng tệp khách “vừa khít” hẹp hơn này.**
 
-Kết quả: Công ty đã phá vỡ bức tường giới hạn. Họ tăng trưởng trở lại lần đầu tiên sau nhiều năm - và giờ đây đang trên đà gia tăng doanh thu _hàng triệu đô la mỗi tháng_. Chưa hết, chi phí quảng cáo – một khoản phí khổng lồ đối với một doanh nghiệp đang ì ạch – bỗng giảm xuống. Họ có được những **leads** _thậm chí còn rẻ hơn_ nhờ thông điệp trở nên cực kỳ sắc bén và đúng trọng tâm. Không dừng lại ở đó, những leads giá rẻ này còn nhận được nhiều giá trị hơn từ sản phẩm vì _nó được sinh ra là dành riêng cho họ_. Và chính những khách hàng đó, nhờ mang trong mình thiện chí lớn dành cho doanh nghiệp, đã bắt đầu đều đặn giới thiệu khách hàng mới như một chiếc đồng hồ Thụy Sĩ.
+Kết quả: công ty phá vỡ bức tường chững lại, tăng trưởng trở lại lần đầu sau nhiều năm và giờ đang tiến tới cộng thêm *hàng triệu đô la mỗi tháng*. Hơn thế nữa, chi phí quảng cáo vốn nặng nề bỗng tụt giảm — `Leads` còn *rẻ hơn* nhờ thông điệp sắc nét hơn. Và khách mới cũng nhận nhiều giá trị hơn hẳn vì *sản phẩm sinh ra đúng cho họ*. Đầy thiện chí, họ bắt đầu giới thiệu khách đều như đồng hồ.
 
-**Bước Hành Động:** _Nâng cao chất lượng của khách hàng tiềm năng (prospect), đồng thời bạn cũng sẽ nâng tầm chất lượng sản phẩm._ Hãy tìm ra điểm chung của những khách hàng thành công nhất của bạn. Sử dụng những điểm tương đồng đó để nhắm đến một tệp khán giả mới – những người có xác suất cao nhất nhận được giá trị tối đa. Sau đó, chỉ bán hàng cho những ai thỏa mãn các tiêu chí mới đó. Hãy chủ động xây dựng nhiều thiện chí hơn. Thiện chí lớn hơn đồng nghĩa với lượng giới thiệu nhiều hơn.
+> **Bước hành động:** *Nâng chất lượng `Prospect`, bạn sẽ tự nâng chất lượng sản phẩm.* Tìm điểm chung của những khách hàng thành công nhất, dùng nó nhắm tới tệp khán giả mới có xác suất nhận giá trị cao nhất, rồi chỉ bán cho người đạt tiêu chí. Nhiều thiện chí hơn = nhiều `Referrals` hơn.
 
-**2. Kết Quả Trong Mơ (Dream Outcome) → Thiết Lập Kỳ Vọng Tốt Hôn:** Cách nhanh nhất, dễ nhất và rẻ nhất để làm cho sản phẩm của bạn trở nên đáng kinh ngạc – chính là khiến nó vượt trên cả mong đợi của họ. Việc này dễ hơn bạn tưởng đấy, bởi vì _<u>chính bạn</u>_ là người đặt ra kỳ vọng cơ mà.
+##### **2. `Dream Outcome` → Thiết Lập Kỳ Vọng Tốt Hơn**
 
-Đã bao giờ có một người lạบอก bạn rằng một bộ phim mới ra mắt cực kỳ đỉnh chưa? Rồi khi bạn đi xem và tự nhủ ‘nó có hay ho như mình tưởng đâu’. Ngược lại, có bao giờ ai đó chê bai một bộ phim là thảm họa, nhưng bạn vẫn liều mạng đi xem để rồi nhận ra ‘Thực ra nó không tệ đến thế’. Kỳ vọng của chúng ta về một trải nghiệm có thể _tác động mạnh mẽ_ đến chính trải nghiệm đó. Chúng ta hoàn toàn có thể bồi đắp thiện chí bằng cách hạ thấp kỳ vọng xuống. Nó chừa cho chúng ta khoảng trống để vượt trên mong đợi (overdeliver).
+![Thiết lập kỳ vọng tốt hơn: Hứa ít làm nhiều (Underpromise Overdeliver) luôn thắng hứa nhiều làm ít (Overpromise Underdeliver)](../../assets/images/100m-leads/04-13-09.png)
 
-Hồi đầu mới làm, tôi hứa hẹn đủ thứ trên đời, kể cả cái bồn rửa chén, cốt sao để chốt được khách. Kết quả là việc thực hiện những lời hứa đó trở thành một cơn ác mộng thực sự. Thế là tôi bắt đầu bớt hứa bớt thề đi một chút nhưng vẫn giữ nguyên chất lượng. Điều đó cho tôi nhiều không gian hơn để vượt kỳ vọng và tôi thu về một món hời lớn – đó là các lượt giới thiệu.
+Cách nhanh nhất, dễ nhất và rẻ nhất để sản phẩm trở nên đáng kinh ngạc là **làm tốt hơn điều khách mong đợi**. Việc này dễ hơn bạn tưởng, vì chính *bạn* là người đặt ra kỳ vọng.
 
-Kỳ vọng của khách hàng vốn rất dE thay đổi. Đó là lý do tại sao chúng ta phải là người thiết lập kỳ vọng cho họ. Và một khi chúng ta đã chủ động đặt ra những kỳ vọng đó, chúng ta sẽ dễ dàng vượt qua chúng.
+> **Mẹo chuyên gia (`Pro Tip`): Bí Kíp Hẹn Hò (`Dating Advice`)**
+>
+> Trong buổi hẹn đầu, tôi thích kéo thanh kỳ vọng xuống thấp nhất có thể bằng cách thú nhận sạch mọi khuyết điểm của mình. Kể xong hết cho vợ tôi (lúc đó mới hẹn hò) nghe, tôi còn đùa: *“Từ đây trở đi anh chỉ có thể đi lên thôi!”*
 
-**Bước Hành Động:** Hãy từ từ hạ bớt những lời hứa hẹn của bạn mỗi khi tung ra các **Core Offer**. Cứ giảm dần cho đến khi tỷ lệ chốt đơn (close rate) của bạn bắt đầu sụt giảm. Đến lúc đó thì dừng lại. Cách này giúp bạn tối đa hóa số lượng khách hàng thu về _cũng như_ lượng thiện chí xây dựng được trong lòng họ. Khách hàng tối đa cộng với thiện chí gia tăng chắc chắn sẽ đẻ ra nhiều lượt giới thiệu hơn.
+Có bao giờ ai đó khen một bộ phim hay tuyệt, nhưng đi xem xong bạn lại nghĩ *“cũng thường thôi”*? Ngược lại, bị chê tệ hại nhưng xem xong bạn lại thấy *“cũng đâu đến nỗi”*? Kỳ vọng tác động *cực mạnh* lên trải nghiệm thật. Ta tăng thiện chí bằng cách hạ nhẹ kỳ vọng để chừa không gian **vượt kỳ vọng (`overdeliver`)**.
 
-###### **3. Tăng Xác Suất Đạt Được (Increase Perceived Likelihood of Achievement) → Mang Lại Kết Quả Tốt Hơn Cho Nhiều Người Hơn:**
+Hồi mới khởi nghiệp, tôi hứa đủ thứ trên đời chỉ để chốt đơn. Tới lúc thực thi thì biến thành ác mộng. Thế là tôi hạ dần lời hứa xuống trong khi vẫn giữ nguyên chất lượng — tạo dư địa lớn để vượt kỳ vọng, và hái quả ngọt khổng lồ: **`Referrals`**.
 
-Những khách hàng đạt kết quả tốt nhất cũng chính là những người nhận được nhiều giá trị nhất từ sản phẩm của bạn. Hãy tìm hiểu xem họ đã làm gì để đạt được giá trị tối đa đó, rồi giúp những khách hàng còn lại làm điều tương tự. Ở hai bước trước, để bán hàng cho khách tốt hơn, chúng ta đã tìm ra những khách hàng tốt nhất _<u>là ai</u>_<u>. Vậy nên bây giờ, để giúp tất cả mọi người đều đạt kết quả tốt nhất, chúng ta cần tìm ra những khách hàng xuất sắc đó đã</u> _<u>làm gì</u>_<u>.</u>
+> **Bước hành động:** Hạ dần mức độ hứa hẹn trong `Offer` cho tới khi tỷ lệ chốt đơn bắt đầu giảm thì dừng lại. Cách này vừa tối đa hóa số khách hàng, vừa tối đa hóa thiện chí.
 
-Hãy để tôi cho bạn thấy cách chúng tôi làm điều đó tại Gym Launch. Chúng tôi bắt đầu bằng cách theo dõi các hoạt động của khách hàng: Tốc độ họ tung ra chiến dịch **Paid Ads** (Quảng cáo trả phí) đầu tiên. Tốc độ chốt đơn hàng đầu tiên. Mức độ tham gia các buổi gọi tư vấn. V.v. Sau đó, chúng tôi so sánh các hoạt động của nhóm khách hàng _trung bình_ với nhóm khách hàng _xuất sắc nhất_. Và chúng tôi phát hiện ra một điều động trời. Nếu một chủ phòng gym chạy **paid ads** và chốt được đơn hàng trong vòng 7 ngày đầu tiên, thì giá trị trọn đời của khách hàng (LTGP) sẽ _tăng gấp ba_. Nhận ra điều này, chúng tôi tập trung ép _<u>tất cả mọi người</u>_ phải chạy quảng cáo và ra được đơn hàng ngay trong tuần đầu tiên. Kết quả của nhóm khách hàng trung bình đã tăng vọt lên một tầm cao mới. Càng nhiều khách hàng đạt kết quả, càng có nhiều đánh giá tốt (testimonial) và lượng khách hàng giới thiệu (**referrals**) cũng tăng theo. 
+##### **3. Tăng Niềm Tin Đạt Được → Giúp Nhiều Người Có Kết Quả Tốt Hơn**
 
-Dưới đây là quy trình tôi áp dụng để giúp nhiều khách hàng đạt kết quả tốt hơn: 
+![Giúp nhiều người đạt kết quả tốt hơn: Tỷ lệ thành công 90% vượt trội hoàn toàn so với 10%](../../assets/images/100m-leads/04-13-10.png)
 
-Bước #1: Khảo sát để tìm ra những khách hàng đạt kết quả tốt nhất. 
+Những khách hàng đạt kết quả tốt nhất là những người nhận nhiều giá trị nhất. Tìm xem họ làm gì để đạt kết quả đó, rồi giúp tất cả khách hàng khác làm y hệt. Hai bước trước ta tìm xem khách hàng tốt nhất *là ai*; giờ ta tìm xem họ *đã làm gì*.
 
-Bước #2: Phỏng vấn họ để tìm xem họ đã làm gì khác biệt. 
+Ở Gym Launch, chúng tôi theo dõi mọi hành động khách hàng: tốc độ chạy mẫu quảng cáo trả phí đầu tiên, tốc độ chốt đơn đầu tiên, tỷ lệ tham gia buổi gọi… So sánh nhóm *trung bình* với nhóm *xuất sắc*, chúng tôi phát hiện một sự thật chấn động: chủ phòng gym nào **chạy quảng cáo và có đơn hàng ngay trong 7 ngày đầu**, `LTGP` của họ **tăng gấp ba**. Nhận ra điều đó, chúng tôi dồn toàn lực thúc đẩy *mọi khách hàng* làm được điều ấy trong tuần đầu. Kết quả trung bình tăng vọt — theo sau là hàng loạt đánh giá chứng thực (`Testimonial`) và `Referrals`.
 
-Bước #3: Nhìn nhận lại những _hành động_ mà họ làm giống nhau. 
+Quy trình 6 bước của tôi:
 
-- Bước #4: Bắt buộc các khách hàng mới phải lặp lại chính xác những hành động đã mang lại kết quả tốt nhất đó. 
+1. **Bước `#1`:** Khảo sát khách hàng để tìm ra những người đạt kết quả tốt nhất.
+2. **Bước `#2`:** Phỏng vấn họ để biết họ đã làm gì khác biệt.
+3. **Bước `#3`:** Rút ra những *hành động* họ cùng thực hiện.
+4. **Bước `#4`:** Thúc đẩy/bắt buộc khách hàng mới lặp lại đúng các hành động đó.
+5. **Bước `#5`:** Đo lường mức cải thiện kết quả của nhóm khách hàng trung bình (cả tốc độ lẫn thành quả).
+6. **Bước `#6`:** Gắn **điều kiện Cam kết (`Guarantee`)** với chính những hành động tạo ra kết quả tốt nhất để nhiều người chịu làm hơn.
 
-- Bước #5: Đo lường mức độ cải thiện trong kết quả của tệp khách hàng trung bình (cả về tốc độ lẫn thành quả). 
+> **Mẹo chuyên gia (`Pro Tip`): Biến Hành Động Thành Công Thành Điều Kiện Của Cam Kết (`Guarantee`)**
+>
+> **ĐỪNG LÀM CÁCH NÀY NẾU BẠN GHÉT TIỀN VÀ GHÉT GIÚP NGƯỜI:** Ngay khi khách hàng bắt đầu có kết quả, hãy ghi lại chính xác họ đã làm gì. Sau đó, hãy đưa ra **Cam kết (`Guarantee`)** kết quả đó cho khách mới — *với điều kiện họ làm đúng những gì khách hàng xuất sắc nhất đã làm*. Lời cam kết giúp bán được nhiều hàng hơn. Các điều kiện giúp khách đạt kết quả tốt hơn. Bạn thắng. Họ thắng.
 
-Bước #6: Gắn các điều khoản trong chính sách bảo hành của bạn với những hành động <u>mang lại kết quả tốt nhất, nhằm thúc đẩy nhiều người thực hiện chúng hơn.</u> 
+> **Bước hành động:** Tìm xem người giỏi nhất làm gì → khiến mọi người đều làm theo → thiết kế Cam kết (`Guarantee`) xoay quanh đúng các hành động đó.
 
-**Hành động cần làm:** Tìm ra những việc mà nhóm khách hàng xuất sắc nhất đã làm. Sau đó, bắt tất cả mọi người làm theo. Thiết kế các chính sách bảo hành xoay quanh những hành động tạo ra nhiều thành công nhất. Càng nhiều thành công, càng nhiều thiện cảm (**goodwill**), càng nhiều **referrals**. 
+##### **4. Giảm Thời Gian Chờ → Tạo Chiến Thắng Nhanh Hơn**
 
-**4. Giảm độ trễ thời gian → Tạo ra chiến thắng nhanh hơn:** Tôi định nghĩa "chiến thắng" là bất kỳ trải nghiệm tích cực nào mà khách hàng có được. Những chiến thắng nhanh sẽ nâng cao cảm nhận của họ về tốc độ, tăng khả năng họ gắn bó lâu dài, và củng cố niềm tin dành cho bạn. Một mũi tên trúng ba đích. Để khách hàng _cảm nhận_ được chiến thắng đến nhanh hơn, chúng ta hãy trao cho họ chiến thắng _thường xuyên hơn_. 
+![Tạo chiến thắng nhanh hơn: Đạt thành quả vào Ngày 7 tốt hơn hẳn phải chờ tới Ngày 100](../../assets/images/100m-leads/04-13-11.png)
 
-Hãy tưởng tượng bạn có một sản phẩm mất một tuần để bàn giao. Khách hàng có thể nhận được một chiến thắng lớn vào cuối tuần đó, hoặc chiến thắng mỗi ngày thông qua các cập nhật tiến độ hằng ngày. Vẫn là khối lượng công việc đó, nhưng số lượng chiến thắng lại gấp bảy lần. Hơn thế nữa, nếu ai đó nói trước bảy điều sẽ xảy ra, và cả bảy điều đều thành sự thật, tôi sẽ càng tin tưởng họ tuyệt đối. Việc giới thiệu bạn bè lúc này trở nên ít rủi ro hơn rất nhiều vì đã có bảy lời hứa được đưa ra và cả bảy đều được giữ vững. 
+Tôi định nghĩa một **“chiến thắng” (`win`)** là bất kỳ trải nghiệm tích cực nào khách hàng có được. Chiến thắng đến nhanh giúp họ cảm thấy tiến độ nhanh hơn, tăng khả năng gắn bó và tăng niềm tin vào bạn — một công ba việc. Muốn chiến thắng *có cảm giác* đến nhanh hơn, hãy trao chúng *thường xuyên hơn*.
 
-Dưới đây là năm cách tôi áp dụng để tạo ra chiến thắng nhanh hơn trong thực tế: 
+Giả sử sản phẩm cần một tuần mới xong. Khách có thể nhận một kết quả vào cuối tuần, hoặc thắng *mỗi ngày* qua các bản cập nhật tiến độ hàng ngày. Cùng một khối lượng việc, nhưng **số lần thắng gấp bảy lần**. Chưa kể nếu ai hứa trước 7 việc và cả 7 đều xảy ra, tôi tin họ tuyệt đối — giới thiệu bạn bè cho họ chẳng còn rủi ro nữa.
 
-1. Nếu tôi có bảy hạng mục nhỏ cần bàn giao, tôi sẽ chia nhỏ thời gian bàn giao thay vì dồn tất cả lại một lúc. 
+Năm cách tôi tạo chiến thắng nhanh trong thực tế:
 
-2. Các bản cập nhật chính là những chiến thắng nhỏ. Nếu đó là một dự án lớn, tôi sẽ chia sẻ tiến độ thường xuyên nhất có thể. Bạn không bao giờ có thể cung cấp quá nhiều tin vui cho khách hàng cả. Việc cập nhật thường xuyên—dù có tiến độ hay không—vẫn tốt hơn vạn lần việc bỏ mặc khách hàng trong lo lắng. 
+1. **Chia nhỏ để bàn giao:** Nếu có 7 hạng mục nhỏ, hãy giao rải đều theo khoảng thời gian ngắn thay vì dồn hết một cục.
+2. **Cập nhật cũng là chiến thắng:** Với dự án lớn, cập nhật tiến độ thường xuyên nhất có thể. Có tin vui thì báo ngay; dù chưa tiến triển mấy thì cập nhật vẫn hơn hẳn để khách chờ trong vô vọng.
+3. **48 giờ đầu định hình tất cả:** Khách hàng hình thành ấn tượng lâu dài về doanh nghiệp trong **48 giờ đầu sau khi mua**. Hãy tạo thật nhiều chiến thắng nhỏ trong khung thời gian vàng này.
+4. **Nguyên tắc `BAMFAM` (*Book-A-Meeting-From-A-Meeting*):** Luôn chốt lịch hẹn/lần liên hệ tiếp theo ngay trong cuộc gặp hiện tại. Khách phải luôn biết chính xác *điều gì xảy ra tiếp theo*.
+5. **Đừng bao giờ kỳ vọng khách sẽ tha thứ cho bạn.** Có thể giao sớm, nhưng tuyệt đối không được trễ. Tôi thường cộng thêm `50%` thời gian dự phòng để “đúng hạn” của tôi luôn là *sớm hơn* trong mắt khách.
 
-3. Khách hàng sẽ hình thành ấn tượng lâu dài về một doanh nghiệp ngay trong 48 giờ đầu tiên sau khi mua hàng. Hãy tạo ra một ấn tượng thật tốt. Gieo thật nhiều chiến thắng nhất có thể trong khung thời gian đó. Đặt ra nhiều kỳ vọng. Đáp ứng nhiều kỳ vọng. Và lặp lại. 
+> **Bước hành động:** Chia nhỏ kết quả thành từng mẩu nhỏ nhất, cập nhật đều đặn, chừa khoảng đệm tiến độ và giao sớm hơn hẹn.
 
-4. Họ phải luôn biết khi nào là lần tiếp theo họ nhận được tin tức từ bạn. Tôi học được một câu nói cực hay từ một CEO bạn thân - BAMFAM: *Book-A-Meeting-From-A-Meeting* (Luôn chốt lịch họp tiếp theo ngay trong cuộc họp hiện tại). Nhắc lại lần nữa, đừng bao giờ bỏ rơi khách hàng ở nơi khỉ ho cò gáy nào cả. Họ phải luôn biết điều gì sẽ xảy ra... _tiếp theo_. 
+##### **5. Giảm Nỗ Lực & Hy Sinh → Không Ngừng Cải Tiến Sản Phẩm**
 
-5. Đừng bao giờ mong đợi khách hàng sẽ tha thứ cho bạn. Tuyệt đối không. Vì vậy, hãy hành xử đúng như thế. Ví dụ, bạn có thể bàn giao sớm, nhưng tuyệt đối không bao giờ được trễ hạn. Tôi thường cộng thêm 50% thời gian vào kế hoạch của mình để chắc chắn luôn bàn giao sớm. Nhờ đó, "đúng hạn" đối với tôi thực chất là "sớm hơn" đối với họ. 
+![Giá trị liên tục theo thời gian (On-Going Value): $....$....$....$....$....](../../assets/images/100m-leads/04-13-12.png)
 
-**Hành động cần làm:** Chia nhỏ các mục tiêu thành những bước nhỏ nhất có thể. Giao tiếp thường xuyên ở mức hợp lý (ngay cả khi không có tiến độ mới, hãy cứ cập nhật cho họ). Lên mốc thời gian có độ co giãn thoải mái. Bàn giao sớm. Càng nhiều chiến thắng của khách hàng đồng nghĩa với càng nhiều thiện cảm. Và càng nhiều thiện cảm đồng nghĩa với càng nhiều **referrals**. 
+Nếu khách phải làm *ít việc họ ghét hơn* để nhận giá trị, sản phẩm của bạn đã tốt hơn. Nếu họ phải *từ bỏ ít thứ họ thích hơn*, sản phẩm của bạn đã tốt hơn. Không có sản phẩm hoàn hảo — bạn *luôn* có thể nâng cấp nó. Quy trình 6 bước lặp lại hàng tháng của tôi:
 
-**5. Giảm nỗ lực & sự hy sinh → Không ngừng hoàn thiện sản phẩm:** Nếu khách hàng phải làm ít việc mà họ ghét hơn để nhận giá trị từ sản phẩm của bạn, tức là bạn đã làm cho sản phẩm tốt lên. Nếu khách hàng phải từ bỏ ít thứ họ yêu thích hơn để dùng sản phẩm của bạn, tức là bạn đã làm cho nó tốt hơn. Sẽ không có cái gọi là sản phẩm hoàn hảo. Bạn _luôn luôn_ có thể làm cho nó tốt hơn nữa. Và sản phẩm càng dễ sử dụng, bạn càng nhận được nhiều thiện cảm, và khả năng họ giới thiệu bạn bè càng cao. Dưới đây là quy trình tôi dùng để không ngừng nâng cấp sản phẩm của mình. 
+1. **Bước `#1`:** Dùng dữ liệu chăm sóc khách hàng, khảo sát và đánh giá để tìm ra vấn đề phổ biến nhất.
+2. **Bước `#2`:** Tìm giải pháp khắc phục (xin góp ý trước từ những khách vẫn làm thành công dù có lỗi đó).
+3. **Bước `#3`:** Dựa trên góp ý đó để nâng cấp sản phẩm.
+4. **Bước `#4`:** Đưa phiên bản mới cho một nhóm nhỏ khách hàng đang gặp khó khăn.
+5. **Bước `#5`:** Thu phản hồi vòng tiếp theo. Giải quyết xong lỗi gốc → triển khai toàn bộ. Chưa xong → quay lại Bước `#2`.
+6. **Bước `#6`:** Chuyển sang vấn đề phổ biến tiếp theo và lặp lại mãi mãi.
 
-- Bước #1: Sử dụng dữ liệu chăm sóc khách hàng, các bản khảo sát và đánh giá để tìm ra vấn đề phổ biến nhất của sản phẩm. 
+> **Bước hành động:** Thiết lập thành quy trình định kỳ **mỗi tháng một lần**: Khảo sát → Sửa → Triển khai → Đo lường → Lặp lại.
 
-- Bước #2: Tìm ra giải pháp khắc phục. Để khởi đầu nhanh hơn, hãy xin feedback từ chính những khách hàng đã sử dụng sản phẩm thành công bất chấp lỗi đó. 
+##### **6. Kêu Gọi Hành Động (`Call to Action`) → Nói Cho Họ Biết Mua Gì Tiếp Theo**
 
-- Bước #3: Sử dụng feedback đó để cải thiện sản phẩm. 
+![Khách hàng mua thêm và nâng cấp từ gói nhỏ lên gói lớn ($ → $)](../../assets/images/100m-leads/04-13-13.png)
 
-- Bước #4: Trao phiên bản mới cho một nhóm nhỏ khách hàng (những người đang gặp khó khăn với bản cũ). 
+Nếu sản phẩm của bạn tuyệt vời, họ sẽ muốn nữa. Bạn phải thỏa mãn nhu cầu mua của họ — nếu không họ vẫn sẽ mua… *từ người khác*. Đừng để chuyện đó xảy ra. Bán tiếp cho họ: hoặc sản phẩm mới, hoặc nhiều hơn thứ họ vừa mua. Càng có nhiều thứ để mua, họ càng có nhiều thứ để giới thiệu bạn bè.
 
-- Bước #5: Thu thập vòng feedback tiếp theo. Nếu bạn đã giải quyết được vấn đề ban đầu, hãy tung ra cho toàn bộ khách hàng. Nếu chưa, hãy quay lại bước #2. 
+Trong một công ty giảm cân chúng tôi quen, nhiều khách không hề giới thiệu bạn bè cho gói đầu phễu — nhưng khi mua gói cao cấp hơn, họ lại nhiệt tình giới thiệu chính gói đắt đó! Đa số doanh nghiệp chỉ ám ảnh `Front-End Offer` rồi bỏ bê `Back-End Offer`, khiến khách rụng dần. Khách đã rời đi thì làm sao giới thiệu được nữa?
 
-Bước #6: Chuyển sang vấn đề phổ biến tiếp theo và lặp lại quy trình. Hãy làm điều này mãi mãi. 
+> **Bước hành động:** Đối xử với mỗi khách như thể lần đầu bán cho họ. Đảm bảo `Offer` tiếp theo hấp dẫn hơn `Offer` đầu. Gợi ý họ mua thêm sau mỗi chiến thắng lớn.
 
-**Hành động cần làm:** Không ngừng hoàn thiện sản phẩm. Khảo sát. Thay đổi. Triển khai. Đo lường. Lặp lại. Tôi chạy quy trình này mỗi tháng. Hãy biến nó thành một chu kỳ hằng tháng. Một sản phẩm đòi hỏi ít nỗ lực và sự hy sinh hơn sẽ mang lại nhiều thiện cảm hơn. Và nhiều thiện cảm hơn nghĩa là nhiều **referrals** hơn. 
+#### **Một Câu Hỏi Thống Trị Tất Cả**
 
-- **6. Kêu gọi hành động (Call To Action) → Nói cho họ biết phải mua gì tiếp theo:** Nếu bạn có một sản phẩm tuyệt vời, họ sẽ muốn nhiều hơn thế. Bạn phải thỏa mãn khao khát mua sắm của họ. Nếu không, họ vẫn sẽ mua thôi... nhưng là _từ một ai đó khác_. Đừng để điều đó xảy ra. Hãy bán hàng cho họ một lần nữa. Bạn có thể bán một sản phẩm mới hoặc bán thêm sản phẩm họ vừa mua. Dù theo cách nào, bạn cũng sẽ nhận thêm thiện cảm và kéo dài vòng đời khách hàng (**LTV**). Hơn thế nữa, họ càng mua nhiều sản phẩm, họ càng có nhiều thứ để giới thiệu cho bạn bè. 
+Hãy gói gọn cả 6 bước trên thành một bài tập tư duy để bàn với đội ngũ của bạn:
 
-Ví dụ, trong một công ty giảm cân mà chúng tôi biết, rất nhiều khách hàng đã giới thiệu bạn bè đến sản phẩm phễu (tier 1) của họ. Nhưng một số thì không. Điểm thú vị là, nhiều khách hàng không giới thiệu ở sản phẩm đầu, nhưng khi họ mua sản phẩm cao cấp hơn, họ lại sẵn sàng giới thiệu bạn bè vào sản phẩm đó! Thế nên bạn phải liên tục bán hàng. 
+*Bạn mất sạch toàn bộ khách hàng, chỉ còn lại đúng một người duy nhất. Các vị thần quảng cáo cấm bạn dùng Bộ tứ cốt lõi và tuyên bố:*
+- *Mọi khách hàng tương lai bắt buộc phải đến từ duy nhất vị khách này.*
+- *Vi phạm luật, chúng tôi sẽ hủy diệt doanh nghiệp của bạn và mọi doanh nghiệp bạn lập ra mãi mãi.*
 
-Theo kinh nghiệm của tôi, mọi người thường quá ám ảnh với các **Front-end Offer** (Sản phẩm đầu phễu). Điều đó hoàn toàn dễ hiểu. Nhưng rồi họ lại bỏ bê phần **Back-end** (Sản phẩm sau phễu) _và thế là khách hàng rơi rụng dần_. Những khách hàng đã rời bỏ sản phẩm thì gần như không bao giờ giới thiệu ai cả—vậy nên hãy tiếp tục bán hàng để giữ chân họ. 
+Ca khó thật! Nhưng câu hỏi vẫn còn đó: **bạn sẽ đối xử với vị khách này thế nào?** Bạn sẽ làm gì để trải nghiệm giá trị tới mức họ rủ toàn bộ bạn bè tới? Quy trình `Onboarding` sẽ ra sao? Bạn sẽ chọn kiểu khách hàng nào? Nghĩ kỹ, viết ra giấy — *sự sống còn của doanh nghiệp phụ thuộc vào nó* — rồi… *làm ngay đi :)*
 
-**Hành động cần làm:** Hãy đối xử với mọi khách hàng như thể đây là lần đầu tiên bạn bán hàng cho họ. Đảm bảo rằng ưu đãi tiếp theo của bạn phải hấp dẫn hơn ưu đãi đầu tiên. Nhắc nhở họ mua thêm sau mỗi chiến thắng lớn. Có nhiều thứ để mua đồng nghĩa với có thêm cơ hội gia tăng giá trị. Nhiều giá trị hơn nghĩa là nhiều thiện cảm hơn. Và nhiều thiện cảm hơn sẽ mang lại, bạn đoán đúng rồi đấy, nhiều **referrals** hơn. 
+Giờ thì, bạn muốn biết cách kiếm *thậm chí nhiều* `Referrals` hơn nữa không? → **Hãy mở lời xin.**
 
-###### <u>Một Câu Hỏi Thống Trị Tất Cả</u> 
+---
 
-Hãy đúc kết sáu bước này thành một thử nghiệm tư duy. Tôi khuyến khích bạn thử áp dụng nó cùng với đội ngũ của mình. Nội dung như sau: 
+#### **`Referrals`: Hãy Mở Lời Xin (`Ask For Them`)**
 
-_Bạn đã mất sạch toàn bộ khách hàng ngoại trừ một người duy nhất. Các vị thần quảng cáo cấm bạn không được sử dụng bốn chiến lược cốt lõi (**core four**) và ra sắc lệnh:_ 
+Sao doanh nghiệp lại có quá ít lời giới thiệu so với tiềm năng? Vì họ **chẳng bao giờ mở lời xin**. Khách hàng cũng như mọi khán giả khác: họ chỉ biết phải làm gì nếu bạn nói rõ cho họ biết.
 
-_-Tất cả khách hàng tương lai bắt buộc phải đến từ duy nhất một vị khách này._ 
+Tôi đã thử *rất nhiều* chiến lược `Referral`. Đa số thất bại, cho tới khi tôi ngộ ra: **xin giới thiệu chỉ hiệu quả khi bạn thiết kế nó như một `Offer`.** Lời giới thiệu chỉ tuôn chảy khi bạn cho thấy *giá trị khách hàng nhận được khi rủ bạn bè*. Hai case study nhanh:
 
-_-Nếu vi phạm các điều khoản, chúng tôi sẽ hủy diệt doanh nghiệp của bạn, và mọi doanh nghiệp khác mà bạn bắt đầu, cho đến vĩnh tận thế._
+- **`Case Study #1` — Dropbox:** Tặng dung lượng miễn phí cho cả khách hàng *lẫn* người bạn được giới thiệu. Chương trình lan truyền bùng nổ và giúp họ **tăng trưởng gấp 39 lần trong 15 tháng**.
 
-Đen đủi thật. Nhưng câu hỏi đặt ra là: bạn sẽ đối xử với khách hàng này ra sao? Bạn sẽ làm gì để trải nghiệm của họ giá trị đến mức họ muốn giới thiệu cho tất cả bạn bè? Họ cần đạt được những kết quả gì? Quy trình chào đón khách hàng (**onboarding**) của họ sẽ thế nào? Bạn sẽ chọn tệp khách hàng nào? Hãy suy nghĩ về điều đó. Viết ra giấy. _Sự sống còn của doanh nghiệp bạn phụ thuộc vào nó._ Rồi sau đó… _hãy làm ngay đi :)_
+![Giao diện chương trình giới thiệu viral của Dropbox: Tặng thêm dung lượng miễn phí lên tới 16 GB cho cả người mời lẫn người được mời](../../assets/images/100m-leads/04-13-14.png)
 
-Hãy hành động như thể các "thần linh quảng cáo" có thể tước đoạt bốn đặc quyền cốt lõi (**core four**) của bạn bất cứ lúc nào. Chẳng mấy chốc, bạn sẽ nhận ra mình chẳng còn lựa chọn nào khác ngoài việc gia tăng giá trị để nhận được nhiều lượt giới thiệu (**referral**) hơn từ khách hàng.
+- **`Case Study #2` — PayPal:** Tặng \$10 tiền tín dụng cho cả khách hàng *lẫn* bạn bè họ mời. Trong 2 năm họ chạm mốc `1,000,000` người dùng; 6 năm sau đạt `100,000,000` người dùng — và tới giờ vẫn còn dùng.
 
-Bây giờ, sau khi đã nắm được phần đó, bạn có muốn biết làm thế nào để nhận được _thậm chí nhiều_ lượt giới thiệu hơn nữa không? → Hãy cất lời xin họ.
+#### **Bảy Cách *Xin* Lời Giới Thiệu (`Seven Ways To Ask For Referrals`)**
 
-###### **Giới thiệu: Hãy chủ động cất lời xin**
+Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đãi*, *phần thưởng là gì*, và *cách mở lời*. Dưới đây là bảy tổ hợp hiệu quả nhất với tôi:
 
-Bạn có biết tại sao các doanh nghiệp lại có quá ít lượt giới thiệu so với tiềm năng thực tế của họ không? Vì họ chẳng bao giờ chịu mở lời xin. Khách hàng của bạn, cũng giống như bất kỳ đối tượng khán giả nào khác, chỉ biết phải làm gì khi bạn nói cho họ biết.
+1. **Ưu đãi một chiều (`One-Sided Referral Benefit`):** Tôi thà trả tiền cho khách hàng còn hơn nộp cho nền tảng quảng cáo. Trả đúng mức `CAC` trung bình cho người giới thiệu *hoặc* người bạn.
+   - *Ví dụ:* Giả sử `CAC = $200`. Nhờ khách hiện tại giới thiệu nhóm ba bên trực tiếp (cuộc gọi, SMS hoặc email) — không chỉ đưa tên và số điện thoại. Làm ngay lúc mới mua. Khi bạn họ đăng ký, viết séc `\$200` cho người giới thiệu **HOẶC** giảm ngay `\$200` cho người bạn. Cách này cực hợp với các cặp vợ chồng (luôn hỏi tới vợ/chồng và tặng chiết khấu hộ gia đình).
 
-Nói thật, tôi đã thử _rất nhiều_ chiến lược giới thiệu. Hầu hết đều thất bại. Và tôi đã vật lộn cho đến khi ngộ ra một chân lý: Xin giới thiệu chỉ hiệu quả khi bạn coi nó như một **Core Offer** (Gói ưu đãi cốt lõi). _Khách hàng chỉ chịu giới thiệu khi bạn cho họ thấy giá trị mà bạn bè của họ nhận được._ Để tôi kể cho bạn nghe hai case study nhanh để thấy sức mạnh của việc chủ động xin giới thiệu:
+2. **Ưu đãi hai chiều (`Two-Sided Referral Benefits`):** Chính là cách Dropbox và PayPal dùng. Chia `CAC` cho cả hai bên: một nửa cho người giới thiệu (tiền mặt hoặc tín dụng), một nửa cho người bạn (giảm giá). Cả hai cùng hưởng lợi!
+   - *Ví dụ:* Bán gói `\$500`, `CAC = $200`. Mỗi người bạn được mời, khách nhận `\$100` tiền mặt và người bạn được giảm `\$100` khi đăng ký (tối đa 3 người bạn). Cực kỳ hiệu quả với doanh nghiệp địa phương của tôi.
 
-<u>Case Study #1: Dropbox tặng dung lượng lưu trữ miễn phí cho khách hàng</u> _đồng thời_ tặng dung lượng miễn phí cho những người bạn mà họ giới thiệu. Chương trình này đã lan truyền chóng mặt và giúp họ <u>bùng nổ doanh số gấp 39 lần trong vòng mười lăm tháng.</u>
+> **Mẹo chuyên gia (`Pro Tip`): Chạy Quảng Cáo Trả Phí Hoàn Toàn Miễn Phí (`Run Your Paid Ads For Free`)**
+>
+> Trong các doanh nghiệp dịch vụ của chúng tôi, chỉ cần **hỏi xin lời giới thiệu ngay khi khách vừa ký hợp đồng**, chúng tôi đều đặn thu về thêm **`25%–30%` lượt đăng ký từ `Referrals`**. Nghĩa là cứ chạy quảng cáo chốt `100` khách thì có thêm `25–30` khách nữa từ giới thiệu. Vì chúng tôi luôn vận hành trên mức `LTGP:CAC > 3:1`, dòng tiền từ khách giới thiệu thường *trả sạch tiền quảng cáo* (và còn dư!). Thế là xong!
 
-<u>Case Study #2: Paypal tặng 10 USD tín dụng cho khách hàng</u> _và_ 10 USD cho những người bạn được giới thiệu. Trong vòng hai năm, chương trình này đã giúp họ đạt mốc một triệu người dùng, và sáu năm sau, họ chạm mốc 100 triệu người dùng. Cho đến nay, họ vẫn đang áp dụng nó.
+3. **Xin giới thiệu ngay lúc mua hàng (`Ask Right When They Buy`):** Trên hợp đồng hoặc trang thanh toán, hỏi luôn tên và số điện thoại của người mà họ muốn *đồng hành cùng*. Cho họ thấy *chính họ* sẽ đạt kết quả tốt hơn khi làm cùng bạn bè.
+   - *Ví dụ:* Một nhân viên bán hàng mới vào công ty trong danh mục của tôi phá sạch mọi kỷ lục bán vé sự kiện. Tôi gọi hỏi bí quyết thì cậu ấy nhún vai: *“Em làm y hệt mọi người thôi. Em chỉ hỏi thêm là họ muốn dẫn ai đi cùng, rồi nhờ họ giới thiệu.”* **Một nửa doanh số của cậu ấy đến từ giới thiệu.** Đơn giản vậy mà chẳng ai chịu làm.
+   - *Câu thoại mẫu:* *“Những ai tham gia chương trình cùng một người quen thường đạt kết quả gấp 3 lần. Anh/chị nghĩ mình có thể cùng tham gia với ai nào?”*
 
-Vậy làm thế nào để khai thác tốc độ tăng trưởng lan truyền tương tự trong các doanh nghiệp nhỏ của chính chúng ta? Hãy làm những gì họ đã làm. Hãy cất lời xin.
+> **Mẹo chuyên gia (`Pro Tip`): Đừng Hỏi “Có Không”, Hãy Hỏi “Là Ai” (`Not “If” But “Who”`)**
+>
+> Một khi người đó đã là khách hàng, hãy mở lời trực tiếp hơn. **Đừng hỏi *LIỆU* họ có quen ai không — hãy hỏi *HỌ* quen ai.**
 
-###### <u>Bảy Cách Để</u> _<u>Xin</u>_ <u>Giới Thiệu</u>
+4. **Dùng lời giới thiệu làm con bài đàm phán (`Negotiation Chip`):** Nếu khách muốn trả `\$400` thay vì giá niêm yết `\$500`, hãy giảm giá **đổi lại** một tin nhắn giới thiệu ba bên tới 3 người bạn. Bạn hoàn toàn hợp đạo đức khi tính giá khác vì đã thay đổi điều khoản giao dịch.
+   - *Ví dụ:* *“Tôi không giảm dưới \$500 được, nhưng nếu bây giờ bạn nhắn nhóm giới thiệu tôi với vài người bạn, tôi sẵn sàng xóa ngay khoản phí khởi tạo đó.”*
+   - *Nếu khách trả đủ giá phát hiện ra:* *“Đúng rồi — Stacy được giảm \$100 vì chị ấy giới thiệu 3 người bạn. Tôi rất vui lòng tặng bạn \$100 nếu bạn giới thiệu 3 người. Bạn đang nghĩ tới ai nào?”* (Đôi bên cùng có lợi!)
 
-Một chương trình giới thiệu gồm có ba thành phần: cách bạn trao ưu đãi, phần thưởng ưu đãi là gì, và cách bạn ngỏ lời. Thay vì đưa ra hàng trăm biến thể có thể hiệu quả hoặc không, đây là bảy tổ hợp đã mang lại kết quả tốt nhất cho tôi:
+5. **Sự kiện giới thiệu (`Referral Events`):** Kéo dài 1–4 tuần, trao điểm, tiền mặt, tín dụng hoặc đơn giản là sự vinh danh cho người rủ thêm bạn. Hãy dùng số liệu chứng minh lợi ích thiết thực khi làm cùng người khác. Các tên chương trình tôi hay dùng:
+   - *“Dắt-bạn-cùng-tham-gia” (`Bring-a-friend`)*
+   - *“Thử thách Vợ/Chồng” (`Spouse Challenge`)*
+   - *“Bạn đồng hành kỷ luật” (`Accountability Buddy`)*
+   - *“Thử thách Huấn luyện viên” (`Coach Challenge` — chia đội giữa nhân sự và khách hàng).*
 
-- 1) <u>Quyền lợi giới thiệu một chiều (One-Sided): Thà tôi trả tiền cho khách hàng còn hơn là ném tiền cho các</u> nền tảng quảng cáo. Hãy chi trả khoản chi phí để có được một khách hàng (**CAC** - Chi phí có được khách hàng) cho chính người giới thiệu hoặc người bạn được giới thiệu. Hãy chắc chắn họ nhận thức rõ về ưu đãi này.
+6. **Chương trình giới thiệu liên tục (`Ongoing Referral Programs`):** Thay vì chạy đợt ngắn hạn, hãy nhắc tới lợi ích của việc làm cùng người khác *mọi lúc mọi nơi* — trong nội dung miễn phí, tiếp cận trực tiếp và quảng cáo trả phí. Một người bạn của tôi áp dụng và tăng **`33%` tổng lượt đăng ký** (`250,000` trên `1,000,000` vé sự kiện ảo đến từ `Referral`!).
 
-Ví dụ: Hãy tưởng tượng bạn mất 200 USD để có được một khách hàng mới. Hãy yêu cầu khách hàng hiện tại thực hiện một lời giới thiệu ba bên trực tiếp với một người bạn – thông qua cuộc gọi, tin nhắn SMS hoặc email. Không chỉ là một cái tên và một dãy số. Ngoài ra, hãy yêu cầu họ làm điều đó ngay tại thời điểm mua hàng… đừng chần chừ. Sau đó, hãy viết cho họ một tấm séc trị giá 200 USD khi bạn bè của họ đăng ký <u>HOẶC giảm ngay 200 USD cho người bạn đó.</u>
+7. **Phần thưởng giới thiệu có thể mở khóa (`Unlockable Referral Bonuses`):** Tặng quyền lợi cho người 1) giới thiệu bạn và 2) để lại đánh giá chứng thực (`Testimonial`): đặc quyền VIP, khóa học, huy hiệu/địa vị, quà tặng thương hiệu, gói hỗ trợ cao cấp, tặng thêm giờ dịch vụ… Rất hợp nếu bạn không thích chi tiền mặt (và có thể tặng cho *cả hai bên* với chi phí thấp).
 
-Ví dụ: Cách này cực kỳ hiệu quả với các cặp vợ chồng vì cả hai đều nhận được quyền lợi. Hãy luôn hỏi về vợ/chồng của họ và áp dụng chiết khấu theo hộ gia đình.
+#### **Giới Hạn Duy Nhất Là Trí Sáng Tạo Của Bạn**
 
-- 2) <u>Quyền lợi giới thiệu hai chiều (Two-Sided): Đây là những gì Dropbox và PayPal</u> đã sử dụng. Chúng ta trả khoản **CAC** cho cả hai bên. Một nửa dành cho người giới thiệu (bằng tiền mặt hoặc điểm tín dụng) và nửa còn lại dành cho người bạn (bằng điểm tín dụng). Bằng cách này,
+Đây là cách kết hợp các chiến thuật trên thành một chương trình giới thiệu sát thủ:
 
-###### _cả hai đều có lợi._
+Tặng mỗi khách hàng một **thẻ quà tặng trị giá bằng `1/3` giá chương trình**, ghi hạn dùng trong **7–14 ngày** để ép họ hành động ngay. Thay vì nói *“tham gia đi được giảm \$2,000”*, họ sẽ nói: *“Tôi có thẻ quà tặng \$2,000 này, bạn lấy không? Để không thì phí lắm.”* Vị thế của người giới thiệu tăng vọt, và món quà trông lớn hơn hẳn! Bạn vẫn kết hợp nhắn nhóm ba bên kèm ảnh chụp thẻ quà tặng *có viết sẵn tên người bạn* để tăng tính cá nhân hóa *(nháy mắt)*.
 
-Ví dụ: Chúng tôi bán các chương trình trị giá 500 USD. Chi phí để có một khách hàng là 200 USD. Với mỗi người bạn được giới thiệu, chúng tôi tặng khách hàng 100 USD tiền mặt, đồng thời giảm 100 USD học phí cho người bạn đó khi họ đăng ký. Áp dụng tối đa cho 3 người bạn. Cách này mang lại hiệu quả cực kỳ cao cho các doanh nghiệp địa phương của tôi.
+*Tái bút:* Bạn thậm chí có thể **bán thẻ quà tặng đó với giá giảm `90%`** làm quà mua tặng (chỉ dành cho bạn bè của khách hàng). Người giới thiệu trông như vừa tặng món quà cực đắt, còn bạn thì được trả tiền để có khách hàng mới!
 
-- 3) <u>Xin giới thiệu ngay tại thời điểm mua hàng: Ngay trên hợp đồng bán hàng hoặc trang thanh toán (**Funnel**), hãy yêu cầu họ cung cấp một vài tên và số điện thoại của những người mà họ muốn trải nghiệm điều này cùng</u>. Hãy cho họ thấy rằng _chính họ_ sẽ đạt được kết quả tốt hơn khi tham gia cùng một người bạn.
+> **Mẹo chuyên gia (`Pro Tip`): Tặng Đúng Thứ Liên Quan Tới Thứ Bạn Bán (`Match The Thing You Give With The Thing You Sell`)**
+>
+> Nếu không muốn chi tiền mặt, hãy chọn phần thưởng giới thiệu **khớp với sản phẩm cốt lõi** của bạn. Ví dụ: bán áo thun thì tặng áo thun miễn phí — vì phần thưởng sẽ hút đúng người thích áo thun và dễ thành khách hàng trả tiền *(đó là lý do thẻ quà tặng hiệu quả đến vậy)*. Ngược lại, làm dịch vụ CNTT mà tặng áo thun phiên bản giới hạn thì chưa chắc hút đúng khách cần dịch vụ CNTT đâu!
 
-Ví dụ: Tôi có một nhân viên bán hàng mới gia nhập một trong những công ty trong danh mục đầu tư của tôi và phá vỡ mọi kỷ lục bán hàng cho một sự kiện sắp diễn ra. Chúng tôi chẳng hiểu chuyện gì đang xảy ra. Thế là tôi gọi điện ngay cho cậu ấy – _cậu đang làm cách nào mà bán được nhiều vé hơn tất cả những người khác vậy?_ Cậu ấy nhún vai và nói: "Em làm y hệt mọi người thôi. Chỉ là em luôn chắc chắn hỏi xem họ muốn dẫn ai đi cùng. Sau đó nhờ họ giới thiệu giúp em." <u>Một nửa doanh số của cậu ấy đến từ giới thiệu. Quả là đơn giản, thế mà</u> <u>chẳng ai chịu làm.</u>
+#### **Kết Luận Chương 13**
 
-Mẫu câu thoại gợi ý: _Những người tham gia chương trình của chúng tôi cùng với một ai đó thường có xu hướng đạt kết quả gấp 3 lần. Bạn có thể cùng tham gia chương trình này với ai nào?_
+`Referrals` không phải một mẹo quảng cáo “làm cho xong”. **Đó là cả một triết lý kinh doanh** — và bắt đầu từ chính bạn.
 
-- 4) <u>Biến lời giới thiệu thành công cụ đàm phán: Hơn thế nữa, bạn có thể xin</u> giới thiệu như một cách để thương lượng mức giá thấp hơn. Nói cách khác, nếu ai đó muốn trả 400 USD trong khi giá niêm yết của bạn là 500 USD, bạn có thể cho họ mức chiết khấu _đổi lại_ bằng việc họ giới thiệu ba người bạn. Bạn hoàn toàn có quyền đưa ra mức giá khác cho cùng một sản phẩm/dịch vụ một cách hợp đạo đức, bởi vì bạn đã thay đổi các điều khoản bán hàng.
+Rốt cuộc, giới thiệu luôn là một *rủi ro* với khách hàng: họ đặt cược uy tín của mình với bạn bè. Họ chỉ chịu giới thiệu khi lợi ích nhận được vượt trội hơn rủi ro làm rạn nứt tình bạn. Vì thế ta **tăng lợi ích** bằng ưu đãi (7 cách xin giới thiệu) và **giảm rủi ro** bằng thiện chí (6 cách trao thêm giá trị).
 
-Ví dụ: “Tôi không thể giảm giá thấp hơn 500 USD được, nhưng nếu ngay bây giờ bạn thực hiện một tin nhắn giới thiệu ba bên cho một vài người bạn của mình, tôi rất sẵn lòng xóa bỏ khoản phí khởi tạo đó.”
+Cho đi nhiều hơn nhận lại và bạn sẽ chẳng bao giờ đói khách. Để giữ đúng góc nhìn, tôi luôn tự nhắc mình: ***Tôi được trả công vào ngày mai cho giá trị tôi tạo ra hôm nay.***
 
-Và để giải quyết một câu hỏi mà bạn chưa kịp thắc mắc – nếu một khách hàng mua giá gốc phát hiện ra bạn đã giảm giá cho người khác (tôi từng gặp trường hợp này rồi), đây là tất cả những gì bạn cần nói: _“Đúng vậy – Stacy được giảm 100 USD vì cô ấy đã giới thiệu ba người bạn. Tôi rất sẵn lòng tặng bạn 100 USD nếu bạn giới thiệu cho tôi ba người bạn. Bạn đang nghĩ đến ai nào?”_ Họ sẽ tự lùi bước hoặc họ sẽ đưa cho bạn ba cái tên. Cả hai cùng có lợi (Win-win).
+#### **Việc Cần Làm Ngay (`Action Items`)**
 
-- 5) <u>Sự kiện giới thiệu (Referral Events): Nơi mọi người nhận được điểm thưởng, điểm tín dụng, tiền mặt hoặc thậm chí là quyền khoe khoang</u> khi giới thiệu bạn bè trong một khung thời gian cụ thể. Các sự kiện giới thiệu thường kéo dài từ một đến bốn tuần. Bất cứ khi nào tổ chức những sự kiện này, hãy thuyết phục tất cả mọi người về 
+Xác định tỷ lệ `Referral` và tỷ lệ rời bỏ (`Churn`) hiện tại làm mốc gốc. Triển khai 6 bước “trao thêm giá trị” để tích lũy thiện chí. Sau đó tận dụng nguồn thiện chí ấy bằng một hoặc nhiều chiến thuật trong 7 cách xin giới thiệu.
 
-lợi ích của việc làm việc cùng người khác. Hãy sử dụng một số số liệu thống kê (nội bộ hoặc bên ngoài) để cho thấy tỷ lệ thành công cao và lợi ích ích kỷ khi rủ thêm bạn bè tham gia. Tôi thường dùng những cái tên như:
+#### **Tiếp Theo…**
 
-Chương trình khuyến mãi “Dắt-bạn-cùng-vào”
+Giờ chúng ta cần tìm cách nhân rộng đội ngũ. Nghe giống hệt việc gọi tên ứng viên tiềm năng, cho thấy giá trị khi gia nhập đội ngũ, rồi mời họ ứng tuyển… Khoan, nghe quen quen nhỉ? Thật sự đấy: nếu muốn xây một cỗ máy `$100M Leads`, thắt dây an toàn vào — **chương giá trị nhất cuốn sách sắp bắt đầu: Nhân sự (`Employees`).**
 
-Chương trình khuyến mãi “Thử thách Vợ chồng”
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Bài Học Bổ Sung — Bão Khách Hàng Giới Thiệu (`Customer Referral Frenzy`)**
+>
+> Nếu bạn muốn đào sâu thêm các cách khai thác nguồn khách hàng có đòn bẩy cao nhất và lợi nhuận lớn nhất này, tôi đã làm sẵn một khóa đào tạo miễn phí dành riêng cho bạn tại: **Acquisition.com/training/leads**. Và như thường lệ, quét mã QR ngay bên dưới nếu ngại gõ phím!
 
-Chương trình khuyến mãi “Cạ cứng đồng hành”
+![Quà tặng miễn phí: Customer Referral Frenzy tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-13-15.png)
 
-Chương trình khuyến mãi “Thử thách Huấn luyện viên” nơi bạn tạo ra các đội nhóm gồm nhân viên và khách hàng của mình. Cách này cực kỳ hiệu quả trong các doanh nghiệp theo mô hình huấn luyện (**coaching**).
-
-- 6) <u>Chương trình giới thiệu liên tục (Ongoing Referral Programs): Thay vì chạy một chương trình giới thiệu</u> có thời hạn, bạn hãy nhắc đi nhắc lại về lợi ích của việc làm mọi thứ cùng người khác mọi lúc mọi nơi. Hãy nghĩ đến: nội dung miễn phí (**content**), chiến dịch tiếp cận (**outreach/cold outreach/warm outreach**), quảng cáo trả phí (**paid ads**), v.v. Sau khi một người bạn của tôi áp dụng cách này, anh ấy đã chứng kiến lượng đăng ký _tổng thể_ tăng vọt 33%. Để dễ hình dung, anh ấy có 1.000.000 khách hàng mua vé tham dự sự kiện ảo của mình và 250.000 người trong số đó đến từ giới thiệu… cách này thực sự có hiệu quả.
-
-- 7) <u>Phần thưởng giới thiệu có thể mở khóa (Unlockable Referral Bonuses): Hãy tạo ra các phần thưởng cho những người 1)</u> giới thiệu và 2) để lại lời chứng thực (**testimonial**). Một số ví dụ: Mở khóa các đặc quyền VIP, các khóa học, token, địa vị, khóa đào tạo, quà lưu niệm (**merchandise**), cấp độ dịch vụ, hỗ trợ cao cấp, thêm giờ phục vụ, v.v.
-
-Phần thưởng giới thiệu có thể mở khóa hoạt động cực kỳ hiệu quả nếu bạn không thích trả bằng tiền mặt. Những phần thưởng này cũng có thể dành cho _cả hai bên_ nếu bạn muốn (vì chi phí của chúng thấp hơn tiền mặt). Hãy ghé thăm phần **Lead Magnet** để lấy thêm một số cảm hứng. Như thường lệ, ưu đãi càng điên rồ bao nhiêu, càng nhiều người giới thiệu bấy nhiêu. Nếu bạn muốn họ giới thiệu, hãy tạo ra một ưu đãi hấp dẫn đến mức họ sẽ là kẻ ngốc nếu từ chối.
-
-###### **Bạn Chỉ Bị Giới Hạn Bởi Sự Sáng Tạo Của Chính Mình**
-
-Đây là diện mạo khi bạn kết hợp một vài chiến lược trên thành một chương trình khuyến mãi giới thiệu đỉnh cao (killer **offer**).
-
-Hãy tặng mọi người một thẻ quà tặng trị giá bằng một phần ba chi phí chương trình của họ. Hãy bảo họ có thể tặng nó cho một người bạn nếu người đó đăng ký tham gia cùng họ. Đặt thời hạn cho thẻ quà tặng này trong vòng từ bảy đến mười bốn ngày kể từ ngày bạn phát hành—điều này sẽ ép họ phải sử dụng nó. Thao tác này giúp người giới thiệu nâng cao vị thế khi họ tặng quà cho bạn bè. Thay vì nói: *"Này, tham gia chương trình của tôi đi, được giảm 2.000 đô-la đấy"*, họ sẽ nói: *"Tôi có thẻ quà tặng trị giá 2.000 đô-la này. Bạn có muốn lấy không? Tôi để không thì phí."* Cách này khiến món quà trở nên có giá trị hơn rất nhiều đối với cả họ lẫn bạn.
-
-Bạn vẫn có thể áp dụng chiến thuật giới thiệu qua tin nhắn nhóm ba bên (three-way introduction) với cách này. Sau đó, hãy nhắn tin kèm một hình ảnh chụp chiếc thẻ quà tặng. Điểm cộng lớn nếu bạn viết sẵn tên người bạn lên đó trước khi gửi ảnh. Nó sẽ tạo cảm giác được cá nhân hóa và cho bạn một cái cớ hoàn toàn hợp lý để hỏi tên bạn của khách hàng *(nháy mắt)*.
-
-Tái bút — Bạn cũng có thể bán những chiếc thẻ quà tặng này với mức giảm giá 90% dưới dạng quà tặng có thể mua được (chỉ dành riêng cho bạn bè của khách hàng). Người giới thiệu trông giống như họ vừa vung tay quá trán, còn bạn thì vừa có khách hàng mới lại vừa có tiền đút túi. <u>Tôi khó mà nghĩ ra cách nào kiếm tiền nào tốt hơn thế.</u> Một lần nữa, giới hạn duy nhất chính là sự sáng tạo của bạn.
-
-###### **Kết luận**
-
-Giới thiệu khách hàng (Referrals) không phải là một phương pháp quảng cáo mà bạn chỉ cần "làm cho xong". Nó không phải là một mẹo vặt hay một thủ thuật đơn lẻ (dù chúng ta đã học vài chiêu như thế). _Đó là cả một cách làm kinh doanh_. Và nó bắt nguồn từ chính _bạn_.
-
-Rốt cuộc, việc giới thiệu luôn tiềm ẩn rủi ro đối với khách hàng. Họ đang đánh cược _sự uy tín_ của mình với bạn bè _với hy vọng_ sẽ ghi điểm nhiều hơn bằng cách giới thiệu một thứ hay ho (sản phẩm/dịch vụ của bạn). Vì vậy, khách hàng _chỉ_ giới thiệu khi họ nghĩ rằng bạn bè của họ rất dễ có được một trải nghiệm tuyệt vời. Nói cách khác, khi những lợi ích họ nhận được cá nhân hóa vượt trội hơn rủi ro làm sứt mẻ mối quan hệ với bạn bè. Do đó, chúng ta gia tăng lợi ích cho cả họ lẫn bạn bè của họ bằng các ưu đãi, đồng thời giảm thiểu rủi ro bằng cách bồi đắp thiện cảm (chứng minh rằng chúng ta luôn giữ chữ tín). Và chúng ta làm điều đó bằng cách áp dụng sáu cách gia tăng giá trị cho khách hàng. 
-
-Đừng hiểu lầm ý tôi nhé, việc bồi đắp thiện cảm tự thân nó đã làm rất tốt việc mang lại giới thiệu rồi. Nhưng nếu chúng ta thông minh—mà chúng ta đúng là như vậy—thì chúng ta sẽ tận dụng triệt để nguồn thiện cảm đó để nhận về nhiều lượt giới thiệu hơn nữa bằng cách áp dụng bảy cách ngỏ lời xin giới thiệu. Phù!
-
-Thế nên, hãy cho đi nhiều hơn nhận lại và bạn sẽ chẳng bao giờ phải lo đói kém. _Đây là cách chúng ta đối xử với khách hàng_. Làm được điều này, bạn có thể kiếm tiền từ _thiện cảm_ mãi mãi. Để giữ cho góc nhìn luôn đúng đắn, tôi luôn tự nhắc nhở bản thân rằng: _Tôi được trả công vào ngày mai cho giá trị tôi tạo ra ngày hôm nay._
-
-###### **Hành động ngay**
-
-Xác định tỷ lệ giới thiệu (referral percentages) và tỷ lệ khách hàng rời bỏ (churn percentages) để làm mốc cơ sở (baseline). Triển khai sáu bước “trao giá trị” để xây dựng thiện cảm. Sau đó, tận dụng nguồn thiện cảm đó bằng cách áp dụng một hoặc nhiều hơn trong bảy cách xin giới thiệu.
-
-Tiếp theo nào…
-
-Bây giờ chúng ta phải tìm cách mở rộng quy mô đội ngũ. Có vẻ như chúng ta sẽ phải lên tiếng gọi mời các đồng đội tiềm năng, cho họ thấy giá trị của việc gia nhập đội ngũ, rồi sau đó ngỏ lời mời họ tham gia. Chờ đã… nghe quen quen nhỉ. Nhưng nói thật đấy, nếu bạn thực sự muốn xây dựng một cỗ máy tạo Leads trị giá 100 triệu đô-la, hãy thắt dây an toàn vào. Chương Đắt Giá Nhất trong cuốn sách này sắp xuất hiện rồi—đó là _nhân sự_ (employees). Thật đấy, đây không phải là một chương nhàm chán đâu, và bạn sẽ cực kỳ cần họ nếu muốn kiếm được _số tiền lớn_.
-
-_<u>OceanofPDF.com</u>_
-
+![Mã QR truy cập khóa đào tạo miễn phí Customer Referral Frenzy tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-09.png)

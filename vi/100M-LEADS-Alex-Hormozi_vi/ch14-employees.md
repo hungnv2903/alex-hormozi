@@ -5,210 +5,197 @@ summary: Tuyển dụng bằng Bộ tứ cốt lõi nội bộ, đào tạo theo
 group: 'Phần IV: Xây dựng đội ngũ mang Leads về cho bạn (Get Lead Getters)'
 ---
 
-###### **#2 Nhân sự**
+### **Chương 14: `#2` Nhân Sự (`Employees`)**
 
-_“Muốn đi nhanh hãy đi một mình, muốn đi xa hãy đi cùng nhau” - Tục ngữ Châu Phi_
+*“Muốn đi nhanh thì đi một mình. Muốn đi xa thì đi cùng nhau.”* — Tục ngữ châu Phi
 
-_Tháng 6 năm 2021._
+![Vị trí hiện tại: Nhân sự (Employees) — Nhóm thứ hai trong 4 nhóm Lead Getters](../../assets/images/100m-leads/04-14-00.png)
 
-_Giám đốc kinh doanh mới lên tiếng_, “Tôi biết là chúng ta lại không đạt mục tiêu đề ra, nhưng tôi không nghĩ chúng ta cần phải thay đổi gì đâu, quý này chúng ta sẽ đạt được thôi.”
+*Tháng 6 năm 2021.*
 
-Những ánh mắt đảo quanh phòng và nhìn về mọi hướng trừ hướng của tôi. Khoảng lặng đủ lâu để trợ lý điều hành đánh dấu mục đó đã thảo luận xong và chuyển sang vấn đề tiếp theo. Bảo sao chúng ta trượt mục tiêu Cold Outreach trong hai quý liên tiếp… chẳng ai dám đứng lên chỉ trích sự thất bại này cả. _Gì chứ, giờ chúng ta lại tin vào câu “quá tam ba bận” chắc?_
+*Giám đốc kinh doanh mới lên tiếng:* *“Tôi biết là chúng ta lại không đạt mục tiêu đề ra, nhưng tôi không nghĩ cần thay đổi gì đâu. Quý này chắc chắn sẽ đạt thôi.”*
 
-“Khoan đã,” tôi nói. Giờ thì _tất cả mọi người_ đều nhìn chằm chằm về phía tôi. “Tôi muốn biết lý do tại sao chúng ta trượt mục tiêu này trong hai quý liên tiếp. Tôi biết đội ngũ của mình có khả năng bán hàng—vậy nên nếu chúng ta muốn chốt được nhiều đơn hơn thông qua Cold Outreach, thì chúng ta _phải_ thực hiện nhiều chiến dịch Cold Outreach hơn. Vấn đề nằm ở đâu?”
+Những ánh mắt liếc ngang dọc khắp phòng, tránh né hướng tôi. Khoảng lặng kéo dài vừa đủ để cô trợ lý điều hành đánh dấu xong hạng mục và chuẩn bị chuyển sang chủ đề khác. Thảo nào chúng tôi trượt mục tiêu tiếp cận lạnh (`Cold Outreach`) hai quý liền… chẳng ai dám mổ xẻ thất bại cả. *Gì vậy, giờ lại trông chờ “quá tam ba bận” chắc?*
 
-“Cứ mỗi bốn tuần là chúng ta lại mất đi một nhân sự,” giám đốc kinh doanh đáp. _À há._
+*“Khoan đã,”* tôi nói. Giờ thì *cả phòng* quay sang nhìn tôi. *“Tôi muốn biết vì sao mình trượt mục tiêu hai quý liên tiếp. Tôi biết đội mình bán được hàng — nên muốn tăng doanh số từ `Cold Outreach` thì cứ làm `Cold Outreach` nhiều hơn. Vấn đề nằm ở đâu?”*
 
-“Được rồi… Tại sao tỷ lệ rời bỏ (churn) của chúng ta lại cao thế?”.
+*“Cứ bốn tuần là chúng ta lại mất một nhân sự,”* giám đốc kinh doanh đáp. *À há.*
 
-“Tôi cũng đang thắc mắc điều đó, nhưng bộ phận Nhân sự (HR) bảo rằng tỷ lệ nghỉ việc của vị trí này thực chất vẫn thấp hơn mức trung bình của ngành,” anh ta tiếp lời, “Nhưng khổ nỗi, cứ vừa tuyển và đào tạo xong một người thì lại có một người khác cuốn gói ra đi.”
+*“Được rồi… Sao tỷ lệ nghỉ việc (`Churn`) của ta lại cao thế?”*
 
-Tôi thấy Giám đốc HR gật đầu đồng tình. _Bắt đầu vào đúng trọng tâm rồi đấy._
+*“Tôi cũng thắc mắc y vậy, nhưng Nhân sự (`HR`) bảo tỷ lệ nghỉ việc ở vị trí này vẫn thấp hơn mức trung bình ngành,”* anh ta nói tiếp. *“Khổ nỗi cứ tuyển và đào tạo xong một người thì lại có một người khác nghỉ.”*
 
-“OK, vậy vấn đề nằm ở khâu tuyển dụng,” tôi nói. “Thế tình hình tuyển dụng hiện tại thế nào?”
+Tôi thấy Giám đốc Nhân sự gật đầu đồng tình. *Gần chạm đúng chỗ rồi đấy.*
 
-“Cứ bốn ứng viên mà HR gửi sang thì chúng ta nhận được một người.”
+*“OK, vậy vấn đề nằm ở khâu tuyển dụng,”* tôi nói. *“Tình hình tuyển dụng cụ thể thế nào?”*
 
-“Vậy nếu họ nghỉ việc nhanh như lúc chúng ta tuyển, mà anh lại chỉ nhận có 1 trong 4 người, nghĩa là mỗi tuần anh chỉ tuyển được vỏn vẹn một ứng viên thôi à?”
+*“Cứ bốn ứng viên `HR` chuyển sang thì chúng tôi nhận được một người.”*
 
-“Vâng, đại loại thế.” _Sắp chạm đích rồi._
+*“Nếu họ nghỉ nhanh ngang tốc độ ta tuyển, mà anh chỉ nhận 1 trên 4, tức là mỗi tuần anh chỉ kéo về nổi cỡ một ứng viên thôi sao?”*
 
-“Hiểu rồi.” Giờ tôi quay sang nhìn Giám đốc HR, “Quy trình sàng lọc diễn ra thế nào vậy?”
+*“Vâng, khoảng đó.”* *Sắp tới đích rồi.*
 
-“Cứ mười cuộc phỏng vấn sàng lọc thì chúng ta chọn được một ứng viên đạt chuẩn, đại khái thế ạ,” cô ấy đáp.
+*“Hiểu rồi.”* Tôi quay sang Giám đốc `HR`: *“Thế còn khâu sàng lọc?”*
 
-“Tức là chúng ta phải tốn tới _bốn mươi_ cuộc phỏng vấn mới kiếm được một nhân viên tuyến đầu (frontline worker) có tay nghề thấp ư?”
+*“Cứ mười buổi phỏng vấn sàng lọc thì chúng tôi chọn được một ứng viên đạt chuẩn, đại khái thế ạ.”*
 
-“Chắc là vậy rồi.” _Bingo._
+*“Vậy là ta tốn tới **bốn mươi** cuộc phỏng vấn mới tuyển được một nhân viên tuyến đầu tay nghề cơ bản?”*
 
-“Được rồi, chúng ta phải thay đổi cách làm ngay,” tôi nói. “Chúng ta đang bị tắc nghẽn ở khâu phỏng vấn một-đối-một. Hãy chuyển sang phỏng vấn nhóm và tìm kiếm những nhân tố 'nổi bật, máu lửa' ở đó. Đẩy tất cả những người còn lại có đạo đức làm việc và kỹ năng giao tiếp cơ bản sang đội ngũ sales. Phần còn lại chúng ta có thể đào tạo sau. Thống nhất nhé?” Cả đội đồng loạt gật đầu.
+*“Chắc là vậy rồi.”* *Trúng phóc!*
 
-Trong vòng sáu tuần, tốc độ tuyển dụng đã vượt xa tỷ lệ nghỉ việc. Doanh số từ Cold Outreach của chúng ta cũng tăng trưởng tương ứng. Đến cuối quý, doanh số bán hàng qua Cold Outreach đã tăng gấp đôi và chiếm hơn một nửa tổng doanh số của công ty.
+*“Được rồi, ta phải đổi cách làm ngay,”* tôi nói. *“Ta đang bị tắc nghẽn ở khâu phỏng vấn 1-đối-1. Chuyển sang **phỏng vấn nhóm**, lọc mấy người bất ổn ra ở đó thôi. Đẩy tất cả những ai có thái độ làm việc tốt và kỹ năng giao tiếp cơ bản sang đội sales. Phần còn lại ta đào tạo được hết. Thống nhất nhé?”* Cả đội gật đầu.
 
-Vấn đề hoàn toàn không nằm ở phương pháp Cold Outreach, kỹ năng, hay Core Offer của chúng ta. Đơn giản là chúng ta không có đủ người _thực hiện_ Cold Outreach mà thôi.
+Trong vòng sáu tuần, tốc độ tuyển dụng vượt xa tốc độ nghỉ việc. Doanh số `Cold Outreach` tăng vọt theo đúng nhịp ấy. Cuối quý, doanh số từ `Cold Outreach` **tăng gấp đôi** và chiếm hơn một nửa tổng doanh số toàn công ty.
 
-***
+Vấn đề hoàn toàn không nằm ở phương pháp, kỹ năng hay `Offer`. Chúng tôi chỉ thiếu **người** *thực hiện* `Cold Outreach` mà thôi.
 
-Nếu bạn áp dụng các phương pháp trong cuốn sách này, bạn sẽ thấy lượng Leads tương tác (engaged leads) đổ vào doanh nghiệp của mình nhiều hơn. Nhiều Leads tương tác hơn đồng nghĩa với việc có nhiều khách hàng hơn. Nhưng khi bạn phát triển, khối lượng công việc cũng sẽ phình to theo. Đến một lúc nào đó, nó sẽ vượt quá sức xử lý của bất kỳ cá nhân đơn lẻ nào. Và bạn có thể giải quyết bài toán quá tải công việc _bằng cách tuyển thêm người làm_. Tóm lại, để quảng cáo nhiều hơn, bạn sẽ cần nhiều nhân sự hơn. Và chương này sẽ chỉ cho bạn cách nhân viên làm việc, tại sao họ lại giúp bạn trở nên giàu có, cách để chiêu mộ họ, và phương pháp tôi dùng để biến họ thành những cỗ máy săn Leads thực thụ.
+---
 
-###### **Cách nhân viên làm việc**
+Nếu áp dụng các phương pháp trong cuốn sách này, bạn sẽ thấy lượng `Engaged Leads` ồ ạt đổ vào doanh nghiệp. Nhiều `Leads` hơn nghĩa là nhiều khách hàng hơn. Nhưng khi bạn lớn lên, khối lượng công việc cũng phình to theo — tới một lúc nào đó sẽ vượt quá sức gánh của bất kỳ cá nhân đơn lẻ nào. Cách giải bài toán quá tải cho một người chính là **có thêm nhiều người cùng làm.** Tóm lại, muốn quảng cáo nhiều hơn, bạn cần nhiều nhân sự hơn. Chương này sẽ chỉ cho bạn cách nhân sự vận hành, vì sao họ giúp bạn giàu có bền vững, cách tuyển họ, và phương pháp tôi dùng để biến họ thành những `Lead Getters` thực thụ.
 
-Nhân viên săn Leads (Lead-getting employees) là những người làm việc trong doanh nghiệp của bạn, được bạn đào tạo để mang về các Leads. Họ mang lại Leads cho bạn bằng chính xác cách mà bạn từng dùng để tự kiếm Leads lúc ban đầu. Họ có thể chạy Paid Ads, họ có thể tạo và đăng Content, và họ có thể thực hiện Outreach. Họ có thể làm bất kỳ hình thức quảng cáo nào _mà bạn huấn luyện cho họ_. Vì vậy, có nhiều nhân viên săn Leads hơn đồng nghĩa với việc doanh nghiệp sẽ có nhiều Leads tương tác hơn. Nó cũng đồng thời giảm bớt khối lượng công việc mà _chính bạn_ phải tự tay làm để kiếm Leads. Vừa có nhiều Leads hơn lại vừa nhọc ít đi? Đăng ký ngay và luôn! Nhưng khoan đã… Đừng vội mừng thế…
+#### **Cách Nhân Sự Vận Hành**
 
-Đừng hiểu lầm ý tôi nhé — _nhân viên vẫn tạo ra việc làm_. Chỉ là họ ngốn ít thời gian và công sức hơn so với việc bạn tự mình ôm đồm mọi thứ. Theo kinh nghiệm của tôi, nếu bạn đánh đổi 40 giờ tự làm lấy bằng 4 giờ quản lý, bạn sẽ tiết kiệm được 36 giờ lao động. Quá đỉnh. Và phần tuyệt vời nhất là, bạn có thể lặp đi lặp lại màn đổi chác này. Bạn có thể đổi 200 giờ làm việc mỗi tuần lấy 20 giờ quản lý. Sau đó, bạn giao lại 20 giờ quản lý ấy cho một người quản lý cấp trung, kẻ mà bạn chỉ mất 4 giờ mỗi tuần để dẫn dắt. Cuối cùng, bạn chỉ mất vỏn vẹn 4 giờ làm việc để thu về 200 giờ tìm kiếm **Leads** (khách hàng tiềm năng). Bùm.
+Nhân sự kéo `Leads` là những người làm việc trong công ty bạn, được bạn đào tạo để kiếm `Leads` thay bạn — bằng đúng những cách bạn từng tự làm lúc ban đầu. Họ có thể chạy quảng cáo, sản xuất & đăng nội dung, hoặc làm tiếp cận trực tiếp. Họ làm được bất kỳ hoạt động quảng cáo nào **bạn huấn luyện cho họ**. Thế nên càng nhiều nhân sự kéo `Leads`, doanh nghiệp càng có nhiều `Engaged Leads` — đồng thời *bạn* càng phải tự tay làm ít đi. Vừa nhiều `Leads` vừa nhàn hơn? Tuyệt quá còn gì! Nhưng khoan… đừng vội mừng thế…
 
-<u>Điểm mấu chốt: Nhân viên tạo nên một cỗ máy kinh doanh vận hành trơn tru và tự động</u> phát triển _mà không cần có mặt bạn_.
+Đừng hiểu lầm — **quản lý nhân sự vẫn tốn công.** Chỉ là tốn *ít* thời gian và công sức hơn hẳn so với tự mình ôm hết mọi thứ. Theo kinh nghiệm của tôi, đổi **40 giờ tự làm** lấy **4 giờ quản lý** là bạn đã lãi **36 giờ**. Tuyệt vời! Và cái hay nhất là bạn lặp lại thương vụ đó mãi được: đổi **200 giờ làm/tuần** lấy **20 giờ quản lý**; rồi giao lại 20 giờ quản lý đó cho một quản lý cấp trung — người bạn chỉ mất **4 giờ/tuần** để dẫn dắt. Cuối cùng, bạn bỏ đúng **4 giờ/tuần** để thu về **200 giờ kéo `Leads`**. Bùng nổ!
 
-###### **Tại sao nhân viên lại giúp bạn giàu lên?**
+> **Điểm mấu chốt:** Nhân sự giúp tạo nên một doanh nghiệp vận hành trơn tru và tự lớn lên ***mà không cần có mặt bạn.***
 
-_Để doanh nghiệp có thể tự chạy mà không cần bạn, bắt buộc phải có người khác thay bạn điều hành nó._
+#### **Vì Sao Nhân Sự Giúp Bạn Giàu Có Bền Vững**
 
-<u>Kịch bản #1:</u> Giả sử bạn đang sở hữu một doanh nghiệp đem lại doanh thu 5.000.000 USD mỗi năm và 2.000.000 USD lợi nhuận. Đổi lại, để bỏ túi số lợi nhuận đó, bạn phải cày cuốc đầu tắt mặt tối 24/7. Nói cách khác, bạn chẳng khác nào đang làm một cỗ máy làm thuê lương cao. Nhưng cứ cho là bạn thích đâm đầu vào việc 24 tiếng một ngày đi, và chấp nhận viễn cảnh công ty sẽ ra ra bã nếu bạn dám bén mảng đi nghỉ mát. Dù sao thì đi nghỉ mát cũng là bọn loser (kẻ thua cuộc) thôi (đùa tí *khụ* mà chắc gì đã đùa…). Vẫn còn một yếu tố cực kỳ quan trọng khác mà chúng ta phải nhìn nhận…
+![So sánh giữa Bạn làm việc kiệt sức (80 giờ/tuần, tài sản chỉ có tiền mặt) và Bạn giàu có (10 giờ/tuần, thu nhập giữ nguyên + $10,000,000 giá trị cổ phần)](../../assets/images/100m-leads/04-14-01.png)
 
-Đúng là bạn kiếm được kha khá tiền, nhưng doanh nghiệp của bạn _chẳng có giá trị quái gì._ Nếu công ty chỉ sinh ra tiền khi có mặt bạn ở đó, thì nó sẽ là một _khoản đầu tư tồi tệ đối với bất kỳ ai khác._ Nghe có vẻ chưa to tát lắm đúng không? Vậy hãy thử nhìn sang một kịch bản khác xem sao.
+*Muốn doanh nghiệp chạy mà không cần bạn, phải có người khác vận hành nó.*
 
-<u>Kịch bản #2:</u> Doanh nghiệp của bạn vẫn đạt mức doanh thu 5.000.000 USD và 2.000.000 USD lợi nhuận y như thế. Nhưng có một sự khác biệt cực kỳ lớn: Doanh nghiệp tự vận hành _mà không cần bạn_. Việc này mang lại hai lợi ích cực kỳ vòm họng. Một là, nó biến một cỗ máy làm thuê rủi ro thành một tài sản có giá trị lớn. Và hai là, nó giúp bạn trở nên giàu có _hơn rất nhiều_. Cụ thể như sau:
+**Kịch bản `#1`:** Giả sử doanh nghiệp của bạn đạt doanh thu **`$5,000,000`/năm** và lợi nhuận **`$2,000,000`/năm**. Đổi lại, bạn phải cày ngày cày đêm. Thực chất, bạn chỉ đang có một *công việc lương rất cao*. Cứ cho là bạn chấp nhận làm quần quật và biết rõ công ty sẽ toang ngay nếu bạn đi nghỉ mát (mà nghỉ mát cũng chỉ dành cho kẻ thua cuộc thôi — đùa tí *khụ* chắc vậy…). Vẫn còn một sự thật quan trọng hơn nhiều:
 
-Thứ nhất, bạn lấy lại được thời gian của chính mình. Bạn có thể dùng khoảng thời gian đó để tái đầu tư vào doanh nghiệp, thâu tóm các công ty khác, hoặc xách mông đi tận hưởng những chuyến nghỉ mát đáng nguyền rủa của mình. Thứ hai, bạn giàu lên trông thấy vì lúc này doanh nghiệp của bạn _đã thực sự có giá trị trong mắt người khác_. Bạn đã biến một khoản _Liability_ (tiêu sản/gánh nặng) cứ kè kè bám lấy bạn thành một _Asset_ (tài sản) mà bạn hoàn toàn có thể dựa vào.
+Đúng là bạn kiếm được kha khá tiền, nhưng **doanh nghiệp của bạn chẳng đáng giá bao nhiêu cả.** Nếu công ty chỉ đẻ ra tiền khi có mặt bạn, nó là một *khoản đầu tư tồi* với bất kỳ ai khác. Nghe lúc này có vẻ chưa sao, nhưng hãy xem kịch bản thứ hai:
 
-Nếu bạn đang nắm giữ một tài sản đẻ ra hàng triệu đô la _mà không cần sự hiện diện của bạn_, điều đó có nghĩa là người khác cũng có thể sử dụng nó để kiếm hàng triệu đô la _mà không cần họ nhúng tay vào_. Nói cách khác, doanh nghiệp của bạn lúc này đã trở thành một _khoản đầu tư ngon ăn._ Khi đó, các nhà đầu tư đang săn lùng tài sản — chẳng hạn như <u>Acquisition.com</u> — sẽ sẵn sàng mua lại một phần hoặc toàn bộ công ty từ tay bạn. Và khoản lợi nhuận 2.000.000 USD/năm của bạn, đặc biệt nếu nó vẫn đang tăng trưởng đều đặn, hoàn toàn có thể được định giá lên tới 10.000.000 USD+ _ngay tại thời điểm này_. Như vậy, doanh nghiệp của bạn đã phóng vọt từ mức giá trị gần như _bằng không_ lên con số 10.000.000 USD. Tóm lại, việc học cách giao việc cho người khác có thể tạo ra cú hích trị giá 10.000.000 USD cho tổng tài sản ròng của bạn. Quá đáng để học hỏi phải không nào?
+**Kịch bản `#2`:** Doanh nghiệp vẫn đạt **`$5,000,000` doanh thu** và **`$2,000,000` lợi nhuận**. Khác biệt duy nhất: **nó tự chạy *không cần bạn*.** Điều này tạo ra hai phép màu: biến một công việc rủi ro thành một tài sản giá trị, và giúp bạn **giàu lên gấp bội.**
 
-Nhắc lại một câu: _Bạn làm giàu từ những gì mình làm ra. Bạn trở nên giàu có từ những gì mình sở hữu_. Và tôi đã phải mất cả nhiều năm trời mới ngộ ra chân lý này, bởi vì cách đây chưa lâu lắm…
+Thứ nhất, bạn **lấy lại thời gian** để tái đầu tư vào công ty, mua thêm doanh nghiệp khác hoặc tận hưởng kỳ nghỉ mát đáng ghét của mình. Thứ hai, bạn **giàu lên trông thấy** vì công ty lúc này *có giá trị thật trong mắt người mua*. Bạn đã biến một *tiêu sản (`liability`)* phụ thuộc vào mình thành một *tài sản (`asset`)* mà mình có thể dựa vào.
 
-###### **Mọi thứ tôi từng nghĩ mình biết về nhân viên hóa ra đều sai bét**
+Một tài sản kiếm ra hàng triệu đô *mà không cần bạn* nghĩa là người khác mua lại cũng kiếm ra hàng triệu đô *mà không cần họ*. Nó trở thành một **khoản đầu tư hấp dẫn**. Các quỹ đầu tư săn tài sản — chẳng hạn `Acquisition.com` — sẵn sàng mua lại một phần hoặc toàn bộ. Khoản lợi nhuận `$2,000,000`/năm đó (nhất là khi đang tăng trưởng) dễ dàng được định giá **`$10,000,000+` ngay lập tức**. Công ty đi từ gần như bằng `0` lên `$10,000,000`! Học cách để người khác làm thay bạn đã tạo nên cú nhảy **`$10,000,000`** cho tài sản ròng của bạn. Quá đáng để học đấy chứ!
 
-Đã bao giờ bạn nghe thấy những câu này chưa…
+Hãy luôn nhớ: ***Bạn kiếm tiền nhờ thứ mình làm ra. Bạn trở nên giàu có nhờ thứ mình sở hữu.*** Và tôi đã mất nhiều năm mới ngộ ra điều đó, vì mới trước đây thôi…
 
-_Muốn ăn phải lăn vào bếp._
+#### **Mọi Điều Tôi Từng Nghĩ Về Nhân Sự Đều Sai Bét**
 
-_Chẳng ai làm tốt bằng chính mình._
+Bạn đã từng nghe mấy câu này chưa?
 
-_Không ai có thể thay thế được tôi._
+- *Muốn việc xong chuẩn thì phải tự tay làm.*
+- *Chẳng ai làm được như tôi cả.*
+- *Không ai thay thế được tôi.*
 
-Tôi thì có đấy. Tôi từng nói tất cả những câu đó. Tôi từng sống trọn vẹn với tư duy đó. Trong suốt nhiều năm trời, mỗi khi tuyển được ai vào công ty, tôi đều đem năng lực của họ ra so đo với chính mình. Trong đầu tôi lúc nào cũng trực chờ suy nghĩ “mình chấp tất”. Kiểu như phải cố chứng tỏ bản thân là kẻ “có năng lực” hơn người. Ngay trước mặt đội ngũ của mình! Và chính niềm tin đó, cái phong cách “lãnh đạo” ngạo mạn đó, chưa bao giờ giúp tôi kiếm thêm được một xu nào.
+Tôi nghe rồi. Tôi nói rồi. Tôi từng *sống* theo đúng mấy câu đó suốt nhiều năm. Mỗi khi tuyển ai vào, tôi lại đem năng lực họ ra so với chính mình. Trong đầu tôi cứ như đang “đấu với họ”, cố chứng tỏ mình giỏi hơn — ngay trước chính đội ngũ của mình! Lối “lãnh đạo” đó chẳng bao giờ giúp tôi kiếm thêm được một xu nào.
 
-Trong kinh doanh — kiểu tư duy “không ai thay thế được tôi” và “muốn ăn phải lăn vào bếp” hoàn toàn không phải là sự thật… chúng là những lời ngụy biện. Đã có kẻ làm được những việc tương tự trước khi bạn xuất hiện. Và sẽ luôn có kẻ tiếp tục làm những phiên bản tương tự sau khi bạn rời đi. Dưới hình thức này hay hình thức khác — suy cho cùng, ai cũng có thể bị thay thế. Đó có thể là sự thay thế bởi nhiều người khác cộng lại, bởi công nghệ, hoặc theo thời gian, nhưng _tất cả mọi người_ đều có thể bị thay thế. Lời khuyên chân thành của tôi dành cho bạn: Hãy tự thay thế chính mình ngay khi còn có thể. Khi đó, bạn mới có thể vươn lên và trở nên hữu dụng ở một tầm cao khác. Rất nhiều kẻ đã ngộ ra điều này. Và bạn cũng thế.
+Trong kinh doanh, mấy câu *“không ai làm được trừ tôi”* hoàn toàn **sai sự thật**. Đã có người làm việc tương tự trước khi bạn ra đời, và sẽ có người tiếp tục làm nó sau khi bạn rời đi. Theo cách này hay cách khác — **ai cũng thay thế được**: bằng nhiều người, bằng công nghệ hoặc theo thời gian. Lời khuyên của tôi: *hãy tự thay thế mình càng sớm càng tốt* để dồn sức vào việc giá trị hơn ở nơi khác. Rất nhiều người đã làm được, và bạn cũng thế.
 
-Những ngày đầu khởi nghiệp, bất cứ khi nào mở công ty mới, tôi luôn tự nhủ mình có thể làm mọi thứ tốt hơn lũ nhân viên được tuyển vào. Kết quả là đội ngũ nhân sự của tôi lúc nào cũng trông giống một mớ hỗn độn gồm những kẻ ô hợp, chỉ biết làm _tạm ổn_ một trong hàng tá việc mà tôi có thể gánh vác. Cách đó giúp tôi cất cánh giai đoạn đầu, nhưng rồi tôi sập bẫy tự mãn khi nghĩ rằng mình tài giỏi hơn tất cả. Tôi cứ lặp đi lặp lại vòng luẩn quẩn: lúc thì tự mãn vỗ ngực vì mình hơn hẳn bọn chúng, lúc lại làu bàu cáu bết vì chúng chẳng làm được tích sự gì bằng mình. Và không hiểu sao, trong đầu tôi chưa từng lóe lên một suy nghĩ rằng: _chính tôi mới là đứa_ đã tuyển và đào tạo bọn chúng. Tôi đang lừa ai chứ? Thực tế phũ phàng gồm hai vế: Thứ nhất, tôi đéo có kỹ năng để đào tạo hay dẫn dắt một đội ngũ ra ngô ra khoai. Thứ hai, lúc đầu thì tôi quá nghèo, còn sau đó (khi có chút tiền) thì tôi lại quá keo kiệt để thuê những người giỏi hơn. Nói cách khác, lỗi chết tiệt đó hoàn toàn thuộc về _<u>tôi</u>_. Ôi vãi thật.
+Những ngày đầu mở công ty, tôi làm cái gì cũng giỏi hơn người mình tuyển. Cả đội hình trông như một nhóm ô hợp chỉ làm *tàm tạm* một phần nhỏ việc của tôi. Ban đầu cũng chạy được, nhưng rồi tôi sập bẫy tự mãn. Lúc thì đắc ý vì mình giỏi hơn họ, lúc lại cáu bẳn vì họ chẳng giỏi bằng mình — thế mà chẳng hiểu sao tôi không nhận ra **chính tôi là người tuyển và đào tạo họ!** Sự thật gồm hai vế: thứ nhất, tôi chẳng có kỹ năng đào tạo hay dẫn dắt đội ngũ; thứ hai, ban đầu tôi quá nghèo, rồi khi có chút tiền thì lại quá keo kiệt để thuê người giỏi hơn. Nói trắng ra: **lỗi hoàn toàn tại *tôi*.** Ôi trời ạ.
 
-Càng cố gắng ngoi lên cạnh tranh với nhân viên của mình, tôi càng bị phân tâm, và doanh nghiệp của tôi càng nát bét. Ừ thì tại thời điểm đó, _có thể_ tôi làm cái gì cũng giỏi hơn bất kỳ nhân viên nào của mình. Nhưng… tôi không thể làm _tất cả mọi thứ_ tốt hơn _tổng hợp tất cả_ nhân viên của mình được. Và khi tôi ngộ ra chân lý đó, tôi bắt đầu thay đổi tư duy về nhân sự:
+Càng cố hơn thua với nhân viên, tôi càng phân tâm và doanh nghiệp càng tệ đi. Đúng là lúc ấy *có thể* tôi làm **từng việc** giỏi hơn **từng người**, nhưng tôi không thể làm **tất cả mọi việc** giỏi hơn **tất cả mọi người cộng lại**. Ngộ ra điều đó, tôi đổi hẳn sang ba niềm tin mới về nhân tài:
 
-_‘Muốn việc được việc, hãy tìm một kẻ chịu bỏ toàn bộ thời gian ra để cày nó.’_
+- *“Muốn việc xong chuẩn, hãy để một người dành toàn bộ thời gian làm nó.”*
+- *“Nếu tôi làm được, chắc chắn có người khác làm giỏi hơn.”*
+- *“Ai cũng thay thế được — đặc biệt là tôi.”*
 
-_‘Nếu tôi làm được, chắc chắn người khác sẽ làm tốt hơn.’_
+Những niềm tin này không chỉ xây văn hóa lành mạnh hơn mà còn mang lại siêu lợi nhuận. Tin tưởng nhân viên thành công khiến thời gian và sự chú ý của *tôi* giá trị hơn gấp bội. Nếu người khác làm được, việc gì tôi phải làm? Nếu người khác đào tạo được họ, việc gì tôi phải làm? Rảnh tay học thêm kỹ năng lớn hơn trong khi đội ngũ giữ vững hậu phương — rõ ràng thông minh hơn nhiều!
 
-_‘Ai cũng có thể bị thay thế, đặc biệt là tôi.’_
+#### **Cách Tìm Ứng Viên Nhân Sự: Bộ Tứ Cốt Lõi Nội Bộ (`The Internal Core Four`)**
 
-Những niềm tin mới mẻ này về nhân sự không chỉ giúp tôi gầy dựng một văn hóa doanh nghiệp lành mạnh hơn, mà còn đi kèm với những nguồn lợi nhuận khổng lồ. Việc đặt trọn niềm tin vào sự thành công của nhân viên đã khiến thời gian và sự tập trung của _tôi_ trở nên _có giá trị hơn gấp bội_. Nếu người khác làm được, hà cớ gì tôi phải nhúng tay? Nếu người khác có thể đào tạo họ, hà cớ gì tôi phải tốn sức? Nếu tôi có thể học thêm những kỹ năng khác để scale-up doanh nghiệp trong khi đội ngũ đang giữ vững hậu phương, thì rõ ràng làm thế hợp lý hơn tỷ lần. Vậy thì triển thôi.
+Còn nhớ Bộ tứ cốt lõi (`Core Four`) chứ? Nó cũng dùng y hệt để tuyển nhân sự! Chỉ cần đổi khung nhìn từ *“nói cho khách hàng tiềm năng biết về sản phẩm”* sang *“nói cho ứng viên tiềm năng biết về cơ hội việc làm”*, nó lập tức trở thành thứ bạn đã rành rẽ. Có người lại gặp vấn đề ngược lại: tuyển người rất giỏi nhưng kiếm khách lại chật vật. Thực chất, **nhân viên cũng chỉ là những con người mà bạn cho biết về cơ hội của mình.** Thế nên cứ làm y hệt!
 
-###### **Cách tìm kiếm nguồn nhân sự (Employee Leads): Bộ tứ cốt lõi nội bộ (The Internal Core Four)**
+![So sánh song song Bộ tứ cốt lõi & Lead Getters bên ngoài (External — kiếm khách hàng) và bên trong (Internal — tuyển nhân sự)](../../assets/images/100m-leads/04-14-02.png)
 
-Còn nhớ bộ tứ cốt lõi **Core Four** chứ? Chuẩn rồi, chúng cũng phát huy tác dụng y hệt khi bạn đi tìm nhân viên đấy. Thử tưởng tượng mà xem. Bằng cách dịch chuyển lăng kính từ việc “cho khách hàng tiềm năng biết về sản phẩm của bạn” sang “cho nhân viên tiềm năng biết về cơ hội của bạn”, nó sẽ _lập tức_ biến thành một việc mà bạn đã nằm lòng cách làm. Trớ trêu thay, một số người lại mắc kẹt ở vế ngược lại — họ thừa sức tuyển nhân sự ngon lành nhưng lại chật vật trong việc kiếm khách hàng. Thực chất, _nhân viên cũng chỉ là những con người khác mà bạn cho họ biết về cơ hội của mình._ Thế nên, cứ cắm mặt làm y hệt thế thôi!
+*Hãy đặt hoạt động tuyển nhân sự cạnh hoạt động kiếm khách hàng — chúng là một!*
 
-_Hãy đồng bộ các bước hành động để săn lùng nhân sự với các bước hành động để kiếm khách hàng. Bản chất chúng là một!_
+| Kênh kiếm khách hàng (`Customers`) | Kênh tuyển nhân sự tương ứng (`Employees`) |
+|---|---|
+| `Warm Outreach` (Tiếp cận ấm) | Hỏi mạng lưới quen biết (`Asking Your Network`) |
+| `Cold Outreach` (Tiếp cận lạnh) | Chủ động săn ứng viên (`Recruiting`) |
+| `Post Content` (Đăng nội dung) | Đăng tin tuyển dụng (`Posting Job Openings`) |
+| `Paid Ads` (Quảng cáo trả phí) | Quảng cáo tin tuyển dụng (`Promoting Job Postings`) |
+| `Customer Referrals` (Khách hàng giới thiệu) | Nhân viên giới thiệu (`Employee Referrals`) |
+| `Affiliates` (Đối tác liên kết) | Hiệp hội, cộng đồng chuyên ngành (`Associations, Guilds, Listservs...`) |
+| `Agencies` (Đơn vị dịch vụ) | Công ty cung ứng nhân sự / `Headhunter` (`Staffing firms...`) |
+| `Employees` (Nhân sự) | Nhân sự (`Employees` — giữ nguyên) |
 
-###### **<u>Khách hàng (Customers) → Nhân viên (Employees)</u>**
+Khi cần thêm nhân tài, bạn cứ *quảng cáo* để tuyển. Cần nhiều hơn thì làm mạnh hơn. Giống như dựng quy trình hút khách ổn định, bạn cũng dựng được quy trình tuyển dụng ổn định — và bạn sẽ cần ***cả hai*** để `Scale`.
 
-Warm Outreach (Tiếp cận nóng) → Nhờ vờ người quen/Mạng lưới giới thiệu  
-Cold Outreach (Tiếp cận lạnh) → Săn đầu người/Tuyển dụng chủ động  
-Content (Nội dung) → Đăng bài tuyển dụng  
-Paid Ads (Quảng cáo trả phí) → Chạy quảng cáo tin tuyển dụng  
-Customer Referrals (Khách hàng giới thiệu) → Nhân viên giới thiệu (Employee Referrals)  
-Affiliates (Đối tác liên kết) → Các hội nhóm, hiệp hội, danh bạ chuyên ngành (Associations, Guilds, Listservs...)  
-Agencies (Đại lý/Agency) → Các công ty headhunter, dịch vụ nhân sự (Staffing firms...)  
-Employees (Nhân viên) → Nhân viên (giữ nguyên không đổi)
+#### **Cách Khiến Nhân Sự Kiếm `Leads` Cho Bạn: Mô Hình `3D`**
 
-Cách bạn tìm kiếm nhân sự (employee leads) và cách những nhân sự đó đi kiếm khách hàng (lead getters) có tư duy tương đương với cách bạn tìm kiếm khách hàng (customer leads) và các kênh kéo khách của họ. Thế nên, khi bạn cần tuyển nhân sự mới, bạn chỉ việc chạy quảng cáo (advertise) để tuyển. Cần nhiều hơn nữa? Thì làm mạnh tay hơn nữa. Cũng giống như việc xây dựng một hệ thống tạo khách hàng đáng tin cậy, bạn hoàn toàn có thể thiết lập một quy trình tuyển dụng nhân sự ổn định. Và bạn sẽ cần _<u>cả hai</u>_ nếu muốn scale (mở rộng quy mô).
+Giờ bạn đã tuyển một người và trả lương mỗi tháng. Tuyệt vời. Giờ hãy đảm bảo bạn thu hồi vốn *và có lãi thêm* càng nhanh càng tốt.
 
-###### **Cách Biến Nhân Viên Thành Cỗ Máy Kéo Khách (Leads) Cho Bạn** 
+Lưu ý: có những ứng viên đã biết sẵn cách kiếm `Leads`. Họ cực kỳ tuyệt vời — nhưng đương nhiên giá cũng cao hơn. Nếu mới khởi nghiệp, có thể bạn chưa đủ ngân sách thuê họ. Lựa chọn tốt thứ hai là **tự đào tạo**. May mắn thay, bạn đã cầm trọn cuốn sách kiếm `Leads` này trên tay. Tôi áp dụng mô hình **`3D`**: ***Document (Ghi chép) — Demonstrate (Làm mẫu) — Duplicate (Nhân bản).***
 
-Giờ thì bạn đã thuê một nhân sự ngốn chi phí của bạn mỗi tháng. Tuyệt vời. Hãy đảm bảo bạn thu hồi vốn nhanh nhất có thể, _và thậm chí lãi to_. 
+- **Bước Một — Ghi chép (`Document`):** *Tự tạo một bảng kiểm (`Checklist`).* Bạn đã biết cách làm rồi, giờ chỉ việc viết ra đúng từng bước bạn thực hiện. Càng tốt nếu có người quan sát đáng tin cậy ghi lại giúp, hoặc bạn tự quay màn hình mình làm ở nhiều ca/cách khác nhau rồi xem lại như người ngoài (khỏi đứt mạch làm việc). Viết xong checklist, hãy lôi ra ở ca tiếp theo và **chỉ làm đúng từng bước ghi trên đó**. Nếu làm theo đúng hướng dẫn của chính mình mà vẫn đạt điểm A+, bạn đã có *bản nháp đầu tiên*.
+- **Bước Hai — Làm mẫu (`Demonstrate`):** *Bạn làm trực tiếp trước mặt họ.* Y như bố mẹ dạy bạn buộc dây giày vậy. Ngồi xuống đi cùng họ qua từng bước trong checklist. Nếu họ ngắt lời hay cần chậm lại để hiểu, sửa ngay vào checklist. Thế là bạn có *bản nháp thứ hai*.
+- **Bước Ba — Nhân bản (`Duplicate`):** *Đến lượt họ làm trước mặt bạn.* Họ làm đúng theo checklist, còn bạn ngồi quan sát. Nếu checklist chuẩn, kết quả sẽ y hệt. Nếu checklist có lỗ hổng, bạn sẽ thấy ngay lập tức! Sửa checklist cho tới khi chuẩn, rồi cho họ lặp lại tới khi làm đúng. Làm được rồi là bạn chính thức có một `Lead Getter` thứ thiệt trên bảng lương. Chúc mừng!
 
-Lưu ý – một số người đang tìm việc đã sẵn sàng biết cách kiếm leads. Những người này đỉnh thật sự. Nhưng đổi lại, chi phí thuê họ cũng sẽ đắt đỏ hơn. Nếu bạn mới bắt đầu, có thể bạn chưa đủ ngân sách. Vậy lựa chọn tối ưu tiếp theo là: Đào tạo họ. May mắn thay, bạn đang nắm trong tay cả một cẩm nang chiến lược kéo khách. Việc tiếp theo là huấn luyện nhân viên cách bạn thực hiện các hoạt động kiếm leads đó. Tôi áp dụng một mô hình tư duy 3 chữ D cho việc đào tạo: _document (ghi chép tài liệu), demonstrate (thực thị mẫu), duplicate (sao chép quy trình)_. Nó hoạt động như thế này: 
+> **Mẹo chuyên gia (`Pro Tip`): Cho Nhân Sự Khoảng Thời Gian Ngắn Để Chứng Minh Năng Lực (`Give Short Windows`)**
+>
+> Đa số công việc quảng cáo cấp cơ sở không hề phức tạp — chúng đòi hỏi **bản lĩnh bền bỉ (`grit`)** hơn là kỹ năng cao siêu. Nếu bạn đã đào tạo một người bài bản mà sau **ba tuần** họ vẫn dưới kỳ vọng, hãy **cho nghỉ ngay**.
 
-**Bước Một - Ghi chép tài liệu (Document)** **_._** _<u>Bạn tạo một checklist (bảng kiểm công việc).</u>_ Bạn đã biết cách làm việc đó rồi. Giờ chỉ việc viết ra từng bước chính xác như cách bạn đang làm. Bạn cũng có thể nhờ những người quan sát đáng tin cậy theo dõi và ghi lại quy trình của bạn. Điểm cộng lớn nếu bạn tự quay lại cảnh mình làm việc theo nhiều cách và trong nhiều khung giờ khác nhau. Cách này giúp bạn xem lại chính mình _như một người quan sát_ thay vì phải ngắt quãng mạch làm việc để dừng lại ghi chú. Khi đã đưa mọi thứ vào checklist, hãy lôi nó ra trong ca làm việc tiếp theo và _chỉ_ làm theo đúng các bước đó. Bạn có làm được điểm A+ nếu _chỉ_ làm theo đúng _từng hướng dẫn của chính mình_ không? Nếu có, bạn đã có <u>bản thảo đầu tiên cho checklist công việc đó.</u> 
+Sau khi đào tạo vài nhân sự đầu tiên theo cách này, bạn sẽ gọt giũa hết mọi chỗ vấp và từ đó mọi chuyện trơn tru hơn hẳn. Thước đo rõ ràng nhất là: *nếu ngày mai bạn biến mất, một người lạ chỉ cầm đúng checklist của bạn có tạo ra kết quả tương tự được không?*
 
-**Bước Hai - Thực thị mẫu (Demonstrate)** : _<u>Bạn làm mẫu ngay trước mặt họ.</u>_ Giống như cách bố mẹ dạy bạn buộc dây giày vậy. Bạn ngồi xuống và dẫn dắt họ đi qua từng bước trong checklist. Việc này có thể mất chút thời gian tùy thuộc vào số bước cần thiết để hoàn thành công việc. Nếu họ ngắt lời, hoặc yêu cầu bạn làm chậm lại để hiểu một vấn đề nào đó, hãy điều chỉnh lại checklist ngay. Giờ thì bạn đã có <u>bản thảo thứ hai sẵn sàng để họ thực hành.</u> 
+##### **Một Số Lưu Ý Thực Chiến Khi Đào Tạo**
 
-**Bước Three - Sao chép (Duplicate)** : _<u>Đến lượt họ làm trước mặt bạn</u>_ <u>. Bây giờ là sân khấu của họ.</u> Họ sẽ làm theo đúng cái checklist mà bạn vừa thực hiện. Chỉ khác là lần này, họ là người làm, còn bạn là người quan sát. Chúng ta chỉ muốn họ _sao chép_ lại những gì chúng ta đã làm. Vì vậy, nếu checklist chuẩn, kết quả đầu ra sẽ y hệt. Còn nếu checklist có lỗ hổng – bạn sẽ nhận ra ngay lập tức! Hãy sửa lại checklist cho đến khi hoàn thiện. Sau đó, yêu cầu họ làm theo cho đến khi thuần thục. Và một khi họ đã làm chủ được nó _,_ bạn chính thức có một "thợ săn leads" thực thụ trong bảng lương của mình. Chúc mừng bạn! 
+- **Nếu họ làm sai hoặc lúng túng, lỗi ở hướng dẫn của chúng ta.** Nếu phải giải thích ý nghĩa một bước nghĩa là bước đó quá phức tạp — hoặc ta đã gộp nhiều bước làm một.
+- **Đừng lờ đi nếu họ cần giải thích dài dòng mới “hiểu”.** Bạn có thể tạm ép một checklist tệ chạy được khi tự mình đứng lớp, nhưng nó sẽ thành *ác mộng* khi người khác thay bạn đào tạo.
+- **Phân biệt giữa năng lực (`competence`) và hiệu suất (`performance`).** Họ biết chính xác phải làm gì nhưng *chưa giỏi ngay* — nghĩa là hướng dẫn ổn, chỉ cần **lặp lại thêm** (*chậm → mượt → nhanh*).
+- **Tập trung vào việc *làm đúng hướng dẫn* hơn là *ra kết quả ngay*.** Nếu họ làm đúng y hướng dẫn mà kết quả vẫn sai, bạn biết ngay *vấn đề nằm ở hướng dẫn* — thứ bạn kiểm soát hoàn toàn!
+- **Phản hồi ngay và khích lệ kịp thời.** Bước nào họ làm đúng, nói cho họ biết ngay. Làm sai cũng chẳng sao — đừng giật lại làm thay, chỉ dừng lại, lùi một bước và để họ làm lại. Chu kỳ phản hồi nhanh giúp học nhanh hơn.
+- **Nếu họ làm đúng từng chữ trong checklist mà vẫn sai kết quả**, *vẫn khen họ* vì đã tuân thủ hướng dẫn, rồi sửa ngay vào checklist tại chỗ.
+- **Tuyệt đối không trừng phạt khi đang đào tạo.** Học kỹ năng mới vốn đã áp lực rồi; hãy thưởng cho hành vi đúng để họ lặp lại nhiều hơn.
+- **Góp ý từng thứ một.** Đừng đổ một rổ lỗi vào người chưa từng làm việc đó bao giờ. Sửa một điểm, tập cho chuẩn, rồi mới qua điểm tiếp theo.
+- **Hễ hiệu suất sụt mạnh so với bình thường, hãy đào tạo lại cả đội.** Chắc chắn họ đã lỡ bỏ qua một bước quan trọng nào đó (thường vì không biết nó quan trọng). Tìm ra bước đó và thưởng cho ai tuân thủ nghiêm túc.
 
-Sau khi đào tạo vài nhân sự đầu tiên theo cách này, bạn sẽ mài giũa hết các điểm nghẽn của công việc đó và mọi thứ sẽ trơn tru như đi trên mây. Ít nhất là phần đào tạo sẽ nhàn tênh. Cứ nghĩ thế này nhé: Nếu ngày mai bạn biến mất, liệu một người lạ có thể đạt được kết quả giống như bạn nếu họ chỉ làm theo đúng checklist của bạn không? Đó chính là mức độ rõ ràng mà bạn cần hướng tới. 
+#### **Cách Tính Lợi Nhuận (`ROI`) Từ Nhân Sự Kéo `Leads`**
 
-###### <u>Một số lưu ý hữu ích về quá trình đào tạo:</u> 
+Trừ chi phí chạy quảng cáo trả phí, chi phí tiếp thị qua nhân sự (`Outreach`, `Content`…) gần như chính là **quỹ lương** bạn trả cho họ. Ta đơn giản hóa bằng cách so quỹ lương với số `Engaged Leads` họ mang về:
 
-- Góc nhìn chuẩn xác về phong cách đào tạo này là: _Nếu họ làm sai hoặc thấy bối rối, thì nghĩa là chúng ta đã hướng dẫn sai hoặc làm mọi thứ trở nên rắc rối._ Nếu chúng ta phải giải thích một bước nào đó có nghĩa là gì, thì bước đó quá phức tạp. Hoặc tệ hơn, rất có thể chúng ta đang gộp nhiều bước vào làm một. 
+- **Tổng quỹ lương / Tổng `Engaged Leads` = Chi phí mỗi `Engaged Lead`.**
+  - *Ví dụ:* `$100,000 / 1,000 Leads = $100` mỗi `Engaged Lead`.
+- Nếu cứ 10 `Engaged Leads` chốt được 1 khách hàng → **`CAC = $1,000`.**
+  - `($100 / Lead) × (10 Leads / khách) = $1,000 CAC`.
+- Nếu mỗi khách có `LTGP = $4,000` → **`LTGP:CAC = 4:1`.**
+  - `($4,000 LTGP) / ($1,000 CAC) = 4:1`.
 
-- Nếu họ chỉ tỏ ra “hiểu bài” sau khi nghe bạn giải thích dài dòng hoặc phải làm mẫu nhiều lần, thì một lần nữa, chúng ta còn nhiều việc phải làm đấy. Các chủ doanh nghiệp phớt lờ điều này sẽ liên tục vướng vào các rắc rối kinh niên trong khâu đào tạo. Và một lời khuyên chân thành: Bạn có thể ép một chiếc checklist tồi tệ hoạt động tạm bợ, nhưng nó sẽ biến thành một cơn _ác mộng_ khi có người khác thay bạn nhận trách nhiệm đào tạo. 
+*Ví dụ thực tế:* Lúc tôi viết cuốn sách này, `Acquisition.com` thu khoảng **`30,000` `Engaged Leads` mỗi tháng** — không chạy `Paid Ads`, không làm `Cold Outreach`. Đội ngũ sản xuất nội dung ngốn khoảng **`$100,000`/tháng tiền lương**. Tức mỗi `Engaged Lead` tốn khoảng **`$3.33`** (`$100,000 / 30,000`). Chúng tôi thu về lớn hơn `$3.33` rất nhiều trên mỗi `Lead`, nên cực kỳ có lãi. Bạn áp dụng y chang công thức này cho mọi kênh quảng cáo.
 
-- Có sự khác biệt rõ rệt giữa năng lực (competence) và hiệu suất thực thi (performance). Nói cách khác, họ có thể biết chính xác phải làm gì nhưng _vẫn chưa làm giỏi được ngay_ . Nếu rơi vào trường hợp này, hướng dẫn của bạn không có vấn đề gì cả, _họ chỉ cần luyện tập thêm mà thôi._ Mượn một ví dụ từ thế giới thể hình – hãy nhớ khẩu quyết: “làm chậm rồi làm mượt rồi làm nhanh”. Bạn chẳng cần thay đổi điều gì sất, họ chỉ cần thêm reps (số lần lặp lại) thôi. 
+##### **Cách Xác Định Nên Tập Trung Vào Nhóm Nhân Sự Nào**
 
-- _Hãy tập trung vào khả năng tuân thủ hướng dẫn của nhân viên hơn là việc họ đạt được kết quả đúng hay sai._ Điều này cực kỳ quan trọng, bởi vì nếu bạn huấn luyện nhân viên bám sát hướng dẫn… thì họ sẽ làm theo hướng dẫn. Và nếu họ làm đúng hướng dẫn mà kết quả vẫn sai… _thì bạn biết chắc chắn là do hướng dẫn có vấn đề_. Quá tuyệt. Bạn sẽ kiểm soát mọi thứ dễ dàng hơn rất nhiều. 
+Như đã học ở Chương 11 (`Paid Ads` Phần II): nếu `CAC` nằm trong khoảng **`3x` mức trung bình ngành**, bạn đang làm *đủ tốt* — hãy dồn lực tăng **`LTGP`**. Nếu `CAC` vượt quá `3x` trung bình ngành, bạn đang dính lỗi **bán hàng (`Sales`)** hoặc **quảng cáo (`Advertising`)**. Chẩn đoán bằng đúng một câu hỏi:
 
-###### kiểm soát mọi thứ dễ dàng hơn rất nhiều. *(Lưu ý: giữ nguyên dòng ngắt quãng định dạng Markdown nếu có)*
+*“Những `Engaged Leads` của tôi có đúng vấn đề tôi giải quyết và có đủ tiền chi trả không?”*
 
-- Mỗi khi họ hoàn thành một bước thành công – _hãy cho họ biết họ đã làm đúng_ . Nếu họ thích được khen, hãy cứ khen ngợi họ! Còn nếu họ lỡ ngớ ngẩn làm sai, không sao cả. Đó là lý do vì sao chúng ta cần đào tạo. Đừng có nhào vô làm thay khi họ mắc lỗi – hãy đơn giản là dừng lại, lùi lại một bước, và để họ thử lại từ đầu. Chu kỳ phản hồi nhanh (fast feedback cycles) sẽ giúp con người ta học hỏi _nhanh hơn_. 
+- **Không** → Họ chưa đạt chuẩn → **lỗi quảng cáo**.
+- **Có**, nhưng:
+  - Họ vẫn mua đều nhưng số lượng chưa đủ → **lỗi quảng cáo**.
+  - Họ đạt chuẩn nhưng không chịu mua → **lỗi bán hàng (`Sales`)**.
 
-- Nếu họ làm theo hướng dẫn một cách _chính xác_ mà vẫn ra kết quả sai – hãy cứ khen ngợi họ vì đã tuân thủ đúng chỉ dẫn. Khen xong, hãy quay lại sửa ngay vào checklist tại chỗ. 
+Đừng sa thải nhân viên sales khi bạn đang lỗi quảng cáo; và cũng đừng sa thải nhân sự quảng cáo khi bạn đang lỗi sales! Về cốt lõi, chỉ cần gom *tổng mọi chi phí thu hút một khách hàng* lại: miễn là nó không vượt quá **`1/3` lợi nhuận gộp trọn đời (`LTGP`)**, bạn đang ở vị thế rất khỏe.
 
-- Tuyệt đối tránh các hình phạt hay chế tài dưới bất kỳ hình thức nào khi họ làm sai trong quá trình đào tạo. Quy tắc ngầm là – thưởng cho những điều tuyệt vời mà bạn muốn họ lặp lại, họ sẽ làm nhiều hơn. Việc học một kỹ năng mới đã đủ áp lực rồi, chúng ta không cần phải chồng chất thêm gánh nặng làm gì. 
+#### **Kết Luận Chương 14**
 
-- Rất khó để sửa chữa nhiều lỗi cùng lúc _khi ai đó chưa từng làm việc đó trước đây_. Hãy đưa ra phản hồi từng bước một. Mỗi lần chỉ góp ý một điểm duy nhất. Luyện tập cho đến khi họ làm chuẩn. Sau đó, mới chuyển sang bước tiếp theo. 
+Mục tiêu của chương này là **xoay chuyển góc nhìn** của bạn. Công việc của bạn là quảng cáo và bán tầm nhìn công ty — cả công khai lẫn riêng tư, cho cả **nhân sự** lẫn **khách hàng**. Làm tốt việc đó, bạn sẽ không thể cản nổi.
 
-- Bất cứ khi nào có sự sụt giảm nghiêm trọng về hiệu suất làm việc thông thường, hãy đào tạo lại đội ngũ. Họ đã bỏ sót một bước quan trọng trong quy trình (thường là vì họ không biết nó quan trọng). Một khi bạn đã tìm ra bước đó, hãy thưởng cho mọi người vì đã tuân thủ nó từ nay về sau. 
+Tôi tin bất kỳ ai cũng có thể học làm các công việc “tuyến đầu”. Thế nên *bạn chọn ai* không quan trọng bằng *bạn đào tạo họ thế nào*. Như đã nhắc xuyên suốt cuốn sách: quảng cáo không cần thiên tài — đôi khi thông minh quá lại thành hại. Chúng ta cần người có **ý chí sắt đá** hơn là đầu óc siêu việt. Chẳng ai sinh ra đã có sẵn ý chí sắt đá cả; **bản lĩnh là một kỹ năng ai cũng rèn được.** Bạn truyền lại kinh nghiệm sống thành bài học để người đi sau đứng trên vai mình mà thành công.
 
-###### **Cách Tính Lợi Lợi Nhuận Từ Nhân Sự Kiếm Khách (Lead-Getting Employees)** 
+Và với công việc cấp thấp, bạn không bao giờ thiếu nhân lực. Chỉ cần kén chọn kỹ khi đầu tư lương sáu chữ số cho các vị trí điều hành cấp cao (`C-suite`, hay nhóm “nhân sự xịn”). Còn ở giai đoạn này, hãy tuyển và đào tạo bất kỳ ai *sẵn lòng học*. Khi tìm thấy người giỏi — chắc chắn bạn sẽ tìm thấy — **đãi ngộ tốt, đừng vắt kiệt họ và trả cho họ đúng thứ họ xứng đáng.**
 
-Không tính chi phí chạy Paid Ads, chi phí làm marketing (Outreach, Content, v.v.) qua nhân sự thực tế hoàn toàn dựa vào số tiền lương bạn trả cho họ để làm việc đó. Chúng ta đơn giản hóa bài toán này bằng cách so sánh số tiền chi trả lương với doanh thu mà lượng tương tác (engaged leads) do họ mang lại đem lại: 
+> **Ghi chú của tác giả (`Author Note`): Vài Lời Về “Nhân Sự Xịn” (`Fancy Employees`)**
+>
+> Tôi cố tình lược bỏ phần tuyển dụng cấp giám đốc trở lên vì bạn hoàn toàn có thể đạt chuẩn gia nhập `Acquisition.com` mà *chưa cần* tới họ. Và một khi bạn đã trở thành công ty trong danh mục của chúng tôi, chính đội ngũ của chúng tôi sẽ tuyển giúp bạn.
 
-- Tổng quỹ lương (Total Payroll) / Tổng lượng Leads tương tác (Total Engaged Leads) = Chi phí cho mỗi Lead tương tác (Cost per engaged lead). 
+#### **Nhóm `Lead Getter` Tiếp Theo…**
 
-   - Ví dụ: $100.000 / 1000 leads = $100 trên mỗi lead tương tác 
+Trạm dừng chân kế tiếp trên hành trình quảng cáo đưa chúng ta tới các **đơn vị dịch vụ quảng cáo (`Agencies`)**. Đúng vậy, bạn hoàn toàn có thể trả tiền để đi đường tắt. Tôi đã chi vô số tiền cho các `Agency` và tin rằng mình đã *giải mã* được công thức để cả hai bên cùng thắng: chúng ta không phụ thuộc mãi vào họ, còn họ kiếm nhiều lợi nhuận hơn và mang lại nhiều giá trị hơn cho khách hàng. Đừng bỏ lỡ chương tiếp theo…
 
-- Nếu cứ 10 lead tương tác thì có 1 lead trở thành khách hàng, vậy CAC (Chi phí có được khách hàng) của chúng ta là $1000 
+> **QUÀ TẶNG MIỄN PHÍ (`FREE GIFT`): Khóa Hướng Dẫn Bổ Sung — Tự Xây Hay Mua? Lộ Trình Nhân Sự (`Build or Buy — The Talent Roadmap`)**
+>
+> Càng làm kinh doanh lâu, tôi càng hay hỏi *“Ai?”* thay vì *“Làm cái gì?”* và *“Làm thế nào?”*. Khóa đào tạo này có lẽ là một trong những tài liệu thực chiến và quan trọng nhất, vì dù muốn xây thứ gì bạn cũng cần người giúp. Tôi đã quay sẵn bản chuyên sâu kèm tài liệu tải về hoàn toàn miễn phí tại: **Acquisition.com/training/leads**. Và như thường lệ, quét mã QR ngay bên dưới nếu ngại gõ phím!
 
-   - ($100 / lead tương tác) x (10 lead tương tác / khách hàng) = $1000 CAC 
+![Quà tặng miễn phí: Build or Buy - The Talent Roadmap tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-14-03.png)
 
-- Nếu mỗi khách hàng mang lại giá trị trọn đời LTGP (Lifetime Gross Profit) là $4000, thì tỷ lệ LTGP : CAC của bạn là 4:1 
-
-   - ($4000 LTGP) / ($1000 CAC) = 4:1
-
-Ví dụ: tại thời điểm viết cuốn sách này, tôi thu hút khoảng 30.000 **Leads** (khách hàng tiềm năng) có tương tác mỗi tháng tại Acquisition.com. Tôi không chạy **Paid Ads** (quảng cáo trả phí) và không làm **Cold Outreach** (tiếp cận lạnh). Nhưng đội ngũ phụ trách sản xuất **Content** (nội dung) để tạo ra lượng quan tâm đó tiêu tốn khoảng 100.000 USD mỗi tháng cho tiền lương. Điều này có nghĩa là, tôi tốn khoảng 3,33 USD tiền lương cho mỗi **Lead** có tương tác (100.000 USD / 30.000 **Leads**). Chúng tôi kiếm được nhiều hơn thế rất nhiều từ mỗi **Lead**, nên việc kinh doanh vẫn có lãi. Bạn hoàn toàn có thể áp dụng bài toán tương tự cho bất kỳ phương pháp quảng cáo nào bạn đang dùng.
-
-###### <u>Cách Xác Định Nhân Sự Cần Tập Trung Để Tối Ưu Lợi Nhuận</u>
-
-Như chúng ta đã học ở phần Chạy quảng cáo trả phí (Phần II) – nếu chi phí để có được một khách hàng nằm trong biên độ gấp 3 lần mức trung bình của ngành, thì bạn đang làm *đủ tốt*. Từ đó, bạn tập trung vào việc đẩy chỉ số **LTV** (Giá trị vòng đời khách hàng) lên cao hơn.
-
-Nếu **CAC** (Chi phí có được khách hàng) của bạn cao hơn 3 lần mức trung bình của ngành, nghĩa là bạn đang gặp vấn đề về sale (bán hàng) hoặc về quảng cáo. Chúng ta chẩn đoán điều này bằng một câu hỏi duy nhất:
-
-_Các **Leads** có tương tác của tôi có đang gặp vấn đề mà tôi giải quyết và họ có đủ tiền để chi trả không?_
-
-- Nếu không, họ không phải là khách hàng tiềm năng chất lượng – đó là vấn đề về quảng cáo (**advertising problem**).
-
-Nếu có, họ là khách hàng chất lượng và:
-
-- Họ đang mua hàng nhưng số lượng chưa đủ – vấn đề về quảng cáo (**advertising problem**).
-
-- Họ chất lượng nhưng không mua hàng – vấn đề về sale (**sales problem**).
-
-Đừng sa thải nhân viên sales nếu bạn đang gặp vấn đề về quảng cáo. Và tương tự, đừng sa thải nhân viên quảng cáo nếu bạn đang gặp vấn đề về sale. Câu hỏi nhỏ đó sẽ giúp bạn xác định chính xác nhân sự nào cần được tập trung xử lý.
-
-Nhưng về cơ bản, bạn chỉ cần tính tổng tất cả các chi phí để có được một khách hàng. Miễn là con số đó ít nhất bằng một phần ba lợi nhuận trọn đời thu được từ họ, là tình hình của bạn đang rất ổn.
-
-###### **Kết Luận**
-
-Mục tiêu của chương này là để *thay đổi tư duy* của bạn. Nhiệm vụ của bạn là quảng cáo và bán tầm nhìn của công ty. Bạn quảng cáo nó một cách công khai _và_ kín đáo, cho cả nhân viên _lẫn_ khách hàng. Đó chính là công việc. Và một khi bạn đã làm tốt, bạn sẽ trở nên bất khả chiến bại.
-
-Tôi nói điều này vì tôi tin bất kỳ ai cũng có thể được dạy để làm những công việc "cấp cơ sở" cho bất kỳ doanh nghiệp nào – dù là quảng cáo hay lĩnh vực khác. Thế nên, việc bạn chọn ai không quan trọng bằng cách bạn huấn luyện những người mình chọn ra sao.
-
-Như tôi vẫn luôn nhắc đi nhắc lại trong suốt cuốn sách này – quảng cáo không đòi hỏi thiên tài. Thậm chí tôi còn cho rằng sự thông thái quá mức lại là một điểm bất lợi. Dù sao đi nữa, chúng ta cần những người có ý chí sắt đá hơn là những bộ óc siêu việt. Hãy nhớ rằng, đây không phải chuyện thông minh hay không, mà là chuyện gan dạ. Và dẫu có người sinh ra đã là thiên tài, thì *chẳng ai* sinh ra đã có sẵn ý chí sắt đá cả (xét cho cùng, đứa trẻ nào sinh ra cũng chỉ biết khóc lóc). Tóm lại, <u>có sự gan dạ là một kỹ năng. Và điều đó</u> đồng nghĩa với việc _bất kỳ ai_ cũng có thể trở nên gan dạ _nếu họ chịu học hỏi._ Vì vậy, nếu bạn có một ý chí sắt đá (và với tư cách là một doanh nhân, có lẽ bạn đang sở hữu nó), bạn sẽ nhanh chóng nhận ra mình đúc kết được điều đó từ những trải nghiệm sống. Bạn có thể truyền tải những trải nghiệm ấy thành bài học cho bất kỳ ai đủ quan tâm để lắng nghe. Khi đó, họ có thể đứng trên vai bạn và có cơ hội thành công cao hơn trong cuộc sống.
-
-Dù sao đi nữa, bạn không thể thực sự hiểu rõ về ai cho đến khi bạn đào tạo họ bài bản và cho họ một cơ hội chiến đấu thực sự trên chiến trường. Thêm vào đó, đối với các công việc cấp thấp, bạn sẽ chẳng bao giờ phải lo thiếu nhân lực. Hãy trở nên kỹ tính khi bạn buộc phải rót những khoản đầu tư khổng lồ cho các vị trí cấp cao trong ban điều hành (C-suite) với mức lương sáu con số chuyên biệt. Hay còn gọi là – những ‘nhân sự cao cấp’.
-
-Tôi nhận thấy ở giai đoạn hiện tại, việc tuyển dụng và đào tạo bất kỳ ai *có thiện chí* thực ra lại là cách sử dụng thời gian khôn ngoan hơn. Sau đó, <u>khi bạn tìm thấy những nhân tố xuất sắc – và với</u> phương pháp này, chắc chắn bạn sẽ tìm thấy: hãy đối xử tốt với họ, đừng vắt kiệt sức họ, và trao cho họ những gì họ xứng đáng nhận được.
-
-Trong thế giới tràn ngập **Leads**, bạn sẽ cần những đồng minh. Nhân sự chính là một trong những đồng minh hùng mạnh nhất. Chúng ta đã bàn về: cách họ giúp bạn giàu lên, cách họ làm việc, cách có được họ, cách khiến họ mang lại **Leads** cho bạn, cách giữ chân họ tiếp tục làm điều đó, và làm thế nào để biết bạn đang làm tốt việc quản lý. Và một khi bạn đã xây dựng được một hệ thống để có những con người mang lại **Leads** cho bạn (thay bạn thực hiện **Core Four** - 4 trụ cột cốt lõi), việc bạn cần làm chỉ là nhân rộng nó lên.
-
-###### **Người Mang Lại Lead Tiếp Theo…**
-
-Trạm dừng chân tiếp theo trên hành trình quảng cáo sẽ dẫn chúng ta đến với các **Agency** (đơn vị dịch vụ quảng cáo). Đúng vậy, bạn có thể trả tiền để đi đường tắt. Tôi đã chi những khoản tiền khổng lồ cho các **Agency** và tôi tin rằng cuối cùng mình đã *giải mã* được cách tạo ra chiến thắng cho tất cả các bên. Cho chúng ta, để không bị phụ thuộc vào họ mãi mãi. Cho họ, để họ kiếm được nhiều lợi nhuận hơn và mang lại nhiều giá trị hơn cho khách hàng của mình. Họ chính là chìa khóa cho rất nhiều bước đột phá của tôi, thế nên bạn chắc chắn không muốn bỏ qua phần tiếp theo này đâu…
-
+![Mã QR truy cập khóa đào tạo miễn phí Build or Buy - The Talent Roadmap tại Acquisition.com/training/leads](../../assets/images/100m-leads/04-00-09.png)
