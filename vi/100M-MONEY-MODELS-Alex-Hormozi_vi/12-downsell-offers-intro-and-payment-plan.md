@@ -19,7 +19,7 @@ Tôi `downsell` theo hai hướng: đổi _cách họ trả tiền_ hoặc đổ
 
 Trước hết, hãy nắm bộ nguyên tắc `downsell` của tôi — _chúng áp dụng cho mọi quy trình `downsell`._ Sau đó, khi đi vào từng loại `Offer` cụ thể, bạn có thể áp dụng ngay và `downsell` mượt như chuyên gia.
 
-#### **Cách _Không Nên_ `Downsell` — Câu Chuyện Có Thật Từ Một Người Bạn**
+### **Cách _Không Nên_ `Downsell` — Câu Chuyện Có Thật Từ Một Người Bạn**
 
 > _“Tôi đi mua ô tô và nhân viên bán hàng cố `upsell` gói bảo hiểm xe. Giá gói bảo hiểm anh ta đưa ra lúc đầu là $5,000. Tôi nói không. Thế là anh ta hạ giá xuống. Tôi lại nói không. Anh ta cứ giảm mãi cho đến khi **đúng gói bảo hiểm ban đầu** giá $5,000 giờ chỉ còn $400! Tôi vẫn nói không. Lúc đầu tôi từ chối vì quá đắt, nhưng đến cuối tôi từ chối vì không còn tin nổi gã này nữa. Cả trải nghiệm mang lại cảm giác mờ ám bẩn thỉu. Rồi tôi tự hỏi: liệu hắn có đang chặt chém mình cả chiếc xe luôn không? Thế là tôi chẳng muốn mua xe từ hắn nữa!”_
 
@@ -199,7 +199,7 @@ Vốn dĩ tôi đã trình bày giá theo thứ tự từ thu nhiều tiền m�
 
 Đi hết chừng ấy bước mà khách _vẫn_ chưa chịu trả đồng nào ngay hôm nay, ta mới tung ra **`Free Trial`** đổi lấy thẻ lưu trên hệ thống. Nhưng đây không phải kiểu dùng thử miễn phí thông thường — tôi thiết kế nó theo cách rất đặc biệt sau nhiều năm tinh chỉnh. Sang chương kế tiếp thôi — _bạn sẽ mê nó cho mà xem._
 
-#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo `Downsell Offers`**
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo `Payment Plan Downsells`**
 
 Lịch trả góp thiết kế chuẩn gần như luôn mang về thêm đơn hàng và lợi nhuận. Tôi đã quay lại cảnh mình trực tiếp thực hiện từng bậc hạ thanh toán để bạn dễ dàng áp dụng cho sản phẩm của mình. Xem miễn phí tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để truy cập nhanh.
 

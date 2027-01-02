@@ -42,5 +42,5 @@
 
 ### Phần VI & Phần Cuối Sách
 
-- [Phần VI: Thiết Kế Mô Hình Tiền Tệ (Money Model)](./18-make-your-money-model.md) — Cách lắp ráp Money Model hoàn chỉnh với các ví dụ đa ngành và lưu ý.
+- [Phần VI: Xây Dựng Mô Hình Kiếm Tiền (Money Model)](./18-make-your-money-model.md) — Cách lắp ráp Money Model hoàn chỉnh với các ví dụ đa ngành và lưu ý.
 - [Mười Năm Trong Mười Phút, Suy Nghĩ Cuối Cùng & Quà Tặng](./90-ten-years-in-ten-minutes-and-free-goodies.md) — Tổng kết bức tranh lớn, suy nghĩ cuối cùng và quà tặng miễn phí.

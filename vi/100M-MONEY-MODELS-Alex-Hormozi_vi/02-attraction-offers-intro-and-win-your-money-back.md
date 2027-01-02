@@ -21,7 +21,7 @@ Nếu bạn nghĩ ra cách dùng ưu đãi giảm giá hoặc miễn phí… th�
 
 ![Biểu tượng Attraction Offers](../../assets/images/100m-money-models/02-01-03.png)
 
-#### **Vậy Làm Sao Để Kiếm Tiền Bằng Cách Tặng Đồ Miễn Phí?**
+### **Vậy Làm Sao Để Kiếm Tiền Bằng Cách Tặng Đồ Miễn Phí?**
 
 Nghĩ thế này: người ta vốn _lúc nào cũng_ đi tìm một thứ rồi tiện tay mua nhầm thứ khác. `Attraction Offers` khiến họ làm điều đó _một cách có chủ đích_. Nhưng có món hời nào ngon hơn đồ miễn phí? _Nhiều đồ miễn phí hơn và xịn hơn._ Một món miễn phí thì tuyệt. Hai món miễn phí còn tuyệt hơn. Và biết đâu, để lấy được hai món miễn phí đó, _họ phải mua một món_. Đó là cách chúng ta kiếm tiền từ đồ miễn phí.
 
@@ -180,7 +180,7 @@ Bạn sẽ biến cái nhăn mặt thành nụ cười và họ sẽ yêu mến 
 
 **`Win Your Money Back Offer` Có Cấu Trúc Đơn Giản Nhưng Cực Kỳ Linh Hoạt.** Cốt lõi là bạn bán sản phẩm/dịch vụ kèm cách để khách lấy lại tiền nếu thực sự sử dụng nó. Rồi khi họ dùng đúng cách bạn chỉ, họ sẽ đạt đủ kết quả để sẵn sàng đón nhận thêm `Offer` hoặc cam kết dài hạn hơn.
 
-#### **Tóm Tắt Ý Chính**
+### **Tóm Tắt Ý Chính**
 
 `Win Your Money Back` thực sự kỳ diệu với những ngành đòi hỏi khách hàng nỗ lực liên tục để có kết quả lý tưởng.
 

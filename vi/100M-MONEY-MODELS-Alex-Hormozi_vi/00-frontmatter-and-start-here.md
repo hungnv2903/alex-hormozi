@@ -9,6 +9,8 @@ group: Mở Đầu & Bắt Đầu Từ Đây
 
 ![Trang tên sách Acquisition.com — $100M Money Models](../../assets/images/100m-money-models/00-00-01.png)
 
+# **$100M Money Models — Cách Kiếm Tiền**
+
 ## **Mọi Người Nói Gì Về Alex Hormozi**
 
 “Alex là chồng tôi.” — Leila Hormozi
@@ -21,7 +23,7 @@ group: Mở Đầu & Bắt Đầu Từ Đây
 
 “Alex viết một cuốn sách. Tôi đã đọc nhiều cuốn sách.” — Nhà phê bình tạp chí
 
-#### **Tuyên Bố Miễn Trừ Trách Nhiệm**
+### **Tuyên Bố Miễn Trừ Trách Nhiệm**
 
 Thông tin cung cấp trong cuốn sách này chỉ nhằm mục đích giáo dục và cung cấp thông tin. Tác giả, nhà xuất bản và đơn vị phân phối được cấp phép đã nỗ lực hợp lý để đảm bảo tính chính xác của thông tin tại thời điểm xuất bản. Tác giả, nhà xuất bản và đơn vị phân phối không đưa ra bất kỳ cam kết hay bảo đảm nào về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính chính xác, tính đầy đủ ở hiện tại hay tương lai, cũng như độ tin cậy của nội dung trong cuốn sách này.
 
@@ -52,7 +54,7 @@ Việc sao chép hoặc dịch bất kỳ phần nào của tác phẩm này vư
 
 ## **Đôi Lời Nhắn Gửi**
 
-#### **LEILA:**
+### **LEILA:**
 
 Anh đã viết lời đề tặng này cách đây bảy năm trong cuốn sách đầu tay của mình…
 
@@ -60,11 +62,11 @@ Anh đã viết lời đề tặng này cách đây bảy năm trong cuốn sác
 
 Và bảy năm sau… chẳng có gì thay đổi cả.
 
-#### **TREVOR:** **_Sắt mài sắt, người làm sắc mặt người. — Châm Ngôn 27:17_**
+### **TREVOR:** **_Sắt mài sắt, người làm sắc mặt người. — Châm Ngôn 27:17_**
 
 Thật hiếm có và tuyệt vời biết bao khi có người đàn ông thông minh nhất bạn từng gặp gọi mình là bạn. Nếu sự ngu dốt là cái ác đích thực duy nhất, và tri thức là điều thiện đích thực duy nhất, thì anh bạn của tôi ơi, bạn chính là một lực lượng của điều thiện. Thế giới này tốt đẹp hơn vì có bạn ở trong đó. Và tôi sẽ chiến đấu để giữ mãi điều đó. Cuộc đời tôi sẽ chẳng còn như trước nếu thiếu bạn. Tôi cũng sẽ không thể là chính tôi nếu không có bạn. Tôi nghi ngờ liệu mình có bao giờ đền đáp nổi ân huệ bạn trao cho tôi chỉ bằng việc hiện diện trong đời tôi hay không. Nhưng tôi sẽ sống để cố gắng làm điều đó. Cảm ơn bạn vì đã trao cho tôi một món quà vượt xa những gì một đoạn văn ở đầu sách có thể đền đáp. Chúng ta sẽ đặt viên gạch của mình vào bức tường chung. Nâng ly chúc cho tình bạn trăm năm có một. *Philia.*
 
-## **Mục Lục**
+# **Mục Lục**
 
 - **Bắt Đầu Từ Đây**
 - **Phần I: Mô Hình Kiếm Tiền (`Money Model`) Là Gì?**
@@ -76,24 +78,24 @@ Thật hiếm có và tuyệt vời biết bao khi có người đàn ông thôn
   - Mua X tặng Y miễn phí (`Buy X Get Y Free`)
   - Trả ít hơn ngay bây giờ hoặc trả nhiều hơn sau (`Pay Less Now or Pay More Later`)
   - Ưu đãi thiện chí miễn phí (`Free Goodwill Offer`)
-  - Tổng kết `Attraction Offers`
+  - Kết luận `Attraction Offers`
 - **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
   - `Upsell` cổ điển (`The Classic Upsell`)
   - `Upsell` dạng thực đơn (`Menu Upsell`)
   - `Upsell` mỏ neo (`Anchor Upsell`)
-  - `Upsell` chuyển đổi số dư (`Rollover Upsell`)
-  - Tổng kết `Upsell Offers`
+  - `Upsell` chuyển đổi (`Rollover Upsell`)
+  - Kết luận `Upsell Offers`
 - **Phần IV: `Downsell Offers` (Ưu Đãi Hạ Cấp)**
   - `Downsell` trả góp (`Payment Plan Downsells`)
   - Dùng thử kèm điều kiện phạt (`Trial With Penalty`)
-  - `Downsell` cắt giảm tính năng (`Feature Downsells`)
-  - Tổng kết `Downsell Offers`
+  - Cắt giảm tính năng (`Feature Downsells`)
+  - Kết luận `Downsell Offers`
 - **Phần V: `Continuity Offers` (Ưu Đãi Định Kỳ)**
-  - Quà tặng kèm định kỳ (`Continuity Bonus Offers`)
+  - Ưu đãi quà tặng kèm định kỳ (`Continuity Bonus Offers`)
   - Ưu đãi giảm giá định kỳ (`Continuity Discount Offers`)
-  - Miễn phí khởi tạo có điều kiện (`Waived Fee Offer`)
-  - Tổng kết `Continuity Offers`
-- **Phần VI: Thiết Kế Mô Hình Tiền Tệ Của Riêng Bạn (`Make Your Money Model`)**
+  - Ưu đãi miễn phí khởi tạo (`Waived Fee Offer`)
+  - Kết luận `Continuity Offers`
+- **Phần VI: Xây Dựng Mô Hình Kiếm Tiền (`Money Model`) Của Riêng Bạn**
 - **Mười Năm Trong Mười Phút (`Ten Years In Ten Minutes`)**
   - Suy nghĩ cuối cùng (`Final Thoughts`)
   - Quà tặng miễn phí (`Free Goodies`)
@@ -320,7 +322,7 @@ Cuốn sách này dạy bạn _một_ điều duy nhất mang lại lợi nhuậ
 - **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
 - **Phần IV: `Downsell Offers` (Ưu Đãi Hạ Cấp)**
 - **Phần V: `Continuity Offers` (Ưu Đãi Định Kỳ)**
-- **Phần VI: Thiết Kế Mô Hình Tiền Tệ Của Riêng Bạn (`Make Your Money Model`)**
+- **Phần VI: Thiết Kế Mô Hình Kiếm Tiền Của Riêng Bạn (`Make Your Money Model`)**
 
 Vậy thôi. Dễ như ăn kẹo. Bắt đầu thôi nào.
 

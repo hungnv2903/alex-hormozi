@@ -83,7 +83,7 @@ Quay lại ví dụ áo thun. Giả sử ngân sách tôi chỉ đủ tặng m�
 
 Dù cấu trúc tài chính giống hệt nhau, chữ “miễn phí” vẫn hút sự chú ý mạnh hơn giảm giá. Nhiều người hiểu rõ giá trị của từ _miễn phí_ hơn là hiểu giá một chiếc áo. Thay vì bán áo $10 xuống $6.67/chiếc (giảm 33%), bạn có thể hút nhiều sự quan tâm hơn (và kiếm nhiều tiền hơn) với thông điệp “mua 1 áo $20, tặng 2 miễn phí”. Cứ thử nghiệm xem.
 
-![So sánh: Giảm giá 33% vs Mua 1 áo $20 tặng 2 miễn phí](../../assets/images/100m-money-models/02-04-04.png)
+![So sánh trực quan: Mua 3 áo giá $20 ($6.67/chiếc, giảm 33%) hoặc Mua 1 áo $20 tặng 2 miễn phí](../../assets/images/100m-money-models/02-04-04.png)
 
 **Đừng Làm `Offer` Kiểu Này Nếu Bạn Không Biết Quản Lý Tiền.** Dù `Buy X Get Y Free` tạo ra dòng tiền khổng lồ, bạn vẫn phải giao hàng được. Nếu bạn thu tiền cả năm chỉ trong một tháng, _phải đảm bảo mình đủ khả năng phục vụ_ suốt cả năm đó. Dành riêng ngân sách đủ để chăm sóc khách trong toàn bộ thời hạn hợp đồng. Đừng ngớ ngẩn lấy tiền phục vụ khách đi mua nhà cho mình. Bán thứ bạn không thể thực thi là phạm pháp và _phá nát_ danh tiếng. Hãy giữ đúng lời hứa.
 

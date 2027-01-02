@@ -163,10 +163,10 @@ Nắm vững nghệ thuật bóc tách tính năng trong sản phẩm và dịch
 
 _Ai rồi cũng mua một thứ gì đó._
 
-![Biểu tượng mũi tên đô la đi xuống kết luận Phần Downsell Offers](../../assets/images/100m-money-models/04-03-02.png)
+![Biểu tượng mũi tên đô-la đi xuống kết luận Phần Downsell Offers](../../assets/images/100m-money-models/04-03-02.png)
 
 `Downsells` trao cho bạn thêm những cơ hội quý giá để giữ khách ở lại bằng cách xoay chuyển tiếng _“không”_ thành tiếng _“có”_. Xét cho cùng, bí quyết không nằm ở việc chế ra cả trăm sản phẩm khác nhau với cùng một cách chào bán, mà nằm ở việc _thiết kế cả trăm `Offer` linh hoạt cho cùng một sản phẩm cốt lõi_. Nhưng dù biến hóa thế nào đi nữa, nguyên tắc bất di bất dịch vẫn là: _không bao giờ bán đúng thứ y hệt với giá rẻ hơn_. Chúng ta chỉ liên tục điều chỉnh cấu trúc `Offer` cho đến khi chạm đúng _món hời tối ưu nhất dành riêng cho người khách trước mặt_. Dòng tiền mặt thu thêm từ những thương vụ tưởng chừng đã tuột tay ấy sẽ làm bùng nổ lợi nhuận 30 ngày đầu và đưa doanh nghiệp bạn bứt phá vượt xa mọi mục tiêu.
 
 Vậy là đến đây, chúng ta đã dùng `Attraction Offers` để kéo khách hàng _mua lần đầu tiên_. Chúng ta đã dùng `Upsells` để dẫn dắt họ mua thêm giải pháp kế tiếp. Và giờ tôi vừa trao trọn cho bạn ba quy trình `Downsell` uy lực nhất _phòng khi họ nói lời từ chối_: `Payment Plan Downsells`, `Trial With Penalty`, và `Feature Downsells`.
 
-Tiếp theo, chúng ta sẽ bước vào mảnh ghép cuối cùng của một **`$100M Money Model`** (Mô hình Tiền tệ Trăm triệu đô) — **`Continuity Offers`** (Các `Offer` Doanh thu Định kỳ): _làm thế nào để khách hàng tiếp tục mua và gắn bó dài lâu._
+Tiếp theo, chúng ta sẽ bước vào mảnh ghép cuối cùng của một **`$100M Money Model`** (Mô hình Kiếm tiền Trăm triệu đô) — **`Continuity Offers`** (Các `Offer` Doanh thu Định kỳ): _làm thế nào để khách hàng tiếp tục mua và gắn bó dài lâu._
