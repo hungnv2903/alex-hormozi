@@ -24,11 +24,11 @@ Một. Triệu. USD. Tôi hoàn toàn bị thôi miên. *Mình muốn được n
 
 Giữa các “phiên thảo luận”, TJ tìm đến tôi. Anh ấy nhận ra tôi đang với quá sức. TJ là một người tử tế, tò mò và chu đáo. Sau vài câu chuyện xã giao, anh ấy hỏi tôi một câu hỏi đơn giản đã thay đổi cuộc đời tôi mãi mãi...
 
-- “Cậu có muốn biết bí quyết bán hàng là gì không?”
+“Cậu có muốn biết bí quyết bán hàng là gì không?”
 
-- Chưa bao giờ trong đời tôi bán được thứ gì. Tôi thậm chí chưa từng đọc một cuốn sách nào về nó. Tôi chỉ mới vừa tìm hiểu thuật ngữ đó nghĩa là gì gần đây thôi (thật đấy). Tôi chồm người về phía trước, quyết tâm "tải" trọn từng âm tiết thốt ra từ miệng anh ấy thẳng vào não bộ.
+Chưa bao giờ trong đời tôi bán được thứ gì. Tôi thậm chí chưa từng đọc một cuốn sách nào về nó. Tôi chỉ mới vừa tìm hiểu thuật ngữ đó nghĩa là gì gần đây thôi (thật đấy). Tôi chồm người về phía trước, quyết tâm "tải" trọn từng âm tiết thốt ra từ miệng anh ấy thẳng vào não bộ.
 
-- Tôi mở cuốn sổ tay ra và nhìn anh ấy chằm chằm đầy tập trung. Tôi đã sẵn sàng đón nhận bí quyết tối thượng.
+Tôi mở cuốn sổ tay ra và nhìn anh ấy chằm chằm đầy tập trung. Tôi đã sẵn sàng đón nhận bí quyết tối thượng.
 
 Anh ấy nhìn tôi với vẻ mặt nghiêm nghị và nói: “Hãy đưa cho khách hàng một offer tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”
 
@@ -112,15 +112,15 @@ Xây dựng những doanh nghiệp này là một hành trình đầy gian nan v
 
 Nếu bạn sẵn sàng đánh đổi thời gian bằng việc xem hai tập phim truyền hình yêu thích để thực sự nghiền ngẫm cuốn sách này — và nếu bạn _triển khai_ dù chỉ một thành phần duy nhất của offer — tôi cam kết bạn sẽ có thêm nhiều khách hàng hơn và dòng tiền đáy (bottom line) sẽ dày lên trông thấy. Đọc cuốn sách này và khắc cốt ghi tâm nó sẽ là khoản đầu tư sinh lời cao nhất về mặt thời gian cho doanh nghiệp của bạn. Không gì khác có thể mang lại cho bạn kết quả lớn nhường này trong cùng một khoảng thời gian. Đó là một lời hứa. 
 
-Một lợi ích kèm theo — triển khai một offer mới là một trong những việc dễ làm nhất trong kinh doanh. Thế nên bạn hoàn toàn _có thể_ làm được điều này. Đây không phải là mấy cái lý thuyết quản trị hay văn hóa doanh nghiệp nhảm nhí nào cả. Đây là thứ kiến thức thực chiến "làm sao để bán thứ quái quỷ gì đó với giá cao ngất ngưởng". 
+Một lợi ích kèm theo — triển khai một offer mới là một trong những việc dễ làm nhất trong kinh doanh. Thế nên bạn hoàn toàn _có thể_ làm được điều này. Đây không phải là mấy cái lý thuyết quản trị hay văn hóa doanh nghiệp nhảm nhí nào cả. Đây là thứ kiến thức thực chiến "làm sao để bán thứ quái quỷ gì đó với giá cao ngất ngưởng". 
 
 #### **Tôi Nhận Được Gì Từ Việc Này?** 
 
-Tôi cung cấp toàn bộ các tài liệu này (cuốn sách này, khóa học đi kèm, cùng tất cả các sách và khóa học khác mà bạn có thể tìm thấy tại _acquisition.com_) hoàn toàn miễn phí hoặc chỉ tính phí tượng trưng với mong muốn giúp đỡ tối đa con người kiếm nhiều tiền hơn và phục vụ khách hàng tốt hơn. Tôi làm điều này với mục tiêu mang lại giá trị lớn hơn bất kỳ khóa học 1,000 USD nào, bất kỳ chương trình coaching 30,000 USD nào, và buồn cười thay, là vượt trội hơn hẳn tấm bằng đại học trị giá 200,000 USD. Tôi làm vậy bởi vì, mặc dù tôi hoàn toàn có thể bán những tài liệu này dưới những định dạng đó, _tôi đơn giản là không thích_. Tôi kiếm tiền bằng cách _làm_ những việc này, chứ không phải bằng cách _dạy người khác làm_, trái ngược với phần lớn cộng đồng marketing ngoài kia. Vì vậy mô hình của tôi rất khác (tôi sẽ giải thích kỹ hơn ngay sau đây). 
+Tôi cung cấp toàn bộ các tài liệu này (cuốn sách này, khóa học đi kèm, cùng tất cả các sách và khóa học khác mà bạn có thể tìm thấy tại _Acquisition.com_) hoàn toàn miễn phí hoặc chỉ tính phí tượng trưng với mong muốn giúp đỡ tối đa con người kiếm nhiều tiền hơn và phục vụ khách hàng tốt hơn. Tôi làm điều này với mục tiêu mang lại giá trị lớn hơn bất kỳ khóa học 1,000 USD nào, bất kỳ chương trình coaching 30,000 USD nào, và buồn cười thay, là vượt trội hơn hẳn tấm bằng đại học trị giá 200,000 USD. Tôi làm vậy bởi vì, mặc dù tôi hoàn toàn có thể bán những tài liệu này dưới những định dạng đó, _tôi đơn giản là không thích_. Tôi kiếm tiền bằng cách _làm_ những việc này, chứ không phải bằng cách _dạy người khác làm_, trái ngược với phần lớn cộng đồng marketing ngoài kia. Vì vậy mô hình của tôi rất khác (tôi sẽ giải thích kỹ hơn ngay sau đây). 
 
 Mặc dù vậy, có hai nhóm đối tượng chính (archetypes) mà tôi muốn mang lại giá trị thông qua các ấn phẩm của mình. Đối với nhóm I, các nhà sáng lập có doanh thu _dưới_ 3,000,000 USD mỗi năm, mục tiêu của tôi là giúp bạn đạt được mốc đó và _chiếm lấy lòng tin của bạn_. Hãy thử chỉ một vài chiến thuật từ cuốn sách này, chứng kiến chúng phát huy hiệu quả, sau đó thử thêm vài chiến thuật khác, lại thấy chúng hiệu quả... cứ thế tiếp tục. Bạn càng thấy kết quả rõ rệt trong doanh nghiệp của mình bao nhiêu, thì càng tuyệt vời bấy nhiêu. 
 
-Một khi bạn đã thành công, bạn sẽ bước sang nhóm II, những nhà sáng lập có doanh thu hằng năm _tối thiểu trong khoảng_ từ 3M USD đến 10M USD. Một khi bạn đạt được mốc đó, hoặc nếu đó chính là bạn ở hiện tại, tôi sẽ rất vinh dự được đầu tư vào doanh nghiệp của bạn và giúp bạn vượt mốc 30M, 50M, hay 100M+ USD. Tôi không bán các chương trình coaching, mastermind, khóa học hay bất cứ thứ gì tương tự. Thay vào đó, tôi sở hữu một danh mục các công ty mà tôi nắm giữ cổ phần. Tôi sử dụng hạ tầng, nguồn lực và đội ngũ của tất cả các công ty của mình để phóng đại tốc độ tăng trưởng của họ. 
+Một khi bạn đã thành công, bạn sẽ bước sang nhóm II, những nhà sáng lập có doanh thu hằng năm _tối thiểu trong khoảng_ từ `3M USD` đến `10M USD`. Một khi bạn đạt được mốc đó, hoặc nếu đó chính là bạn ở hiện tại, tôi sẽ rất vinh dự được đầu tư vào doanh nghiệp của bạn và giúp bạn vượt mốc `30M USD`, `50M USD`, hay `100M+ USD`. Tôi không bán các chương trình coaching, mastermind, khóa học hay bất cứ thứ gì tương tự. Thay vào đó, tôi sở hữu một danh mục các công ty mà tôi nắm giữ cổ phần. Tôi sử dụng hạ tầng, nguồn lực và đội ngũ của tất cả các công ty của mình để phóng đại tốc độ tăng trưởng của họ. 
 
 Nhưng đừng vội tin tôi ngay... _chúng ta chỉ mới gặp nhau thôi_. Nếu bạn tò mò, mô hình kinh doanh của tôi rất đơn giản, giống y như logo hình kim tự tháp bốn mảnh: 
 

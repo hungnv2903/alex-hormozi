@@ -17,7 +17,7 @@ Giống như cổ thụ đổ ầm giữa rừng sâu không bóng người qua 
 
 Thử đặt hai cái tên này cạnh nhau mà xem: một bên là **“Thử Thách 6 Tuần Xả Sạch Căng Thẳng Miễn Phí”** (*“Free Six-Week Stress Release Challenge”*), bên kia là **“Buổi Trải Nghiệm Bể Phao Nổi Cách Âm”** (*“Float Tank Center Session”*). Thực chất dịch vụ bên trong của cả hai có thể là một — chỉ khác nhau đúng cách đặt tên — nhưng rõ ràng xác suất bạn bấm vào đăng ký phương án đầu tiên cao hơn gấp nhiều lần!
 
-Thế nhưng trên thương trường luôn tồn tại một quy luật nghiệt ngã: theo thời gian, mọi mẫu chào hàng rồi đều sẽ rơi vào trạng thái **bão hòa, chai lì phản hồi (`Offer Fatigue`)**. Và nếu bạn kinh doanh tại thị trường địa phương (*local market*), tốc độ bão hòa ấy còn ập tới nhanh gấp bội! Vì sao? Vì trong một khu vực địa lý giới hạn, chi phí quảng cáo để phủ kín toàn bộ dân số quanh vùng thấp hơn người ta tưởng rất nhiều. Trên đa số các nền tảng quảng cáo hiện nay, bạn chỉ tốn khoảng `20 USD` cho mỗi `1,000` lượt hiển thị; giả sử bán kính khu vực kinh doanh của bạn có `200,000` cư dân sinh sống, bạn chỉ tiêu khoảng `4,000–10,000 USD` ngân sách là mẫu quảng cáo đã quét qua mắt toàn bộ dân cư khu vực ấy một lượt rồi.
+Thế nhưng trên thương trường luôn tồn tại một quy luật nghiệt ngã: theo thời gian, mọi mẫu chào hàng rồi đều sẽ rơi vào trạng thái **bão hòa, chai lì phản hồi (`Offer Fatigue`)**. Và nếu bạn kinh doanh tại thị trường địa phương (*local market*), tốc độ bão hòa ấy còn ập tới nhanh gấp bội! Vì sao? Vì trong một khu vực địa lý giới hạn, chi phí quảng cáo để phủ kín toàn bộ dân số quanh vùng thấp hơn người ta tưởng rất nhiều. Trên đa số các nền tảng quảng cáo hiện nay, bạn chỉ tốn khoảng `20 USD` cho mỗi `1,000` lượt hiển thị; giả sử bán kính khu vực kinh doanh của bạn có `200,000` cư dân sinh sống, bạn chỉ tiêu khoảng `4,000 USD` *(theo phép tính `200,000 / 1,000 × 20 USD`; bản gốc in `10,000 USD`)* ngân sách là mẫu quảng cáo đã quét qua mắt toàn bộ dân cư khu vực ấy một lượt rồi.
 
 > **Lưu ý giải thích cực kỳ quan trọng:** Quảng cáo mới hiển thị qua mắt tệp khán giả một lượt *tuyệt đối chưa phải* là `Offer` đã bị bão hòa! Đa số người dùng thậm chí còn chẳng mảy may để ý tới một `Offer` ở lần đầu tiên lướt thấy. Đó là lý do xoay quanh cùng một tên gọi `Offer`, bạn cần liên tục sản xuất các mẫu hình ảnh/video quảng cáo mới (*creatives*), mồi câu mở đầu mới (`Hooks`), câu chuyện dẫn dắt và nội dung bài viết mới. Một `Offer` tốt hoàn toàn có thể khai thác bền bỉ suốt thời gian dài; chỉ khi chúng ta nói tới chu kỳ vận hành kéo dài hàng *năm* trời (chứ không phải vài tuần hay vài tháng), hiện tượng bão hòa tên gọi mới thực sự xuất hiện.
 
@@ -65,7 +65,7 @@ Thành tố thứ hai gọi đích danh chân dung khách hàng lý tưởng (`A
 
 Đây là nơi bạn khắc họa sắc nét **Kết quả mơ ước (`Dream Outcome`)** của khách hàng tiềm năng bằng một từ khóa hoặc cụm từ giàu cảm xúc. Đó có thể là một cột mốc sự kiện, một trạng thái cơ thể, một trải nghiệm đáng thèm khát hay một thành tựu tài chính — bất cứ đích đến nào làm tim họ đập rộn ràng. Mô tả càng cụ thể, càng chạm nắm được bằng giác quan thì lực hút càng mạnh!
 
-- **Ví dụ thực tế:** *Chấm Dứt Cơn Đau (`Pain Free`), Nụ Cười Minh Tinh (`Celebrity Smile`), Ngôi Quán Quân (`1st Place`), Không Bao Giờ Hụt Hơi, Sản Phẩm Hoàn Hảo, `Grand Slam Offer`, Tự Tin Diện Đầm Đen Ôm Sát (`Little Black Dress`), Nhân Đôi Lợi Nhuận, Chốt Khách Hàng Đầu Tiên, Bán Giá Cao (`High Ticket`), Doanh Thu 7 Chữ Số (`7-Figure`), Cán Mốc `$100k`...*
+- **Ví dụ thực tế:** *Chấm Dứt Cơn Đau (`Pain Free`), Nụ Cười Minh Tinh (`Celebrity Smile`), Ngôi Quán Quân (`1st Place`), Không Bao Giờ Hụt Hơi, Sản Phẩm Hoàn Hảo, `Grand Slam Offer`, Tự Tin Diện Đầm Đen Ôm Sát (`Little Black Dress`), Nhân Đôi Lợi Nhuận, Chốt Khách Hàng Đầu Tiên, Bán Giá Cao (`High Ticket`), Doanh Thu 7 Chữ Số (`7-Figure`), Cán Mốc `100,000 USD`...*
 
 #### **4. `I` — Chỉ rõ Khoảng Thời gian Kỳ vọng (`Indicate a Time Interval`)**
 
@@ -87,7 +87,7 @@ Từ khóa đóng gói đứng cuối tên gọi phát đi thông điệp đanh 
 >
 > *(Nếu đặt tên tiếng Anh, bạn chỉ cần gõ Google “rhyming dictionary” là ra cả kho từ vần; trong tiếng Việt cũng có thể gieo vần lưng hoặc nhịp đối xứng tương tự. Lưu ý nhỏ: đây chỉ là điểm cộng thú vị chứ không bắt buộc — tự nhiên thì dùng, đừng cố gượng ép làm tên gọi ngô nghê!).*
 >
-> **Ví dụ gieo vần trong bản gốc:** *`Six-Pack Fast Track` (Lộ trình thần tốc chạm mốc 6 múi), `5-Day Book Print Sprint` (Nước rút 5 ngày xuất bản sách), `Marriage Thrive Deep Dive` (Chuyên sâu giữ lửa hôn nhân viên mãn), `12-Week 2-Putt Shortcut` (Đường tắt gạt golf 2 gậy trong 12 tuần), `12-Month No-Debt Reset` (12 tháng tái thiết sạch bóng nợ nần), `Celebrity Butt Shortcut` (Đường tắt sở hữu vòng ba minh tinh)...*
+> **Ví dụ gieo vần trong bản gốc:** *`Six-Pack Fast Track` (Lộ trình thần tốc chạm mốc 6 múi), `5-Day Book Print Sprint` (Nước rút 5 ngày xuất bản sách), `Marriage Thrive Deep Dive` (Chuyên sâu giữ lửa hôn nhân viên mãn), `12-Week 2-Putt Shortcut` (Đường tắt gạt golf 2 gậy trong 12 tuần), `12-Month No-Debt Reset` (12 tháng tái thiết sạch bóng nợ nần), `Celebrity Butt Shortcut` (Đường tắt sở hữu vòng ba minh tinh), `Get Some Ass Masterclass` *(lớp học “kiếm bồ”, tôi chỉ thấy tên này vui tai thôi!)*...*
 
 > **Mẹo chuyên gia (`Pro Tip`): Nghệ thuật Điệp âm Đầu (`Alliteration`)**
 >
@@ -112,10 +112,10 @@ Hãy tham khảo nhanh bộ ví dụ đặt tên `Offer` thực tế trải dài
 
 - *Ưu Đãi Giảm `2,000 USD` Liệu Trình Kiến Tạo Nụ Cười Minh Tinh* (`$2,000-Off Celebrity Smile Transformation`)
 - *Dành Riêng Cho Các Mẹ Khu Lakeway — Tài Trợ `1,500 USD` Gói Niềng Răng Cho Bé* (`Lakeway Moms — $1,500 Off Your Kids Braces`)
-- *Các Mẹ Tại Lakeway — Lộ Trình 12 Tháng Cho Con Nụ Cười Hoàn Hảo (Trợ giá `1,000 USD` cho đúng 15 gia đình)*
+- *Các Mẹ Tại Lakeway — Lộ Trình 12 Tháng Cho Con Nụ Cười Hoàn Hảo (Giảm giá `1,000 USD` cho đúng 15 gia đình)*
 - *Chương Trình Tặng Suất Niềng Răng Miễn Phí Mừng Mùa Tựu Trường* (`Back to School Free Braces Giveaway`)
 - *Mừng Khai Trương: Miễn Phí Chụp X-Quang & Trị Liệu Buổi Đầu — Nhẹ Nhõm Tức Thì*
-- *Vĩnh Biệt Đau Lưng! Liệu Trình Chuyên Sâu Phục Hồi Cấp Tốc 90 Ngày (Trợ giá 81%!)*
+- *Vĩnh Biệt Đau Lưng! Liệu Trình Chuyên Sâu Phục Hồi Cấp Tốc 90 Ngày (Giảm 81%!)*
 - *Căng Cứng Vai Gáy? Đặc Quyền Mùa Hè Cho Khách Mới: Trải Nghiệm Massage Trị Liệu Chỉ `1 USD`*
 
 ##### **3. Ngành Huấn luyện, Đào tạo & Tư vấn (`Coaching`)**

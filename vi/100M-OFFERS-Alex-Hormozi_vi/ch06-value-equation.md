@@ -37,7 +37,7 @@ Ai thấu hiểu bản chất của *giá trị*, người đó sẽ định đ�
 
 > **QUÀ TẶNG MIỄN PHÍ #4: Video Hướng Dẫn Bổ Trợ Về Phương Trình Giá Trị & Tài Liệu Tải Về Miễn Phí**
 >
-> Nếu bạn muốn xem trực tiếp cách tôi bóc tách gói sản phẩm cốt lõi (`Core Offer`) của một doanh nghiệp để nâng cấp nó thành thứ giá trị hơn gấp bội, hãy truy cập **acquisition.com/offers** và chọn video **“Value Equation”**. Tôi cũng đính kèm sẵn một bản *checklist* để bạn tải về dùng ngay. Mục tiêu của tôi là *xây dựng niềm tin với bạn* và trao đi giá trị trước. Vì thế, toàn bộ tài liệu này hoàn toàn miễn phí. Chúc bạn khai thác hiệu quả.
+> Nếu bạn muốn xem trực tiếp cách tôi bóc tách gói sản phẩm cốt lõi (`Core Offer`) của một doanh nghiệp để nâng cấp nó thành thứ giá trị hơn gấp bội, hãy truy cập **Acquisition.com/offers** và chọn video **“Value Equation”**. Tôi cũng đính kèm sẵn một bản *checklist* để bạn tải về dùng ngay. Mục tiêu của tôi là *xây dựng niềm tin với bạn* và trao đi giá trị trước. Vì thế, toàn bộ tài liệu này hoàn toàn miễn phí. Chúc bạn khai thác hiệu quả.
 
 Như bạn thấy trên sơ đồ minh họa, có bốn biến số cốt lõi chi phối giá trị. Hai biến số nằm trên tử số là thứ bạn cần tìm mọi cách **tăng lên**. Hai biến số nằm dưới mẫu số là thứ bạn phải tìm mọi cách **giảm xuống**.
 
@@ -239,7 +239,7 @@ Hãy đặt lên bàn cân hai “phương tiện” mang lại **Kết quả m�
 
 | Thước đo Giá trị (`Value Measure`) | Thiền định (`Meditation`) | Điểm số | Thuốc `Xanax` | Điểm số |
 | :--- | :--- | :---: | :--- | :---: |
-| **Kết quả mơ ước (`Dream Outcome`)** | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` |
+| **Kết quả mơ ước (`Dream Outcome`)** | “Thư giãn”; “Giảm lo âu”; “Cảm giác bình ổn, dễ chịu” | `1/1` | “Thư giãn”; “Giảm lo âu”; “Cảm giác bình ổn, dễ chịu” | `1/1` |
 | **Niềm tin đạt được (`Perceived Likelihood`)** | Thấp — đa số mọi người dễ xao nhãng và tự biết mình khó lòng duy trì ngồi thiền đều đặn mỗi ngày. | `0/1` | Cao — ai cũng tin chắc chỉ cần uống viên thuốc vào là cơ thể sẽ dịu lại ngay. | `1/1` |
 | **Độ trễ thời gian (`Time Delay`)** | Tốn thời gian dài mới thấy chuyển biến bền vững; chỉ có chút thư giãn nhẹ sau 10–20 phút (với điều kiện không bỏ cuộc giữa chừng vì bứt rứt). | `0.5/1` | Chỉ mất khoảng 15 phút là thuốc ngấm và phát huy tác dụng rõ rệt. | `1/1` |
 | **Nỗ lực & Sự đánh đổi (`Effort & Sacrifice`)** | Khó chịu về thể chất (tê cứng chân lưng). Bứt rứt về tinh thần (luôn thấy mình thất bại vì đầu óc cứ nghĩ lung tung). Tốn thời gian (ngày nào cũng phải gạt việc sang bên để ngồi thiền). | `0/1` | Chỉ việc nuốt gọn một viên thuốc. | `1/1` |

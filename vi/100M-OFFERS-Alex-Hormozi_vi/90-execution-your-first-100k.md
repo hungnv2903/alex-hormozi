@@ -15,7 +15,7 @@ related:
 
 ### **`100,000 USD` Đầu Tiên Của Bạn (`Your First $100,000`)**
 
-> *“`100,000 USD` đầu tiên cực kỳ xương xẩu, nhưng bằng giá nào bạn cũng phải chinh phục được nó. Tôi không cần biết bạn phải xoay xở ra sao — dù phải cuốc bộ khắp nơi và tuyệt đối không bỏ vào miệng món gì không mua bằng phiếu giảm giá, hãy tìm mọi cách gom cho đủ `100,000 USD` vào tay. Qua được cột mốc ấy rồi, bạn mới có thể nới nhẹ chân ga ra đôi chút.”*
+> *“`100,000 USD` đầu tiên cực kỳ xương xẩu, nhưng bằng mọi giá bạn cũng phải chinh phục được nó. Tôi không cần biết bạn phải xoay xở ra sao — dù phải cuốc bộ khắp nơi và tuyệt đối không bỏ vào miệng món gì không mua bằng phiếu giảm giá, hãy tìm mọi cách gom cho đủ `100,000 USD` vào tay. Qua được cột mốc ấy rồi, bạn mới có thể nới nhẹ chân ga ra đôi chút.”*
 >
 > — CHARLIE MUNGER, PHÓ CHỦ TỊCH BERKSHIRE HATHAWAY
 
@@ -106,9 +106,9 @@ Hãy luôn giữ ngọn lửa đói khát (*Stay hungry*),
 
 ---
 
-> ### **TẤM VÉ VÀNG: ĐẶC QUYỀN DÀNH CHO MỘT NGƯỜI (`GOLDEN TICKET: ADMIT ONE`)**
+> #### **TẤM VÉ VÀNG: ĐẶC QUYỀN DÀNH CHO MỘT NGƯỜI (`GOLDEN TICKET: ADMIT ONE`)**
 >
-> **Nếu doanh nghiệp của bạn đang đạt quy mô doanh thu từ `3,000,000 USD` đến `50,000,000 USD` mỗi năm và bạn muốn đích thân tôi cùng đội ngũ sát cánh `1-1` nhân rộng quy mô công ty, hãy truy cập `Acquisition.com`. Cụ thể, chúng tôi đồng hành cùng các doanh nghiệp mảng dịch vụ, giáo dục, đào tạo, tư vấn, chuỗi cơ sở truyền thống (`brick and mortar`) hoặc nhượng quyền/cấp phép ngách mở rộng quy mô *với biên lợi nhuận dày đến mức nhà sáng lập chỉ cần làm giàu đúng một lần duy nhất trong đời*.** Tôi không phải mẫu chuyên gia dạy người mới “kiếm đồng đô-la đầu tiên”; tôi là người đồng hành giúp bạn “kiếm tới đồng đô-la cuối cùng bạn từng cần kiếm trong đời”. Nếu bức tranh ấy khớp với vị thế hiện tại của bạn, bạn thừa đủ nhạy bén để tìm thấy cổng kết nối trên website của tôi và đặt lịch trò chuyện. Rất mong được gặp bạn, lắng nghe câu chuyện doanh nghiệp của bạn và xem chúng tôi có thể giúp bạn bứt phá tới đâu.
+> **Nếu doanh nghiệp của bạn đang đạt quy mô doanh thu từ `3,000,000 USD` đến `50,000,000 USD` mỗi năm và bạn muốn đích thân tôi cùng đội ngũ sát cánh `1-1` nhân rộng quy mô công ty, hãy truy cập `Acquisition.com`. Cụ thể, chúng tôi đồng hành cùng các doanh nghiệp mảng dịch vụ, giáo dục, đào tạo, tư vấn, chuỗi cơ sở truyền thống (`brick and mortar`) hoặc nhượng quyền/cấp phép ngách mở rộng quy mô *với biên lợi nhuận dày đến mức nhà sáng lập chỉ cần làm giàu đúng một lần duy nhất trong đời*.** Tôi không phải mẫu chuyên gia dạy người mới “kiếm đồng đô la đầu tiên”; tôi là người đồng hành giúp bạn “kiếm tới đồng đô la cuối cùng bạn từng cần kiếm trong đời”. Nếu bức tranh ấy khớp với vị thế hiện tại của bạn, bạn thừa đủ nhạy bén để tìm thấy cổng kết nối trên website của tôi và đặt lịch trò chuyện. Rất mong được gặp bạn, lắng nghe câu chuyện doanh nghiệp của bạn và xem chúng tôi có thể giúp bạn bứt phá tới đâu.
 
 ---
 

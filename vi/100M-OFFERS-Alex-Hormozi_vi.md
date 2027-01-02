@@ -8,7 +8,7 @@
 
 **ALEX HORMOZI** 
 
-**Copyright © 2021 by Alex Hormozi** 
+**Bản quyền © 2021 thuộc về Alex Hormozi** 
 
 Mọi quyền được bảo lưu. Không phần nào trong ấn phẩm này được phép sao chép, phân phối hoặc truyền tải dưới bất kỳ hình thức hoặc bằng bất kỳ phương tiện nào, bao gồm photocopy, ghi âm, hoặc các phương pháp điện tử hay cơ học khác, nếu không có sự cho phép trước bằng văn bản của nhà xuất bản, ngoại trừ trường hợp trích dẫn ngắn gọn trong các bài đánh giá mang tính phản biện và một số mục đích phi thương mại khác được luật bản quyền cho phép. Mọi yêu cầu xin cấp phép vui lòng gửi về địa chỉ của nhà xuất bản bên dưới. 
 
@@ -32,11 +32,11 @@ Nội dung trong cuốn sách này nhằm cung cấp thông tin hữu ích về 
 > 
 > BROOKE CASTILLO, CEO, LIFE COACH SCHOOL 
 
-> _“Sự nghiệp của tôi có thể chia làm hai chương: chương đầu là 15 năm húc đầu vào tường, cố gắng tìm hiểu tại sao mình lại không khai hết tiềm năng bản thân. Chương thứ hai bắt đầu khi tôi đọc ‘$100M Offers’ của Alex Hormozi. Đó là lúc tôi có sự tự tin để biết chính xác làm thế nào để đạt được thành công mà tôi vẫn hằng khao khát. Nếu bạn là một chủ doanh nghiệp đã chán ngấy việc sống dưới tiềm năng của mình, cuốn sách này sẽ nhanh chóng chỉ cho bạn thấy đó không phải lỗi của bạn; chưa từng có ai dạy bạn cách tạo ra những lời đề nghị không thể chối từ._ **_Cuốn sách này sẽ thay đổi điều đó chỉ sau vài chương_** _. Hãy xem đây là chương thứ hai trong cuộc đời bạn_ **_. Nó thực sự là một cú hích thay đổi toàn cục cuộc chơi (game changer)_** _.”_ 
+> _“Sự nghiệp của tôi có thể chia làm hai chương: chương đầu là 15 năm húc đầu vào tường, cố gắng tìm hiểu tại sao mình lại không khai thác hết tiềm năng bản thân. Chương thứ hai bắt đầu khi tôi đọc ‘$100M Offers’ của Alex Hormozi. Đó là lúc tôi có sự tự tin để biết chính xác làm thế nào để đạt được thành công mà tôi vẫn hằng khao khát. Nếu bạn là một chủ doanh nghiệp đã chán ngấy việc sống dưới tiềm năng của mình, cuốn sách này sẽ nhanh chóng chỉ cho bạn thấy đó không phải lỗi của bạn; chưa từng có ai dạy bạn cách tạo ra những lời chào hàng không thể chối từ._ **_Cuốn sách này sẽ thay đổi điều đó chỉ sau vài chương_** _. Hãy xem đây là chương thứ hai trong cuộc đời bạn._ **_Nó thực sự là một bước ngoặt thay đổi hoàn toàn cục diện cuộc chơi (`game changer`).”_** 
 > 
 > RYAN DANIEL MORAN, NHÀ SÁNG LẬP CAPITALISM.COM 
 
-> _“Chúng tôi biết đến Alex và lập tức mua sách của ông ấy. Đây thực sự là cuốn sách kinh doanh hay nhất mà tôi từng đọc. Có lẽ bài học lớn nhất tôi học được từ ông ấy là: trong kinh doanh, rất nhiều lần bạn muốn tính phí khách hàng cao hơn và gần như cảm thấy áy náy kiểu ‘ôi trời, liệu mình có làm được thế không?’. Nhưng không ai giỏi hơn Alex trong việc đóng gói và định giá sản phẩm – vừa giúp bạn tăng giá, vừa đồng thời nâng cao giá trị cho khách hàng._ **_Kể từ khi hợp tác với anh ấy... chỉ trong vòng hai tháng... doanh nghiệp của chúng tôi đã đạt mốc doanh thu 10M USD/năm... NHÂN ĐÔI LẬP TỨC_** _, và chỉ mới hai tháng trôi qua kể từ khi chúng tôi kết nối với anh ấy, doanh nghiệp đang trên đà chạm mốc doanh thu 23M USD/năm_ _. Chỉ nhờ thay đổi cách định giá, cách đóng gói sản phẩm, đồng thời mang lại kết quả tốt hơn cho khách hàng.”_ 
+> _“Chúng tôi biết đến Alex và lập tức mua sách của ông ấy. Đây thực sự là cuốn sách kinh doanh hay nhất mà tôi từng đọc. Có lẽ bài học lớn nhất tôi học được từ ông ấy là: trong kinh doanh, rất nhiều lần bạn muốn tính phí khách hàng cao hơn và gần như cảm thấy áy náy kiểu ‘ôi trời, liệu mình có làm được thế không?’. Nhưng không ai giỏi hơn Alex trong việc đóng gói và định giá sản phẩm – vừa giúp bạn tăng giá, vừa đồng thời nâng cao giá trị cho khách hàng._ **_Kể từ khi hợp tác với anh ấy... chỉ trong vòng hai tháng... doanh nghiệp của chúng tôi đã đạt mốc doanh thu `10,000,000 USD/năm`... NHÂN ĐÔI LẬP TỨC_** _, và chỉ mới hai tháng trôi qua kể từ khi chúng tôi kết nối với anh ấy, doanh nghiệp đang trên đà chạm mốc doanh thu `23,000,000 USD/năm`_. Chỉ nhờ thay đổi cách định giá, cách đóng gói sản phẩm, đồng thời mang lại kết quả tốt hơn cho khách hàng.”_ 
 > 
 > ANDREW ARGUE, NHÀ SÁNG LẬP KIÊM CEO ACCOUNTINGTAX.COM 
 
@@ -44,7 +44,7 @@ Nội dung trong cuốn sách này nhằm cung cấp thông tin hữu ích về 
 
 **_Không có quy tắc nào cả._** 
 
-# **THANK YOU**
+## **Lời Cảm Ơn**
 
 ## **Gửi Leila:** 
 
@@ -56,7 +56,7 @@ _khi đối mặt với nguy hiểm._
 
 Anh không thể làm được điều này nếu thiếu em... và cũng chẳng muốn làm thế. 
 
-Em khiến mỗi ngày thức dậy đều trở nên đáng giá. Cảm ơn em vì đã luôn là chính mình một cách trọn vẹn nhất. Em là một người tuyệt vời đúng nghĩa đen. 
+Em khiến mỗi ngày thức dậy đều trở nên đáng giá. Cảm ơn em vì đã luôn là chính mình một cách trọn vẹn nhất. Em đúng là một người phụ nữ “chất” không phải dạng vừa. 
 
 ## **Gửi Trevor:** 
 
@@ -74,51 +74,30 @@ Nâng ly vì chúng ta sẽ trở thành những ông già cáu kỉnh trong tư
 
 # **MỤC LỤC**
 
-## Bắt đầu từ đây
+- **Bắt Đầu Từ Đây**
+- **Phần I: Chúng Ta Đã Đi Đến Đây Bằng Cách Nào**
+  1. Cách Chúng Ta Đến Được Đây
+  2. `Grand Slam Offers`
+- **Phần II: Định Giá (`Pricing`)**
+  3. Định Giá — Bài Toán Hàng Hóa Thông Thường (`Commodity Problem`)
+  4. Định Giá — Tìm Kiếm Thị Trường Phù Hợp: Một Đám Đông Đang Đói Khát
+  5. Định Giá — Hãy Định Giá Xứng Đáng Với Giá Trị
+- **Phần III: Giá Trị — Tạo Ra `Grand Slam Offer` Của Bạn**
+  6. Giá Trị `Offer` — Phương Trình Giá Trị (`The Value Equation`)
+  7. Thiện Ý Miễn Phí (`Free Goodwill`)
+  8. Giá Trị `Offer` — Quá Trình Tư Duy (`The Thought Process`)
+  9. Giá Trị `Offer` — Tạo Ra `Grand Slam Offer` Phần I: Vấn Đề & Giải Pháp
+  10. Giá Trị `Offer` — Tạo Ra `Grand Slam Offer` Phần II: Cắt Tỉa & Xếp Chồng (`Trim & Stack`)
+- **Phần IV: Nâng Tầm `Offer` Của Bạn**
+  11. Nâng Tầm `Offer` — Sự Khan Hiếm, Tính Cấp Bách, Quà Tặng Kèm, Cam Kết Và Đặt Tên
+  12. Nâng Tầm `Offer` — Sự Khan Hiếm (`Scarcity`)
+  13. Nâng Tầm `Offer` — Tính Cấp Bách (`Urgency`)
+  14. Nâng Tầm `Offer` — Quà Tặng Kèm (`Bonuses`)
+  15. Nâng Tầm `Offer` — Cam Kết (`Guarantees`)
+  16. Nâng Tầm `Offer` — Đặt Tên (`Naming`)
+- **Phần V: Thực Thi (`Execution`) — `100,000 USD` Đầu Tiên Của Bạn**
 
-## Phần I: Chúng ta đã đi đến đây bằng cách nào
-
-1. Cách chúng ta đến được đây
-
-2. Grand Slam Offers (Gói ưu đãi đỉnh cao)
-
-## Phần II: Định giá (Pricing)
-
-3. Định giá: Vấn đề hàng hóa tương đương (Commodity)
-
-4. Định giá: Tìm kiếm thị trường phù hợp -- Một đám đông đang đói khát
-
-5. Định giá: Thu phí xứng đáng với giá trị
-
-## Phần III: Giá trị — Tạo ra `Grand Slam Offer` của bạn
-
-6. Giá trị `Offer`: Phương trình Giá trị (`The Value Equation`)
-
-7. Thiện ý miễn phí (`Free Goodwill`)
-
-8. Giá trị `Offer`: Quá trình tư duy (`The Thought Process`)
-
-9. Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần I: Vấn đề & Giải pháp
-
-10. Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần II: Cắt tỉa & Xếp chồng (`Trim & Stack`)
-
-## Phần IV: Nâng tầm `Offer` của bạn
-
-11. Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`), Tính cấp bách (`Urgency`), Quà tặng kèm (`Bonuses`), Cam kết (`Guarantees`) và Đặt tên (`Naming`)
-
-12. Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`)
-
-13. Nâng tầm `Offer`: Tính cấp bách (`Urgency`)
-
-14. Nâng tầm `Offer`: Quà tặng kèm (`Bonuses`)
-
-15. Nâng tầm `Offer`: Cam kết (`Guarantees`)
-
-16. Nâng tầm `Offer`: Đặt tên (`Naming`)
-
-## Phần V: Thực thi — `100,000 USD` đầu tiên của bạn
-
-# **BẮT ĐẦU TỪ ĐÂY** 
+## **Bắt Đầu Từ Đây** 
 
 > _"Lợi nhuận vượt trội thường đến từ việc đi ngược lại với trí tuệ thông thường (conventional wisdom), mà trí tuệ thông thường thì thường là đúng. Với 10% cơ hội nhận về khoản lợi nhuận gấp 100 lần, bạn nên chấp nhận ván cược đó mọi lúc. Nhưng bạn vẫn sẽ sai chín lần trên mười... Tất cả chúng ta đều biết rằng nếu bạn vung gậy thật lực để đánh bóng xa, bạn sẽ hụt bóng rất nhiều, nhưng bạn cũng sẽ ghi được những cú home-run (chạy một mạch về home). Tuy nhiên, điểm khác biệt giữa bóng chày và kinh doanh là bóng chày có phân phối kết quả bị giới hạn. Khi bạn vung gậy, dù bạn đánh bóng chuẩn đến đâu, số điểm tối đa bạn nhận được cũng chỉ là bốn. Trong kinh doanh, thỉnh thoảng, khi bạn bước lên chốt đánh bóng, bạn có thể ghi tới 1,000 điểm. Sự phân phối lợi nhuận kéo dài (long-tailed distribution) này là lý do tại sao bạn cần phải táo bạo. Những người chiến thắng lớn sẽ bù đắp cho vô số lần thử nghiệm thất bại."_ 
 > 
@@ -128,7 +107,7 @@ Là những doanh nhân, chúng ta đặt cược mỗi ngày. Chúng ta là nh�
 
 Tuy nhiên, có sự khác biệt giữa việc đánh cược trong kinh doanh và đánh cược trong sòng bạc. Ở sòng bạc, tỷ lệ cược luôn chống lại bạn. Bằng kỹ năng, bạn có thể cải thiện chúng, nhưng không bao giờ đánh bại được nhà cái. Ngược lại, trong kinh doanh, bạn có thể nâng cao kỹ năng để xoay chuyển tỷ lệ cược **về phía có lợi cho mình**. Nói một cách đơn giản, với đủ kỹ năng, chính bạn sẽ trở thành nhà cái. 
 
-Sau khi bắt đầu viết chuỗi sách về acquisition (chiến lược thâu tóm/thu hút khách hàng), tôi nhận thấy mình không thể bàn về bất kỳ chủ đề nào khác nếu trước tiên không giải quyết vấn đề cốt lõi: **offer** (gói lời đề nghị/gói sản phẩm) – điểm khởi đầu của bất kỳ cuộc hội thoại nào nhằm bắt đầu giao dịch với khách hàng. Thứ mà bạn thực sự **cung cấp** cho họ để đổi lấy tiền của họ. Đó là nơi mọi thứ bắt đầu. 
+Sau khi bắt đầu viết chuỗi sách về thu hút khách hàng (`Acquisition`), tôi nhận thấy mình không thể bàn về bất kỳ chủ đề nào khác nếu trước tiên không giải quyết vấn đề cốt lõi: **`Offer`** (lời chào hàng / gói giải pháp) – điểm khởi đầu của bất kỳ cuộc hội thoại nào nhằm bắt đầu giao dịch với khách hàng. Thứ mà bạn thực sự **cung cấp** cho họ để đổi lấy tiền của họ. Đó là nơi mọi thứ bắt đầu. 
 
 Cuốn sách này nói về cách tạo ra những offer có lời. Cụ thể là cách **biến đổi một cách đáng tin cậy** ngân sách quảng cáo thành lợi nhuận (khổng lồ) bằng sự kết hợp giữa chiến lược định giá, giá trị, cam kết (guarantees) và cách đặt tên. Tôi gọi sự kết hợp hoàn hảo của các thành phần này là: một **Grand Slam Offer**. 
 
@@ -142,7 +121,7 @@ Cuốn sách này là nỗ lực của tôi nhằm chia sẻ kỹ năng đó v�
 
 > **Mẹo chuyên gia: Học nhanh hơn và sâu hơn bằng cách vừa đọc vừa nghe cùng lúc** 
 > 
-> Đây là một mẹo cuộc sống (life hack) mà tôi phát hiện ra từ lâu... Nếu bạn nghe sách nói (audiobook) trong lúc đọc ebook hoặc sách giấy, tốc độ đọc của bạn sẽ tăng lên và bạn sẽ ghi nhớ nhiều thông tin hơn. Nội dung đang được lưu trữ ở nhiều vùng não bộ hơn. Đây là cách tôi đọc hầu hết những cuốn sách đáng đọc. Tôi đã định giá các sản phẩm của mình rẻ nhất có thể theo mức cho phép của các nền tảng, thế nên đây không phải là chiêu trò để kiếm thêm .99 xu đâu – tôi hứa đấy. Nếu bạn muốn thử, hãy cứ tải phiên bản audio về và tự mình kiểm chứng. Bạn có thể thấy nó giá trị y như tôi vậy (đối với một kẻ chật vật trong việc giữ sự tập trung). Tôi đã mất hai ngày để nói ra cuốn sách này thành tiếng và thu âm nó. Tôi nghĩ mình nên đặt “mẹo” này ở đầu sách để bạn có cơ hội áp dụng nếu thấy chương đầu tiên này đủ giá trị để chiếm lấy sự chú ý của bạn. 
+> Đây là một mẹo cuộc sống (life hack) mà tôi phát hiện ra từ lâu... Nếu bạn nghe sách nói (audiobook) trong lúc đọc ebook hoặc sách giấy, tốc độ đọc của bạn sẽ tăng lên và bạn sẽ ghi nhớ nhiều thông tin hơn. Nội dung đang được lưu trữ ở nhiều vùng não bộ hơn. Đây là cách tôi đọc hầu hết những cuốn sách đáng đọc. Tôi đã định giá các sản phẩm của mình rẻ nhất có thể theo mức cho phép của các nền tảng, thế nên đây không phải là chiêu trò để kiếm thêm 99 xu (`$0.99`) đâu – tôi hứa đấy. Nếu bạn muốn thử, hãy cứ tải phiên bản audio về và tự mình kiểm chứng. Bạn có thể thấy nó giá trị y như tôi vậy (đối với một kẻ chật vật trong việc giữ sự tập trung). Tôi đã mất hai ngày để nói ra cuốn sách này thành tiếng và thu âm nó. Tôi nghĩ mình nên đặt “mẹo” này ở đầu sách để bạn có cơ hội áp dụng nếu thấy chương đầu tiên này đủ giá trị để chiếm lấy sự chú ý của bạn. 
 
 ## **Phần I: Chúng Ta Đã Đi Đến Đây Bằng Cách Nào**
 
@@ -346,11 +325,11 @@ Một. Triệu. USD. Tôi hoàn toàn bị thôi miên. *Mình muốn được n
 
 Giữa các “phiên thảo luận”, TJ tìm đến tôi. Anh ấy nhận ra tôi đang với quá sức. TJ là một người tử tế, tò mò và chu đáo. Sau vài câu chuyện xã giao, anh ấy hỏi tôi một câu hỏi đơn giản đã thay đổi cuộc đời tôi mãi mãi...
 
-- “Cậu có muốn biết bí quyết bán hàng là gì không?”
+“Cậu có muốn biết bí quyết bán hàng là gì không?”
 
-- Chưa bao giờ trong đời tôi bán được thứ gì. Tôi thậm chí chưa từng đọc một cuốn sách nào về nó. Tôi chỉ mới vừa tìm hiểu thuật ngữ đó nghĩa là gì gần đây thôi (thật đấy). Tôi chồm người về phía trước, quyết tâm "tải" trọn từng âm tiết thốt ra từ miệng anh ấy thẳng vào não bộ.
+Chưa bao giờ trong đời tôi bán được thứ gì. Tôi thậm chí chưa từng đọc một cuốn sách nào về nó. Tôi chỉ mới vừa tìm hiểu thuật ngữ đó nghĩa là gì gần đây thôi (thật đấy). Tôi chồm người về phía trước, quyết tâm "tải" trọn từng âm tiết thốt ra từ miệng anh ấy thẳng vào não bộ.
 
-- Tôi mở cuốn sổ tay ra và nhìn anh ấy chằm chằm đầy tập trung. Tôi đã sẵn sàng đón nhận bí quyết tối thượng.
+Tôi mở cuốn sổ tay ra và nhìn anh ấy chằm chằm đầy tập trung. Tôi đã sẵn sàng đón nhận bí quyết tối thượng.
 
 Anh ấy nhìn tôi với vẻ mặt nghiêm nghị và nói: “Hãy đưa cho khách hàng một offer tốt đến mức họ cảm thấy mình thật ngu ngốc nếu từ chối.”
 
@@ -418,7 +397,7 @@ Nếu bạn đang vật lộn với một hoặc cả hai vấn đề này, hãy
 
 Thực tình, tôi nghĩ _mọi_ nhà sáng lập đều phải đối mặt với những thử thách y chang nhau. 
 
-Tôi cũng muốn bạn biết rằng đó không phải lỗi của bạn. Các mô hình kinh doanh truyền thống vốn không được thiết kế để tối đa hóa lợi nhuận. Chúng được tạo ra bởi những tập đoàn lắm tiền nhiều củ, những kẻ có thể chấp nhận kinh doanh lỗ chỏng vó trong _nhiều năm trời_. Khi các mô hình này được áp dụng vào đời thực, chủ doanh nghiệp chỉ có thể thoi thóp "sống qua ngày". Thực chất họ đang "tự mua cho mình một công việc" và làm việc 100 tiếng một tuần chỉ để trốn tránh việc làm công ăn lương 40 tiếng. Một sự đánh đổi tồi tệ. Tôi đoán rằng nếu bạn cũng giống tôi, bạn khởi nghiệp là để tìm kiếm một thứ tốt đẹp hơn. 
+Tôi cũng muốn bạn biết rằng đó không phải lỗi của bạn. Các mô hình kinh doanh truyền thống vốn không được thiết kế để tối đa hóa lợi nhuận. Chúng được tạo ra bởi những tập đoàn lắm tiền nhiều của, những kẻ có thể chấp nhận kinh doanh lỗ chỏng vó trong _nhiều năm trời_. Khi các mô hình này được áp dụng vào đời thực, chủ doanh nghiệp chỉ có thể thoi thóp "sống qua ngày". Thực chất họ đang "tự mua cho mình một công việc" và làm việc 100 tiếng một tuần chỉ để trốn tránh việc làm công ăn lương 40 tiếng. Một sự đánh đổi tồi tệ. Tôi đoán rằng nếu bạn cũng giống tôi, bạn khởi nghiệp là để tìm kiếm một thứ tốt đẹp hơn. 
 
 Hãy cởi mở đón nhận. Nội dung của cuốn sách này, nếu được thực thi, có thể lột xác doanh nghiệp của bạn... một cách chớp nhoáng. 
 
@@ -434,15 +413,15 @@ Xây dựng những doanh nghiệp này là một hành trình đầy gian nan v
 
 Nếu bạn sẵn sàng đánh đổi thời gian bằng việc xem hai tập phim truyền hình yêu thích để thực sự nghiền ngẫm cuốn sách này — và nếu bạn _triển khai_ dù chỉ một thành phần duy nhất của offer — tôi cam kết bạn sẽ có thêm nhiều khách hàng hơn và dòng tiền đáy (bottom line) sẽ dày lên trông thấy. Đọc cuốn sách này và khắc cốt ghi tâm nó sẽ là khoản đầu tư sinh lời cao nhất về mặt thời gian cho doanh nghiệp của bạn. Không gì khác có thể mang lại cho bạn kết quả lớn nhường này trong cùng một khoảng thời gian. Đó là một lời hứa. 
 
-Một lợi ích kèm theo — triển khai một offer mới là một trong những việc dễ làm nhất trong kinh doanh. Thế nên bạn hoàn toàn _có thể_ làm được điều này. Đây không phải là mấy cái lý thuyết quản trị hay văn hóa doanh nghiệp nhảm nhí nào cả. Đây là thứ kiến thức thực chiến "làm sao để bán thứ quái quỷ gì đó với giá cao ngất ngưởng". 
+Một lợi ích kèm theo — triển khai một offer mới là một trong những việc dễ làm nhất trong kinh doanh. Thế nên bạn hoàn toàn _có thể_ làm được điều này. Đây không phải là mấy cái lý thuyết quản trị hay văn hóa doanh nghiệp nhảm nhí nào cả. Đây là thứ kiến thức thực chiến "làm sao để bán thứ quái quỷ gì đó với giá cao ngất ngưởng". 
 
 #### **Tôi Nhận Được Gì Từ Việc Này?** 
 
-Tôi cung cấp toàn bộ các tài liệu này (cuốn sách này, khóa học đi kèm, cùng tất cả các sách và khóa học khác mà bạn có thể tìm thấy tại _acquisition.com_) hoàn toàn miễn phí hoặc chỉ tính phí tượng trưng với mong muốn giúp đỡ tối đa con người kiếm nhiều tiền hơn và phục vụ khách hàng tốt hơn. Tôi làm điều này với mục tiêu mang lại giá trị lớn hơn bất kỳ khóa học 1,000 USD nào, bất kỳ chương trình coaching 30,000 USD nào, và buồn cười thay, là vượt trội hơn hẳn tấm bằng đại học trị giá 200,000 USD. Tôi làm vậy bởi vì, mặc dù tôi hoàn toàn có thể bán những tài liệu này dưới những định dạng đó, _tôi đơn giản là không thích_. Tôi kiếm tiền bằng cách _làm_ những việc này, chứ không phải bằng cách _dạy người khác làm_, trái ngược với phần lớn cộng đồng marketing ngoài kia. Vì vậy mô hình của tôi rất khác (tôi sẽ giải thích kỹ hơn ngay sau đây). 
+Tôi cung cấp toàn bộ các tài liệu này (cuốn sách này, khóa học đi kèm, cùng tất cả các sách và khóa học khác mà bạn có thể tìm thấy tại _Acquisition.com_) hoàn toàn miễn phí hoặc chỉ tính phí tượng trưng với mong muốn giúp đỡ tối đa con người kiếm nhiều tiền hơn và phục vụ khách hàng tốt hơn. Tôi làm điều này với mục tiêu mang lại giá trị lớn hơn bất kỳ khóa học 1,000 USD nào, bất kỳ chương trình coaching 30,000 USD nào, và buồn cười thay, là vượt trội hơn hẳn tấm bằng đại học trị giá 200,000 USD. Tôi làm vậy bởi vì, mặc dù tôi hoàn toàn có thể bán những tài liệu này dưới những định dạng đó, _tôi đơn giản là không thích_. Tôi kiếm tiền bằng cách _làm_ những việc này, chứ không phải bằng cách _dạy người khác làm_, trái ngược với phần lớn cộng đồng marketing ngoài kia. Vì vậy mô hình của tôi rất khác (tôi sẽ giải thích kỹ hơn ngay sau đây). 
 
 Mặc dù vậy, có hai nhóm đối tượng chính (archetypes) mà tôi muốn mang lại giá trị thông qua các ấn phẩm của mình. Đối với nhóm I, các nhà sáng lập có doanh thu _dưới_ 3,000,000 USD mỗi năm, mục tiêu của tôi là giúp bạn đạt được mốc đó và _chiếm lấy lòng tin của bạn_. Hãy thử chỉ một vài chiến thuật từ cuốn sách này, chứng kiến chúng phát huy hiệu quả, sau đó thử thêm vài chiến thuật khác, lại thấy chúng hiệu quả... cứ thế tiếp tục. Bạn càng thấy kết quả rõ rệt trong doanh nghiệp của mình bao nhiêu, thì càng tuyệt vời bấy nhiêu. 
 
-Một khi bạn đã thành công, bạn sẽ bước sang nhóm II, những nhà sáng lập có doanh thu hằng năm _tối thiểu trong khoảng_ từ 3M USD đến 10M USD. Một khi bạn đạt được mốc đó, hoặc nếu đó chính là bạn ở hiện tại, tôi sẽ rất vinh dự được đầu tư vào doanh nghiệp của bạn và giúp bạn vượt mốc 30M, 50M, hay 100M+ USD. Tôi không bán các chương trình coaching, mastermind, khóa học hay bất cứ thứ gì tương tự. Thay vào đó, tôi sở hữu một danh mục các công ty mà tôi nắm giữ cổ phần. Tôi sử dụng hạ tầng, nguồn lực và đội ngũ của tất cả các công ty của mình để phóng đại tốc độ tăng trưởng của họ. 
+Một khi bạn đã thành công, bạn sẽ bước sang nhóm II, những nhà sáng lập có doanh thu hằng năm _tối thiểu trong khoảng_ từ `3M USD` đến `10M USD`. Một khi bạn đạt được mốc đó, hoặc nếu đó chính là bạn ở hiện tại, tôi sẽ rất vinh dự được đầu tư vào doanh nghiệp của bạn và giúp bạn vượt mốc `30M USD`, `50M USD`, hay `100M+ USD`. Tôi không bán các chương trình coaching, mastermind, khóa học hay bất cứ thứ gì tương tự. Thay vào đó, tôi sở hữu một danh mục các công ty mà tôi nắm giữ cổ phần. Tôi sử dụng hạ tầng, nguồn lực và đội ngũ của tất cả các công ty của mình để phóng đại tốc độ tăng trưởng của họ. 
 
 Nhưng đừng vội tin tôi ngay... _chúng ta chỉ mới gặp nhau thôi_. Nếu bạn tò mò, mô hình kinh doanh của tôi rất đơn giản, giống y như logo hình kim tự tháp bốn mảnh: 
 
@@ -1080,7 +1059,7 @@ Ai thấu hiểu bản chất của *giá trị*, người đó sẽ định đ�
 
 > **QUÀ TẶNG MIỄN PHÍ #4: Video Hướng Dẫn Bổ Trợ Về Phương Trình Giá Trị & Tài Liệu Tải Về Miễn Phí**
 >
-> Nếu bạn muốn xem trực tiếp cách tôi bóc tách gói sản phẩm cốt lõi (`Core Offer`) của một doanh nghiệp để nâng cấp nó thành thứ giá trị hơn gấp bội, hãy truy cập **acquisition.com/offers** và chọn video **“Value Equation”**. Tôi cũng đính kèm sẵn một bản *checklist* để bạn tải về dùng ngay. Mục tiêu của tôi là *xây dựng niềm tin với bạn* và trao đi giá trị trước. Vì thế, toàn bộ tài liệu này hoàn toàn miễn phí. Chúc bạn khai thác hiệu quả.
+> Nếu bạn muốn xem trực tiếp cách tôi bóc tách gói sản phẩm cốt lõi (`Core Offer`) của một doanh nghiệp để nâng cấp nó thành thứ giá trị hơn gấp bội, hãy truy cập **Acquisition.com/offers** và chọn video **“Value Equation”**. Tôi cũng đính kèm sẵn một bản *checklist* để bạn tải về dùng ngay. Mục tiêu của tôi là *xây dựng niềm tin với bạn* và trao đi giá trị trước. Vì thế, toàn bộ tài liệu này hoàn toàn miễn phí. Chúc bạn khai thác hiệu quả.
 
 Như bạn thấy trên sơ đồ minh họa, có bốn biến số cốt lõi chi phối giá trị. Hai biến số nằm trên tử số là thứ bạn cần tìm mọi cách **tăng lên**. Hai biến số nằm dưới mẫu số là thứ bạn phải tìm mọi cách **giảm xuống**.
 
@@ -1282,7 +1261,7 @@ Hãy đặt lên bàn cân hai “phương tiện” mang lại **Kết quả m�
 
 | Thước đo Giá trị (`Value Measure`) | Thiền định (`Meditation`) | Điểm số | Thuốc `Xanax` | Điểm số |
 | :--- | :--- | :---: | :--- | :---: |
-| **Kết quả mơ ước (`Dream Outcome`)** | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` | “Thư giãn”<br>“Giảm lo âu”<br>“Cảm giác bình ổn, dễ chịu” | `1/1` |
+| **Kết quả mơ ước (`Dream Outcome`)** | “Thư giãn”; “Giảm lo âu”; “Cảm giác bình ổn, dễ chịu” | `1/1` | “Thư giãn”; “Giảm lo âu”; “Cảm giác bình ổn, dễ chịu” | `1/1` |
 | **Niềm tin đạt được (`Perceived Likelihood`)** | Thấp — đa số mọi người dễ xao nhãng và tự biết mình khó lòng duy trì ngồi thiền đều đặn mỗi ngày. | `0/1` | Cao — ai cũng tin chắc chỉ cần uống viên thuốc vào là cơ thể sẽ dịu lại ngay. | `1/1` |
 | **Độ trễ thời gian (`Time Delay`)** | Tốn thời gian dài mới thấy chuyển biến bền vững; chỉ có chút thư giãn nhẹ sau 10–20 phút (với điều kiện không bỏ cuộc giữa chừng vì bứt rứt). | `0.5/1` | Chỉ mất khoảng 15 phút là thuốc ngấm và phát huy tác dụng rõ rệt. | `1/1` |
 | **Nỗ lực & Sự đánh đổi (`Effort & Sacrifice`)** | Khó chịu về thể chất (tê cứng chân lưng). Bứt rứt về tinh thần (luôn thấy mình thất bại vì đầu óc cứ nghĩ lung tung). Tốn thời gian (ngày nào cũng phải gạt việc sang bên để ngồi thiền). | `0/1` | Chỉ việc nuốt gọn một viên thuốc. | `1/1` |
@@ -2350,7 +2329,7 @@ Giờ hãy cùng điểm qua **13 công thức cam kết thực chiến** cụ t
 ##### **Mẫu #12: `[Có điều kiện]` Cam kết Tài trợ Chi phí Tới Khi Đạt Kết quả Đầu tiên (`First Outcome Guarantee`)**
 
 - **Quyền lợi khách hàng nhận về:** Bạn đứng ra thanh toán hộ các chi phí vận hành phụ trợ của khách hàng (tiền ngân sách quảng cáo, chi phí lưu trú, v.v.) cho tới khi họ gặt hái được kết quả đầu tiên. *Ví dụ:* *“Nếu bạn chưa chốt được giao dịch bán hàng đầu tiên trong vòng 14 ngày đầu, chúng tôi sẽ tự bỏ tiền túi tài trợ ngân sách chạy quảng cáo cho bạn tới chừng nào nổ đơn đầu tiên mới thôi!”*
-- **Đánh giá thực chiến của tôi:** Cùng triết lý với Mẫu #11 nhưng xoay tâm điểm sang gánh đỡ chi phí phát sinh bên ngoài cho khách. Tôi mê thiết kế này vô cùng: nó giữ cả đội ngũ của bạn lẫn khách hàng tập trung cao độ vào mục tiêu duy nhất là “đưa đồng doanh thu đầu tiên bước qua cầu”. Mà trong kinh doanh, hễ đồng đô-la đầu tiên đã thông dòng chảy về, đồng thứ hai và thứ mười sẽ ồ ạt nối đuôi nhau kéo tới ngay sau đó!
+- **Đánh giá thực chiến của tôi:** Cùng triết lý với Mẫu #11 nhưng xoay tâm điểm sang gánh đỡ chi phí phát sinh bên ngoài cho khách. Tôi mê thiết kế này vô cùng: nó giữ cả đội ngũ của bạn lẫn khách hàng tập trung cao độ vào mục tiêu duy nhất là “đưa đồng doanh thu đầu tiên bước qua cầu”. Mà trong kinh doanh, hễ đồng đô la đầu tiên đã thông dòng chảy về, đồng thứ hai và thứ mười sẽ ồ ạt nối đuôi nhau kéo tới ngay sau đó!
 
 ##### **Mẫu #13: `[Phản cam kết]` Mọi Giao dịch Đều Là Cuối cùng — Miễn Đổi Trả (`All Sales Are Final`)**
 
@@ -2371,9 +2350,9 @@ Giờ hãy cùng điểm qua **13 công thức cam kết thực chiến** cụ t
   - **Bậc thang lũy tiến (`Ratchets`):** Hưởng `10%` nếu đạt trên mốc `X`, nhảy lên `20%` nếu vượt mốc `Y`, và `30%` nếu vượt mốc `Z`.
   - **Thưởng kích hoạt theo cột mốc (`Bonuses / Triggers`):** Nhận khoản thưởng cố định `X` ngay khi cột mốc `Y` được hoàn thành.
 - **Quyền lợi khách hàng nhận về:** Nếu bạn không tạo ra kết quả đo đếm được, họ không tốn một đồng chi phí nào. Ngược lại khi bạn tạo ra thành quả, mức thù lao trả cho bạn đã được thống nhất minh bạch theo công thức ký kết *từ trước* ngày bắt tay triển khai.
-- **Đánh giá thực chiến của tôi:** Xét câu chữ pháp lý thì các mô hình Hiệu suất, Chia sẻ doanh thu hay Lợi nhuận không mang nhãn “bảo hành hoàn tiền”, nhưng xét về bản chất kinh tế thì chúng chính là lời cam kết đanh thép nhất! Bởi ngay trong cấu trúc hợp tác ấy đã hàm chứa lời hứa ngầm định: *không làm ra tiền cho khách thì bạn cũng chẳng thu được xu nào*. Dưới góc nhìn cá nhân tôi, đây là một trong những cấu trúc giao dịch đáng mơ ước bậc nhất (nếu không muốn nói là SỐ MỘT) trên thương trường: thứ nhất, nó buộc bạn chịu trách nhiệm 100% với kết quả thực của khách hàng; thứ hai, nó quét sạch mọi đối thủ năng lực yếu kém khỏi sân chơi; thứ ba, sự đồng nhất lợi ích tuyệt đối giữa nhà cung cấp và khách hàng nuôi dưỡng mối quan hệ đối tác song hành bền vững nhiều năm. Hai điểm khó duy nhất của mô hình này nằm ở khâu đo lường minh bạch dữ liệu và thu hồi công nợ — hễ bạn thiết kế được cơ chế kiểm soát gọn hai khâu đó là bạn đào trúng mỏ vàng! Đây chính là cấu trúc `Offer` cốt lõi chúng tôi huấn luyện cho các agency sử dụng nền tảng phần mềm của chúng tôi (`ALAN`): giúp họ chuyển đổi từ mô hình thu phí cố định hàng tháng (*retainer*) sang mô hình tính phí theo hiệu suất kết hợp trọn bộ khung `Grand Slam Offer` trong cuốn sách này. Tôi đã tận mắt chứng kiến vô số agency bứt phá từ mốc `20,000 USD/tháng` vọt lên trên `200,000 USD/tháng` chỉ trong vài tháng ngắn ngủi!
+- **Đánh giá thực chiến của tôi:** Xét câu chữ pháp lý thì các mô hình Hiệu suất, Chia sẻ doanh thu hay Lợi nhuận không mang nhãn “cam kết hoàn tiền”, nhưng xét về bản chất kinh tế thì chúng chính là lời cam kết đanh thép nhất! Bởi ngay trong cấu trúc hợp tác ấy đã hàm chứa lời hứa ngầm định: *không làm ra tiền cho khách thì bạn cũng chẳng thu được xu nào*. Dưới góc nhìn cá nhân tôi, đây là một trong những cấu trúc giao dịch đáng mơ ước bậc nhất (nếu không muốn nói là SỐ MỘT) trên thương trường: thứ nhất, nó buộc bạn chịu trách nhiệm 100% với kết quả thực của khách hàng; thứ hai, nó quét sạch mọi đối thủ năng lực yếu kém khỏi sân chơi; thứ ba, sự đồng nhất lợi ích tuyệt đối giữa nhà cung cấp và khách hàng nuôi dưỡng mối quan hệ đối tác song hành bền vững nhiều năm. Hai điểm khó duy nhất của mô hình này nằm ở khâu đo lường minh bạch dữ liệu và thu hồi công nợ — hễ bạn thiết kế được cơ chế kiểm soát gọn hai khâu đó là bạn đào trúng mỏ vàng! Đây chính là cấu trúc `Offer` cốt lõi chúng tôi huấn luyện cho các agency sử dụng nền tảng phần mềm của chúng tôi (`ALAN`): giúp họ chuyển đổi từ mô hình thu phí cố định hàng tháng (*retainer*) sang mô hình tính phí theo hiệu suất kết hợp trọn bộ khung `Grand Slam Offer` trong cuốn sách này. Tôi đã tận mắt chứng kiến vô số agency bứt phá từ mốc `20,000 USD/tháng` vọt lên trên `200,000 USD/tháng` chỉ trong vài tháng ngắn ngủi!
 
-  Bạn cũng có thể linh hoạt kết hợp chia sẻ doanh thu với một mức phí sàn tối thiểu (*minimum floor*), ví dụ: *“Bên tôi nhận mức cao hơn giữa `1,000 USD` phí nền hoặc `10%` doanh thu mang về”* — giúp bảo hiểm phần chi phí vận hành tối thiểu phòng trường hợp phía khách hàng gặp trục trặc chủ quan. Hoặc áp dụng cấu trúc chuyển pha: thu phí cố định `1,000 USD/tháng` trong `3 tháng` chạy đà đầu tiên để dựng hệ thống, từ tháng thứ 4 trở đi chuyển `100%` sang ăn chia theo hiệu suất thực tế (cực kỳ lý tưởng cho những dự án cần thời gian ươm mầm ban đầu).
+  Bạn cũng có thể linh hoạt kết hợp chia sẻ doanh thu với một mức phí sàn tối thiểu (*minimum floor*), ví dụ: *“Bên tôi nhận mức cao hơn giữa `1,000 USD` phí nền hoặc `10%` doanh thu mang về”* — giúp bù đắp phần chi phí vận hành tối thiểu phòng trường hợp phía khách hàng gặp trục trặc chủ quan. Hoặc áp dụng cấu trúc chuyển pha: thu phí cố định `1,000 USD/tháng` trong `3 tháng` chạy đà đầu tiên để dựng hệ thống, từ tháng thứ 4 trở đi chuyển `100%` sang ăn chia theo hiệu suất thực tế (cực kỳ lý tưởng cho những dự án cần thời gian ươm mầm ban đầu).
 
   Mọi cấu trúc cam kết ngầm định đều phát huy sức mạnh khủng khiếp khi đầu ra đo đếm được rõ ràng bằng con số — và tất nhiên, phiên bản thuần khiết uy lực nhất vẫn luôn là: **chưa tạo ra kết quả thì chưa thu một đồng nào**.
 
@@ -2411,7 +2390,7 @@ Giống như cổ thụ đổ ầm giữa rừng sâu không bóng người qua 
 
 Thử đặt hai cái tên này cạnh nhau mà xem: một bên là **“Thử Thách 6 Tuần Xả Sạch Căng Thẳng Miễn Phí”** (*“Free Six-Week Stress Release Challenge”*), bên kia là **“Buổi Trải Nghiệm Bể Phao Nổi Cách Âm”** (*“Float Tank Center Session”*). Thực chất dịch vụ bên trong của cả hai có thể là một — chỉ khác nhau đúng cách đặt tên — nhưng rõ ràng xác suất bạn bấm vào đăng ký phương án đầu tiên cao hơn gấp nhiều lần!
 
-Thế nhưng trên thương trường luôn tồn tại một quy luật nghiệt ngã: theo thời gian, mọi mẫu chào hàng rồi đều sẽ rơi vào trạng thái **bão hòa, chai lì phản hồi (`Offer Fatigue`)**. Và nếu bạn kinh doanh tại thị trường địa phương (*local market*), tốc độ bão hòa ấy còn ập tới nhanh gấp bội! Vì sao? Vì trong một khu vực địa lý giới hạn, chi phí quảng cáo để phủ kín toàn bộ dân số quanh vùng thấp hơn người ta tưởng rất nhiều. Trên đa số các nền tảng quảng cáo hiện nay, bạn chỉ tốn khoảng `20 USD` cho mỗi `1,000` lượt hiển thị; giả sử bán kính khu vực kinh doanh của bạn có `200,000` cư dân sinh sống, bạn chỉ tiêu khoảng `4,000–10,000 USD` ngân sách là mẫu quảng cáo đã quét qua mắt toàn bộ dân cư khu vực ấy một lượt rồi.
+Thế nhưng trên thương trường luôn tồn tại một quy luật nghiệt ngã: theo thời gian, mọi mẫu chào hàng rồi đều sẽ rơi vào trạng thái **bão hòa, chai lì phản hồi (`Offer Fatigue`)**. Và nếu bạn kinh doanh tại thị trường địa phương (*local market*), tốc độ bão hòa ấy còn ập tới nhanh gấp bội! Vì sao? Vì trong một khu vực địa lý giới hạn, chi phí quảng cáo để phủ kín toàn bộ dân số quanh vùng thấp hơn người ta tưởng rất nhiều. Trên đa số các nền tảng quảng cáo hiện nay, bạn chỉ tốn khoảng `20 USD` cho mỗi `1,000` lượt hiển thị; giả sử bán kính khu vực kinh doanh của bạn có `200,000` cư dân sinh sống, bạn chỉ tiêu khoảng `4,000 USD` *(theo phép tính `200,000 / 1,000 × 20 USD`; bản gốc in `10,000 USD`)* ngân sách là mẫu quảng cáo đã quét qua mắt toàn bộ dân cư khu vực ấy một lượt rồi.
 
 > **Lưu ý giải thích cực kỳ quan trọng:** Quảng cáo mới hiển thị qua mắt tệp khán giả một lượt *tuyệt đối chưa phải* là `Offer` đã bị bão hòa! Đa số người dùng thậm chí còn chẳng mảy may để ý tới một `Offer` ở lần đầu tiên lướt thấy. Đó là lý do xoay quanh cùng một tên gọi `Offer`, bạn cần liên tục sản xuất các mẫu hình ảnh/video quảng cáo mới (*creatives*), mồi câu mở đầu mới (`Hooks`), câu chuyện dẫn dắt và nội dung bài viết mới. Một `Offer` tốt hoàn toàn có thể khai thác bền bỉ suốt thời gian dài; chỉ khi chúng ta nói tới chu kỳ vận hành kéo dài hàng *năm* trời (chứ không phải vài tuần hay vài tháng), hiện tượng bão hòa tên gọi mới thực sự xuất hiện.
 
@@ -2459,7 +2438,7 @@ Thành tố thứ hai gọi đích danh chân dung khách hàng lý tưởng (`A
 
 Đây là nơi bạn khắc họa sắc nét **Kết quả mơ ước (`Dream Outcome`)** của khách hàng tiềm năng bằng một từ khóa hoặc cụm từ giàu cảm xúc. Đó có thể là một cột mốc sự kiện, một trạng thái cơ thể, một trải nghiệm đáng thèm khát hay một thành tựu tài chính — bất cứ đích đến nào làm tim họ đập rộn ràng. Mô tả càng cụ thể, càng chạm nắm được bằng giác quan thì lực hút càng mạnh!
 
-- **Ví dụ thực tế:** *Chấm Dứt Cơn Đau (`Pain Free`), Nụ Cười Minh Tinh (`Celebrity Smile`), Ngôi Quán Quân (`1st Place`), Không Bao Giờ Hụt Hơi, Sản Phẩm Hoàn Hảo, `Grand Slam Offer`, Tự Tin Diện Đầm Đen Ôm Sát (`Little Black Dress`), Nhân Đôi Lợi Nhuận, Chốt Khách Hàng Đầu Tiên, Bán Giá Cao (`High Ticket`), Doanh Thu 7 Chữ Số (`7-Figure`), Cán Mốc `$100k`...*
+- **Ví dụ thực tế:** *Chấm Dứt Cơn Đau (`Pain Free`), Nụ Cười Minh Tinh (`Celebrity Smile`), Ngôi Quán Quân (`1st Place`), Không Bao Giờ Hụt Hơi, Sản Phẩm Hoàn Hảo, `Grand Slam Offer`, Tự Tin Diện Đầm Đen Ôm Sát (`Little Black Dress`), Nhân Đôi Lợi Nhuận, Chốt Khách Hàng Đầu Tiên, Bán Giá Cao (`High Ticket`), Doanh Thu 7 Chữ Số (`7-Figure`), Cán Mốc `100,000 USD`...*
 
 #### **4. `I` — Chỉ rõ Khoảng Thời gian Kỳ vọng (`Indicate a Time Interval`)**
 
@@ -2481,7 +2460,7 @@ Từ khóa đóng gói đứng cuối tên gọi phát đi thông điệp đanh 
 >
 > *(Nếu đặt tên tiếng Anh, bạn chỉ cần gõ Google “rhyming dictionary” là ra cả kho từ vần; trong tiếng Việt cũng có thể gieo vần lưng hoặc nhịp đối xứng tương tự. Lưu ý nhỏ: đây chỉ là điểm cộng thú vị chứ không bắt buộc — tự nhiên thì dùng, đừng cố gượng ép làm tên gọi ngô nghê!).*
 >
-> **Ví dụ gieo vần trong bản gốc:** *`Six-Pack Fast Track` (Lộ trình thần tốc chạm mốc 6 múi), `5-Day Book Print Sprint` (Nước rút 5 ngày xuất bản sách), `Marriage Thrive Deep Dive` (Chuyên sâu giữ lửa hôn nhân viên mãn), `12-Week 2-Putt Shortcut` (Đường tắt gạt golf 2 gậy trong 12 tuần), `12-Month No-Debt Reset` (12 tháng tái thiết sạch bóng nợ nần), `Celebrity Butt Shortcut` (Đường tắt sở hữu vòng ba minh tinh)...*
+> **Ví dụ gieo vần trong bản gốc:** *`Six-Pack Fast Track` (Lộ trình thần tốc chạm mốc 6 múi), `5-Day Book Print Sprint` (Nước rút 5 ngày xuất bản sách), `Marriage Thrive Deep Dive` (Chuyên sâu giữ lửa hôn nhân viên mãn), `12-Week 2-Putt Shortcut` (Đường tắt gạt golf 2 gậy trong 12 tuần), `12-Month No-Debt Reset` (12 tháng tái thiết sạch bóng nợ nần), `Celebrity Butt Shortcut` (Đường tắt sở hữu vòng ba minh tinh), `Get Some Ass Masterclass` *(lớp học “kiếm bồ”, tôi chỉ thấy tên này vui tai thôi!)*...*
 
 > **Mẹo chuyên gia (`Pro Tip`): Nghệ thuật Điệp âm Đầu (`Alliteration`)**
 >
@@ -2506,10 +2485,10 @@ Hãy tham khảo nhanh bộ ví dụ đặt tên `Offer` thực tế trải dài
 
 - *Ưu Đãi Giảm `2,000 USD` Liệu Trình Kiến Tạo Nụ Cười Minh Tinh* (`$2,000-Off Celebrity Smile Transformation`)
 - *Dành Riêng Cho Các Mẹ Khu Lakeway — Tài Trợ `1,500 USD` Gói Niềng Răng Cho Bé* (`Lakeway Moms — $1,500 Off Your Kids Braces`)
-- *Các Mẹ Tại Lakeway — Lộ Trình 12 Tháng Cho Con Nụ Cười Hoàn Hảo (Trợ giá `1,000 USD` cho đúng 15 gia đình)*
+- *Các Mẹ Tại Lakeway — Lộ Trình 12 Tháng Cho Con Nụ Cười Hoàn Hảo (Giảm giá `1,000 USD` cho đúng 15 gia đình)*
 - *Chương Trình Tặng Suất Niềng Răng Miễn Phí Mừng Mùa Tựu Trường* (`Back to School Free Braces Giveaway`)
 - *Mừng Khai Trương: Miễn Phí Chụp X-Quang & Trị Liệu Buổi Đầu — Nhẹ Nhõm Tức Thì*
-- *Vĩnh Biệt Đau Lưng! Liệu Trình Chuyên Sâu Phục Hồi Cấp Tốc 90 Ngày (Trợ giá 81%!)*
+- *Vĩnh Biệt Đau Lưng! Liệu Trình Chuyên Sâu Phục Hồi Cấp Tốc 90 Ngày (Giảm 81%!)*
 - *Căng Cứng Vai Gáy? Đặc Quyền Mùa Hè Cho Khách Mới: Trải Nghiệm Massage Trị Liệu Chỉ `1 USD`*
 
 ##### **3. Ngành Huấn luyện, Đào tạo & Tư vấn (`Coaching`)**
@@ -2592,7 +2571,7 @@ Chúng ta vừa đi qua một khối lượng kiến thức chiến thuật kh�
 
 ### **`100,000 USD` Đầu Tiên Của Bạn (`Your First $100,000`)**
 
-> *“`100,000 USD` đầu tiên cực kỳ xương xẩu, nhưng bằng giá nào bạn cũng phải chinh phục được nó. Tôi không cần biết bạn phải xoay xở ra sao — dù phải cuốc bộ khắp nơi và tuyệt đối không bỏ vào miệng món gì không mua bằng phiếu giảm giá, hãy tìm mọi cách gom cho đủ `100,000 USD` vào tay. Qua được cột mốc ấy rồi, bạn mới có thể nới nhẹ chân ga ra đôi chút.”*
+> *“`100,000 USD` đầu tiên cực kỳ xương xẩu, nhưng bằng mọi giá bạn cũng phải chinh phục được nó. Tôi không cần biết bạn phải xoay xở ra sao — dù phải cuốc bộ khắp nơi và tuyệt đối không bỏ vào miệng món gì không mua bằng phiếu giảm giá, hãy tìm mọi cách gom cho đủ `100,000 USD` vào tay. Qua được cột mốc ấy rồi, bạn mới có thể nới nhẹ chân ga ra đôi chút.”*
 >
 > — CHARLIE MUNGER, PHÓ CHỦ TỊCH BERKSHIRE HATHAWAY
 
@@ -2683,9 +2662,9 @@ Hãy luôn giữ ngọn lửa đói khát (*Stay hungry*),
 
 ---
 
-> ### **TẤM VÉ VÀNG: ĐẶC QUYỀN DÀNH CHO MỘT NGƯỜI (`GOLDEN TICKET: ADMIT ONE`)**
+> #### **TẤM VÉ VÀNG: ĐẶC QUYỀN DÀNH CHO MỘT NGƯỜI (`GOLDEN TICKET: ADMIT ONE`)**
 >
-> **Nếu doanh nghiệp của bạn đang đạt quy mô doanh thu từ `3,000,000 USD` đến `50,000,000 USD` mỗi năm và bạn muốn đích thân tôi cùng đội ngũ sát cánh `1-1` nhân rộng quy mô công ty, hãy truy cập `Acquisition.com`. Cụ thể, chúng tôi đồng hành cùng các doanh nghiệp mảng dịch vụ, giáo dục, đào tạo, tư vấn, chuỗi cơ sở truyền thống (`brick and mortar`) hoặc nhượng quyền/cấp phép ngách mở rộng quy mô *với biên lợi nhuận dày đến mức nhà sáng lập chỉ cần làm giàu đúng một lần duy nhất trong đời*.** Tôi không phải mẫu chuyên gia dạy người mới “kiếm đồng đô-la đầu tiên”; tôi là người đồng hành giúp bạn “kiếm tới đồng đô-la cuối cùng bạn từng cần kiếm trong đời”. Nếu bức tranh ấy khớp với vị thế hiện tại của bạn, bạn thừa đủ nhạy bén để tìm thấy cổng kết nối trên website của tôi và đặt lịch trò chuyện. Rất mong được gặp bạn, lắng nghe câu chuyện doanh nghiệp của bạn và xem chúng tôi có thể giúp bạn bứt phá tới đâu.
+> **Nếu doanh nghiệp của bạn đang đạt quy mô doanh thu từ `3,000,000 USD` đến `50,000,000 USD` mỗi năm và bạn muốn đích thân tôi cùng đội ngũ sát cánh `1-1` nhân rộng quy mô công ty, hãy truy cập `Acquisition.com`. Cụ thể, chúng tôi đồng hành cùng các doanh nghiệp mảng dịch vụ, giáo dục, đào tạo, tư vấn, chuỗi cơ sở truyền thống (`brick and mortar`) hoặc nhượng quyền/cấp phép ngách mở rộng quy mô *với biên lợi nhuận dày đến mức nhà sáng lập chỉ cần làm giàu đúng một lần duy nhất trong đời*.** Tôi không phải mẫu chuyên gia dạy người mới “kiếm đồng đô la đầu tiên”; tôi là người đồng hành giúp bạn “kiếm tới đồng đô la cuối cùng bạn từng cần kiếm trong đời”. Nếu bức tranh ấy khớp với vị thế hiện tại của bạn, bạn thừa đủ nhạy bén để tìm thấy cổng kết nối trên website của tôi và đặt lịch trò chuyện. Rất mong được gặp bạn, lắng nghe câu chuyện doanh nghiệp của bạn và xem chúng tôi có thể giúp bạn bứt phá tới đâu.
 
 ---
 

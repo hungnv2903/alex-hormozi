@@ -17,7 +17,7 @@ related:
 
 **ALEX HORMOZI** 
 
-**Copyright © 2021 by Alex Hormozi** 
+**Bản quyền © 2021 thuộc về Alex Hormozi** 
 
 Mọi quyền được bảo lưu. Không phần nào trong ấn phẩm này được phép sao chép, phân phối hoặc truyền tải dưới bất kỳ hình thức hoặc bằng bất kỳ phương tiện nào, bao gồm photocopy, ghi âm, hoặc các phương pháp điện tử hay cơ học khác, nếu không có sự cho phép trước bằng văn bản của nhà xuất bản, ngoại trừ trường hợp trích dẫn ngắn gọn trong các bài đánh giá mang tính phản biện và một số mục đích phi thương mại khác được luật bản quyền cho phép. Mọi yêu cầu xin cấp phép vui lòng gửi về địa chỉ của nhà xuất bản bên dưới. 
 
@@ -41,11 +41,11 @@ Nội dung trong cuốn sách này nhằm cung cấp thông tin hữu ích về 
 > 
 > BROOKE CASTILLO, CEO, LIFE COACH SCHOOL 
 
-> _“Sự nghiệp của tôi có thể chia làm hai chương: chương đầu là 15 năm húc đầu vào tường, cố gắng tìm hiểu tại sao mình lại không khai hết tiềm năng bản thân. Chương thứ hai bắt đầu khi tôi đọc ‘$100M Offers’ của Alex Hormozi. Đó là lúc tôi có sự tự tin để biết chính xác làm thế nào để đạt được thành công mà tôi vẫn hằng khao khát. Nếu bạn là một chủ doanh nghiệp đã chán ngấy việc sống dưới tiềm năng của mình, cuốn sách này sẽ nhanh chóng chỉ cho bạn thấy đó không phải lỗi của bạn; chưa từng có ai dạy bạn cách tạo ra những lời đề nghị không thể chối từ._ **_Cuốn sách này sẽ thay đổi điều đó chỉ sau vài chương_** _. Hãy xem đây là chương thứ hai trong cuộc đời bạn_ **_. Nó thực sự là một cú hích thay đổi toàn cục cuộc chơi (game changer)_** _.”_ 
+> _“Sự nghiệp của tôi có thể chia làm hai chương: chương đầu là 15 năm húc đầu vào tường, cố gắng tìm hiểu tại sao mình lại không khai thác hết tiềm năng bản thân. Chương thứ hai bắt đầu khi tôi đọc ‘$100M Offers’ của Alex Hormozi. Đó là lúc tôi có sự tự tin để biết chính xác làm thế nào để đạt được thành công mà tôi vẫn hằng khao khát. Nếu bạn là một chủ doanh nghiệp đã chán ngấy việc sống dưới tiềm năng của mình, cuốn sách này sẽ nhanh chóng chỉ cho bạn thấy đó không phải lỗi của bạn; chưa từng có ai dạy bạn cách tạo ra những lời chào hàng không thể chối từ._ **_Cuốn sách này sẽ thay đổi điều đó chỉ sau vài chương_** _. Hãy xem đây là chương thứ hai trong cuộc đời bạn._ **_Nó thực sự là một bước ngoặt thay đổi hoàn toàn cục diện cuộc chơi (`game changer`).”_** 
 > 
 > RYAN DANIEL MORAN, NHÀ SÁNG LẬP CAPITALISM.COM 
 
-> _“Chúng tôi biết đến Alex và lập tức mua sách của ông ấy. Đây thực sự là cuốn sách kinh doanh hay nhất mà tôi từng đọc. Có lẽ bài học lớn nhất tôi học được từ ông ấy là: trong kinh doanh, rất nhiều lần bạn muốn tính phí khách hàng cao hơn và gần như cảm thấy áy náy kiểu ‘ôi trời, liệu mình có làm được thế không?’. Nhưng không ai giỏi hơn Alex trong việc đóng gói và định giá sản phẩm – vừa giúp bạn tăng giá, vừa đồng thời nâng cao giá trị cho khách hàng._ **_Kể từ khi hợp tác với anh ấy... chỉ trong vòng hai tháng... doanh nghiệp của chúng tôi đã đạt mốc doanh thu 10M USD/năm... NHÂN ĐÔI LẬP TỨC_** _, và chỉ mới hai tháng trôi qua kể từ khi chúng tôi kết nối với anh ấy, doanh nghiệp đang trên đà chạm mốc doanh thu 23M USD/năm_ _. Chỉ nhờ thay đổi cách định giá, cách đóng gói sản phẩm, đồng thời mang lại kết quả tốt hơn cho khách hàng.”_ 
+> _“Chúng tôi biết đến Alex và lập tức mua sách của ông ấy. Đây thực sự là cuốn sách kinh doanh hay nhất mà tôi từng đọc. Có lẽ bài học lớn nhất tôi học được từ ông ấy là: trong kinh doanh, rất nhiều lần bạn muốn tính phí khách hàng cao hơn và gần như cảm thấy áy náy kiểu ‘ôi trời, liệu mình có làm được thế không?’. Nhưng không ai giỏi hơn Alex trong việc đóng gói và định giá sản phẩm – vừa giúp bạn tăng giá, vừa đồng thời nâng cao giá trị cho khách hàng._ **_Kể từ khi hợp tác với anh ấy... chỉ trong vòng hai tháng... doanh nghiệp của chúng tôi đã đạt mốc doanh thu `10,000,000 USD/năm`... NHÂN ĐÔI LẬP TỨC_** _, và chỉ mới hai tháng trôi qua kể từ khi chúng tôi kết nối với anh ấy, doanh nghiệp đang trên đà chạm mốc doanh thu `23,000,000 USD/năm`_. Chỉ nhờ thay đổi cách định giá, cách đóng gói sản phẩm, đồng thời mang lại kết quả tốt hơn cho khách hàng.”_ 
 > 
 > ANDREW ARGUE, NHÀ SÁNG LẬP KIÊM CEO ACCOUNTINGTAX.COM 
 
@@ -53,7 +53,7 @@ Nội dung trong cuốn sách này nhằm cung cấp thông tin hữu ích về 
 
 **_Không có quy tắc nào cả._** 
 
-# **THANK YOU**
+## **Lời Cảm Ơn**
 
 ## **Gửi Leila:** 
 
@@ -65,7 +65,7 @@ _khi đối mặt với nguy hiểm._
 
 Anh không thể làm được điều này nếu thiếu em... và cũng chẳng muốn làm thế. 
 
-Em khiến mỗi ngày thức dậy đều trở nên đáng giá. Cảm ơn em vì đã luôn là chính mình một cách trọn vẹn nhất. Em là một người tuyệt vời đúng nghĩa đen. 
+Em khiến mỗi ngày thức dậy đều trở nên đáng giá. Cảm ơn em vì đã luôn là chính mình một cách trọn vẹn nhất. Em đúng là một người phụ nữ “chất” không phải dạng vừa. 
 
 ## **Gửi Trevor:** 
 
@@ -83,51 +83,30 @@ Nâng ly vì chúng ta sẽ trở thành những ông già cáu kỉnh trong tư
 
 # **MỤC LỤC**
 
-## Bắt đầu từ đây
+- **Bắt Đầu Từ Đây**
+- **Phần I: Chúng Ta Đã Đi Đến Đây Bằng Cách Nào**
+  1. Cách Chúng Ta Đến Được Đây
+  2. `Grand Slam Offers`
+- **Phần II: Định Giá (`Pricing`)**
+  3. Định Giá — Bài Toán Hàng Hóa Thông Thường (`Commodity Problem`)
+  4. Định Giá — Tìm Kiếm Thị Trường Phù Hợp: Một Đám Đông Đang Đói Khát
+  5. Định Giá — Hãy Định Giá Xứng Đáng Với Giá Trị
+- **Phần III: Giá Trị — Tạo Ra `Grand Slam Offer` Của Bạn**
+  6. Giá Trị `Offer` — Phương Trình Giá Trị (`The Value Equation`)
+  7. Thiện Ý Miễn Phí (`Free Goodwill`)
+  8. Giá Trị `Offer` — Quá Trình Tư Duy (`The Thought Process`)
+  9. Giá Trị `Offer` — Tạo Ra `Grand Slam Offer` Phần I: Vấn Đề & Giải Pháp
+  10. Giá Trị `Offer` — Tạo Ra `Grand Slam Offer` Phần II: Cắt Tỉa & Xếp Chồng (`Trim & Stack`)
+- **Phần IV: Nâng Tầm `Offer` Của Bạn**
+  11. Nâng Tầm `Offer` — Sự Khan Hiếm, Tính Cấp Bách, Quà Tặng Kèm, Cam Kết Và Đặt Tên
+  12. Nâng Tầm `Offer` — Sự Khan Hiếm (`Scarcity`)
+  13. Nâng Tầm `Offer` — Tính Cấp Bách (`Urgency`)
+  14. Nâng Tầm `Offer` — Quà Tặng Kèm (`Bonuses`)
+  15. Nâng Tầm `Offer` — Cam Kết (`Guarantees`)
+  16. Nâng Tầm `Offer` — Đặt Tên (`Naming`)
+- **Phần V: Thực Thi (`Execution`) — `100,000 USD` Đầu Tiên Của Bạn**
 
-## Phần I: Chúng ta đã đi đến đây bằng cách nào
-
-1. Cách chúng ta đến được đây
-
-2. Grand Slam Offers (Gói ưu đãi đỉnh cao)
-
-## Phần II: Định giá (Pricing)
-
-3. Định giá: Vấn đề hàng hóa tương đương (Commodity)
-
-4. Định giá: Tìm kiếm thị trường phù hợp -- Một đám đông đang đói khát
-
-5. Định giá: Thu phí xứng đáng với giá trị
-
-## Phần III: Giá trị — Tạo ra `Grand Slam Offer` của bạn
-
-6. Giá trị `Offer`: Phương trình Giá trị (`The Value Equation`)
-
-7. Thiện ý miễn phí (`Free Goodwill`)
-
-8. Giá trị `Offer`: Quá trình tư duy (`The Thought Process`)
-
-9. Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần I: Vấn đề & Giải pháp
-
-10. Giá trị `Offer`: Tạo ra `Grand Slam Offer` Phần II: Cắt tỉa & Xếp chồng (`Trim & Stack`)
-
-## Phần IV: Nâng tầm `Offer` của bạn
-
-11. Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`), Tính cấp bách (`Urgency`), Quà tặng kèm (`Bonuses`), Cam kết (`Guarantees`) và Đặt tên (`Naming`)
-
-12. Nâng tầm `Offer`: Sự khan hiếm (`Scarcity`)
-
-13. Nâng tầm `Offer`: Tính cấp bách (`Urgency`)
-
-14. Nâng tầm `Offer`: Quà tặng kèm (`Bonuses`)
-
-15. Nâng tầm `Offer`: Cam kết (`Guarantees`)
-
-16. Nâng tầm `Offer`: Đặt tên (`Naming`)
-
-## Phần V: Thực thi — `100,000 USD` đầu tiên của bạn
-
-# **BẮT ĐẦU TỪ ĐÂY** 
+## **Bắt Đầu Từ Đây** 
 
 > _"Lợi nhuận vượt trội thường đến từ việc đi ngược lại với trí tuệ thông thường (conventional wisdom), mà trí tuệ thông thường thì thường là đúng. Với 10% cơ hội nhận về khoản lợi nhuận gấp 100 lần, bạn nên chấp nhận ván cược đó mọi lúc. Nhưng bạn vẫn sẽ sai chín lần trên mười... Tất cả chúng ta đều biết rằng nếu bạn vung gậy thật lực để đánh bóng xa, bạn sẽ hụt bóng rất nhiều, nhưng bạn cũng sẽ ghi được những cú home-run (chạy một mạch về home). Tuy nhiên, điểm khác biệt giữa bóng chày và kinh doanh là bóng chày có phân phối kết quả bị giới hạn. Khi bạn vung gậy, dù bạn đánh bóng chuẩn đến đâu, số điểm tối đa bạn nhận được cũng chỉ là bốn. Trong kinh doanh, thỉnh thoảng, khi bạn bước lên chốt đánh bóng, bạn có thể ghi tới 1,000 điểm. Sự phân phối lợi nhuận kéo dài (long-tailed distribution) này là lý do tại sao bạn cần phải táo bạo. Những người chiến thắng lớn sẽ bù đắp cho vô số lần thử nghiệm thất bại."_ 
 > 
@@ -137,7 +116,7 @@ Là những doanh nhân, chúng ta đặt cược mỗi ngày. Chúng ta là nh�
 
 Tuy nhiên, có sự khác biệt giữa việc đánh cược trong kinh doanh và đánh cược trong sòng bạc. Ở sòng bạc, tỷ lệ cược luôn chống lại bạn. Bằng kỹ năng, bạn có thể cải thiện chúng, nhưng không bao giờ đánh bại được nhà cái. Ngược lại, trong kinh doanh, bạn có thể nâng cao kỹ năng để xoay chuyển tỷ lệ cược **về phía có lợi cho mình**. Nói một cách đơn giản, với đủ kỹ năng, chính bạn sẽ trở thành nhà cái. 
 
-Sau khi bắt đầu viết chuỗi sách về acquisition (chiến lược thâu tóm/thu hút khách hàng), tôi nhận thấy mình không thể bàn về bất kỳ chủ đề nào khác nếu trước tiên không giải quyết vấn đề cốt lõi: **offer** (gói lời đề nghị/gói sản phẩm) – điểm khởi đầu của bất kỳ cuộc hội thoại nào nhằm bắt đầu giao dịch với khách hàng. Thứ mà bạn thực sự **cung cấp** cho họ để đổi lấy tiền của họ. Đó là nơi mọi thứ bắt đầu. 
+Sau khi bắt đầu viết chuỗi sách về thu hút khách hàng (`Acquisition`), tôi nhận thấy mình không thể bàn về bất kỳ chủ đề nào khác nếu trước tiên không giải quyết vấn đề cốt lõi: **`Offer`** (lời chào hàng / gói giải pháp) – điểm khởi đầu của bất kỳ cuộc hội thoại nào nhằm bắt đầu giao dịch với khách hàng. Thứ mà bạn thực sự **cung cấp** cho họ để đổi lấy tiền của họ. Đó là nơi mọi thứ bắt đầu. 
 
 Cuốn sách này nói về cách tạo ra những offer có lời. Cụ thể là cách **biến đổi một cách đáng tin cậy** ngân sách quảng cáo thành lợi nhuận (khổng lồ) bằng sự kết hợp giữa chiến lược định giá, giá trị, cam kết (guarantees) và cách đặt tên. Tôi gọi sự kết hợp hoàn hảo của các thành phần này là: một **Grand Slam Offer**. 
 
@@ -151,5 +130,5 @@ Cuốn sách này là nỗ lực của tôi nhằm chia sẻ kỹ năng đó v�
 
 > **Mẹo chuyên gia: Học nhanh hơn và sâu hơn bằng cách vừa đọc vừa nghe cùng lúc** 
 > 
-> Đây là một mẹo cuộc sống (life hack) mà tôi phát hiện ra từ lâu... Nếu bạn nghe sách nói (audiobook) trong lúc đọc ebook hoặc sách giấy, tốc độ đọc của bạn sẽ tăng lên và bạn sẽ ghi nhớ nhiều thông tin hơn. Nội dung đang được lưu trữ ở nhiều vùng não bộ hơn. Đây là cách tôi đọc hầu hết những cuốn sách đáng đọc. Tôi đã định giá các sản phẩm của mình rẻ nhất có thể theo mức cho phép của các nền tảng, thế nên đây không phải là chiêu trò để kiếm thêm .99 xu đâu – tôi hứa đấy. Nếu bạn muốn thử, hãy cứ tải phiên bản audio về và tự mình kiểm chứng. Bạn có thể thấy nó giá trị y như tôi vậy (đối với một kẻ chật vật trong việc giữ sự tập trung). Tôi đã mất hai ngày để nói ra cuốn sách này thành tiếng và thu âm nó. Tôi nghĩ mình nên đặt “mẹo” này ở đầu sách để bạn có cơ hội áp dụng nếu thấy chương đầu tiên này đủ giá trị để chiếm lấy sự chú ý của bạn. 
+> Đây là một mẹo cuộc sống (life hack) mà tôi phát hiện ra từ lâu... Nếu bạn nghe sách nói (audiobook) trong lúc đọc ebook hoặc sách giấy, tốc độ đọc của bạn sẽ tăng lên và bạn sẽ ghi nhớ nhiều thông tin hơn. Nội dung đang được lưu trữ ở nhiều vùng não bộ hơn. Đây là cách tôi đọc hầu hết những cuốn sách đáng đọc. Tôi đã định giá các sản phẩm của mình rẻ nhất có thể theo mức cho phép của các nền tảng, thế nên đây không phải là chiêu trò để kiếm thêm 99 xu (`$0.99`) đâu – tôi hứa đấy. Nếu bạn muốn thử, hãy cứ tải phiên bản audio về và tự mình kiểm chứng. Bạn có thể thấy nó giá trị y như tôi vậy (đối với một kẻ chật vật trong việc giữ sự tập trung). Tôi đã mất hai ngày để nói ra cuốn sách này thành tiếng và thu âm nó. Tôi nghĩ mình nên đặt “mẹo” này ở đầu sách để bạn có cơ hội áp dụng nếu thấy chương đầu tiên này đủ giá trị để chiếm lấy sự chú ý của bạn. 
 
