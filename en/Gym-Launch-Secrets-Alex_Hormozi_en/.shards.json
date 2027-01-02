@@ -1,0 +1,263 @@
+{
+ "source": ".source/Gym-Launch-Secrets-Alex_Hormozi_en.md",
+ "folder": "en/Gym-Launch-Secrets-Alex_Hormozi_en",
+ "title": "Gym Launch Secrets — Alex Hormozi (English Source)",
+ "groups": [
+  {
+   "heading": "Front Matter & Introduction",
+   "shards": [
+    {
+     "file": "00a-praise.md",
+     "title": "Praise for Gym Launch Secrets",
+     "summary": "Testimonials and revenue results from gym owners using the Gym Launch system.",
+     "start": 1,
+     "end": 582
+    },
+    {
+     "file": "00b-contents-and-intro.md",
+     "title": "Contents & Introduction",
+     "summary": "Table of contents and Alex Hormozi's origin story behind Gym Launch.",
+     "start": 583,
+     "end": 789
+    }
+   ]
+  },
+  {
+   "heading": "Section I: Acquisition — Get More Clients",
+   "shards": [
+    {
+     "file": "ch01-selling-your-soul.md",
+     "title": "Section I & Chapter 1: The Selling Your Soul Problem",
+     "summary": "Why Groupon, free trials, and standard local lead-gen agencies break gym unit economics.",
+     "start": 790,
+     "end": 885
+    },
+    {
+     "file": "ch02-client-financed-acquisition-model.md",
+     "title": "Chapter 2: The Working Acquisition Model",
+     "summary": "Client-financed acquisition funnel and 8 core principles to build a high-converting front-end offer.",
+     "start": 886,
+     "end": 1216
+    },
+    {
+     "file": "ch03-get-paid-to-get-clients.md",
+     "title": "Chapter 3: Get Paid To Get Clients",
+     "summary": "Writing high-performing Facebook ad copy, hooks, and ad creative rules that attract qualified leads.",
+     "start": 1217,
+     "end": 1386
+    },
+    {
+     "file": "ch04-get-them-to-show.md",
+     "title": "Chapter 4: Get Them To Show",
+     "summary": "Lead nurture speed, scheduling tactics, application steps, and reminders that maximize show-up rates.",
+     "start": 1387,
+     "end": 1500
+    },
+    {
+     "file": "ch05-get-them-to-buy.md",
+     "title": "Chapter 5: Get Them To Buy",
+     "summary": "In-person sales environment setup, greeting flow, waiting area design, and handling price questions early.",
+     "start": 1501,
+     "end": 1643
+    },
+    {
+     "file": "ch06-closer-formula.md",
+     "title": "Chapter 6: The C-L-O-S-E-R Formula",
+     "summary": "Step-by-step C-L-O-S-E-R consultative sales script and belief-breaking framework.",
+     "start": 1644,
+     "end": 1993
+    }
+   ]
+  },
+  {
+   "heading": "Section II: Ascension — Make More Profit",
+   "shards": [
+    {
+     "file": "ch07-lose-money-business-formula.md",
+     "title": "Section II & Chapter 7: The Lose-Money Business Formula",
+     "summary": "Why low-priced gyms hit a profit ceiling and the three macro profit levers: Price, Capacity, Overhead.",
+     "start": 1994,
+     "end": 2202
+    },
+    {
+     "file": "ch08-price-profit-levers.md",
+     "title": "Chapter 8: Price-Profit Levers",
+     "summary": "Raising membership prices, switching to weekly/biweekly billing, commitment discounts, and downselling.",
+     "start": 2203,
+     "end": 2716
+    },
+    {
+     "file": "ch09-capacity-profit-levers.md",
+     "title": "Chapter 9: Capacity-Profit Levers",
+     "summary": "Eliminating unlimited tiers, managing attendance, 45-minute sessions, space utilization, and two-tier programming.",
+     "start": 2717,
+     "end": 3076
+    },
+    {
+     "file": "ch10-overhead-lever.md",
+     "title": "Chapter 10: The Overhead Lever",
+     "summary": "Cutting underutilized class times and calibrating trainer pay structure to boost gross service margin.",
+     "start": 3077,
+     "end": 3286
+    },
+    {
+     "file": "ch11-new-gym-on-paper.md",
+     "title": "Chapter 11: Your New Gym On Paper",
+     "summary": "Full worked math comparing baseline gym numbers against three transition scenarios.",
+     "start": 3287,
+     "end": 3620
+    },
+    {
+     "file": "ch12-making-the-shift.md",
+     "title": "Chapter 12: Making The Shift",
+     "summary": "Scripts and announcement templates for transitioning trainers and existing members to the new pricing/schedule.",
+     "start": 3621,
+     "end": 3824
+    }
+   ]
+  },
+  {
+   "heading": "Section III: Retention — Get Them To Buy More",
+   "shards": [
+    {
+     "file": "ch13-attrition-leaky-bucket.md",
+     "title": "Section III & Chapter 13: Attrition — The Leaky Bucket Problem",
+     "summary": "Retention money math, why service deteriorates past early OGs, and practicing weapons-grade compassion.",
+     "start": 3825,
+     "end": 4166
+    },
+    {
+     "file": "ch14-how-retention-multiplies-revenue.md",
+     "title": "Chapter 14: How Retention Multiplies Revenue",
+     "summary": "The Pie Equation for maximum EFT ceiling and overview of Process, People, and Product churn fixes.",
+     "start": 4167,
+     "end": 4350
+    },
+    {
+     "file": "ch15-process-consistent-experience.md",
+     "title": "Chapter 15: PROCESS — Consistent Great Customer Experience",
+     "summary": "Defining the ideal customer life cycle across four milestones: Connect, Refer, Testify, and Ascend.",
+     "start": 4351,
+     "end": 4460
+    },
+    {
+     "file": "ch16-process-five-horsemen-of-retention.md",
+     "title": "Chapter 16: PROCESS — The Five Horsemen Of Retention",
+     "summary": "Tactical retention systems: reaching out 2x/week, handwritten cards, member events, exit interviews, and onboarding.",
+     "start": 4461,
+     "end": 4758
+    },
+    {
+     "file": "ch17-people-dream-team.md",
+     "title": "Chapter 17: PEOPLE — Building Your Dream Team",
+     "summary": "Gym organizational chart, roles, and compensation structure across growth stages.",
+     "start": 4759,
+     "end": 4862
+    },
+    {
+     "file": "ch18-people-communication-cycles.md",
+     "title": "Chapter 18: PEOPLE — Communication Cycles and Cadence",
+     "summary": "Daily huddles, weekly staff meetings, one-on-ones, and monthly reviews to keep team alignment tight.",
+     "start": 4863,
+     "end": 4988
+    },
+    {
+     "file": "ch19-people-five-musts.md",
+     "title": "Chapter 19: PEOPLE — Five Musts For Every Position",
+     "summary": "Hiring, onboarding, checklists, KPIs, and quality control standards required for every role in the gym.",
+     "start": 4989,
+     "end": 5204
+    },
+    {
+     "file": "ch20-product-unmotivated-trainers.md",
+     "title": "Chapter 20: PRODUCT — How To Motivate Unmotivated Trainers",
+     "summary": "Aligning trainer financial incentives and recognition with member retention and results.",
+     "start": 5205,
+     "end": 5382
+    },
+    {
+     "file": "ch21-product-killer-workout.md",
+     "title": "Chapter 21: PRODUCT — Running A Killer Workout Every Time",
+     "summary": "Choreographing high-energy group sessions and closing summary of the three main gym problems.",
+     "start": 5383,
+     "end": 5532
+    }
+   ]
+  },
+  {
+   "heading": "Section IV: Baking The Cake — Profit Model",
+   "shards": [
+    {
+     "file": "ch22-wedding-cake-gym-profit-model.md",
+     "title": "Section IV & Chapter 22: The Wedding Cake Gym Profit Model",
+     "summary": "Overview of stacking Large-Group, Semi-Private, Supplements, and Internal Plays into a multi-tier profit model.",
+     "start": 5533,
+     "end": 5811
+    },
+    {
+     "file": "ch23-tier1-large-group-training.md",
+     "title": "Chapter 23: Tier 1 — Large-Group Training",
+     "summary": "Converting front-end challenge clients into recurring large-group EFT memberships.",
+     "start": 5812,
+     "end": 6055
+    },
+    {
+     "file": "ch24-tier2-semi-privates.md",
+     "title": "Chapter 24: Tier 2 — Semi-Privates (4-on-1)",
+     "summary": "Packaging, pricing, selling, and fulfilling high-ticket 4-on-1 semi-private training.",
+     "start": 6056,
+     "end": 6331
+    },
+    {
+     "file": "ch25-tier3-supplement-sales.md",
+     "title": "Chapter 25: Tier 3 — Supplement Sales",
+     "summary": "Integrating nutrition consultations and recurring supplement orders to add high-margin revenue per member.",
+     "start": 6332,
+     "end": 6548
+    },
+    {
+     "file": "ch26-sprinkles-internal-plays.md",
+     "title": "Chapter 26: Sprinkles — Internal Plays",
+     "summary": "Cash-injection campaigns, referral drives, reactivation plays, and annual prepay offers for existing members.",
+     "start": 6549,
+     "end": 6814
+    }
+   ]
+  },
+  {
+   "heading": "Conclusion, Bonus & Appendix",
+   "shards": [
+    {
+     "file": "90-conclusion.md",
+     "title": "Conclusion",
+     "summary": "Final action checklist and parting words on executing the Gym Launch blueprint.",
+     "start": 6815,
+     "end": 6918
+    },
+    {
+     "file": "91a-bonus-obstacle-overcomes-time-and-spouse.md",
+     "title": "BONUS (Part 1): Obstacle Overcomes — Wallet, Hesitation, Time & Spouse",
+     "summary": "Word-for-word objection-handling scripts for wallet excuses, indecision, busy schedules, and spouse approval.",
+     "start": 6919,
+     "end": 7220
+    },
+    {
+     "file": "91b-bonus-obstacle-overcomes-money-and-program.md",
+     "title": "BONUS (Part 2): Obstacle Overcomes — Money, Workouts, Schedule & Health",
+     "summary": "Objection scripts for 'I can't afford it', cheap gym comparisons, injury/workout fears, start dates, and diet concerns.",
+     "start": 7221,
+     "end": 7500
+    },
+    {
+     "file": "92-appendix-and-backmatter.md",
+     "title": "Appendix, Acknowledgements & About the Author",
+     "summary": "Visual appendix diagrams recap, acknowledgements, and Alex Hormozi's author bio.",
+     "start": 7501,
+     "end": 7754
+    }
+   ]
+  }
+ ],
+ "frontmatter_lines": 0,
+ "sub_maps": []
+}

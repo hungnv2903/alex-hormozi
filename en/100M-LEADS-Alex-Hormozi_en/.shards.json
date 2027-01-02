@@ -1,0 +1,174 @@
+{
+ "source": ".source/100M-LEADS-Alex-Hormozi_en.md",
+ "folder": "en/100M-LEADS-Alex-Hormozi_en",
+ "title": "$100M Leads — Alex Hormozi (English Original)",
+ "groups": [
+  {
+   "heading": "Section I: Start Here",
+   "shards": [
+    {
+     "file": "00-frontmatter-and-start-here.md",
+     "title": "Front Matter, Table of Contents & Section I: Start Here",
+     "summary": "Copyright, guiding principles, acknowledgments, table of contents, and Section I introduction on why advertising and leads make it hard to be poor.",
+     "start": 1,
+     "end": 122
+    },
+    {
+     "file": "ch01-how-i-got-here.md",
+     "title": "Chapter 1: How I Got Here",
+     "summary": "March 2017 story of facing $150,000 in gym refunds and pivoting from done-for-you launches to licensing how to get leads.",
+     "start": 123,
+     "end": 396
+    },
+    {
+     "file": "ch02-the-problem-this-book-solves.md",
+     "title": "Chapter 2: The Problem This Book Solves",
+     "summary": "Why not getting enough leads stalls businesses, Acquisition.com business model, and the five-section outline of $100M Leads.",
+     "start": 397,
+     "end": 494
+    }
+   ]
+  },
+  {
+   "heading": "Section II: Get Understanding",
+   "shards": [
+    {
+     "file": "ch03-leads-alone-arent-enough.md",
+     "title": "Section II & Chapter 3: Leads Alone Aren’t Enough",
+     "summary": "Defining leads (people you can contact) versus engaged leads (people who show interest in what you sell) as the true output of advertising.",
+     "start": 495,
+     "end": 550
+    },
+    {
+     "file": "ch04-engage-your-leads-lead-magnets.md",
+     "title": "Chapter 4: Engage Your Leads — Offers and Lead Magnets",
+     "summary": "Seven steps to creating an effective Lead Magnet that solves a narrow problem, earns trust, and reveals the next problem your Core Offer solves.",
+     "start": 551,
+     "end": 898
+    }
+   ]
+  },
+  {
+   "heading": "Section III: Get Leads (The Core Four)",
+   "shards": [
+    {
+     "file": "ch05-warm-outreach.md",
+     "title": "Section III & Chapter 5: #1 Warm Outreach",
+     "summary": "Overview of the Core Four (warm vs cold, 1-to-1 vs 1-to-many) and the 10-step ACA framework for reaching out to existing contacts.",
+     "start": 899,
+     "end": 1244
+    },
+    {
+     "file": "ch06-post-free-content-part-1.md",
+     "title": "Chapter 6: #2 Post Free Content — Part I",
+     "summary": "Building an audience with the three-part Content Unit: Hook, Retain, and Reward.",
+     "start": 1245,
+     "end": 1534
+    },
+    {
+     "file": "ch07-post-free-content-part-2.md",
+     "title": "Chapter 7: #2 Post Free Content — Part II (Monetize Your Audience)",
+     "summary": "Mastering the Give-to-Ask ratio, integrating vs intermittent CTAs, scaling content distribution, and seven lessons from content creation.",
+     "start": 1535,
+     "end": 1752
+    },
+    {
+     "file": "ch08-free-goodwill.md",
+     "title": "Chapter 8: Free Goodwill",
+     "summary": "Author interlude asking readers to share and leave an honest review to help entrepreneurs who need leads.",
+     "start": 1753,
+     "end": 1802
+    },
+    {
+     "file": "ch09-cold-outreach.md",
+     "title": "Chapter 9: #3 Cold Outreach",
+     "summary": "Turning strangers into engaged leads through list building, personalization, big fast value, volume, and follow-up benchmarks.",
+     "start": 1803,
+     "end": 2176
+    },
+    {
+     "file": "ch10-run-paid-ads-part-1.md",
+     "title": "Chapter 10: #4 Run Paid Ads — Part I: Making An Ad",
+     "summary": "Four steps to creating profitable paid ads: platform targeting, Call Out + Value + CTA structure, and permission-based landing pages.",
+     "start": 2177,
+     "end": 2496
+    },
+    {
+     "file": "ch11-run-paid-ads-part-2.md",
+     "title": "Chapter 11: #4 Run Paid Ads — Part II: Money Stuff",
+     "summary": "Three phases of scaling ad spend, LTV:CAC efficiency benchmarks, and Client-Financed Acquisition to erase cash-flow constraints.",
+     "start": 2497,
+     "end": 2658
+    },
+    {
+     "file": "ch12-core-four-more-better-new.md",
+     "title": "Chapter 12: Core Four On Steroids — More, Better, New",
+     "summary": "The Rule of 100 and scaling lead generation through doing More volume first, then testing Better optimizations, before expanding to New placements.",
+     "start": 2659,
+     "end": 2872
+    }
+   ]
+  },
+  {
+   "heading": "Section IV: Get Lead Getters",
+   "shards": [
+    {
+     "file": "ch13-customer-referrals.md",
+     "title": "Section IV & Chapter 13: #1 Customer Referrals — Word of Mouth",
+     "summary": "Introduction to advertising leverage through Lead Getters, compounding word-of-mouth referrals by exceeding expectations, and seven ways to ask for referrals.",
+     "start": 2873,
+     "end": 3290
+    },
+    {
+     "file": "ch14-employees.md",
+     "title": "Chapter 14: #2 Employees",
+     "summary": "Recruiting via the Internal Core Four, training employees with Document-Demonstrate-Duplicate, and calculating ROI on lead-getting staff.",
+     "start": 3291,
+     "end": 3506
+    },
+    {
+     "file": "ch15-agencies.md",
+     "title": "Chapter 15: #3 Agencies",
+     "summary": "How to hire agencies to learn new platforms and skills with clear timelines before bringing capabilities in-house.",
+     "start": 3507,
+     "end": 3688
+    },
+    {
+     "file": "ch16-affiliates-and-partners.md",
+     "title": "Chapter 16: #4 Affiliates and Partners & Section IV Conclusion",
+     "summary": "Six steps to building an affiliate army, commission structures, three industry case studies, and Section IV recap of Lead Getters.",
+     "start": 3689,
+     "end": 4108
+    }
+   ]
+  },
+  {
+   "heading": "Section V: Get Started",
+   "shards": [
+    {
+     "file": "ch17-advertising-in-real-life-open-to-goal.md",
+     "title": "Section V & Chapter 17: Advertising in Real Life — Open To Goal",
+     "summary": "Section V intro, the Rule of 100 on Steroids (Open To Goal daily quotas), and the One-Page Advertising Checklist.",
+     "start": 4109,
+     "end": 4322
+    },
+    {
+     "file": "ch18-the-roadmap.md",
+     "title": "Chapter 18: The Roadmap — Putting It All Together",
+     "summary": "Six-level progression from $0 to a $100M+ Lead Machine by mastering one Core Four channel and layering Lead Getters.",
+     "start": 4323,
+     "end": 4402
+    },
+    {
+     "file": "90-a-decade-in-a-page-and-cta.md",
+     "title": "Chapter 19: A Decade in a Page & Free Goodies",
+     "summary": "Ten years of entrepreneurship lessons distilled into one page, the many-sided die parable on persistence, and closing call to action.",
+     "start": 4403,
+     "end": 4543
+    }
+   ]
+  }
+ ],
+ "frontmatter_lines": 0,
+ "sub_maps": []
+}

@@ -1,0 +1,184 @@
+{
+ "source": ".source/100M-MONEY-MODELS-Alex-Hormozi_vi.md",
+ "folder": "vi/100M-MONEY-MODELS-Alex-Hormozi_vi",
+ "title": "$100M Money Models — Cách Kiếm Tiền (VI)",
+ "groups": [
+  {
+   "heading": "Mở Đầu & Bắt Đầu Từ Đây",
+   "shards": [
+    {
+     "file": "00-frontmatter-and-start-here.md",
+     "title": "Mọi Người Nói Gì, Mục Lục & Bắt Đầu Từ Đây",
+     "summary": "Lời khen, Mục lục và phần mở đầu Bắt đầu từ đây.",
+     "start": 1,
+     "end": 290
+    }
+   ]
+  },
+  {
+   "heading": "Phần I: Mô Hình Kiếm Tiền (Money Model) Là Gì?",
+   "shards": [
+    {
+     "file": "01-what-is-a-money-model.md",
+     "title": "Phần I: Mô Hình Kiếm Tiền (Money Model) Là Gì?",
+     "summary": "Định nghĩa cốt lõi của Money Model, 4 loại Offer chính và cấu trúc sách.",
+     "start": 291,
+     "end": 473
+    }
+   ]
+  },
+  {
+   "heading": "Phần II: Attraction Offers (Ưu Đãi Thu Hút)",
+   "shards": [
+    {
+     "file": "02-attraction-offers-intro-and-win-your-money-back.md",
+     "title": "Mở đầu Attraction Offers & Hoàn Tiền Nếu Đạt Mục Tiêu",
+     "summary": "Giới thiệu Attraction Offers và mô hình Win Your Money Back.",
+     "start": 474,
+     "end": 693
+    },
+    {
+     "file": "03-giveaways.md",
+     "title": "Giveaways (Chương Trình Tặng Quà)",
+     "summary": "Cách triển khai Attraction Offer dạng Giveaway kèm ví dụ thực tế và lưu ý.",
+     "start": 694,
+     "end": 853
+    },
+    {
+     "file": "04-decoy-offer.md",
+     "title": "Decoy Offer (Ưu Đãi Mồi Nhử)",
+     "summary": "Cơ chế Decoy Offer, ví dụ, lưu ý quan trọng và tóm tắt.",
+     "start": 854,
+     "end": 1009
+    },
+    {
+     "file": "05-buy-x-get-y-free.md",
+     "title": "Buy X Get Y Free (Mua X Tặng Y Miễn Phí)",
+     "summary": "Cấu trúc Buy X Get Y Free, ví dụ thực chiến và tóm tắt.",
+     "start": 1010,
+     "end": 1109
+    },
+    {
+     "file": "06-pay-less-now-or-pay-more-later.md",
+     "title": "Pay Less Now or Pay More Later (Trả Ít Hơn Bây Giờ)",
+     "summary": "Cơ chế Pay Less Now or Pay More Later, ví dụ và tóm tắt.",
+     "start": 1110,
+     "end": 1203
+    },
+    {
+     "file": "07-free-goodwill-offer-and-conclusion.md",
+     "title": "Free Goodwill Offer & Kết Luận Attraction Offers",
+     "summary": "Ưu đãi thiện chí miễn phí và tổng kết Phần II.",
+     "start": 1204,
+     "end": 1251
+    }
+   ]
+  },
+  {
+   "heading": "Phần III: Upsell Offers (Ưu Đãi Bán Gia Tăng)",
+   "shards": [
+    {
+     "file": "08-upsell-offers-intro-and-classic-upsell.md",
+     "title": "Mở đầu Upsell Offers & The Classic Upsell",
+     "summary": "Cách Upsell hoạt động và mô hình Upsell cổ điển kèm ví dụ.",
+     "start": 1252,
+     "end": 1437
+    },
+    {
+     "file": "09-menu-upsell.md",
+     "title": "Menu Upsell (Upsell Dạng Thực Đơn)",
+     "summary": "Khung Menu Upsell, ví dụ và các ý tóm tắt chính.",
+     "start": 1438,
+     "end": 1616
+    },
+    {
+     "file": "10-anchor-upsell.md",
+     "title": "Anchor Upsell (Upsell Mỏ Neo)",
+     "summary": "Cơ chế Anchor Upsell, ví dụ, lưu ý quan trọng và tóm tắt.",
+     "start": 1617,
+     "end": 1740
+    },
+    {
+     "file": "11-rollover-upsell-and-conclusion.md",
+     "title": "Rollover Upsell & Kết Luận Upsell Offers",
+     "summary": "Mô hình Rollover Upsell, ví dụ và tổng kết Phần III.",
+     "start": 1741,
+     "end": 1883
+    }
+   ]
+  },
+  {
+   "heading": "Phần IV: Downsell Offers (Ưu Đãi Hạ Cấp)",
+   "shards": [
+    {
+     "file": "12-downsell-offers-intro-and-payment-plan.md",
+     "title": "Mở đầu Downsell Offers & Payment Plan Downsells",
+     "summary": "Nguyên tắc Downsell và mô hình trả góp kèm ví dụ quy trình.",
+     "start": 1884,
+     "end": 2098
+    },
+    {
+     "file": "13-trial-with-penalty.md",
+     "title": "Trial With Penalty (Dùng Thử Kèm Điều Kiện)",
+     "summary": "Cơ chế Trial With Penalty, ví dụ, lưu ý và tóm tắt.",
+     "start": 2099,
+     "end": 2246
+    },
+    {
+     "file": "14-feature-downsells-and-conclusion.md",
+     "title": "Feature Downsells & Kết Luận Downsell Offers",
+     "summary": "Khung Downsell cắt giảm tính năng, ví dụ và tổng kết Phần IV.",
+     "start": 2247,
+     "end": 2437
+    }
+   ]
+  },
+  {
+   "heading": "Phần V: Continuity Offers (Ưu Đãi Định Kỳ)",
+   "shards": [
+    {
+     "file": "15-continuity-offers-intro-and-bonus.md",
+     "title": "Mở đầu Continuity Offers & Continuity Bonus Offers",
+     "summary": "Tổng quan 3 loại Continuity Offer và mô hình Quà tặng kèm định kỳ.",
+     "start": 2438,
+     "end": 2639
+    },
+    {
+     "file": "16-continuity-discount-offers.md",
+     "title": "Continuity Discount Offers (Giảm Giá Định Kỳ)",
+     "summary": "Cơ chế Continuity Discount Offer, ví dụ, lưu ý và tóm tắt.",
+     "start": 2640,
+     "end": 2761
+    },
+    {
+     "file": "17-waived-fee-offer-and-conclusion.md",
+     "title": "Waived Fee Offer & Kết Luận Continuity Offers",
+     "summary": "Mô hình miễn phí khởi tạo có điều kiện và tổng kết Phần V.",
+     "start": 2762,
+     "end": 2865
+    }
+   ]
+  },
+  {
+   "heading": "Phần VI & Phần Cuối Sách",
+   "shards": [
+    {
+     "file": "18-make-your-money-model.md",
+     "title": "Phần VI: Thiết Kế Mô Hình Tiền Tệ (Money Model)",
+     "summary": "Cách lắp ráp Money Model hoàn chỉnh với các ví dụ đa ngành và lưu ý.",
+     "start": 2866,
+     "end": 3072
+    },
+    {
+     "file": "90-ten-years-in-ten-minutes-and-free-goodies.md",
+     "title": "Mười Năm Trong Mười Phút, Suy Nghĩ Cuối Cùng & Quà Tặng",
+     "summary": "Tổng kết bức tranh lớn, suy nghĩ cuối cùng và quà tặng miễn phí.",
+     "start": 3073,
+     "end": 3207
+    }
+   ]
+  }
+ ],
+ "frontmatter_lines": 0,
+ "sub_maps": []
+}

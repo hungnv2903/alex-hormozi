@@ -1,0 +1,228 @@
+{
+ "source": ".source/100M-OFFERS-Alex-Hormozi_en.md",
+ "folder": "en/100M-OFFERS-Alex-Hormozi_en",
+ "title": "$100M Offers — Alex Hormozi (English Original)",
+ "groups": [
+  {
+   "heading": "Front Matter & Start Here",
+   "shards": [
+    {
+     "file": "00-frontmatter-and-start-here.md",
+     "title": "Front Matter, Table of Contents & Start Here",
+     "summary": "Copyright, disclaimer, praise, acknowledgments, table of contents, and introduction on asymmetric bets with Grand Slam Offers.",
+     "start": 1,
+     "end": 148
+    }
+   ]
+  },
+  {
+   "heading": "Section I: How We Got Here",
+   "shards": [
+    {
+     "file": "ch01-how-we-got-here.md",
+     "title": "Section I & Chapter 1: How We Got Here",
+     "summary": "Christmas Eve 2016 rock-bottom story and how Gym Launch and irresistible offers turned everything around.",
+     "start": 149,
+     "end": 348,
+     "related": [
+      "ch02-grand-slam-offers.md"
+     ]
+    },
+    {
+     "file": "ch02-grand-slam-offers.md",
+     "title": "Chapter 2: Grand Slam Offers",
+     "summary": "Definition of a Grand Slam Offer, the two core entrepreneur problems (not enough clients and not enough cash), and the book's roadmap.",
+     "start": 349,
+     "end": 512,
+     "related": [
+      "00-frontmatter-and-start-here.md",
+      "ch03-pricing-commodity-problem.md"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Section II: Pricing",
+   "shards": [
+    {
+     "file": "ch03-pricing-commodity-problem.md",
+     "title": "Section II & Chapter 3: Pricing — The Commodity Problem",
+     "summary": "Price-driven commodity competition versus value-driven differentiated Grand Slam Offers and before/after money math.",
+     "start": 513,
+     "end": 678,
+     "related": [
+      "ch02-grand-slam-offers.md",
+      "ch05-pricing-charge-what-its-worth.md"
+     ]
+    },
+    {
+     "file": "ch04-pricing-starving-crowd.md",
+     "title": "Chapter 4: Pricing — Finding The Right Market (A Starving Crowd)",
+     "summary": "Four market indicators (Massive Pain, Purchasing Power, Easy to Target, Growing), the three core markets, and committing to a niche.",
+     "start": 679,
+     "end": 860,
+     "related": [
+      "ch03-pricing-commodity-problem.md",
+      "ch05-pricing-charge-what-its-worth.md"
+     ]
+    },
+    {
+     "file": "ch05-pricing-charge-what-its-worth.md",
+     "title": "Chapter 5: Pricing — Charge What It's Worth",
+     "summary": "Price-to-value discrepancy, the virtuous cycle of premium pricing, and why charging more improves client results.",
+     "start": 861,
+     "end": 1078,
+     "related": [
+      "ch03-pricing-commodity-problem.md",
+      "ch06-value-equation.md"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Section III: Value — Create Your Offer",
+   "shards": [
+    {
+     "file": "ch06-value-equation.md",
+     "title": "Section III & Chapter 6: Value Offer — The Value Equation",
+     "summary": "The four drivers of the Value Equation: increasing Dream Outcome and Perceived Likelihood while driving Time Delay and Effort & Sacrifice toward zero.",
+     "start": 1079,
+     "end": 1324,
+     "related": [
+      "ch05-pricing-charge-what-its-worth.md",
+      "ch09-problems-and-solutions.md",
+      "ch10-trim-and-stack.md"
+     ]
+    },
+    {
+     "file": "ch07-free-goodwill.md",
+     "title": "Chapter 7: Free Goodwill",
+     "summary": "Author interlude on giving away real value for free to build goodwill and asking readers for an honest review.",
+     "start": 1325,
+     "end": 1370
+    },
+    {
+     "file": "ch08-thought-process.md",
+     "title": "Chapter 8: Value Offer — The Thought Process",
+     "summary": "Convergent versus divergent thinking and the Brick Exercise for brainstorming high-value offer components.",
+     "start": 1371,
+     "end": 1473,
+     "related": [
+      "ch09-problems-and-solutions.md"
+     ]
+    },
+    {
+     "file": "ch09-problems-and-solutions.md",
+     "title": "Chapter 9: Creating Your Grand Slam Offer Part I — Problems & Solutions",
+     "summary": "Steps 1 to 3: identifying the Dream Outcome, listing every obstacle across the customer journey, and turning problems into solutions.",
+     "start": 1474,
+     "end": 1621,
+     "related": [
+      "ch06-value-equation.md",
+      "ch10-trim-and-stack.md"
+     ]
+    },
+    {
+     "file": "ch10-trim-and-stack.md",
+     "title": "Chapter 10: Creating Your Grand Slam Offer Part II — Trim & Stack",
+     "summary": "Steps 4 and 5: the Sales-to-Fulfillment Continuum, Delivery Cube cheat codes, trimming low-value high-cost items, and stacking into a high-value deliverable.",
+     "start": 1622,
+     "end": 1899,
+     "related": [
+      "ch09-problems-and-solutions.md",
+      "ch14-bonuses.md"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Section IV: Enhancing Your Offer",
+   "shards": [
+    {
+     "file": "ch11-enhancing-the-offer.md",
+     "title": "Section IV & Chapter 11: Enhancing The Offer — Overview",
+     "summary": "Supply-demand psychology ('The Delicate Dance of Desire') and overview of scarcity, urgency, bonuses, guarantees, and naming.",
+     "start": 1900,
+     "end": 2015,
+     "related": [
+      "ch12-scarcity.md",
+      "ch13-urgency.md",
+      "ch14-bonuses.md",
+      "ch15-guarantees.md",
+      "ch16-naming.md"
+     ]
+    },
+    {
+     "file": "ch12-scarcity.md",
+     "title": "Chapter 12: Enhancing The Offer — Scarcity",
+     "summary": "Fear of missing out and three ethical ways to build scarcity for physical products and services (total business cap, growth rate cap, cohort cap).",
+     "start": 2016,
+     "end": 2133,
+     "related": [
+      "ch11-enhancing-the-offer.md",
+      "ch13-urgency.md"
+     ]
+    },
+    {
+     "file": "ch13-urgency.md",
+     "title": "Chapter 13: Enhancing The Offer — Urgency",
+     "summary": "Four ethical deadline mechanisms: cohort-based rolling urgency, rolling seasonal urgency, pricing/bonus-based urgency, and exploding opportunities.",
+     "start": 2134,
+     "end": 2209,
+     "related": [
+      "ch11-enhancing-the-offer.md",
+      "ch12-scarcity.md"
+     ]
+    },
+    {
+     "file": "ch14-bonuses.md",
+     "title": "Chapter 14: Enhancing The Offer — Bonuses",
+     "summary": "Why splintering an offer into stacked bonuses beats discounting, 1-on-1 vs group presentation, and monetizing other businesses' products as bonuses.",
+     "start": 2210,
+     "end": 2363,
+     "related": [
+      "ch10-trim-and-stack.md",
+      "ch11-enhancing-the-offer.md"
+     ]
+    },
+    {
+     "file": "ch15-guarantees.md",
+     "title": "Chapter 15: Enhancing The Offer — Guarantees",
+     "summary": "Reversing risk across four guarantee types (Unconditional, Conditional, Anti-Guarantees, Implied), 13 templates, and stacking guarantees.",
+     "start": 2364,
+     "end": 2589,
+     "related": [
+      "ch11-enhancing-the-offer.md"
+     ]
+    },
+    {
+     "file": "ch16-naming.md",
+     "title": "Chapter 16: Enhancing The Offer — Naming",
+     "summary": "The M-A-G-I-C naming formula (Magnetic Reason, Avatar, Goal, Interval, Container) and combatting offer fatigue by refreshing wrappers first.",
+     "start": 2590,
+     "end": 2797,
+     "related": [
+      "ch11-enhancing-the-offer.md"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Section V: Execution",
+   "shards": [
+    {
+     "file": "90-execution-your-first-100k.md",
+     "title": "Section V: Execution — Your First $100,000 & Final Thoughts",
+     "summary": "March 2017 story of crossing $100,000/month, full-book recap, and closing advice on resilience and execution.",
+     "start": 2798,
+     "end": 2925,
+     "related": [
+      "ch01-how-we-got-here.md"
+     ]
+    }
+   ]
+  }
+ ],
+ "frontmatter_lines": 0,
+ "sub_maps": []
+}

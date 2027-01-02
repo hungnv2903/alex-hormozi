@@ -20,10 +20,6 @@ That’s it. More of the high profit customers. Fewer low profit customers. Rins
 
 When he broke down the math, it became even more obvious. It was Pareto's principle (80/20) on steroids. Twenty percent of customers bring in eighty percent of revenue. If you replace the eighty percent with those high spenders, you grow the business 5x. No small feat, especially in billion dollar companies. I wondered how I could apply this method across our portfolio. Since then, it's become a pillar of our value acceleration method (VAM) at acquisition.com 
 
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-1 
-
 ## **Finding the Right Customers** 
 
 Earlier, I talked about picking the right market. It's an important strategic business decision. Choosing the perfect avatar is a subset of that larger decision. This is where we become more nuanced about exactly who we serve, and more importantly, _who we do not_ . 
@@ -48,21 +44,9 @@ There are four steps to installing this process. I outline them below. Then, I s
 
    - a) _Speak your new avatar._ Be upfront about your customer requirements. Get all advertising to speak directly to them. You will repel the bad customers and attract the good ones. Stop selling anyone who does not meet your ideal customer 
 
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-2 
-
 requirements. Seriously, stop it. Then, increase effort on the channels these people come through 
 
 - b) Re-engineer The Sales Process. Look at what caused these better customers to buy. Reverse-engineer the buying process your best customers went through. Then, make it happen on purpose. 
-
-
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-3 
-
-
 
 **Here’s what happened after we did it.** We did steps one through three. We surveyed. We sorted for the biggest spenders. Saw what they had in common. Then executed. See the results of the e 
 
@@ -82,10 +66,6 @@ percent had in common. In other words, we got to see what our most successful cu
 
 After looking at the data, we found that 78% of our top customers had consumed <u>AT LEAST TWO pieces of long form content</u> _before_ purchasing from us. This means that if we 
 
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-4 
-
 got on the phone with someone who had not done that, our chances of selling them were lower. 
 
 **Step 4b: Reverse-engineer buying process. Actions:** My team then recreated this “ideal” buying experience. From this point onwards, we injected two long form high value content pieces to each lead as a part of their buyer journey. And, we increased our total output of content. On top of that, we created a list of our “all time greatest hits” of content to arm the sales team. They then hand select two to three pieces they think could help the prospect. By doing that, they _forced_ them to go through the same buying process that caused our best customers to buy. Note: They were not disguised sales pitches, they were genuinely value-in-advance content. (Like this, hopefully). 
@@ -100,10 +80,6 @@ A while back, I considered buying an equity stake in a business services company
 
 Many competitors try to recreate our buyer journey. However, they don’t fully commit. They panic, then cut out steps to get more volume. This is often a mistake. In my experience, everytime we removed qualification steps, our lead volume increased, but we made less money. Merging marketing and sales into one acquisition department solved this problem for good. Marketing stopped complaining that the sales team wasn't closing. Sales team stopped complaining that they 
 
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-5 
-
 wanted more leads. Everyone came together to focus on what mattered: closing lots of valuable deals. We now use the optimal amount of steps to generate the highest return on advertising _over the long haul_ . 
 
 Example: I would rather pay $5000 to acquire $45,000 than pay $1000 to acquire $5000 _(even though it costs five times as much)._ 
@@ -114,13 +90,7 @@ To give some context, the average Gym Launch competitor has an LTV of around $60
 
 Once you narrow down your focus, you serve fewer customers in the short term. This may mean a short team decrease in revenue (due to the cost of change). But over the long haul, you get a long term with higher retention and profitability. And unless you're planning on quitting business, why wouldn’t you make the right long term call? 
 
-
-
 **How to Use This Chapter to Get More High Quality Leads** **_Immediately_** 
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-6 
 
 You have three actions to do at the end of this chapter <u>to get more leads. First, survey your</u> existing customers. Next, use this data to decide which characteristics are leading indicators of high value customers. Finally, use this information to change your messaging in your advertising, and re-engineer a sales process for them specifically. 
 
@@ -128,11 +98,4 @@ Over the long haul, this increases the quality and quantity of your lead flow. I
 
 Growing a business comes down to selling more customers or making them worth more. This chapter accomplishes both. You get more clients because your marketing becomes more tailored. And, you make your clients worth more by exclusively selling the highest value people. It feels like cheating because it's so obvious. But here’s the great part - _no one does it_ . Getting this step right will act as a force multiplier on the remaining contents in this book. 
 
-Now that we know who we are looking for? Is there any other way we can scale our avatar? Short answer - Yes. And we will tackle that on our next adventure. 
-
-
-
-Copyright © 2021 by ACQUISITION.COM LLC NOT FOR DISTRIBUTION 
-
-7 
-
+Now that we know who we are looking for? Is there any other way we can scale our avatar? Short answer - Yes. And we will tackle that on our next adventure.

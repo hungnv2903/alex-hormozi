@@ -1,3343 +1,3150 @@
-## **Mọi Người Nói Gì Về Alex Hormozi** 
+![Bìa sách $100M Money Models](../assets/images/100m-money-models/00-cover.png)
 
-“Alex là chồng tôi.” — Leila Hormozi 
+![Trang tên sách Acquisition.com — $100M Money Models](../assets/images/100m-money-models/00-00-01.png)
 
-“Tôi quen nhiều người, và Alex là một trong số đó.” — Bạn bè của Alex 
+# **$100M Money Models — Cách Kiếm Tiền**
 
-“Alex làm những việc mà tôi từng thấy.” — Bố của Alex 
+## **Mọi Người Nói Gì Về Alex Hormozi**
 
-“Alex giỏi một số thứ hơn những thứ khác.” — Mẹ của Alex 
+“Alex là chồng tôi.” — Leila Hormozi
 
-“Alex viết một cuốn sách. Tôi đã đọc nhiều cuốn sách.” — Nhà phê bình tạp chí 
+“Tôi quen nhiều người, và Alex là một trong số đó.” — Bạn bè của Alex
 
-##### Tuyên bố miễn trừ trách nhiệm 
+“Alex làm những việc mà tôi từng thấy.” — Bố của Alex
 
-Thông tin cung cấp trong cuốn sách này chỉ nhằm mục đích giáo dục và cung cấp thông tin. Tác giả, nhà xuất bản và đơn vị phân phối được cấp phép đã nỗ lực hợp lý để đảm bảo tính chính xác của thông tin tại thời điểm xuất bản. Tác giả, nhà xuất bản và đơn vị phân phối không đưa ra bất kỳ cam kết hay bảo đảm nào về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính chính xác, tính đầy đủ ở hiện tại hay tương lai, cũng như độ tin cậy của nội dung trong cuốn sách này. 
+“Alex giỏi một số thứ hơn những thứ khác.” — Mẹ của Alex
 
-Các chiến lược, mẹo và công cụ được đề cập trong cuốn sách này là quan điểm cá nhân của tác giả và được cung cấp theo nguyên tắc "nguyên trạng". Chúng nhằm mục đích cung cấp tài liệu hữu ích và mang tính thông tin về các chủ đề được đề cập. Thành công trong bất kỳ nỗ lực Marketing và kinh doanh nào đều phụ thuộc vào rất nhiều yếu tố khác nhau ở mỗi cá nhân hoặc doanh nghiệp. 
+“Alex viết một cuốn sách. Tôi đã đọc nhiều cuốn sách.” — Nhà phê bình tạp chí
 
-Luật pháp có thể thay đổi và khác biệt tùy theo địa điểm và khu vực tài phán. Bạn, với tư cách là độc giả, nên tham khảo ý kiến của chuyên gia khi cần thiết và cập nhật luật pháp địa phương trước khi triển khai bất kỳ chiến lược hoặc chiến dịch Marketing nào. 
+### **Tuyên Bố Miễn Trừ Trách Nhiệm**
 
-Các tuyên bố về thu nhập do tác giả đưa ra chỉ mang tính chất định hướng về tiềm năng thu nhập của bạn. Thành công của tác giả và những người khác được đề cập ở đây, các câu chuyện thành công (testimonials) và các ví dụ khác đều là kết quả phi thường, không mang tính đại diện, và không nhằm mục đích – cũng như không phải là – sự đảm bảo rằng bạn hoặc người khác sẽ đạt được kết quả tương tự. Kết quả cá nhân sẽ luôn khác nhau và phụ thuộc hoàn toàn vào năng lực cá nhân, đạo đức nghề nghiệp, mô hình kinh doanh, kỹ năng, kinh nghiệm, mức độ động lực, sự chăm chỉ khi áp dụng các chiến lược được thảo luận, tình hình kinh tế, các rủi ro thông thường và bất ngờ trong kinh doanh, cùng các yếu tố nằm trong hoặc ngoài tầm kiểm soát của bạn. 
+Thông tin cung cấp trong cuốn sách này chỉ nhằm mục đích giáo dục và cung cấp thông tin. Tác giả, nhà xuất bản và đơn vị phân phối được cấp phép đã nỗ lực hợp lý để đảm bảo tính chính xác của thông tin tại thời điểm xuất bản. Tác giả, nhà xuất bản và đơn vị phân phối không đưa ra bất kỳ cam kết hay bảo đảm nào về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính chính xác, tính đầy đủ ở hiện tại hay tương lai, cũng như độ tin cậy của nội dung trong cuốn sách này.
 
-Không có sự đảm bảo nào rằng bạn sẽ đạt được bất kỳ kết quả nào từ các ý tưởng trong cuốn sách này. Tác giả, nhà xuất bản và đơn vị phân phối được cấp phép từ chối mọi cam kết hoặc bảo đảm (dù là rõ ràng hay ngầm định), bao gồm nhưng không giới hạn ở khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính chính xác, tính đầy đủ và độ tin cậy. Việc bạn dựa vào thông tin được cung cấp hoàn toàn rủi ro thuộc về bạn. Như được mô tả chi tiết hơn ở đây, tác giả, nhà xuất bản và đơn vị phân phối tuyệt đối không chịu trách nhiệm pháp lý trước bạn hoặc bất kỳ bên nào đối với bất kỳ tổn thất trực tiếp, gián tiếp, phạt tiền, đặc biệt, phát sinh, mang tính suy đoán hoặc các thiệt hại hệ quả khác phát sinh trực tiếp hoặc gián tiếp từ việc sử dụng và/hoặc lạm dụng cuốn sách này — vốn được cung cấp theo nguyên tắc "nguyên trạng" và không kèm theo bảo đảm nào. 
+Các chiến lược, mẹo và công cụ được đề cập trong cuốn sách này là quan điểm cá nhân của tác giả và được cung cấp theo nguyên tắc “nguyên trạng”. Chúng nhằm mục đích cung cấp tài liệu hữu ích và mang tính thông tin về các chủ đề được đề cập. Thành công trong bất kỳ nỗ lực Marketing và kinh doanh nào đều phụ thuộc vào rất nhiều yếu tố khác nhau ở mỗi cá nhân hoặc doanh nghiệp.
 
-Như mọi khi, bạn nên tìm kiếm và tham khảo lời khuyên từ các chuyên gia có năng lực về pháp lý, thuế, kế toán, tài chính hoặc các lĩnh vực chuyên môn khác. 
+Luật pháp có thể thay đổi và khác biệt tùy theo địa điểm và khu vực tài phán. Bạn, với tư cách là độc giả, nên tham khảo ý kiến của chuyên gia khi cần thiết và cập nhật luật pháp địa phương trước khi triển khai bất kỳ chiến lược hoặc chiến dịch Marketing nào.
 
-Bất kỳ tuyên bố nào thể hiện hoặc liên quan đến các cuộc thảo luận về dự đoán, mục tiêu, kỳ vọng, niềm tin, kế hoạch, dự phóng, định hướng, giả định hoặc hiệu suất trong tương lai không phải là tuyên bố về sự thật lịch sử mà có thể là "tuyên bố hướng tới tương lai" (forward looking statements). Các tuyên bố hướng tới tương lai dựa trên kỳ vọng, ước tính và dự phóng tại thời điểm tuyên bố được đưa ra, bao gồm một số rủi ro và bất định có thể khiến kết quả hoặc sự kiện thực tế khác biệt đáng kể so với những gì dự tính hiện tại. 
+Các tuyên bố về thu nhập do tác giả đưa ra chỉ mang tính chất định hướng về tiềm năng thu nhập của bạn. Thành công của tác giả và những người khác được đề cập ở đây, các đánh giá chứng thực (`Testimonial`) và các ví dụ khác đều là kết quả phi thường, không mang tính đại diện, và không nhằm mục đích — cũng như không phải là — sự đảm bảo rằng bạn hoặc người khác sẽ đạt được kết quả tương tự. Kết quả cá nhân sẽ luôn khác nhau và phụ thuộc hoàn toàn vào năng lực cá nhân, đạo đức nghề nghiệp, mô hình kinh doanh, kỹ năng, kinh nghiệm, mức độ động lực, sự chăm chỉ khi áp dụng các chiến lược được thảo luận, tình hình kinh tế, các rủi ro thông thường và bất ngờ trong kinh doanh, cùng các yếu tố nằm trong hoặc ngoài tầm kiểm soát của bạn.
 
-Việc điều hành một doanh nghiệp đi kèm với rủi ro thua lỗ cũng như cơ hội sinh lời. Mọi hoạt động kinh doanh đều tiềm ẩn rủi ro và mọi quyết định kinh doanh đều thuộc trách nhiệm của cá nhân. Tác giả, Bumble IP, LLC, Acquisition.com, LLC và các công ty liên kết (thuộc mạng lưới **Affiliates** của họ, gọi chung là "Công ty") không đưa ra bất kỳ đảm bảo nào rằng các chiến lược được phác thảo trong cuốn sách này sẽ mang lại lợi nhuận hoặc có lợi cho bạn hay doanh nghiệp của bạn, đồng thời Công ty không chịu trách nhiệm pháp lý đối với bất kỳ tổn thất kinh doanh tiềm ẩn nào liên quan đến các chiến lược này. 
+Không có sự đảm bảo nào rằng bạn sẽ đạt được bất kỳ kết quả nào từ các ý tưởng trong cuốn sách này. Tác giả, nhà xuất bản và đơn vị phân phối được cấp phép từ chối mọi cam kết hoặc bảo đảm (dù là rõ ràng hay ngầm định), bao gồm nhưng không giới hạn ở khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính chính xác, tính đầy đủ và độ tin cậy. Việc bạn dựa vào thông tin được cung cấp hoàn toàn do bạn tự chịu rủi ro. Như được mô tả chi tiết hơn ở đây, tác giả, nhà xuất bản và đơn vị phân phối tuyệt đối không chịu trách nhiệm pháp lý trước bạn hoặc bất kỳ bên nào đối với bất kỳ tổn thất trực tiếp, gián tiếp, phạt tiền, đặc biệt, phát sinh, mang tính suy đoán hoặc các thiệt hại hệ quả khác phát sinh trực tiếp hoặc gián tiếp từ việc sử dụng và/hoặc lạm dụng cuốn sách này — vốn được cung cấp theo nguyên tắc “nguyên trạng” và không kèm theo bảo đảm nào.
 
-Đại diện của Công ty là những chuyên gia, và kết quả của họ không đại diện cho mức trung bình của một cá nhân thông thường. Nền tảng, giáo dục, nỗ lực và sự cống hiến của từng cá nhân và chủ doanh nghiệp sẽ ảnh hưởng đến trải nghiệm tổng thể của họ. Bất kỳ ví dụ nào được chia sẻ trong cuốn sách này chỉ mang tính minh họa và không phải là sự đảm bảo về tỷ suất sinh lợi trong kinh doanh hoặc bất kỳ kết quả nào khác. Kết quả của mỗi độc giả có thể khác nhau. Công ty không bảo đảm về hiệu suất, hiệu quả hoặc khả năng ứng dụng của bất kỳ trang web nào được liệt kê hoặc liên kết trong cuốn sách này. Tất cả các liên kết chỉ nhằm mục đích cung cấp thông tin và không được bảo đảm về nội dung, tính chính xác hoặc bất kỳ mục đích ngầm định hay rõ ràng nào khác. Toàn bộ thông tin được cung cấp trong cuốn sách này liên quan đến việc vận hành doanh nghiệp và các chiến lược kinh doanh chỉ mang tính giáo dục và không phải là sự đảm bảo cụ thể về thành công. Mặc dù các biện pháp phòng ngừa hợp lý đã được thực hiện trong quá trình biên soạn cuốn sách này, Công ty không chịu bất kỳ trách nhiệm pháp lý nào đối với các lỗi và/hoặc thiếu sót. Cuốn sách này được xuất bản mà không có bất kỳ sự đảm bảo hay cam kết nào, dù là rõ ràng hay ngầm định. Công ty không chịu trách nhiệm pháp lý đối với bất kỳ thiệt hại nào, bất kể phát sinh trực tiếp hay gián tiếp từ việc sử dụng và/hoặc lạm dụng cuốn sách này. Độc giả đồng ý miễn trừ và không quy trách nhiệm cho Công ty cùng các thành viên, nhân viên, đại lý, đại diện, công ty liên kết, công ty con, bên kế thừa và bên nhận chuyển nhượng (gọi chung là "Đại lý") đối với bất kỳ và toàn bộ các khiếu nại, trách nhiệm pháp lý, tổn thất, căn cứ khởi kiện, chi phí, lợi nhuận bị mất, cơ hội bị mất, các thiệt hại gián tiếp, đặc biệt, phát sinh, hệ quả, phạt tiền hoặc bất kỳ thiệt hại và chi phí nào khác (bao gồm nhưng không giới hạn ở án phí và phí luật sư) ("Tổn thất") bị quy kết, phát sinh từ, áp đặt lên hoặc gánh chịu bởi bất kỳ Đại lý nào do việc độc giả sử dụng và/hoặc lạm dụng cuốn sách này. Cuốn sách này chỉ nhằm mục đích cung cấp thông tin và giáo dục.
+Như mọi khi, bạn nên tìm kiếm và tham khảo lời khuyên từ các chuyên gia có năng lực về pháp lý, thuế, kế toán, tài chính hoặc các lĩnh vực chuyên môn khác.
 
-KẾT QUẢ HIỆU SUẤT GIẢ ĐỊNH CÓ NHIỀU HẠN CHẾ TỰ NHIÊN, MỘT TRONG SỐ ĐÓ ĐƯỢC MÔ TẢ DƯỚI ĐÂY. KHÔNG CÓ SỰ KHẲNG ĐỊNH NÀO RẰNG BẤT KỲ DOANH NGHIỆP NÀO SẼ HOẶC CÓ KHẢ NĂNG ĐẠT ĐƯỢC LỢI NHUẬN HOẶC THUA LỖ GIỐNG NHƯ NHỮNG GÌ ĐƯỢC TRÌNH BÀY HOẶC MÔ TẢ. TRÊN THỰC TẾ, THƯỜNG CÓ NHỮNG SỰ KHÁC BIỆT RÕ RỆT GIỮA KẾT QUẢ HIỆU SUẤT GIẢ ĐỊNH VÀ KẾT QUẢ THỰC TẾ MÀ MỘT DOANH NGHIỆP CỤ THỂ ĐẠT ĐƯỢC SAU ĐÓ. MỘT TRONG NHỮNG HẠN CHẾ CỦA KẾT QUẢ GIẢ ĐỊNH LÀ CHÚNG THƯỜNG ĐƯỢC CHUẨN BỊ VỚI LỢI THẾ CỦA SỰ HIỂU MUỘN (HINDSIGHT). NGOÀI RA, MÔ HÌNH KINH DOANH GIẢ ĐỊNH KHÔNG KÈM THEO RỦI RO TÀI CHÍNH, VÀ KHÔNG CÓ BẢN GHI KINH DOANH GIẢ ĐỊNH NÀO CÓ THỂ TÍNH TOÁN HOÀN TOÀN TÁC ĐỘNG CỦA RỦI RO TÀI CHÍNH CŨNG NHƯ CÁC RỦI RO KHÁC TRONG KINH DOANH THỰC TẾ. VÍ DỤ, KHẢ NĂNG CHỊU ĐỰNG THUA LỖ HOẶC KIÊN TRÌ VỚI MỘT CHIẾN LƯỢC KINH DOANH CỤ THỂ BẤT CHẤP THƯƠNG TRƯỜNG ĐẦY RẪY SỰ THUA LỖ LÀ NHỮNG YẾU TỐ QUAN TRỌNG CÓ THỂ ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ KINH DOANH THỰC TẾ. CÒN VÔ SỐ CÁC YẾU TỐ KHÁC LIÊN QUAN ĐẾN THỊ TRƯỜNG NÓI CHUNG HOẶC VIỆC TRIỂN KHAI MỘT CHƯƠNG TRÌNH KINH DOANH CỤ THỂ, MÀ KHÔNG THỂ TÍNH TOÁN ĐẦY HẾT KHI CHUẨN BỊ CÁC HIỆU SUẤT GIẢ ĐỊNH. Khi được sử dụng trong tài liệu này, “cuốn sách” này có nghĩa là cuốn sách này, nội dung của nó và tất cả thông tin cũng như ý tưởng có bên trong đó. 
+Bất kỳ tuyên bố nào thể hiện hoặc liên quan đến các cuộc thảo luận về dự đoán, mục tiêu, kỳ vọng, niềm tin, kế hoạch, dự phóng, định hướng, giả định hoặc hiệu suất trong tương lai không phải là tuyên bố về sự thật lịch sử mà có thể là “tuyên bố hướng tới tương lai” (`forward looking statements`). Các tuyên bố hướng tới tương lai dựa trên kỳ vọng, ước tính và dự phóng tại thời điểm tuyên bố được đưa ra, bao gồm một số rủi ro và bất định có thể khiến kết quả hoặc sự kiện thực tế khác biệt đáng kể so với những gì dự tính hiện tại.
 
-Copyright © 2025 bởi Bumble IP, LLC và được phân phối thông qua giấy phép bởi Acquisition.com, LLC. 
+Việc điều hành một doanh nghiệp đi kèm với rủi ro thua lỗ cũng như cơ hội sinh lời. Mọi hoạt động kinh doanh đều tiềm ẩn rủi ro và mọi quyết định kinh doanh đều thuộc trách nhiệm của cá nhân. Tác giả, Bumble IP, LLC, Acquisition.com, LLC và các công ty liên kết (gọi chung là “Công ty”) không đưa ra bất kỳ đảm bảo nào rằng các chiến lược được phác thảo trong cuốn sách này sẽ mang lại lợi nhuận hoặc có lợi cho bạn hay doanh nghiệp của bạn, đồng thời Công ty không chịu trách nhiệm pháp lý đối với bất kỳ tổn thất kinh doanh tiềm ẩn nào liên quan đến các chiến lược này.
 
-Việc sao chép hoặc dịch bất kỳ phần nào của tác phẩm này vượt quá giới hạn cho phép theo Mục 107 hoặc 108 của Đạo luật Bản quyền Hoa Kỳ năm 1976 mà không có sự cho phép của chủ sở hữu bản quyền là hành vi vi phạm pháp luật. Acquisition.com<sup>®</sup>, logo của hãng, và $100M<sup>®</sup> đều là các nhãn hiệu đã đăng ký của Bumble IP, LLC và được sử dụng theo giấy phép giới hạn bởi Acquisition.com, LLC. Mọi quyền được bảo lưu, bao gồm cả quyền khai thác văn bản, dữ liệu và đào tạo trí tuệ nhân tạo hoặc các công nghệ tương tự. 
+Đại diện của Công ty là những chuyên gia, và kết quả của họ không đại diện cho mức trung bình của một cá nhân thông thường. Nền tảng, giáo dục, nỗ lực và sự cống hiến của từng cá nhân và chủ doanh nghiệp sẽ ảnh hưởng đến trải nghiệm tổng thể của họ. Bất kỳ ví dụ nào được chia sẻ trong cuốn sách này chỉ mang tính minh họa và không phải là sự đảm bảo về tỷ suất sinh lợi trong kinh doanh hoặc bất kỳ kết quả nào khác. Kết quả của mỗi độc giả có thể khác nhau. Công ty không bảo đảm về hiệu suất, hiệu quả hoặc khả năng ứng dụng của bất kỳ trang web nào được liệt kê hoặc liên kết trong cuốn sách này. Tất cả các liên kết chỉ nhằm mục đích cung cấp thông tin và không được bảo đảm về nội dung, tính chính xác hoặc bất kỳ mục đích ngầm định hay rõ ràng nào khác. Toàn bộ thông tin được cung cấp trong cuốn sách này liên quan đến việc vận hành doanh nghiệp và các chiến lược kinh doanh chỉ mang tính giáo dục và không phải là sự đảm bảo cụ thể về thành công. Mặc dù các biện pháp phòng ngừa hợp lý đã được thực hiện trong quá trình biên soạn cuốn sách này, Công ty không chịu bất kỳ trách nhiệm pháp lý nào đối với các lỗi và/hoặc thiếu sót. Cuốn sách này được xuất bản mà không có bất kỳ sự đảm bảo hay cam kết nào, dù là rõ ràng hay ngầm định. Công ty không chịu trách nhiệm pháp lý đối với bất kỳ thiệt hại nào, bất kể phát sinh trực tiếp hay gián tiếp từ việc sử dụng và/hoặc lạm dụng cuốn sách này. Độc giả đồng ý miễn trừ và không quy trách nhiệm cho Công ty cùng các thành viên, nhân viên, đại lý, đại diện, công ty liên kết, công ty con, bên kế thừa và bên nhận chuyển nhượng (gọi chung là “Đại lý”) đối với bất kỳ và toàn bộ các khiếu nại, trách nhiệm pháp lý, tổn thất, căn cứ khởi kiện, chi phí, lợi nhuận bị mất, cơ hội bị mất, các thiệt hại gián tiếp, đặc biệt, phát sinh, hệ quả, phạt tiền hoặc bất kỳ thiệt hại và chi phí nào khác (bao gồm nhưng không giới hạn ở án phí và phí luật sư) (“Tổn thất”) bị quy kết, phát sinh từ, áp đặt lên hoặc gánh chịu bởi bất kỳ Đại lý nào do việc độc giả sử dụng và/hoặc lạm dụng cuốn sách này. Cuốn sách này chỉ nhằm mục đích cung cấp thông tin và giáo dục.
 
+KẾT QUẢ HIỆU SUẤT GIẢ ĐỊNH CÓ NHIỀU HẠN CHẾ TỰ NHIÊN, MỘT TRONG SỐ ĐÓ ĐƯỢC MÔ TẢ DƯỚI ĐÂY. KHÔNG CÓ SỰ KHẲNG ĐỊNH NÀO RẰNG BẤT KỲ DOANH NGHIỆP NÀO SẼ HOẶC CÓ KHẢ NĂNG ĐẠT ĐƯỢC LỢI NHUẬN HOẶC THUA LỖ GIỐNG NHƯ NHỮNG GÌ ĐƯỢC TRÌNH BÀY HOẶC MÔ TẢ. TRÊN THỰC TẾ, THƯỜNG CÓ NHỮNG SỰ KHÁC BIỆT RÕ RỆT GIỮA KẾT QUẢ HIỆU SUẤT GIẢ ĐỊNH VÀ KẾT QUẢ THỰC TẾ MÀ MỘT DOANH NGHIỆP CỤ THỂ ĐẠT ĐƯỢC SAU ĐÓ. MỘT TRONG NHỮNG HẠN CHẾ CỦA KẾT QUẢ GIẢ ĐỊNH LÀ CHÚNG THƯỜNG ĐƯỢC CHUẨN BỊ VỚI LỢI THẾ CỦA SỰ NHÌN LẠI (`HINDSIGHT`). NGOÀI RA, MÔ HÌNH KINH DOANH GIẢ ĐỊNH KHÔNG KÈM THEO RỦI RO TÀI CHÍNH, VÀ KHÔNG CÓ BẢN GHI KINH DOANH GIẢ ĐỊNH NÀO CÓ THỂ TÍNH TOÁN HOÀN TOÀN TÁC ĐỘNG CỦA RỦI RO TÀI CHÍNH CŨNG NHƯ CÁC RỦI RO KHÁC TRONG KINH DOANH THỰC TẾ. VÍ DỤ, KHẢ NĂNG CHỊU ĐỰNG THUA LỖ HOẶC KIÊN TRÌ VỚI MỘT CHIẾN LƯỢC KINH DOANH CỤ THỂ BẤT CHẤP THUA LỖ LÀ NHỮNG YẾU TỐ QUAN TRỌNG CÓ THỂ ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ KINH DOANH THỰC TẾ. CÒN VÔ SỐ YẾU TỐ KHÁC LIÊN QUAN ĐẾN THỊ TRƯỜNG NÓI CHUNG HOẶC VIỆC TRIỂN KHAI MỘT CHƯƠNG TRÌNH KINH DOANH CỤ THỂ, MÀ KHÔNG THỂ TÍNH TOÁN ĐẦY ĐỦ KHI CHUẨN BỊ CÁC HIỆU SUẤT GIẢ ĐỊNH. Khi được sử dụng trong tài liệu này, “cuốn sách” có nghĩa là cuốn sách này, nội dung của nó và tất cả thông tin cũng như ý tưởng có bên trong đó.
 
+Việc sao chép hoặc dịch bất kỳ phần nào của tác phẩm này vượt quá giới hạn cho phép theo Mục 107 hoặc 108 của Đạo luật Bản quyền Hoa Kỳ năm 1976 mà không có sự cho phép của chủ sở hữu bản quyền là hành vi vi phạm pháp luật. Acquisition.com®, logo của hãng, và $100M® đều là các nhãn hiệu đã đăng ký của Bumble IP, LLC và được sử dụng theo giấy phép giới hạn bởi Acquisition.com, LLC. Mọi quyền được bảo lưu, bao gồm cả quyền khai thác văn bản, dữ liệu và đào tạo trí tuệ nhân tạo hoặc các công nghệ tương tự.
 
-# **Nguyên tắc Chỉ đạo** 
+## **Nguyên Tắc Chỉ Đạo**
 
-_“Rủi ro đến từ việc bạn không biết mình đang làm gì.” - Warren Buffett_ 
-_“Quan trọng hơn ý chí chiến thắng, chính là ý chí chuẩn bị.” - Charlie Munger_ 
+> _“Rủi ro đến từ việc bạn không biết mình đang làm gì.”_ — Warren Buffett  
+> _“Quan trọng hơn ý chí chiến thắng, chính là ý chí chuẩn bị.”_ — Charlie Munger
 
-## **Đôi Lời Nhắn Gửi** 
+## **Đôi Lời Nhắn Gửi**
 
-#### **LEILA:** 
+### **LEILA:**
 
-Em đã viết lời đề tặng này cách đây bảy năm trong cuốn sách đầu tay của anh… 
+Anh đã viết lời đề tặng này cách đây bảy năm trong cuốn sách đầu tay của mình…
 
-_Em muốn cảm ơn người bạn đời, người đồng hành sống chết cùng anh, Leila. Em đã tìm thấy anh ở thời điểm tồi tệ nhất, và em đã chiến đấu bên cạnh anh sát vai từ đó đến nay. Em nói rằng em sẵn sàng ngủ với anh dưới gầm cầu nếu cơ sự phải thế, và anh chưa bao giờ quên điều đó. Em vẫn hiên ngang đứng vững khi mọi thứ xung quanh anh sụp đổ. Anh sẵn sàng ra trận cùng em. Anh sẵn sàng hy sinh vì em. Nếu thế giới là một cơn cuồng phong, đứng bên em giống như đang ở tâm bão, điềm tĩnh quan sát giông tố hoành hành quanh ta. Không ai khác mà anh muốn có bên cạnh để chiến đấu với những trận chiến phía trước. Ở bên em khiến những vì sao dường như trong tầm với. Chúc cho chúng ta một cuộc đời tràn ngập những điều bất khả thi._ 
+> _Anh muốn cảm ơn người bạn đời, người đồng hành sống chết cùng anh, Leila. Em đã tìm thấy anh ở thời điểm tồi tệ nhất, và em đã sát cánh chiến đấu bên anh kể từ đó đến nay. Em nói rằng em sẵn sàng ngủ cùng anh dưới gầm cầu nếu cơ sự phải thế, và anh chưa bao giờ quên điều đó. Em vẫn hiên ngang đứng vững khi mọi thứ xung quanh anh sụp đổ. Anh sẵn sàng ra trận cùng em. Anh sẵn sàng chết vì em. Nếu thế giới là một cơn cuồng phong, đứng bên em giống như đang ở tâm bão, điềm tĩnh quan sát giông tố gào thét quanh ta. Không ai khác mà anh muốn có bên cạnh để chiến đấu với những trận chiến phía trước. Ở bên em khiến những vì sao dường như trong tầm với. Chúc cho chúng ta một cuộc đời tràn ngập những điều bất khả thi._
 
-Và bảy năm sau… chẳng có gì thay đổi cả. 
+Và bảy năm sau… chẳng có gì thay đổi cả.
 
-#### **TREVOR:** **_Sắt mài sắt, người làm sắc mặt người. Châm Ngôn 27:17_** 
+### **TREVOR:** **_Sắt mài sắt, người làm sắc mặt người. — Châm Ngôn 27:17_**
 
-Thật hiếm có và tuyệt vời làm sao khi có người đàn ông thông minh nhất mà bạn từng gặp gọi bạn là bạn. Nếu sự dốt nát là cái ác duy nhất, và tri thức là điều thiện duy nhất, thì anh bạn của tôi ơi, anh chính là một lực lượng của điều thiện. Thế giới này tốt đẹp hơn vì có anh ở trong đó. Và tôi sẽ chiến đấu để duy trì điều đó. Cuộc đời tôi sẽ không còn như trước nếu thiếu anh. Tôi sẽ không thể là chính tôi nếu không có anh. Tôi nghi ngờ liệu mình có bao giờ có thể đền đáp ân huệ mà anh đã ban cho tôi bằng cách hiện diện trong cuộc đời tôi hay không. Nhưng tôi sẽ sống để cố gắng làm điều đó. Cảm ơn anh vì đã trao cho tôi một món quà vượt xa những gì một đoạn văn ở đầu sách có thể đền đáp. Chúng ta sẽ đặt viên gạch của mình vào bức tường chung. Nâng ly chúc cho tình bạn trăm năm có một. Philia. 
+Thật hiếm có và tuyệt vời biết bao khi có người đàn ông thông minh nhất bạn từng gặp gọi mình là bạn. Nếu sự ngu dốt là cái ác đích thực duy nhất, và tri thức là điều thiện đích thực duy nhất, thì anh bạn của tôi ơi, bạn chính là một lực lượng của điều thiện. Thế giới này tốt đẹp hơn vì có bạn ở trong đó. Và tôi sẽ chiến đấu để giữ mãi điều đó. Cuộc đời tôi sẽ chẳng còn như trước nếu thiếu bạn. Tôi cũng sẽ không thể là chính tôi nếu không có bạn. Tôi nghi ngờ liệu mình có bao giờ đền đáp nổi ân huệ bạn trao cho tôi chỉ bằng việc hiện diện trong đời tôi hay không. Nhưng tôi sẽ sống để cố gắng làm điều đó. Cảm ơn bạn vì đã trao cho tôi một món quà vượt xa những gì một đoạn văn ở đầu sách có thể đền đáp. Chúng ta sẽ đặt viên gạch của mình vào bức tường chung. Nâng ly chúc cho tình bạn trăm năm có một. *Philia.*
 
-## **Mục Lục** 
+# **Mục Lục**
 
-**<u>Bắt Đầu Từ Đây</u>** 
+- **Bắt Đầu Từ Đây**
+- **Phần I: Mô Hình Kiếm Tiền (`Money Model`) Là Gì?**
+  - Bốn loại `Offer` tạo nên `Money Model`
+- **Phần II: `Attraction Offers` (Ưu Đãi Thu Hút)**
+  - Hoàn tiền nếu đạt mục tiêu (`Win Your Money Back`)
+  - Chương trình tặng quà (`Giveaways`)
+  - Ưu đãi mồi nhử (`Decoy Offer`)
+  - Mua X tặng Y miễn phí (`Buy X Get Y Free`)
+  - Trả ít hơn ngay bây giờ hoặc trả nhiều hơn sau (`Pay Less Now or Pay More Later`)
+  - Ưu đãi thiện chí miễn phí (`Free Goodwill Offer`)
+  - Kết luận `Attraction Offers`
+- **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
+  - `Upsell` cổ điển (`The Classic Upsell`)
+  - `Upsell` dạng thực đơn (`Menu Upsell`)
+  - `Upsell` mỏ neo (`Anchor Upsell`)
+  - `Upsell` chuyển đổi (`Rollover Upsell`)
+  - Kết luận `Upsell Offers`
+- **Phần IV: `Downsell Offers` (Ưu Đãi Hạ Cấp)**
+  - `Downsell` trả góp (`Payment Plan Downsells`)
+  - Dùng thử kèm điều kiện phạt (`Trial With Penalty`)
+  - Cắt giảm tính năng (`Feature Downsells`)
+  - Kết luận `Downsell Offers`
+- **Phần V: `Continuity Offers` (Ưu Đãi Định Kỳ)**
+  - Ưu đãi quà tặng kèm định kỳ (`Continuity Bonus Offers`)
+  - Ưu đãi giảm giá định kỳ (`Continuity Discount Offers`)
+  - Ưu đãi miễn phí khởi tạo (`Waived Fee Offer`)
+  - Kết luận `Continuity Offers`
+- **Phần VI: Xây Dựng Mô Hình Kiếm Tiền (`Money Model`) Của Riêng Bạn**
+- **Mười Năm Trong Mười Phút (`Ten Years In Ten Minutes`)**
+  - Suy nghĩ cuối cùng (`Final Thoughts`)
+  - Quà tặng miễn phí (`Free Goodies`)
 
-#### **<u>Phần I: Mô Hình Kiếm Tiền (Money Model) Là Gì?</u>** <u>Bốn Loại Core Offer Tạo Nên Mô Hình Kiếm Tiền</u> 
+---
 
-#### **<u>Phần II: Phễu Thu Hút (Attraction Offers)</u>** 
+## **BẮT ĐẦU TỪ ĐÂY**
 
-<u>Quà Tặng Hoàn Tiền (Win Your Money Back Giveaways)</u> 
-<u>Ưu Lựa Chọn Đánh Lạc Hướng (Decoy Offer)</u> 
-<u>Mua X Tặng Y Miễn Phí (Buy X Get Y Free)</u> 
-<u>Dùng Trước Trả Sau Hoặc Trả Nhiều Hơn Sau (Pay Less Now or Pay More Later)</u> 
-<u>Ưu Đãi Thiện Chí Miễn Phí (Free Goodwill Offer)</u> 
-<u>Tổng Kết Về Phễu Thu Hút (Attraction Offers Conclusion)</u> 
+> _“Thế giới bẻ gãy tất cả chúng ta, và sau đó, nhiều người trở nên mạnh mẽ hơn ở những vết nứt.”_ — Ernest Hemingway
 
-#### **<u>Phần III: Phễu Bán Thêm (Upsell Offers)</u>** 
-
-<u>Menu Bán Thêm Kinh Điển (The Classic Upsell Menu)</u> 
-<u>Mỏ Neo Bán Thêm (Upsell Anchor)</u> 
-<u>Bán Thêm Chuyển Tiếp (Upsell Rollover Upsell)</u> 
-<u>Tổng Kết Về Phễu Bán Thêm (Upsell Offers Conclusion)</u> 
-
-#### **<u>Phần IV: Phễu Bán Hạ (Downsell Offers)</u>** 
-
-<u>Phễu Bán Hạ Kế Hoạch Thanh Toán (Payment Plan Downsells)</u> 
-<u>Phễu Bán Hạ Dùng Thử Kèm Hình Phạt (Trial With Penalty Feature Downsells)</u> 
-<u>Tổng Kết Về Phễu Bán Hạ (Downsell Offers Conclusion)</u> 
-
-**<u>Phần V: Phễu Định Kỳ (Continuity Offers)</u>** 
-<u>Ưu Đãi Thưởng Định Kỳ (Continuity Bonus Offers)</u> 
-<u>Ưu Đãi Giảm Giá Định Kỳ (Continuity Discount Offers)</u> 
-<u>Ưu Đãi Miễn Phí Phí (Waived Fee Offer)</u> 
-<u>Tổng Kết Về Phễu Định Kỳ (Continuity Offers Conclusion)</u> 
-
-#### **<u>Phần VI: Xây Dựng Mô Hình Kiếm Tiền Của Riêng Bạn (Make Your Money Model)</u>** 
-
-#### <u>Mười Năm Trong Mười Phút (Ten Years In Ten Minutes)</u> 
-
-<u>Suy Nghĩ Cuối Cùng (Final Thoughts)</u> 
-<u>Quà Tặng Miễn Phí (Free Goodies)</u>
-
-# **BẮT ĐẦU TỪ ĐÂY** 
-
-_Thế giới bẻ gãy tất cả chúng ta, và sau đó, nhiều người trở nên mạnh mẽ hơn ở những vết nứt._ — Ernest Hemingway
-
+![Nơi tôi từng ngủ ở phòng tập đầu tiên: căn phòng bê tông của tôi](../assets/images/100m-money-models/00-00-02.png)
 
 _Nơi tôi từng ngủ ở phòng tập đầu tiên: “căn phòng bê tông” của tôi._
 
-Tôi trân trân nhìn lên trần nhà trong bóng tối, cô độc. Tôi chẳng thể dựa dẫm vào ai. Kể lại nghe thì có vẻ ngầu đấy, nhưng thực tế thì không hề. Tôi sợ hãi tột cùng.
+Tôi trân trân nhìn lên trần nhà trong bóng tối, cô độc. Tôi chẳng có ai để nương tựa. Kể lại nghe thì có vẻ ngầu đấy, nhưng thực tế thì không hề. Tôi sợ hãi tột cùng.
 
-Tôi chống lại ý nguyện của cha. Tôi bỏ dở trường kinh doanh. Tôi ném hết số tiền tiết kiệm vào đây. Tất cả những người tôi trân trọng đều khuyên can. Tôi chính là gã ngốc từ bỏ một tương lai rực rỡ để đâm đầu vào ngõ cụt.
+Tôi đã chống lại ý nguyện của cha. Tôi bỏ dở trường kinh doanh. Tôi dốc sạch số tiền tiết kiệm. Tất cả những người tôi quý trọng đều khuyên can. Tôi chính là gã ngốc đã từ bỏ một sự nghiệp ngon ăn.
 
-Tôi cứ nghĩ mình sẽ thích thú với cảm giác vươn lên nghịch cảnh. Nhưng đời không như là mơ… Mọi thứ ập đến nhanh khủng khiếp.
+Tôi cứ nghĩ mình sẽ háo hức với cảm giác vượt khó. Nhưng đời ập đến… _rất nhanh_.
 
-Lũ trẻ quậy phá suốt đêm ở bãi đậu xe ngay trên trần nhà tôi. Chúng đua xe gầm rú qua mấy thanh phân cách bằng thép. Âm thanh đó dội lại trong căn phòng bê tông của tôi chẳng khác nào tiếng súng nổ. Và vừa lúc tôi thiu thiu chợp mắt, một tiếng _đoàng-đoàng đoàng-đoàng_ khác lại giật mình đánh thức tôi dậy.
+Lũ trẻ tụ tập tiệc tùng suốt đêm ở bãi đậu xe ngay trên đầu tôi. Chúng đua xe phóng qua mấy thanh chắn bằng thép. Âm thanh dội lại trong căn phòng bê tông của tôi nghe chẳng khác nào tiếng súng nổ. Và vừa lúc tôi bắt đầu thiếp đi, một tràng _đoàng-đoàng đoàng-đoàng_ khác lại làm tôi giật bắn mình tỉnh giấc.
 
-Cuối cùng, tôi từ bỏ ý định ngủ vào ban đêm. Tôi đành tranh thủ chợp mắt vào giữa trưa—ngay trong kho chứa đồ. Rồi đến tận nửa đêm, tôi lại cắm cổ làm việc. _Tôi buộc phải kiếm ra tiền._
+Cuối cùng, tôi bỏ cuộc với chuyện ngủ ban đêm. Tôi đành tranh thủ chợp mắt vào giữa trưa — ngay trong tủ chứa đồ. Rồi khi đêm xuống, tôi cặm cụi làm việc. _Tôi buộc phải kiếm ra tiền._
 
-Phòng tập của tôi nằm đối diện một khu cho thuê kho lạnh và nhà kho tự quản quy mô lớn. Chủ nhân của nó trở thành một trong số ít hội viên của tôi… đơn giản là vì tiện đường. Vài tuần sau khi gia nhập, anh ta kéo tôi ra một góc sau buổi tập. 
+![Minh họa câu chuyện người chủ kho tự quản](../assets/images/100m-money-models/00-00-03.png)
 
-“Tôi có nhẩm tính lại vài con số,” anh ta nói, “Trông cậu có vẻ đang vật lộn nhỉ.” Tôi cố giấu đi vẻ ngượng ngùng nhưng bất thành. “Thôi được rồi cậu nhóc. Ngày mai chúng ta đi ăn sáng nhé.” Tôi chần chừ, nghĩ ngay đến số dư trong tài khoản ngân hàng. Chưa kịp trả lời, anh ta đã bồi thêm: “...đừng lo. Tôi mời.” Nhẹ cả người.
+Phòng tập của tôi nằm đối diện một khu cho thuê kho tự quản quy mô lớn. Ông chủ của nó trở thành một trong số ít hội viên của tôi… chỉ vì tiện đường. Vài tuần sau khi đăng ký, ông ấy kéo tôi sang một bên sau buổi tập.
 
-Sáng hôm sau, chúng tôi gặp nhau ở quán ăn quen thuộc lúc tầm 5 giờ sáng.
+“Tôi có nhẩm tính vài con số,” ông ấy nói. “Trông cậu có vẻ đang vật lộn đấy.”
 
-- Khi người phục vụ mang cà phê ra, anh ta hỏi: “Cậu còn bao nhiêu thời gian để sống?”
-- “Hả?”
-- “Cậu còn để dành được bao nhiêu tiền mặt?”
-- “Khoảng năm nghìn đô.”
-- “Số tiền đó cho cậu trụ được bao lâu trước khi cạn sạch?”
-- Tôi trầm ngâm suy nghĩ một lát. “Khoảng một tháng.”
-- “C căng đấy. Cậu đang kiếm khách hàng bằng cách nào?”
-- “Em đang chạy gói ưu đãi sáu tuần giá 39 đô trên một trang web giảm giá.”
-- “Cậu kiếm được bao nhiêu khách từ đó rồi?”
-- “Bốn người.”
-- “Xem ra cậu đang vướng phải một rắc rối… cần phải giải quyết ngay lập tức… và thật nhanh.” Anh ta để câu nói ngấm dần vào tôi. Sau đó, tôi thấy một nụ cười ranh mãnh nở trên môi anh ta. “Để tôi hỏi cậu một câu nhé… _Một tháng thuê kho miễn phí tốn bao nhiêu tiền?_”
-- Tôi nhún vai… “Ờ, thì không đồng chứ gì?”
+Tôi cố giấu vẻ ngượng ngùng nhưng thất bại hoàn toàn.
 
-Nhận thấy vẻ mặt ngơ ngác của tôi, anh ta nói tiếp: “Thôi được rồi, đi một vòng với tôi đi. Tôi sẽ giải thích tại cơ sở của tôi.”
+“Thôi được rồi cậu nhóc. Sáng mai đi ăn sáng với tôi nhé.”
 
-Ngay khi chúng tôi bước vào, cô nhân viên lễ tân chào đón: “Chào buổi sáng các sáu!”
+Tôi chần chừ, đầu óc lập tức nghĩ đến số dư tài khoản ngân hàng. Chưa kịp mở lời, ông ấy đã bồi thêm: “…đừng lo. Tôi bao.” Nhẹ cả người.
 
-- “Chào buổi sáng, Judy. _Một tháng thuê kho miễn phí tốn bao nhiêu tiền?_” 
-- “Thưa sếp, 127 đô ạ,” cô ấy đáp gọn lỏn với vẻ vui vẻ.
+Sáng hôm sau, chúng tôi gặp nhau tại quán ăn địa phương lúc khoảng 5 giờ sáng.
 
-Anh ta mỉm cười rồi quay sang tôi. “Muốn biết bí quyết không?” Tôi gật đầu. Anh ta dẫn tôi qua văn phòng và đi dọc theo dãy nhà kho được sơn mới tinh. “Thế này nhé, chúng tôi quảng cáo tháng đầu tiên miễn phí, _và đúng là miễn phí thật_. Nhưng thứ đầu tiên cậu cần sau khi thuê một kho chứa đồ là gì?”
+Khi cô phục vụ mang cà phê ra, ông ấy hỏi: “Cậu còn bao nhiêu thời gian để sống?”
 
-- “Em chịu.”
-- “Chuẩn luôn. Chẳng ai biết cả. Trừ tôi—và tôi giúp họ việc đó. Gợi ý nhé…” Anh ta chỉ tay về phía ổ khóa trên cửa. “Đúng rồi… một chiếc khóa!”
+“Hả?”
 
-“Ờ mà không phải mấy thứ ổ khóa lỏng lẻo đám trẻ con hay dùng cho tủ đồ đâu nhé. Mấy loại đó vừa vặn thế nào được. Hơn nữa, bất kỳ tên trộm vặt nào dùng kìm cộng lực cũng có thể cắt đứt trong một nốt nhạc… nhưng mấy ‘em hàng khủng’ này thì không.” Anh ta vỗ nhẹ vào ổ khóa để nhấn mạnh.
+“Cậu còn để dành được bao nhiêu tiền mặt?”
 
-“Ghê vậy sao. Kiếm đâu ra mấy loại này thế?”
+“Khoảng $5,000.”
 
-“Hỏi hay lắm. _Tôi có cả một kho chứa đầy mấy món này đây._ Lấy ngay hôm nay chỉ với 47 đô thôi.”
+“Số đó cho cậu trụ được bao lâu trước khi cạn sạch?”
 
-“Okay, okay… em hiểu rồi. Họ vào vì tháng miễn phí nhưng kho chứa đồ có ích gì nếu không khóa lại được cơ chứ?”
+Tôi ngẫm nghĩ một lát. “Khoảng một tháng.”
 
-- “Chính xác,” anh ta nói.
-- “Em hiểu rồi, vậy 80 đô còn lại từ đâu ra?”
-- “Trí nhớ tốt đấy. Thế, cậu còn muốn gì nữa nào?” Tôi nhún vai.
+“Căng đấy. Cậu đang kiếm khách hàng bằng cách nào?”
 
-“À, nếu cậu có _đồ đạc_ cần cất giữ. Cậu sẽ cần _thùng carton_ để đóng gói chứ gì! Nhưng đừng lo. Chúng tôi có đủ các loại thùng với muôn hình vạn trạng phù hợp với mọi nhu cầu. Chúng tôi còn bán cả băng keo, nhãn dán và bút đánh dấu chuyên dụng để đảm bảo cậu biết chính xác trong mỗi thùng đựng gì và để ở đâu. Tiện lợi vô cùng.”
+“Em đang chạy gói ưu đãi 6 tuần giá $39 trên một trang web giảm giá.”
 
-- “Ờ há, nghe hợp lý phết.”
-- “Thế cậu còn cần gì nữa?”
-- “Em không biết nữa… người giúp chuyển đồ chăng?”
+“Cậu kiếm được bao nhiêu khách rồi?”
 
-“Đúng! Thực tế thì chúng tôi không cung cấp dịch vụ chuyển nhà trọn gói. Nhưng chúng tôi có mối quan hệ **affiliate** với một công ty vận chuyển địa phương và nhận hoa hồng chéo (**kickback**). Còn nếu cậu muốn tự mình chuyển tất cả mọi thứ, thì cũng quá tuyệt. Chúng tôi có sẵn xe đẩy, xe kéo tay, dây chằng và các dụng cụ hữu ích khác… _nhưng có tính phí_ nhé. Suy cho cùng, việc gì phải mua đống đồ dùng xong chỉ vứt xó một lần? Phí phạm thế chứ lị!”
+“Bốn người.”
 
-- “Ừ nhỉ, em không nghĩ đến chuyện đó.”
-- “Thế cậu còn muốn gì nữa nào?”
-- “Ờ, em chịu thật đấy.”
+“Xem ra cậu đang có một vấn đề… cần phải giải quyết… thật nhanh.” Ông ấy để câu nói ngấm dần. Rồi một nụ cười ranh mãnh nở trên môi ông. “Để tôi hỏi cậu một câu… _Một tháng thuê kho miễn phí tốn bao nhiêu tiền?_”
 
-“Thế này nhé, những thứ cậu đem cất giữ đều có giá trị, đúng không? Ít nhất là có giá trị với cậu theo một cách nào đó. Ý tôi là, nếu nó vô giá trị, cậu đã tống thẳng ra bãi rác rồi! Cho nên… cậu sẽ cần mua một chút bảo hiểm đề phòng trường hợp rủi ro xảy ra. Nói nhỏ nghe, tôi đã tặng sẵn 500 đô bảo hiểm miễn phí cho mọi khách hàng rồi. Nhưng nếu cậu sở hữu một trong những chiếc khóa đặc biệt _chỉ tôi mới bán_, tôi sẽ nâng mức bồi thường lên tới 100.000 đô, mà chỉ với _thêm_ 10 đô mỗi tháng thôi.” Anh ta ưỡn ngực đầy tự hào.
+Tôi nhún vai… “Ờ, chẳng tốn đồng nào?”
 
-“Ái chà. Tính ra toàn bộ vị chi là 127 đô hả anh?”
+Nhìn vẻ mặt ngơ ngác của tôi, ông ấy nói: “Được rồi, đi một chuyến nhé. Tôi sẽ giải thích tại cơ sở của tôi.”
 
-- “Chuẩn. Nhưng chưa hết đâu nhé. Cậu biết điều gì thường hay xảy ra không?” Bắt nhịp được lối chơi của anh ta, tôi hùa theo. “Chịu đấy, chuyện gì cơ anh?”
+Ngay khi chúng tôi bước vào, cô nhân viên lễ tân niềm nở chào: “Chào buổi sáng hai anh!”
 
-“Ai cũng mang theo nhiều đồ đạc hơn họ tưởng. Và họ _luôn luôn_ thuê nhầm một cái kho quá nhỏ! Trên thực tế, chuyện này xảy ra như cơm bữa nên chúng tôi _luôn luôn_ chào bán một kích cỡ lớn hơn kế tiếp. Họ vừa có đủ không gian cần thiết, mà chúng tôi lại bỏ túi thêm vài đồng. Quá đẹp đôi cho cả đôi bên.”
+“Chào buổi sáng, Judy. _Một tháng thuê kho miễn phí tốn bao nhiêu tiền?_”
 
-- “Wow. Đỉnh thật đấy. Em mù tịt mấy vụ này.”
-- “Tất nhiên rồi. Sao mà cậu biết được.”
-- “Cũng phải. Nhưng làm thế nào em áp dụng mấy chiêu này để vực dậy phòng tập của mình đây?”
+“$127 thưa sếp,” cô ấy vui vẻ đáp gọn lỏn.
 
-“Ừm. Tôi chơi cái ‘trò chơi’ này từ hồi cậu còn chưa ra đời. Và khi cậu đã ngộ ra cách kiếm tiền từ một mô hình kinh doanh, ý tôi là thực sự hiểu thấu đáo ấy, cậu sẽ nhìn thấy cơ hội hái ra tiền ở bất kỳ ngành nghề nào. Chỉ có một điều chắc chắn là: Càng chơi lâu, cậu càng vỡ ra nhiều bài học.”
+Ông ấy mỉm cười rồi quay sang tôi. “Muốn biết làm thế nào không?” Tôi gật đầu. Ông dẫn tôi đi qua văn phòng rồi dọc theo một dãy kho mới sơn tinh tươm.
 
-- “Wow, vậy anh thâu tóm chỗ này được 23 năm rồi á?”
-- “Chỗ này thì không. Đây là một trong những cơ sở mới của tôi thôi.”
-- “Anh có nhiều hơn một cơ sở á?”
-- _“Tôi có 27 cơ sở.”_
-- “Ối… vãi chưởng.” Tôi thấy mình bỗng bé như con kiến.
-- “Thôi, tôi phải làm việc tiếp đây. Cậu tự tìm đường ra được chứ?”
-- “Vâng,” tôi cười trừ. “Em nghĩ mình qua nổi bên kia đường.”
+“Thế này nhé, chúng tôi quảng cáo tháng đầu tiên miễn phí, _và đúng là miễn phí thật_. Nhưng thứ đầu tiên cậu cần sau khi có một kho chứa đồ là gì?”
 
-_2,5 năm sau. . ._
+“Em chịu.”
 
-Lúc này tôi đã sở hữu sáu phòng tập. Tôi đã lên một nấc thang mới. Và tôi muốn bứt phá lên tầm cao hơn nữa. Thế là tôi chi hẳn 25.000 đô để mua một tiếng đồng hồ tư vấn từ một chuyên gia marketing đình đám. Tôi chưa từng nói chuyện với anh ta trước đó. Nhưng tôi nắm rõ mọi chiến lược của anh ta như lòng bàn tay. Tôi chỉ ôm một mục tiêu duy nhất cho cuộc gọi này—nhờ anh ta giúp tôi scale-up hệ thống phòng tập của mình.
+“Đúng thế. Chẳng ai biết cả. Nhưng tôi biết — và tôi giúp họ việc đó. Gợi ý nhé…” Ông ấy chỉ tay về phía ổ khóa trên cửa.
 
-Sau màn chào hỏi ngắn gọn, chúng tôi đi thẳng vào vấn đề.
+“Đúng rồi… một ổ khóa!”
 
-- “…vậy đấy, đó là cách tôi khai trương các phòng tập với 100% công suất ngay từ ngày đầu tiên. Tôi đặt cọc 3.000 đô tiền thuê mặt bằng và chạy **Paid Ads** trong vài ngày ngắn ngủi. Tôi chốt sales khách hàng ngay trong một tòa nhà trống hoác. Sau đó, dòng tiền từ những người đăng ký đó được bơm ngược lại để chạy thêm quảng cáo, mua sắm trang thiết bị, sơn sửa, lát sàn, đồ nội thất, làm biển hiệu, và bất cứ thứ gì cơ sở đó còn thiếu. Cứ làm theo cách này, tôi đã nhân bản một cơ sở mới cứ sau mỗi sáu tháng mà không hề dính một đồng nợ nào.”
+“Ừ, mà không phải mấy loại ổ khóa lỏng lẻo đám trẻ dùng cho tủ đồ đâu. Mấy thứ đó không vừa nổi đâu. Với lại, tên trộm nào cầm kìm cộng lực cũng cắt được trong một giây… còn mấy ‘con hàng khủng’ này thì không.” Ông ấy gõ nhẹ vào ổ khóa để nhấn mạnh.
 
-```markdown
-   - “Ồ—đỉnh thế! Giải thích chi tiết hơn cho tôi nghe chút được không?”
+“Ghê vậy. Anh kiếm đâu ra loại này thế?”
 
-Doμπh nghiệp của anh ta đang kiếm tới một triệu đô-la mỗi tháng. Con số đó khiến tôi choáng váng. *Và hắn ta lại muốn nghe mình - một thằng nhãi - chia sẻ cách chạy quảng cáo ư?* Tôi phổng mũi tự hào.
+“Hỏi hay lắm. _Tôi có cả một kho chất đầy mấy thứ này._ Về tay cậu hôm nay chỉ với $47 thôi.”
 
-“Tôi chạy quảng cáo Thử Thách 6 Tuần Miễn Phí (Free 6 Week Challenge) cho đến khi kiếm được khoảng 20 **leads** mỗi ngày,” tôi đáp.
+“Okay, okay… em hiểu rồi. Họ vào vì tháng miễn phí, nhưng kho chứa đồ có ích gì nếu không khóa lại được chứ?”
+
+“Chính xác,” ông ấy đáp.
+
+“Em hiểu rồi, vậy $80 còn lại từ đâu ra?”
+
+“Trí nhớ tốt đấy. Thế, cậu còn cần gì nữa?” Tôi nhún vai.
+
+“Nếu cậu có _đồ đạc_ cần cất giữ, cậu sẽ cần _thùng carton_ để đựng chứ! Nhưng đừng lo. Chúng tôi có đủ loại thùng với mọi hình dáng và kích cỡ cho mọi nhu cầu lưu trữ. Chúng tôi còn bán cả băng keo, nhãn dán và bút lông chuyên dụng để đảm bảo cậu biết chính xác thứ gì nằm trong thùng nào và đặt ở đâu. Siêu tiện lợi.”
+
+“À ha. Hợp lý quá.”
+
+“Thế cậu còn cần gì nữa?”
+
+“Em không biết nữa… người giúp chuyển đồ chăng?”
+
+“Đúng rồi! Chúng tôi không trực tiếp cung cấp dịch vụ chuyển nhà. Nhưng chúng tôi có quan hệ đối tác liên kết (`Affiliate`) với một công ty vận chuyển địa phương và nhận hoa hồng. Còn nếu cậu muốn tự chuyển hết đồ đạc thì cũng chẳng sao. Chúng tôi có sẵn xe đẩy, xe kéo tay, dây chằng và các dụng cụ hữu ích khác… _có tính phí_. Suy cho cùng, việc gì phải mua cả đống đồ chỉ dùng đúng một lần? Phí phạm quá!”
+
+“Ờ đúng nhỉ, em chưa nghĩ tới điều đó.”
+
+“Thế cậu còn cần gì nữa?”
+
+“Ờ, em chịu thật đấy.”
+
+“Thế này nhé, thứ cậu đem cất giữ đều có giá trị, đúng không? Ít nhất là có giá trị với cậu theo một cách nào đó. Ý tôi là, nếu vô giá trị thì cậu đã quăng ra bãi rác rồi! Nên… cậu sẽ muốn có bảo hiểm phòng khi có chuyện không may. Tôi đã tặng sẵn $500 bảo hiểm miễn phí cho mọi khách hàng rồi. Nhưng nếu cậu mua loại khóa đặc biệt _chỉ tôi mới bán_, tôi sẽ nâng mức bảo hiểm lên tới $100,000, chỉ với _thêm_ $10 mỗi tháng.” Ông ấy ưỡn ngực đầy tự hào.
+
+“Ái chà. Tất cả cộng lại thành $127 hả anh?”
+
+“Đúng. Nhưng chưa hết đâu nhé. Cậu biết chuyện gì lúc nào cũng xảy ra không?” Bắt nhịp được cuộc chơi rồi, tôi hùa theo: “Em chịu, chuyện gì vậy anh?”
+
+“Ai cũng có nhiều đồ hơn họ tưởng. Và họ _luôn luôn_ thuê một cái kho quá nhỏ! Thực ra chuyện đó xảy ra thường xuyên đến mức chúng tôi _luôn luôn_ chào mời họ nâng lên kích cỡ kế tiếp. Họ có đủ không gian cần thiết, còn chúng tôi bỏ túi thêm vài đồng. Đôi bên cùng có lợi.”
+
+“Wow. Hay thật đấy. Em chẳng biết gì về mấy thứ này cả.”
+
+“Tất nhiên rồi. Sao mà cậu biết được?”
+
+“Cũng phải. Nhưng làm sao em dùng mấy thứ này để phát triển phòng tập của mình đây?”
+
+“Ừ. Tôi chơi trò chơi này lâu bằng cả tuổi đời của cậu rồi. Và khi cậu đã thật sự ngộ ra cách kiếm tiền trong một ngành kinh doanh — ý tôi là ngộ ra thực sự ấy — cậu sẽ nhìn thấy cách kiếm tiền ở bất kỳ ngành nào. Có một điều chắc chắn là: càng chơi lâu, cậu càng học được nhiều.”
+
+“Wow, vậy anh mở chỗ này được 23 năm rồi à?”
+
+“Chỗ này thì không. Đây là một trong những cơ sở mới của tôi thôi.”
+
+“Anh có nhiều hơn một cơ sở sao?”
+
+_“Tôi có 27 cơ sở.”_
+
+“Ôi… chết thật.” Tôi bỗng thấy mình bé lại bằng hai tấc.
+
+“Thôi tôi phải làm việc tiếp đây. Cậu tự biết đường ra chứ?”
+
+“Vâng,” tôi cười trừ. “Em nghĩ mình đi bộ qua nổi bên kia đường.”
+
+***
+
+_2.5 năm sau…_
+
+Lúc này tôi đã sở hữu sáu phòng tập. Tôi đã lên một đẳng cấp mới. Và tôi muốn lên cấp thêm lần nữa. Thế nên tôi chi $25,000 cho một giờ tư vấn với một chuyên gia Marketing lừng danh. Tôi chưa từng nói chuyện với anh ta bao giờ, nhưng thuộc làu mọi tài liệu của anh ta như lòng bàn tay. Tôi chỉ có đúng một mục tiêu cho cuộc gọi này — nhờ anh ta giúp nhân rộng chuỗi phòng tập.
+
+Sau màn chào hỏi ngắn gọn, chúng tôi lao thẳng vào việc.
+
+“…ừ, đấy là cách tôi khai trương mọi phòng tập ở mức tối đa công suất ngay từ ngày đầu tiên. Tôi đặt cọc $3,000 tiền thuê mặt bằng và chạy quảng cáo trả phí (`Paid Ads`) trong vài ngày. Tôi chốt bán khách hàng ngay trong một căn nhà trống. Rồi dòng tiền từ những lượt đăng ký đó được đổ ngược vào quảng cáo thêm, máy móc, sơn sửa, lát sàn, nội thất, biển hiệu và bất cứ thứ gì cơ sở còn thiếu. Cứ làm thế, tôi mở thêm một cơ sở mới sau mỗi sáu tháng mà không mắc một đồng nợ nào.”
+
+“Ồ — đỉnh thật đấy! Kể chi tiết hơn một chút cho tôi nghe được không?”
+
+Doanh nghiệp của anh ta đang kiếm một triệu đô-la mỗi tháng. Những con số đó khiến tôi choáng ngợp. _Và anh ta lại muốn nghe cách tôi chạy quảng cáo ư?_ Tôi nở mũi tự hào.
+
+“Tôi chạy quảng cáo chương trình Thử Thách 6 Tuần Miễn Phí (`Free 6 Week Challenge`) cho đến khi kiếm được khoảng 20 `Leads` mỗi ngày,” tôi nói.
 
 “Hiểu rồi, nói tiếp đi,” anh ta bảo.
 
-“Khoảng một nửa số **leads** đó chịu đến hẹn. Tôi chốt được một nửa số người đến tham gia vào một chương trình trị giá $600. Tịnh tiến lại là khoảng 25% tổng số **leads** ban đầu trở thành khách hàng trả phí. Tôi còn kiếm thêm $80 lợi nhuận mỗi khách hàng từ việc bán thực phẩm bổ sung. Cũng không tệ lắm nhỉ.”
+“Khoảng một nửa số `Leads` đến buổi hẹn. Tôi chốt được một nửa số người đến mua gói trị giá $600. Tức là khoảng 25% số `Leads` trở thành khách hàng trả phí. Tôi còn thu thêm $80 lợi nhuận trên mỗi khách hàng từ việc bán thực phẩm bổ sung. Cũng không tệ lắm nhỉ.”
 
-- “Chuẩn,” anh ta gầm gừ đáp. “Vậy là cậu kiếm được khoảng 680 đô trên mỗi khách hàng trước cả khi 
-- mở cửa phòng tập. Khá phết đấy… nhưng cậu bỏ sót mất một ý rồi.”
+“Công nhận,” anh ta gật gù. “Vậy là cậu kiếm khoảng $680 trên mỗi khách hàng ngay trước cả khi mở cửa. Khá lắm… nhưng cậu bỏ sót một thứ rồi.”
 
-   - “Tôi bỏ sót cái gì cơ?”
+“Tôi bỏ sót gì cơ?”
 
-   - “Chi phí kiếm một **lead** (**CAC**) là bao nhiêu?”
+“Cậu trả bao nhiêu tiền cho mỗi `Lead`?”
 
-- “Ờ… $5.” *Nếu có một sự im lặng đến điếc tai tồn tại trên đời—thì chính là lúc này.* Anh ta lắp bắp một chút, “Thế tức là cậu bỏ vào _một_ đô… và thu về _34 đô_… chỉ trong _48 giờ_ á?”
+“À… $5.”
 
-“Ừ? Thế là ngon hả anh?”
+_Nếu đời tôi từng có một khoảnh khắc im lặng đến điếc tai — thì chính là lúc này._ Anh ta lắp bắp: “Vậy là cậu bỏ vào _một_ đô… và thu về _34 đô_… _chỉ trong 48 giờ?_”
 
-- “Quá khủng khiếp ấy chứ,” anh ta nói. “Cậu còn có sản phẩm ở phần phễu sau (**back-end**) nữa không?”
+“Vâng? Thế là tốt à?”
 
-_Tôi cười toét đến tận mang tai._ “Có chứ! Vài tuần sau, tôi bảo họ có thể quy đổi khoản $600 ban đầu thành điểm tín dụng nếu họ đăng ký thẻ thành viên một năm. Hai phần ba số người đăng ký tiếp tục chuyển đổi thành hội viên dài hạn. Thế là tôi chốt sổ với một phòng tập kín chỗ và $20,000 tiền hội phí hàng tháng… chỉ với vỏn vẹn $3,000 vốn bỏ ra ban đầu. Sau đó thì cứ lặp lại vòng lặp này thôi.”
+“Quá kinh khủng luôn ấy chứ,” anh ta đáp. “Cậu có triển khai gì ở phần cuối phễu (`Back-End`) không?”
 
-- “Khoan đã, cậu làm tất cả những việc này _chỉ trong vòng ba mươi ngày_ á?”
+_Tôi cười toét tận mang tai._ “Có chứ! Vài tuần sau, tôi bảo họ có thể nhận lại $600 dưới dạng điểm tín dụng nếu họ đăng ký thẻ hội viên một năm. Hai phần ba số người đăng ký chuyển đổi thành hội viên dài hạn. Thế là tôi có một phòng tập kín chỗ và $20,000 doanh thu hội viên hàng tháng… chỉ với $3,000 đặt cọc. Sau đó cứ thế lặp lại quy trình thôi.”
 
-- “Chuẩn luôn. Đỉnh không hả anh?”
+“Khoan đã, cậu làm toàn bộ chuyện này _trong ba mươi ngày_ á?”
+
+“Đúng vậy. Ngầu lắm phải không?”
 
 Anh ta lấy tay dụi mắt. “Cậu không nên đi làm chủ phòng tập.”
 
-_Ôi trời._ Tôi cứ tưởng anh ta chuẩn bị khen mình—ai ngờ lại khuyên tôi bỏ nghề? Não tôi quay mòng mòng…
+_Ôi trời._ Tôi cứ tưởng anh ta sắp khen mình — ai ngờ lại bảo tôi nghỉ đi? Đầu óc tôi quay cuồng…
 
-“Alex,” anh ta nói, kéo tôi trở lại thực tại, “cậu đang sở hữu một kỹ năng cấp độ 10 trong một cơ hội chỉ đáng cấp độ 2.”
+“Alex,” anh ta nói, kéo tôi về thực tại, “cậu đang sở hữu một kỹ năng cấp độ 10 trong một cơ hội chỉ ở cấp độ 2.”
 
-_À thì, ít ra hắn không nghĩ mình là kẻ ăn hại._ “Dạ, thế em nên làm gì bây giờ?”
+_À, ít ra anh ta không nghĩ mình kém cỏi._ “Ok, vậy tôi nên làm gì?”
 
-“Cậu không nên quản lý phòng tập nữa. Cậu nên đi dạy cho những chủ phòng tập khác cách làm chính xác những gì cậu vừa kể cho tôi nghe.”
+“Cậu không nên vận hành phòng tập nữa. Cậu nên đi dạy các chủ phòng tập khác làm chính xác những gì cậu vừa kể cho tôi nghe.”
 
-Tôi cực kỳ ghét ý tưởng từ bỏ thứ mà tôi đã mất bao năm trời mới gây dựng được. Nhưng… anh ta kiếm được _nhiều tiền hơn tôi rất nhiều_. Tôi nghĩ bụng, nếu mình phớt lờ lời khuyên này, chẳng khác nào tự đem tiền đi đốt. Thế là, tôi nghe theo lời khuyên của anh ta.
+Tôi ghét cay ghét đắng ý nghĩ phải từ bỏ thứ mình mất bao năm trời gây dựng. Nhưng… anh ta kiếm được _nhiều tiền hơn tôi rất nhiều_. Tôi tự nhủ, nếu phớt lờ lời khuyên này, chẳng khác nào tự tay đốt tiền. Vậy là tôi làm theo lời anh ta.
 
 ***
 
-Trong suốt chín tháng tiếp theo, tôi đóng cửa phòng tập mới mở và bán đứt năm cái còn lại. Điều đó cho phép tôi dồn 100% tâm huyết vào công ty mới: Gym Launch. Trong hai năm tiếp theo, tôi bay khắp nước Mỹ để vực dậy các phòng tập đang bờ vực phá sản. Sau khi cứu sống hơn 30 phòng tập, tôi chuyển sang mô hình nhượng quyền (**licensing**). Tôi không còn phải bay đi trực tiếp nữa. Thay vào đó, tôi giúp họ áp dụng mô hình đã được kiểm chứng của chúng tôi để lấp đầy phòng tập và bùng nổ lợi nhuận. Một thị trường ngách nhỏ bé, nhưng họ đang thực sự _khát_ —thậm chí có người còn khát vốn đến cùng cực. Nhưng ngay khi họ lấp kín phòng tập chỉ trong vòng 30 ngày, họ lại đi khoe với bạn bè. Gym Launch cất cánh như tên lửa. Thật điên rồ.
+Trong chín tháng tiếp theo, tôi đóng cửa phòng tập mới nhất và bán đứt năm cơ sở còn lại. Điều đó cho tôi thời gian dồn toàn lực vào công ty mới: Gym Launch. Suốt hai năm sau đó, tôi bay khắp nước Mỹ để vực dậy các phòng tập đang gặp khó khăn. Rồi sau hơn 30 lần giải cứu thành công, tôi chuyển sang mô hình cấp phép bản quyền (`Licensing`). Tôi không còn trực tiếp bay tới từng nơi nữa. Thay vào đó, tôi giúp họ áp dụng mô hình đã kiểm chứng của chúng tôi để lấp đầy phòng tập và tăng vọt lợi nhuận. Dù là một thị trường nhỏ, nhưng họ đang thực sự _đói khát_ — vài người thậm chí đói theo nghĩa đen. Và một khi đã lấp kín phòng tập trong 30 ngày, họ lại kể cho bạn bè nghe. Gym Launch cất cánh như tên lửa. Điên rồ thực sự.
 
-Trong năm năm tiếp theo, tôi đã bỏ túi hơn $43,000,000 tiền cổ tức chủ sở hữu. Sau đó, tôi bán 66% cổ phần công ty với giá $46,200,000 trong một thương vụ thanh toán hoàn toàn bằng tiền mặt. Nhờ thương vụ đó, tài sản ròng của tôi đã chạm mốc $100 triệu đô khi mới 31 tuổi. Nói thật lòng, không ai ngỡ ngàng hơn chính bản thân tôi.
+Trong năm năm tiếp theo, tôi rút về hơn $43,000,000 tiền cổ tức chủ sở hữu. Sau đó, tôi bán 66% cổ phần công ty với giá $46,200,000 trong một thương vụ thanh toán 100% bằng tiền mặt. Với thương vụ đó, tài sản ròng của tôi vượt mốc $100,000,000 ở tuổi 31. Và nói thật, không ai bất ngờ hơn chính tôi.
 
-Từ bước ngoặt đó, vợ chồng tôi thành lập văn phòng gia đình Acquisition.com để đầu tư vào các doanh nghiệp mà chúng tôi biết cách phóng đại quy mô. Danh mục đầu tư của chúng tôi tại thời điểm viết cuốn sách này đang tạo ra doanh thu hơn $200,000,000 mỗi năm. Nó bao gồm từ các chuỗi bán lẻ truyền thống (**brick & mortar chains**), phần mềm, dịch vụ cho đến thương mại điện tử (**ecommerce**). Dù hoạt động ở nhiều lĩnh vực khác nhau, tất cả các công ty của chúng tôi đều tăng trưởng dựa trên chính những nguyên lý mà tôi chia sẻ trong cuốn sách này.
+Từ đó, vợ chồng tôi thành lập văn phòng gia đình Acquisition.com để đầu tư vào những doanh nghiệp mà chúng tôi biết cách tăng trưởng. Tại thời điểm viết cuốn sách này, danh mục đầu tư của chúng tôi mang về doanh thu hơn $200,000,000 mỗi năm, trải rộng từ các chuỗi cửa hàng truyền thống, phần mềm, dịch vụ cho đến thương mại điện tử. Dù hoạt động trong nhiều ngành nghề khác nhau, tất cả các công ty của chúng tôi đều tăng trưởng dựa trên đúng những nguyên lý mà tôi chia sẻ trong cuốn sách này.
 
-### **Cuốn Sách Này Mang Lại Cho Bạn Giá Trị Gì?**
+![Alex Hormozi trước trụ sở Acquisition.com](../assets/images/100m-money-models/00-00-04.png)
 
-Chỉ trong vài trang sách, tôi đã đưa bạn từ một kẻ phải ngủ dưới sàn nhà đến cột mốc tài sản ròng vượt ngưỡng $100,000,000. Câu hỏi hiển nhiên là… bằng cách nào? Câu trả lời: _kiếm từ khách hàng nhiều tiền hơn chi phí bạn bỏ ra để có được họ_. Và đó chính là toàn bộ thông điệp cốt lõi của cuốn sách _$100M Money Models_ này.
+### **Cuốn Sách Này Mang Lại Cho Bạn Điều Gì?**
 
-Kể từ khi tôi dấn thân vào kinh doanh, thị trường đã thay đổi không dưới một lần. Và nó sẽ còn tiếp tục đổi thay. Tin mừng là, những nguyên lý vững chắc sẽ giúp bạn "in ra tiền" bất chấp hoàn cảnh ra sao. Tôi đã đúc rút được rất nhiều mô hình kiếm tiền (**Money Models**). Tôi sẽ chia sẻ những mô hình tôi tâm đắc nhất ngay tại đây.
+Chỉ trong vài trang ngắn ngủi, tôi đã đưa bạn từ cảnh ngủ dưới sàn nhà đến cột mốc tài sản ròng vượt $100,000,000. Câu hỏi tự nhiên sẽ là… bằng cách nào? Câu trả lời: _kiếm từ mỗi khách hàng nhiều tiền hơn chi phí bạn bỏ ra để thu hút họ_. Và đó chính là toàn bộ nội dung của cuốn sách _$100M Money Models_ này.
 
-_$100M Money Models_ sẽ trao tận tay bạn những chiến lược ưu đãi (**Offers**) <u>đã được kiểm chứng thực tế</u> mà bạn có thể áp dụng <u>ngay hôm nay.</u> Kèm theo đó là hướng dẫn chi tiết từng bước để biến chúng thành hiện thực. Hãy coi _$100M Money Models_ giống như một cuốn sổ tổng hợp những tấm vé số độc đắc—việc duy nhất bạn cần làm là mang chúng đi đổi thưởng.
+Từ khi tôi bước chân vào kinh doanh, bối cảnh thị trường đã thay đổi không chỉ một lần. Và nó sẽ còn tiếp tục thay đổi. Tin vui là những nguyên lý đúng đắn luôn giúp bạn in ra tiền trong mọi hoàn cảnh. Tôi đã học được rất nhiều mô hình kiếm tiền (`Money Models`). Và tôi gói gọn những mô hình tâm đắc nhất của mình ngay tại đây.
 
-Thêm một điều tôi muốn làm rõ, _đây chính là những ghi chép chiến lược độc quyền của tôi._ Mọi thứ có trong đây đều đã giúp tôi kiếm ra tiền. Các chương sách này chứa đựng những quan sát và trải nghiệm thực chiến của tôi với đủ mọi loại hình kinh doanh. Từ các chuỗi cửa hàng địa phương, sản phẩm vật lý, dịch vụ, giáo dục, phần mềm, vân vân và mây mây. Trước đây chúng nằm rải rác khắp nơi theo năm tháng. _Cho đến tận bây giờ._
+_$100M Money Models_ giới thiệu những `Offer` **đã được kiểm chứng** mà bạn có thể áp dụng **ngay hôm nay**, cùng hướng dẫn cụ thể để triển khai thành công. Hãy coi _$100M Money Models_ như một cuốn sổ chứa đầy những tấm vé số trúng thưởng — việc duy nhất của bạn là mang đi đổi thưởng thôi.
 
-<u>Đây chính là "cuốn sách dạy nấu ăn" giúp tôi kiếm tiền.</u>
+Ngoài ra, tôi muốn nói rõ một điều: _đây là những ghi chép riêng của tôi._ Mọi thứ có mặt trong cuốn sách này đều đã giúp tôi kiếm ra tiền. Các chương sách này đúc kết những quan sát và trải nghiệm thực tế của tôi với đủ loại mô hình kinh doanh — từ chuỗi cửa hàng địa phương, sản phẩm vật lý, dịch vụ, giáo dục, phần mềm cho đến nhiều lĩnh vực khác. Suốt nhiều năm, chúng nằm rải rác khắp nơi. _Cho đến tận bây giờ._
 
-### **Cấu Trúc Cuốn Sách Này Ra Sao?**
+**Đây là cuốn sách công thức giúp tôi kiếm tiền.**
 
-Cuốn sách này dạy bạn _một_ thứ duy nhất mang lại lợi nhuận điên cuồng: **cách xây dựng một Mô Hình Kiếm Tiền Trăm Triệu Đô ($100M Money Model).** Với một Mô Hình Kiếm Tiền Trăm Triệu Đô, _bạn sẽ kiếm được nhiều tiền đến mức ngay trong 30 ngày đầu tiên, chi phí để có thêm khách hàng sẽ không bao giờ còn là vấn đề đau đầu nữa_. Với lượng khách hàng khổng lồ đổ về, bạn sẽ phải bận rộn xử lý _tất cả mọi thứ khác_ trong doanh nghiệp chỉ để chạy theo cho kịp! Đó là bài toán dành cho một cuốn sách khác (nháy mắt).
+### **Cấu Trúc Cuốn Sách Này**
 
-#### <u>Bố Cục Sách</u>
+Cuốn sách này dạy bạn _một_ điều duy nhất mang lại lợi nhuận khủng khiếp: **cách xây dựng một `$100M Money Model`.** Với một `$100M Money Model`, _bạn kiếm được nhiều tiền đến mức ngay trong 30 ngày đầu tiên, chi phí thu hút thêm khách hàng sẽ không bao giờ còn là vấn đề nữa_. Với lượng khách hàng ùn ùn kéo đến, bạn sẽ buộc phải tối ưu _mọi thứ khác_ trong doanh nghiệp chỉ để theo kịp! Đó sẽ là bài toán cho một cuốn sách khác (nháy mắt).
 
-Bắt đầu từ đây: _Bạn vừa đọc xong phần này._ 
-Phần I: Mô Hình Kiếm Tiền là gì? _Sắp sửa diễn ra…_ 
-Phần II: Các Chiến Lược Thu Hút (**Attraction Offers**) 
-Phần III: Các Chiến Lược Bán Thêm (**Upsell Offers**) 
-Phần IV: Các Chiến Lược Bán Hạ Giá (**Downsell Offers**) 
-Phần V: Các Chiến Lược Duy Trì (**Continuity Offers**) 
-Phần VI: Hoàn Thiện Mô Hình Kiếm Tiền Của Bạn 
+#### **Bố Cục Sách**
 
-Thế thôi. Dễ như ăn kẹo. Vào việc luôn nào.
+- **Bắt Đầu Từ Đây:** _Bạn vừa đọc xong rồi đấy._
+- **Phần I: Mô Hình Kiếm Tiền (`Money Model`) Là Gì?** _Ngay sau đây…_
+- **Phần II: `Attraction Offers` (Ưu Đãi Thu Hút)**
+- **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
+- **Phần IV: `Downsell Offers` (Ưu Đãi Hạ Cấp)**
+- **Phần V: `Continuity Offers` (Ưu Đãi Định Kỳ)**
+- **Phần VI: Thiết Kế Mô Hình Kiếm Tiền Của Riêng Bạn (`Make Your Money Model`)**
 
-#### **Mẹo Chuyên Gia: Học Nhanh Hơn, Sâu Hơn Bằng Cách Vừa Đọc Vừa Nghe Sách Nói**
+Vậy thôi. Dễ như ăn kẹo. Bắt đầu thôi nào.
 
-Đây là một thủ thuật đổi đời (**life hack**) mà tôi vô tình khám phá ra vài năm trước. Nếu bạn vừa nghe sách nói (**audiobook**) vừa đọc sách giấy hoặc sách điện tử cùng một lúc, tốc độ đọc của bạn sẽ nhanh hơn _và_ khả năng ghi nhớ cũng cao hơn. Bạn lưu trữ nội dung ở nhiều vùng khác nhau trong não bộ hơn. Quá tuyệt vời phải không? Đây chính là cách tôi đọc những cuốn sách đáng đọc.
+#### **Mẹo Chuyên Gia: Học Nhanh Hơn, Sâu Hơn Bằng Cách Vừa Đọc Vừa Nghe**
 
-Tôi cũng áp dụng cả hai cách vì bản thân rất khó tập trung. Vừa nghe bản audio vừa đọc giúp tôi tránh được tình trạng thả hồn mây gió. Tôi đã mất đúng hai ngày để tự thu âm cuốn sách này. Tôi làm vậy để nếu bạn cũng có chứng khó tập trung giống tôi, bạn sẽ không phải vật lộn nữa.
+Đây là một mẹo vặt cuộc sống mà tôi tình cờ phát hiện vài năm trước. Nếu bạn vừa nghe sách nói (`Audiobook`) vừa đọc sách giấy hoặc ebook cùng lúc, bạn sẽ đọc nhanh hơn _và_ nhớ lâu hơn. Bạn lưu trữ nội dung ở nhiều vùng trong não bộ hơn. Rất lợi hại. Đây là cách tôi đọc mọi cuốn sách đáng đọc.
 
-Nếu bạn muốn thử, hãy cứ tải ngay phiên bản audio về và tự mình kiểm chứng xem sao. Tôi đã hạ giá các cuốn sách của mình xuống mức rẻ nhất mà nền tảng cho phép, thế nên đây hoàn toàn không phải chiêu trò moi tiền đâu—tôi hứa đấy. Mong rằng bạn sẽ thấy nó giá trị như cách tôi đã từng.
+Tôi còn làm cả hai cùng lúc vì bản thân rất khó tập trung. Nghe audio trong khi đọc giúp tôi không bị mất hồn giữa chừng. Tôi đã mất hai ngày để tự đọc thu âm toàn bộ cuốn sách này. Tôi làm vậy để nếu bạn cũng hay phân tâm giống tôi, bạn sẽ không phải vật lộn nữa.
 
-Tôi quyết định đưa "thủ thuật" này lên ngay từ đầu. Bằng cách đó, bạn sẽ có cơ hội áp dụng luôn nếu thấy chương đầu tiên đủ giá trị để giữ chân bạn.
+Nếu muốn thử, bạn cứ mua bản audio về và tự mình trải nghiệm. Tôi đã để giá sách ở mức thấp nhất mà các nền tảng cho phép, nên đây không phải chiêu trò kiếm thêm xu lẻ nào đâu — tôi hứa đấy. Mong bạn sẽ thấy nó giá trị như cách tôi đã thấy.
 
-#### **Mẹo Chuyên Gia: Tuyệt Chiêu Đọc Sách Không Bao Giờ Bỏ Dở**
+Tôi cố tình đặt “mẹo” này ngay từ đầu sách để bạn có cơ hội áp dụng ngay nếu thấy chương mở đầu đủ giá trị để giữ chân mình.
 
-Tôi rất dễ bị phân tâm. Thế nên tôi cần những mẹo nhỏ để duy trì sự tập trung. Mẹo này giúp ích cho tôi rất nhiều: Hãy đọc hết trọn vẹn một chương. Đừng dừng lại giữa chừng. Việc hoàn thành một chương sẽ mang lại cho bạn sự khích lệ tích cực (**positive reinforcement**). Nó giúp bạn có đà để đi tiếp. Thế nên, nếu bạn gặp một chương khó nhằn, hãy cắn răng đọc cho xong để có thể bắt đầu chương tiếp theo với một tâm thế hoàn toàn tươi mới.
-```
+#### **Mẹo Chuyên Gia: Bí Quyết Đọc Hết Một Cuốn Sách**
 
-# **PHẦN I: MÔ HỎNG KIẾM TIỀN (MONEY MODEL) LÀ GÌ?**
+Tôi rất dễ bị phân tâm, nên tôi cần vài thủ thuật nhỏ để giữ sự chú ý. Thủ thuật này giúp tôi rất nhiều: **Hãy đọc hết trọn vẹn từng chương.** Đừng dừng lại giữa chừng. Hoàn thành một chương tạo ra sự củng cố tích cực cho não bộ và giữ bạn đi tiếp. Vì vậy, nếu gặp một chương khó nhằn, hãy cố đọc cho xong để bắt đầu chương tiếp theo với tâm thế hoàn toàn tươi mới.
 
-_“Hormozi đang có tỉ suất lợi nhuận trên chi phí quảng cáo (ROI) cao nhất so với bất kỳ doanh nghiệp nào sử dụng nền tảng theo dõi quảng cáo của chúng tôi... vượt xa tất cả. Khoảng cách giữa số tiền anh ấy chi ra và số tiền thu về là lớn nhất mà chúng tôi từng thấy. Mà khách hàng của chúng tôi toàn là những bên chi ít nhất 250.000 USD mỗi năm cho marketing — nghĩa là toàn bộ sừng sỏ trong ngành — thế nhưng chỉ số của Hormozi vẫn ở một đẳng cấp hoàn toàn khác.” — Alex Becker, CEO, Hyros.com_
+## **Phần I: Mô Hình Kiếm Tiền (`Money Model`) Là Gì?**
+
+> _“Hormozi có tỷ suất lợi nhuận trên chi phí quảng cáo (`ROI`) cao nhất so với bất kỳ doanh nghiệp nào dùng nền tảng theo dõi quảng cáo của chúng tôi… bỏ xa tất cả. Chênh lệch giữa tiền chi ra và tiền thu về của anh ấy là lớn nhất mà chúng tôi từng thấy. Mà chúng tôi chỉ làm việc với các doanh nghiệp chi tối thiểu $250,000 mỗi năm cho Marketing — tức toàn những tay sừng sỏ nhất trong ngành — thế nhưng các con số của anh ấy vẫn ở một tầng mây hoàn toàn khác.”_ — Alex Becker, CEO, Hyros.com
+
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở Phần I](../assets/images/100m-money-models/01-00-01.png)
 
 _Tháng 12 năm 2019._
 
-“Chào anh, vui lòng cho tôi xin CMND/CCCD để tra cứu thông tin đặt xe nhé?” nhân viên quầy cho thuê xe mỉm cười nói. Tôi đã cầm sẵn giấy tờ trên tay và trượt nó qua 
+“Chào anh, vui lòng cho tôi xin giấy tờ tùy thân để tra cứu thông tin đặt xe nhé?” nhân viên quầy cho thuê xe mỉm cười hỏi. Tôi đã cầm sẵn giấy tờ trên tay và trượt qua quầy.
 
-#### quầy.
+“Hmm. Có vẻ chúng tôi hết chiếc xe anh đặt rồi. Nhưng chúng tôi có một chiếc tương đương… chỉ là trông anh khá đô con. Anh có muốn đổi sang chiếc bán tải (`pick-up truck`) rộng rãi hơn không?”
 
-“Hmm. Có vẻ như chúng tôi đã hết chiếc xe mà anh đặt trước. Nhưng chúng tôi có một chiếc xe tương đương… chỉ là trông anh có vẻ đô con. Anh có muốn đổi sang một chiếc xe bán tải (pick-up truck) rộng rãi hơn không?”
+“Ừ, nghe ổn đấy,” tôi đáp.
 
-   - “Ừ, nghe được đấy,” tôi đáp.
+“Tôi ghi nhận anh thuê ba ngày nhé.” Cô ấy hơi nghiêng đầu. “Anh có muốn chọn gói trả xe muộn (`late return`) để trả xe bất cứ lúc nào trong ngày mà không lo phí phạt quá giờ không?”
 
-- “Tôi ghi nhận anh thuê trong ba ngày nhé.” Cô ấy nghiêng đầu sang một 
+Tôi mở lịch trình trên điện thoại. “Ừ, chuyến bay của chúng tôi bay tối. Nghe hợp lý đấy.”
 
-- bên một chút. “Anh có muốn chọn gói trả xe trễ giờ (late return) để có thể bàn giao xe bất cứ lúc nào trong ngày mà không lo bị tính phí phạt quá giờ không?”
+“Tuyệt vời. Cho tôi xin một giây… nhập vào hệ thống đã. Thế anh có muốn nâng cấp gói bảo hiểm để phòng mọi vết trầy xước hay va quẹt không? Nó chi trả mọi hư hỏng có thể xảy ra với xe trong suốt thời gian anh thuê.”
 
-- Tôi mở lịch trình trên điện thoại. “Ừ, chuyến bay của chúng tôi bay tối. 
+“Thôi, tôi ổn rồi. Chuyến này tôi không có ý định đua xe đường trường đâu,” tôi đùa.
 
-- Nghe hợp lý đấy.”
+“Vậy anh chỉ dùng gói bảo hiểm _tối thiểu_ thôi phải không ạ?”
 
-“Tuyệt vời. Cho tôi xin một giây… để tôi nhập vào hệ thống. Thế anh có muốn mua gói bảo hiểm nâng cao để phòng hờ mọi vết trầy xước hay va quẹt trên xe không? Nó sẽ bao trọn gói mọi hư hỏng có thể xảy ra trong suốt thời gian anh thuê.”
+“Đúng rồi. Tôi chỉ cần vậy thôi.”
 
-   - “Thôi, tôi ổn rồi. Tôi không có ý định đua xe đường trường (drag racing) trong chuyến đi này đâu,” tôi đùa.
+“Được rồi, tôi sẽ lấy chìa khóa cho anh ngay. Anh có muốn bên tôi lo luôn phần nhiên liệu để anh khỏi bận tâm chuyện đổ xăng không? Anh cứ trả xe cạn bình mà chẳng sợ mất phí phụ thu. Giá bên tôi tính là $3.75/gallon.”
 
-   - “Vậy anh chỉ dùng gói bảo hiểm _tối thiểu_ thôi phải không ạ?”
+“Giá xăng quanh đây bao nhiêu nhỉ?” tôi hỏi.
 
-   - “Đúng vậy. Nhiêu đó là đủ với tôi rồi.”
+“Khoảng $3.50/gallon anh ạ,” cô ấy vui vẻ đáp.
 
-- “Vết rồi, tôi sẽ lấy chìa khóa cho anh ngay đây. Anh có muốn chúng tôi 
+“Được đấy, triển luôn đi. Tôi ghét phải ghé cây xăng lúc đang vội ra sân bay lắm.”
 
-- lo luôn phần nhiên liệu để đỡ phải bận tâm việc đổ xăng không? Anh có thể trả xe cạn bình mà không sợ mất phí phụ thu. Chúng tôi tính giá này là 3.75 USD/gallon.”
-
-   - “Giá xăng quanh đây thế nào nhỉ?” tôi hỏi.
-
-   - “Khoảng 3.50 USD/gallon anh ạ,” cô ấy hào hứng đáp.
-
-   - “Chắc là được đấy, triển luôn đi. Tôi cực kỳ ghét cảnh phải tấp vào cây xăng lúc đang vội vã ra sân bay.”
-
-   - “Xong xuôi nhé! Biên lai của anh đây. Anh cứ đi vòng qua góc kia, chiếc bán tải của tôi đang nằm ở khoảng giữa bên tay trái. Chúc anh có một chuyến đi vui vẻ!”
+“Xong xuôi nhé! Biên lai của anh đây. Anh cứ đi vòng qua góc kia, chiếc bán tải của anh nằm khoảng giữa bên tay trái. Chúc anh chuyến đi vui vẻ!”
 
 ***
 
-Khi bước đi, tôi liếc nhìn tờ biên lai và khựng lại ngay lập tức. Tôi chỉ biết bật cười chính mình. Ban đầu tôi đến để thuê một chiếc xe giá 19 USD/ngày, nhưng lúc rời đi thì hóa đơn đã lên tới 100 USD/ngày. Chênh lệch gấp 5 lần! Và đó chính là sức mạnh của một **Money Model** được thiết kế đỉnh cao. Họ biết rõ mọi thứ tôi muốn (và cả những thứ tôi thậm chí còn chưa biết là mình sẽ muốn). Và khi họ chìa ra những lời đề nghị đó, tôi đã vui vẻóc ví mua ngay.
+Khi bước đi, tôi liếc tờ biên lai và khựng lại ngay giữa đường. Tôi chỉ biết tự cười chính mình. Tôi tới để thuê một chiếc xe giá $19/ngày và bước ra với hóa đơn $100/ngày. Chênh lệch gấp 5 lần! Và đó chính là sức mạnh của một `Money Model` được thiết kế chuẩn chỉnh. Họ biết rõ mọi thứ tôi muốn (và cả những thứ tôi thậm chí còn chưa biết mình sẽ muốn). Và khi họ chìa những lời đề nghị đó ra, tôi đã vui vẻ rút ví mua ngay.
 
-### **Mô Hình Kiếm Tiền (Money Model) Đã Vận Hành Như Thế Nào**
+![Minh họa chuỗi Offer #1 + Offer #2 + Offer #3 = $](../assets/images/100m-money-models/01-00-02.png)
 
-**Money Model** thực chất là một _chuỗi các đề nghị (sequence of offers)_. Cốt lõi của nó là tìm kiếm mọi cơ hội để giải quyết vấn đề của khách hàng… rồi đưa ra giải pháp để giải quyết triệt để. Chính vì thế, các **Money Model** thường bao gồm rất nhiều offer được sắp xếp theo một trình tự cụ thể. Nếu bạn đưa ra đúng thứ khách hàng cần ngay tại thời điểm họ nhận ra họ đang cần nó, bạn có thể tung ra _bao nhiêu offer tùy thích_.
+### **Một `Money Model` Vừa Diễn Ra**
 
-Đây là **Money Model** của công ty cho thuê xe khi được bóc tách một cách rõ ràng:
+`Money Model` thực chất là một _chuỗi các `Offer`_ (`sequence of offers`). Cốt lõi của nó là tìm mọi cơ hội để giải quyết vấn đề của khách hàng… rồi đề nghị giải quyết nó. Vì lý do đó, các `Money Model` thường gồm rất nhiều `Offer` xếp theo một trình tự cụ thể. Nếu bạn đưa ra đúng thứ khách hàng cần ngay khi họ nhận ra mình đang cần, bạn có thể tung ra _bao nhiêu `Offer` tùy thích_.
 
-<u>Offer #1: Nâng cấp xe</u> | <u>Offer #2: Trả xe trễ giờ</u> | <u>Offer #3: Bảo hiểm cao cấp</u>
-<u>Offer #4: Đọc giá xuống gói bảo hiểm tối thiểu (Downsell)</u> | <u>Offer #5: Trả tiền xăng trước</u>
+Đây là `Money Model` của công ty cho thuê xe khi bóc tách rõ ràng:
 
-Thế nên vâng, tôi đã trả nhiều tiền hơn, _nhưng bù lại nó cũng giải quyết được nhiều vấn đề hơn._ Hãy cùng mổ xẻ những vấn đề mà cô nhân viên đã giải quyết giúp tôi:
+- **`Offer #1`:** Nâng cấp xe (`Vehicle Upgrade`)
+- **`Offer #2`:** Trả xe muộn (`Late Return`)
+- **`Offer #3`:** Bảo hiểm cao cấp (`Premium Insurance`)
+- **`Offer #4`:** `Downsell` sang gói bảo hiểm tối thiểu (`Minimum Insurance Downsell`)
+- **`Offer #5`:** Trả trước tiền xăng (`Prepaid Gas`)
 
-- Cô ấy giải quyết vấn đề “ông tướng to con ngồi xe quá chật” bằng cách _đề xuất_ một chiếc xe rộng rãi hơn. 
+Đúng là tôi đã trả nhiều tiền hơn, _nhưng bù lại nó cũng giải quyết nhiều vấn đề hơn._ Hãy bóc tách từng vấn đề cô ấy giải quyết giúp tôi:
 
-- Cô ấy giải quyết vấn đề “trả phòng muộn/trả xe muộn” bằng cách _đề xuất_ sự linh hoạt để giữ xe lâu hơn. 
+- Cô ấy giải quyết vấn đề “gã to con ngồi xe nhỏ” bằng cách _đề xuất_ chiếc xe rộng rãi hơn.
+- Cô ấy giải quyết vấn đề “trả xe muộn” bằng cách _đề xuất_ sự linh hoạt để giữ xe lâu hơn.
+- Cô ấy giải quyết nỗi lo “quẹt xước xe” bằng cách _đề xuất_ gói bảo hiểm bảo vệ trước rủi ro.
+- Cô ấy giải quyết rủi ro “trễ chuyến bay” bằng cách _đề xuất_ trả trước tiền xăng để tôi khỏi phải tấp vào cây xăng trên đường ra sân bay.
 
-- Cô ấy giải quyết nỗi lo “lỡ quẹt xước xe phải đền tiền” bằng cách _đề xuất_ gói bảo hiểm để bảo vệ trước rủi ro đó. 
+…Và tất cả những thứ đó đều tốn tiền — _nhưng tôi lại vui vẻ trả._
 
-- Cô ấy giải quyết rủi ro “lỡ chuyến bay” bằng cách _đề xuất_ hình thức trả trước tiền xăng, giúp tôi không phải cuống cuồng ghé cây xăng trên đường ra sân bay.
+Công ty cho thuê xe đã tính toán kỹ lưỡng từng chi tiết nhỏ. Họ cho tôi thấy vấn đề, rồi _đưa giải pháp ngay trước mặt._ Họ đổi những khoản phí phạt nặng và rắc rối lớn có thể xảy ra sau này lấy những khoản phí nhỏ hơn cộng dồn _ngay bây giờ_.
 
-…Và tất cả những thứ đó đều tốn tiền — _nhưng tôi sẵn sàng móc hầu bao một cách vui vẻ._
+Kết quả là, chuyến thuê xe $19 của tôi biến thành hóa đơn $100. Tôi trả _nhiều tiền hơn, nhanh hơn._ Và giờ ta hiểu vì sao ngành cho thuê xe thu về hàng tỷ đô-la chỉ riêng ở Mỹ… _mỗi tháng_. Một `Money Model` thành công.
 
-Công ty cho thuê xe đã tính toán kỹ lưỡng đến từng chi tiết nhỏ. Họ vạch ra vấn đề cho tôi thấy, rồi _mang giải pháp đến tận tay._ Họ đưa ra giải pháp giải quyết những khoản phí phát sinh và rắc rối lớn có thể xảy ra trong tương lai, đổi lại bằng những khoản phí nhỏ hơn gộp chung vào _ngay tại thời điểm này_.
+### **Cảnh Báo: `Money Model` Tồi Sẽ Giết Chết Doanh Nghiệp**
 
-Kết quả là, chiếc xe thuê giá 19 USD của tôi đã biến thành hóa đơn 100 USD. Tôi đã trả _nhiều tiền hơn với tốc độ nhanh hơn._ Và giờ thì chúng ta đã hiểu vì sao ngành cho thuê xe lại có thể thu về hàng tỷ đô la chỉ riêng tại thị trường Mỹ… _mỗi tháng_. Đó chính là sức mạnh của một **Money Model** thành công.
+Rất nhiều doanh nghiệp tốn nhiều tiền để kéo một người mua hàng hơn là lợi nhuận họ kiếm được từ món hàng đó. Nói cách khác, họ lỗ ngay khi có khách hàng mới — _và đó là vấn đề cực lớn._
 
-### **Cảnh Báo: Money Model Tồi Sẽ Giết Chết Doanh Nghiệp**
+Chuyện thường diễn ra như sau…
 
-Nhiều doanh nghiệp đang tốn chi phí mua khách hàng (CAC) nhiều hơn số lợi nhuận họ kiếm được từ chính vị khách đó. Nói cách khác, họ càng kiếm được nhiều khách mới thì càng lỗ nặng — _đó là một vấn đề cực kỳ nghiêm trọng._
+- Họ chi tiền để kéo khách hàng.
+- Cuối tháng, họ nhận ra tiền chi ra lớn hơn tiền thu về.
+- Họ cắt giảm ngân sách quảng cáo.
+- Họ có ít khách hàng hơn mức có thể phục vụ vì không đủ tiền mua thêm khách.
+- Sau đó, họ cắt sạch quảng cáo.
+- Họ lấy tiền túi, vay nợ, cà thẻ tín dụng để gồng doanh nghiệp rồi… _cầu nguyện_ có lãi.
+- Họ bán bớt cổ phần công ty chỉ để duy trì ánh đèn văn phòng.
+- Họ chờ hàng tháng (hoặc hàng năm!) mới thu hồi nổi vốn… nếu có. Tụt lại ngày một xa cho đến khi…
+- Cuối cùng, họ mất trắng tất cả.
 
-Và đây là kịch bản quen thuộc diễn ra…
+Nhưng mọi thứ không nhất thiết phải như vậy. Tiền ngoài kia có rất nhiều. Bạn chỉ cần _ra đó và lấy về_.
 
-- Họ đốt tiền chạy quảng cáo để kéo khách. 
-- Cuối tháng, họ tá hỏa nhận ra tiền chi ra còn nhiều hơn tiền thu về. 
-- Họ hoảng hốt cắt giảm ngân sách quảng cáo. 
-- Lượng khách sụt giảm thê thảm, thấp hơn cả mức họ có thể gồng gánh vì không đủ tiền nuôi hệ thống. 
-- Sau đó, họ cắt sạch quảng cáo luôn. 
-- Phải lấy tiền túi, đi vay mượn, cà thẻ tín dụng để duy trì doanh nghiệp, rồi… _cầu nguyện_ cho có lãi. 
-- Bán rẻ cổ phần công ty chỉ để giữ cho đèn văn phòng còn sáng. 
-- Mất hàng tháng trời (hoặc thậm chí hàng năm!) mới hoàn vốn nổi… nếu như may mắn sống sót. Tụt lại phía sau ngày một xa cho đến khi… 
-- Cuối cùng, họ mất sạch tất cả.
+Trong kinh doanh truyền thống, dòng lợi nhuận nhỏ giọt từ rất nhiều khách hàng _cuối cùng_ mới trả đủ chi phí cho _một_ khách hàng. Kiểu “nhỏ giọt” này khiến doanh nghiệp chết đói dòng tiền. Nó nghĩa là họ chỉ có thể kiếm nhiều khách qua quảng cáo… _nếu họ đã có sẵn thật nhiều khách rồi!_ Các tập đoàn lớn (hoặc công ty nhỏ có nhà đầu tư hậu thuẫn) mới chơi được bài đó vì họ có tiền để đốt.
 
-Nhưng mọi thứ không nhất thiết phải bi đát như vậy. Tiền ngoài kia có rất nhiều. Việc của bạn chỉ là _ra đó và hốt nó về_.
+Hãy nghĩ thế này. Nếu bạn chi $100 tiền quảng cáo để có một khách hàng và kiếm được $500 lợi nhuận từ họ, đó là một thương vụ hời. Bạn nên nhận ngay mọi lúc. Nhưng chuyện gì xảy ra nếu bạn mất tới hai năm mới thu hồi được tiền mặt? Đó là một doanh nghiệp tuyệt vời… _nếu_ bạn đã có cả đống tiền trong ngân hàng. Còn không, _bạn sẽ cạn sạch tiền._ Vậy nên bạn chỉ có hai lựa chọn:
 
-Trong kinh doanh truyền thống, dòng lợi nhuận nhỏ giọt từ rất nhiều khách hàng phải mất một khoảng thời gian _dài đằng đẵng_ mới bù đắp nổi chi phí để có được _một_ khách hàng đơn lẻ. Kiểu "nhỏ giọt" này khiến doanh nghiệp chết khát vì thiếu dòng tiền (cash flow). Nó đồng nghĩa với việc họ chỉ có thể kiếm được nhiều khách hàng qua quảng cáo… _với điều kiện là họ đã sẵn có rất nhiều khách hàng rồi!_ Các tập đoàn lớn (hoặc các công ty nhỏ có quỹ đầu tư hậu thuẫn) mới chơi được bài này vì họ có tiềm lực tài chính để đốt.
+- **Lựa chọn #1:** Chờ hai năm để được trả tiền và cầu nguyện mình không cạn vốn.
+- **Lựa chọn #2:** Thu tiền nhanh và tăng trưởng thoải mái theo ý bạn. _Một `Money Model` tốt chính là lựa chọn số 2._
 
-Hãy thử tư duy theo hướng này. Nếu bạn bỏ ra 100 USD tiền quảng cáo (Paid Ads) để có được một khách hàng và thu về 500 USD lợi nhuận từ họ, thì đó là một món hời tuyệt vời. Bạn nên chớp lấy nó bất cứ lúc nào. Nhưng điều gì sẽ xảy ra nếu bạn mất tới tận hai năm mới thu hồi được vốn? Đó là một mô hình kinh doanh tuyệt vời… _nếu_ bạn đã sẵn đống tiền mặt dày cộm trong ngân hàng. Còn nếu không, _bạn sẽ sớm cạn sạch tiền mặt._ Lúc đó bạn chỉ còn hai sự lựa chọn:
+#### **Ghi Chú Của Tác Giả: Kiếm Đủ Lợi Nhuận Để Bù Chi Phí Trong 30 Ngày Hoặc Ngắn Hơn**
 
-Lựa chọn #1: Chờ hai năm để được trả tiền và cầu nguyện cho công ty không sập tiệm trước khi kịp thấy lãi. 
+Tôi thích thu hồi chi phí thu hút một khách hàng (`CAC`) trong vòng 30 ngày trở xuống. Lý do chính: doanh nghiệp nào cũng tiếp cận được nguồn vốn miễn lãi trong 30 ngày qua thẻ tín dụng. Nếu bạn trả sạch dư nợ trước cuối tháng, nó hoạt động y như tiền mặt bình thường. Nhờ đó, bạn dùng thẻ tín dụng để kéo khách, thu tiền trả thẻ, rồi dùng lại hạn mức đó để kéo khách tiếp theo. Và nếu bạn trả xong _trước_ 30 ngày, bạn lại tiếp tục quay vòng thêm lần nữa. Cứ thế lặp đi lặp lại.
 
-Lựa chọn #2: Thu tiền về nhanh chớp nhoáng và tha hồ bành trướng quy mô lớn mạnh theo ý muốn. _Một **Money Model** tốt chính là lựa chọn số 2_.
+### **`Money Model` Tốt Tạo Ra Triệu Phú**
 
-#### **Ghi Chú Của Tác Giả: Hãy Kiếm Đủ Lợi Nhuận Để Bù Đắp Chi Phí Trong Vòng 30 Ngày Hoặc Ngắn Hơn**
+Nếu bạn đưa ra nhiều `Offer` hơn, và khách hàng mua chúng, bạn kiếm được nhiều tiền hơn. Có nhiều tiền hơn, bạn dùng nó để kéo nhiều khách hơn. Nếu họ trả bạn nhanh hơn, bạn kéo được khách càng nhanh _mà vẫn_ có lãi.
 
-Tôi thích thu hồi chi phí kiếm khách (CAC) trong vòng 30 ngày trở xuống. Lý do chính là: bất kỳ doanh nghiệp nào cũng có thể tiếp cận nguồn vốn miễn lãi trong 30 ngày dưới hình thức thẻ tín dụng. Nếu bạn thanh toán toàn bộ dư nợ trước khi kết thúc chu kỳ tháng, nó hoạt động y như tiền mặt thông thường. Nhờ đó, bạn có thể dùng thẻ tín dụng để chạy chiến dịch kéo khách, thu tiền về trả thẻ, rồi lại dùng chính hạn mức đó để kéo vị khách tiếp theo. Và nếu bạn có thể thanh toán xong _trước_ mốc 30 ngày, bạn lại tiếp tục lặp lại quy trình đó. Cứ thế mà xoay vòng và nhân bản.
+Nhưng điều gì xảy ra nếu bạn làm khách hàng giá trị gấp đôi, kéo được lượng khách gấp đôi, với tốc độ nhanh gấp đôi?… _doanh nghiệp của bạn tăng trưởng nhanh gấp 8 lần._ Và nếu bạn nhân ba cả ba yếu tố… _doanh nghiệp của bạn tăng trưởng nhanh gấp 27 lần._ Bạn thấy hướng đi rồi chứ? Bạn có thể trở nên rất lớn mạnh, rất sinh lời, rất nhanh… _chỉ với vài thay đổi nhỏ._ Và đó chính xác là điều tôi sắp chỉ cho bạn.
 
-### **Mô Hình Kiếm Tiền Đỉnh Cao Tạo Nên Các Triệu Phú** 
+### **Tiếp Theo**
 
-Nếu bạn tung ra nhiều **Core Offer** (Gói sản phẩm cốt lõi) hơn và khách hàng mua chúng, bạn sẽ kiếm được nhiều tiền hơn. Khi có nhiều tiền hơn, bạn có thể tái đầu tư để tiếp cận nhiều khách hàng hơn. Nếu họ trả tiền cho bạn nhanh hơn, bạn càng có thêm khách hàng nhanh chóng _đồng thời_ vẫn giữ được biên độ lợi nhuận _._ 
+`Money Model` là một chuỗi các `Offer`. Các `Offer` khác nhau giải quyết những vấn đề khác nhau. Vì vậy nếu muốn thắng, bạn phải biết mình cần đề xuất gì _tiếp theo_. Để làm được điều đó, bạn cần hiểu rõ _Bốn Loại `Offer`…_
 
-Nhưng điều gì sẽ xảy ra nếu bạn nhân đôi giá trị trọn đời của khách hàng, thu hút lượng khách hàng gấp đôi, và đạt được điều đó với tốc độ nhanh gấp đôi?… _Doanh nghiệp của bạn sẽ bứt phá nhanh gấp 8 lần_ . Và nếu bạn nhân ba các chỉ số đó lên… _Doanh nghiệp của bạn sẽ phóng đại tốc độ tăng trưởng lên 27 lần._ Bạn hiểu ý tôi chứ? Bạn có thể trở nên cực kỳ lớn mạnh, siêu lợi nhuận, và siêu tốc độ… _chỉ với một vài thay đổi nhỏ_ . Và đó chính xác là những gì tôi sắp chỉ cho bạn cách làm. 
+### **Bốn Loại `Offer` Tạo Nên `Money Model`**
 
-### **Tiếp Theo Là Gì?** 
+> _“Đừng nghèo nữa.”_ — Paris Hilton  
+> _“Giới hạn là không tồn tại.”_ — Lindsay Lohan (vai Cady Heron trong *Mean Girls*)
 
-**Money Model** (Mô hình kiếm tiền) thực chất là một chuỗi các **Offer** (Lời đề nghị/Gói ưu đãi) được sắp xếp theo thứ tự. Các ưu đãi khác nhau sẽ giải quyết những vấn đề khác nhau. Vì vậy, nếu muốn chiến thắng, bạn phải vạch ra được đâu là **Core Offer** hoặc ưu đãi tiếp theo cần tung ra. Để làm được điều đó, bạn phải nắm vững _Bốn Loại Ưu Đãi Cơ Bản_ … 
+![Bốn loại Offer tạo nên Money Model: Attraction, Upsells, Downsells, Continuity](../assets/images/100m-money-models/01-00-03.png)
 
-### **Bốn Loại Ưu Đãi Tạo Nên Mô Hình Kiếm Tiền** 
+Đưa ra một `Offer` tốt hơn là không có gì. Và đưa ra nhiều `Offer` tốt hơn là chỉ có một. Kết hợp các `Offer` theo một trình tự sẽ tạo thành một `Money Model`. Các `Money Model` của tôi kết hợp bốn loại `Offer` khác nhau.
 
-_Đừng nghèo nữa. - Paris Hilton_ 
+### **Bốn Loại `Offer`**
 
-_Giới hạn là không có thật. - Lindsay Lohan, Cady Heron trong Mean Girls_ 
+Có bốn loại `Offer`: **`Attraction Offers`** (Ưu đãi thu hút), **`Upsell Offers`** (Ưu đãi bán gia tăng), **`Downsell Offers`** (Ưu đãi hạ cấp), và **`Continuity Offers`** (Ưu đãi định kỳ). Tất cả đều nâng cấp `Money Model` của bạn, nhưng theo những cách _khác nhau_. Đứng riêng lẻ chúng đã rất hiệu quả, nhưng khi kết hợp lại, chúng biến doanh nghiệp của bạn thành thế lực không thể cản phá.
 
-Tung ra một ưu đãi chắc chắn tốt hơn là không có gì. Và tung ra nhiều ưu đãi tất nhiên sẽ hiệu quả hơn là chỉ có một. Kết hợp các ưu đãi này theo một chuỗi chiến lược chính là **Money Model**. Các **Money Model** của tôi kết hợp bốn loại ưu đãi khác nhau. 
+1. **`Attraction Offers`** biến người xa lạ thành khách hàng.
+2. **`Upsell Offers`** khiến khách hàng chi nhiều tiền hơn.
+3. **`Downsell Offers`** khiến khách hàng gật đầu “có” ngay khi họ định nói “không”.
+4. **`Continuity Offers`** giữ chân khách hàng tiếp tục mua đều đặn.
 
-### **Bốn Loại Ưu Đãi** 
+Nếu quan sát các doanh nghiệp vĩ đại, bạn sẽ thấy những biến thể của bốn loại `Offer` này là linh kiện cốt lõi trong cỗ máy kiếm tiền của họ. Bạn có thể dùng một, hai, nhiều bản của một loại, hoặc cả bốn cùng lúc. Phối hợp thế nào tùy bạn. Nhưng khi nhìn lại những doanh nghiệp sinh lời nhất của _chính tôi_, tôi luôn dùng đủ cả bốn. Lý do là đây:
 
-Có bốn loại ưu đãi chính: **Attraction Offers** (Ưu đãi thu hút), **Upsell Offers** (Ưu đãi nâng cấp), **Downsell Offers** (Ưu đãi hạ cấp/giảm giá), và **Continuity Offers** (Ưu đãi định kỳ/gói thành viên). Tất cả đều làm cho **Money Model** của chúng ta tốt hơn, nhưng theo những cách _hoàn toàn khác nhau_ . Bản thân mỗi loại đã rất tuyệt vời, nhưng khi kết hợp lại, chúng sẽ biến doanh nghiệp của bạn thành một cỗ máy không thể cản phá. 
+Nếu không có `Offer` để kéo khách, bạn sẽ chẳng có nhiều khách. Giả sử bạn có rồi đi. Nếu bạn chỉ bán duy nhất một thứ, bạn sẽ không kiếm được gần bằng tiềm năng thực sự. Thế nên bạn chuẩn bị sẵn món tiếp theo — một `Upsell Offer` — và cuối cùng cũng thu thêm được tiền mặt. Dù vậy, bạn vẫn chưa kiếm tối đa vì sẽ có rất nhiều người nói “không”. Ta bèn biến những chữ “không” đó thành “có” bằng `Downsell Offers`. Khá ổn rồi đấy. Nhưng sẽ tuyệt vời hơn nữa nếu dòng tiền đó được _đảm bảo_ chảy vào _tháng này qua tháng khác_. Vậy là bạn thêm một `Continuity Offer` để chốt hạ. Đó là cách tôi thích làm.
 
-1. **Attraction Offers** biến những kẻ xa lạ thành khách hàng thực thụ. 
+### **Cách Tôi Sắp Xếp Các Phần Trong Sách**
 
-2. **Upsell Offers** thuyết phục khách hàng rút hầu bao nhiều hơn. 
+Tôi bắt đầu bằng `Attraction Offers`, vì nếu bạn chưa kéo được khách, bạn cần thứ đó đầu tiên. Tiếp theo ta đi vào `Upsell Offers`, rồi đến `Downsell Offers`. Cuối cùng, để khép lại bốn loại, tôi sẽ chỉ cho bạn các `Continuity Offers` yêu thích nhất của mình — _đúng theo cách tôi đã học được chúng._
 
-3. **Downsell Offers** cứu ván cờ, khiến khách hàng gật đầu đồng ý ngay cả khi thoạt đầu họ định từ chối. 
+### **Cấu Trúc Của Từng Chương**
 
-4. **Continuity Offers** giữ chân khách hàng tiếp tục mua hàng và thanh toán đều đặn. 
+Mỗi chương có sáu yếu tố:
 
-Nếu nhìn vào những doanh nghiệp vĩ đại, bạn sẽ thấy các biến thể của những ưu đãi này chính là cỗ máy kiếm tiền cốt lõi của họ. Bạn có thể dùng một loại, hai loại, kết hợp nhiều loại trong số đó, hoặc dùng cả bốn cùng lúc. Bạn có thể phối trộn chúng theo bất kỳ cách nào bạn muốn. Nhưng khi nhìn lại những doanh nghiệp sinh lời nhiều nhất của _chính tôi_, tôi đã dùng trọn vẹn cả bốn. Và đây là lý do tại sao: 
+1. **Hình vẽ tay (`Doodle`)** lấy thẳng từ ghi chép của tôi, y hệt cách tôi đã vẽ. Nó giúp tôi ghi nhớ, nên cũng sẽ giúp bạn ghi nhớ.
+2. **Câu chuyện** về lần đầu tôi học được `Money Model` đó.
+3. **Mô tả** cách thức `Money Model` vận hành.
+4. Một vài **ví dụ** về cách `Money Model` hoạt động ở các ngành khác nhau. Hãy nghĩ xem bạn có thể áp dụng nó cho doanh nghiệp mình ra sao.
+5. **Lưu ý quan trọng** và chiến thuật giúp `Money Model` phát huy tác dụng. Những mẹo này giúp bạn triển khai mượt như đã làm cả trăm lần — _ngay từ lần thử đầu tiên._
+6. **Tóm tắt** toàn bộ điểm cốt lõi của `Money Model`, kèm thêm vài góc nhìn để tối ưu lợi nhuận hơn nữa.
 
-Nếu không có ưu đãi để kéo khách hàng, bạn sẽ chẳng thu hút được mấy ai. Nhưng giả sử bạn đã làm được điều đó. Nếu bạn chỉ có độc nhất một thứ để bán, bạn sẽ không thể kiếm được nhiều tiền như tiềm năng vốn có. Do đó, nếu bạn có thêm một thứ để chào bán tiếp theo—một **Upsell Offer**—cuối cùng bạn cũng bỏ túi được thêm kha khá tiền mặt. Dù vậy, bạn vẫn chưa tối đa hóa được doanh thu vì sẽ có rất nhiều người vẫn nói “không”. Vì thế, chúng ta biến những chữ “không” đó thành chữ “có” bằng **Downsell Offers**. Mọi chuyện diễn ra khá mượt mà. Tuy nhiên, mọi thứ sẽ còn tuyệt vời hơn nữa nếu bạn có thêm một nguồn tiền mặt _chắc chắn_ chảy vào tài khoản _tháng này qua tháng khác_ . Thế là bạn tung ra một **Continuity Offers** để hoàn thiện toàn bộ hệ thống. Đó chính xác là cách tôi thích làm. 
+### **Lưu Ý Quan Trọng**
 
-### **Cách Tôi Sắp Xếp Các Phần Trong Sách** 
+Được rồi. Trước khi xả kho đống vàng ròng này, tôi cần nói rõ vài điều:
 
-Tôi bắt đầu với **Attraction Offers**, bởi vì nếu bạn chưa kéo được khách hàng nào, đó là thứ bạn cần tóm lấy đầu tiên. Tiếp theo, chúng ta sẽ bàn về **Upsell Offers**, rồi đến **Downsell Offers**. Cuối cùng, để khép lại bộ tứ ưu đãi, tôi sẽ bật mí cho bạn loại **Continuity Offers** yêu thích nhất của tôi—_đúng cách mà tôi đã học được chúng._ 
+1. **Mọi Doanh Nghiệp Đều Có `Money Model`. Nó Làm Nên Bản Chất Của Kinh Doanh.** Hãy đổi câu thần chú của _người nghèo_ “cái này không hợp ngành tôi đâu” thành câu thần chú của _người giàu_ “làm sao để tôi áp dụng cái này vào doanh nghiệp mình?”. Tất cả đều hiệu quả. _Hãy sáng tạo lên._
+2. **Một Số `Money Model` Hiệu Quả Hơn Ở Ngành Này So Với Ngành Khác.** Chúng chỉ là những cách khác nhau để chào bán sản phẩm. Nếu cứ sao chép y nguyên những gì “họ” làm, bạn sẽ thất vọng. Để mô hình chạy tốt cho doanh nghiệp mình, bạn phải tự thiết kế (đừng lo, tôi sẽ chỉ bạn cách làm).
+3. **Nếu Khách Hàng Đòi Hoàn Tiền — _Hãy Hoàn Tiền._** Đỡ đau đầu. Và nếu bạn mắc lỗi — _hãy sửa lỗi._ Đừng cứng đầu vô lý. Hãy đối xử tử tế với khách hàng. Lần sau, hãy dành thời gian và nguồn lực để thu hút những khách hàng chất lượng hơn.
+4. **Bán Hàng Cưỡng Ép (`Hard Selling`) Chỉ Dành Cho Sản Phẩm Yếu.** Nếu ai đó không muốn mua, _chuyện đó bình thường thôi_. Đừng ép người ta làm trái ý mình. Chỉ cần đưa ra `Offer` đúng lúc khách hàng gặp vấn đề, bạn đã đi trước đối thủ rồi. Nếu họ không muốn, chẳng sao cả. Tìm người khác cần. Đây là trò chơi của những con số.
+5. **Tuân Thủ Pháp Luật.** Tôi học những chiêu này từ nhiều tình huống, nhiều người, nhiều nền tảng, ở những thời điểm và nơi chốn khác nhau với các quy định khác nhau. Luật quảng cáo thay đổi liên tục và thường ngày càng siết chặt — nhất là với từ “miễn phí” (`free`). Hãy hỏi luật sư xem `Offer` bạn định tung ra có hợp pháp hay không. Cuốn sách này nhằm khơi gợi cảm hứng về `Money Model`. Hãy dùng nó theo đúng tinh thần đó.
+6. **Minh Bạch Và Trung Thực.** Hãy nói sự thật. Nếu sự thật chưa đủ hấp dẫn, hãy thay đổi thực tế để nó hấp dẫn hơn, hoặc học cách trình bày lại cho thuyết phục. Đừng nói dối. Bạn sẽ tự hại mình về dài hạn. Khác với nợ thẻ tín dụng, bạn không thể nộp đơn phá sản để xóa sạch tai tiếng. Một khi đã mang tiếng xấu, nó đeo bám bạn cả đời.
+7. **Mọi `Offer` Đều Có Thể Dùng Độc Lập, Bất Cứ Lúc Nào, Theo Bất Kỳ Thứ Tự Nào.** Một doanh nghiệp chỉ cần có lãi là chạy được. Hầu hết `Offer` trong sách đều đạt được yêu cầu tối thiểu đó _ngay khi đứng một mình_. Khi xếp đúng trình tự và đúng thời điểm, chúng tạo nên một **`$100M Money Model`**. Tôi có hoài bão lớn, và cá là bạn cũng thế. Nên chúng ta sẽ dùng tất cả.
 
-### **Cấu Trúc Của Từng Chương** 
+Nói thế đủ rồi, lên đường thôi.
 
-Mỗi chương sẽ bao gồm sáu yếu tố: 
+### **Mở Màn: `Attraction Offers` (Ưu Đãi Thu Hút)**
 
-1. **Hình vẽ tay (Doodle)** lấy trực tiếp từ sổ tay của tôi. Y chang như những gì tôi đã phác thảo. Nó đã giúp tôi ghi nhớ, và chắc chắn nó cũng sẽ giúp bạn khắc ghi sâu sắc. 
+Hầu hết doanh nghiệp chi quá nhiều để kiếm khách hàng và thu về quá ít từ họ. _Họ bị kẹt dòng tiền._ Trong khi đó, bạn cần tiền mặt để kéo thêm khách. Và tôi thích thật nhiều khách hàng. Thế nên tôi luôn giải quyết bài toán này trước tiên bằng một `Attraction Offer`.
 
-2. **Câu chuyện** về lần đầu tiên tôi học được **Money Model** đó. 
+#### **QUÀ TẶNG MIỄN PHÍ: Video Hướng Dẫn Bổ Sung Về Bốn Loại `Offer`**
 
-3. **Mô tả** chi tiết cách thức vận hành của **Money Model** đó. 
+Nếu bạn muốn hiểu sâu hơn cách chúng tôi tư duy khi xếp chồng các tầng `Offer`, hãy truy cập **acquisition.com/training/money**. Hoàn toàn miễn phí và công khai. Mục tiêu của tôi là giành được niềm tin của bạn. Niềm tin được xây từng viên gạch một — hãy để buổi đào tạo này là viên gạch đầu tiên trong nhiều viên gạch tiếp theo. Chúc bạn học vui. Bạn cũng có thể quét mã QR dưới đây nếu ngại gõ địa chỉ.
 
-4. Một vài **ví dụ thực tế** về cách áp dụng **Money Model** này trong các ngành nghề khác nhau. Hãy ngẫm xem bạn có thể ứng dụng nó vào doanh nghiệp của mình như thế nào. 
+![Mã QR video hướng dẫn miễn phí về bốn loại Offer](../assets/images/100m-money-models/01-00-04.png)
 
-5. **Lưu ý quan trọng** cùng các chiến thuật giúp **Money Model** thực sự phát huy tác dụng. Những mẹo nhỏ này sẽ giúp bạn thực thi chiến lược như thể bạn đã làm nó hàng trăm lần—_ngay từ lần thử đầu tiên._ 
+## **Phần II: `Attraction Offers` (Ưu Đãi Thu Hút)**
 
-6. **Tóm tắt**. Toàn bộ các điểm cốt lõi về **Money Model** đó. Cộng thêm một vài góc nhìn bổ sung về cách tối ưu hóa để **Money Model** sinh lời nhiều hơn nữa. 
+_Cách biến sự chú ý thành tiền mặt._
 
-### **Lưu Ý Quan Trọng:** 
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Attraction Offers](../assets/images/100m-money-models/02-01-01.png)
 
-Được rồi. Trước khi tôi "xả kho" toàn bộ mỏ vàng kiến thức này, tôi cần làm rõ một vài điều: 
+`Attraction Offers` giúp tạo ra `Leads` (khách hàng tiềm năng) _và_ chuyển đổi họ thành khách hàng trả tiền. Chúng biến tiền quảng cáo thành tiền mặt bằng cách tặng thứ gì đó miễn phí hoặc giảm giá sâu. Ta làm vậy vì ai cũng thích một món hời. Ở một món hời thực sự, khách hàng nhận được giá trị _cao hơn hẳn_ số tiền họ bỏ ra. Người xa lạ chỉ có thể nghe bạn nói về giá trị. Nhưng họ hiểu _tuyệt đối_ về giá cả. Vì lý do đó, giảm giá biến _bất cứ thứ gì_ thành món hời với hầu hết _mọi người_. Mức giảm càng sâu, món hời càng lớn. Và mức giảm giá lớn nhất chính là _miễn phí_.
 
-1. **Mọi Doanh Nghiệp Đều Cần Có Money Model. Nó Định Nghĩa Bản Chất Của Kinh Doanh.** Hãy vứt ngay câu cửa miệng của _kẻ nghèo_ “cái này không hợp với ngành của tôi” và thay bằng tư duy của _người giàu_ “làm thế nào để áp dụng cái này vào doanh nghiệp của mình?”. Tất cả chúng đều hoạt động tốt. _Hãy sáng tạo lên._ 
+![Thang liên tục giữa Miễn phí và Giảm giá (100% Off - 50% Off - 0% Off)](../assets/images/100m-money-models/02-01-02.png)
 
-2. **Có Những Money Model Sẽ Hiệu Quả Hơn Ở Lĩnh Vực Này So Với Lĩnh Vực Khác.** Chúng chỉ đơn thuần là những cách khác nhau để chào bán sản phẩm. Nếu bạn chỉăm chăm đi sao chép những gì “họ” đang làm, bạn sẽ chuốc lấy thất vọng. Để mô hình thực sự sống khỏe trong doanh nghiệp của bạn, bạn phải tự thiết kế lấy (nhưng đừng lo, tôi sẽ chỉ cho bạn cách). 
+Vậy nên trước hết, mỗi khi tôi nói “miễn phí”, bạn cũng có thể dùng “giảm giá” hoặc “$1”. Mỗi khi tôi nói “giảm giá”, bạn cũng có thể thay bằng “miễn phí” hoặc “$1”, v.v. Chúng nằm trên cùng một dải liên tục vì tất cả đều giảm giá sản phẩm ở một mức nào đó — kể cả khi giảm hẳn 100%!
 
-3. **Nếu Khách Hàng Đòi Hoàn Tiền—Hãy Hoàn Tiền Ngay.** Tránh đau đầu mệt mỏi. Nếu bạn làm sai—_hãy sửa sai ngay._ Đừng cứng đầu hay làm quá lên. Hãy đối xử tốt với khách hàng. Lần sau, hãy đầu tư thời gian và nguồn lực để nhắm đến những khách hàng chất lượng hơn. 
+Nếu bạn nghĩ ra cách dùng ưu đãi giảm giá hoặc miễn phí… thì bạn làm được hết. Phần còn lại, cứ vận dụng cái đầu của bạn để hoán đổi linh hoạt theo tình huống thực tế.
 
-4. **Hard Selling (Bán Hàng Cưỡng Ép) Chỉ Dành Cho Sản Phẩm Yếu Kém.** Nếu ai đó không muốn mua, _đó là chuyện bình thường_ . Đừng cố ép buộc ai đó làm trái ý họ. Hãy sẵn sàng tung ra **Offer** đúng thời điểm khách hàng đang gặp bế tắc, bạn sẽ vượt mặt đối thủ cạnh tranh. Nếu họ không muốn? Không vấn đề gì cả. Hãy tìm người khác cần nó. Kinh doanh là trò chơi của những con số. 
+![Biểu tượng Attraction Offers](../assets/images/100m-money-models/02-01-03.png)
 
-5. **Tuân Thủ Pháp Luật.** Tôi đã đúc rút những chiến lược này từ nhiều hoàn cảnh khác nhau, từ những con người khác nhau, trên các nền tảng khác nhau, vào các thời điểm và địa điểm khác nhau, tuân theo những bộ luật khác nhau. Luật quảng cáo thay đổi liên tục. Và xu hướng duy nhất là ngày càng siết chặt hơn—đặc biệt là khi liên quan đến từ “miễn phí” (free). Hãy tham khảo ý kiến luật sư để xem **Offer** bạn muốn tung ra có hợp pháp hay không. Cuốn sách này nhằm mục đích khơi gợi cảm hứng về **Money Model**. Hãy sử dụng nó theo cách đó. 
+### **Vậy Làm Sao Để Kiếm Tiền Bằng Cách Tặng Đồ Miễn Phí?**
 
-6. **Minh Bạch Và Trung Thực.** Hãy nói lên sự thật. Và nếu sự thật đó chưa đủ sức nặng thuyết phục, hãy thay đổi thực tế để làm cho nó có sức nặng, hoặc học cách định hình lại cách truyền tải sao cho hấp dẫn. Đừng nói dối. Bạn sẽ tự cắt giảm lợi nhuận của chính mình về dài hạn. Và không giống như nợ thẻ tín dụng, bạn không thể nộp đơn xin phá sản để xóa bỏ một tiếng tăm tồi tệ. Một khi đã mang tiếng xấu, nó sẽ đeo bám bạn suốt đời. 
+Nghĩ thế này: người ta vốn _lúc nào cũng_ đi tìm một thứ rồi tiện tay mua nhầm thứ khác. `Attraction Offers` khiến họ làm điều đó _một cách có chủ đích_. Nhưng có món hời nào ngon hơn đồ miễn phí? _Nhiều đồ miễn phí hơn và xịn hơn._ Một món miễn phí thì tuyệt. Hai món miễn phí còn tuyệt hơn. Và biết đâu, để lấy được hai món miễn phí đó, _họ phải mua một món_. Đó là cách chúng ta kiếm tiền từ đồ miễn phí.
 
-7. **Bất Kỳ Offer Nào Cũng Có Thể Dùng Độc Lập, Bất Cứ Lúc Nào, Theo Bất Kỳ Trình Tự Nào.** Một doanh nghiệp chỉ cần hoạt động có lãi là được. Hầu hết các **Offer** trong cuốn sách này đều có thể đáp ứng mức tối thiểu đó _một cách độc lập_ . Nhưng khi được kết hợp theo đúng trình tự và vào đúng thời điểm, chúng sẽ tạo thành một **$100M Money Model** (Mô hình kiếm tiền trăm triệu đô). Tôi có những hoài bão lớn, và tôi cá là bạn cũng vậy. Thế nên, chúng ta sẽ dùng tất cả chúng. 
+Trong phần này, tôi sẽ chia sẻ năm cách tôi thích nhất để kiếm tiền từ việc tặng đồ miễn phí:
 
-Nói thế đủ rồi, giờ thì bắt đầu hành trình thôi! 
+1. Hoàn tiền nếu đạt mục tiêu (`Win Your Money Back`)
+2. Chương trình tặng quà (`Giveaways`)
+3. Ưu đãi mồi nhử (`Decoy Offer`)
+4. Mua X tặng Y miễn phí (`Buy X Get Y Free`)
+5. Trả ít hơn ngay bây giờ hoặc trả nhiều hơn sau (`Pay Less Now or Pay More Later`)
 
-### **Đầu Tiên: Attraction Offers (Ưu Đãi Thu Hút)** 
+Kiếm tiền thôi nào.
 
-Hầu hết các doanh nghiệp chi quá nhiều tiền để có được khách hàng nhưng lại thu về quá ít từ họ. _Họ đang bị kẹt tiền._ Trong khi đó, bạn cần tiền để có thêm khách hàng. Và tôi thì rất thích có nhiều khách hàng. Vì vậy, tôi luôn giải quyết bài toán này đầu tiên bằng một **Attraction Offer**. 
+#### **QUÀ TẶNG MIỄN PHÍ: Video Hướng Dẫn Bổ Sung Về `Attraction Offers`**
 
-#### **QUÀ TẶNG MIỄN PHÍ: Video Hướng Dẫn Bổ Sung Về Bốn Loại Ưu Đãi** 
+Tôi đã làm riêng một video miễn phí giải thích cách `Attraction Offers` vận hành. Muốn xem, bạn cứ truy cập **acquisition.com/training/money**. Không cần điền email đăng ký (`opt-in`). Chúc bạn học vui. Bạn cũng có thể quét mã QR dưới đây nếu ngại gõ địa chỉ.
 
-Nếu bạn muốn có cái nhìn sâu sắc hơn về tư duy phân tầng các **Offer** khác nhau, hãy truy cập acquisition.com/training/money. Nó hoàn toàn miễn phí và công khai. Mục tiêu của tôi là giành lấy niềm tin của bạn. Và niềm tin được xây dựng qua từng viên gạch một. Hãy để khóa đào tạo này là viên gạch đầu tiên trong số rất nhiều viên gạch tiếp theo. Chúc bạn có những trải nghiệm tuyệt vời. Bạn cũng có thể quét mã QR nếu lười gõ địa chỉ web.
-
-# **PHẦN II: PHỄU THU HÚT KHÁCH HÀNG (ATTRACTION OFFERS)** 
-
-_Cách biến những ánh mắt tò mò thành tiền mặt._ 
-
-
-
-Attraction Offers (Phễu thu hút) giúp tạo ra Leads (Khách hàng tiềm năng) _đồng thời_ chuyển đổi họ thành khách hàng thực tế. Chúng biến chi phí quảng cáo thành lợi nhuận bằng cách tặng quà miễn phí hoặc giảm giá sâu. Lý do chúng ta làm vậy rất đơn giản: ai cũng thích món hời. Với một món hời lớn, khách hàng nhận được giá trị _vượt trội_ so với số tiền họ bỏ ra. Những kẻ qua đường hoàn toàn xa lạ có thể hoài nghi về giá trị sản phẩm, nhưng họ thừa sức hiểu về con số giảm giá. Đó là lý do tại sao các chương trình giảm giá có thể biến _bất cứ thứ gì_ thành món hời cho _bất kỳ ai_. Và mức giảm càng sâu, món hời càng lớn. Mức giảm giá đỉnh cao nhất chính là _miễn phí (free)_. 
-
-Trước tiên, hãy quy ước thế này: bất cứ khi nào tôi dùng từ “miễn phí”, bạn hoàn toàn có thể thay bằng “giảm giá” hoặc “chỉ 1 USD”. Ngược lại, khi tôi nói “giảm giá”, bạn cũng có thể hiểu là “miễn phí” hay “1 USD”. Chúng nằm trên cùng một phổ giá trị bởi suy cho cùng, chúng đều đang hạ giá sản phẩm xuống một mức nào đó—thậm chí là giảm 100%! 
-
-Nếu bạn hình dung ra cách dùng chiêu giảm giá hoặc tặng phẩm miễn phí... thì bạn cứ thế mà triển. Phần còn lại, cứ dùng cái đầu sỏi của bạn để biến hóa linh hoạt sao cho phù hợp nhất. 
-
-#### **Làm Thế Nào Để Kiếm Tiền Bằng Cách Tặng Đồ Miễn Phí?** 
-
-Hãy nghĩ thế này: khách hàng lúc nào cũng có xu hướng tìm mua một thứ rồi tiện tay quất luôn thứ khác _một cách tình cờ_. Attraction Offers chính là thứ kích họ làm điều đó _một cách có chủ đích_. Nhưng còn món hời nào đỉnh hơn đồ miễn phí nữa không? Chắc chắn là _nhiều đồ miễn phí hơn và xịn hơn_ rồi! Nhận một món miễn phí thì quá đã. Nhận hai món miễn phí thì còn đã hơn nữa. Và biết đâu, để hốt được hai món miễn phí đó, _họ sẽ phải mua thêm một món trả phí_. Đó là cách chúng ta kiếm tiền từ đồ <u>miễn phí.</u> 
-
-Trong phần này, tôi sẽ bật mí 5 chiến lược đỉnh nhất để kiếm tiền từ việc cho đi miễn phí: 
-
-1. Hoàn Tiền 100% Nếu Đạt Mục Tiêu (Win Your Money Back) 
-
-2. Tặng Quà Độc Quyền (Giveaways) 
-
-3. Chiêu Mồi Nhử (Decoy Offer) 
-
-4. Mua X Tặng Y Miễn Phí (Buy X Get Y Free) 
-
-5. Trả Ít Hơn Hôm Nay Hoặc Trả Nhiều Hơn Ngày Mai (Pay Less Now or Pay More Later) 
-
-Giờ thì kiếm tiền thôi nào! 
-
-
-
-**QUÀ TẶNG MIỄN PHÍ: Video Hướng Dẫn Về Attraction Offers** Tôi đã làm riêng cho bạn một video hướng dẫn cách vận hành các phễu thu hút khách hàng. Nếu muốn nhận, hãy truy cập ngay `acquisition.com/training/money`. Không cần điền form đăng ký rườm rà gì cả. Cứ tận hưởng đi. Hoặc quét mã QR luôn cho nhanh nếu bạn lười gõ địa chỉ web. 
-
-
-
-
-
-### **Hoàn Tiền 100% Nếu Đạt Mục Tiêu (Win Your Money Back)** 
-
-_Nếu bạn làm việc x trong khoảng thời gian y và tuân thủ các quy tắc z, bạn sẽ được hoàn lại 100% tiền._ 
-
-
-
-_Tháng 6 năm 2013._ 
-
-Tôi ngồi trong một căn phòng toàn những chủ phòng gym kỳ cựu, và tôi lúc đó chỉ là một tay mơ. Mọi người lần lượt chia sẻ về những chiến lược đang mang lại hiệu quả. Đúng lúc đó, Danny lên tiếng: 
-
-_“_ Ừ thì... như anh em đã biết, tôi đang chật vật với khâu chốt sale... nhưng hình như tôi vừa ngộ ra rồi. Dạo trước có một ông khách cứng đầu chẳng chịu mua _bất cứ thứ gì_. Ổng thừa nhận là rất cần tập luyện, nhưng lại cứ kì kèo là cần người kèm cặp sát sao hơn. Hai bên cứ kỳ kèo qua lại mãi, rồi cuối cùng ổng tung ra ý tưởng này. Ổng bảo: _‘Thế này nhé: Tôi đưa ông 500 đô. Ông kèm tôi tập trong 8 tuần. Nếu tôi đạt mục tiêu, ông phải trả lại tiền cho tôi. Đổi lại, ông được dùng kết quả của tôi để quảng bá cho phòng gym. Chơi chứ?’_” 
-
-“Thế... chuyện gì đã xảy ra tiếp?” – Tôi hỏi. 
-
-Danny đáp: “Tôi nghĩ đằng nào ổng cũng có mua đâu, nên cứ gật đầu bán đại cho rồi.” 
-
-“Okay, thế kết quả ra sao?” 
-
-“Ổng cán đích mục tiêu luôn chứ sao.” 
-
-“Thế ông có trả lại tiền cho ổng không?” 
-
-“Cứ nghĩ là tôi phải trả đúng không? Không đâu, ổng dùng chính số tiền đó để mua thêm gói tập tiếp!” 
-
-“Nghe cũng xuôi phết nhở. Thế còn vụ dùng kết quả của ổng để marketing thì sao?” 
-
-“Trời ạ, nhờ khoe ảnh trước và sau khi tập của ổng mà tôi kéo về tận _mười ba_ khách hàng giới thiệu (referrals) đấy!” 
-
-
-
-“Điên rồ thật. Nghe bắt đầu hấp dẫn rồi đấy.” 
-
-“Ừ, tôi biết chứ. Giờ thì tôi áp dụng chiêu này cho tất cả mọi người luôn. Hiệu quả vượt trội mà khách thì mê tít. Toàn bộ chiến dịch quảng cáo miễn phí mà họ tự nguyện làm giúp đã kéo cả đám bạn bè và người thân của họ đến đăng ký tập cùng. Doanh thu của tôi đang cao kỷ lục đây này.” 
-
-*** 
-
-Đây là lần đầu tiên tôi tận mắt chứng kiến một mô hình Offer kiểu này. Dù tôi đã tinh chỉnh lại theo thời gian, nhưng cốt lõi của nó vẫn nguyên vẹn: _trả tiền trước và có cơ hội nhận lại tiền sau_. Tôi đã áp dụng nó cho cả dịch vụ huấn luyện cá nhân (private training), tập nhóm, tư vấn dinh dưỡng 1-1 lẫn tư vấn dinh dưỡng nhóm. Khi thấy chiến lược này hoạt động quá hiệu quả với tệp khách hàng hiện tại, tôi bắt đầu đưa nó thẳng vào các chiến dịch Paid Ads nhắm đến khách hàng mới. Chi phí kiếm khách (CAC) giảm tụt quần và lượng Leads thì bùng nổ mạnh mẽ! 
-
-### **Mô Tả Chi Tiết** 
-
-Một chiến lược Hoàn Tiền 100% (Win Your Money Back Offer) hoạt động như sau: _Bạn_ sẽ là người đặt ra mục tiêu cho khách hàng _đồng thời_ vạch ra lộ trình để họ chạm tới mục tiêu đó. Nếu họ hoàn thành, họ sẽ đủ điều kiện nhận lại toàn bộ tiền mặt _hoặc_ nhận lại dưới dạng tín dụng mua hàng (store credit). 
-
-Đây là mô hình giúp chuỗi phòng gym của tôi bùng nổ mạnh mẽ hơn bất cứ chiến lược nào khác. Nó cũng chính là Grand Slam Offer đầu tiên mà Gym Launch truyền dạy cho các chủ phòng gym. Khả năng tùy biến của nó thì vô đối. Thế nên, nếu bạn muốn gom thêm tiền mặt, hút thêm khách mới và giúp họ đạt kết quả tốt hơn—chẳng có thứ gì đánh bại được mô hình này. 
-
-Để chơi bài “Hoàn Tiền Nếu Đạt Mục Tiêu”, khách hàng sẽ có ba lựa chọn: Đạt Kết Quả (Results), Thực Hiện Hành Động (Actions), hoặc Cả Hai. Để mô hình này vận hành trơn tru, bạn bắt buộc phải làm cho các kết quả và hành động đó trở nên cực kỳ _đơn giản_ để theo dõi. 
-
-<u>Kết quả (Results):</u> Ở đây, bất kể họ làm cách nào, miễn là khách hàng đạt được kết quả đề ra, họ sẽ được hoàn tiền. Ví dụ: Kiếm được X đô la một tháng, có thêm Y khách hàng, giảm được Z cân, v.v. _Về cơ bản, họ đang đặt cược vào năng lực tự thân để chạm tới mục tiêu._ 
-
-<u>Hành động (Actions):</u> Ở đây, bạn buộc họ phải chịu trách nhiệm về việc _hoàn thành các hành động_ thay vì chỉ chăm chăm nhìn vào _kết quả_. Bất kể kết quả ra sao, miễn là khách hàng thực hiện đúng những gì bạn yêu cầu, họ sẽ được hoàn tiền. Ví dụ: tham gia đầy đủ các buổi tập, các cuộc gọi, các buổi họp, ghi chép tiến độ, chụp ảnh, làm bài tập về nhà được giao, v.v. _Ở đây, họ đang đặt cược vào khả năng tuân thủ hướng dẫn._ 
-
-<u>Hành động</u> _<u>và</u>_ <u>Kết quả (Actions & Results):</u> Ở đây, bạn yêu cầu khách hàng vừa phải tuân thủ tuyệt đối chỉ dẫn, vừa phải đạt được kết quả cuối cùng. Nếu hoàn thành cả hai, họ nhận lại tiền. Thường thì những người mới bắt đầu sẽ thiếu kỹ năng để tự đạt mục tiêu. Ngay cả khi họ tự tin đặt cược vào bản thân, họ vẫn cầm chắc thất bại. Bằng cách thiết lập một mục tiêu chuẩn xác _kèm theo_ lộ trình cầm tay chỉ việc, họ mới có một cơ hội chiến đấu thực sự. _Ở đây, họ đặt cược vào khả năng nghe lời hướng dẫn của bạn và tin rằng hướng dẫn đó sẽ mang lại kết quả._ 
-
-**Tóm lại:** Khách hàng bỏ tiền túi ra trước. Nếu họ hoàn thành ĐẦY ĐỦ HÀNH ĐỘNG HOẶC ĐẠT ĐƯỢC KẾT QUẢ HOẶC CẢ HAI—_họ sẽ nhận lại toàn bộ tiền mặt hoặc điểm tín dụng mua hàng_. 
-
-### **Ví Dụ Thực Tế** 
-
-#### **Mô Hình B2C (Business To Consumer): Lộ Trình 28 Ngày Miễn Phí** 
-
-Đặt cọc X đô la và nhận lại 100% tiền nếu bạn: 
-
-Tham gia đầy đủ tất cả các buổi tư vấn. 
-
-Đăng tải tiến độ bản thân lên nhóm kín ít nhất 1 lần/tuần. 
-
-- Viết nhật ký hàng ngày trên app của chúng tôi. 
-
-Tham gia buổi đánh giá phản hồi và buổi chuyển đổi tâm lý. 
-
-(Gợi ý ngầm: các cuộc gọi và buổi họp chính là cơ hội vàng để bạn tung ra thêm nhiều Offer khác.) 
-
-**Mô Hình B2B (Business To Business): Thử Thách 5 Ngày Kiếm 5 Khách Hàng Miễn Phí** 
-
-Đặt cọc X đô la và nhận lại toàn bộ nếu bạn: 
-
-Gửi 100 tin nhắn mỗi ngày. 
-
-- Báo cáo số liệu tin nhắn đã gửi. 
-
-- Tham gia buổi đào tạo hàng ngày. 
-
-- Đăng bài nộp bài tập hoàn thành lên nhóm. 
-
-- Tham gia buổi tư vấn vào ngày thứ 5. 
-
-(Gợi ý ngầm: đây là lúc bạn chào bán thêm các sản phẩm và dịch vụ ngon hơn, xịn hơn hoặc hoàn toàn mới.) 
-
-#### **Mô Hình Sản Phẩm Vật Lý: Lái Xe Đạt 1 Triệu Dặm, Nhận Ngay Xe Miễn Phí** 
-
-Nhận ngay một chiếc xe miễn phí nếu bạn: 
-
-
-
-Mua một chiếc xe mới tinh từ đại lý của chúng tôi. 
-
-Lái chiếc xe đó chạm mốc 1.000.000 dặm. 
-
-Mang xe trả lại cho chúng tôi. 
-
-- Chụp ảnh và tham gia sự kiện họp báo công bố. 
-
-- Chúng tôi sẽ khấu trừ toàn bộ số tiền bạn đã mua xe ban đầu để chuyển thành điểm tín dụng cho chiếc xe tiếp theo. 
-
-(Đây là một Offer có thật 100%.)
-
-### **Lưu ý quan trọng**
-
-Mô hình **Core Offer** này đã tạo ra hơn 1 tỷ đô-la doanh thu trên toàn ngành. Nó thực sự hiệu quả. Tôi đã kiếm được rất nhiều tiền từ nó. Và bạn cũng thế.
-
-**Chiến lược "Hoàn lại tiền nếu đạt kết quả" (Win Your Money Back) phát huy tác dụng với cả khách hàng mới, khách hàng hiện tại** ***và*** **cả khách hàng cũ.** Tôi thích áp dụng nó cho khách hàng mới vì nó mang lại mức ưu đãi lớn nhất có thể—lên tới 100%. Tôi thích dùng cho khách hàng hiện tại vì nó giúp gắn kết họ chung một nhóm với khách hàng mới. Và tôi thích dùng nó để kéo khách hàng cũ quay lại vì những ưu đãi lớn đủ sức thuyết phục họ tái ngộ.
-
-**Nó cực kỳ hiệu quả với những thứ mà mọi người hay bắt đầu rồi… bỏ dở.** Chẳng hạn như khởi nghiệp, học kỹ năng mới, giảm cân, tập thể dục, làm đẹp, chăm sóc bản thân, quản lý thời gian, quản lý sức khỏe tinh thần, v.v. Nó duy trì động lực vượt qua những chướng ngại tâm lý ban đầu khi mới học việc. Cho đến nay, tôi chưa từng thấy phương pháp thiết lập chương trình nào mang lại kết quả tốt hơn thế—một mối quan hệ đôi bên cùng có lợi thực sự (win-win).
-
-**Đừng lo lắng. Mô hình này vẫn sinh lời.** Nếu bạn thực sự phải hoàn lại toàn bộ tiền, ưu đãi này sẽ chẳng kiếm được đồng nào—*nhưng thực tế không phải vậy*. Thứ nhất, nhiều người sẽ không đạt điều kiện—ngay cả với những tiêu chuẩn rất thực tế. Thứ hai, những người *thực sự đạt điều kiện* thường sẽ tiếp tục ở lại làm khách hàng. Nhưng họ chỉ có thể tiếp tục mua sắm *nếu bạn có thứ khác để bán*. Vì vậy, hãy chuẩn bị sẵn một sản phẩm **Upsell** để áp dụng khoản tiền thưởng của họ (Phần III).
-
-**Chỉ tung ra ưu đãi “Hoàn lại tiền nếu đạt kết quả” nếu bạn thấy thoải mái với việc hoàn tiền!** Hoàn tiền là một phần tất yếu của kinh doanh. Tuy nhiên, nếu được quảng cáo bài bản, ưu đãi này sẽ kéo về một lượng lớn khách hàng tiềm năng (*Leads*) chất lượng. Và khi bạn giới thiệu một **Front-end / Back-end offer** tuyệt vời cho những khách hàng hài lòng, *bạn sẽ thu về khoản lợi nhuận khổng lồ*. Con số này thừa sức bù đắp cho các khoản hoàn tiền. Dựa trên dữ liệu chúng tôi thu thập từ hàng nghìn phòng gym, có khoảng 10% tổng số khách hàng sẽ yêu cầu hoàn tiền. Nếu bạn không chịu được áp lực này, đừng làm.
-
-**Thay vì trả tiền mặt, hãy cấp tín dụng mua hàng (Store Credit).** Nếu không muốn hoàn tiền mặt, bạn có thể thay thế bằng credit dùng cho dịch vụ/sản phẩm của cửa hàng. Các bài thử nghiệm của tôi cho thấy việc tặng credit hay hoàn tiền mặt đều mang lại số lượng khách hàng tương đương nhau. Thế nên, bạn cứ dùng credit cho khỏe. Tuy nhiên, nếu vẫn muốn quảng bá nó dưới dạng ‘miễn phí’, hãy kèm theo một **chính sách cam kết thỏa mãn không điều kiện**. <u>Việc bổ sung cam kết không điều kiện này</u> hoàn toàn không làm thay đổi đáng kể số lượng người muốn đòi lại tiền. Hãy nhớ tham vấn ý kiến đội ngũ pháp lý tại địa phương của bạn.
-
-**Đừng kiếm tiền bằng mọi giá.** Nếu ai đó không muốn giữ tiền của tôi, tôi còn muốn trả lại họ nhiều hơn thế nữa. Quy tắc cá nhân của tôi là: nếu khách hàng yêu cầu hoàn tiền—dù họ có lý hay không—*tôi vẫn trả lại ngay*. Hãy tập trung vào việc tìm kiếm khách hàng tiếp theo.
-
-**Cách thiết lập tiêu chí cho chương trình “Hoàn lại tiền nếu đạt kết quả”.** Các tiêu chí này chính là yếu tố quyết định sự sống còn của chiến dịch. Một bộ tiêu chí tốt phải có 3 đặc điểm sau:
-
-**1) Dễ đo lường.** Hãy hướng dẫn họ *chính xác những việc cần làm* (nếu không họ sẽ làm hỏng bét). Sẽ là điểm cộng lớn nếu đó là những việc họ đang làm sẵn. Ví dụ: Điện thoại đã tự động đếm bước chân. Phần mềm soạn thảo đã tự động đếm số từ. Máy ảnh tự động gắn ngày tháng lên ảnh.
-
-**2) Mang lại kết quả cho khách hàng.** Hãy đặt ra các tiêu chí có khả năng giúp họ đạt được mục tiêu mong muốn. Các tiêu chí *thực tế* là hoàn hảo nhất. Nếu bạn thấy tiêu chí có vẻ quá dễ, thì có lẽ nó đã *tiệm cận* mức thực tế rồi. Sẽ cần vài lần thử nghiệm để làm cho đúng, nhưng bất cứ điều gì đáng làm đều đòi hỏi điều đó. Ví dụ: tham gia các buổi họp, tập luyện, xem video, v.v. Bất cứ điều gì mà những khách hàng xuất sắc nhất làm để đạt kết quả tốt nhất, hãy bắt *tất cả mọi người* làm theo (và họ cũng sẽ đạt kết quả tuyệt vời).
-
-**3) Quảng bá cho doanh nghiệp.** Biến việc quảng bá doanh nghiệp thành một phần trong tiêu chí của bạn. Ví dụ: đăng bài về hành trình tham gia, gắn thẻ trên mạng xã hội, giới thiệu khách hàng mới (*referrals*), hoặc để lại đánh giá và lời chứng thực (*testimonials*).
-
-**Cách áp dụng Store Credit hiệu quả [QUAN TRỌNG].** Khi khách hàng giành được quyền hoàn lại tiền, hãy đề xuất áp dụng khoản tiền đó cho một gói dịch vụ dài hạn hơn hoặc gói trọn gói lớn hơn. Chỉ cần đề xuất trừ vào một thứ có giá trị cao hơn số tiền họ thắng được. Theo kinh nghiệm của tôi, cách này giúp khách hàng tiếp tục gắn bó và mang lại cho bạn nhiều doanh thu hơn. Dưới đây là cách vận hành:
-
-- Bạn có một sản phẩm hoặc dịch vụ trị giá 200 USD mỗi tháng.
-
-- Khách hàng nhận được 600 USD credit. <u>Tránh</u> việc tặng ngay ba tháng miễn phí <u>ngay từ đầu</u>.
-
-- Thay vào đó, hãy chia đều 600 USD trong 12 tháng → (600 USD / 12 tháng = giảm 50 USD/tháng).
-
-- Bây giờ họ sẽ phải trả: 200 USD mỗi tháng — giảm 50 USD = 150 USD mỗi tháng.
-
-- Nói rõ hơn là họ có quyền sử dụng credit theo bất kỳ cách nào họ muốn. Nhưng tôi khuyên bạn nên đề xuất cách này đầu tiên. Nếu họ khăng khăng đòi dùng hết một lần ngay từ đầu, bạn có thể chia sẻ kinh nghiệm của tôi—mọi người rất dễ bỏ dở nếu họ không phải trả *bất cứ khoản phí nào*. Một mức ưu đãi giảm giá kéo dài sẽ giữ chân họ gắn bó lâu dài. Do đó, việc giữ lại một chút "da thịt" trong cuộc chơi hoàn toàn nằm trong lợi ích tốt nhất của khách hàng.
-
-- Thông tin chi tiết về ưu đãi Upsell này có trong chương Rollover Upsell (Phần III).
-
-**Mọi cuộc họp và cuộc gọi đều là cơ hội để tung ra các ưu đãi mới.** Hãy biến các buổi gặp mặt kiểm tra tiến độ thành một phần trong điều kiện hoàn tiền bất cứ khi nào bạn có thể. Và hãy bắt buộc tham gia các cuộc họp này để họ được hoàn tiền. Ngoài việc giúp họ thành công, đây còn là những cơ hội vàng để chào bán các sản phẩm **Upsell**. Vì vậy, sau khi kiểm tra tiến độ, hãy đưa ra đề xuất phù hợp dựa trên phản hồi của họ. Chương trình “Hoàn lại tiền nếu đạt kết quả” tại các phòng gym của tôi gồm có 3 buổi hẹn:
-
-- Tư vấn Dinh dưỡng → Chụp ảnh “Trước khi tập” → Tôi chào bán sản phẩm bổ sung (*supplements*).
-
-- Kiểm tra Tiến độ → Tôi chào bán gói hội viên (*membership*).
-
-- Đánh giá Sự biến đổi → Chụp ảnh “Sau khi tập” → Tôi chào bán lại gói hội viên.
-
-   - Nếu họ đã mua gói hội viên ở buổi gặp trước, tôi sẽ dành một mức giá chiết khấu nếu họ thanh toán trước cho cả năm.
-
-**Biến tất cả mọi người thành người chiến thắng.** Hãy quảng cáo và bán chương trình với tâm thế rằng họ chỉ lấy lại được tiền nếu hoàn thành đủ tiêu chí. Nhưng đến khoảng giữa chặng đường, hãy tung ra ưu đãi tiếp theo *như thể họ đã chắc chắn thắng cuộc*. Bạn sẽ giúp khách hàng giảm bớt lo lắng về việc thất bại *đồng thời* giữ chân họ ở lại lâu hơn. Họ cũng sẽ yêu quý bạn nhiều hơn nữa. Kiểu như thế này:
-
-*“Tôi biết bạn đang cố gắng đạt được mục tiêu ngắn hạn này, nhưng mục tiêu dài hạn của bạn là gì?... Ồ, nghe tuyệt quá đấy. Bạn hiểu rằng vấn đề không nằm ở riêng chương trình này mà là kết quả dài hạn của bạn, phải không? Nói thế này nhé, để thể hiện mong muốn của tôi trong việc giúp bạn chạm tay tới mục tiêu dài hạn đó, tôi sẽ áp dụng khoản credit của chương trình này sang chương trình tiếp theo—dù bạn có đạt mục tiêu ngắn hạn hay không đi nữa—bạn thấy sao nào?”*
-
-**Vào cuối chương trình, hãy để những kẻ “thua cuộc” cũng được chiến thắng.** Nếu ai đó từ chối lời mời Upsell đầu tiên *và* đồng thời không vượt qua được thử thách, bạn *<u>vẫn có thể</u>* Upsell họ một lần nữa. Cách làm như sau: hãy hành xử như thể họ đã thắng. Tôi thường nói thế này:
-
-*“Đừng bận tâm về điều đó. Bạn đã bắt đầu. Đó mới là chiến thắng lớn nhất trong tất cả. Dù bạn chưa đạt được mục tiêu ngắn hạn, nhưng bạn đã hoàn thành mục tiêu của chúng tôi—đó là làm đến cùng những gì đã bắt đầu. Để cho bạn thấy rằng chúng ta đồng hành đường dài với nhau, chúng tôi sẽ chuyển toàn bộ khoản tiền cọc của bạn thành credit để tiếp tục gắn bó lâu dài cùng chúng tôi. Bằng cách đó, bạn vừa lấy lại được tiền mà chúng ta vẫn có thể đạt được mục tiêu của bạn. Bạn thấy thế nào?”*
-
-Bạn sẽ biến một khuôn mặt cau có thành nụ cười rạng rỡ và họ sẽ yêu quý bạn vì điều đó. Hãy nhớ rằng—<u>chúng ta không có được khách hàng chỉ để chốt một đơn hàng, chúng ta chốt đơn hàng là để có được khách hàng.</u>
-
-**Mô hình "Hoàn tiền nếu thành công" có cấu trúc đơn giản nhưng cực kỳ linh hoạt.** Về bản chất, bạn cung cấp một sản phẩm hoặc dịch vụ kèm theo cam kết hoàn tiền nếu khách hàng thực sự áp dụng nó. Sau đó, nếu họ làm theo đúng những gì bạn hướng dẫn, họ sẽ đạt kết quả tốt và sẵn sàng đón nhận các **Core Offer** (Gói sản phẩm cốt lõi) tiếp theo hoặc cam kết đồng hành dài hạn hơn. 
-
-#### **Tóm tắt ý chính** 
-
-Mô hình "Hoàn tiền nếu thành công" là một thứ vũ khí ma thuật cho các doanh nghiệp đòi hỏi khách hàng phải nỗ lực liên tục để đạt được kết quả mong muốn. 
-
-- Mô hình này cực kỳ lợi hại vì những lý do sau: 
-
-   - Bạn thu về một lượng tiền mặt lớn ngay từ đầu (up front cash). 
-
-   - Bạn thuyết phục được nhiều khách hàng gật đầu hơn nhờ giảm thiểu rủi ro cho họ. 
-
-   - Bạn giúp khách hàng đạt được kết quả vượt trội. 
-
-   - Bạn giữ chân khách hàng gắn bó lâu dài hơn. 
-
-   - Chính họ sẽ là người quảng cáo cho dịch vụ của bạn để mang về thêm nhiều khách hàng mới. 
-
-- Đưa một vài buổi tư vấn/họp nhóm vào điều khoản cam kết sẽ tạo cơ hội tuyệt vời để bạn kiểm tra tiến độ của khách hàng và chào bán các giải pháp phù hợp với nhu cầu riêng của họ. 
-
-- Ai cũng nghĩ các doanh nghiệp kiếm tiền từ những kẻ thất bại trong chương trình. Sai bét. Tiền thật đến từ những người thành công _và khi đó bạn có thứ khác để bán cho họ._ Hãy tin tôi điều này. Bạn mang lại càng nhiều kết quả, bạn càng kiếm được nhiều tiền. Hãy nhìn xa trông rộng. 
-
-- Thiết kế tiêu chí hoàn tiền sao cho dễ đo lường, bám sát mục tiêu của khách hàng và có lợi cho doanh nghiệp. 
-
-- Chỉ áp dụng mô hình này nếu tỷ lệ hoàn tiền của bạn dưới 5%. Nếu không, hãy sửa lại sản phẩm trước khi làm việc này. Bạn sẽ đối mặt với rủi ro phải móc hầu bao hoàn tiền quá nhiều đấy. 
-
-- Thay vì trả tiền mặt, hãy quy đổi thành tín dụng cửa hàng (store credit) để áp dụng cho một **Core Offer** khác, tốt nhất là có giá trị cao hơn. Bạn muốn họ tiếp tục là khách hàng của mình cơ mà… vậy thì hãy tạo cơ hội cho họ. Đừng bao giờ muốn khách hàng ngừng trả tiền cho bạn. 
-
-- Để chốt được nhiều đơn hơn và giữ chân khách hàng tốt hơn, hãy biến tất cả mọi người thành người chiến thắng trong âm thầm. Bằng cách đó, họ sẽ luôn bất ngờ và biết ơn khi bạn tung ra **Upsell Offer** (Gói sản phẩm nâng cấp). 
-
-
-
-#### **QUÀ TẶNG MIỄN PHÍ: Video Đào tạo về Mô hình "Hoàn tiền nếu thành công"** 
-
-Tôi đã kiếm được một khoản tiền khổng lồ từ mô hình này và vẫn còn rất nhiều chi tiết, câu chuyện hậu trường mà tôi không thể nhét hết vào cuốn sách. Nếu bạn muốn tìm hiểu sâu hơn, tôi đã làm sẵn một video miễn phí dành cho bạn, không cần để lại email (**opt-in**). Chỉ cần truy cập acquisition.com/training/money để xem. Bạn cũng có thể quét mã QR nếu lười gõ địa chỉ. 
-
-
-
-
-
-
-
-### **Chương trình Quà tặng & Bốc thăm trúng thưởng (Giveaways)** 
-
-_Nhiều người tham gia… nhiều người thắng cuộc._ 
-
-
-
-**Tuyên bố miễn trừ trách nhiệm**: Các chương trình bốc thăm và tặng quà chịu sự quản lý rất ngặt nghèo của pháp luật. Lý do chính: chúng quá ư là quyền năng. Và nếu làm sai cách, chúng có thể biến thành các hình thức xổ số phi pháp—chúng ta không muốn điều đó chút nào. Đi tù thì "no bueno" (không ổn chút nào đâu). Hãy đảm bảo bạn tuân thủ mọi luật lệ quảng cáo tại địa phương. Nội dung này hoàn toàn không phải là sự đảm bảo về mặt pháp lý. Tôi không chịu trách nhiệm cho bất kỳ hành động nào bạn làm hoặc không làm sau khi đọc chương trình này. Phù—ok—xong phần thủ tục pháp lý nhé. 
-
-_Tháng 8 năm 2020._ 
-
-Tôi có một cuộc gọi qua điện thoại với chủ một doanh nghiệp chuyên cấp chứng chỉ thể hình để trao đổi công việc. Chỉ trong vài phút, anh ấy đã phác sơ qua cách họ đào tạo, cấp chứng chỉ cho những người đam mê thể hình và giúp những học viên đó tìm kiếm khách hàng. 
-
-“Mô hình kinh doanh của anh hay đấy,” tôi nói. “Anh kiếm **Leads** (Khách hàng tiềm năng) bằng cách nào?” 
-
-“Khá đơn giản thôi. Chúng tôi quảng cáo một suất học bổng toàn phần cho toàn bộ chương trình. Mọi người nộp hồ sơ bằng thông tin liên hệ kèm theo việc trả lời một vài câu hỏi. Chúng tôi hỏi những câu kiểu như ‘Tại sao chúng tôi nên chọn bạn cho suất học bổng toàn phần này?’. Câu trả lời xuất sắc nhất sẽ giành trọn học bổng. Nhưng chúng tôi còn làm một việc thú vị hơn nữa cơ…” 
-
-“Hay đấy, nói tiếp đi anh…” tôi giục. 
-
-
-
-“Chúng tôi trao cả các suất học bổng bán phần.” 
-
-“Ý anh là sao? Nó hoạt động thế nào?” 
-
-“À, chúng tôi thường chọn được một người xuất sắc nhất cho suất toàn phần. Nhưng có hàng đống người khác cũng có những câu chuyện rất truyền cảm hứng, thế nên tôi muốn chắc chắn rằng họ cũng nhận được học bổng. Tôi chỉ có thể trao một suất toàn phần, nhưng _tôi có thể tặng bao nhiêu suất bán phần tùy thích._” 
-
-Và lúc đó, một tia chớp lóe lên trong đầu tôi. 
-
-“Aha… Vậy là rất nhiều người nộp đơn tranh ‘giải đặc biệt’ và chỉ một người rinh giải. Nhưng những ứng viên còn lại vẫn đủ điều kiện nhận các giải nhỏ hơn?” 
-
-“Chính xác. Thế nên tôi làm rùm beng lên về người chiến thắng học bổng toàn phần, nhưng sau đó tôi gọi điện cho tất cả những người còn lại để thông báo họ đã giành được học bổng bán phần. Lúc tôi thông báo, họ phấn khích tột độ. Hầu hết bọn họ chốt đơn tham gia chương trình ngay tức khắc.” 
-
-“Vậy là họ thậm chí còn không biết giá thực tế của khóa học khi nhấc máy gọi điện cho anh à?” 
-
-“Chuẩn luôn.” 
-
-“Nhưng họ biết _giá trị_ của suất học bổng toàn phần, và khi anh đưa ra mức giá đã được giảm nhờ học bổng bán phần, thì đó vẫn là một món hời cực lớn.” 
-
-“Không trật đi đâu được.” 
-
-“Thế là anh không chỉ thu về một lượng **Leads** cực kỳ tương tác, mà còn chốt được nhiều khách hàng hơn nhờ ‘chiêu trò giảm giá bất ngờ’ này á? Quá thiên tài.” 
-
-“Nó hoạt động _hiệu quả khủng khiếp_. Thực ra chúng tôi phải đặt hạn mức để đảm bảo đủ khả năng phục vụ toàn bộ lượng đăng ký mới. Tin hay không thì tùy, chúng tôi cũng đang dạy chính chiến lược này cho các huấn luyện viên mà chúng tôi cấp chứng chỉ. Nó mang lại hiệu quả cao không kém khi dùng để kiếm khách hàng tập thể hình—thậm chí đôi khi còn tốt hơn nữa.” 
-
-“Quá đỉnh.” 
-
-*** 
-
-Anh ấy áp dụng mô hình này như một ưu đãi giáo dục và một ưu đãi thể hình. Nhưng nó còn làm được nhiều hơn thế rất nhiều. Tôi sẽ chỉ cho bạn cách ứng dụng nó vào _bất kỳ_ ngành nghề kinh doanh nào. Các chương trình **Giveaways** miễn phí sẽ đẻ ra hàng đống **Leads** thực sự quan tâm đến _<u>sản phẩm đắt đỏ nhất của bạn.</u>_ Còn điều gì tuyệt vời hơn thế nữa cơ chứ?
-
-### **Mô tả**
-
-Giveaway Offer (Lời chào hàng quà tặng) là hình thức quảng cáo trao cho khách hàng cơ hội trúng một giải thưởng lớn đổi lấy thông tin liên hệ và bất kỳ thứ gì bạn muốn. Sau đó, khi đã chọn được người chiến thắng, bạn sẽ bán giải thưởng lớn đó cho tất cả những người còn lại với mức giá ưu đãi. Hình thức này còn được gọi bằng nhiều cái tên khác nhau như “học bổng”, “rút thăm trúng thưởng”, “quay số”, v.v. Bản chất của chúng đều là: “tham gia để có cơ hội trúng thưởng”. Để chạy một Giveaway Offer, bạn cần: 
-
-- Chọn một Giải Đặc Biệt (Grand Prize). 
-
-- Lên phương án chào hàng khuyến mãi (Promotional Offer). 
-
-- Thu thập thông tin liên hệ và các tiêu chí xét duyệt khác. 
-
-- Đưa ra các hành động cụ thể mà người tham gia cần hoàn thành để đủ điều kiện nhận giải. 
-
-- Đặt thời hạn cho chương trình để tạo tính khẩn cấp (urgency). 
-
-- Công bố người trúng Giải Đặc Biệt và liên hệ với tất cả những người còn lại. 
-
-Hãy cùng đi sâu vào từng bước một. 
-
-**1. Chọn Giải Đặc Biệt (Grand Prize).** Hãy biến Giải Đặc Biệt thành _thứ mà bạn muốn tất cả mọi người đều phải mua_. Hãy gắn một giá trị bằng tiền mặt cho giải thưởng này để làm mốc neo giá (price anchor). Ví dụ, nếu bạn bán gói sản phẩm trị giá $5,000 với giá $2,000, hãy quảng cáo mức giá trị $5,000 đó! 
-
-**2. Lên Phương Án Chào Hàng Khuyến Mãi (Promotional Offer).** Lời chào hàng khuyến mãi đóng vai trò tương tự như “suất học bổng một phần” trong câu chuyện trên. Bạn tạo ra nó bằng cách nâng cấp Core Offer của mình thông qua giảm giá, tặng quà kèm, hoặc thay đổi một chút so với Giải Đặc Biệt nhằm tạo cơ sở hợp lý để giảm giá (dùng Giải Đặc Biệt làm mốc neo giá). Giảm giá càng sâu, lời chào hàng càng sức hút. Vì vậy, giá trị bạn gán cho Giải Đặc Biệt càng lớn thì càng có lợi! 
-
-Hãy nhớ rằng, các **leads** đã tham gia chương trình vì họ thấy Giải Đặc Biệt hấp dẫn. Hình thức này mang lại cho bạn những **qualified leads** (khách hàng tiềm năng chất lượng) vì bạn đang bán lại chính thứ mà họ đã _thể hiện sự quan tâm_ với một mức giá ưu đãi. Bạn có thể gọi lời chào hàng khuyến mãi của mình—thứ mà bạn bán cho tất cả những người còn lại—bất cứ cái gì nghe kêu một chút: học bổng, thẻ quà tặng, trừ tiền trực tiếp, tín dụng cửa hàng, voucher, v.v. 
-
-**3. Thu Thập Thông Tin Liên Hệ.** Để đổi lấy cơ hội trúng thưởng, hãy xin phép họ được liên hệ bằng bất kỳ hình thức nào bạn muốn cho các chiến dịch **follow-up** (chăm sóc/tiếp thị lại) sau đó. 
-
-Ngoài ra, tôi thường khảo sát về _tính đủ điều kiện_ (eligibility) nhận giải và yêu cầu họ thực hiện các _hành động xét duyệt_ (qualifying actions). 
-
-- **Tính đủ điều kiện (Eligibility).** Tôi hỏi xem họ có phù hợp với sản phẩm của mình không. Ví dụ như _“Bạn có đang sở hữu một phòng khám thú y không?”_ hoặc các câu hỏi chuyên sâu hơn về cá tính/nhu cầu như _“Tại sao bạn nên được lựa chọn?”_. 
-
-- **Hành động xét duyệt (Qualifying Actions).** Đây là những việc khác mà người tham gia phải làm để đủ điều kiện trúng giải. Tôi cũng dùng cách này để thúc đẩy họ quảng bá chương trình giúp tôi, hoặc thể hiện mức độ quan tâm cao hơn. Ví dụ: tham gia một cuộc gọi hoặc sự kiện, đăng bài viết lên mạng xã hội, tham gia một group, v.v. 
-
-**4. Đặt Thời Hạn Cho Chương Trình Để Tạo Tính Khẩn Cấp.** Hãy ấn định ngày quay thưởng Giải Đặc Biệt. Biến chương trình thành một sự kiện cấp bách bằng cách chỉ mở trong một khoảng thời gian giới hạn. Tôi thích khoảng từ 3 đến 7 ngày kể từ ngày bắt đầu chạy quảng cáo. Ngay khi có **leads** tham gia, hãy cập nhật thông tin cho họ mỗi ngày. Đầu tiên, hãy nhắc họ thời gian còn lại trước khi công bố người chiến thắng. Bạn có thể làm điều này qua email, tin nhắn trực tiếp (DM), tin nhắn SMS, bài đăng mạng xã hội, v.v. Hãy tận dụng mọi kênh trong hạn mức hợp lý. Đăng một lần mỗi ngày trên mọi nền tảng là một chiến lược hiệu quả. Thứ hai, hãy cung cấp giá trị đi kèm với đếm ngược. Cho mọi người thấy lợi ích của giải thưởng lớn, sự hào hứng họ nên có, và _hướng mọi người đến bằng chứng xã hội (social proof)_. Giữ cho bầu không khí luôn nóng! 
-
-#### **Mẹo chuyên gia: Thìn thầm – Trêu ngươi – Hét lớn (Whisper–Tease–Shout)** 
-
-Khi mọi người đã tham gia Free Giveaway, hãy coi thời gian đếm ngược như một chiến dịch ra mắt sản phẩm thu nhỏ (mini-product launch). Hãy tham khảo chương trình về các **Affiliates** và **Partners** trong cuốn sách _$100M Leads_ để nắm chi tiết về cách chạy launch. 
-
-**5. Công Bố Người Trúng Giải Đặc Biệt Và Bắt Đầu Tiếp Cận Những Người Còn Lại.** Hãy công bố công khai người trúng Giải Đặc Biệt, sau đó nhắn tin riêng cho tất cả những người đủ điều kiện tham gia **Core Offer** của bạn. Điểm tuyệt vời là—_tất cả những người còn lại đều đủ điều kiện nhận Promotional Offer_. Hãy thông báo cho họ qua tin nhắn, email và DM. Trong tin nhắn đó, hãy đề nghị họ đặt lịch hẹn gọi điện (call) vì họ đã đủ điều kiện nhận một ưu đãi khác. Nếu bạn cần một cái cớ—hãy nói rằng bạn thấy câu trả lời/câu chuyện của họ quá ấn tượng nên cảm thấy có trách nhiệm phải dành tặng họ một phần quà vì đã tham gia. Hãy coi Promotional Offer giống như một chiếc “cúp lưu niệm cho người tham gia”. 
-
-Để chắc chắn họ sẽ sử dụng ưu đãi, hãy đưa ra thêm một thời hạn chót nữa. Hãy đặt thời hạn hết hạn cho Promotional Offer (học bổng, thẻ quà tặng, giảm tiền mặt, tín dụng cửa hàng, voucher, v.v.) là **bảy ngày**. Đồng hồ đếm ngược thứ hai hoạt động giống như cái đầu tiên: nhấn mạnh lợi ích, cung cấp thêm **social proof**, và tung thêm nhiều giá trị hay ho về lời chào hàng của bạn. Cung cấp cho họ một đường link để đặt lịch gọi và nhận ưu đãi. 
-
-**6. Giải Thích Tỷ Lệ Chi Phí - Giá Trị Bằng Khoản Giảm Giá Của Họ.** Quy tắc ngón tay cái của tôi: hãy đặt mức giảm giá cho **Core Offer** bằng 10% – 30% lợi nhuận gộp (gross margins) của bạn. Giả sử chúng ta quảng cáo Giải Đặc Biệt trị giá $5,000 với mức giá bán lẻ $2,000. Tất cả những người còn lại sẽ mua được với giá $1,800 (giảm 10% so với giá bán lẻ). Khi thông báo rằng họ đã đủ điều kiện _nhận một phần thưởng nào đó_, chúng ta giải thích rằng họ nhận được giá trị $5,000 nhưng chỉ phải trả $1,800. Bằng cách so sánh tổng giá trị với số tiền họ thực trả, mức giảm giá 10% hóa ra lại tạo ra khoảng cách chi phí - giá trị lên tới 64%! 
-
-**Điểm mấu chốt:** Hãy nhớ rằng, tất cả những ai tham gia Giveaway đều đã bày tỏ sự quan tâm đến sản phẩm/dịch vụ của bạn. Và nếu ai đó đã thích thứ bạn có—*thì hãy bán nó cho họ.*
+![Mã QR video hướng dẫn miễn phí về Attraction Offers](../assets/images/100m-money-models/02-00-qr-32.png)
 
 ---
 
-### **Ví dụ về Free Giveaway** 
+### **Hoàn Tiền Nếu Đạt Mục Tiêu (`Win Your Money Back`)**
 
-- **Ngành Nha khoa—Giveaway Nụ Cười Hoàn Hảo Miễn Phí** 
-  - Giải Đặc Biệt: Một bộ niềng răng trong suốt miễn phí—giá bán lẻ $6,000 
-  - Promotional Offer: Thẻ quà tặng trị giá $2,000 để niềng răng.
+_Nếu bạn làm X trong thời gian Y theo đúng quy tắc Z, bạn sẽ được nhận lại miễn phí._
 
-- **Ngành Hàng tiêu dùng—Giveaway Một Năm Thức Ăn Hữu Cơ Cho Chó Miễn Phí** 
-  - Giải Đặc Biệt: Một năm thức ăn hữu cơ cho chó—giá bán lẻ $1,000 
-  - Promotional Offer: Thẻ quà tặng trị giá $300 mua thức ăn cho chó _chỉ áp dụng kèm gói đăng ký định kỳ một năm_.
+![Hình vẽ tay minh họa mô hình Win Your Money Back](../assets/images/100m-money-models/02-01-04.png)
 
-- **Ngành Dịch vụ—Giveaway Trọn Gói Tối Ưu Miễn Phí** 
-  - Giải Đặc Biệt: Gói dịch vụ 1 năm miễn phí—giá bán lẻ $5,000 
-  - Promotional Offer: Voucher trị giá $2,000 trừ trực tiếp vào Thỏa thuận Dịch vụ 1 Năm.
+_Tháng 6 năm 2013._
 
-- **Ngành Tư vấn (Consulting)—Giveaway 16 Tuần Lột Xác Miễn Phí** 
-  - Giải Đặc Biệt: Chương trình Lột xác 16 tuần—giá bán lẻ $12,000 
-  - Promotional Offer: Học bổng một phần trị giá $6,000.
+Tôi đang ngồi trong một căn phòng đầy những chủ phòng gym dày dạn kinh nghiệm, còn tôi là lính mới. Mọi người lần lượt chia sẻ những cách đang hiệu quả. Đúng lúc đó, Danny lên tiếng.
 
-### **Lưu ý quan trọng:**
+“Ừ thì… anh em biết đấy, dạo này tôi chật vật chuyện bán hàng… và hình như tôi tìm ra cách rồi. Có một ông khách khó nhằn chẳng chịu mua _bất cứ thứ gì_. Ông ấy biết mình cần tập, nhưng cứ kêu cần được kèm cặp kỷ luật (`Accountability`) nhiều hơn. Hai bên qua lại mãi, cuối cùng chính ông ấy nảy ra ý này. Ông ấy bảo: _‘Thế này đi: tôi đưa ông $500. Ông huấn luyện tôi tám tuần. Nếu tôi đạt mục tiêu, tôi lấy lại tiền. Đổi lại, ông được dùng kết quả của tôi để quảng bá cho doanh nghiệp mình. Công bằng chứ?’_”
 
-**Hãy tham vấn luật sư về cách thiết kế chương trình quà tặng (Giveaway).** Tôi không phải luật sư, nhưng tôi đánh giá đây là những chiến lược "không cần phải suy nghĩ nhiều" (no-brainer) dựa trên cách tôi thích làm kinh doanh: chắc chắn phải có người thực sự giành được Giải Đặc biệt (Grand Prize). Hãy quy định rõ ràng giải thưởng và điều kiện thắng giải trong thể lệ. Cần làm rõ rằng có thể có nhiều hơn một người trúng giải. Mọi vấn đề pháp lý còn lại, hãy hỏi luật sư của bạn.
+“Rồi… chuyện gì xảy ra?” tôi hỏi.
 
-**Tiêu chí xét duyệt giúp chốt đơn **Core Offer** của bạn nhiều hơn.** Sẽ có nhiều người đăng ký **Core Offer** hơn nếu bạn làm nổi bật giá trị mang tính _cá nhân hóa_ cho họ. Tôi thường đặt những câu hỏi dạng này để khai thác thông tin: Tại sao chúng tôi nên chọn bạn? Tại sao lại là chương trình này? Tại sao lại là lúc này? Tại sao điều này lại quan trọng với bạn? Mục tiêu của bạn là gì? V.v.
+Danny đáp: “Tôi nghĩ đằng nào ông ấy cũng chẳng mua, nên tôi bán đại cho rồi.”
 
-Nói như vậy không có nghĩa là bạn cứ làm thật khó để tham gia. Càng nhiều bước, lượng người tham gia càng ít, nhưng chất lượng khách hàng tiềm năng (**Leads**) sẽ càng cao—_hãy tìm điểm cân bằng hoàn hảo cho riêng mình_ (sweet spot).
+“Rồi sao nữa?”
 
-**Nếu **Giveaway** của bạn không hiệu quả, điều đó có nghĩa là Giải Đặc biệt (Grand Prize) chưa đủ tầm.** 
+“Ông ấy đạt mục tiêu luôn.”
 
-Một trong các công ty trong danh mục đầu tư của tôi từng chạy một chương trình Giveaway. Họ hầu như không thu hút được sự quan tâm nào. Giải đặc biệt của họ là gì ư? Vé tham dự sự kiện của chính họ. Quá kém hấp dẫn. Tôi bảo họ rằng Giải Đặc biệt chỉ thực sự phát huy tác dụng khi nó mang tầm vóc lớn. Họ đã thử lại với một gói thiết bị trị giá 50.000 USD từ một nhà cung cấp có tiếng trong ngành, _cộng với_ **Core Offer** của họ trong suốt một năm. Và lần này, nó đã bùng nổ thực sự (không có gì ngạc nhiên).
+“Vậy ông có trả lại tiền không?”
 
-Khi bạn có một thứ tuyệt vời để đem tặng _và_ bạn quảng cáo nó đúng cách, **Leads** sẽ đổ về như lũ. Bản thân từ "Giveaway" đã nói lên tất cả rồi. Thế nên, nếu chẳng ma nào thèm nhòm ngó, tôi khuyên bạn nên đem tặng thứ gì đó xịn hơn. Hoặc ít nhất, là phải ngon ăn hơn _đối với khách hàng mục tiêu_ (audience).
+“Ai cũng tưởng thế, nhưng cuối cùng ông ấy dùng chính khoản tiền đó để mua thêm gói tập!”
 
-**Tặng hai giải thưởng để nhân đôi số lượng **Leads****. Tặng một giải thì cũng ổn thôi. Nhưng nếu bạn trao tận hai Giải Đặc biệt (Grand Prize), bạn có thể thu về gấp đôi (hoặc nhiều hơn) số lượng **Leads**. Bí quyết đây nhé: Hãy nói với tất cả mọi người rằng nếu người mà họ giới thiệu trúng Giải Đặc biệt, thì chính họ cũng sẽ nhận được một giải. Bằng cách này, họ sẽ có cơ hội tham gia "vô tận" vào cuộc thi bằng cách rủ rê bạn bè. Cách này kích thích mọi người giới thiệu nhiều hơn (và cùng nhau tương tác). Nó còn đem lại một lợi ích ngầm cực kỳ hay ho: Những người đi giới thiệu sẽ thực sự quan tâm đến thành công của những người bạn mà họ giới thiệu. Điều này giúp giữ vững chất lượng của **Leads**. Dưới đây là một ví dụ tôi từng làm cho Skool.com—nền tảng mà tôi đồng sở hữu để giúp mọi người xây dựng và kiếm tiền từ các cộng đồng.
+“Nghe khá ổn đấy. Thế còn vụ dùng kết quả của ông ấy đi Marketing thì sao?”
 
-**Sự khan hiếm, khan hiếm và khan hiếm (Scarcity).** Hãy giới hạn chương trình **Giveaway** của bạn theo thời gian, số lượng lượt tham gia, hoặc cả hai. Bạn có thể chạy chương trình trong một khoảng thời gian nhất định (ví dụ: bảy ngày), giới hạn số lượng người tham gia (ví dụ: 5.000 lượt), hoặc kết hợp cả hai. Tôi thích dùng cả hai cách. Tôi cân đối số lượng người cho phép tham gia với dung lượng thời gian và nguồn lực mà tôi có thể kết nối với họ trong vòng bảy ngày. Vượt quá con số đó sẽ chỉ là lãng phí.
+“Ông ơi, khoe ảnh trước–sau của ông ấy mang về tận _mười ba_ lượt giới thiệu (`Referrals`)!”
 
-**Tính cấp bách, cấp bách và cấp bách (Urgency).** Tôi lồng ghép tính cấp bách vào ba thời điểm: khi tham gia, khi nhận thưởng và khi sử dụng. Hãy làm cho mốc thời gian <u>đăng ký tham gia hiện thật rõ ràng trong các mẫu quảng cáo.</u> Ngay khi công bố người chiến thắng, hãy thông báo rõ họ có bao nhiêu thời gian để <u>nhận giải. Khi họ liên hệ nhận thưởng, hãy chốt lịch gọi (call) ngay trong ngày hôm đó hoặc ngày hôm sau (nếu có thể).</u> Khi đã trao thưởng, hãy cho họ biết thời hạn phải sử dụng nó. Tôi thích tính bằng giờ, nhưng đôi khi tôi nới rộng lên đến năm ngày. Tóm lại, _luôn phải có deadline._
+“Điên rồ thật. Nghe vào việc rồi đấy.”
 
-**Luôn có phương án bán xuống (**Downsells**) sẵn sàng.** Sẽ có những người không muốn hoặc không thể mua gói ưu đãi khuyến mãi của bạn, ngay cả khi có chiết khấu hay quà tặng kèm. Và điều đó hoàn toàn bình화. Cách tiếp cận của tôi là: ngay đầu cuộc gọi, hãy thông báo rằng họ đã đủ điều kiện nhận hai giải thưởng, và bạn sẽ giúp họ tìm ra phương án nào là tối ưu nhất. Sau đó, hãy chào bán gói ưu đãi khuyến mãi trước—tức là mức chiết khấu cho Giải Đặc biệt. Nếu họ đồng ý, quá tuyệt vời. Còn nếu không, hãy đề xuất mức chiết khấu tương tự <u>tính theo phần trăm cho bất kỳ sản phẩm nào khác trong danh mục của bạn mà phù hợp với họ.</u>
+“Ừ, tôi biết. Giờ tôi áp dụng chiêu này cho tất cả mọi người luôn. Kết quả tốt hơn hẳn, khách thì mê tít. Mấy chiến dịch quảng cáo miễn phí họ làm giúp mình lại kéo cả bạn bè và người thân họ tham gia. Tôi đang kiếm nhiều tiền hơn bao giờ hết.”
 
-**Nếu bạn kinh doanh theo mô hình doanh thu định kỳ (Recurring Revenue):** Hãy áp dụng mức chiết khấu đó trong khoảng thời gian dài nhất mà họ đồng ý cam kết. Sau đó, thiết lập để hệ thống tự động tính phí gói thuê bao hàng tháng theo giá chuẩn ngay khi thời gian ưu đãi kết thúc.
+***
 
-### **Tóm tắt cốt lõi**
+Đó là lần đầu tôi thấy một `Offer` kiểu này. Theo thời gian tôi chỉnh sửa dần, nhưng cốt lõi vẫn giữ nguyên: _trả tiền trước và có cơ hội lấy lại tiền sau_. Tôi áp dụng nó cho huấn luyện cá nhân, tập nhóm, tư vấn dinh dưỡng riêng và tư vấn dinh dưỡng nhóm. Khi thấy nó hiệu quả quá mức với khách hàng hiện tại, tôi đưa thẳng `Offer` này vào quảng cáo tìm khách mới. Chi phí thu hút một khách hàng (`CAC`) tụt _thẳng đứng_, còn lượng `Leads` thì bùng nổ!
 
-- Bản chất của **Giveaway** là kêu gọi khách hàng đăng ký để nhận miễn phí một sản phẩm giá trị cao từ bạn. Rất nhiều người tham gia—chỉ một người thắng giải. Số còn lại sẽ đủ điều kiện nhận chiết khấu cho **Core Offer**.
+### **Mô Tả**
 
-- Hãy chọn một Giải Đặc biệt (Grand Prize) mà ai cũng thèm muốn.
+Một `Win Your Money Back Offer` vận hành thế này: _bạn_ đặt ra mục tiêu cho khách hàng _và_ chỉ cho họ cách đạt được nó. Nếu họ đạt được, họ đủ điều kiện nhận lại tiền mặt _hoặc_ nhận lại dưới dạng điểm tín dụng mua hàng (`store credit`).
 
-- Tặng hai giải thưởng nếu bạn muốn tăng tỷ lệ giới thiệu (**referrals**). Hãy nhắn nhủ rằng nếu người được họ giới thiệu trúng giải, họ cũng sẽ rinh về giải thưởng còn lại.
+`Offer` này giúp phòng gym của tôi tăng trưởng mạnh hơn bất kỳ `Offer` nào khác. Nó cũng là `Grand Slam Offer` đầu tiên mà Gym Launch dạy cho các chủ phòng gym. Nó cực kỳ linh hoạt. Nếu bạn muốn thu thêm tiền mặt, có thêm khách hàng và giúp họ đạt kết quả tốt hơn — không gì đánh bại được nó.
 
-- Trao cơ hội trúng Giải Đặc biệt cho bất kỳ ai tham gia _và_ đạt điều kiện.
+Để “hoàn tiền nếu đạt mục tiêu”, khách hàng có ba lựa chọn: **Đạt Kết Quả** (`Results`), **Thực Hiện Hành Động** (`Actions`), hoặc **cả hai**. Để chiêu này chạy tốt, kết quả và hành động phải _đơn giản_ để theo dõi.
 
-- Bạn có thể thu thập thông tin cực kỳ chất lượng từ mọi **Lead** bằng cách biến nó thành một bước bắt buộc trong thể lệ tham gia. Hãy khai thác những dữ liệu cho thấy sản phẩm của bạn sẽ mang lại giá trị gì cho họ. Đây sẽ là vũ khí tối thượng để bạn chốt sales về sau.
+- **Kết quả (`Results`):** Bất kể họ làm gì, miễn khách hàng đạt kết quả là được hoàn tiền. Ví dụ: kiếm $X/tháng, có Y khách hàng, giảm Z cân, v.v. _Về bản chất, họ đang đặt cược vào khả năng tự đạt mục tiêu của chính mình._
+- **Hành động (`Actions`):** Bạn giữ kỷ luật họ dựa trên việc _thực hiện hành động_ thay vì _đạt kết quả_. Bất kể kết quả ra sao, miễn khách hàng làm đúng những gì bạn yêu cầu là được hoàn tiền. Ví dụ: tham dự đủ buổi tập, cuộc gọi, buổi họp, ghi chép tiến độ, chụp ảnh, làm bài tập được giao, v.v. _Ở đây, họ đặt cược vào khả năng làm theo hướng dẫn của mình._
+- **Hành động _và_ Kết quả (`Actions and Results`):** Bạn yêu cầu khách hàng vừa tuân thủ hướng dẫn, vừa đạt kết quả. Làm được cả hai mới lấy lại tiền. Thường thì người muốn đạt mục tiêu lại thiếu kỹ năng để tự làm. Kể cả khi tự đặt cược vào bản thân, họ vẫn dễ thất bại. Khi bạn đặt ra một mục tiêu tốt _và_ chỉ họ cách đi tới đó, họ mới có cơ hội thắng thực sự. _Ở đây, họ đặt cược vào khả năng nghe theo chỉ dẫn và tin rằng chỉ dẫn của bạn sẽ mang lại kết quả._
 
-- Hãy chạy quảng cáo **Giveaway** trong vòng bảy ngày, hoặc cho đến khi số lượng **Leads** vượt quá khả năng gọi điện chăm sóc của bạn trong bảy ngày đó—tùy điều kiện nào đến trước.
+**Tóm lại:** Khách hàng bỏ tiền ra trước. Nếu họ làm đủ việc, HOẶC đạt kết quả, HOẶC cả hai — _họ nhận lại tiền dưới dạng tiền mặt hoặc `store credit`._
 
-- Đặt lịch hẹn gọi điện với tất cả những người còn lại để chốt gói ưu đãi khuyến mãi. Hãy dùng bất kỳ "lý do" nào (**reason why**) khiến bạn cảm thấy thoải mái nhất.
+### **Ví Dụ**
 
-- Gắn mốc thời gian hết hạn nhận giải sẽ thúc đẩy họ hành động nhanh hơn để claim giải thưởng.
+#### **B2C: Lộ Trình 28 Ngày Miễn Phí (`Free 28-Day Blueprint`)**
 
-- Nếu ai đó từ chối **Core Offer**, hãy chuẩn bị sẵn một sản phẩm hoặc dịch vụ khác để áp dụng chiết khấu. Biết đâu nó lại là mảnh ghép hoàn hảo cho **Lead** đó.
+Đặt cọc $X và nhận lại toàn bộ nếu bạn:
 
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Giveaway**
+- Tham dự đầy đủ các cuộc gọi tư vấn.
+- Đăng tiến độ vào nhóm mỗi tuần một lần.
+- Ghi nhật ký mỗi ngày trong ứng dụng của chúng tôi.
+- Tham dự buổi phản hồi và buổi đánh giá chuyển đổi.
 
-**Giveaways** là một trong những **attraction offers** mạnh mẽ nhất hành tinh. Nó đỉnh đến mức suýt thì cần phải được quản lý chặt chẽ. Ý tôi là—ai lại không thích "món hời không mất tiền", phải không nào? Tôi đã làm một video đào tạo miễn phí mổ xẻ tận xương tận tủy chủ đề này. Nếu bạn mê mẩn những chiến lược này giống tôi, hãy ghé xem tại acquisition.com/training/money. Như mọi khi, bạn cũng có thể quét mã QR nếu quá lười gõ link. Chúc bạn tận hưởng trọn vẹn kiến thức này!
+*(Gợi ý: các cuộc gọi và buổi họp chính là cơ hội để bạn tung ra thêm nhiều `Offer` khác.)*
 
-### **Decoy Offer (Ưu đãi mồi nhử)** 
+#### **B2B: Thử Thách 5 Ngày Kiếm 5 Khách Hàng Miễn Phí (`5 Customers In 5 Days Free Challenge`)**
 
-_Bạn nghĩ phương án nào sẽ mang lại kết quả tốt nhất?_ 
+Đặt cọc $X và nhận lại toàn bộ nếu bạn:
 
-_Tháng 6 năm 2014._ 
+- Gửi 100 tin nhắn mỗi ngày.
+- Báo cáo số liệu tin nhắn đã gửi.
+- Tham dự buổi đào tạo hàng ngày.
+- Đăng bài tập hoàn thành lên nhóm.
+- Tham dự buổi tư vấn ngày thứ 5.
 
-John, một người thầy đời đầu của tôi, đã nghỉ hưu sớm. Ông dành thời gian tuổi xế chiều để nuôi dạy các con gái, chơi golf và thư giãn tại ngôi nhà bên hồ của mình. Ông là một người đã sống trọn vẹn từng khoảnh khắc. 
+*(Gợi ý: đây là lúc bạn chào bán sản phẩm/dịch vụ nhiều hơn, tốt hơn hoặc mới hơn.)*
 
-Thỉnh thoảng, ông lại mời tôi đến chơi nhà bên hồ. Trên những cung đường dài ấy, ông dạy tôi những bài học về cuộc sống và kinh doanh mà tôi vẫn áp dụng cho đến tận ngày nay. Chẳng hạn như sự khác biệt giữa giá cả (price) và giá trị (value). Ưu nhược điểm của các gói ưu đãi giá rẻ. Mô hình kinh doanh khối lượng lớn, giá thấp. Sự khác biệt giữa hình thức đăng ký định kỳ (recurring subscriptions) và giao dịch một lần (one-time transactions). Và nghệ thuật giữ cho mọi thứ thật _đơn giản_ trong kinh doanh lẫn cuộc sống. 
+#### **Sản Phẩm Vật Lý: Lái Xe Đủ 1,000,000 Dặm, Nhận Một Chiếc Xe Miễn Phí**
 
-John là một người bạn đồng hành tuyệt vời. Tôi thường ước chúng tôi có thể lái xe mãi mãi để tôi có thể hấp thụ tất cả mọi thứ. Với ông, đó chỉ là một câu chuyện để giết thời gian. Nhưng với tôi, đó là một bài học tôi sẽ không bao giờ quên: 
+Nhận xe miễn phí nếu bạn:
 
-_Thẻ tắm nắng VIP 5 ngày giá 5 đô._ 
+- Mua một chiếc xe mới từ chúng tôi.
+- Lái chiếc xe đó đủ 1,000,000 dặm.
+- Mang xe trả lại.
+- Chụp ảnh và xuất hiện trong thông cáo báo chí.
+- Chúng tôi sẽ khấu trừ toàn bộ giá mua ban đầu sang chiếc xe tiếp theo của bạn.
 
-“Cậu thấy đấy, điểm hay của chiếc thẻ 5 ngày này là ai cũng nghĩ mình có thể rám nắng chỉ trong năm ngày. Và họ làm được thật. Nhưng, nó sẽ chẳng bao giờ đạt được độ rám như họ mong muốn. Và nếu họ cố ‘tăng tốc’... họ sẽ bị bỏng nắng. Thế nên, khi có ai đó đến với chiếc thẻ này, chúng tôi sẽ hỏi họ muốn rám nắng đến mức nào. Ngay khi họ bảo muốn sẫm hơn vài tông, chúng tôi sẽ tung ra ‘bài ca con gà tây’.” 
+*(Đây là một `Offer` có thật.)*
 
-“Bài ca con gà tây là gì ạ?” Tôi hỏi. 
+### **Lưu Ý Quan Trọng**
 
-John cười và nói tiếp. “Giả sử một con gà tây Lễ Tạ ơn mất ba tiếng để nướng chín. Tất cả chúng ta đều biết điều gì xảy ra nếu cậu gấp đôi nhiệt độ để nướng nó trong nửa thời gian—cậu sẽ làm cháy xém nó! Phải mất ít nhất năm đến mười buổi thì họ mới lên được màu như ý _mà không bị bỏng_. Và vì họ phải giãn cách thời gian giữa các buổi tập, nên kiểu gì nó cũng mất nhiều hơn năm ngày. Ngay khi họ nhận ra điều đó, chúng tôi sẽ nói: 
+`Offer` này đã tạo ra hơn $1 tỷ doanh thu trên toàn ngành. Nó thực sự hiệu quả. Tôi đã kiếm rất nhiều tiền từ nó. Bạn cũng có thể.
 
-_“‘Thế này nhé, hãy quy đổi giá trị chiếc thẻ VIP của bạn vào tháng tập đầu tiên. Tại sao phải mua mấy tấm thẻ theo ngày giá 25 đô trong khi các hội viên được truy cập không giới hạn chỉ với 19.99 đô?’_ “Họ lập tức nhìn thấy giá trị và chốt gói hội viên ngay. Dễ như ăn kẹo.” 
+**`Win Your Money Back` Hiệu Quả Với Khách Hàng Mới, Hiện Tại _Và_ Khách Hàng Cũ.** Tôi thích dùng nó cho khách mới vì nó đưa ra mức giảm giá sâu nhất có thể — 100%. Tôi thích dùng cho khách hiện tại vì nó hòa trộn họ chung với khách mới. Và tôi thích dùng nó để kéo khách cũ quay lại vì ưu đãi càng lớn càng dễ đưa họ trở về.
 
-_Năm năm sau…_ 
+**Nó Rất Hợp Với Những Việc Người Ta Hay Bắt Đầu Rồi… Bỏ Dở.** Như khởi nghiệp, học kỹ năng mới, giảm cân, tập luyện thể hình, chăm sóc sắc đẹp, chăm sóc bản thân, quản lý thời gian, chăm sóc sức khỏe tinh thần, v.v. Nó giữ động lực vượt qua giai đoạn khó khăn ban đầu khi mới học. Tới tận hôm nay, tôi chưa thấy cách nào tốt hơn để thiết kế chương trình hướng tới kết quả — một thương vụ đôi bên cùng thắng thực sự.
 
-“Này sếp, chúng ta có vấn đề rồi.” 
+**Đừng Lo. `Offer` Này Vẫn Kiếm Ra Tiền.** Nếu bạn phải hoàn lại hết 100%, tất nhiên nó không sinh lời — _nhưng thực tế nó có lãi._ Thứ nhất, nhiều người sẽ không đủ điều kiện — kể cả khi tiêu chí rất thực tế. Thứ hai, những người _đủ điều kiện_ thường tiếp tục ở lại làm khách hàng. Nhưng họ chỉ ở lại mua tiếp được _nếu bạn còn thứ khác để bán._ Thế nên hãy chuẩn bị sẵn một `Upsell` để áp dụng khoản tiền họ thắng được (Phần III).
 
-_Ôi trời ơi…_ “Có chuyện gì thế?” tôi hỏi. 
+**Chỉ Áp Dụng `Win Your Money Back` Nếu Bạn Thoải Mái Với Việc Hoàn Tiền!** Hoàn tiền là một phần của kinh doanh. Tuy nhiên, khi quảng cáo tốt, `Win Your Money Back` kéo về cực nhiều khách hàng mới. Và khi bạn đưa cho những khách hàng hài lòng một `Offer` tiếp theo thật ngon, _bạn kiếm được rất nhiều lợi nhuận._ Số đó dư sức bù đắp khoản hoàn tiền. Từ dữ liệu chúng tôi thu thập ở hàng nghìn phòng gym, khoảng 10% khách hàng sẽ đòi lại tiền. Nếu bạn không chịu nổi điều đó, đừng làm.
 
-“Chi phí kiếm khách tiềm năng (Leads) của mảng fitness đã trở nên quá đắt đỏ. Mấy cậu nhân viên giỏi chốt đơn vẫn đang xoay sở được, nhưng phần lớn bọn họ chỉ đang hòa vốn.” 
+**Cấp `Store Credit` Thay Vì Tiền Mặt.** Nếu không muốn hoàn tiền mặt, bạn có thể đổi sang `store credit`. Thử nghiệm của tôi cho thấy `store credit` và hoàn tiền mặt kéo về lượng khách ngang nhau. Vậy tội gì không dùng `store credit`. Tuy nhiên, nếu bạn vẫn muốn quảng cáo là “miễn phí”, hãy ghép nó với một **Cam kết hài lòng không điều kiện** (`unconditional satisfaction guarantee`). Việc thêm cam kết không điều kiện này không bao giờ làm thay đổi đáng kể số người đòi lại tiền. Nhớ hỏi cố vấn pháp lý tại địa phương của bạn.
 
-- “Chết tiệt, cuối cùng thì ngày này cũng đến,” tôi nói. Tôi đưa tay ôm trán. 
+**Đừng Nhận Đồng Tiền Đầy Ấm Ức.** Nếu ai đó không muốn tôi giữ tiền của họ, tôi còn không muốn giữ nó hơn cả họ. Quy tắc cá nhân của tôi: nếu khách đòi hoàn tiền — dù xứng đáng hay không — _tôi trả lại ngay._ Tập trung tìm khách tiếp theo đi.
 
-- Tôi biết điều này thể nào cũng xảy ra. Và sự thật là, tôi đang rất sợ nó đến. 
+**Cách Thiết Lập Tiêu Chí `Win Your Money Back`.** Bộ tiêu chí quyết định sống còn của `Offer` này. Tiêu chí tốt có ba đặc điểm:
 
-- Tôi đã mất nhiều tuần để tìm cách “hô biến” lại ưu đãi trước đó của mình. Một cú bẻ lái mới mẻ hay thú vị có thể giúp chúng ta câu giờ, nhưng các bài thử nghiệm vừa qua đều rơi vào ngõ cụt. _Khỉ thật_. 
+- **1) Dễ theo dõi.** Hướng dẫn họ _chính xác việc cần làm_ (không thì họ sẽ làm sai bét). Cộng điểm nếu đó là việc họ đã làm sẵn. Ví dụ: điện thoại tự đếm bước chân, trình soạn thảo tự đếm số từ, máy ảnh tự đóng dấu ngày giờ.
+- **2) Giúp khách hàng đạt kết quả.** Đặt ra tiêu chí dễ giúp họ chạm tới mục tiêu mong muốn. Tiêu chí _thực tế_ là vừa đẹp. Nếu bạn thấy tiêu chí có vẻ quá dễ, có lẽ bạn đã _tiệm cận_ mức thực tế rồi. Có thể mất vài lần thử mới chỉnh chuẩn được, nhưng thứ gì đáng làm cũng vậy thôi. Ví dụ: đi họp, đi tập, xem video… Những khách hàng xuất sắc nhất của bạn làm gì để có kết quả tốt nhất, hãy bắt _tất cả mọi người_ làm theo (họ cũng sẽ có kết quả tuyệt vời).
+- **3) Quảng bá cho doanh nghiệp.** Đưa việc quảng bá doanh nghiệp vào trong tiêu chí. Ví dụ: đăng bài về quá trình tham gia, gắn thẻ trên mạng xã hội, giới thiệu khách mới (`Referral`), hoặc để lại đánh giá chứng thực (`Testimonial`).
 
-   - “Cậu còn chiêu bài nào giấu trong tay áo nữa không?” anh ấy hỏi. 
+**Cách Áp Dụng `Store Credit` [QUAN TRỌNG].** Khi khách hàng thắng được khoản hoàn tiền, hãy đề xuất trừ nó vào một gói dài hạn hơn hoặc gói lớn hơn. Miễn là thứ đó có giá trị lớn hơn khoản tiền họ thắng. Theo kinh nghiệm của tôi, cách này giữ khách gắn bó và mang lại cho bạn nhiều tiền hơn. Cụ thể như sau:
 
-Tôi vắt óc suy nghĩ và chợt nhớ đến chiếc thẻ tắm nắng VIP 5 đô. _Biết đâu cách này lại khả thi._ “Sao chúng ta không tung ra một thứ cực rẻ để thu hút leads, nhưng khi họ bước chân đến, hãy quăng ra một ưu đãi cực khủng có giá cao hơn nhưng lại tốt hơn gấp 100 lần. Họ vẫn có thể chọn món hàng rẻ tiền kia, nhưng chúng ta sẽ giải thích cho họ hiểu rằng họ sẽ đạt kết quả tốt hơn nhiều nếu có thêm người kèm cặp sát sao, hướng dẫn dinh dưỡng, v.v.” 
+- Bạn có sản phẩm/dịch vụ giá $200/tháng.
+- Khách hàng thắng $600 `store credit`. **Tránh** tặng ngay ba tháng miễn phí _từ đầu_.
+- Thay vào đó, chia đều $600 trong 12 tháng → ($600 / 12 tháng = giảm $50/tháng).
+- Lúc này họ trả: $200/tháng − $50 = $150/tháng.
+- Nói rõ là họ vẫn được dùng `store credit` theo bất kỳ cách nào họ muốn. Nhưng tôi khuyên bạn đưa ra phương án này trước. Nếu họ đòi dùng hết ngay từ đầu, bạn có thể chia sẻ kinh nghiệm của tôi: người ta rất dễ bỏ cuộc nếu không phải trả _chút gì_. Mức giảm giá trải dài giữ họ cam kết dài hạn. Nên giữ lại một chút trách nhiệm tài chính chính là vì lợi ích của khách hàng.
+- Chi tiết sâu hơn về `Upsell Offer` này nằm ở chương `Rollover Upsell` (Phần III).
 
-“Được chứ, tôi có thể chạy thử một chiến dịch như vậy.” 
+**Mọi Cuộc Họp Và Cuộc Gọi Đều Là Cơ Hội Tung Thêm `Offer`.** Hãy biến các buổi kiểm tra tiến độ thành một phần tiêu chí hoàn tiền bất cứ khi nào có thể, và bắt buộc tham gia để được nhận tiền. Ngoài việc giúp khách thành công, đó còn là cơ hội tốt nhất để chào bán `Upsell`. Sau khi hỏi thăm tiến độ, cứ đề xuất thứ hợp lý dựa trên phản hồi của họ. `Win Your Money Back Offer` tại các phòng gym của tôi có ba buổi hẹn:
 
-_Vài tuần sau…_ 
+- Định hướng dinh dưỡng → Chụp ảnh “Trước” → Chào bán thực phẩm bổ sung.
+- Kiểm tra tiến độ → Chào bán gói hội viên.
+- Đánh giá chuyển đổi → Chụp ảnh “Sau” → Chào bán lại gói hội viên.
+  - Nếu họ đã mua gói hội viên ở buổi trước, tôi giảm giá nếu họ trả trước cả năm.
 
-“Alex, tôi nghĩ chúng ta phá đảo được bài toán rồi đấy.” 
+**Biến Mọi Người Thành Người Chiến Thắng.** Quảng bá và bán chương trình theo hướng họ chỉ lấy lại tiền nếu hoàn thành tiêu chí. Nhưng tới giữa chặng, hãy tung ra `Offer` tiếp theo _như thể họ đã thắng rồi_. Bạn giảm bớt nỗi lo thất bại của khách _và_ giữ họ ở lại lâu hơn. Họ cũng sẽ yêu quý bạn nhiều hơn. Kiểu thế này:
 
-“Tuyệt vời! Kể nghe xem nào.” 
+> _“Tôi biết bạn đang cố đạt mục tiêu ngắn hạn này, nhưng mục tiêu dài hạn của bạn là gì?… À nghe hay đấy. Bạn hiểu là chuyện này không nằm ở riêng chương trình này mà ở kết quả dài hạn đúng không. Thế này nhé, để cho thấy tôi muốn bạn chạm tới mục tiêu dài hạn đó đến mức nào, tôi sẽ khấu trừ toàn bộ gói này sang gói tiếp theo dù bạn có đạt mục tiêu ngắn hạn hay không — bạn thấy sao?”_
 
-“Chúng ta đưa ra hai lựa chọn. Lựa chọn đầu tiên là miễn phí. Tôi sẽ kèm một buổi mỗi tuần. Lựa chọn thứ hai là Phiên bản ‘Ultimate’ (Tối thượng) giá 399 đô. Nó đi kèm các buổi tập không giới hạn, coaching 1-1, các hạng mục cá nhân hóa sâu hơn, và cam kết đạt kết quả hoặc được học lại chương trình miễn phí...” 
+**Cuối Chương Trình, Hãy Để Cả “Người Thua” Cũng Thắng.** Nếu ai đó từ chối `Upsell` đầu tiên _và_ không vượt qua thử thách, bạn _vẫn_ có thể `Upsell` họ thêm lần nữa. Cách làm: cư xử như thể họ đã thắng. Tôi thường nói:
 
-“Ôi trời… cam kết đó quá _nặng đô_ đấy. Tỷ lệ chốt đơn thế nào?” 
+> _“Đừng lo chuyện đó. Bạn đã bắt đầu rồi. Đó mới là chiến thắng lớn nhất. Và dù bạn chưa đạt mục tiêu ngắn hạn, bạn đã đạt mục tiêu của chúng tôi — là đi đến cùng những gì mình bắt đầu. Để cho thấy chúng tôi đi đường dài cùng bạn, chúng tôi sẽ chuyển toàn bộ tiền cọc của bạn sang gói đồng hành dài hạn. Như vậy bạn vừa nhận lại tiền, mà chúng ta vẫn đạt được mục tiêu. Bạn thấy ổn chứ?”_
 
-“Chúng ta có khoảng tám trên mười người chọn gói 399 đô. Đang thắng lớn ông ạ.” 
+Bạn sẽ biến cái nhăn mặt thành nụ cười và họ sẽ yêu mến bạn vì điều đó. Hãy nhớ: **chúng ta không kéo khách về để chốt một đơn hàng; chúng ta chốt đơn hàng là để có được khách hàng.**
 
-#### “Quá đỉnh—quy mô hóa nó ngay thôi!” 
+**`Win Your Money Back Offer` Có Cấu Trúc Đơn Giản Nhưng Cực Kỳ Linh Hoạt.** Cốt lõi là bạn bán sản phẩm/dịch vụ kèm cách để khách lấy lại tiền nếu thực sự sử dụng nó. Rồi khi họ dùng đúng cách bạn chỉ, họ sẽ đạt đủ kết quả để sẵn sàng đón nhận thêm `Offer` hoặc cam kết dài hạn hơn.
 
-*** 
+### **Tóm Tắt Ý Chính**
 
-John là một bậc thầy bán hàng xuất sắc và là một người thầy kiên nhẫn. Triết lý _hãy cho khách hàng cái họ muốn ngay bây giờ, để bạn có thể trao cho họ cái họ thực sự cần sau đó_ đã định hình rất nhiều cách tôi làm kinh doanh. Ông cũng là nguồn cảm hứng cho gói ưu đãi đã cứu lấy phòng gym của tôi. Nhưng điều giá trị nhất tôi học được từ ông là: “Bạn phải là người hiểu rõ điều gì mang lại kết quả cho khách hàng hơn chính họ. Điều này biến gói ưu đãi cao cấp (Premium Offer) của chúng ta thành giải pháp hiển nhiên.” Và việc biến gói cao cấp thành giải pháp hiển nhiên chính là bản chất của Decoy Offers (Ưu đãi mồi nhử). 
+`Win Your Money Back` thực sự kỳ diệu với những ngành đòi hỏi khách hàng nỗ lực liên tục để có kết quả lý tưởng.
 
-### **Mô tả** 
+- `Win Your Money Back Offer` quá đỉnh vì:
+  - Bạn thu được một đống tiền mặt trả trước.
+  - Nhiều khách gật đầu hơn vì rủi ro của họ giảm xuống.
+  - Bạn tạo ra kết quả đột phá cho khách hàng.
+  - Bạn có thêm nhiều khách hàng dài hạn.
+  - Chính họ quảng bá `Offer` giúp bạn kéo thêm khách mới.
+- Đưa vài buổi họp vào điều kiện hoàn tiền tạo cơ hội tuyệt vời để theo dõi khách và chào bán `Offer` sát với nhu cầu.
+- Ai cũng tưởng doanh nghiệp kiếm tiền từ người thất bại. Không hề. Tiền thật đến từ người thành công _và có thứ khác để mua tiếp từ bạn._ Tin tôi đi. Mang lại càng nhiều kết quả, bạn càng kiếm được nhiều tiền. Hãy nghĩ dài hạn.
+- Tiêu chí hoàn tiền phải dễ theo dõi, gắn với mục tiêu khách hàng và có lợi cho doanh nghiệp.
+- Chỉ dùng `Win Your Money Back Offer` nếu tỷ lệ hoàn tiền của bạn dưới 5%. Không thì sửa sản phẩm trước đi đã, kẻo rủi ro hoàn tiền quá cao.
+- Quy đổi `store credit` sang một `Offer` khác, tốt nhất là đắt hơn. Bạn muốn họ tiếp tục làm khách hàng… nên hãy cho họ cơ hội. Đừng bao giờ muốn người ta ngừng trả tiền cho mình.
+- Để bán được nhiều hơn và giữ khách lâu hơn, hãy âm thầm biến mọi người thành người chiến thắng. Nhờ vậy ai cũng bất ngờ và biết ơn khi bạn đưa ra `Upsell Offer`.
 
-Decoy Offers quảng cáo một thứ gì đó miễn phí hoặc giảm giá. Sau đó, khi leads tìm hiểu sâu hơn, bạn _đồng thời_ giới thiệu một gói ưu đãi cao cấp giá trị hơn. Gói cao cấp này cung cấp nhiều tính năng, lợi ích, quà tặng, cam kết hơn, v.v. Bằng cách đặt ưu đãi mồi nhử và ưu đãi cao cấp cạnh nhau, leads có thể thấy rõ gói cao cấp mang lại giá trị lớn hơn nhường nào. Tôi thích Decoy Offers vì chúng giúp thu hút nhiều khách hàng hơn xét trên tổng thể. Họ sẽ chọn phiên bản mồi nhử hoặc phiên bản cao cấp. Nếu họ chọn bản cao cấp, quá tuyệt vời. Nếu họ chọn bản mồi nhử, cũng rất tuyệt. Nó cho bạn thời gian để upsell (nâng cấp) họ thay vì để mất họ. Dù bằng cách nào đi nữa, bạn cũng chốt được tất cả mọi người. Điều này giúp chi phí kiếm khách hàng mới (CAC) trở nên cực rẻ và cực kỳ sinh lời. Và _bất kỳ_ doanh nghiệp nào cũng có thể áp dụng nó. 
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo `Win Your Money Back Offers`**
 
-Dưới đây là các bước để tạo ra một Decoy Offer: 
+Tôi đã kiếm rất nhiều tiền từ `Offer` này và còn nhiều chi tiết, câu chuyện hậu trường không thể nhét hết vào sách. Muốn xem, tôi đã làm sẵn một video miễn phí, không cần `opt-in`. Cứ truy cập **acquisition.com/training/money**, hoặc quét mã QR dưới đây nếu ngại gõ.
 
-1. Quảng cáo một phiên bản kém hơn, nhỏ hơn hoặc đơn giản hơn của gói ưu đãi cao cấp để làm mồi nhử. 
+![Mã QR video đào tạo miễn phí Win Your Money Back Offers](../assets/images/100m-money-models/02-00-qr-41.png)
 
-2. Khi leads tương tác, hãy đưa ra cả hai lựa chọn, nhưng nhấn mạnh vào gói cao cấp. 
+### **Chương Trình Tặng Quà (`Giveaways`)**
 
-### **Ví dụ** 
+_Nhiều người tham gia… nhiều người thắng cuộc._
 
-#### **Quầy bán nước chanh (Sản phẩm vật lý)** 
+![Hình vẽ tay minh họa quy trình 3 bước của Giveaways](../assets/images/100m-money-models/02-02-01.png)
 
-_<u>Attraction Offer (Ưu đãi thu hút):</u>_ “Một tuần uống nước chanh miễn phí” **<u>HOẶC</u>** “Một tuần uống nước chanh giá 1 đô.” 
+**Tuyên bố miễn trừ trách nhiệm:** Các chương trình bốc thăm trúng thưởng và tặng quà (`Giveaways`) chịu sự quản lý rất chặt của pháp luật. Lý do chính: chúng quá mạnh. Và nếu làm sai cách, chúng có thể biến thành xổ số trái phép — ta không muốn chuyện đó. Đi tù thì chẳng vui chút nào. Hãy đảm bảo bạn tuân thủ mọi luật quảng cáo tại địa phương. Nội dung này hoàn toàn không phải sự đảm bảo về tính hợp pháp. Tôi không chịu trách nhiệm cho bất kỳ việc gì bạn làm hay không làm sau khi đọc chương này. Phù — ok — xong phần thủ tục.
 
-_<u>Decoy Option (Lựa chọn mồi nhử):</u>_ “Bạn có thể lấy nước này + bột chanh + si-rô bắp” Hoặc… 
+_Tháng 8 năm 2020._
 
-_<u>Premium Option (Lựa chọn cao cấp):</u>_ “Chanh hữu cơ, hoàn toàn tự nhiên, thuần chay, không chứa gluten, được nhập khẩu từ Ý, ép lạnh và vận chuyển thẳng đến cửa nhà bạn. Bạn sẽ không bao giờ phải mất thời gian đến cửa hàng nữa. Nó sẽ khiến bạn cảm thấy sảng khoái như một chú cún con đuổi theo những cánh bướm cả ngày dài. Sản phẩm này còn có các hương vị khác như nước chanh hoa hồng sủi bọt.” 
+Tôi gọi điện trao đổi công việc với chủ một doanh nghiệp chuyên cấp chứng chỉ huấn luyện viên thể hình. Chỉ sau vài phút, anh ấy đã kể sơ về cách họ đào tạo, cấp chứng chỉ cho những người đam mê thể hình và giúp học viên tìm kiếm khách hàng.
 
-#### **Trung tâm bể bơi trị liệu/Float Tank (Dịch vụ)** 
+“Mô hình kinh doanh thú vị đấy,” tôi nói. “Anh kiếm `Leads` bằng cách nào?”
 
-_<u>Attraction Offer:</u>_ “6 tuần giải tỏa căng thẳng miễn phí” **<u>HOẶC</u>_** “6 tuần giải tỏa căng thẳng giá 6 đô.” 
+“Đơn giản thôi. Chúng tôi quảng cáo một suất học bổng toàn phần cho toàn bộ chương trình. Mọi người nộp hồ sơ kèm thông tin liên hệ rồi trả lời vài câu hỏi. Kiểu như *‘Vì sao chúng tôi nên chọn bạn cho suất học bổng toàn phần?’*. Câu trả lời hay nhất nhận học bổng toàn phần. Nhưng chúng tôi còn làm thêm một thứ nữa…”
 
-_<u>Decoy Option:</u>_ Mỗi tháng một buổi thả nổi kèm theo các bài tập tự giải tỏa căng thẳng tại nhà. 
+“Hay đấy, nói tiếp đi…” tôi giục.
 
-_<u>Premium Option:</u>_ Thả nổi 2 lần/tuần trong suốt 6 tuần, tư vấn 1-1, sổ tay theo dõi, chu trình giấc ngủ chuẩn hóa. Đảm bảo sự hài lòng tuyệt đối. 
+“Chúng tôi trao thêm các suất học bổng bán phần.”
 
-#### **Ưu đãi phòng Gym (Doanh nghiệp địa phương)** 
+“Ý anh là sao? Chạy kiểu gì?”
 
-_<u>Attraction Offer</u>_ <u>: “21 ngày chuyển đổi bản thân miễn phí”</u> **<u>HOẶC</u>** “21 ngày chuyển đổi bản thân giá 21 đô.” 
+“À, thường thì chúng tôi dễ chọn ra một người thắng giải toàn phần. Nhưng có cả đống người khác sở hữu câu chuyện truyền cảm hứng, nên tôi muốn họ cũng được học bổng. Tôi chỉ trao được một suất toàn phần thôi, nhưng _tôi có thể trao bao nhiêu suất bán phần tùy thích._”
 
-_<u>Decoy Option:</u>_ Tập luyện trong một nhóm trên Skool.com mỗi ngày một lần. Kế hoạch dinh dưỡng tổng quát. Chỉ được xem video quay lại. Không có sự hỗ trợ trực tiếp. Không có cam kết. 
+Và rồi tôi bừng tỉnh.
 
-_<u>Premium Option</u>_ <u>: Tập luyện không giới hạn, kế hoạch dinh dưỡng cá nhân hóa, kèm cặp 1-1, cam kết có kết quả (hoặc bạn được tặng thêm 21 ngày tập miễn phí).</u>
+“Ồ… tức là rất nhiều người nộp đơn tranh ‘giải đặc biệt’ và chỉ một người trúng giải đó. Nhưng những người nộp đơn còn lại đều đủ điều kiện nhận các giải nhỏ hơn?”
 
-### **Những Lưu Ý Quan Trọng**
+“Đúng rồi. Tôi làm thật rùm beng về người thắng học bổng toàn phần, sau đó gọi cho tất cả những người còn lại để báo rằng họ được nhận học bổng bán phần. Lúc nghe tin, họ phấn khích lắm. Phần lớn tham gia chương trình ngay tại chỗ.”
 
-**Cách Tạo Decoy Offer (Ưu đãi mồi nhử).** Hãy cắt giảm bớt các thành phần, đưa ra phiên bản đời cũ, hoặc rút gọn các tính năng cá nhân hóa của gói **Premium Offer (Ưu đãi cao cấp)**. Đồng thời, loại bỏ mọi cam kết bảo hành/hoàn tiền. **Attraction Offer (Ưu đãi thu hút)** của bạn chỉ cần khiến các **Leads (Khách hàng tiềm năng)** tương tác. Không hơn không kém.
+“Thế lúc lên cuộc gọi, họ chưa biết giá thật của chương trình à?”
 
-**Quảng cáo Lợi ích, Đừng quảng cáo Tính năng.** Chúng ta muốn bán cho họ bức tranh về *<u>kết quả</u> trong mơ*. <u>Chúng ta quảng cáo một</u> sự *chuyển đổi* rõ rệt trong 21 ngày, chứ không phải các bài tập gym hay thực đơn ăn kiêng. Các **Leads** sẽ nhận được thông tin chi tiết về sản phẩm trong bài thuyết trình bán hàng, *chứ không phải* trong các mẫu quảng cáo! Máy bay phản lực hay xuồng chèo đều có thể đưa bạn đến một hòn đảo nhiệt đới, nhưng lựa chọn cao cấp chắc chắn sẽ mang lại trải nghiệm tuyệt vời hơn nhiều.
+“Không hề.”
 
-**Bạn Có Thể Quảng Cáo Giảm Giá Theo Bốn Cách.** Giả sử bạn có một gói dịch vụ kéo dài một năm trị giá $100 mỗi tháng. Nếu muốn họ trả $900 cho cả năm, bạn có thể diễn đạt theo các cách sau:
+“Nhưng họ biết _giá trị_ của suất học bổng toàn phần, và khi anh đưa ra mức giá đã giảm nhờ học bổng bán phần, nó vẫn là một khoản tiết kiệm khổng lồ.”
 
-1. Giảm theo phần trăm: Giảm 25%
+“Chính xác.”
 
-2. Giảm theo số tiền cụ thể: Giảm $300
+“Vậy là anh không chỉ kéo về hàng đống `Leads` quan tâm, mà còn chốt thêm khách nhờ ‘ưu đãi giảm giá bất ngờ’ đó à? Thiên tài.”
 
-3. Tặng thêm phần miễn phí: Miễn phí 3 tháng
+“Nó hiệu quả _cực kỳ_. Thậm chí chúng tôi phải đặt giới hạn để đủ sức phục vụ hết học viên mới. Tin hay không tùy anh, chúng tôi còn dạy đúng chiêu này cho các huấn luyện viên sau khi cấp chứng chỉ. Nó kéo khách tập gym hiệu quả không kém — đôi khi còn tốt hơn nữa.”
 
-4. Trọn gói: Một năm chỉ với $900 (~~$1,200~~)
+“Quá đỉnh.”
 
-Tất cả các cách này đều có ý nghĩa như nhau. Rất đáng để thử nghiệm xem hình thức nào mang lại tỷ lệ chuyển đổi cao hơn trong thị trường của bạn.
+***
 
-**Tạo Sự Tương Phản Cực Lớn.** Giá trị của tùy chọn **Premium** đến từ sự khác biệt một trời một vực so với tùy chọn **Decoy**. Vì vậy, hãy thiết kế gói **Decoy** tối giản nhất có thể ở mức hợp lý. Sau đó, làm cho gói **Premium** trở nên hấp dẫn nhất có thể. Sự tương phản càng lớn, *giao dịch càng hời*, và càng có nhiều khách hàng lựa chọn nó.
+Anh ấy trình bày nó như một `Offer` giáo dục và thể hình. Nhưng nó còn lớn hơn thế nhiều. Tôi sẽ chỉ cho bạn cách dùng nó trong _bất kỳ_ ngành kinh doanh nào. `Giveaways` miễn phí tạo ra rất nhiều `Leads` vốn đang quan tâm thẳng tới **sản phẩm đắt nhất của bạn**. Còn gì tuyệt hơn?
 
-**Ưu Đãi Giảm Giá Có Tỷ Lệ Khách Đến (Show-up Rate) Cao Hơn Ưu Đãi Miễn Phí.** Theo kinh nghiệm của tôi, nếu bạn chạy một **Free Attraction Offer (Ưu đãi thu hút miễn phí)**, bạn sẽ thu về nhiều **Leads** hơn. Nếu bạn chạy **Discount Offer (Ưu đãi giảm giá)**, số lượng **Leads** sẽ ít hơn, nhưng tỷ lệ khách thực sự xuất hiện sẽ cao hơn. Vì vậy, nếu tỷ lệ khách hẹn mà không đến quá cao, hãy thử chuyển sang dùng **Discount Offer**. Điều này đặc biệt quan trọng đối với các doanh nghiệp mà việc khách vắng mặt gây thiệt hại chi phí lớn (như bác sĩ, luật sư, nha sĩ, v.v.).
+### **Mô Tả**
 
-**Nếu Có Thể, Hãy Giới Thiệu Gói Premium Trước.** Trong một thế giới hoàn hảo, họ sẽ chốt ngay gói **Premium**. Gói **Decoy** cứ để sẵn trong túi áo. Nhưng nếu họ chủ động hỏi mua gói **Decoy** ngay từ đầu...
+`Giveaway Offers` quảng cáo cơ hội trúng một giải thưởng lớn để đổi lấy thông tin liên hệ và bất cứ thứ gì bạn muốn. Sau khi chọn ra người thắng giải, bạn chào bán chính giải thưởng lớn đó cho tất cả những người còn lại với mức giá ưu đãi. `Giveaways` còn có những tên gọi khác như “học bổng”, “rút thăm trúng thưởng”, “xổ số”, v.v. Tất cả đều mang nghĩa “đăng ký để có cơ hội trúng thưởng”. Để chạy một `Giveaway Offer`, bạn cần:
 
-**Hãy Khiến Họ Cho Phép Bạn Bán Hàng.** Nếu họ hỏi về gói **Decoy**, về mặt nguyên tắc bạn phải giới thiệu nó (hoặc nếu bạn thích giới thiệu nó trước), đây là cách tôi thường làm:
+- Chọn một Giải Đặc Biệt (`Grand Prize`).
+- Chọn `Offer` khuyến mãi (`Promotional Offer`).
+- Thu thập thông tin liên hệ và các tiêu chí xét duyệt khác.
+- Chọn những hành động người tham gia cần làm để đủ điều kiện nhận giải lớn.
+- Đặt hạn chót cho chương trình để tạo tính cấp bách (`Urgency`).
+- Công bố người thắng Giải Đặc Biệt và liên hệ với tất cả những người còn lại.
 
-Đặt cho họ một câu hỏi đơn giản: *"Bạn đến đây để tìm kiếm mấy thứ miễn phí hay những kết quả bền vững?"*
+Hãy đi sâu hơn vào từng bước.
 
-Và ngay khi họ đáp là “kết quả” – điều mà phần lớn mọi người sẽ làm, hãy chuyển thẳng sang gói **Premium** của bạn.
+**1. Chọn Giải Đặc Biệt (`Grand Prize`).** Biến Giải Đặc Biệt thành _thứ bạn muốn ai cũng mua._ Nhớ gắn một con số giá trị bằng tiền cho giải thưởng này để làm neo giá (`Price Anchor`). Ví dụ: nếu bạn bán gói sản phẩm giá trị $5,000 với giá $2,000, hãy quảng cáo mức giá trị $5,000 đó!
 
-Nếu họ trả lời là “đồ miễn phí”, hãy giới thiệu gói **Decoy** rồi ngay lập tức đặt nó lên bàn cân so sánh với gói **Premium**. Sau đó, *<u>chỉ sau khi</u> đã giới thiệu cả hai, hãy hỏi họ* rằng *"bạn nghĩ phương án nào sẽ giúp bạn đạt mục tiêu nhanh hơn?"* hoặc *"bạn thích phương án nào hơn: Lợi ích ít giá trị hơn XXX hay chuỗi lợi ích giá trị hơn YYY 1, 2, 3...?"* Lúc này, họ buộc phải chọn gói **Premium**. Khi ấy, bạn có thể tiến tới bước chốt sales với sự đồng thuận rằng đây là giải pháp tốt nhất dành cho họ.
+**2. Chọn `Offer` Khuyến Mãi (`Promotional Offer`).** `Promotional Offer` đóng vai trò giống “học bổng bán phần” trong câu chuyện trên. Bạn tạo ra nó bằng cách nâng tầm `Core Offer` bằng giảm giá, quà tặng kèm (`Bonuses`), hoặc thay đổi đôi chút so với Giải Đặc Biệt để có lý do chính đáng cho mức giá giảm (dùng Giải Đặc Biệt làm `Price Anchor`). Mức giảm càng lớn, `Offer` càng hấp dẫn. Thế nên giá trị gắn cho Giải Đặc Biệt càng cao càng tốt!
 
-**Khi Đưa Ra Gói Premium,** **_Hãy Cho Thấy Sự Phấn Khích Của Bạn_**. Hãy trình bày nó như một lựa chọn vượt trội hơn hẳn gói **Decoy**, bởi vì thực tế là vậy. Và giả sử rằng nó thực sự vượt trội, hãy chỉ ra cách nó phù hợp với khách hàng như thế nào. Sự hào hứng của bạn chính là động lực thôi thúc khách hàng lựa chọn phương án mang lại cho họ giá trị cao nhất.
+Hãy nhớ: `Leads` tham gia `Giveaway` vì họ thấy Giải Đặc Biệt hấp dẫn. Điều này mang về cho bạn `Leads` chất lượng vì bạn đang chào bán đúng thứ họ đã _bày tỏ sự quan tâm_ với mức giá giảm. Bạn muốn gọi `Promotional Offer` (thứ bán cho tất cả những người còn lại) là gì cũng được: học bổng, thẻ quà tặng, trừ tiền trực tiếp, `store credit`, voucher, v.v.
 
-Từ góc độ bán hàng, bạn cần giao tiếp với **Lead** như thể bạn đã chắc chắn họ sẽ đồng ý mua hàng. Nhiều sales gọi đây là kỹ thuật “assumed close” (giả định chốt đơn). Bạn thao tác từ tâm thế: *Đây là điều mà tất cả mọi người đều làm. Đây chỉ là thủ tục thôi. Để tôi lấy CMND/CCCD và thẻ tín dụng của bạn để bạn bắt đầu nhận giá trị nhé.* Không hề tung hô quá đà. Chỉ là một thái độ thân thiện, gần như kiểu “chuyện quái gì cũng diễn ra đều đặn mỗi ngày nên việc mua hàng là quá đỗi bình thường”.
+**3. Xin Thông Tin Liên Hệ.** Để đổi lấy cơ hội trúng thưởng, hãy xin phép liên hệ với họ qua bất kỳ kênh nào bạn muốn cho các chiến dịch quảng bá tiếp theo.
 
-**Lợi Ích Bất Ngờ (Tùy Chọn)**. Để đẩy chiến lược này lên một tầm cao mới, nếu ai đó chọn gói **Decoy**, bạn có thể chủ động gây bất ngờ cho họ bằng cách tặng kèm một vài tính năng chi phí thấp/bằng 0 từ gói **Premium**. Chỉ cần nói đại loại như: *"Này, tôi sẽ tặng kèm cái này cho bạn, dù nó nằm trong gói cao cấp của chúng tôi, đơn giản là vì tôi muốn bạn đạt được kết quả tuyệt vời nhất."* Điều này giúp xây dựng thiện cảm, vượt xa kỳ vọng và làm tăng xác suất họ sẽ mua các gói **Upsell** của bạn sau này. Hãy nhớ rằng – họ vẫn là các **Leads** đấy!
+Ngoài ra, tôi khảo sát về _điều kiện hợp lệ_ (`Eligibility`) nhận giải rồi yêu cầu họ làm thêm các _hành động xét duyệt_ (`Qualifying Actions`).
 
-### **Tóm Tắt Các Ý Chính**
+- **Điều kiện hợp lệ (`Eligibility`).** Tôi hỏi xem họ có phù hợp với sản phẩm của mình không. Ví dụ: _“Bạn có sở hữu phòng khám thú y không?”_ hoặc những câu hỏi về tính cách/nhu cầu như _“Tại sao chúng tôi nên chọn bạn?”_.
+- **Hành động xét duyệt (`Qualifying Actions`).** Những việc khác người tham gia cần làm để đủ điều kiện trúng thưởng. Tôi cũng dùng chúng để họ quảng bá thêm cho `Giveaway` hoặc thể hiện mức độ quan tâm cao hơn. Ví dụ: tham gia một cuộc gọi hay sự kiện, đăng bài, vào nhóm, v.v.
 
-- **Decoy Offers** quảng cáo thứ gì đó miễn phí hoặc giảm giá. Sau đó, khi các **Leads** hỏi thêm chi tiết, bạn *đồng thời* giới thiệu một gói **Premium** có giá trị cao hơn.
+**4. Đặt Hạn Chót Để Tạo Tính Cấp Bách.** Ấn định ngày quay thưởng Giải Đặc Biệt. Khiến chương trình gấp gáp hơn bằng cách chỉ mở trong thời gian giới hạn. Tôi thích từ ba đến bảy ngày tính từ lúc bắt đầu quảng bá. Ngay khi có `Leads` tham gia, hãy cập nhật cho họ mỗi ngày. Trước tiên, báo rõ họ còn bao lâu trước khi công bố người chiến thắng — qua email, tin nhắn trực tiếp (`DM`), SMS, bài đăng mạng xã hội, v.v. Cứ dùng nhiều kênh hợp lý nhất có thể. Mỗi ngày một lần trên mọi nền tảng là ổn. Thứ hai, lồng ghép giá trị vào mỗi lần đếm ngược. Cho mọi người thấy lợi ích của Giải Đặc Biệt, vì sao đáng hào hứng, và _dẫn họ xem bằng chứng xã hội (`social proof`)._ Giữ nhiệt thật nóng!
 
-- Làm cho tùy chọn **Premium** *<u>vượt trội hơn hẳn</u>* gói **Decoy** bằng cách bổ sung thêm nhiều tính năng, lợi ích, quà tặng và cam kết.
+#### **Mẹo Chuyên Gia: Thì Thầm – Nhá Hàng – Hét Lớn (`Whisper–Tease–Shout`)**
 
-- Tối giản hóa gói **Decoy** của bạn ở mức hợp lý nhất có thể.
+Khi mọi người đã tham gia `Free Giveaway`, hãy hình dung giai đoạn đếm ngược như một chiến dịch ra mắt sản phẩm nhỏ (`mini-product launch`). Bạn có thể xem lại chương **`Affiliates and Partners`** trong cuốn _`$100M Leads`_ để nắm chi tiết cách chạy `launch`.
 
-- Khi **Leads** hỏi về gói **Decoy**, hãy đặt gói **Premium** ra so sánh ngay bên cạnh.
+**5. Công Bố Người Thắng Giải Đặc Biệt Và Liên Hệ Với Tất Cả Những Người Còn Lại.** Công bố người thắng Giải Đặc Biệt công khai, rồi nhắn riêng cho tất cả những người đủ điều kiện mua `Core Offer`. Cái hay là — _tất cả những người còn lại đều đủ điều kiện nhận `Promotional Offer`._ Thông báo qua tin nhắn, email và `DM`. Trong tin nhắn đó, mời họ đặt lịch gọi vì họ đủ điều kiện nhận một ưu đãi khác. Nếu cần lý do, cứ nói câu trả lời/câu chuyện của họ ấn tượng đến mức bạn thấy cần tặng họ một món quà vì đã tham gia. Hãy xem `Promotional Offer` như một “chiếc cúp lưu niệm”.
 
-- Hãy hỏi *"bạn đến đây vì mấy thứ miễn phí hay vì kết quả bền vững?"* để xin phép được chào bán gói cao cấp trước.
+Để chắc chắn họ sử dụng ưu đãi, hãy đặt thêm một hạn chót nữa. Cho `Promotional Offer` (học bổng, thẻ quà tặng, trừ tiền, `store credit`, voucher…) hết hạn sau **bảy ngày**. Đợt đếm ngược thứ hai chạy y hệt đợt đầu: nêu lợi ích, thêm bằng chứng xã hội, và chia sẻ thêm giá trị xoay quanh `Offer`. Gửi kèm đường link để họ đặt lịch gọi nhận ưu đãi.
 
-- Bạn vẫn có thể kiếm tiền từ những **Leads** chọn gói **Decoy**. Bạn sẽ học được cách tối ưu hóa việc bàn giao sản phẩm **Decoy** *<u>và</u>* tối đa hóa doanh thu từ các gói **Upsell**.
+**6. Giải Thích Tỷ Lệ Chi Phí Trên Giá Trị _Qua Mức Giảm Giá_.** Quy tắc kinh nghiệm của tôi: đặt mức giảm giá của `Core Offer` bằng 10%–30% biên lợi nhuận gộp (`Gross Margin`). Giả sử bạn quảng cáo Giải Đặc Biệt giá trị $5,000 có giá bán lẻ $2,000. Mọi người còn lại được mua với giá $1,800 (giảm 10% so với giá bán lẻ). Khi báo tin họ đủ điều kiện nhận ưu đãi, ta giải thích rằng họ nhận được $5,000 giá trị chỉ với $1,800. So sánh giá trị với số tiền phải trả, mức giảm 10% biến thành mức chênh lệch chi phí–giá trị tới 64%!
 
-- Hãy kỳ vọng việc kiếm tiền sẽ diễn ra nhanh chóng. Nếu không thấy điều đó, hãy gia tăng độ tương phản giữa các gói ưu đãi.
+**Tóm lại:** Hãy nhớ rằng tất cả những ai tham gia `Giveaway` đều đã tỏ ra hứng thú với thứ bạn bán. Và nếu ai đó hứng thú với thứ bạn có — _hãy chào bán nó cho họ._
 
-#### **QUÀ TẶNG MIỄN PHÍ [Không Cần Điền Email]: Đào Tạo Về Decoy Offers**
+### **Ví Dụ `Free Giveaways`**
 
-**Decoy Offers** là một trong những **Attraction Offers** linh hoạt nhất. Bạn chỉ cần hiểu rõ vấn đề của khách hàng hơn chính họ. Việc đào tạo nhân sự bán loại ưu đãi này cũng rất dễ dàng. Tôi đã áp dụng chúng cho rất nhiều ngành nghề khác nhau. Nếu bạn muốn “mọt sách” nghiên cứu sâu hơn về chủ đề này, tôi đã làm một video mổ xẻ chi tiết dành riêng cho bạn. Bạn có thể xem tại acquisition.com/training/money. Như thường lệ, bạn cũng có thể quét mã QR nếu lười gõ địa chỉ web.
+- **Nha khoa — Giveaway Nụ Cười Hoàn Hảo Miễn Phí**
+  - Giải Đặc Biệt: Một bộ niềng răng trong suốt miễn phí — giá bán lẻ $6,000.
+  - `Promotional Offer`: Thẻ quà tặng trị giá $2,000 dùng để niềng răng.
+- **Sản phẩm vật lý — Giveaway Một Năm Thức Ăn Chó Hữu Cơ Miễn Phí**
+  - Giải Đặc Biệt: Một năm thức ăn chó hữu cơ miễn phí — giá bán lẻ $1,000.
+  - `Promotional Offer`: Thẻ quà tặng $300 mua thức ăn chó _chỉ dùng kèm gói định kỳ 1 năm_.
+- **Dịch vụ — Giveaway Gói Tối Ưu Miễn Phí**
+  - Giải Đặc Biệt: Gói dịch vụ 1 năm miễn phí — giá bán lẻ $5,000.
+  - `Promotional Offer`: Voucher $2,000 trừ thẳng vào hợp đồng dịch vụ 1 năm.
+- **Tư vấn — Giveaway 16 Tuần Lột Xác Miễn Phí**
+  - Giải Đặc Biệt: Chương trình 16 tuần lột xác — giá bán lẻ $12,000.
+  - `Promotional Offer`: Học bổng bán phần trị giá $6,000.
 
----
+### **Lưu Ý Quan Trọng**
 
-### **Mua X Tặng Y Miễn Phí**
+**Tham Vấn Luật Sư Về Cách Thiết Kế `Giveaway`.** Tôi không phải luật sư, nhưng theo cách tôi làm kinh doanh thì vài nguyên tắc là hiển nhiên: phải có người thực sự trúng Giải Đặc Biệt. Ghi rõ Giải Đặc Biệt và điều kiện trúng trong thể lệ. Ghi rõ có thể có nhiều hơn một người nhận giải. Phần còn lại, hãy hỏi luật sư của bạn.
 
-*Mua một chú cún, tặng ngay hai chú cún miễn phí!*
+**Tiêu Chí Xét Duyệt Giúp Chốt Nhiều `Core Offer` Hơn.** Nhiều người sẽ mua `Core Offer` hơn nếu bạn làm giá trị trở nên _cụ thể_ với riêng họ. Tôi thường hỏi những câu sau để lấy thông tin: *Tại sao chúng tôi nên chọn bạn? Tại sao lại là chương trình này? Tại sao là lúc này? Sao điều này quan trọng với bạn? Mục tiêu của bạn là gì?* v.v.
 
-*Downtown Nashville 2020.*
+Nói vậy nhưng càng bắt làm nhiều bước thì càng ít người tham gia, bù lại chất lượng càng cao — _nên hãy tìm điểm cân bằng đẹp nhất._
 
-Các quán bar và cửa hàng tại địa điểm du lịch nổi tiếng này đóng cửa và mở ra liên tục, nhưng có một cửa hàng đứng vững ngôi vương: *Boot Factory*. Bảng hiệu đèn neon của họ nổi bật giữa đám đông hỗn độn trên phố như dao nóng cắt bơ. Một đôi giày cao bồi to hơn cả xe hơi của tôi – trực tiếp dẫn lối tôi đến cửa ra vào. Chẳng có chút nhầm lẫn nào về việc họ muốn tôi làm gì. Thế là dĩ nhiên, tôi làm theo. Và khi đến gần hơn, tôi đọc được dòng chữ ưu đãi của họ:
+**Nếu `Giveaway` Không Hiệu Quả, Tức Là Giải Đặc Biệt Chưa Đủ Lớn.**
 
-**_<u>MUA 1 ĐÔI TẶNG 2 ĐÔI MIỄN PHÍ</u>_**
+Một công ty trong danh mục đầu tư của tôi từng chạy `Giveaway` và gần như chẳng ai quan tâm. Giải đặc biệt là gì? Vé dự sự kiện của họ. Chẳng đủ hấp dẫn. Tôi bảo giải _đặc biệt_ chỉ hiệu quả khi nó thực sự lớn. Họ thử lại với gói thiết bị trị giá $50,000 từ một nhà cung cấp nổi tiếng trong ngành _cộng thêm_ sản phẩm cốt lõi của họ trong một năm. Lần này nổ đơn ầm ầm (chẳng có gì ngạc nhiên).
 
-Một thập kỷ đã trôi qua kể từ lần cuối tôi đến Nashville. Nhưng tôi vẫn nhớ như in tấm biển hiệu đó và ưu đãi mua-một-tặng-hai tựa như nó vừa mới ngày hôm qua. Hồi còn trẻ trâu la cà quán xá, tôi từng nghĩ ưu đãi này thật ngớ ngẩn. *"Làm sao họ có thể cho đi nhiều đồ thế mà vẫn sống sót nổi?"* Nhưng giờ đây, khi đã bỏ túi ít nhiều kinh nghiệm thiết kế ưu đãi, tôi đã thực sự thấu hiểu mô hình này.
+Khi bạn có một món quà tuyệt vời để tặng _và_ quảng cáo đúng cách, `Leads` sẽ đổ về như lũ. Bản thân cái tên “Giveaway” đã tự nói lên tất cả. Nên nếu chẳng ai cắn câu, tôi khuyên bạn nên tặng thứ xịn hơn — hoặc ít nhất xịn hơn _với đúng tệp khán giả đó_.
 
-Tôi tiến thẳng đến khu đồ nam và cầm một đôi giày lên. Tò mò nhìn giá, con số đã bị gạch giá _hai lần_ – chốt hạ ở mức "ưu đãi cuối cùng" là $600 cho một đôi. Nhưng đây trông chỉ là những đôi giày bình thường mà? Nếu là tôi của quá khứ, chắc tôi đã bĩu môi bỏ đi. Nhưng tôi của hiện tại – một doanh nhân – nhận ra mình đã bỏ sót điều gì đó. Cửa hàng đã phình to hơn rất nhiều so với lần trước tôi thấy, chứng tỏ chiến lược này rõ ràng cực kỳ hiệu quả. Và rồi mọi thứ lóe lên trong đầu tôi.
+**Tặng Hai Giải Để Nhân Đôi Số `Leads`.** Tặng một giải thì ổn rồi. Nhưng nếu tặng hai Giải Đặc Biệt, bạn có thể thu về gấp đôi (hoặc hơn) lượng `Leads`. Cách làm: nói với mọi người rằng nếu ai do họ giới thiệu trúng Giải Đặc Biệt, chính họ cũng trúng một giải. Như vậy họ có vô số “lượt dự thi” bằng cách rủ bạn bè. Điều này kích thích giới thiệu nhiều hơn (và hợp tác cùng nhau), lại kèm một lợi ích ngầm rất hay: người giới thiệu sẽ muốn người mình rủ thực sự thành công, giúp giữ chất lượng `Leads` ở mức cao. Dưới đây là một ví dụ tôi làm cho Skool.com — nền tảng tôi đồng sở hữu giúp mọi người xây dựng và kiếm tiền từ cộng đồng.
 
-*Họ đã cộng dồn giá của một đôi giày lên gấp ba lần bởi vì nó đi kèm thêm hai đôi nữa.* Thế nên, thay vì hô hào *"hãy đến Boot Factory và mua giày với giá hợp lý"*, họ đã tài tình biến nó thành một ưu đãi miễn phí! Ngay cả trong vài phút tôi đứng ngó nghiêng trong cửa hàng, từng nhóm các cô nàng chuẩn bị lấy chồng (bachelorette parties) vẫn liên tục kéo vào để mua giày đôi. Và vì *Boot Factory* nằm ngay giữa con phố ngập tràn các quán bar phong cách cao bồi, cảnh tượng này diễn ra như cơm bữa. Phải nói là *quá đỉnh*.
+![Ví dụ thực tế chiến dịch Giveaway 2 giải trên Skool.com](../assets/images/100m-money-models/02-02-02.png)
 
-### **Mô tả** 
+**Sự Khan Hiếm, Khan Hiếm, Khan Hiếm (`Scarcity`).** Giới hạn `Giveaway` theo thời gian, số lượt đăng ký, hoặc cả hai. Ví dụ: chạy trong 7 ngày, giới hạn 5,000 lượt, hoặc cả hai. Tôi thích kết hợp cả hai. Tôi canh đúng số lượt đăng ký vừa với lượng người tôi đủ thời gian và nguồn lực liên hệ trong vòng 7 ngày. Nhận dư ra cũng chỉ lãng phí.
 
-Trong các chương trình "Mua X Tặng Y" (Buy X Get Y Free Offers), khách hàng sẽ nhận được thêm quà miễn phí khi mua hàng. Càng nhận được nhiều quà miễn phí và giá trị của chúng càng cao, chương trình lại càng hiệu quả. Các ưu đãi miễn phí thu hút sự chú ý _vượt trội_ so với các chương trình giảm giá (Discount Offers). Nhưng nếu bạn chỉ có một sản phẩm duy nhất để bán mà lại đem tặng nó luôn, _bạn sẽ chết đói._ Trong tình huống này, các doanh nghiệp thường có xu hướng bám víu lấy các chương trình giảm giá. Họ tung ra các đợt "sale" dựa vào các dịp lễ, thay đổi theo mùa, hoặc bất kỳ lý do gì để _tạm thời_ hạ giá và kiếm thêm khách hàng. 
+**Tính Cấp Bách, Cấp Bách, Cấp Bách (`Urgency`).** Tôi gắn `Urgency` vào ba chỗ: lúc đăng ký, lúc nhận giải và lúc sử dụng. Ghi rõ hạn chót đăng ký ngay trên quảng cáo. Khi công bố người thắng, báo rõ họ có bao lâu để nhận giải. Khi họ liên hệ nhận, xếp lịch gọi ngay trong ngày hôm đó hoặc ngày hôm sau (nếu được). Khi đã báo rõ họ thắng gì, nói rõ hạn sử dụng. Tôi thích tính theo giờ, nhưng cũng có lúc kéo lên tới 5 ngày. Tóm lại: _luôn phải có deadline._
 
-Nhưng, bằng cách bán nhiều hơn một sản phẩm cùng lúc, bạn có thể biến các chương trình Giảm giá thành các _Ưu đãi Miễn phí_ còn mạnh mẽ hơn nữa. Khi có trong tay nhiều hơn một mặt hàng, bạn có thể tạo ra mức giảm giá đủ lớn để bù đắp cho giá trị của nhiều sản phẩm khác. Ví dụ, tôi có thể bán ba chiếc áo thun giá 10 USD mỗi chiếc, tổng cộng là 30 USD, _hoặc_ tôi có thể bán một chiếc áo thun giá 30 USD và tặng kèm hai chiếc miễn phí. Giá tiền vẫn vậy, nhưng _<u>lượng quà miễn phí lại nhiều hơn hẳn!</u>_ 
+**Chuẩn Bị Sẵn `Downsells`.** Sẽ có người không muốn hoặc không thể mua `Promotional Offer`, dù đã giảm giá hay tặng thêm quà. Chuyện đó hoàn toàn bình thường. Cách tôi xử lý: ngay đầu cuộc gọi, báo cho họ biết họ đủ điều kiện nhận hai phần quà và bạn sẽ giúp họ chọn phương án hợp lý nhất. Đưa ra `Promotional Offer` trước — tức mức giảm cho sản phẩm Giải Đặc Biệt. Nếu họ đồng ý thì tuyệt. Nếu không, chào đúng tỷ lệ phần trăm giảm giá đó cho bất kỳ sản phẩm nào khác của bạn phù hợp với họ hơn.
 
-Và nếu tôi muốn đưa ra một mức giảm giá thực thụ (thay vì chỉ _định hình lại_ cách hiển thị giá), tôi có thể làm thế này: Tôi có thể bán ba chiếc áo thun với giá 6,67 USD mỗi chiếc, tổng cộng là 20 USD (giảm 33%), _hoặc_ với mức giảm giá tương tự, tôi có thể bán một chiếc áo thun giá 20 USD và tặng kèm hai chiếc miễn phí. <u>Giá tiền vẫn thế, nhưng</u> _<u>lượng quà miễn phí lại tiếp tục tăng lên!</u>_ 
+**Nếu Bạn Kinh Doanh Doanh Thu Định Kỳ (`Recurring Revenue`).** Áp dụng mức giảm giá đó trong khoảng thời gian dài nhất họ đồng ý cam kết. Sau đó cài đặt hệ thống tự động gia hạn gói hàng tháng theo giá gốc khi hết thời gian ưu đãi.
 
-_Boot Factory_ đã chọn phương án đầu tiên. Họ nhân ba giá tiền của một đôi giày và gia tăng giá trị... bằng những đôi giày khác. Và một đôi giày đắt tiền kèm theo hai đôi giày miễn phí giúp _Boot Factory_ thu hút nhiều khách hàng hơn so với việc bán một đôi với giá hợp lý. Thêm vào đó, nếu bạn có thể lồng ghép yếu tố _miễn phí_, bạn sẽ càng hút khách hơn nữa. 
+### **Tóm Tắt Ý Chính**
 
-### **Ví dụ** 
+- Bản chất của `Giveaways` là mời khán giả đăng ký để nhận miễn phí một món đồ giá trị cao của bạn. Nhiều người tham gia — một người trúng. Những người còn lại đủ điều kiện mua `Core Offer` với giá giảm.
+- Chọn một Giải Đặc Biệt mà mọi người thực sự muốn.
+- Tặng hai giải nếu muốn tăng lượng giới thiệu: nếu người họ rủ trúng giải, chính họ cũng trúng giải kia.
+- Trao cơ hội trúng Giải Đặc Biệt cho bất kỳ ai đăng ký _và_ đủ điều kiện.
+- Bạn thu được thông tin cực kỳ giá trị từ mỗi `Lead` bằng cách đưa câu hỏi vào quy trình đăng ký. Khai thác thông tin cho thấy `Offer` của bạn sẽ mang lại giá trị gì cho họ — cực kỳ quan trọng khi chào bán về sau.
+- Quảng bá `Giveaway` trong 7 ngày, hoặc đến khi số `Leads` vượt quá lượng người bạn có thể gọi hết trong 7 ngày (tùy điều kiện nào đến trước).
+- Đặt lịch gọi với tất cả những người còn lại để nhận `Promotional Offer`, kèm bất kỳ “lý do” nào bạn thấy tự nhiên.
+- Đặt ngày hết hạn nhận thưởng khiến họ dễ bấm nhận hơn.
+- Nếu ai đó từ chối `Core Offer`, hãy chuẩn bị sẵn sản phẩm/dịch vụ khác để giảm giá — biết đâu lại hợp với họ hơn.
 
-**Ưu đãi Sản phẩm Vật lý: Mua 1 Tặng 2 (Chiến dịch của** **_Boot Factory_**)** 
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo Chuyên Sâu Về `Giveaways`**
 
-- Một đôi giày: 200 USD 
+`Giveaways` là một trong những `Attraction Offers` mạnh nhất hành tinh. Mạnh tới mức pháp luật phải kiểm soát chặt. Ý tôi là — ai lại không thích thứ gì đó miễn phí chứ, đúng không? Tôi đã làm một video đào tạo miễn phí đi sâu vào chủ đề này. Nếu bạn mê nó giống tôi, cứ xem tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây nếu ngại gõ. Chúc bạn học vui.
 
-- Ưu đãi Mua X Tặng Y: Mua một đôi giá 600 USD, nhận miễn phí hai đôi 
+![Mã QR video đào tạo miễn phí về Giveaways](../assets/images/100m-money-models/02-02-qr-50.png)
 
-- Kết quả cuối cùng: Khách hàng vẫn mua ba đôi giày 200 USD với tổng tiền 600 USD 
+### **Ưu Đãi Mồi Nhử (`Decoy Offer`)**
 
+_Bạn nghĩ phương án nào sẽ mang lại cho bạn kết quả tốt nhất?_
 
-
-#### **3 Phiên bản: Gói Dịch vụ 18 Tháng Hay Còn Gọi Là "3 Đôi Giày"** 
-
-Mức Khá: _“Mua 12 tháng tặng 6 tháng”_ - 1.800 USD 
-Mức Tốt: _“Mua 9 tháng tặng 9 tháng”_ - 1.800 USD 
-Mức Đỉnh: _“Mua 6 tháng tặng 12 tháng”_ - 1.800 USD 
-
-Mọi người đều trả cùng một mức giá cho cùng một lượng dịch vụ. <u>Nhưng phương án thứ ba lại là phương án hấp dẫn nhất. (Gợi ý: Nó có nhiều quà miễn phí nhất!)</u> 
-
-### **Lưu ý quan trọng** 
-
-**Chương trình Mua X Tặng Y khiến khách hàng mua nhiều hơn _và_ mang lại giá trị lớn hơn.** Trước đây, một số doanh nghiệp dịch vụ của tôi mất cả năm trời mới thu hồi đủ vốn. Thế nhưng gói ưu đãi "Mua 6 tháng tặng 6 tháng" đã thu hút lượng khách hàng lớn hơn _rất nhiều_ so với hình thức trả phí theo tháng truyền thống. Tuyệt vời hơn nữa, họ được thanh toán tiền trước toàn bộ! 
-
-**Tăng giá trước khi đem tặng quà để bảo vệ lợi nhuận.** Nếu bạn dùng cách này để hút khách, nó sẽ phát huy tác dụng. Và một khi đã hiệu quả, bạn cần phải kiếm được tiền. Vì vậy, hãy tăng giá _vĩnh viễn_ để bù đắp cho phần giảm giá. Đừng nói dối. Hãy thực sự tăng giá của bạn lên. Vì đây là mức giá mà mọi khách hàng mới sẽ tiếp cận, việc thay đổi nó là hoàn toàn hợp lý, ít nhất là trong một giai đoạn. Thêm vào đó, rất nhiều người vẫn sẽ sẵn sàng mua các sản phẩm với mức giá nhân đôi của bạn theo hình thức gọi món (a la carte), qua đó đập tan những giới hạn tâm lý của bạn về giá cả. Không có chi! 
-
-**Chương trình Mua X Tặng Y sẽ hoạt động hiệu quả hơn nếu số lượng sản phẩm miễn phí nhiều hơn sản phẩm tính tiền.** 
-
-Hãy nhìn vào ví dụ thứ hai. Mua mười tặng hai không có sức nặng bằng mua hai tặng mười. Điều này nghe có vẻ hiển nhiên, nhưng ngạc nhiên chưa, mọi người lại không làm thế. Để chương trình hiệu quả hơn, hãy cho đi phần miễn phí nhiều hơn phần bạn yêu cầu họ mua. Cứ thử nghiệm với cơ chế định giá cho đến khi bạn thấy hợp lý. Hãy áp dụng “mua một tặng hai” thay vì “mua hai tặng một”. 
-
-**Các món đồ miễn phí có thể khác hoàn toàn với các món đồ phải trả tiền.** 
-
-Khi mới bắt đầu triển khai các ưu đãi dạng này, mọi người thường có xu hướng chọn quà tặng giống hệt sản phẩm khách mua. Nhưng bạn hoàn toàn có thể kết hợp bất cứ thứ gì mình muốn. Chỉ cần đảm bảo rằng giá trị của món quà tặng _khác biệt_ đó vẫn đủ sức làm cho ưu đãi trở nên hấp dẫn. Ví dụ: Giả sử một đôi tất có giá 10 USD. Nếu khách mua một chiếc áo giá 10 USD nhưng được tặng kèm số tất trị giá 20 USD, đó sẽ là một món hời lớn. 
-
-**Tặng nhiều món đồ giá rẻ có thể hiệu quả hơn việc tặng ít món đồ đắt tiền.** 
-
-Quay lại ví dụ về áo thun. Giả sử tôi chỉ có ngân sách để tặng một chiếc áo thun miễn phí, nhưng với đúng chi phí đó, tôi có thể tặng họ ba đôi tất. Tôi có thể sẽ thử nghiệm chương trình “Mua 1 áo tặng 1 áo” với “Mua 1 áo, tặng _<u>3</u>_ đôi tất”. Tất có giá trị thấp hơn áo, nhưng khách hàng vẫn nhìn nhận đó là “mua một món, được tặng <u>ba</u> món miễn phí”. Đôi khi, _nhiều_ món đồ rẻ hơn lại mang lại hiệu quả tốt hơn là _ít_ món đồ đắt tiền. 
-
-**Thay vì giảm giá 33%, hãy thử chiến lược Mua 1 Tặng 2.** 
-
-Mặc dù có thể được thiết kế để đạt cùng một kết quả tài chính, yếu tố "miễn phí" luôn kích thích sự quan tâm mạnh mẽ hơn là giảm giá. Nhiều người nắm rõ giá trị của từ _miễn phí_ hơn là việc hiểu rõ giá trị của việc giảm giá một chiếc áo. Ví dụ, thay vì bán áo giá 10 USD với giá 6,67 USD/chiếc (giảm 33%), bạn sẽ thu hút được sự quan tâm lớn hơn (và kiếm được nhiều tiền hơn) bằng cách tung ra thông điệp “mua một áo giá 20 USD, tặng hai áo miễn phí”. Hãy thử nghiệm đi. 
-
-**Đừng tung ra các ưu đãi kiểu này nếu bạn không biết cách quản lý dòng tiền.** Mặc dù các ưu đãi Mua X Tặng Y tạo ra dòng tiền (cash flow) khổng lồ cho doanh nghiệp, bạn vẫn phải có năng lực thực thi. Do đó, nếu bạn gom được khoản tiền của cả năm chỉ trong vòng một tháng, hãy _chắc chắn rằng bạn có thể phục vụ_ họ trong suốt cả năm đó. Hãy lập ngân sách hợp lý để chăm sóc khách hàng trong toàn bộ thời hạn thỏa thuận. Đừng dại dột lấy khoản tiền dùng để vận hành dịch vụ khách hàng đi mua nhà cho riêng mình. Bán những thứ mà bạn không thể thực hiện là vi phạm pháp luật và _hủy hoại_ uy tín của chính bạn. Hãy giữ đúng lời hứa của mình. 
-
-**Hãy tung ưu đãi này cho khách hàng hiện tại để thu về dòng tiền nhanh chóng.** Nếu bạn đã vận hành một mô hình kinh doanh định kỳ (recurring business) và đang cần tiền mặt gấp, hãy tung ưu đãi này cho nhóm khách hàng hiện tại. Rất nhiều người sẽ vui vẻ "Mua Mười Tặng Hai" ngay cả ở mức giá hiện tại của họ. Chỉ cần giới hạn ưu đãi này cho 10% cơ sở khách hàng của bạn. Cách này giúp bạn tạo ra một cú hích dòng tiền mặt (cash pop) cực tốt _đồng thời_ vẫn giữ cho dòng tiền định kỳ ổn định. 
-
-**Đừng lo lắng. Khách hàng đã trả trước vẫn sẽ tiếp tục mua hàng. Vì vậy, hãy tiếp tục bán cho họ.** Rất nhiều người e ngại việc chào bán thêm sản phẩm cho những khách hàng đã trả tiền trước. Đây là một sai lầm lớn. Nói từ kinh nghiệm thực chiến, đây chính là nhóm khách hàng chi tiêu mạnh tay nhất. Hãy đưa ra các offer khác để họ mua, và họ sẽ xuống tiền. Rốt cuộc, họ có thể đã thanh toán trước từ nhiều tháng trước. Ví tiền của họ đã được "nạp đầy" trở lại với những đồng tiền mới đang vô cùng khao khát được chui vào túi bạn. Đừng đứng ngáng đường họ! 
-
-**Nếu khách hàng chỉ mua một lần, hãy khiến họ mua thật lớn.** _Boot Factory_ trong câu chuyện của tôi phục vụ đối tượng khách du lịch muốn hòa mình vào không khí tại các quán bar phong cách cao bồi địa phương. Điều này đồng nghĩa với việc hầu hết khách hàng chỉ mua hàng _đúng một lần_ trong đời. Vì lý do đó, việc đẩy giá trị của giao dịch đó lên mức tối đa là hoàn toàn hợp lý. Hãy cung cấp đủ giá trị để hậu thuẫn cho nó. Nếu bạn chỉ có một cơ hội duy nhất, hãy tận dụng nó cho đáng!
-
-### **Tóm tắt ý chính** 
-
-- Trong các chương trình "Mua X Tặng Y" (Buy X Get Y Free Offers), khách hàng sẽ được nhận thêm sản phẩm/dịch vụ miễn phí khi mua hàng. 
-
-- Mô hình này cực kỳ hiệu quả với những mặt hàng mà khách hàng có nhu cầu mua số lượng lớn hoặc muốn sử dụng dịch vụ trong thời gian dài hơn. 
-
-- Bản chất của ưu đãi "Mua X Tặng Y" là cách đóng gói lại giá bán (reframe pricing). Ví dụ, mua 1 tặng 2 có giá hoàn toàn tương đương với việc mua 3… nhưng trong mắt khách hàng, món quà miễn phí luôn mang lại cảm giác giá trị hơn hẳn (lấy ví dụ từ 18 tháng sử dụng dịch vụ). 
-
-- Hãy luôn cố gắng tặng nhiều món quà miễn phí hơn số lượng sản phẩm trả phí. 
-
-- Bạn hoàn toàn có thể kết hợp nhiều món quà miễn phí khác nhau cho mỗi sản phẩm trả phí của mình. 
-
-- Một số biến thể của chương trình này sẽ giảm giá trực tiếp theo số lượng—nghĩa là mua càng nhiều, đơn giá trên mỗi sản phẩm càng rẻ so với việc mua lẻ từng cái một. 
-
-- "Mua X Tặng Y" có thể kéo dài vòng đời khách hàng (LTV). Nếu thông thường khách hàng chỉ ở lại 3 tháng, thì gói "Mua 2 Tặng 2" sẽ giữ chân họ trong 4 tháng (hoặc bất kỳ mốc thời gian nào bạn thiết lập). Điều này giúp bạn có thêm cơ hội tung ra các **Core Offer** khác và mang lại nhiều giá trị hơn. 
-
-- Nếu bạn dùng mô hình này để thu về một lượng tiền mặt lớn một cách nhanh chóng, hãy chắc chắn rằng bạn có năng lực vận hành tốt và thực hiện đúng cam kết. 
-
-- Nếu đang cần dòng tiền gấp, bạn có thể áp dụng ngay ưu đãi này cho nhóm khách hàng định kỳ (recurring customers) hiện tại. Chỉ cần giới hạn số lượng bán ra để đảm bảo dòng tiền luôn nằm trong tầm kiểm soát. 
-
-- Hãy tiếp tục chăm sóc và bán hàng cho những khách hàng trả trước dài hạn, bởi đây chính là nhóm có tỷ lệ mua lại cao nhất! 
-
-
-
-#### **QUÀ TẶNG MIỄN PHÍ: Khóa học Video về mô hình Mua X Tặng Y** 
-
-Chiến lược Mua X Tặng Y giúp bạn gom về dòng tiền khủng và một lượng lớn khách hàng. Vấn đề duy nhất là bạn phải nắm vững bài toán tài chính của mình. Tôi đã quay sẵn một video miễn phí hướng dẫn thêm vài cách sáng tạo để áp dụng mô hình này. Bạn có thể xem ngay tại acquisition.com/training/money. Hãy quét mã QR nếu bạn thấy việc gõ địa chỉ web quá phiền phức. 
-
-
-
-
-
-### **Trả Ít Hơn Hôm Nay Hay Trả Nhiều Hơn Ngày Mai** 
-
-_Thời gian là tiền bạc. - Benjamin Franklin_ 
-
-
-
-_Tháng 6 năm 2016._ 
-
-Một dòng tiêu đề đã lập tức thu hút sự chú ý của tôi: _“Nhân đôi tốc độ đọc sách chỉ trong 3 giờ, hoặc hoàn tiền 100%.”_ Tôi bấm vào và lướt nhanh nội dung. Bên trong, người giữ kỷ lục đọc nhanh nhất thế giới đang mời tham gia một buổi đào tạo miễn phí cam kết nhân đôi tốc độ đọc chỉ sau ba giờ. Thế là tôi đăng ký. Tại sao lại không nhỉ? 
-
-Trang đăng ký ghi rõ: “Bạn có thể nhập thẻ tín dụng với giá $0, và sẽ bị trừ $297 vào ngày mai. Nếu tốc độ đọc của bạn không nhân đôi, chỉ cần gửi email cho chúng tôi trước thời hạn đó và khoản phí sẽ được hủy bỏ. Lưu ý: Bạn bắt buộc phải tham gia đầy đủ để đủ điều kiện áp dụng.” _<u>hoặc</u>_ “Bạn có thể thanh toán luôn $97 ngay bây giờ, và nhận kèm phần quà độc quyền là toàn bộ video ghi hình buổi học — thứ sẽ không bao giờ được bày bán ở bất kỳ đâu.” 
-
-Tôi quyết định chọn phương án đầu tiên. Tôi muốn kiểm chứng xem tốc độ đọc của mình có thực sự tăng gấp đôi hay không trước khi bỏ ra bất kỳ xu nào. Xuyên suốt buổi đào tạo, tôi cứ đinh ninh rằng anh ta sẽ tìm cách chèo kéo mình mua thêm khóa học. Nhưng không, anh ta chỉ tập trung trao đi giá trị thuần tuý. Sau hai tiếng áp dụng các chiến thuật của anh ấy, tốc độ đọc của tôi đã thực sự nhân đôi. _Thật ấn tượng_. Buổi đào tạo đã giữ đúng cam kết. Anh ấy hoàn toàn xứng đáng nhận khoản tiền $297 đó. 
-
-Ngay sau đó, anh ấy giới thiệu về chương trình huấn luyện chuyên sâu kéo dài tám tuần giúp tôi đọc nhanh hơn nữa. Vì đã hoàn toàn thỏa mãn với kết quả hiện tại, tôi từ chối lời mời nâng cấp (**Upsell**). Dù vậy, anh ấy đã dạy cho tôi một kỹ năng mà tôi vẫn ứng dụng cho đến tận ngày nay. Nhưng giá trị lớn nhất tôi thu nhận được thực chất lại là việc học được một **Attraction Offer** hoàn toàn mới. 
-
-
-
-### **Mô tả** 
-
-Trong chiến lược "Trả Ít Hôn Hôm Nay Hay Trả Nhiều Hơn Ngày Mai", bạn trao cho khách hàng một quyền lựa chọn: Trả mức giá đầy đủ sau HOẶC trả mức giá ưu đãi ngay bây giờ. Mô hình này hoạt động cực kỳ hiệu quả vì chúng ta đã xóa bỏ hoàn toàn rủi ro cho khách hàng. Họ vừa được trả sau, vừa chỉ phải trả tiền khi thực sự hài lòng. Tóm lại, nó gom trọn ưu điểm của việc thanh toán chậm và chính sách đảm bảo sự hài lòng. _Bất cứ ai cũng có thể bán được hàng với mô hình này_. Hầu như ai cũng sẽ đồng ý trả tiền sau nếu họ nhận được giá trị thỏa đáng. Và một khi họ đã đồng dụ trả sau, bạn có thể thúc đẩy họ thanh toán _ngay lập tức_ bằng các mức chiết khấu đậm và những phần quà kèm theo vô cùng giá trị. 
-
-Tùy chọn _trả sau_ cho phép bạn chạy quảng cáo với từ khóa “miễn phí” vì khách hàng có toàn quyền quyết định trả tiền hay không. Điều này giúp kéo một lượng lớn **Leads** vào phễu. Nhưng ưu đãi miễn phí này còn đi kèm một lợi ích cốt lõi khác—_chúng ta đã lưu được thông tin thẻ ngân hàng của họ_. Nếu họ chọn phương án này mà cảm thấy ghét sản phẩm, họ có thể hủy bất cứ lúc nào trước khi giao dịch thanh toán chính thức diễn ra. 
-
-Ngay khi họ chấp nhận tùy chọn _trả sau_, chúng ta sẽ tung ra lời đề nghị tiếp theo: _trả tiền ngay_. Các gói _trả ngay_ thường đi kèm mức chiết khấu từ 20–50% cùng những phần quà giá trị hơn. Và vì chúng ta đã nắm sẵn thông tin thẻ trong hệ thống, việc thanh toán diễn ra mượt mà và nhanh chóng hơn bao giờ hết. 
-
-Dù khách hàng chọn _trả ngay_ hay _trả sau_, bạn cũng đã bỏ túi khách hàng mới và chắc chắn là cả một khoản lợi nhuận. Tuy nhiên, để tận dụng triệt để giá trị từ **Core Offer** này, bạn cần chuẩn bị thêm một sản phẩm khác để bán tiếp. Hãy luôn có sẵn một sản phẩm _tốt hơn, nhiều hơn, mới hơn_ để chào hàng vào thời điểm thích hợp. Đừng lo lắng, chúng ta sẽ mổ xẻ chi tiết về chiến lược **Upsell** ở phần tiếp theo. 
-
-### **Ví dụ** 
-
-#### **Tìm Kiếm Thương Vụ Bất Động Sản Đầu Tiên—Workshop 3 Ngày Miễn Phí** 
-
-<u>Trả sau:</u> $0 cho workshop 3 ngày. Khách hàng sẽ bị trừ $500 vào ngày kết thúc trừ khi họ hủy đăng ký. 
-
-<u>Trả ngay:</u> $299 cho workshop 3 ngày kèm video ghi hình, 1 buổi gọi 1-1 với chuyên gia chứng nhận về bất động sản distressed (bất động sản tài sản xấu/khó khăn), cộng với tài liệu in ấn độc quyền (phát tận tay tại buổi workshop). 
-
-<u>Upsell:</u> $30,000 để đồng hành cùng bạn qua mọi bước còn lại nhằm chốt giao dịch đầu tiên trong vòng sáu tháng _cùng với_: bộ mẫu văn bản pháp lý, chuyên gia cố vấn thẩm định khoản đầu tư, checklist kiểm định, v.v. 
-
-#### **Dịch Vụ Địa Phương: Cắt Tỉa Hàng Rào Miễn Phí** 
-
-<u>Trả sau:</u> $0 cho dịch vụ Cắt cỏ + Cắt tỉa hàng rào, sau đó thanh toán $599. <u>Trả ngay:</u> $369 cho Cắt cỏ + Cắt tỉa hàng rào + Xử lý dưỡng cỏ. <u>Upsell:</u> $199 mỗi tháng cho dịch vụ chăm sóc thảm cỏ định kỳ. 
-
-
-
-Nhân viên kinh doanh sẽ đến tận nhà khách hàng, tiến hành khảo sát báo giá, đưa ra cả hai lựa chọn, và thực hiện **Upsell** ngay sau khi hoàn thành công việc. 
-
-#### **Sản Phẩm Vật Lý: Dùng Thử Quần Áo 14 Ngày** 
-
-<u>Trả sau*:</u> $0 ngay lúc nhận đồ. Sau đó thanh toán $149 sau 14 ngày. <u>Trả ngay:</u> $97 cho bộ trang phục + một phụ kiện phối đồ đi kèm. 
-
-<u>Upsell:</u> Đi kèm với bộ váy là lời mời tham gia gói đăng ký hàng tháng (monthly subscription) để nhận thêm nhiều trang phục tương tự. 
-
-_*Khách hàng bắt buộc phải trả lại sản phẩm ở trạng thái như mới trước thời hạn thanh toán để được áp dụng chính sách đảm bảo._
-
-### **Lưu ý quan trọng**
-
-**Đưa ra một lời hứa với kết quả Có/Không rõ ràng.** Đầu tiên, hãy biến lời hứa của bạn thành một kết quả "có hoặc không" cụ thể. Thứ hai, hãy đảm bảo bạn có thể thực hiện được cam kết đó trong khung thời gian đã định. Nếu không, họ sẽ yêu cầu hủy thanh toán. Hiển nhiên rồi. Chẳng hạn, nếu bạn hứa giảm đau vai cho ai đó, hãy yêu cầu họ chấm điểm cơn đau từ 1–10 trước khi bạn "ra tay", rồi hỏi lại điểm số sau đó. Nếu điểm đau giảm xuống, bạn đã thành công và có thể bán cho họ thứ khác. Hãy giữ cho lời hứa thật đơn giản, rõ ràng và đo lường được. Điều này giúp tránh những vụ hủy đơn không đáng có.
-
-**Đưa ra Chính sách Đảm bảo Sự hài lòng có Điều kiện.** *Khách hàng chỉ được phép hủy thanh toán nếu họ đáp ứng đủ điều kiện.* Ví dụ, tôi từng bắt buộc khách hàng phải tham gia lớp huấn luyện đọc thì mới đủ điều kiện hủy khoản phí. Rốt cuộc, họ không thể chê bạn dở tệ nếu họ chưa từng thử qua. Vì vậy, hãy chắc chắn rằng bạn theo dõi sát sao các điều kiện cần để đủ điều kiện. Hãy nghĩ đến: tỷ lệ chuyên cần, đến đúng giờ hẹn, nộp dữ liệu đầy đủ, v.v. Hãy biến các tiêu chí đó thành những việc khách hàng cần làm để khai thác tối đa giá trị từ sản phẩm. Đôi bên cùng có lợi (Win-Win).
-
-**Quà tặng kèm (Bonuses) cho lựa chọn ‘Trả tiền ngay’ (Pay Now).** Tôi rất ghét việc ai đó xào nấu lại nội dung cũ rồi gọi đó là sản phẩm mới. Tôi không muốn mình trở thành người như vậy. Tôi đã dành hẳn một chương trọn vẹn nói về quà tặng kèm trong cuốn sách chiến lược **Core Offer** của mình: *$100M Offers*. Bạn có thể tìm đọc cuốn sách đó, hoặc xem video huấn luyện miễn phí trên trang web của tôi tại: <u>acquisition.com/training/offers.</u>
-
-**Tối ưu hóa Lựa chọn ‘Trả tiền ngay’ (Pay Now) và ‘Trả tiền sau’ (Pay Later).** Nếu có quá nhiều người chọn phương án *Pay Later*, hãy giảm giá sâu hơn cho lựa chọn *Pay Now*, bổ sung thêm những quà tặng kèm giá trị hơn, hoặc làm cả hai. Nếu quá nhiều người chọn *Pay Now*, hãy làm ngược lại.
-
-**Nếu có hơn 10% người chọn ‘Trả tiền sau’ (Pay Later) hủy thanh toán.** Bạn đã hứa hẹn quá đà, điều kiện bảo hành quá lỏng lẻo, hoặc giá bán quá cao. Lưu ý: Dù bạn làm tốt đến đâu, *vẫn sẽ có* một số người hủy thanh toán. Điều đó hoàn toàn bìnhh thường. Hãy tính khoản thất thoát này vào chi phí kinh doanh và tiếp tục tiến bước.
-
-**Phương pháp này cũng hiệu quả với các mô hình kinh doanh Doanh thu Định kỳ (Recurring Revenue).** Bạn chỉ cần cho họ lựa chọn: trả mức phí định kỳ cao hơn sau 30 ngày, *hoặc* trả ít hơn ngay hôm nay và giữ nguyên mức giá thấp đó mãi mãi. Thêm vào đó, hãy tặng kèm một vài phần quà giá trị (Bonuses).
-
-#### **Nếu bạn tổ chức Sự kiện / Workshop / Thuyết trình, hãy hé lộ về Core Offer tiếp theo từ sớm.**
-
-Nếu chuyên gia đọc sách kia nói rằng: *“Mọi người đều muốn biết khóa học chuyên sâu về đọc nhanh tiếp theo của tôi bắt đầu khi nào, vì vé bán hết rất nhanh. Tôi sẽ bật mí vào cuối buổi. Nhưng bây giờ, xin hãy tập trung. Trước tiên, tôi muốn thực hiện đúng lời hứa nhân đôi tốc độ đọc cho tất cả các bạn.”* Bằng cách hé lộ Offer tiếp theo từ sớm, anh ấy chắc chắn đã chốt được nhiều đơn hơn nữa. Để tôi giải thích:
-
-Tôi từng làm *rất nhiều* buổi tư vấn dinh dưỡng. Mọi người cứ liên tục ngắt lời tôi để hỏi về thực phẩm bổ sung (supplements). Việc đó làm tôi thấy phiền. Thế là vào một ngày mệt mỏi, tôi bâng quơ thốt lên: *“Ai cũng muốn biết nên mua thực phẩm bổ sung nào. Chúng ta sẽ bàn đến chuyện đó — tôi hứa. Nhưng làm ơn hãy tập trung vào phần dinh dưỡng trước đã — nó quan trọng hơn nhiều.”* Một cách vô tình, tôi đã ngầm ra hiệu rằng ai cũng mua thực phẩm bổ sung *mà không cần phải chào bán trực tiếp*. Và những cái gật đầu lia lịa cho thấy họ thực sự khao khát có thêm sản phẩm. Tất cả những yếu tố đó đã khiến nhiều người quyết định mua hàng hơn khi họ được phép đặt câu hỏi. Một "tai nạn" ngọt ngào mà tôi luôn đảm bảo sẽ lặp lại.
-
-### **Tổng kết**
-
-- Lựa chọn Trả ít hơn ngay hoặc Trả nhiều hơn sau (**Pay Less Now Or Pay More Later Offers**) mang lại cho khách hàng quyền lựa chọn: trả đủ giá sau ĐÓ HOẶC trả giá ưu đãi *kèm theo* các quà tặng giá trị… *nếu họ thanh toán ngay.*
-
-- Lựa chọn *Pay Later* có thời gian thanh toán chậm kết hợp với chính sách đảm bảo có điều kiện.
-
-   - Đặt ra các tiêu chí rõ ràng để đủ điều kiện được bảo đảm hoàn tiền và có cách đo lường đơn giản.
-
-   - Nếu có thể, hãy gắn kết các tiêu chí đó với những hành động giúp khách hàng nhận được nhiều giá trị nhất từ sản phẩm.
-
-- Lựa chọn *Pay Now* mang lại mức giảm giá 20–50% cùng các phần quà tặng kèm *nếu khách hàng thanh toán ngay.*
-
-   - Hãy đề xuất lựa chọn *Pay Now* cho khách hàng <u>sau khi</u> họ đã đồng ý với lựa chọn *Pay Later*.
-
-   - Nếu họ chọn *Pay Now*, họ sẽ nhận được ưu đãi giảm giá và quà tặng *thay vì* chính sách đảm bảo hoàn tiền.
-
-- Biến lời hứa của bạn thành một kết quả dễ theo dõi, khó chối cãi và mang tính Có/Không rõ ràng.
-
-- Nếu tỷ lệ hủy đơn vượt quá 10%, bạn đã hứa hẹn quá đà, điều kiện bảo hành quá lỏng lẻo, hoặc giá quá cao.
-
-   - Ngoài ra, hãy dành sự quan tâm đặc biệt cho những ai báo cáo rằng họ chưa nhận được những gì đã hứa trước thời hạn chót hủy đơn.
-
-#### **QUÀ TẶNG MIỄN PHÍ: Khóa huấn luyện "Trả ít hơn ngay, Trả nhiều hơn sau" [Không cần đăng ký Email]**
-
-Đây là một trong những chiến lược Offer sáng tạo nhất mà tôi từng thấy hoặc áp dụng. Nó mang lại hiệu quả cực kỳ khủng khiếp với các sản phẩm số (digital products) và dịch vụ ngắn hạn. Phương pháp này vừa mang lại hiệu quả bất ngờ, vừa khiến khách hàng cảm thấy rất "thoải mái, hài lòng". Nó cũng cực kỳ dễ để đào tạo cho đội ngũ Sale. Nếu bạn muốn tìm hiểu sâu hơn, tôi đã chuẩn bị sẵn một khóa huấn luyện chuyên sâu hoàn toàn miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng.
-
-### **Free Goodwill Offer (Ưu đãi Thiện chí Miễn phí)** 
-
-_Kẻ nào nói tiền bạc không mua được hạnh phúc là kẻ chưa biết cách cho đi hào phóng._ 
-
-_“Tôi bị liệt tứ chi vào năm 2018 và phải sống nhờ trợ cấp xã hội cho đến khi tìm thấy nội dung và cuốn sách của anh… Tôi đã kiếm được 50.000 USD trong 12 tháng tiếp theo với tư cách là một freelancer (người làm tự do).”_ — Danny W. 
-
-Tôi có một câu hỏi dành cho bạn… 
-
-<u>Bạn có sẵn sàng giúp đỡ một người hoàn toàn xa lạ khi việc đó chẳng tốn một xu, nhưng bạn cũng chẳng hề được ai ghi nhận hay biết đến không?</u> 
-
-Hầu hết mọi người thực ra vẫn hay đánh giá một cuốn sách qua bìa của nó. Thế nên, tôi muốn nhờ bạn một việc – đại diện cho một chủ doanh nghiệp đang chật vật ngoài kia mà bạn chưa từng quen biết: **Hãy giúp vị chủ doanh nghiệp ấy bằng cách để lại một bài đánh giá (review) cho cuốn sách này. Đánh giá của bạn sẽ giúp…** 
-
-**…thêm một doanh nghiệp nhỏ như của Bill có đủ khả năng lo cho cộng đồng của họ. Theo lời chính Bill chia sẻ:** _“Tôi mở một cửa hàng pizza vào đầu năm 2022, ngay sau khi tình cờ đọc được cuốn_ $100M Offers _(Triệu Đô Offers). Doanh số ban đầu có vẻ chậm, nhưng chúng tôi đã làm được! Sau khi đọc_ $100M Leads _(Triệu Đô Leads), chúng tôi đã áp dụng rất nhiều chiến lược, chẳng hạn như cho khách hàng quyên góp vào ngân hàng thực phẩm địa phương để đổi lấy cơ hội trúng thưởng pizza miễn phí trong một năm. Tôi đã đếm không xuể số lượng khách hàng mới mà chúng tôi có được sau khi làm những điều này cho cộng đồng. Điều này chứng minh một cách tuyệt đối rằng những phương pháp này thực sự hiệu quả với bất kỳ loại hình kinh doanh nào. Cảm ơn anh!”_ 
-
-**…thêm một nhà sáng lập như Thomas có thể nuôi sống gia đình mình. Theo lời chính Thomas chia sẻ:** _“Sau mười năm, tôi bị sa thải khỏi công việc văn phòng 9-5 quen thuộc. Nhưng rồi tôi tìm thấy cuốn sách của anh và mở một doanh nghiệp tổ chức tour du lịch tại Colorado. Nhanh chóng trôi qua hai năm và giờ chúng tôi đã có 5 nhân sự! Tôi thực sự đã ứng dụng những gì mình học được để xây dựng ước mơ của đời mình. Giờ đây, vợ con tôi đang hạnh phúc hơn bao giờ hết.”_ 
-
-**…thêm một nhân viên như của Miguel có được công việc ý nghĩa hơn. Theo lời chính Miguel chia sẻ:** _“Tôi nhận được cuốn sách này như một món quà và quyết định chuyền tay nó cho sáu nhân viên của mình. Kể từ đó, doanh nghiệp của chúng tôi đã trải qua một cuộc lột xác ngoạn mục và tiếp tục tăng trưởng đều đặn mỗi tháng. Không dừng lại ở đó, tôi còn tặng nó cho cả các huấn luyện viên độc lập của mình nữa. Cảm ơn anh.”_ 
-
-**Đánh giá của bạn sẽ giúp… thêm một nhà sáng lập như Simon thay đổi cuộc đời họ. Theo lời chính Simon chia sẻ:** _“Tôi chỉ là một thằng bé bình thường đến từ Đức và chật vật mãi mà chẳng tài nào chốt nổi một khách hàng. Rồi tôi mua_ $100M Leads _(Triệu Đô Leads). Sau khi đọc chương_ Cold Outreach _(Tiếp cận lạnh), tôi bắt đầu áp dụng_ Quy tắc Số 100 *(Rule of 100)*. Tôi thầm nghĩ chắc chỉ kiếm được kịch kim 1-2 khách hàng là cùng... Nhưng rồi… tôi chốt lịch hẹn được 8 cuộc chỉ trong 7 ngày… Tôi chốt thành công 4 người trong số đó và kiếm được 500€ đầu tiên từ một khách hàng. Đã 3 tháng trôi qua và sự nghiệp của tôi chưa bao giờ rực rỡ đến thế. Cuốn sách của anh là cuốn duy nhất tôi cần. Tôi đang giới thiệu nó cho tất cả mọi người!!”_ 
-
-**…thêm một nhà sáng lập như Alex thoát khỏi vũng lầy. Theo lời chính Alex chia sẻ:** _“Tôi dọn đến sống chung với bạn gái khi trong tay kiếm chưa nổi 1.000 USD mỗi tháng. Tôi mua_ $100M Leads _và chúng tôi áp dụng TẤT CẢ mọi thứ. 3 tuần sau, chúng tôi ký được hợp đồng với một khách hàng trị giá hơn 2.000 USD/tháng. Sau đó là ba khách hàng nữa! Tôi nợ anh NHIỀU HƠN rất nhiều so với giá tiền của những cuốn sách đó.”_ 
-
-**Đánh giá của bạn sẽ giúp… thêm một nhà sáng lập như Mohan trốn chạy khỏi quê hương và thoát khỏi nợ nần. Theo lời chính Mohan chia sẻ:** _“Là một người nhập cư Ấn Độ đang chật vật tìm đường sang Ireland. Tôi kiếm ít tiền đến mức có lẽ tôi sẽ chết trước khi kịp trả hết nợ. Tôi làm gia sư kiếm thêm ở những chỗ nào có thể. Sau đó, tôi đọc_ $100M Offers _và xin nghỉ việc chỉ 11 ngày sau đó. Tôi vẫn làm công việc cũ nhưng lần này tôi đã biết cách tạo ra các Offer tối ưu. Khách hàng rất sẵn lòng chi trả. Thậm chí đôi khi họ trả tới 1500€ khi tôi tặng kèm vài phần quà giá trị (bonuses). Giờ đây tôi đã có một mức thu nhập đủ sống. Và cuối cùng tôi cũng tìm thấy điều mình thực sự đam mê làm. Tôi đã chuyển đến Đức sinh sống và khoản nợ gần như đã được trả hết. Cảm ơn anh, Alex.”_ 
-
-**Nếu bạn tự nhủ rằng mình sẽ làm việc đó sau, xin hãy đổi ý và làm ngay bây giờ. Chỉ mất chưa đầy 60 giây để thay đổi cuộc đời của một ai đó mãi mãi.** 
-
-<u>Nếu bạn đang nghe trên Audible</u> **—** hãy chạm vào ba dấu chấm ở góc trên bên phải thiết bị của bạn, bấm vào rate & review (đánh giá & xếp hạng), sau đó viết vài câu về cuốn sách kèm theo số sao. 
-
-<u>Nếu bạn đang đọc trên Kindle hoặc thiết bị đọc sách điện tử (e-reader) — hãy cuộn xuống cuối</u> cuốn sách, vuốt lên trên và hệ thống sẽ hiển thị bảng nhắc nhở để bạn đánh giá. 
-
-<u>Nếu vì lý do nào đó mà các giao diện này thay đổi — bạn có thể truy cập Amazon (hoặc bất cứ nơi nào</u> bạn đã mua sách) và để lại đánh giá ngay trên trang của cuốn sách đó. 
-
-Nếu bạn cảm thấy hào hứng với việc giúp đỡ một nhà sáng lập vô danh nào đó, bạn chính là đồng đội đích thực của tôi. Chào mừng bạn đến với #mozination. Bạn là một phần của chúng tôi. 
-
-Tôi càng thêm phần phấn khích khi được giúp bạn kiếm được nhiều tiền hơn những gì bạn có thể tưởng tượng. Bạn sẽ mê mẩn các chiến thuật mà tôi sắp chia sẻ trong các chương tiếp theo. Xin cảm ơn bạn từ tận đáy lòng. Bây giờ, chúng ta hãy quay lại chương trình quen thuộc thường lệ nhé. 
-
-— Fan cuồng nhiệt nhất của bạn, Alex 
-
-### **Phần Kết: Attraction Offers (Ưu đãi Thu hút)** 
-
-_Tin nóng! Tin nóng! Đọc ngay để biết chi tiết!_ 
-
-Mục tiêu cốt lõi của Attraction Offers (Ưu đãi Thu hút) là biến những kẻ hoàn toàn xa lạ thành khách hàng. Và, làm điều đó theo cách giúp chúng ta thu về nhiều tiền mặt ngay từ đầu (up front). Lý tưởng nhất là chúng ta gom đủ tiền mặt để bù đắp chi phí thu hút khách hàng (CAC) lẫn chi phí thực hiện sản phẩm _nhiều lần liên tiếp._ Bằng cách đó, chúng ta vừa có thể hoàn vốn _vừa_ có dư tiền để "tái đầu tư" cho khách hàng tiếp theo. 
-
-Tôi đã chỉ cho bạn năm loại Attraction Offers mạnh mẽ nhất mà tôi từng chứng kiến và áp dụng: Hoàn Lại Tiền, Quà Tặng (Giveaways), Ưu Đãi Mồi (Decoy Offers), Mua X Tặng Y (Buy X Get Y Free), và Trả Ít Hơn Hôm Nay hoặc Trả Nhiều Hơn Ngày Mai. Tôi áp dụng chúng vào thời điểm này hay thời điểm khác cho mọi doanh nghiệp mà tôi sở hữu. Chúng đã biến 1.000 USD thành 10.000.000 USD chỉ trong mười tháng, bởi vì mỗi khi dòng tiền quay vòng sinh lời — _tôi lại tiếp tục nhân đôi mức đầu tư._ Một Grand Slam Attraction Offer sẽ làm thay đổi doanh nghiệp (và cuộc đời) bạn _mãi mãi._ 
-
-Sau khi sử dụng Attraction Offers, chúng ta đã có thêm khách hàng. Và giờ khi đã có họ trong tay, việc tiếp theo chúng ta cần làm là bùng nổ lợi nhuận trong 30 ngày đầu tiên bằng cách bán thêm nhiều sản phẩm/dịch vụ khác cho họ. Điều này dẫn chúng ta đến thành phần tiếp theo trong bộ khung _<$100M Money Model_ — Upsell Offers (Ưu đãi Bán gia tăng): _Nên chào bán cái gì tiếp theo._ 
-
-# **PHẦN III: UPSELL OFFERS (ƯU ĐÃI BÁN GIA TĂNG)** 
-
-_Anh có muốn dùng thêm khoai tây chiên không? — Câu nói kinh điển của McDonald’s về Upsell_ 
-
-Khi đã thiết lập sẵn sàng một Attraction Offer, trong tay bạn đã có sẵn khách hàng và dòng tiền. Nếu làm tốt, chúng ta thậm chí đã có ngay lợi nhuận. Tuyệt vời! Giờ là lúc tối ưu hóa lợi nhuận trong 30 ngày đầu tiên. Vậy chúng ta cần làm gì? Câu trả lời: Kiếm thêm nhiều tiền hơn nữa. Để làm được điều đó, chúng ta tung ra các Upsell Offers. Xét cho cùng, Upsell đơn giản là _bất cứ thứ gì chúng ta chào bán tiếp theo._
-
-### **Upsell Hoạt động Thế Nào?** 
-
-Khi một **Core Offer** (Sản phẩm cốt lõi) giải quyết được một vấn đề, một vấn đề mới sẽ xuất hiện. Bạn tiến hành _upsell_ (bán gia tăng) giải pháp cho chính rắc rối mà sản phẩm của bạn vừa bóc trần. Nói cách khác, mọi **Core Offer** đều mở ra cánh cửa cho các **Upsell**… kể cả các bản thân các upsell cũng vậy! Thường thì, các **Upsell** chiếm phần lớn lợi nhuận. Chúng là yếu tố quyết định sự sống còn của một **Money Model** (Mô hình kiếm tiền). Hãy để tôi chứng minh cho bạn thấy con số lớn đến mức nào. 
-
-Giả sử một cửa hàng burger thu về 0,25 USD lợi nhuận từ chiếc burger giá 2,00 USD. Nếu đó là sản phẩm duy nhất họ có, họ sẽ phải bán khoảng 10.000 chiếc burger mỗi ngày để trang trải chi phí và… _vừa đủ_ sống qua ngày. Chúc bạn may mắn nếu chọn cách đó. Nhưng may thay, họ còn có những sản phẩm khác ngoài chiếc burger. Họ hỏi khách: _“Anh/chị có muốn dùng thêm khoai tây chiên không?”_ Nếu khách đồng ý, họ đút túi thêm 0,75 USD lợi nhuận và tiếp tục hỏi: _“Anh/chị có muốn nâng cấp thành suất ăn kèm nước ngọt không?”_ Nếu khách lại đồng ý, họ có thêm _hơn_ 1,75 USD. Lợi nhuận vọt từ 0,25 USD lên 2,00 USD — _tăng gấp 8 lần_. Chưa hết, họ tung ra thêm một **Upsell** thứ ba: _“Anh/chị có muốn tăng kích cỡ suất ăn chỉ với thêm đúng một đô la không?”_ Khoản lợi nhuận còm cõi 0,25 USD ban đầu nay chạm mốc 3,00 USD — _tăng tới 11,6 lần._ Và giờ thì cửa hàng burger nhỏ bé này mới thực sự có cơ hội phất lên. 
-
-Tôi đưa ra ví dụ cơ bản (và cực kỳ phổ biến!) này để chỉ ra một chân lý — sản phẩm đầu tiên của bạn _không phải lúc nào cũng_ mang lại lợi nhuận. Nói cách khác, _thứ bạn bán chạy nhất chưa chắc là thứ mang lại nhiều tiền nhất cho bạn_. Bạn kiếm tiền từ sản phẩm thứ hai, thứ ba, và trong trường hợp của tiệm burger, là từ sản phẩm thứ tư trở đi. Nếu McDonald’s không bán kèm khoai tây chiên và nước ngọt, sẽ chẳng có một đế chế McDonald’s nào tồn tại. Nếu bạn muốn thắng, bạn phải tìm ra phiên bản _“Anh/chị có dùng thêm khoai tây chiên không?”_ của riêng mình. Nếu bạn không làm, đối thủ sẽ làm thay bạn. 
-
-Các **Upsell** thường thất bại khi: 
-
-- Bạn chào bán thứ mà khách không muốn (quá khác biệt hoặc không giải quyết được vấn đề của họ). 
-
-- Bạn chào bán sai thời điểm (khi họ còn chưa nhận ra vấn đề). 
-
-- Bạn chào bán sai cách (họ không tin bạn). 
-
-- Hoặc là sự kết hợp của các yếu tố trên. 
-
-Tóm lại, các **Upsell** thường xoay quanh việc cung cấp: 
-
-- _Nhiều hơn_ những gì họ vừa nhận (hãy nghĩ đến số lượng) — _Tại sao chỉ ăn một cái burger trong khi bạn có thể quất hẳn hai cái?_ 
-
-- Phiên bản _tốt hơn_ (hãy nghĩ đến chất lượng) — _Tại sao phải ăn thịt không rõ nguồn gốc trong khi bạn có thể xơi thịt bò thăn hảo hạng?_ 
-
-- Những thứ _mới mẻ_ hoặc mang tính bổ trợ (hãy nghĩ đến sự khác biệt) — _Anh/chị có muốn gọi thêm khoai tây chiên và nước ngọt dùng kèm chiếc burger đó không?_ 
-
-#### **Tôi Sử Dụng 4 Dạng Upsell Đơn Giản Và Hiệu Quả Đến Tàn Nhẫn:** 
-
-- The Classic Upsell (Upsell Cổ điển) 
-
-- Menu Upsells (Upsell Thực đơn) 
-
-- Anchor Upsells (Upsell Mỏ neo) 
-
-- Rollover Upsells (Upsell Cuốn chiếu) 
-
-Và chỉ với vài thao tác tinh chỉnh nhỏ, bạn có thể áp dụng ngay chúng vào doanh nghiệp của mình từ hôm nay. **Cảnh báo**: Phần này mang lại hiệu quả cực kỳ cao và phải được sử dụng một cách có đạo đức. Dù sao đi nữa, giờ thì kiếm tiền thôi nào. 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Các Mẫu Upsell [Không cần Opt-in]** 
-
-Nếu muốn tối ưu lợi nhuận trên mỗi khách hàng, bạn buộc phải bán cho họ nhiều thứ hơn. Nắm bắt đúng thời điểm, đúng cách và đúng sản phẩm để bán chính là chìa khóa. Tôi đã trả giá không ít lần vì làm sai cách. Tôi hy vọng mình có thể giúp bạn tránh những vết xe đổ đó và làm đúng ngay từ lần đầu tiên. Tôi đã chuẩn bị sẵn một video đào tạo bổ sung về chương này, bạn có thể xem miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng. 
-
-### **The Classic Upsell (Upsell Cổ Điển)** 
-
-_Đã có X thì phải có Y!_ 
-
-#### _Mùa hè năm 2016._ 
-
-Ông ấy là một đại lý áo khoác lông thú hàng đầu, một bậc thầy kinh doanh đời thứ tư, và là người thầy thời thơ ấu của tôi. Chúng tôi ngồi xuống để trò chuyện tại một nhà hàng sang trọng nằm đối diện cửa hàng của ông. Chỉ chưa đầy một phút sau khi gọi món, đĩa cá hồi đã được bưng lên. 
-
-“Cậu nghĩ nhà hàng này vốn nhập đĩa cá hồi này bao nhiêu? Ba đô? Hay thêm vài xu tiền rau thơm trang trí? Nhìn vào thực đơn đi — họ đang hét giá tận ba mươi mốt đô! Thật khó tin… nhưng… chúng ta vẫn ngoan ngoãn trả tiền.” Ông cắn một miếng cá hồi, cười khúc khích rồi nói tiếp. 
-
-“Nghe nói cậu cũng dấn thân vào thương trường rồi đấy — khá lắm. Tôi chưa từng nghĩ điều đó hồi cậu còn làm việc ở cửa hàng của tôi. Cậu trông cứ ngơ ngơ ngác ngác thế nào ấy.” 
-
-“Biết sao giờ? Chải liền tù tì bảy nghìn chiếc áo khoác lông thú đã làm não tôi tan chảy rồi.” Tôi cười trừ, “Ông vẫn kiếm bộn từ món đó chứ?” 
-
-Một nụ cười ngượng nghịu thoáng hiện trên môi ông. “Ừ. Và đó chưa phải là phần hay nhất đâu, con trai tôi vừa nghĩ ra một chiêu thiên tài.” Con trai ông chính là _chủ doanh nghiệp đời thứ năm_. 
-
-“Kể nghe xem nào.” Tôi giục. 
-
-“Bên chú quảng cáo dịch vụ bảo quản áo khoác sẽ được tặng kèm bịt tai giữ ấm miễn phí. Và nghe này nhé. Khi khách đến lấy bịt tai và gửi áo khoác, nó sẽ nói: _‘Tuyệt vời. Và chúng tôi sẽ cất luôn chỗ bịt tai đó với giá 30 USD nhé. Chắc anh/chị không muốn vứt xó món đồ nào khác nữa đâu nhỉ?’_ Và dĩ nhiên, khách hàng sẽ đáp là không.” 
-
-“Đợi chút, tức là các bác ép họ phải trả phí bảo quản cho chính món quà bịt tai miễn phí bằng cách khéo léo lái họ nói 'không'? Các bác đúng là bậc thầy.” 
-
-“Bọn chú á? Khônggggg. Bọn chú chỉ giữ cho đầu óc luôn sáng tạo… và nếu chiêu nào hiệu quả, cứ thế mà triển tiếp thôi.” 
-
-*** 
-
-Mỗi khi nói chuyện kinh doanh, đôi mắt ông lại ánh lên đầy nhiệt huyết. Dù tôi từng là một kẻ vụng về quanh quẩn trong cửa hàng của ông, tôi đã học được vô số bài học xương máu từ ông. Tôi kể lại câu chuyện này như một lời tri ân dành cho những bài học quý giá đó. 
-
-### **Mô Tả** 
-
-**The Classic Upsell** cung cấp giải pháp cho rắc rối tiếp theo của khách hàng _ngay tại khoảnh khắc_ họ nhận thức được vấn đề đó. Tôi giải thích về **The Classic Upsell** đầu tiên vì nó cực kỳ sinh lợi, dễ làm và bất kỳ ai cũng có thể áp dụng. Lý do chính là: khách hàng hiện tại _luôn_ có tỷ lệ mua hàng cao hơn hẳn những kẻ qua đường xa lạ. Hơn thế nữa, nếu tính toán thời điểm chuẩn xác, khách hàng sẽ tự **upsell** chính họ. 
-
-**The Classic Upsell** đòi hỏi bạn phải am hiểu về vấn đề của khách hàng hơn chính bản thân họ. Và đương nhiên bạn phải làm được điều đó — rốt cuộc thì đó cũng là công việc kinh doanh của bạn cơ mà. Ý tưởng rất đơn giản: **Core Offer** của bạn giải quyết một vấn đề và đồng thời đẻ ra một vấn đề mới. _Upsell của bạn sẽ ngay lập tức giải quyết rắc rối tiếp theo đó._ Điều này tạo nên cấu trúc “Đã có X thì phải có Y” đặc trưng của mô hình này. Giống như câu chuyện thuê xe ô tô vậy. Bạn không thể thuê xe mà không mua bảo hiểm. Bạn không thể lái xe mà không đổ xăng. Bạn không thể có một chuyến đi trọn vẹn nếu không trả phòng muộn (late checkout). Vân vân và mây mây. Và tất cả những nhu cầu này sẽ hiển hiện rõ mồn một _ngay khi_ khách hàng vừa hoàn tất giao dịch đầu tiên. 
-
-**Điểm mấu chốt:** Nếu một vấn đề phát sinh, và bạn có thể giải quyết nó ngay lập tức — để đổi lấy tiền — _hãy làm ngay đi!_ 
-
-### **Ví Dụ** 
-
-<u>Dịch vụ Rửa xe Địa phương</u> 
-
-Giao dịch 1: Rửa xe 
-
-Upsell: Phủ bóng bảo vệ (Sealant) 
-
-_Anh/chị không thể rửa xe mà bỏ qua bước phủ bóng được. Tiền nào của nấy, anh/chị sẽ nhận lại giá trị vượt trội._ 
-
-#### <u>Sản Phẩm Vật Lý</u> 
-
-Giao dịch 1: Xe đạp 
-Upsell #1: Mũ bảo hiểm 
-Upsell #2: Đèn xe 
-Upsell #3: Lốp xe chống đinh 
-_Đã mua xe đạp thì không thể thiếu mũ bảo hiểm!_ 
-
-#### <u>Sản Phẩm Số (Digital Product)</u> 
-
-Giao dịch 1: Khóa học thể hình 
-Upsell: Khóa học dinh dưỡng 
-_Bạn không thể tập luyện bù lại một chế độ ăn uống tồi tệ… thế nên bạn sẽ cực kỳ cần khóa học dinh dưỡng của chúng tôi._
-
-### **Những Lưu Ý Quan Trọng** 
-
-**Thực Thi Ngay Đi.** Bạn sẽ phải ngạc nhiên khi thấy có bao nhiêu doanh nghiệp tìm đến tôi mà chỉ bán đúng một sản phẩm duy nhất. Tôi thường nói thẳng với họ rằng: *"Anh/chị làm gì có doanh nghiệp thực sự—anh/chị mới chỉ có một cái mặt tiền mà thôi. Lo mà nghĩ xem bước tiếp theo sẽ bán gì đi."* Vài tháng sau, tôi nhận được tin họ đã nhân 5 lần doanh thu chỉ vì họ _thực sự_ tung ra các gói **Upsell** (Bán chéo/Bán nâng cấp). 
-
-**Ưu Tiên Bán Các Gói Upsell Lợi Nhuận Cao Trước.** Nếu tôi có hai sản phẩm và một sản phẩm mang lại biên lợi nhuận cao hơn, tôi sẽ chào bán lựa chọn có lợi nhuận cao hơn trước tiên. 
-
-**Biến “Từ Chối” Thành “Đồng Ý.”** Tôi luôn kinh ngạc về việc tay buôn áo lông thú thường xuyên chèo kéo khách mua hàng thành công như thế nào chỉ bằng cách dùng từ “không”. Hắn thừa biết khách hàng đã được “lập trình” để thốt lên chữ “không” khi nghe câu hỏi kiểu như: *"Anh/chị không muốn mua thêm gì nữa phải không?"* Nhưng cách này thực chất lại bẻ lái từ “không” thành “có”. Thế nên, khi thực hiện upsell, câu hỏi thực chất sẽ là: _Anh/chị không muốn mua thêm món nào khác [ngoài món tôi vừa giới thiệu] nữa đúng không?_ Đúng là một ngón đòn bán hàng đỉnh cao. C cứ để những lời từ chối (thực chất là _lời đồng ý_) ùn ùn kéo đến đi. 
-
-**Tạo Bất Ngờ Và Vui Sướng (Surprise And Delight).** Giả sử bạn có bốn món quà tặng kèm (bonuses) để chốt những khách hàng còn đang lưỡng lự. Hãy tung ra từng món một. Nếu họ đã gật đầu đồng ý trước khi bạn kịp tung hết quà, hãy cứ tặng họ đủ cả bốn món. Điều đó sẽ mang lại cho họ sự bất ngờ và thích thú. Thêm nữa, nó đảm bảo bạn vẫn bán đúng một gói sản phẩm cho tất cả mọi người, khiến không ai cảm thấy bị bỏ lại hay thiệtòi về sau. 
-
-**Bán Nhiều Hơn Khi Khách Đang Hứng Mua—Chu kỳ Mua Sắm Cực Độ (Hyper Buying Cycle)**. Hầu hết khách hàng đều bước vào trạng thái “mua sắm cực độ” khi họ quyết định làm một điều gì đó mới mẻ. Đây là một khoảng thời gian ngắn ngủi mà họ cảm thấy hào hứng nhất với dự định sắp tới của mình. Đây cũng là lúc họ vung ra một đống tiền trong một thời gian ngắn. Hãy nghĩ đến việc cưới hỏi, bắt đầu sở thích mới, có em bé, chuyển nhà, v.v. Nếu doanh nghiệp của bạn giải quyết những vấn đề dạng này, đừng ngần ngại triển khai các **Upsell Offers** (Gói bán nâng cấp). _Hãy tận dụng triệt để... và liên tục tung ra các ưu đãi._ 
-
-**Dùng Quà Tặng Miễn Phí Để Tạo Ra Vấn Đề, Rồi Dùng Upsell Để Giải Quyết Nó.** Quà tặng sinh ra là để giải quyết vấn đề. Đó là lý do khiến chúng có giá trị. Và nhờ chu trình vấn đề - giải pháp, chúng cũng đồng thời vạch trần những vấn đề tiềm ẩn. Các gói Upsell chính là chìa khóa giải quyết những rắc rối mới phát sinh đó. Lấy ví dụ, đôi bịt tai giữ ấm tốn tiền nguyên liệu và nhân công, nhưng họ có thể “tặng không” nó bằng cách khiến khách hàng sẵn lòng trả 30 USD để mua... tủ đựng món đồ _mà họ vừa nhận miễn phí đó_. 
-
-**Người Dùng Càng Sớm Tiếp Cận Sản Phẩm, Họ Càng Đánh Giá Cao Nó.** Trị giá 10.000 USD nhận được trong tương lai chắc chắn không đáng giá bằng 10.000 USD nhận được ngay lúc này. Phải mất càng lâu để chạm tay vào sản phẩm, giá trị của nó trong mắt khách hàng tại thời điểm đó càng sụt giảm. Thế nên, nếu bạn muốn tăng tỷ lệ khách chốt đơn upsell, hãy cung cấp nó nhanh nhất có thể. Điểm cộng tuyệt đối nếu bạn đặt nó vào tay họ trước khi họ kịp nói lời đồng ý. Trả lại một thứ gì đó luôn khó hơn rất nhiều so với việc nói từ “không”. 
-
-**Nếu Bạn Đóng Gói Các Gói Upsell, Hãy Đặt Tên Cho Chúng.** Bán cho ai đó một món rõ ràng là dễ hơn bán chín món. Bằng cách gộp chung các sản phẩm lại thành một bundle (gói combo), bạn chỉ cần ra một “lệnh chốt” duy nhất nhưng lại ôm về tới chín doanh thu. Tôi thường đặt tên cho các gói này dựa trên nhóm khách hàng _và/hoặc_ kết quả đạt được. Ví dụ: gói “Kết quả nhanh nhất”, gói “Chuyển hóa toàn diện” hoặc gói “Tối thiểu”. Tất cả những điều này sẽ đẩy mạnh tỷ lệ upsell-per-person (doanh thu/khách hàng). Cuối cùng, bạn có thể “bóc tách” một vài sản phẩm hoặc tính năng ra khỏi gói combo để làm **Downsell** (Bán hạ giá/Gói rút gọn). Tôi sẽ nói kỹ hơn về điều này ở Phần IV: Downsell Offers. 
-
-**Tích Hợp Upsell Vào Các Offer Khác Của Bạn.** Hãy biến những sản phẩm bạn muốn upsell thành một phần trong cách bạn bàn giao các offer chính. Khi đó, sẽ có nhiều khách hàng tự nguyện mua hơn. Thực đơn ăn uống của tôi luôn đi kèm các gợi ý thực phẩm bổ sung tùy chọn. Thế là khi tư vấn dinh dưỡng, khách hàng tự khắc hỏi mua thêm thực phẩm bổ sung. Các chương trình đào tạo sales và marketing của Gym Launch cũng khéo léo gợi ý các phần mềm bổ trợ tùy chọn, và điều đó đã dẫn dắt các chủ phòng gym xuống tiền mua chúng. Hãy cài cắm món tiếp theo bạn muốn bán ngay vào món đầu tiên mà họ mua. 
-
-**Luôn Áp Dụng Công Thức BAMFAM (Book-A-Meeting-From-A-Meeting - Cuộc họp sau đẻ ra cuộc họp trước).** Bạn thực hiện upsell bao nhiêu lần, bạn sẽ chốt được bấy nhiêu khách. Chốt được càng nhiều khách, bạn càng bỏ túi nhiều tiền. Vì bạn chắc chắn muốn điều đó... hãy luôn kết thúc mọi cuộc hẹn bằng cách lên lịch cho cuộc hẹn tiếp theo. Đừng để họ rời đi mà chưa chốt lịch! Đúng như lời người bạn tỷ phú kiêm CEO đình đám của tôi, Sharran, từng nói: *"Khách hàng phải biết khi nào họ sẽ gặp lại bạn—và để làm gì—trước khi họ bước chân ra về."* Thế nên, nếu hai bên đã đồng ý gặp lại nhau, _hãy chốt ngay lý do và thời điểm ngay lúc đó._ 
-
-**Upsell Thường Xuyên Hết Mức Có Thể (Miễn Là Nó Hợp Lý).** Các công ty cho thuê xe ô tô có vô số gói upsell. Tiệm bánh burger có vô số gói upsell. Các phòng gym của tôi có vô số gói upsell. Gym Launch cũng có vô số gói upsell. Hãy đưa ra bao nhiêu giải pháp tương ứng với bấy nhiêu vấn đề mà bạn có thể giải quyết. Đừng ngại ngùng. Nếu bạn giải quyết được, hãy chào bán. Tình huống tồi tệ thứ hai có thể xảy ra là họ lắc đầu từ chối. _Tình huống tồi tệ nhất chính là khi họ đã sẵn sàng nói “đồng ý” nhưng bạn lại chẳng mở lời._ 
-
----
-
-### **Cách Upsell _Nhiều Hơn Cùng Một Loại Sản Phẩm_** 
-
-Nói tóm lại, nếu bạn có hai sản phẩm muốn bán nhưng lại muốn đẩy mạnh một bên, hãy thêm lựa chọn thứ ba để định hướng (nudge) khách hàng chọn sản phẩm bạn muốn bán. Các rạp chiếu phim luôn áp dụng chiêu này với nước ngọt và bắp rang bơ. Cách làm như sau: 
-
-Mức giá cho ba cỡ Nhỏ - Vừa - Lớn sẽ được thiết kế thế này: 
-
-A - Cỡ Nhỏ - 5 USD 
-
-B - Cỡ Vừa - 8 USD _(Thay vì mức giá hợp lý là 7 USD)_ 
-
-C - Cỡ Lớn - 9 USD 
-
-<u>Kết quả: Sẽ có nhiều người chọn cỡ Lớn hơn.</u> Những ai từ trước đến nay chỉ quen mua cỡ Nhỏ sẽ vẫn chọn cỡ Nhỏ. Những ai thích cỡ Lớn sẽ vẫn chọn cỡ Lớn. _Nhưng những người bình thường hay chọn cỡ Vừa giờ đây khả năng cao sẽ quất luôn cỡ Lớn._ 
-
-Còn nếu bạn muốn dụ thêm nhiều người mua cỡ _Vừa_, bảng giá sẽ là: 
-
-Cỡ Nhỏ - 6 USD _(Thay vì mức giá hợp lý là 5 USD)_ 
-
-Cỡ Vừa - 7 USD 
-
-Cỡ Lớn - 9 USD 
-
-<u>Kết quả: Thao tác này sẽ upsell được nhiều khách hơn vào lựa chọn cỡ Vừa,</u> bởi vì giờ đây, _hầu hết những ai vốn định mua cỡ Nhỏ sẽ chuyển sang mua cỡ Vừa._ 
-
-**Đúc Kết Lại** : Nếu bạn có quá nhiều khách mua cỡ Nhỏ, hãy đẩy họ lên cỡ Vừa. Nếu bạn có quá nhiều khách mua cỡ Vừa, hãy đẩy họ lên cỡ Lớn. Còn nếu khách của bạn đã mua toàn cỡ Lớn rồi, hãy tăng _toàn bộ_ giá sản phẩm lên. 
-
-**Upsell Các Gói Bảo Hành, Cam Kết Và Bảo Hiểm.** Rất nhiều doanh nghiệp cung cấp cam kết cho sản phẩm. Rất nhiều doanh nghiệp cung cấp bảo hành cho sản phẩm. Rất nhiều doanh nghiệp cung cấp bảo hiểm cho sản phẩm. Bạn hoàn toàn có thể upsell tất cả những thứ đó. _Thay vì làm không công, hãy cộng thêm 5–50% vào giá bán để đổi lấy cam kết rằng sản phẩm của bạn sẽ hoạt động đúng như những gì bạn quảng cáo_. Ví dụ: Một xưởng tranh trước đây thường thay thế miễn phí những bức chân dung bị hỏng cho khách. Tôi bảo họ hãy bắt đầu hỏi xem khách hàng có sẵn sàng trả thêm 10% phí bảo hiểm không. Giờ đây, 30% khách hàng sẵn sàng trả tiền cho dịch vụ mà trước đó xưởng tranh này toàn cho không. Lợi nhuận ròng 100% chứ đi đâu mà thiệt, bạn tôi ơi.
-
-### **Tóm tắt**
-
-- **Core Offer** (Sản phẩm cốt lõi) của bạn vạch trần một vấn đề. Các bản **Upsell** (bất cứ thứ gì bạn chào bán tiếp theo) sẽ giải quyết vấn đề đó. 
-
-- Hãy áp dụng **The Classic Upsell** (Bản upsell kinh điển) cho những vấn đề *phát sinh ngay lập tức* do sản phẩm trước đó lộ ra. 
-
-- Câu hỏi "Chắc là bạn không cần gì thêm nữa đâu nhỉ?" khiến khách hàng gật đầu đồng ý bằng cách nói "không". Chiêu này cực kỳ hiệu nghiệm. 
-
-- Tăng tỷ lệ khách hàng chốt **Upsell** bằng cách cho họ quyền truy cập vào sản phẩm đó càng sớm càng tốt. 
-
-- Tặng các **Bonuses** (Quà tặng kèm) giúp tạo ra cơ hội **Upsell**. Đây là cách tuyệt vời để gom thêm tiền mặt. 
-
-- Để có thêm nhiều cơ hội **Upsell** khách hàng, hãy biến BAMFAM (Book A Meeting From A Meeting - Đặt lịch họp tiếp theo ngay trong cuộc họp hiện tại) thành kim chỉ nam trong vận hành. 
-
-- Bạn có thể tung ra bao nhiêu gói **Upsell** tùy thích, miễn là chúng giải quyết được vấn đề của khách hàng. 
-
-- Bạn chẳng mất gì khi đề xuất giải quyết rắc rối cho ai đó. 
-
-- Nếu phù hợp với mô hình kinh doanh, bạn hoàn toàn có thể tính phí cho các khoản bảo hành, bảo hiểm hoặc cam kết thay vì cho không chúng. 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Xem Video Đào tạo về Upsell Kinh Điển [Không cần để lại thông tin]** 
-
-Bản upsell đầu tiên mà ai cũng phải nằm lòng chính là bản upsell kinh điển. Có hàng tá mẹo nhỏ nhưng có võ tạo nên khác biệt lớn. Tôi đã quay một video hướng dẫn để đảm bảo bạn không bỏ sót bất kỳ chi tiết nhỏ nhặt nào. Bạn có thể xem miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng.
-
-### **Menu Upsell** 
-
-_Bạn không cần món đó đâu… bạn cần món này cơ_ 
-
-#### _Tháng 12 năm 2013._ 
-
-Khách vẫn vào phòng tập đều đều, nhưng chẳng mảy may quan tâm đếnámấy hũ thực phẩm bổ sung của tôi. Tôi đọc đâu đó rằng cứ chất đầy kệ là khách sẽ mua. Thế là tôi bày biện đủ các nhãn hiệu tăm tắp lên kệ. Chẳng ăn thua. Tôi lại đọc được là cứ giảng giải cho họ nghe về khoa học đằng sau mấy món này thì họ sẽ mua. Cũng đổ sông đổ biển. Tôi chỉ bán được vài món do hội viên thương hại, nhưng rõ ràng tôi đang làm sai bét nhè. _Sao mình kém cỏi thế không biết?_ 
-
-Vào một ngày tồi tệ đỉnh điểm, tôi tư vấn dinh dưỡng cho mười chín ca, và chẳng ma nào mua một món. Thật thảm hại. Rồi ca thứ hai mươi bước vào. Chị ta mang túi hiệu, tay đeo nhẫn kim cương chà bá. _Nếu ca này mà không chốt được nữa thì nghỉ bán cho rồi._ Nhưng rồi tôi sực nhớ ra… _Còn đống hàng tồn trị giá 5.000 đô trên kệ kìa—phải tìm cách tống đi thôi!_ 
-
-Chúng tôi đi hết buổi tư vấn dinh dưỡng và tôi bắt đầu thấy căng thẳng. Căng đến mức quên luôn cả kịch bản. Thay vì huyên thuyên về khoa học 
-
-các thứ, tôi bèn hỏi thẳng: “Chị uống shake (sinh tố) protein vào bữa sáng, chị thích vị sô-cô-la hay va-ni?” 
-
-“Em thích vị nào nhất?” Chị ta hỏi lại. 
-
-“Sô-cô-la.” 
-
-“Tuyệt. Chị lấy một hộp vị đó.” 
-
-_Khoan, chuyện gì vừa xảy ra vậy? Mình có nói gì về công dụng hay lợi ích đâu. Mình chỉ hỏi chị ấy thích gì… và chị ấy trả lời!_ Hiểu ý ngay, tôi chuyển sang món tiếp theo. 
-
-“Chị muốn pre-workout (thực phẩm bổ sung trước khi tập) vị kiwi hay chanh dây dâu?”—rồi tôi nhớ lại câu hỏi lúc nãy của chị ấy—“...Chị thích chanh dây dâu.” 
-
-Cười tươi, chị bảo: “Tuyệt, chị lấy loại đó.” 
-
-Tôi vẫn còn nhiều sản phẩm khác, nhưng bán được hai món là kỷ lục rồi và tôi không muốn dọa khách chạy mất dép. Vẫn còn một bước chớp nhoáng: xin tiền. Thế là tôi với lấy hợp đồng hội viên (trên đó đã lưu sẵn thông tin thẻ của chị ấy) và hỏi: “Chị dùng luôn thẻ đang lưu trong hệ thống nhé?” 
-
-“Ừ—được em.” 
-
-Sau cuộc trò chuyện đó, tôi chốt liền tù tì hai mươi khách tiếp theo. Cuối ngày, tôi ngẩn ngơ nhìn cái kệ trống hoác. _Hóa ra mình cũng biết bán thực phẩm bổ sung cơ à._ 
-
-**Bài học rút ra:** Tôi tình cờ vớ được hai chiến thuật đã thay đổi hoàn toàn cuộc chơi **upsell** của mình. Thứ nhất, **A/B Upsell**—tôi hỏi _khách thích sản phẩm nào hơn_ thay vì hỏi _họ có muốn mua sản phẩm đó hay không_. Thứ hai, hỏi _khách có muốn dùng thẻ đã lưu trên hệ thống không_ thay vì bắt họ lôi ví ra quẹt lại từ đầu. Đến tận bây giờ tôi vẫn áp dụng cả hai chiêu này. 
-
-_Tháng 8 năm 2014._ 
-
-Lúc này, tôi chốt đơn ào ào. Nhanh gọn lẹ. Dù không phải những đơn hàng khổng lồ gì, nhưng tôi bán đều đặn. Cứ mỗi tháng tôi lại mở một nhóm thử thách mới. Và đều như vắt chanh, tôi **upsell** thêm được từ 5.000 đến 10.000 đô tiền thực phẩm bổ sung. Quá ngon cho một ngày công! 
-
-Nhưng có một hôm, gặp ngay một chị khách hỏi lắm không chịu được. Chị ta cứ đòi hỏi tỉ mỉ từng chi tiết. Cách dùng thế nào. Uống bao nhiêu viên. Mấy giờ uống. Lúc nào thì dùng. Lúc đi làm thì sao. Lúc ở nhà thì sao. Lúc ở phòng tập thì sao. Đúng là dai như đỉa đói. Tôi sắp muộn giờ tư vấn ca tiếp theo rồi. Thế là túng quá hóa liều, tôi vớ lấy tờ giấy nháp, viết thẳng hướng dẫn từng bước ra mặt sau. _Tối uống một viên này. Sau bữa trưa uống hai viên này. Tập xong uống ly này. Bla bla bla._ 
-
-Tôi rà lại những gì mình vừa viết và hỏi: “Chị hiểu chưa?” 
-
-Gật đầu cái rụp. “Cảm ơn em!” Chị ta cầm tờ giấy rồi chuồn thẳng. 
-
-Ca tiếp theo ngồi nghe trọn vẹn từ đầu đến cuối cuộc hội thoại của chúng tôi. Vừa đặt mông xuống ghế, chị ta đã hỏi ngay: “Em viết hướng dẫn cho chị giống như cái cô vừa nãy được không?” Tôi cố kìm một tiếng thở dài—_hỏng bét_. Lại sắp muộn ca tiếp theo _nữa rồi_. 
-
-Nhưng thôi, khách hàng là thượng đế. Lần này, tôi viết thẳng hướng dẫn lên ngay phiếu đặt hàng. Cạnh mỗi sản phẩm, tôi ghi rõ liều lượng và thời điểm uống. Và vì không muốn lịch tư vấn bị lùi lại thêm mười phút nữa, tôi tung đòn **upsell** luôn. 
-
-“Em ghi hết hướng dẫn vào đây rồi, chị dùng luôn thẻ đang lưu trong hệ thống nhé?” Tôi hỏi. 
-
-“Ừ, được em.” 
-
-_Đỉnh của chóp._ Chị ta vừa mua sạch đống sản phẩm đó… mà tôi còn chẳng thèm chào bán câu nào. _Tôi bảo chị ấy mua._ Và chị ấy làm theo thật. Tựa như phép thuật vậy. 
-
-Từ ngày hôm đó trở đi, tôi cứ thế mà làm, và lợi nhuận 30 ngày của tôi tăng vọt. 
-
-**Bài học rút ra:** Tôi nhận ra những hướng dẫn **chi tiết** và **cá nhân hóa** sẽ giúp **upsell** được nhiều người hơn những lời gợi ý chung chung, mơ hồ. Tôi gọi đây là <u>prescription upselling (upsell theo dạng kê đơn).</u> 
-
-_Tháng 11 năm 2016._ 
-
-Lúc này, tôi đang đi "lưu diễn" để set-up phòng tập cho người khác, và tất nhiên là bao gồm cả việc bán thực phẩm bổ sung. Tôi đã bán cho hàng ngàn người. Một ngày gặp 40 đến 50 khách. Cứ hai người. Mỗi 30 phút. Suốt 12 tiếng đồng hồ liền. Chỉ riêng việc cày cuốc bán thực phẩm bổ sung đã đủ bù đắp tiền vé máy bay, khách sạn _và cả_ chi phí quảng cáo. Tôi thành thục đến mức gần như bán sạch bách chẳng còn gì để bán. Hôm nay lại rơi vào một ngày như thế. 
-
-Tôi vừa bán cho một chị khách món hàng cuối cùng trong tổng số bốn sản phẩm khác nhau. Trong tình huống này, thường thì tôi sẽ nhồi nhét bất cứ món gì còn sót lại cho khách tiếp theo. Nhưng chưa kịp mở miệng chào hàng, chị ta đã nhanh nhẩu thốt lên: “Cho em lấy y hệt những món của cô vừa nãy nhé?” _Ối giời ơi._ 
-
-Tôi đáp: “Em xin lỗi, vừa hết sạch hàng mất rồi. Nhưng nói thật nhé, chị có thể qua cửa hàng sát góc phố mua loại gần giống thế, rẻ hơn khoảng 20 đô. Không xịn bằng, nhưng dùng tạm tháng đầu thì vẫn ổn. Chị thấy sao?” 
-
-“Cảm ơn em đã mách nước nhé.” Trông chị ta có vẻ rất biết ơn. Cảm giác thật Yomost. Thế là tôi tiếp tục màn... **unsell** (bán ngược/khuyên không mua). 
-
-“Chị không có ý định tăng cân đúng không?” Tôi đùa. 
-
-“Trời ơi, dẹp ngay ý định đó đi em!” chị ta cười lớn. 
-
-“Ok tuyệt vời. Thế thì chị không cần món này đâu,” tôi gạch phăng hộp sữa tăng cân đi. “À, mà chắc chị cũng không cần tăng cường testosterone chứ nhỉ?” 
-
-“Không haha. Chắc là không,” chị ta đáp. 
-
-“Tuyệt. Món này cũng dẹp luôn nhé.” Tôi lại gạch tiếp. Sau đó, tôi bắt đầu gợi ý dựa trên những gì tôi thực sự còn. “Rồi. Vậy là chị sẽ cần uống hai viên này… ba viên này…” cứ thế tôi tư vấn tiếp. Chị ta cực kỳ thích thú _và chốt đơn không cần suy nghĩ_. 
-
-**Bài học rút ra:** Tôi đã chủ động gạch bỏ những thứ mà khách không cần. Chính điều này đã tạo ra đủ thiện cảm (goodwill) để tôi **upsell** những thứ họ _thực sự cần_. Về sau, tôi thậm chí còn giữ lại vài sản phẩm... _chỉ để gạch bỏ chúng đi!_ Tôi gọi tiến trình này là <u>unselling (bán ngược).</u>
-
-### **Mô tả**
-
-Trong chiến lược Bán chéo theo thực đơn (Menu Upsell), bạn sẽ chỉ cho khách hàng thấy những lựa chọn nào họ **không** cần. Sau đó, bạn nói cho họ biết họ thực sự cần gì, sở thích của họ là gì, **và** làm thế nào để tận dụng tối đa giá trị từ đó. Menu Upsell kết hợp tối đa bốn chiến thuật: Gỡ bán (Unselling), Bán theo toa (Prescription Upselling), Bán theo lựa chọn A/B (A/B Upselling), và Dùng thẻ lưu sẵn (Card On File).
-
-Đầu tiên, tôi gỡ bỏ những thứ khách hàng không cần.
-
-Thứ hai, tôi "kê đơn" những gì họ thực sự cần.
-
-Thứ ba, tôi hỏi về sở thích giữa <u>A và B.</u>
-
-Cuối cùng, tôi chốt đơn siêu dễ bằng cách hỏi xem họ có muốn dùng <u>thẻ đã lưu trong hệ thống hay không.</u>
-
-_Gỡ bán (Unselling)._ Bạn thực hiện việc này bằng cách chỉ cho khách hàng thấy những thứ họ không cần để làm nổi bật những thứ họ thực sự cần. Thay vì hỏi xem họ **_<u>có muốn mua</u>_** hay không, bạn giải thích **_<u>thứ gì họ không cần</u>_** như một cách để **_<u>khiến họ hào hứng với những gì họ thực sự nên mua.</u>_** Gỡ bán sẽ linh hoạt tùy theo nhu cầu của từng khách hàng. Khi một vài lựa chọn tỏ ra hiệu quả nhất, bạn có thể loại bỏ phần còn lại. Sau khi nói cho họ biết những gì họ <u>không cần…</u>
-
-_Bán theo toa (Prescription Upsell)._ Chúng ta chỉ cho họ biết họ thực sự cần gì. Chiến thuật này phát huy tác dụng cực tốt khi việc đưa ra quá nhiều lựa chọn trở nên bất tiện và bạn chỉ có đúng một giải pháp duy nhất để giải quyết vấn đề. Bán theo toa gồm hai yếu tố cốt lõi. Đầu tiên, bạn phải giải thích nó tích hợp như thế nào với những gói họ đã mua. Thứ hai, bạn cá nhân hóa và hướng dẫn chi tiết cách tối đa hóa giá trị của nó. Ở đây, thay vì hỏi xem họ **_<u>có muốn mua</u>_** hay không, bạn giải thích **_<u>cách sử dụng</u>_** như thể họ đã sở hữu nó rồi. Một lần nữa, chúng ta loại bỏ lựa chọn "không mua" để triệt tiêu tỷ lệ từ chối. Và một khi tôi đã hướng dẫn họ tường tận cách sử dụng mọi thứ…
-
-_Bán theo lựa chọn A/B (A/B Upsell)._ Chúng ta hỏi về sở thích của họ. Chiến thuật này áp dụng hoàn hảo cho các **_nhiều sản phẩm cùng giải quyết một vấn đề_**. Bạn tạo ra các lựa chọn A/B bằng cách hỏi xem họ thích phương án nào hơn. Thay vì đặt câu hỏi đóng (có/không) xem khách hàng có muốn mua sản phẩm hay không, chúng ta hỏi họ **_<u>thích sản phẩm nào hơn:</u>_** A hay B. Dù chọn phương án nào thì bạn vẫn chốt được upsell. Cơ bản là thế này: khi bạn cho người ta quyền "không mua", chắc chắn sẽ có người không mua. Thế nên, tôi đổi quyền lựa chọn thành việc "chọn mua giữa hai thứ tương tự nhau". Một khi họ đã biết mình mua gì và dùng nó ra sao, tôi sẽ đề xuất cách thanh toán nhanh gọn nhất…
-
-_Dùng thẻ lưu sẵn (Card On File)._ Đây là lớp kem phủ hoàn hảo trên đỉnh chiếc bánh ngọt ngào này. Tôi nói thẳng thừng: “Anh/chị có muốn dùng luôn thẻ đã lưu trong hệ thống không?”. Ở đây, thay vì hỏi xem họ **_<u>có muốn thanh toán</u>_** hay không, bạn đang **_<u>nhắc đến</u>_** phương thức thanh toán họ đã sẵn có. Cách này giúp chốt đơn nhiều hơn vì nó đánh bay những “chi phí ẩn” trong tâm lý mua hàng: Phải chọn dùng thẻ nào? Phải lục ví lấy thẻ ra? Phải nhớ lại những cú mua sắm hớ hênh trong quá khứ? Hay thậm chí là sự phiền toái khi phải mua đồ trong lúc vội vàng… và tỉ thứ linh tinh khác. Chỉ cần nhớ rằng: bạn càng làm cho việc mua sắm trở nên dễ dàng bao nhiêu, càng có nhiều người mua bấy nhiêu.
-
-<u>Tôi mất mười năm mới đúc kết được điều này. Chúc bạn thu về giá trị tương đương chỉ trong mười phút đọc.</u>
-
-### **Ví dụ**
-
-#### <u>Chuyên viên Massage</u>
-
-- _<u>Gỡ bán (Unsell):</u>_ Bên em có dịch vụ massage bạch huyết, nhưng hiện tại chị không mang bầu hay vừa mới phẫu thuật xong đúng không ạ? Vậy mình loại bỏ lựa chọn này nhé. _<u>Kê đơn (Prescribe):</u>_ Vì vai của chị đang bị đau nên đầu tiên tụi em sẽ chườm ấm, sau đó tác động vào các điểm kích hoạt (trigger points), và cuối cùng là các bài tập giãn cơ động.
-
-- _<u>A/B:</u>_ Vậy chị làm trước giờ đi làm hay trên đường đi làm về tiện hơn ạ? _<u>Card On File:</u>_ Em quẹt luôn thẻ đã lưu nhé chị?
-
-#### <u>Thức ăn cho Chó</u>
-
-- _<u>Gỡ bán (Unsell):</u>_ Anh không cần mua túi nhỏ này hay dòng cho cún con đâu _—_ cún nhà anh lớn xác thế cơ mà! Anh cũng chẳng cần mua vitamin này nọ làm gì vì trong thức ăn đã có sẵn rồi.
-
-- _<u>Prescribe:</u>_ Anh sẽ cần bổ sung cho cún nhà mình một viên nhai hỗ trợ khớp này trong mỗi bữa ăn. Cứ mỗi 90 ngày, cho cún uống thêm một viên tẩy giun tim này nhé. À, nhớ đưa bé quay lại đây vào tháng tới đấy. Để em đặt lịch trước cho anh luôn nha.
-
-- _<u>A/B:</u>_ Thế cún nhà anh thích vị bò hay vị gà hơn ạ?
-
-- _<u>Card On File:</u>_ Em dùng luôn thẻ đã lưu nhé anh?
-
-#### <u>Sản phẩm Số (Digital Product)</u>
-
-- _<u>Gỡ bán (Unsell):</u>_ Bạn chưa cần phải mua cả 8 khóa học đâu. Bạn chỉ cần giải quyết các vấn đề X, Y và Z trước mắt thôi. Nói thế này nhé, tôi sẽ gửi cho bạn một vài tài liệu miễn phí để giải quyết gọn ghẽ vấn đề X và Y. Sau đó, bạn chỉ cần đúng một khóa học duy nhất cho vấn đề Z là đủ…
-
-- _<u>Prescribe:</u>_ Nhưng để giải quyết dứt điểm Z, chắc chắn bạn sẽ muốn học khóa học này theo _đúng phương pháp_ này. Bạn có thể dành ra 1 tiếng mỗi ngày cho nó chứ? Okay _—_ tuyệt vời. Cách này sẽ chặn đứng mọi rắc rối liên quan đến Z có thể mọc lên trong tương lai.
-
-- _<u>A/B:</u>_ Bạn muốn nhận hỗ trợ qua tin nhắn trực tiếp (DM) hay qua điện thoại? Okay, tuyệt. Thế bạn muốn bắt đầu từ hôm nay hay thứ Hai tới? _<u>Card On File:</u>_ Quá đẹp. Dùng luôn thẻ đã lưu nhé bạn?
-
-**Mẹo chuyên gia:** Áp dụng “Card On File” ngay cho giao dịch đầu tiên — _Anh/chị muốn dùng thẻ nào để thanh toán ạ?_
-
-### **Lưu ý quan trọng:**
-
-**Biến bất cứ thứ gì thành lựa chọn A/B.** Bạn có thể biến _<u>bất kỳ thứ gì</u>_ thành một offer A/B. Gợi ý vài thứ cho bạn nhé… Số lượng (lấy một chai hay hai chai?), Ngày bắt đầu (bắt đầu từ ngày mai hay thứ Hai?), Hình thức thanh toán (tiền mặt hay thẻ?), Hương vị (chocolate hay vani?), Khung giờ (sáng hay chiều?), Định dạng tiếp thu (đọc hay nghe?), Tốc độ giao hàng (tiêu chuẩn hay giao nhanh hỏa tốc?), Kích thước (nhỏ hay vừa?), Màu sắc (đen hay trắng?), Chất liệu (giấy hay nhựa?), Nhân sự phụ trách (John hay Sara?), Kênh liên lạc (gọi điện hay nhắn tin?). Chỉ cần chút sáng tạo, bạn có thể biến _<u>mọi thứ</u>_ thành một chiến thuật A/B upsell.
-
-**Đã tung offer A/B, nhớ "thêm chút mồi chài" (Nudge).** Nếu khách hàng chưa có nhiều kinh nghiệm với sản phẩm hoặc dịch vụ của bạn, hãy mớm lời cho họ. _“Đây là món tôi thích nhất”_ hoặc _“Lựa chọn X thường là phương án an toàn”_ hoặc _“Rất nhiều khách hàng mê món này”_ hoặc _“Buổi học ngày Thứ Ba lớp thường ít đông hơn, nếu anh/chị thích sự yên tĩnh”_ hoặc _“Bạn Amy làm việc với học sinh cấp 3 cực kỳ mát tay”_. Những câu chêm này thực sự gia tăng tốc độ chốt đơn đáng kể. (Gợi ý: Nếu bạn muốn đẩy mạnh tiêu thụ một sản phẩm cụ thể nào đó, hãy "mồi chài" sản phẩm đó nhiều hơn).
-
-**Hết hàng ư? Cứ nhận tiền trước, hẹn giao hàng sau.** Sau này tôi nhận ra rằng mình hoàn toàn có thể bán hàng, đặt đơn, và thỏa thuận trước với khách về thời gian giao hàng. Chiêu này giúp tôi bán được đa dạng sản phẩm hơn rất nhiều vì tôi chẳng cần phải ôm hàng tồn kho. Nếu lỡ hết hàng, hãy cứ tính tiền trước và điều chỉnh kỳ vọng về thời gian giao hàng với khách. Bạn sẽ phải ngạc nhiên vì cách này hiệu quả đến mức nào đấy.
-
-**Nhân viên cực kỳ khoái việc Gỡ bán (Unselling).** Nhân viên thường _rất thích_ cảm giác giúp khách hàng “hack hệ thống”. _Hãy để họ làm điều đó._ Khuyến khích nhân viên chủ động giúp khách hàng tối ưu hóa chi phí và lợi ích một cách thông minh. Nhân viên của bạn nắm rõ "bí kíp" bên trong, vì vậy hãy để họ chỉ cho khách cách vắt kiệt giá trị từ những gì bạn đang cung cấp. Tất cả cùng thắng.
-
-**_Xem phần “Mô hình của tạp chí The Economist” dưới đây để có hình dung trực quan nhất._**
-
-### **Khi Bạn Có Hai Lựa Chọn Và Muốn Khách Hàng Mua Cả Hai** 
-
-Vào cuối những năm 1990, tạp chí _The Economist_ bắt đầu cung cấp gói đăng ký kỹ thuật số vì ngày càng nhiều người đọc tin tức trực tuyến. Nhưng họ cũng muốn giữ lại mảng báo in đang đem lại lợi nhuận cao. Do đó, với suy nghĩ khách hàng sẽ mua cả hai, _The Economist_ đã tung ra bảng giá sau: 
-
-A - Gói Kỹ thuật số (Digital): $59/năm 
-
-B - Gói Kỹ thuật số + Báo in (Digital + Print): $125/năm 
-
-Kết quả: Doanh số báo in _rơi tự do_ khi khách hàng đổ xô chọn phương án rẻ hơn. Ôi thôi xong. 
-
-Để cứu vãn tình hình, họ thêm một lựa chọn đánh lạc hướng (decoy option) _có cùng mức giá_ với gói kết hợp: 
-A - Gói Kỹ thuật số: $59/năm 
-
-**_B - Gói Báo in (Print): $125/năm_** 
-
-C - Gói Kỹ thuật số + Báo in: $125/năm 
-
-Kết quả: Lúc này, khách hàng lại chọn phương án C - Digital + Print với giá $125/năm. **Điểm mấu chốt:** Hãy đưa ra ba lựa chọn. Lựa chọn A, Lựa chọn B và Lựa chọn C (Cả hai)... nhưng hãy để giá của (C) bằng với gói đắt hơn (B). Miễn là bạn định giá để vừa bảo vệ được biên lợi nhuận _vừa bán được cả hai_, bạn sẽ khiến việc ra quyết định của khách hàng trở nên dễ dàng. 
-
-
-
-### **Tóm Tắt Ý Chính** 
-
-Menu Upsells (Upsell theo dạng thực đơn) phát huy hiệu quả tốt nhất khi bạn có nhiều offer sẵn có. Menu Upsells kết hợp tối đa bốn chiến thuật: 
-
-   - <u>Unselling (Khuyên không mua): Nói cho khách hàng biết họ không cần thứ gì. Prescribing (Kê đơn): Cho họ biết thứ họ thực sự cần là gì.</u> 
-
-   - <u>A/B Offer (Chào giá A/B): Hỏi xem họ thích phương án nào hơn.</u> 
-
-   - Cuối cùng, tôi giúp việc mua hàng trở nên dễ dàng bằng cách hỏi xem họ có muốn dùng <u>Card On File (Thẻ đã lưu trong hệ thống) hay không.</u> 
-
-- Unselling những món có biên lợi nhuận thấp ở những thời điểm phù hợp sẽ kích thích khách hàng chốt các gói upsell có biên lợi nhuận cao hơn. 
-
-- Khuyến khích nhân viên chủ động unsell và "lách hệ thống" một cách có chủ đích. Dắt tay khách hàng mới hướng đến lựa chọn thực sự phù hợp với họ. 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Xem Khóa Đào Tạo Về Menu Upsell** 
-
-Tôi hiếm khi ra lệnh. Nhưng hãy làm đi. Hãy xem nó. Tôi có thể dạy một masterclass về chiêu upsell này. Nó đã kiếm cho tôi hàng triệu đô la. Thế thôi. Chỉ cần truy cập acquisition.com/training/money. Vâng, nó hoàn toàn miễn phí. Không, bạn sẽ không phải hối tiếc đâu. Quét mã QR để truy cập nhanh chóng. 
-
-
-
-
-
-### **Anchor Upsell (Upsell Dùng Điểm Neo)** 
-
-_Thứ duy nhất tồi tệ hơn việc chào bán gói $1,000 cho một người chỉ có ngân sách $100..._ 
-
-_chính là chào bán gói $100 cho một người có ngân sách $1,000._ 
-
-
-
-_Năm 2016. Sau khi khởi động Gym Launch, nhưng trước khi kiếm được tiền._ 
-
-Tôi đã trải qua 5 năm trời đầu tắt mặt tối, diện đồ thể thao và áo ba lỗ. Nhưng giờ tôi đã có Gym Launch, và một người bạn sành điệu bảo rằng tôi nên trông có vẻ chuyên nghiệp hơn. "Doanh nhân không mặc áo ba lỗ đâu Alex. Tôi biết chủ một cửa hàng âu phục ở địa phương. Tôi sẽ báo hắn là cậu tới." Tôi nghe lời anh ấy và lên đường. 
-
-Tôi trù tính ngân sách $500 cho một bộ vest—một khoản chi lớn vào thời điểm đó. Tôi bước vào cửa hàng và trò chuyện xã giao. Chủ tiệm đã được báo trước là tôi sẽ tới. _Tuyệt thật_. Tôi bảo anh ta rằng tôi vừa khởi nghiệp và muốn tìm một bộ "đồ cho sếp". Anh ta lấy số đo của tôi, rồi với lấy hai bộ vest từ trên giá treo. Tôi mặc thử bộ đầu tiên vào. 
-
-"Trông thế nào? Cậu cảm thấy sao?" 
-
-Tôi mỉm cười. _Tôi thấy mình thật ngầu_. Giống như một đại gia vậy. Quá tuyệt. Anh ta nói về một số phụ kiện đi kèm nhưng tôi chẳng để tâm mấy. Lúc đó tôi thấy mình "quá ngầu" để mà nghe nữa (ha!). _Bộ này sẽ đỉnh lắm đây_. Anh ta quay sang nói chuyện với nhân viên. Tôi lật ngược mác giá lên để xem... 
-
-
-
-... _$16,000_. Mặt tôi đỏ bừng. Trong đầu tôi lúc đó chỉ nghĩ _bạn mình đã nhờ chủ tiệm dành thời gian tiếp đón mà mình chẳng có nổi tiền để mua bất cứ thứ gì ở đây_. Tôi hoảng hốt thực sự. Tôi cắm mặt xuống để cố che giấu sự sốc tận óc. Tôi hít một hơi thật sâu và ngẩng đầu lên. Thất bại tập 1. Anh ta đã thấy tôi đỏ mặt. 
-
-Để cứu vãn tình hình, anh ta hỏi: "Cậu có quan trọng thương hiệu thiết kế lắm không?" "Không hề." 
-
-Gần như chưa dứt lời, chủ tiệm quay phắt lại và khoác bộ vest tiếp theo lên vai tôi. "Cậu mặc thử bộ này xem vừa vặn không." anh ta nói. 
-
-Tôi soi gương. _Trông ổn phết._ 
-
-Rồi tôi nhìn xuống mác giá... _$2,200._ 
-
-_Nó không phải $500. Nhưng cũng chẳng phải $16,000_. _Phào nhẹ nhõm._ 
-
-"Ừ. Bộ này ổn đấy. Tôi lấy bộ này." 
-
-Anh ta nháy mắt và gật đầu. "Chốt đơn nhé sếp." 
-
-Chủ tiệm bán thêm cho tôi vài đôi tất, một chiếc khăn tay và một chiếc áo sơ mi để mặc cùng bộ vest. Tính ra, tốn thêm $300 nữa. Nhưng, sau khi nhìn thấy mức giá $16,000 của bộ vest đầu tiên, _mọi thứ_ bỗng trở nên rẻ bèo. 
-
-*** 
-
-Nhìn lại thì, đây không phải là "lính mới" trên thương trường. Anh ta là một tay chơi thực thụ. Tôi đã vung tay quá trán, chi gấp 5 lần ngân sách ban đầu mà vẫn thấy hoàn toàn thoải mái. Mãi sau này tôi mới nhận ra anh ta đã dùng một đòn bẩy gọi là _Price Anchor (Điểm neo giá)_. 
-
-### **Mô Tả** 
-
-Với Anchor Upsells, bạn chào bán những thứ cao cấp (premium) trước. Nếu khách hàng há hốc mồm kinh ngạc, bạn sẽ đưa ra một phương án thay thế rẻ hơn nhưng vẫn chấp nhận được. 
-
-Nói một cách đơn giản, nếu bạn giới thiệu Core Offer (Sản phẩm cốt lõi) ngay từ đầu, _một số_ khách hàng sẽ mua. Quá rõ ràng. Nhưng, nếu trước tiên bạn tung ra một phiên bản cao cấp có giá đắt gấp 5–10 lần, rất nhiều người sẽ lắc đầu từ chối. Sau đó, khi bạn đưa ra Core Offer, nó bỗng trở thành một _món hời lớn_. Kết quả là sẽ có nhiều người mua hơn. Aha! Đó chính là sức mạnh của Anchor Upsells. 
-
-Anchor Upsells hoạt động hiệu quả nhất khi sản phẩm giá rẻ hơn vẫn có các _core functions (tính năng cốt lõi)_ giống hệt bản cao cấp. Ví dụ, tôi chẳng quan tâm mấy đến thương hiệu thiết kế. Tôi chỉ cần một bộ vest. Thế nên, so với bộ vest $16,000, bộ $2,200 quả thực là một _món hời trông thấy_. 
-
-
-
-Anchor Upsells còn mang lại hai lợi ích kèm theo tuyệt vời không kém. Thứ nhất, những khách hàng bị "neo giá" thường chi tiêu nhiều hơn mức bình thường. Thứ hai, _vẫn có những khách hàng "chịu chơi" quất luôn món đồ siêu đắt đỏ._ 
-
-Dưới đây là các bước thực hiện: 
-
-1. Đưa ra Anchor—món đồ cực kỳ đắt đỏ. 
-
-2. Chờ đón "Cú há hốc mồm" (The Gasp)—dự đoán khách hàng sẽ tá hoả vì mức giá trên trời. 
-
-3. Ra tay cứu vớt—hỏi xem họ có thực sự quan tâm đến _những yếu tố tạo nên sự cao cấp đó không._ 
-
-4. Chào bán Core Offer—lúc này khách hàng sẽ cảm thấy nhẹ nhõm và thấy sản phẩm của bạn là một _món hời lớn_. 
-
-5. Hỏi hình thức thanh toán—_Anh/chị muốn dùng thẻ nào ạ?_ 
-
-**Mẹo chuyên gia: Thứ Duy Nhất Tồi Tệ Hơn Việc Chào Bán Gói $1,000 Cho Một Người Chỉ Có Ngân Sách $100... Chính Là Chào Bán Gói $100 Cho Một Người Có Ngân Sách $1,000.** 
-
-Ở tình huống đầu tiên, bạn mất $100. Ở tình huống thứ hai, bạn mất tới $900. Tôi đã mất vô số khách hàng và cả núi tiền chỉ _vì_ khách hàng muốn mua nhiều hơn những gì tôi có sẵn để cung cấp. Thật tệ hại. Thế nên, giờ đây tôi luôn chuẩn bị sẵn các gói premium upsell. Chỉ một nhóm nhỏ khách hàng mua chúng, nhưng nhóm khách hàng đó lại đem về _lợi nhuận khổng lồ._ Vì vậy, hãy luôn có sẵn các offer cao cấp _ngay cả khi phần lớn mọi người không mua_. Hãy nhớ rằng, bạn sẽ không mất khách hàng nào chỉ vì chào bán đồ cao cấp trước cả _, nhưng BẠN SẼ MẤT TIỀN nếu không làm vậy_. 
-
-### **Ví Dụ** 
-
-#### <u>Dịch Vụ Địa Phương: Chăm Sóc Sân Vườn</u> 
-
-_Premium Anchor:_ Có số điện thoại cá nhân của tôi, mùn cưa cao cấp, dịch vụ kiểm soát côn trùng tự nhiên, bảo dưỡng sân vườn hai tuần/lần — $1,000/tuần 
-
-_Main Offer:_ Có số điện thoại của đội ngũ tôi, mùn cưa thông thường, kiểm soát côn trùng thông thường, bảo dưỡng sân vườn hai tuần/lần — $200/tuần 
-
-
-
-#### <u>Sản Phẩm Vật Lý: Tranh Nghệ Thuật</u> 
-
-_Premium Anchor:_ Bao bì siêu bảo vệ + bảo hiểm 20 năm + gói quà tặng = $1,000 
-
-_Main Offer:_ Bao bì thông thường + bảo hiểm 1 năm + sticker = $200 
-
-#### <u>Sản Phẩm Kỹ Thuật Số: Bản Tin (Newsletter)</u> 
-
-_Premium Anchor:_ Tất cả các số báo cũ + số báo mới + đọc sớm trước 24 tiếng = $199/tháng 
-
-_Main Offer:_ Chỉ nhận số báo mới + đúng giờ = $19/tháng
-
-### **Những Lưu Ý Quan Trọng**
-
-**Nếu bạn đối xử với mức giá mồi nhử (Anchor) như một trò đùa, khách hàng cũng sẽ làm vậy.** Nhiều người nghe về kỹ thuật này, áp dụng thử, lướt qua nhanh gói cao cấp _rồi kết luận rằng nó không hiệu quả_. Nhưng thực tế, khách hàng chưa bao giờ thực sự cân nhắc gói đó, bởi vì bạn có thực sự chào bán nó đâu? Bạn chỉ đang _làm cho có lệ_ mà thôi. Để phương pháp này phát huy tác dụng, bạn phải thực sự bán nó và khách hàng phải thực sự cân nhắc nó. Chỉ khi họ khựng lại, do dự, hoặc hỏi xem có lựa chọn nào khác không, bạn mới chuyển sang bước tiếp theo.
-
-**Hãy tung ra một gói cao cấp mà bạn thực sự muốn khách hàng mua.** Một người bạn của tôi từng chật vật áp dụng chiến lược này mãi không xong. Tôi chỉ cần nghe lại một cuộc gọi của cậu ấy là tìm ra ngay vấn đề: Cậu ấy bịa ra một gói vớ vẩn nào đó mà bản thân chẳng hề muốn khách hàng mua chút nào. Thế là chúng tôi điều chỉnh lại gói đó thành một sản phẩm mà cậu ấy cảm thấy _thực sự_ hào hứng khi bàn giao nếu có người trả tiền... và kết quả là họ đã mua thật. _Lợi nhuận tăng gấp ba lần._ Hãy tự tin chào bán gói cao cấp cứ như thể bạn _rất muốn_ họ chốt đơn vậy. Khi bạn làm thế, sẽ có người mua. Còn nếu họ từ chối, bạn vẫn đã thiết lập thành công mức giá mồi nhử (Anchor).
-
-**Một mức giá mồi nhử (Anchor) chuẩn chỉnh sẽ khiến khách hàng phải “Há hốc mồm”.** Khi bạn thực hiện kỹ thuật nâng hạng (upsell) với giá mồi nhử một cách chính xác, khách hàng sẽ trải qua một cơn hoảng loạn nhẹ. Tôi gọi đây là khoảnh khắc “Há Hốc Mồm”. Trước đây, những khoảnh khắc này từng khiến tôi vô cùng căng thẳng. Nhưng rồi tôi nhận ra một chân lý động trời: Khách hàng há hốc mồm càng to, họ mua hàng càng nhiều.
-
-**Ngay khi khách hàng há hốc mồm — Hãy ra tay cứu vớt họ.** Trong câu chuyện trên, tôi đã “Há hốc mồm”. Ngay lập tức, chuyên gia bán hàng liền cứu vớt cái tôi của tôi bằng cách hỏi xem tôi có quan tâm đến thương hiệu của nhà thiết kế đó không. Khi tôi đáp là không, anh ấy liền trưng ra bộâu phục tiếp theo. Điểm mấu chốt ở đây: anh ta đã chuẩn bị sẵn bộâu phục có giá bằng 1/8 kia trước cả khi tôi kịp phản ứng. Anh ta _biết thừa_ là tôi thế nào cũng há hốc mồm. Và nếu khách hàng của bạn không há hốc mồm, có lẽ họ thấy gói cao cấp của bạn quá hợp lý... vậy thì cứ việc hỏi xem họ có muốn dùng thẻ đã lưu trong hệ thống hay không (ha! Cứ mạnh dạn lên!). Chỉ là đừng có há hốc mồm theo khi họ đồng ý là được. Không có chi, bạn có thể mời tôi một ly bia sau nhé.
-
-**Để có nhiều người mua gói Core Offer (Sản phẩm chính) hơn, hãy biến nó thành một món hời.** Bạn chỉ cần tinh chỉnh một vài tính năng từ gói cao cấp (Premium Offer) để tạo ra gói Core Offer. Bất kỳ sản phẩm nào cũng có các tính năng của nó. Sẽ có những tính năng quan trọng hơn các tính năng khác. Bạn hãy giữ nguyên các tính năng cốt lõi. Rất ít khách hàng quan tâm đến các tính năng phụ, _vậy thì hãy thay đổi những thứ đó_. Cách này giúp khách hàng nhận được toàn bộ các tính năng cốt lõi với một _mức giá hời hơn rất nhiều_. Hầu hết mọi người chỉ cần một bộâu phục bình thường. Chỉ một số ít muốn một bộâu phục sang chảnh. Bộâu phục chính là tính năng cốt lõi. Chất liệu, nhà thiết kế, v.v. là tính năng phụ. Sau khi đã đặt giá mồi nhử (Anchor), việc cung cấp các tính năng cốt lõi với mức giá chỉ bằng một phần năm sẽ biến Core Offer thành một _món hời không thể chối từ_.
-
-### **Tóm Tắt**
-
-- Nếu bạn giới thiệu một gói đắt tiền trước một gói rẻ tiền, số lượng người mua gói rẻ tiền sẽ nhiều hơn hẳn so với việc bạn chỉ chào bán độc nhất gói rẻ tiền đó từ đầu.
-
-- Đặt giá mồi nhử (Anchor). Chờ khách há hốc mồm. Ra tay cứu vớt. Giới thiệu Core Offer. Chốt thanh toán.
-
-- Để đạt hiệu quả cao nhất, hãy định giá gói cao cấp (Premium Offer) đắt gấp 5–10 lần.
-
-- Khách hàng sau khi bị "mồi nhử" thường sẽ chi tiêu nhiều hơn dự tính ban đầu một chút.
-
-- Đừng đối xử với mức giá mồi nhử như một trò đùa, nếu không khách hàng cũng sẽ cư xử y hệt. Bạn vừa mất đi lòng tin _lại vừa_ lãng phí thời gian.
-
-- Quan trọng: Sẽ có những khách hàng thực sự mua gói cao cấp.
-
-- Các gói cao cấp đắt đỏ sẽ đem lại khoản lợi nhuận khổng lồ dù số lượng bán ra ít hơn.
-
-- Core Offer và gói cao cấp (Premium Offer) phải sở hữu chung các tính năng cốt lõi.
-
-- Gói cao cấp sẽ có các tính năng phụ khác biệt — hay còn gọi là các tính năng ‘cao cấp’.
-
-- Sau khi áp dụng giá mồi nhử (Anchor), việc cung cấp các tính năng cốt lõi với giá bằng một phần năm sẽ biến Core Offer thành một _món hời lớn_. Nó mang lại cho khách hàng ‘gần như trọn vẹn trải nghiệm tương tự’ nhưng với mức giá _thấp hơn nhiều_.
-
-**QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Anchor Upsell**
-
-Chiêu bài này có thể giúp bạn tạo ra những khoản lợi nhuận điên rồ chỉ sau một đêm. Thực sự thay đổi cuộc đời đấy. Tôi đã làm riêng một video hướng dẫn cho bạn. Đừng lo, hoàn toàn miễn phí. Hãy xem ngay tại acquisition.com/training/money. Tôi đã để sẵn mã QR để bạn truy cập nhanh chóng.
-
----
-
-### **Rollover Upsell (Nâng hạng chuyển đổi)**
-
-_Muốn chuyển số tiền đó sang lần mua tiếp theo luôn chứ?_
+![Hình vẽ tay minh họa Decoy Offer — bản Miễn phí (FREE!)](../assets/images/100m-money-models/02-03-01.png)
 
 _Tháng 6 năm 2014._
 
-Trong suốt một năm qua, tôi vẫn đang áp dụng chương trình "Hoàn tiền nếu đạt mục tiêu" (Attraction Offer #1 - Gói ưu đãi thu hút #1) tại phòng gym của mình. Một chương trình thể hình trị giá 600 USD, nơi các hội viên có thể nhận lại toàn bộ tiền nếu họ đạt được mục tiêu đề ra. Nó thực sự bùng nổ. Tôi bán được vô số gói như vậy.
+John, một người thầy đời đầu khác của tôi, đã nghỉ hưu sớm. Ông dành thời gian nuôi dạy các con gái, chơi golf và thư giãn tại căn nhà bên hồ. Ông là người đã thực sự sống trọn vẹn.
 
-Nhưng ngặt một nỗi, các phòng gym chất lượng luôn cần dòng tiền định kỳ (recurring revenue). _Còn tôi thì chẳng có đồng nào._ Hầu hết những người thắng cuộc đều dùng khoản tiền 600 USD đó để quy đổi thành ba tháng tập luyện tiếp theo. Ổn thôi. Nhưng ngặt nỗi là họ lại bỏ tập ngay trước khi phải móc tiền túi ra thanh toán kỳ đầu tiên. Thế nên về bản chất, tôi đang bán gói “mua sáu tuần tặng ba tháng miễn phí”. Sau đó, họ biến mất. Không ổn chút nào.
+Thỉnh thoảng, ông mời tôi tới nhà bên hồ chơi. Trên những chặng đường dài đó, ông dạy tôi nhiều bài học về cuộc sống và kinh doanh mà tôi vẫn áp dụng đến tận hôm nay. Như sự khác biệt giữa giá cả và giá trị. Ưu nhược điểm của `Offer` giá thấp. Mô hình kinh doanh số lượng lớn, giá rẻ. Sự khác nhau giữa thuê bao định kỳ và giao dịch một lần. Và nghệ thuật giữ mọi thứ _đơn giản_ trong kinh doanh lẫn cuộc đời.
 
-Khoản 600 USD đó là nguồn thu nhập _duy nhất_ của tôi. Thế nên dù tôi lôi kéo được một tá người bước chân qua cửa, doanh thu của tôi vẫn cứ quay về vạch xuất phát bằng không vào mỗi đầu tháng. Quá ư là căng thẳng. Tôi buộc phải tìm ra một cách khác ngon nghẻ hơn để tối đa hóa lợi nhuận.
+John là một người bạn đồng hành tuyệt vời. Tôi thường ước chuyến xe kéo dài mãi để mình thấm hết mọi điều ông nói. Với ông, đó chỉ là một câu chuyện giết thời gian. Nhưng với tôi, đó là bài học không bao giờ quên:
 
-Đó là lúc người bạn Justin của tôi đăng bài khoe cậu ấy đã kéo thêm được _hàng trăm_ hội viên vào dòng doanh thu định kỳ của mình thế nào. Cậu ấy cũng dùng chương trình "Hoàn tiền nếu đạt mục tiêu" để thu hút khách hàng. Nhưng có một điểm khác biệt: khách hàng của tôi thì chuồn mất dép, còn _khách của cậu ấy thì cứ mua đồ liên tục._ Thế là, tôi tự mặt dày sang nhà cậu ấy để thám thính. Cậu ấy hoàn toàn thoải mái với chuyện đó. Tôi đã ở lại đó hai ngày. Cậu ấy và tôi vận hành mọi thứ có chút khác biệt, nhưng chẳng có điểm nào giải thích nổi tại sao cậu ấy lại làm ăn _phất_ hơn tôi nhiều đến thế.
+_Thẻ Tắm Nắng VIP 5 Ngày Giá $5._
 
-“Cậu có nhiều người giành lại được tiền hoàn không?”
+“Cậu thấy đấy, cái hay của thẻ 5 ngày là ai cũng nghĩ mình có thể rám nắng chỉ trong 5 ngày. Và đúng là có thể thật. Nhưng chẳng bao giờ đạt tới độ rám họ muốn. Nếu cố ‘tăng tốc’… họ sẽ bị bỏng. Thế nên khi ai đó bước vào với chiếc thẻ này, chúng tôi hỏi họ muốn rám nắng đến mức nào. Ngay khi họ bảo muốn sẫm hơn vài tông, chúng tôi tung ra ‘bài ca con gà tây’.”
 
-“Có chứ,” cậu ấy đáp.
+“Bài ca con gà tây là gì vậy anh?” tôi hỏi.
 
-“Thế cậu giải quyết thế nào với quỹ thời gian tập miễn phí khổng lồ phải cắt ra cho họ?” 
-“Thời gian miễn phí á? Ha! Tớ chỉ đơn giản là _chuyển đổi_ số tiền thắng cược đó thành một gói hội viên thời hạn một năm.”
+John mỉm cười nói tiếp: “Giả sử một con gà tây Lễ Tạ ơn cần ba tiếng để nướng chín. Ai cũng biết chuyện gì xảy ra nếu cậu tăng gấp đôi nhiệt độ để nướng trong nửa thời gian — cậu làm cháy nó mất! Cần ít nhất năm đến mười buổi để có đúng màu da mong muốn _mà không bị bỏng_. Mà vì phải nghỉ giãn cách giữa các buổi, nên kiểu gì cũng tốn hơn 5 ngày. Ngay khi họ nhận ra điều đó, chúng tôi nói:
 
-“Cái gì?”
+> _‘Mình cứ khấu trừ chiếc thẻ VIP của bạn vào tháng đầu tiên nhé. Việc gì phải mua nhiều vé lẻ $25 trong khi hội viên được dùng không giới hạn chỉ với $19.99?’_
 
-“Ừ—bọn tớ phải làm vậy để giãn số tiền đó ra chứ.”
+“Họ thấy ngay giá trị và lấy gói hội viên. Đơn giản vậy thôi.”
 
-“Giãn tiền ra là sao? Cậu đang nói cái quái gì thế?”
+_Năm năm sau…_
 
-“Thật á? Bộ cậu... đưa hết tiền mặt cho họ ngay từ đầu luôn hả?” Cậu ấy chẳng đợi tôi trả lời mà nói tiếp. “Bọn tớ chỉ trừ thẳng năm mươi đô mỗi tháng trong suốt một năm.”
+“Này sếp, chúng ta có vấn đề rồi.”
 
-“Nghĩa là dù họ đã thắng tiền hoàn, _họ vẫn phải bắt đầu trả tiền ngay lập tức á?”_
+_Ôi trời…_ “Chuyện gì thế?” tôi hỏi.
 
-“Đương nhiên rồi. Tớ đời nào lại để khách hàng không chịu trả phí. Làm gì có thể loại kinh doanh nào mà lại không có khách hàng trả tiền cơ chứ??” Cậu ấy cười lớn. “Họ vẫn nhận lại tiền mà... chỉ là quá trình đó kéo dài một năm thôi.”
+“Chi phí kiếm `Leads` ngành thể hình tăng quá đắt rồi. Mấy cậu giỏi bán hàng vẫn xoay xở được, nhưng phần lớn chỉ đang hòa vốn thôi.”
 
-Bùm. Ra là thế mảnh ghép còn thiếu trong Mô hình Kiếm Tiền (Money Model) của tôi đây rồi.
+“Chết tiệt, cuối cùng ngày đó cũng tới,” tôi nói, ôm trán.
+
+Tôi biết chuyện này rồi sẽ xảy ra. Và thú thật, tôi luôn sợ nó. Tôi mất nhiều tuần cố xoay sở “tạo biến tấu” cho `Offer` cũ. Một góc tiếp cận mới có thể giúp câu giờ, nhưng mọi thử nghiệm tới lúc đó đều xịt. _Khỉ thật._
+
+“Anh còn chiêu `Offer` nào trong tay áo nữa không?” cậu ấy hỏi.
+
+Tôi vắt óc nghĩ rồi chợt nhớ tới chiếc thẻ tắm nắng VIP $5. _Biết đâu lại hiệu quả._ “Sao chúng ta không chào bán thứ gì siêu rẻ để kéo `Leads`, nhưng khi họ tới, tung ra một `Offer` điên rồ hơn, đắt hơn nhưng tốt hơn gấp 100 lần. Họ vẫn lấy món rẻ kia được, nhưng ta sẽ giải thích họ sẽ có kết quả vượt trội hơn hẳn nếu có thêm kèm cặp kỷ luật, dinh dưỡng, v.v.”
+
+“Ừ, tôi chạy thử kiểu đó được đấy.”
+
+_Vài tuần sau…_
+
+“Alex, tôi nghĩ mình tìm ra rồi.”
+
+“Tuyệt! Kể tôi nghe xem.”
+
+“Chúng tôi đưa hai lựa chọn. Lựa chọn đầu là miễn phí, mỗi tuần một buổi. Lựa chọn thứ hai là bản ‘Ultimate’ giá $399: tập không giới hạn, huấn luyện 1–1, cá nhân hóa nhiều hơn, kèm cam kết đạt kết quả hoặc học lại chương trình miễn phí…”
+
+“Ôi trời… cam kết đó quá _chắc_. Tỷ lệ chốt bao nhiêu?”
+
+“Khoảng tám trên mười người chọn gói $399. Đang thắng lớn rồi anh ạ.”
+
+“Quá đỉnh — nhân rộng nó ngay thôi!”
 
 ***
 
-Chính _chiêu thức duy nhất_ này — Rollover Upsell — đã thay đổi cuộc đời tôi, cuộc đời của hàng ngàn chủ phòng gym khác, và cả khách hàng của chúng tôi nữa. Rollover Upsell đã thay đổi _tất cả_.
+John là một người bán hàng xuất sắc và người thầy kiên nhẫn. Triết lý _cho khách hàng thứ họ muốn bây giờ, để sau đó trao cho họ thứ họ cần_ đã định hình rất nhiều cách tôi làm kinh doanh. Ông cũng truyền cảm hứng cho `Offer` từng cứu sống phòng gym của tôi. Nhưng điều quý giá nhất tôi học được từ ông là: “Cậu phải hiểu rõ thứ tạo ra kết quả cho khách hàng hơn chính họ. Điều đó biến `Premium Offer` của mình thành giải pháp hiển nhiên.” Và biến gói cao cấp thành giải pháp hiển nhiên chính là toàn bộ bản chất của `Decoy Offers`.
 
-Giờ đây, thay vì ngồi _hy vọng_ khách hàng sẽ chịu chi tiền lần nữa, tôi tự động chuyển đổi chi phí của món hàng họ vừa mua _sang sản phẩm tiếp theo._ Và khi kết hợp với các gói sản phẩm đắt tiền hơn, nó sẽ phóng vù vù mức lợi nhuận trong 30 ngày lên đỉnh điểm.
+### **Mô Tả**
 
-Và mặc dù tôi học được chiêu Rollover Upsell theo cách đó, bạn không nhất thiết phải có một gói ưu đãi thu hút kiểu Hoàn Tiền mới dùng được nó. Bạn hoàn toàn có thể áp dụng <u>Rollover Upsell</u> cho _<u>bất kỳ ai, với bất kỳ thứ gì</u>_<u>.</u> (Thậm chí là cả những món đồ mà khách đã mua ở các cơ sở kinh doanh khác... mwahaha).
+`Decoy Offers` quảng cáo một thứ gì đó miễn phí hoặc giảm giá. Sau đó, khi `Leads` hỏi tìm hiểu thêm, bạn _đồng thời_ giới thiệu một gói cao cấp (`Premium Offer`) giá trị hơn. Gói cao cấp có nhiều tính năng, lợi ích, quà tặng kèm (`Bonuses`), cam kết (`Guarantees`)… hơn. Đặt `Decoy Offer` và `Premium Offer` cạnh nhau, `Leads` sẽ thấy ngay gói cao cấp giá trị hơn nhường nào. Tôi thích `Decoy Offers` vì tổng thể chúng kéo được nhiều khách hàng hơn. Họ chọn gói mồi nhử hoặc gói cao cấp. Chọn gói cao cấp thì quá tuyệt. Chọn gói mồi nhử cũng tuyệt — nó cho bạn thời gian nâng cấp họ thay vì để mất họ. Đằng nào bạn cũng chốt được tất cả. Nhờ đó chi phí kiếm khách mới vừa rẻ vừa có lãi. Và _bất kỳ_ doanh nghiệp nào cũng dùng được.
 
-### **Mô tả**
+Các bước tạo một `Decoy Offer`:
 
-Upsell Chuyển đổi (Rollover Upsells) cho phép cộng dồn một phần hoặc toàn bộ số tiền khách hàng đã thanh toán trước đó vào **Core Offer** (Gói sản phẩm cốt lõi) tiếp theo. Theo kinh nghiệm của tôi, cách này giúp tỷ lệ chốt đơn tăng lên *vượt trội*. Ngay khi xác định được hạn mức cộng dồn, tôi sẽ giải quyết 3 bài toán: *ai* là người được nhận upsell, *sản phẩm* nào để upsell, và *cách thức* chuyển đổi khoản tiền đó ra sao.
+1. Quảng cáo một phiên bản kém hơn, nhỏ hơn hoặc đơn giản hơn của `Premium Offer` làm mồi nhử.
+2. Khi `Leads` tương tác, đưa ra cả hai lựa chọn, nhưng nhấn mạnh vào gói cao cấp.
 
-<u>Về đối tượng (</u>_<u>ai</u>_<u>):</u> Tôi áp dụng Upsell Chuyển đổi trong 4 trường hợp:
+![Hình vẽ tay minh họa Decoy Offer — bản Giảm giá (91% OFF!)](../assets/images/100m-money-models/02-03-02.png)
 
-Thứ nhất, để tái tương tác với những khách hàng đã rời đi từ lâu.
+### **Ví Dụ**
 
-Thứ hai, để "cứu vớt" những khách hàng đang bất mãn, thay vì phải hoàn tiền (refund).
+#### **Quầy Nước Chanh (Sản Phẩm Vật Lý)**
 
-Thứ ba, để "giật lại" những khách hàng đang bất mãn với *đối thủ*.
+- **`Attraction Offer`:** “Một tuần uống nước chanh miễn phí” **HOẶC** “Một tuần uống nước chanh giá $1.”
+- **`Decoy Option`:** “Bạn có thể lấy nước + bột chanh + si-rô bắp này.” Hoặc…
+- **`Premium Option`:** “Chanh hữu cơ Ý nhập khẩu, hoàn toàn tự nhiên, thuần chay, không gluten, ép lạnh và giao tận cửa. Bạn chẳng bao giờ phải tốn công ra cửa hàng nữa. Uống vào sảng khoái như chú cún Labrador đuổi theo đàn bướm cả ngày. Có cả hương vị khác như nước chanh hoa hồng có ga.”
 
-Thứ tư, để upsell khách hàng hiện tại.
+#### **Trung Tâm Bể Nổi Trị Liệu — Float Tank (Dịch Vụ)**
 
-<u>Về sản phẩm (</u>_<u>sản phẩm nào</u>_<u>):</u> Hãy nhớ rằng bạn có thể upsell *phiên bản cao cấp hơn của món họ vừa mua*, *một giải pháp tốt hơn*, hoặc *một thứ hoàn toàn mới*. Để kiếm được nhiều tiền: Hãy quy đổi khoản tiền cũ thành số dư để mua một gói cao cấp hơn.
+- **`Attraction Offer`:** “6 tuần giải tỏa căng thẳng miễn phí” **HOẶC** “6 tuần giải tỏa căng thẳng giá $6.”
+- **`Decoy Option`:** Một buổi thả nổi mỗi tháng kèm bài tập tự xả stress tại nhà.
+- **`Premium Option`:** Thả nổi hai lần mỗi tuần trong 6 tuần, tư vấn 1–1, sổ tay theo dõi, chu trình giấc ngủ. Cam kết hài lòng.
 
-<u>Về cách thức (</u>_<u>làm thế nào</u>_<u>):</u> Bạn có thể áp dụng toàn bộ hoặc một phần ưu đãi ngay từ đầu, hoặc chia nhỏ nó theo thời gian.
+#### **Ưu Đãi Phòng Gym (Doanh Nghiệp Địa Phương)**
+
+- **`Attraction Offer`:** “21 ngày chuyển đổi bản thân miễn phí” **HOẶC** “21 ngày chuyển đổi bản thân giá $21.”
+- **`Decoy Option`:** Tập trong nhóm Skool.com mỗi ngày một lần. Kế hoạch dinh dưỡng cơ bản. Xem lại video quay sẵn. Không hỗ trợ. Không cam kết.
+- **`Premium Option`:** Tập luyện không giới hạn, kế hoạch dinh dưỡng cá nhân hóa, kèm cặp 1–1, cam kết có kết quả (nếu không được tặng thêm 21 ngày miễn phí).
+
+### **Lưu Ý Quan Trọng**
+
+**Cách Tạo `Decoy Offer`.** Giảm bớt thành phần, dùng phiên bản cũ hơn, hoặc ít cá nhân hóa hơn so với `Premium Offer`. Đồng thời bỏ mọi cam kết (`Guarantees`). `Attraction Offer` của bạn chỉ cần kéo `Leads` vào tương tác. Không hơn.
+
+**Quảng Cáo Lợi Ích, Đừng Quảng Cáo Tính Năng.** Chúng ta muốn bán _kết quả trong mơ_. Ta quảng cáo sự _chuyển đổi_ trong 21 ngày, chứ không phải bài tập và thực đơn. `Leads` sẽ nhận chi tiết sản phẩm trong buổi thuyết trình bán hàng, _không phải_ trong quảng cáo! Máy bay riêng hay thuyền chèo đều đưa bạn tới hòn đảo nhiệt đới được, nhưng lựa chọn cao cấp chắc chắn dễ chịu hơn nhiều.
+
+**Bạn Có Thể Quảng Cáo Giảm Giá Theo Bốn Cách.** Giả sử bạn có gói một năm giá $100/tháng. Nếu muốn họ trả $900 cho cả năm, bạn có thể nói:
+
+1. **Giảm theo phần trăm:** Giảm 25%
+2. **Giảm theo số tiền:** Giảm $300
+3. **Tặng phần miễn phí:** Miễn phí 3 tháng
+4. **Trọn gói:** Một năm chỉ $900 (~~$1,200~~)
+
+Cả bốn đều có cùng một ý nghĩa. Đáng để thử nghiệm xem cách nào chuyển đổi tốt hơn ở thị trường của bạn.
+
+**Tạo Sự Tương Phản Thật Lớn.** Giá trị của gói `Premium` đến từ khoảng cách khổng lồ với gói `Decoy`. Nên hãy làm gói `Decoy` cơ bản nhất trong mức hợp lý, rồi làm gói `Premium` tuyệt vời nhất có thể. Tương phản càng lớn, _món hời càng ngon_, càng nhiều khách chọn mua.
+
+**`Discount Offers` Có Tỷ Lệ Khách Đến Cao Hơn `Free Offers`.** Theo kinh nghiệm của tôi, chạy `Free Attraction Offer` kéo được nhiều `Leads` hơn. Chạy `Discount Offer` ít `Leads` hơn, nhưng tỷ lệ người chịu xuất hiện (`show-up rate`) cao hơn. Nếu tỷ lệ đến hẹn thấp, hãy thử đổi sang `Discount Offer`. Điều này đặc biệt quan trọng với những ngành mà khách vắng mặt gây tốn kém lớn (bác sĩ, luật sư, nha sĩ…).
+
+**Nếu Có Thể, Trình Bày Gói `Premium` Trước.** Trong thế giới lý tưởng, họ chốt luôn gói `Premium`, còn gói `Decoy` nằm yên trong túi áo sau của bạn. Nếu họ chủ động vào hỏi thẳng gói `Decoy`…
+
+**Khiến Họ Cho Phép Bạn Bán Hàng.** Nếu họ hỏi về gói `Decoy`, bạn buộc phải giới thiệu nó về mặt pháp lý, hoặc bạn muốn trình bày nó trước, đây là cách tôi thường làm:
+
+Đặt một câu hỏi đơn giản: _“Bạn tới đây vì đồ miễn phí hay vì kết quả bền vững?”_
+
+Ngay khi họ nói “kết quả” — phần lớn sẽ trả lời vậy — nhảy thẳng sang `Premium Offer`.
+
+Nếu họ nói “đồ miễn phí”, cứ giới thiệu gói `Decoy` rồi lập tức đặt cạnh gói `Premium` để so sánh. Chỉ _sau khi_ trình bày cả hai, hãy hỏi: _“Bạn nghĩ cách nào đưa bạn tới mục tiêu nhanh hơn?”_ hoặc _“Bạn thích bên nào hơn: lợi ích nhỏ XXX hay chuỗi lợi ích lớn hơn YYY 1, 2, 3…?”_ Lúc này họ buộc phải chọn gói `Premium`. Sau đó bạn tiến tiếp vào chốt đơn khi cả hai cùng đồng thuận đó là lựa chọn tốt nhất cho họ.
+
+**Khi Đưa Ra Gói `Premium`, _Hãy Thực Sự Hào Hứng_.** Trình bày nó vượt trội hơn hẳn gói `Decoy`, vì đúng là thế mà. Và nếu nó thật sự tốt hơn, hãy cho họ thấy nó hợp với họ ra sao. Sự hào hứng của bạn truyền động lực để họ chọn phương án mang lại nhiều giá trị nhất.
+
+Về góc độ bán hàng, hãy nói chuyện với `Lead` như thể bạn biết chắc họ sẽ đồng ý. Nhiều người bán hàng gọi đây là `assumed close` (giả định chốt đơn). Bạn hành xử theo tâm thế: _Ai cũng làm thế này thôi. Đây chỉ là thủ tục. Để tôi lấy giấy tờ tùy thân và thẻ tín dụng để bạn nhận giá trị ngay nhé._ Không thổi phồng. Chỉ thân thiện, bình thản gần như hơi chán vì chuyện khách mua diễn ra đều đặn quá rồi.
+
+**Lợi Ích Bất Ngờ (Tùy Chọn).** Tiến thêm một bước nữa: nếu ai đó chọn gói `Decoy`, bạn có thể bất ngờ tặng kèm vài tính năng chi phí thấp/bằng 0 của gói `Premium`. Chỉ cần nói kiểu: *“Này, tôi tặng kèm thêm cái này dù nó nằm trong gói cao cấp, chỉ vì tôi muốn bạn đạt kết quả thật tốt.”* Điều này xây dựng thiện ý, vượt kỳ vọng và tăng khả năng họ mua `Upsell` sau này. Nhớ nhé — họ vẫn là `Leads` đấy!
+
+### **Tóm Tắt Ý Chính**
+
+- `Decoy Offers` quảng cáo thứ gì đó miễn phí hoặc giảm giá. Khi `Leads` hỏi tìm hiểu thêm, bạn _đồng thời_ trình bày một `Premium Offer` giá trị hơn.
+- Làm gói `Premium` **vượt trội hơn hẳn** gói `Decoy` bằng cách thêm tính năng, lợi ích, quà tặng kèm và cam kết.
+- Tối giản gói `Decoy` hết mức hợp lý.
+- Khi `Leads` hỏi về gói `Decoy`, đặt gói `Premium` ngay bên cạnh.
+- Hỏi _“Bạn tới đây vì đồ miễn phí hay vì kết quả bền vững?”_ để xin phép chào gói cao cấp trước.
+- Bạn vẫn kiếm tiền được từ những `Leads` chọn gói `Decoy`. Bạn sẽ học cách bàn giao sản phẩm `Decoy` **và** tối đa hóa doanh thu `Upsell` từ họ.
+- Hãy kỳ vọng kiếm được tiền nhanh. Nếu chưa thấy, hãy kéo giãn độ tương phản giữa hai `Offer` lớn hơn nữa.
+
+#### **QUÀ TẶNG MIỄN PHÍ [Không Cần `Opt-in`]: Đào Tạo Về `Decoy Offers`**
+
+`Decoy Offers` là một trong những `Attraction Offers` linh hoạt nhất. Bạn chỉ cần hiểu vấn đề của khách hàng hơn chính họ. Chúng cũng rất dễ đào tạo nhân sự bán. Tôi đã triển khai chúng ở nhiều ngành khác nhau. Nếu bạn muốn đào sâu chủ đề này, tôi có làm hẳn một video mổ xẻ đầy đủ tại **acquisition.com/training/money**. Như thường lệ, bạn có thể quét mã QR dưới đây nếu ngại gõ địa chỉ.
+
+![Mã QR video đào tạo miễn phí về Decoy Offers](../assets/images/100m-money-models/02-03-qr-57.png)
+
+### **Mua X Tặng Y Miễn Phí (`Buy X Get Y Free`)**
+
+_Mua một chú cún, tặng ngay hai chú cún miễn phí!_
+
+![Hình vẽ tay minh họa Buy X Get Y Free cho Sản phẩm và Dịch vụ](../assets/images/100m-money-models/02-04-01.png)
+
+_Trung tâm Nashville, năm 2020._
+
+Các quán bar và cửa hàng ở điểm du lịch nổi tiếng này đóng rồi mở liên tục, nhưng có một cửa hàng luôn thống trị: _Boot Factory_. Biển đèn neon của họ cắt xuyên qua sự ồn ào thị giác trên phố như dao nóng cắt bơ. Một chiếc ủng cao bồi khổng lồ to hơn cả xe hơi của tôi chỉ thẳng vào cửa chính. Chẳng thể nhầm được họ muốn tôi làm gì. Dĩ nhiên tôi làm theo. Và càng lại gần, tôi càng nhìn rõ `Offer` của họ:
+
+**MUA 1 ĐÔI TẶNG 2 ĐÔI MIỄN PHÍ**
+
+![Ảnh mặt tiền cửa hàng Boot Factory Outlet với biển Buy 1 Pair Get Two Pair Free](../assets/images/100m-money-models/02-04-02.png)
+
+Một thập kỷ đã trôi qua từ lần cuối tôi ghé Nashville. Nhưng tôi vẫn nhớ như in tấm biển đó và ưu đãi mua-một-tặng-hai như thể mới hôm qua. Hồi trẻ đi la cà quán xá, tôi tưởng ưu đãi này ngớ ngẩn. “Sao họ tặng nhiều thế mà vẫn sống nổi nhỉ?” Nhưng giờ đây, đã có kha khá kinh nghiệm thiết kế `Offer`, tôi mới thực sự thấu hiểu.
+
+Tôi đi thẳng tới khu đồ nam và cầm một đôi ủng lên. Tò mò thật: giá đã bị gạch _hai lần_ — xuống mức “ưu đãi cuối cùng” là $600 một đôi. Nhưng trông chúng chỉ là ủng bình thường thôi mà? Nếu là tôi hồi trẻ, chắc đã bĩu môi bỏ đi. Nhưng tôi phiên bản doanh nhân nhận ra mình đang bỏ sót thứ gì đó. Cửa hàng đã mở rộng hơn rất nhiều so với lần trước tôi thấy, tức `Offer` này rõ ràng rất hiệu quả. Rồi tôi chợt vỡ lẽ.
+
+_Họ bán một đôi ủng với giá gấp ba lần vì nó đi kèm hai đôi nữa._ Thay vì nói “tới _Boot Factory_ mua ủng với giá hợp lý đi”, họ đã khéo léo biến nó thành một `Offer` miễn phí! Chỉ trong vài phút tôi đứng xem, từng nhóm các cô gái đi tiệc độc thân kéo vào mua ủng giống hệt nhau. Và vì _Boot Factory_ nằm giữa con phố đầy quán bar phong cách cao bồi, chuyện này xảy ra suốt. Quá _xuất sắc_.
+
+### **Mô Tả**
+
+Trong `Buy X Get Y Free Offers`, khi khách hàng mua một món gì đó, họ được tặng thêm những món khác miễn phí. Càng nhiều đồ miễn phí và giá trị càng cao, hiệu quả càng lớn. `Free Offers` hút chú ý _hơn hẳn_ so với `Discount Offers`. Nhưng nếu bạn chỉ có đúng một thứ để bán mà đem tặng luôn, _bạn sẽ đói._ Trong tình huống đó, doanh nghiệp thường dựa vào giảm giá — tung các đợt “sale” nhân dịp lễ, đổi mùa, hay bất cứ lý do gì để _tạm thời_ hạ giá kéo khách.
+
+Nhưng bằng cách bán nhiều hơn một món cùng lúc, bạn có thể biến `Discount Offers` thành những **`Free Offers`** còn mạnh hơn nhiều. Khi có nhiều hơn một sản phẩm, bạn đủ chỗ để gom mức giảm thành giá trị của nhiều món khác. Ví dụ: tôi có thể bán ba chiếc áo thun giá $10/chiếc (tổng $30) _hoặc_ bán một chiếc áo thun giá $30 và tặng miễn phí hai chiếc. Vẫn đúng số tiền đó, nhưng **lượng đồ miễn phí nhiều hơn hẳn!**
+
+![So sánh: Mua 3 áo giá $30 vs Mua 1 áo $30 tặng 2 miễn phí](../assets/images/100m-money-models/02-04-03.png)
+
+Và nếu tôi muốn thực sự giảm giá (thay vì _chỉ_ đóng khung lại giá), tôi có thể làm thế này: bán ba chiếc áo thun giá $6.67/chiếc (tổng $20, giảm 33%), _hoặc_ giữ nguyên mức giảm đó nhưng bán một chiếc áo giá $20 và tặng miễn phí hai chiếc. **Vẫn đúng mức giá đó, nhưng lại có _nhiều đồ miễn phí hơn hẳn!_**
+
+![So sánh: Mua 3 áo giá $20 ($6.67/chiếc) vs Mua 1 áo $20 tặng 2 miễn phí](../assets/images/100m-money-models/02-04-04.png)
+
+_Boot Factory_ chọn cách đầu tiên. Họ nhân ba giá một đôi ủng rồi cộng thêm giá trị… bằng thêm ủng. Một đôi ủng đắt tiền kèm hai đôi miễn phí kéo về cho _Boot Factory_ nhiều khách hơn là bán một đôi với giá hợp lý. Cộng thêm yếu tố _miễn phí_, sức hút càng bùng nổ.
+
+### **Ví Dụ**
+
+**Sản Phẩm Vật Lý — Mua 1 Tặng 2 (`Boot Factory` Offer)**
+
+- Một đôi ủng lẻ: $200
+- `Buy X Get Y Free Offer`: Mua một đôi giá $600, tặng hai đôi miễn phí
+- Kết quả cuối cùng: Khách vẫn mua ba đôi ủng $200 với tổng giá $600
+
+#### **3 Phiên Bản: Gói Dịch Vụ 18 Tháng (Hay “3 Đôi Ủng”)**
+
+- **Khá:** _“Mua 12 tháng tặng 6 tháng miễn phí”_ — $1,800
+- **Tốt:** _“Mua 9 tháng tặng 9 tháng miễn phí”_ — $1,800
+- **Đỉnh nhất:** _“Mua 6 tháng tặng 12 tháng miễn phí”_ — $1,800
+
+Ai cũng trả cùng một số tiền cho cùng một lượng dịch vụ. **Nhưng phương án thứ ba là hấp dẫn nhất. (Gợi ý: Nó có nhiều đồ miễn phí nhất!)**
+
+### **Lưu Ý Quan Trọng**
+
+**`Buy X Get Y Free` Khiến Khách Mua Nhiều Hơn _Và_ Nhận Giá Trị Lớn Hơn.** Một số doanh nghiệp dịch vụ của tôi trước đây mất nguyên một năm để thu đủ tiền. Nhưng gói “Mua 6 tháng tặng 6 tháng miễn phí” kéo được _nhiều khách hơn hẳn_ so với gói trả theo tháng ban đầu. Tuyệt hơn nữa, họ còn được trả tiền trước!
+
+**Tăng Giá Trước Khi Tặng Quà Để Bảo Toàn Lợi Nhuận.** Nếu bạn dùng chiêu này để kéo khách, nó sẽ hiệu quả. Và vì nó hiệu quả, bạn cần kiếm ra tiền. Hãy _chủ động tăng giá cố định_ để bù vào phần giảm. Đừng nói dối — hãy tăng giá thật. Vì mọi khách mới đều vào từ gói này, nên việc chỉnh lại giá là hoàn toàn hợp lý, ít nhất là trong một mùa. Chưa kể rất nhiều người vẫn sẵn sàng mua lẻ ở mức giá nhân đôi đó, giúp bạn phá tan niềm tin giới hạn về định giá. Không có gì!
+
+**`Buy X Get Y Free` Hiệu Quả Hơn Khi Phần Miễn Phí Nhiều Hơn Phần Trả Tiền.**
+
+Xem lại ví dụ thứ hai. Mua mười tặng hai không mạnh bằng mua hai tặng mười. Nghe hiển nhiên, nhưng đa số vẫn không làm. Để chạy hiệu quả hơn, hãy tặng nhiều hơn phần bắt khách mua. Cứ điều chỉnh giá tới khi hợp lý: “mua một tặng hai” thay vì “mua hai tặng một”.
+
+![So sánh: Mua 1 tặng 2 miễn phí mạnh hơn Mua 2 tặng 1 miễn phí](../assets/images/100m-money-models/02-04-05.png)
+
+**Món Miễn Phí Có Thể Khác Món Trả Tiền.**
+
+Lúc mới làm kiểu `Offer` này, ai cũng chọn quà miễn phí giống hệt món khách mua. Nhưng bạn hoàn toàn có thể phối trộn tùy thích — miễn giá trị món tặng _khác biệt_ đó vẫn đủ khiến `Offer` hấp dẫn. Ví dụ: một đôi tất trị giá $10. Nếu họ mua một áo $10 và được tặng số tất trị giá $20, nhìn lại còn hời hơn nữa.
+
+![So sánh: Mua 1 áo tặng 1 áo vs Mua 1 áo tặng 2 đôi tất miễn phí](../assets/images/100m-money-models/02-04-06.png)
+
+**Nhiều Món Miễn Phí Rẻ Tiền Đôi Khi Hiệu Quả Hơn Ít Món Đắt Tiền.**
+
+Quay lại ví dụ áo thun. Giả sử ngân sách tôi chỉ đủ tặng một chiếc áo miễn phí, nhưng cùng chi phí đó tôi tặng được ba đôi tất. Tôi sẽ thử nghiệm “Mua 1 áo tặng 1 áo” đối đầu với “Mua 1 áo, tặng **3** đôi tất miễn phí”. Tất rẻ hơn áo, nhưng khách vẫn thấy “mua một món, nhận **ba** món miễn phí”. Đôi khi _nhiều_ món rẻ lại thắng _ít_ món đắt.
+
+![So sánh: Mua 1 áo tặng 1 áo vs Mua 1 áo tặng 3 đôi tất miễn phí](../assets/images/100m-money-models/02-04-07.png)
+
+**Thay Vì Giảm Giá 33%, Hãy Thử Mua 1 Tặng 2 Miễn Phí.**
+
+Dù cấu trúc tài chính giống hệt nhau, chữ “miễn phí” vẫn hút sự chú ý mạnh hơn giảm giá. Nhiều người hiểu rõ giá trị của từ _miễn phí_ hơn là hiểu giá một chiếc áo. Thay vì bán áo $10 xuống $6.67/chiếc (giảm 33%), bạn có thể hút nhiều sự quan tâm hơn (và kiếm nhiều tiền hơn) với thông điệp “mua 1 áo $20, tặng 2 miễn phí”. Cứ thử nghiệm xem.
+
+![So sánh trực quan: Mua 3 áo giá $20 ($6.67/chiếc, giảm 33%) hoặc Mua 1 áo $20 tặng 2 miễn phí](../assets/images/100m-money-models/02-04-04.png)
+
+**Đừng Làm `Offer` Kiểu Này Nếu Bạn Không Biết Quản Lý Tiền.** Dù `Buy X Get Y Free` tạo ra dòng tiền khổng lồ, bạn vẫn phải giao hàng được. Nếu bạn thu tiền cả năm chỉ trong một tháng, _phải đảm bảo mình đủ khả năng phục vụ_ suốt cả năm đó. Dành riêng ngân sách đủ để chăm sóc khách trong toàn bộ thời hạn hợp đồng. Đừng ngớ ngẩn lấy tiền phục vụ khách đi mua nhà cho mình. Bán thứ bạn không thể thực thi là phạm pháp và _phá nát_ danh tiếng. Hãy giữ đúng lời hứa.
+
+**Tung `Offer` Này Cho Khách Hiện Tại Để Thu Tiền Mặt Nhanh.** Nếu bạn đang kinh doanh mô hình định kỳ và cần tiền nhanh, hãy chào gói này cho khách hàng hiện tại. Nhiều người sẽ vui vẻ “Mua 10 tặng 2 miễn phí” ngay cả ở mức giá hiện tại. Chỉ cần giới hạn cho 10% tệp khách hàng. Cách này tạo ra một cú hích tiền mặt tốt _mà vẫn_ giữ dòng tiền định kỳ khỏe mạnh.
+
+**Đừng Lo. Khách Trả Trước Vẫn Tiếp Tục Mua Hàng — Cứ Bán Tiếp Cho Họ.** Rất nhiều người ngại chào thêm `Offer` cho khách đã trả trước. Đây là sai lầm. Nói từ kinh nghiệm thực tế: đây chính là nhóm chi tiêu mạnh nhất. Cứ đưa thêm `Offer`, họ sẽ mua. Sau vài tháng kể từ lúc trả trước, ví tiền của họ đã “hồi đầy” và sẵn sàng chảy vào túi bạn rồi. Đừng tự chắn đường mình!
+
+**Nếu Khách Chỉ Mua Một Lần, Hãy Để Họ Mua Thật Lớn.** _Boot Factory_ trong câu chuyện trên phục vụ khách du lịch muốn hòa mình vào các quán bar cao bồi. Tức đa số khách chỉ mua _đúng một lần_ trong đời. Thế nên tối đa hóa giá trị đơn hàng đó là hoàn toàn hợp lý — miễn bạn cung cấp đủ giá trị tương xứng. Đã chỉ có một phát bắn, cứ bắn cho đáng!
+
+### **Tóm Tắt Ý Chính**
+
+- Trong `Buy X Get Y Free Offers`, khách hàng mua một thứ sẽ được tặng thêm những thứ khác miễn phí.
+- `Buy X Get Y Free` hợp với những sản phẩm/dịch vụ đáng mua nhiều hơn hoặc dùng lâu hơn.
+- `Buy X Get Y Free` cơ bản là cách đóng khung lại giá bán: Mua 1 tặng 2 tốn đúng bằng mua 3… nhưng trong mắt khách hàng nó giá trị hơn hẳn (ví dụ 18 tháng dịch vụ).
+- Luôn cố gắng tặng số món miễn phí nhiều hơn số món trả tiền.
+- Bạn có thể ghép món miễn phí khác loại với món trả tiền.
+- Một số biến thể `Buy X Get Y Free` có giảm giá thực sự — mua càng nhiều thì đơn giá mỗi món càng thấp so với mua lẻ.
+- `Buy X Get Y Free` kéo dài thời gian khách ở lại. Nếu bình thường họ ở 3 tháng, “Mua 2 tặng 2” giữ họ tới 4 tháng (hoặc mốc bạn chọn), cho bạn thêm cơ hội tung `Offer` khác và trao thêm giá trị.
+- Nếu dùng `Buy X Get Y Free` để kéo dòng tiền nhanh, hãy quản lý tiền cẩn thận và giao đúng lời hứa.
+- Nếu cần tiền mặt gấp, hãy chào cho khách định kỳ hiện tại nhưng giới hạn số lượng bán ra để không đứt dòng tiền về sau.
+- Tiếp tục bán cho những khách trả trước dài hạn — họ là nhóm có khả năng mua tiếp cao nhất!
+
+#### **QUÀ TẶNG MIỄN PHÍ: Khóa Học Video `Buy X Get Y Free`**
+
+`Buy X Get Y Free` kéo về cực nhiều tiền mặt và khách hàng. Bạn chỉ cần nắm chắc bài toán số liệu. Tôi đã làm sẵn một video miễn phí chia sẻ thêm vài cách sáng tạo để áp dụng. Xem miễn phí tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây nếu ngại gõ địa chỉ.
+
+![Mã QR khóa học video miễn phí Buy X Get Y Free](../assets/images/100m-money-models/02-04-qr-65.png)
+
+### **Trả Ít Hơn Ngay Bây Giờ Hoặc Trả Nhiều Hơn Sau (`Pay Less Now or Pay More Later`)**
+
+_Thời gian là tiền bạc._ — Benjamin Franklin
+
+![Hình vẽ tay minh họa Pay Less Now or Pay More Later](../assets/images/100m-money-models/02-05-01.png)
+
+_Tháng 6 năm 2016._
+
+Một dòng tiêu đề đập vào mắt tôi: _“Nhân đôi tốc độ đọc chỉ trong 3 giờ, hoặc miễn phí.”_ Tôi mở ra đọc lướt. Bên trong, người đọc nhanh nhất thế giới tặng một buổi đào tạo miễn phí giúp tôi tăng gấp đôi tốc độ đọc trong ba giờ. Thế là tôi đăng ký. Sao lại không chứ?
+
+Trang đăng ký viết: “Bạn có thể nhập thẻ tín dụng với giá $0, và sẽ bị tính $297 vào ngày mai. Nếu tốc độ đọc của bạn không tăng gấp đôi, chỉ cần gửi email cho chúng tôi trước lúc đó và chúng tôi sẽ hủy khoản thu. Nhưng bạn phải tham dự đầy đủ để đủ điều kiện.” _**hoặc**_ “Bạn có thể trả luôn $97 ngay bây giờ, và nhận quà tặng kèm miễn phí là toàn bộ bản ghi hình — thứ không được bán ở bất cứ đâu khác.”
+
+Tôi chọn phương án đầu tiên. Tôi muốn tận mắt thấy tốc độ đọc của mình tăng gấp đôi trước khi trả bất kỳ đồng nào. Suốt buổi đào tạo, tôi cứ đinh ninh anh ta sẽ chào bán thêm đủ thứ. Nhưng không — anh ta chỉ đơn thuần trao giá trị. Sau hai giờ áp dụng chiến thuật của anh ấy, tốc độ đọc của tôi tăng gấp đôi thật. _Ấn tượng._ Buổi đào tạo giữ đúng lời hứa. Anh ta xứng đáng với $297 đó.
+
+Sau đó, anh ấy giới thiệu cách tôi có thể đọc nhanh hơn nữa qua chương trình huấn luyện tám tuần. Vì đã hài lòng với kết quả, tôi chọn không mua gói `Upsell`. Anh ấy dạy cho tôi một kỹ năng tôi vẫn dùng tới tận hôm nay. Nhưng giá trị thật sự lại nằm ở việc tôi học được một `Attraction Offer` hoàn toàn mới.
+
+### **Mô Tả**
+
+Trong **`Pay Less Now or Pay More Later`**, bạn cho khách hàng hai lựa chọn: trả **đủ giá về sau** HOẶC trả **giá ưu đãi ngay bây giờ**. Chiêu này cực kỳ hiệu quả vì chúng ta loại bỏ _toàn bộ_ rủi ro cho khách hàng. Họ trả sau _và_ chỉ trả nếu họ hài lòng. Thế là nó kết hợp cả lợi ích của trả chậm lẫn cam kết hài lòng. _Ai cũng bán được kiểu này._ Hầu như ai cũng sẵn sàng đồng ý trả sau nếu họ thấy hài lòng. Nhưng một khi họ đã đồng ý trả sau, bạn có thể khiến họ trả _ngay bây giờ_ bằng mức giảm giá đậm và quà tặng kèm giá trị.
+
+Lựa chọn _trả sau_ cho phép bạn quảng cáo là “miễn phí” vì họ có quyền chọn trả tiền hoặc không. Điều này kéo rất nhiều `Leads` tương tác. Nhưng ưu đãi miễn phí này còn kèm một lợi ích cộng thêm — _chúng ta đã lưu được thẻ của họ trên hệ thống._ Nếu họ chọn phương án này rồi ghét sản phẩm, họ có thể hủy bất cứ lúc nào trước khi giao dịch trừ tiền diễn ra.
+
+Ngay khi họ chấp nhận lựa chọn _trả sau_, ta tung ra lời đề nghị tiếp theo là _trả ngay_. Phương án _trả ngay_ mang lại mức giảm 20%–50% cùng nhiều quà tặng kèm giá trị hơn. Và vì đã có sẵn thẻ của họ trên hệ thống, việc thanh toán trở nên vô cùng dễ dàng.
+
+Dù họ chọn _trả ngay_ hay _trả sau_, bạn đều có khách hàng mới và nhiều khả năng đã có lãi. Nhưng để khai thác tối đa `Offer` này, bạn sẽ muốn có thứ khác để bán tiếp. Hãy chuẩn bị sẵn thứ gì đó _nhiều hơn, tốt hơn, mới hơn_ để chào khi đúng thời điểm. Đừng lo, chúng ta sẽ đi sâu vào `Upsell` ở phần kế tiếp.
+
+### **Ví Dụ**
+
+#### **Tìm Thương Vụ Bất Động Sản Đầu Tiên — Workshop 3 Ngày Miễn Phí**
+
+- **Trả sau (`Pay Later`):** $0 cho workshop 3 ngày. Bị tính $500 vào cuối chương trình trừ khi họ hủy.
+- **Trả ngay (`Pay Now`):** $299 cho workshop 3 ngày kèm bản ghi hình, 1 buổi gọi 1–1 với chuyên gia bất động sản giá rẻ được chứng nhận, cùng tài liệu in sẵn (phát tại workshop).
+- **`Upsell`:** $30,000 để dẫn dắt bạn qua mọi bước còn lại nhằm chốt thương vụ đầu tiên trong 6 tháng _cộng thêm_: mẫu văn bản pháp lý, cố vấn thẩm định khoản đầu tư, checklist kiểm định, v.v.
+
+#### **Dịch Vụ Địa Phương: Cắt Tỉa Hàng Rào Miễn Phí**
+
+- **Trả sau (`Pay Later`):** $0 cắt cỏ + tỉa hàng rào, sau đó trả $599.
+- **Trả ngay (`Pay Now`):** $369 cắt cỏ + tỉa hàng rào + xử lý dưỡng cỏ.
+- **`Upsell`:** $199/tháng cho dịch vụ chăm sóc sân cỏ định kỳ.
+
+Nhân viên tới tận nhà, báo giá, đưa cả hai lựa chọn, rồi `Upsell` ngay sau khi hoàn tất công việc.
+
+#### **Sản Phẩm Vật Lý: Dùng Thử Quần Áo 14 Ngày**
+
+- **Trả sau (`Pay Later`)\*:** $0 ngay lúc nhận đồ. Thanh toán $149 sau 14 ngày.
+- **Trả ngay (`Pay Now`):** $97 cho bộ trang phục + một phụ kiện đi kèm.
+- **`Upsell`:** Chiếc váy đi kèm lời mời đăng ký gói hàng tháng để nhận thêm nhiều trang phục tương tự.
+
+_\*Khách hàng phải trả lại sản phẩm trong tình trạng như mới trước kỳ trừ tiền để đủ điều kiện áp dụng cam kết._
+
+### **Lưu Ý Quan Trọng**
+
+**Hứa Một Kết Quả Có/Không Rõ Ràng.** Thứ nhất, biến lời hứa của bạn thành một kết quả “có hoặc không” mạch lạc. Thứ hai, đảm bảo bạn thực hiện được nó trong khung thời gian đã định. Nếu không, họ sẽ yêu cầu hủy thanh toán — hiển nhiên rồi. Ví dụ: nếu bạn hứa giảm đau vai cho khách, hãy bảo họ chấm mức đau từ 1–10 trước khi bạn làm phép màu, rồi hỏi lại điểm số sau đó. Nếu điểm giảm xuống, bạn đã thành công và có thể bán tiếp thứ khác. Giữ lời hứa đơn giản, rõ ràng và đo lường được để tránh những ca hủy vô cớ.
+
+**Thiết Lập Cam Kết Hài Lòng Có Điều Kiện.** _Khách hàng chỉ được hủy khoản thu nếu đủ điều kiện._ Ví dụ: tôi bắt buộc phải có mặt ở buổi học đọc nhanh mới đủ điều kiện hủy phí. Suy cho cùng, họ không thể bảo bạn tệ khi chưa từng thử qua. Hãy nhớ theo dõi các điều kiện cần thiết: chuyên cần, đến đúng lịch hẹn, nộp dữ liệu… Gắn các tiêu chí đó với những hành động giúp khách khai thác tối đa giá trị sản phẩm. Đôi bên cùng thắng.
+
+**Quà Tặng Kèm (`Bonuses`) Cho Phương Án “Trả Ngay”.** Tôi ghét chuyện người ta lặp lại nội dung cũ rồi gọi là mới, nên tôi không làm thế. Tôi đã dành hẳn một chương riêng về quà tặng kèm trong cuốn sách về `Offers` của tôi: _`$100M Offers`_. Bạn có thể tìm đọc sách, hoặc xem video đào tạo miễn phí tại **acquisition.com/training/offers**.
+
+**Tối Ưu Hai Phương Án “Trả Ngay” Và “Trả Sau”.** Nếu quá nhiều người chọn “trả sau”, hãy giảm giá sâu hơn cho “trả ngay”, thêm quà tặng kèm ngon hơn, hoặc làm cả hai. Nếu quá nhiều người chọn “trả ngay”, hãy làm ngược lại.
+
+**Nếu Hơn 10% Nhóm “Trả Sau” Hủy Thanh Toán:** bạn đã hứa quá đà, điều kiện cam kết quá lỏng, hoặc giá quá cao. Lưu ý: dù bạn làm tốt đến đâu, _vẫn sẽ có_ người hủy thanh toán. Không sao cả — cứ tính khoản đó vào chi phí kinh doanh và đi tiếp.
+
+**Cách Này Cũng Hiệu Quả Với Doanh Nghiệp Doanh Thu Định Kỳ.** Bạn chỉ cần cho họ lựa chọn trả mức phí định kỳ cao hơn sau 30 ngày, _hoặc_ trả ít hơn ngay hôm nay để giữ mức giá thấp đó mãi mãi — cộng thêm vài phần quà tặng kèm.
+
+#### **Nếu Bạn Tổ Chức Sự Kiện / Workshop / Thuyết Trình, Hãy Hé Lộ `Offer` Tiếp Theo Từ Sớm**
+
+Giá như chuyên gia đọc nhanh kia nói: _“Ai cũng hỏi khóa chuyên sâu tiếp theo của tôi khi nào mở vì vé hết nhanh lắm. Tới cuối buổi tôi sẽ nói. Nhưng bây giờ hãy tập trung nhé — tôi muốn hoàn thành lời hứa nhân đôi tốc độ đọc cho các bạn trước đã.”_ Bằng cách hé lộ `Offer` tiếp theo sớm hơn, chắc chắn anh ta đã bán được nhiều hơn. Để tôi giải thích:
+
+Tôi từng làm _rất nhiều_ buổi tư vấn dinh dưỡng. Mọi người cứ ngắt lời liên tục để hỏi về thực phẩm bổ sung. Tôi thấy khá phiền. Thế rồi một ngày mệt mỏi, tôi buột miệng: _“Ai cũng muốn biết nên mua thực phẩm bổ sung nào. Mình sẽ tới phần đó — tôi hứa. Nhưng làm ơn tập trung vào phần dinh dưỡng trước đã — nó quan trọng hơn.”_ Vô tình tôi đã ám chỉ rằng ai cũng mua thực phẩm bổ sung _mà chưa hề chào bán._ Và những cái gật đầu hàng loạt cho thấy họ thực sự muốn mua thêm. Tất cả khiến nhiều người rút ví hơn khi tới phần hỏi đáp. Một “sai lầm ngọt ngào” mà tôi luôn lặp lại sau này.
+
+### **Tóm Tắt Ý Chính**
+
+- `Pay Less Now or Pay More Later Offers` cho khách hàng lựa chọn: trả đủ giá sau HOẶC trả giá giảm _kèm_ quà tặng thêm… _nếu trả ngay._
+- Phương án _Trả sau (`Pay Later`)_ là thanh toán chậm kèm cam kết có điều kiện:
+  - Đặt tiêu chí rõ ràng để đủ điều kiện áp dụng cam kết và cách đo lường đơn giản.
+  - Nếu được, gắn tiêu chí với những việc giúp khách nhận được nhiều giá trị nhất từ sản phẩm.
+- Phương án _Trả ngay (`Pay Now`)_ giảm 20%–50% và kèm quà tặng _nếu trả ngay_:
+  - Chỉ chào phương án _trả ngay_ **sau khi** họ đã đồng ý với phương án _trả sau_.
+  - Nếu chọn _trả ngay_, họ nhận giảm giá và quà tặng _thay cho_ cam kết hoàn tiền.
+- Biến lời hứa của bạn thành kết quả dễ theo dõi, khó phủ nhận và có đáp án Có/Không rõ ràng.
+- Nếu hơn 10% hủy thanh toán: bạn đã hứa quá đà, điều kiện cam kết quá lỏng, hoặc giá quá cao.
+  - Ngoài ra, hãy chăm sóc đặc biệt những ai nói họ chưa nhận được đúng thứ đã hứa trước hạn chót hủy.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Pay Less Now Pay More Later` [Không Cần `Opt-in`]**
+
+Đây là một trong những `Offer` sáng tạo nhất tôi từng thấy và sử dụng. Nó đặc biệt hiệu quả với sản phẩm số và dịch vụ ngắn hạn. Hiệu quả đến đáng sợ mà lại khiến khách cảm thấy rất “dễ chịu”. Dạy đội ngũ bán hàng cũng cực kỳ đơn giản. Muốn tìm hiểu sâu hơn, tôi đã làm hẳn một buổi đào tạo miễn phí tại **acquisition.com/training/money**. Quét mã QR dưới đây để truy cập nhanh.
+
+![Mã QR đào tạo miễn phí Pay Less Now Pay More Later](../assets/images/100m-money-models/02-05-qr-70.png)
+
+### **Ưu Đãi Thiện Chí Miễn Phí (`Free Goodwill Offer`)**
+
+_Ai bảo tiền không mua được hạnh phúc là chưa cho đi đủ nhiều._
+
+![Hình vẽ tay tặng sách $100M Money Models](../assets/images/100m-money-models/02-06-01.png)
+
+> _“Tôi bị liệt tứ chi năm 2018 và sống bằng trợ cấp cho tới khi tìm thấy nội dung và sách của anh… Tôi đã kiếm được $50,000 trong 12 tháng tiếp theo với tư cách người làm tự do (`freelancer`).”_ — Danny W.
+
+Tôi có một câu hỏi dành cho bạn…
+
+**Bạn có sẵn lòng giúp một người chưa từng gặp mặt nếu việc đó chẳng tốn của bạn xu nào, nhưng bạn cũng không được ghi công không?**
+
+Thực tế là hầu hết mọi người vẫn đánh giá một cuốn sách qua bìa. Thế nên tôi xin nhờ bạn một việc thay mặt một doanh nhân đang chật vật nào đó mà bạn chưa từng quen: **Hãy giúp người doanh nhân ấy bằng cách để lại một đánh giá cho cuốn sách này. Đánh giá của bạn sẽ giúp…**
+
+**…một chủ doanh nghiệp nhỏ khác như Bill lo được cho cộng đồng của mình. Nguyên văn lời Bill:** _“Tôi mở tiệm pizza đầu năm 2022 ngay sau khi biết tới `$100M Offers`. Doanh số ban đầu chậm, nhưng chúng tôi đã vượt qua! Sau khi đọc `$100M Leads`, chúng tôi triển khai nhiều thứ, như khuyến khích khách quyên góp cho ngân hàng thực phẩm địa phương để có cơ hội trúng pizza miễn phí cả năm. Tôi không đếm nổi bao nhiêu khách mới đã kéo tới sau những hoạt động vì cộng đồng này. Điều đó chứng minh tuyệt đối rằng những kiến thức này hiệu quả với mọi loại hình kinh doanh. Cảm ơn anh!”_
+
+**…một doanh nhân khác như Thomas nuôi sống gia đình. Nguyên văn lời Thomas:** _“Sau mười năm, tôi bị sa thải khỏi công việc hành chính 9–5. Rồi tôi tìm thấy sách của anh và mở công ty du lịch ở Colorado. Hai năm sau, chúng tôi đã có 5 nhân viên! Tôi thực sự mang đúng những gì mình học được ra xây ước mơ. Giờ vợ con tôi hạnh phúc hơn bao giờ hết.”_
+
+**…một nhân sự khác như nhân viên của Miguel có công việc ý nghĩa hơn. Nguyên văn lời Miguel:** _“Tôi được tặng cuốn sách này và quyết định chuyền tay cho sáu nhân viên của mình. Từ đó doanh nghiệp chúng tôi lột xác ngoạn mục và tiếp tục tăng trưởng hàng tháng. Chưa hết, tôi còn tặng cả cho các huấn luyện viên cộng tác độc lập nữa. Cảm ơn anh.”_
+
+![Biểu tượng đánh giá 5 sao](../assets/images/100m-money-models/02-06-02.png)
+
+**Đánh giá của bạn sẽ giúp… một doanh nhân khác như Simon đổi đời. Nguyên văn lời Simon:** _“Tôi chỉ là một gã bình thường ở Đức và không thể kiếm nổi lấy một khách hàng. Rồi tôi mua `$100M Leads`. Đọc xong chương `Cold Outreach`, tôi bắt đầu áp dụng Quy tắc Số 100 (`Rule of 100`). Tôi chỉ mong chắc được 1–2 khách… Nhưng rồi… tôi đặt được 8 cuộc hẹn trong 7 ngày… chốt 4 người và kiếm được €500 đầu tiên từ một khách. Đã 3 tháng trôi qua và sự nghiệp của tôi chưa bao giờ tốt hơn. Sách của anh là cuốn duy nhất tôi cần. Tôi giới thiệu nó cho tất cả mọi người!!”_
+
+**…một doanh nhân khác như Alex thoát khỏi hố sâu. Nguyên văn lời Alex:** _“Tôi dọn về sống chung với bạn gái khi kiếm chưa nổi $1,000/tháng. Tôi mua `$100M Leads` và chúng tôi áp dụng TẤT CẢ. 3 tuần sau chúng tôi ký được một khách hơn $2,000/tháng. Rồi thêm ba khách nữa! Tôi nợ anh NHIỀU HƠN rất nhiều so với giá tiền mấy cuốn sách đó.”_
+
+**Đánh giá của bạn sẽ giúp… một doanh nhân khác như Mohan rời quê hương và thoát nợ. Nguyên văn lời Mohan:** _“Là một người nhập cư Ấn Độ chật vật tìm đường sang Ireland, tôi kiếm ít đến mức chắc chết trước khi trả hết nợ. Tôi đi dạy kèm thêm bất cứ khi nào có thể. Rồi tôi đọc `$100M Offers` và nghỉ việc 11 ngày sau đó. Vẫn làm công việc cũ nhưng lần này tôi biết cách thiết kế `Offer`. Khách hàng vui vẻ trả tiền. Đôi khi lên tới €1,500 khi tôi tặng thêm vài quà tặng kèm (`Bonuses`). Giờ tôi đã có thu nhập đủ sống và cuối cùng tìm được việc mình yêu thích. Tôi đã chuyển sang Đức và nợ gần như trả sạch. Cảm ơn anh, Alex.”_
+
+**Nếu bạn định để lúc khác mới làm, xin hãy làm ngay bây giờ. Chỉ mất chưa đầy 60 giây để thay đổi cuộc đời ai đó mãi mãi.**
+
+- **Nếu bạn đang nghe trên Audible:** chạm vào dấu ba chấm góc trên bên phải, chọn *rate & review*, rồi để lại vài dòng cảm nhận kèm số sao.
+- **Nếu bạn đang đọc trên Kindle hoặc máy đọc sách:** cuộn xuống cuối sách, vuốt lên và hệ thống sẽ mở khung đánh giá.
+- **Nếu vì lý do nào đó giao diện đã đổi:** bạn cứ lên Amazon (hoặc nơi bạn mua sách) và để lại đánh giá ngay trên trang sách.
+
+Nếu bạn thấy vui khi giúp được một doanh nhân vô danh, bạn chính là kiểu người của tôi. Chào mừng tới `#mozination`. Bạn là người một nhà rồi đấy.
+
+Tôi càng hào hứng hơn nữa khi được giúp bạn kiếm nhiều tiền hơn cả mức bạn từng tưởng tượng. Bạn sẽ mê mẩn những chiến thuật tôi sắp chia sẻ trong các chương tới. Cảm ơn bạn từ tận đáy lòng. Giờ thì quay lại chương trình chính nào.
+
+— Fan lớn nhất của bạn, Alex
+
+![Chữ ký tay của Alex Hormozi](../assets/images/100m-money-models/02-06-03.png)
 
 ---
 
-### **Ví dụ về Upsell Chuyển đổi**
+### **Kết Luận `Attraction Offers`**
 
-**Phòng khám Cơ Xương Khớp:** *Tái kích hoạt khách hàng cũ bằng Chiến dịch "Winback"*
-<u>Đối tượng: Khách hàng đã im hơi lặng tiếng từ 6 tháng trở lên | Sản phẩm: Gói liệu trình mới | Hình thức: Trừ trực tiếp vào đơn hàng đầu.</u>
+_Tin nóng! Tin nóng! Nghe ngay đây!_
 
-Hãy liên hệ lại với các bệnh nhân cũ. Xem lại lịch sử mua hàng của họ và đề xuất áp dụng một phần hoặc toàn bộ số tiền họ từng chi để đổi lấy một liệu trình cao cấp hơn.
+![Biểu tượng nam châm Attraction Offers](../assets/images/100m-money-models/02-06-04.png)
 
-*Ví dụ: "Chào chị Vân, em muốn gửi lại chị một khoản tiền, chị có rảnh một phút không? Tuyệt vời. Em muốn hỏi dạo này lưng chị thế nào rồi? Ồ, nghe vậy em rất tiếc. Dù sao em có một tin vui. Để thay lời cảm ơn, em muốn hoàn lại cho chị 500k dưới dạng điểm tín dụng để đổi lấy một liệu trình giúp chị dứt điểm cơn đau vẹn toàn. Chị có hứng thú không? Tuyệt quá... để em xếp lịch cho chị nhé..."*
+Mục đích của `Attraction Offers` là biến người xa lạ thành khách hàng — theo cách giúp thu nhiều tiền mặt hơn ngay từ đầu. Lý tưởng nhất là ta thu đủ tiền mặt để bù đắp chi phí thu hút khách hàng lẫn chi phí bàn giao sản phẩm _nhiều lần liên tiếp_. Nhờ vậy ta vừa hoàn vốn _vừa_ có tiền kéo khách hàng tiếp theo.
 
-**Nha khoa:** *Giữ chân khách hàng bất mãn của chính bạn bằng Upsell Chuyển đổi*
-<u>Đối tượng: Khách hàng đang bất mãn | Sản phẩm: Gói tẩy trắng răng | Hình thức: Tặng trước 200k tiền tín dụng.</u>
+Tôi đã chỉ cho bạn năm `Attraction Offers` mạnh nhất tôi từng thấy và sử dụng: Hoàn tiền nếu đạt mục tiêu (`Win Your Money Back`), Chương trình tặng quà (`Giveaways`), Ưu đãi mồi nhử (`Decoy Offers`), Mua X tặng Y miễn phí (`Buy X Get Y Free`), và Trả ít hơn ngay bây giờ hoặc trả nhiều hơn sau (`Pay Less Now or Pay More Later`). Lúc này hay lúc khác, tôi đều áp dụng chúng cho mọi doanh nghiệp mình sở hữu. Chúng từng biến $1,000 thành $10,000,000 chỉ trong mười tháng vì mỗi khi thấy có lợi nhuận, _tôi lại liên tục nhân đôi mức đầu tư_. Một `Grand Slam Attraction Offer` sẽ thay đổi doanh nghiệp (và cuộc đời) bạn _mãi mãi_.
 
-Khách hàng trả 200k để cạo vôi răng nhưng cảm thấy răng không trắng hơn. Chúng ta giải thích rằng họ cần đầu tư sâu hơn, sau đó upsell sang gói tẩy trắng răng bao gồm nhiều buổi, bộ kit chăm sóc tại nhà và các lần làm sạch sâu. Bạn đề nghị trừ thẳng 200k tiền cạo vôi răng vào gói tẩy trắng này.
+Sau khi dùng `Attraction Offers`, ta đã có thêm khách hàng. Và giờ khi đã có họ rồi, ta cần đẩy mạnh lợi nhuận 30 ngày đầu bằng cách bán thêm cho họ. Điều này đưa ta tới mảnh ghép tiếp theo của một _`$100M Money Model`_ — **`Upsell Offers`**: _Nên chào bán gì tiếp theo._
 
-**Phần mềm (Software):** *Cứu vớt (*hèm*, cướp)* *khách hàng bất mãn của đối thủ*
-<u>Đối tượng: Khách hàng của đối thủ | Sản phẩm: Hợp đồng dịch vụ | Hình thức: Chuyển đổi chi phí để phá vỡ hợp đồng cũ.</u>
+## **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
 
-Bạn tìm những khách hàng đang bất mãn với đối thủ và quy đổi những khoản thanh toán cũ của họ thành giá trị mua hàng bên bạn. Chuyển phần tiền họ còn nợ bên kia thành số dư để ký một hợp đồng dài hạn hơn với bạn.
+_Bạn có muốn dùng thêm khoai tây chiên không?_ — Câu `Upsell` nổi tiếng của McDonald’s
 
-*Ví dụ: "Chào John, tôi thấy đánh giá tiêu cực của bạn về sản phẩm của họ và tôi rất lấy làm tiếc. Để bù đắp cho bạn, tôi sẽ cấn trừ mọi khoản phí còn lại của bạn bên đó khi bạn chuyển sang dùng bên chúng tôi. Bằng cách này, bạn chẳng mất gì lại còn nhận được giá trị ngay lập tức. Công bằng chứ?"*
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Upsells](../assets/images/100m-money-models/03-01-01.png)
 
-**Hạng thành viên (Membership):** *Phân bổ giao dịch đầu tiên thành nhiều kỳ*
-<u>Đối tượng: Khách hàng hiện tại | Sản phẩm: Thẻ thành viên 12 tháng | Hình thức: Trải đều giao dịch đầu.</u>
+Khi đã có sẵn một `Attraction Offer`, bạn đã có khách hàng và tiền mặt. Nếu làm tốt, bạn cũng đã có lãi rồi. Tuyệt! Giờ ta muốn tối đa hóa lợi nhuận trong 30 ngày đầu. Vậy ta làm gì? Đáp án: kiếm nhiều tiền hơn. Để làm vậy, ta tung ra `Upsell Offers`. Nói gọn lại, `Upsells` chỉ đơn giản là _bất cứ thứ gì ta chào bán tiếp theo._
 
-Khách hàng mua một gói dịch vụ nhỏ hoặc thẻ thành viên ngắn hạn. Ngay khi họ mua, bạn đề nghị quy đổi toàn bộ số tiền đó thành thời gian dài hạn hơn—ví dụ như 12 tháng. Tôi có thể thực hiện thao tác này bất cứ lúc nào, nhưng thích nhất là chốt luôn ngay tại thời điểm đó. Khi đó, bạn lấy chi phí của đơn hàng đầu tiên và rải nó thành khoản giảm giá cho một hợp đồng dài hạn. Ví dụ, đơn hàng đầu 600 USD sẽ trở thành mức giảm giá 50 USD/tháng trong suốt 12 tháng.
+![Biểu tượng Upsells](../assets/images/100m-money-models/03-01-02.png)
 
----
+### **Cách `Upsells` Hoạt Động**
 
-### **Lưu ý quan trọng**
+Khi một `Offer` giải quyết một vấn đề, một vấn đề khác sẽ xuất hiện. Bạn `upsell` giải pháp cho vấn đề mà `Offer` trước vừa làm lộ ra. Vì thế, mọi `Offer` đều mở ra cánh cửa cho một `Upsell`… kể cả bản thân các `Upsell`! Thường thì `Upsells` tạo ra phần lớn lợi nhuận. Chúng quyết định sự thành bại của một `Money Model`. Để tôi cho bạn thấy khác biệt lớn đến mức nào.
 
-**Dùng Ưu đãi Chuyển đổi để thu hút khách hàng mới.** Ví dụ, bạn cho phép khách hàng chuyển đổi một phần hoặc toàn bộ số tiền họ đã trả cho *người khác* thành tiền mua sản phẩm của bạn. Bạn có thể quét thông tin liên hệ từ các bài đánh giá sản phẩm tiêu cực của đối thủ để tìm **Leads**. Thế là xong—một danh sách **Leads** nóng hổi đang cực kỳ cần sản phẩm của bạn. Điểm cộng: Hãy tạo một kênh chuyên để người ta phàn nàn về sản phẩm trong ngành của bạn (ví dụ bất kỳ mạng xã hội nào cho phép để lại bình luận). Sau đó, áp dụng Upsell Chuyển đổi cho toàn bộ số người đó. Quá đỉnh!
+Giả sử một tiệm burger lãi $0.25 trên mỗi chiếc burger giá $2.00. Nếu đó là `Offer` duy nhất họ có, họ phải bán xấp xỉ 10,000 chiếc burger mỗi ngày mới đủ bù chi phí và _tạm_ kiếm sống qua ngày. Chúc may mắn! Nhưng họ còn nhiều `Offer` khác ngoài chiếc burger. Họ hỏi: _“Bạn có muốn thêm khoai tây chiên không?”_ Nếu khách gật đầu, họ lãi thêm $0.75 rồi hỏi tiếp: _“Bạn có muốn nâng thành suất ăn (kèm nước) không?”_ Nếu khách đồng ý, họ lãi _thêm_ $1.75. Lợi nhuận vọt từ $0.25 lên $2.00 — _tăng gấp 8 lần_. Chưa hết, họ còn đưa ra `Upsell` thứ ba: _“Bạn có muốn phóng to suất ăn chỉ thêm $1 không?”_ Thế là lợi nhuận từ $0.25 bèo bọt nhảy lên tới $3.00 — _tăng gấp 11.6 lần._ Và giờ tiệm burger nhỏ bé này mới thực sự có cửa thắng.
 
-**Chạy Upsell Chuyển đổi *trước* khi hoàn tiền (refund).** Mẹo này đã cứu tôi khỏi việc mất vô số khách hàng và tiền bạc. Nếu bạn làm tệ (chuyện này đôi khi vẫn xảy ra), hãy dùng chiêu chuyển đổi để "làm lại từ đầu". Còn nếu họ muốn một thứ khác, hãy chuyển số tiền họ đã mua sang món đồ đó.
+![Sơ đồ Burger, Fries & Soda Method: lợi nhuận tăng gấp 8x và 11.6x](../assets/images/100m-money-models/03-01-03.png)
 
-**Khách hàng cũ vẫn là khách hàng. Hãy Upsell họ.** Liên hệ lại với khách hàng cũ (đã im ắng từ 6 tháng trở lên). Xem họ từng chi bao nhiêu. Quyết định xem bạn sẵn sàng chuyển đổi bao nhiêu tiền. Đưa ra đề nghị. Hãy làm điều này ngay! Tôi gọi đây là các "chiến dịch winback" (tái chinh phục). Tôi từng quay video cá nhân hóa gửi cho 200 khách hàng cũ, tặng họ 4.000 USD tiền tín dụng để quay lại. Khoảng 20% đã chốt đơn. Chỉ một ngày quay video mang về cho chúng tôi thêm khoảng ~1.900.000 USD doanh thu hằng năm. Quá đáng giá!
+Tôi nêu ví dụ cơ bản (và quen thuộc!) này để chỉ ra một điều: `Offer` đầu tiên của bạn _không phải lúc nào cũng_ là nơi tạo ra lợi nhuận. Nói cách khác, _thứ bạn bán nhiều nhất chưa chắc là thứ giúp bạn lãi nhiều nhất._ Bạn kiếm lợi nhuận từ `Offer` thứ hai, thứ ba, và trong trường hợp tiệm burger, là `Offer` thứ tư trở đi. Nếu McDonald’s không `upsell` khoai tây chiên và nước ngọt, đã chẳng có đế chế McDonald’s. Muốn thắng, bạn phải tìm ra phiên bản _“Bạn có muốn dùng thêm khoai tây chiên không?”_ của riêng mình. Nếu bạn không làm, người khác sẽ làm.
 
-**Tạo tính khẩn cấp (Urgency) cho Upsell Chuyển đổi. Chỉ áp dụng một lần duy nhất.** Nếu bạn thích chơi lớn, hãy chốt đơn ngay tại thời điểm bạn đưa ra đề nghị. Một cơ hội chỉ có một lần trong đời khách hàng. *Họ không có thời gian để suy nghĩ.* Và vâng, tôi biết họ có thể không ngờ tới điều đó. Đó chính là mục đích! Bạn muốn tạo sự ngạc nhiên và thích thú. Vậy nên nếu họ muốn khoản tiền tín dụng đó, họ phải chốt *ngay lập tức*. Nếu không, chẳng sao cả. Sau này họ vẫn có thể mua với giá gốc.
+`Upsells` thất bại khi:
 
-**Cách định giá Upsell Chuyển đổi.** Để có lãi từ một ưu đãi giảm giá, bạn phải đảm bảo vẫn còn biên lợi nhuận sau khi trừ đi mức ưu đãi đó. Vì tôi thích có lời, nên tôi luôn đặt giá gói upsell cao gấp ít nhất 4 lần số tiền quy đổi. Nhờ vậy, ngay cả khi tôi trừ toàn bộ giá trị đơn hàng đầu tiên, mức giảm giá tối đa cũng chỉ là 25%. Hãy nhớ các quy tắc giảm giá: Giảm giá sâu hơn sẽ làm giảm biên lợi nhuận trên mỗi đơn, nhưng đổi lại bạn sẽ bán được nhiều hàng hơn.
+- Bạn chào thứ họ không muốn (quá khác biệt hoặc không giải quyết vấn đề của họ).
+- Bạn chào sai thời điểm (trước khi họ gặp phải vấn đề).
+- Bạn chào sai cách (họ không tin bạn).
+- Hoặc kết hợp các lỗi trên.
 
-**Bạn không bắt buộc phải quy đổi toàn bộ số tiền của đơn hàng đầu.** Bạn có thể chọn quy đổi nhiều hay ít tùy ý. Tôi thường quy đổi một khoản vừa đủ để tạo động lực cho họ mua món tiếp theo. Hãy thử nghiệm để tìm ra "điểm ngọt" (sweet spot).
+Tóm lại, `Upsells` thường chào bán:
 
-**Chiêu thức Thẻ quà tặng (Gift Card) "huyền thoại" của tôi.** Bạn có thể dùng Upsell Chuyển đổi làm **Attraction Offer** (Ưu đãi thu hút) cho cả khách hàng mới lẫn khách hàng hiện tại bằng cách bán thẻ quà tặng giảm giá từ 90% trở lên. Ví dụ: Thẻ quà tặng 200 USD bán với giá 20 USD. Giới hạn tối đa 2 thẻ mỗi khách và ra điều kiện: *họ chỉ được dùng để tặng người khác.* Họ sẽ mua làm quà và biếu bạn bè. Điều này biến nó thành một **Holiday Offer** (Ưu đãi dịp lễ) hoàn hảo.
+- **_Nhiều hơn_** thứ họ vừa mua (nghĩ tới số lượng) — _Sao chỉ ăn một chiếc burger khi bạn có thể ăn hai chiếc?_
+- Phiên bản **_tốt hơn_** (nghĩ tới chất lượng) — _Sao phải ăn thịt không rõ loại khi bạn có thể ăn thăn bò hảo hạng?_
+- Thứ **_mới mẻ_** hoặc bổ trợ (nghĩ tới sự khác biệt) — _Bạn có muốn thêm khoai tây chiên và nước ngọt với chiếc burger đó không?_
 
-Khi khách mua thẻ quà tặng, hãy hỏi xem họ muốn tặng ai và có thể giới thiệu giúp bạn không. Sau đó, khi người được tặng ghé qua, hãy áp dụng hình thức quy đổi thẻ quà tặng đó. Hãy làm sao để *giá trị* của thẻ quà tặng chiếm khoảng 20% giá bán của món hàng bạn muốn upsell tiếp theo. Trong ví dụ trên, chúng ta bán thẻ 200 USD với giá 20 USD. Sau đó, áp dụng khoản giá trị 200 USD đó vào một gói sản phẩm có giá từ 1.000 USD trở lên. Khách hàng tự bỏ tiền ra để giới thiệu bạn bè cho bạn. Quá tuyệt vời phải không? Thêm nữa, bạn vẫn kiếm được chút tiền từ những chiếc thẻ quà tặng không bao giờ được sử dụng đến.
+#### **Tôi Dùng 4 Loại `Upsell Offers` Đơn Giản Và Hiệu Quả Đến Tàn Nhẫn:**
 
-### **Tóm tắt ý chính**
+- `The Classic Upsell` (`Upsell` cổ điển)
+- `Menu Upsells` (`Upsell` dạng thực đơn)
+- `Anchor Upsells` (`Upsell` mỏ neo)
+- `Rollover Upsells` (`Upsell` chuyển đổi số dư)
 
-- **Rollover Upsells (Upsell chuyển đổi tín dụng)** cho phép trừ một phần hoặc toàn bộ số tiền khách hàng đã mua trước đó vào gói sản phẩm/dịch vụ tiếp theo của bạn.
+Chỉ cần tinh chỉnh đôi chút, bạn có thể áp dụng chúng vào doanh nghiệp mình ngay hôm nay. **Cảnh báo:** Phần này hiệu quả đến đáng sợ và phải được sử dụng có đạo đức. Nói rồi đấy — giờ thì kiếm tiền thôi nào.
 
-- Các bước thực hiện: Xác định khách hàng mục tiêu, chọn sản phẩm/dịch vụ phù hợp để upsell, và quyết định cách chuyển đổi khoản tín dụng đó.
+#### **QUÀ TẶNG MIỄN PHÍ: `Upsell Offers` [Không Cần `Opt-in`]**
 
-- **Khách hàng mục tiêu (Who to upsell):** Khách hàng cũ, khách hàng không hài lòng (cả của bạn lẫn của đối thủ), và khách hàng hiện tại.
+Muốn tăng lợi nhuận trên mỗi khách hàng, bạn phải bán cho họ nhiều thứ hơn. Biết đúng thời điểm, đúng cách và đúng sản phẩm để bán là chìa khóa. Tôi đã trả giá đủ nhiều khi làm sai. Hy vọng tôi giúp bạn tránh được mấy vết xe đổ đó và làm đúng ngay từ lần đầu. Tôi có làm sẵn video đào tạo bổ sung cho chương này, xem miễn phí tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để vào nhanh.
 
-- **Sản phẩm upsell (What to upsell):** Bán nhiều hơn, bán phiên bản tốt hơn, hoặc một thứ gì đó hoàn toàn mới/khác biệt. Hãy đảm bảo bạn vẫn có lợi nhuận sau khi trừ phần tín dụng.
-
-- **Cách chuyển đổi tín dụng (How to roll credit over):** Trừ theo giá trị mua hàng toàn phần hoặc một phần. Có thể áp dụng ngay từ đầu hoặc chia nhỏ theo thời gian.
-
-- Hãy đặt giá cho gói tiếp theo **cao hơn ít nhất 4 lần** khoản tín dụng. Điều này tương đương với mức ưu đãi 25%.
-
-- Để thúc đẩy khách hàng ra quyết định nhanh hơn, hãy tạo sự khan hiếm (urgency). Biến Rollover Upsell thành ưu đãi chỉ có một lần duy nhất.
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Rollover Upsell**
-
-Đây là chiến lược upsell mà tôi áp dụng thường xuyên nhất. Nó vừa tạo được sự khẩn cấp một cách khéo léo, vừa giữ được thiện cảm (goodwill) với khách hàng. Tôi đã quay một video hướng dẫn kịch bản chi tiết để bạn có thể xem trực tiếp cách tôi làm. Hoàn toàn miễn phí và không cần điền thông tin (opt-in). Hãy xem ngay tại **acquisition.com/training/money**. Tôi có đính kèm mã QR để bạn quét cho nhanh.
+![Mã QR video đào tạo miễn phí về Upsell Offers](../assets/images/100m-money-models/03-01-qr-78.png)
 
 ---
 
-### **Lời kết về Chiến lược Upsell**
+### **`Upsell` Cổ Điển (`The Classic Upsell`)**
 
-_Hãy giải quyết vấn đề của người giàu, họ sẽ trả tiền hào phóng hơn._
+_Bạn Không Thể Có X Mà Thiếu Y!_
 
-Bất cứ khi nào bạn chào bán một thứ _tiếp theo_, đó chính là upsell. Upsells đóng vai trò cốt lõi trong **Money Model (Mô hình kiếm tiền)** giúp bạn thu hồi dòng tiền từ khách hàng _nhanh hơn_. Và nếu **Attraction Offer (Gói ưu đãi thu hút)** của bạn đã dư sức bù đắp chi phí tìm kiếm khách hàng (CAC) và chi phí vận hành—thì _có thêm nhiều tiền chẳng bao giờ là thừa cả._
+![Hình vẽ tay minh họa The Classic Upsell](../assets/images/100m-money-models/03-01-04.png)
 
-Tôi đã chỉ cho bạn 4 chiến lược Upsell mạnh mẽ nhất mà tôi đang dùng: Classic Upsell (Upsell cổ điển), Menu Upsells (Upsell theo thực đơn), Anchor Upsells (Upsell mỏ neo) và Rollover Upsells (Upsell chuyển đổi tín dụng). Chúng là nền tảng cho thành công kinh doanh của tôi. Upsells thay đổi mọi thứ. Nhiều doanh nghiệp từ chỗ đang "đốt tiền" bỗng chuyển sang "in ra tiền" — _chỉ sau một đêm._
+_Mùa hè năm 2016._
 
-Tuy nhiên, như bạn đã biết, kinh doanh không phải lúc nào cũng màu hồng. Sẽ có lúc, _khách hàng nói không._ Điều này dẫn chúng ta đến thành phần tiếp theo của một **$100M Money Model (Mô hình kiếm tiền trăm triệu đô)** — **Downsell Offers (Gói ưu đãi hạ giá/giảm cấp):** _phải làm gì khi họ từ chối..._
+Ông là một đại lý áo khoác lông thú hàng đầu, bậc thầy kinh doanh đời thứ tư, và là người thầy thời thơ ấu của tôi. Chúng tôi ngồi ôn lại chuyện cũ trong một nhà hàng sang trọng đối diện cửa hàng của ông. Gọi món chưa đầy một phút, đĩa cá hồi đã được bưng lên.
+
+“Cậu nghĩ đĩa cá hồi này tốn của nhà hàng bao nhiêu? Ba đô? Thêm vài xu rau trang trí nữa chứ gì? Nhìn thực đơn đi — họ tính tận ba mươi hai đô! Không thể tin nổi… nhưng… ta vẫn trả.” Ông cắn miếng đầu tiên, cười khẽ rồi nói tiếp.
+
+“Nghe bảo cậu bước chân vào thương trường rồi — mừng cho cậu. Hồi cậu còn làm ở cửa hàng tôi thì tôi chẳng bao giờ đoán ra nổi đâu. Hồi đó cậu hơi ngơ ngơ.”
+
+“Biết sao được ạ? Chải liền bảy nghìn chiếc áo khoác lông thú làm não em tan chảy luôn.” Tôi cười đáp: “Ông vẫn kiếm đậm từ vụ đó chứ ạ?”
+
+Một nụ cười ranh mãnh thoáng hiện. “Ừ. Mà chưa hết đâu, con trai tôi mới nghĩ ra một chiêu thiên tài.” Con trai ông sẽ là _chủ đời thứ năm._
+
+“Kể em nghe đi ạ,” tôi hỏi.
+
+“Chúng tôi quảng cáo tặng kèm chụp tai giữ ấm miễn phí khi gửi bảo quản áo khoác. Và nghe này: khi khách tới nhận chụp tai và gửi áo, nó nói: _‘Tuyệt ạ. Bên em sẽ cất bảo quản luôn đôi chụp tai đó với giá $30 nhé. Chắc anh/chị không muốn gửi thêm món gì nữa đâu nhỉ?’_ Và tất nhiên, họ trả lời là không.”
+
+“Khoan đã, tức là bên ông khiến họ trả thêm tiền bảo quản cho chính đôi chụp tai miễn phí bằng cách khiến họ nói ‘không’ á? Đúng là huyền thoại!”
+
+“Bọn tôi á? Khôngggg. Chỉ là luôn sáng tạo thôi… và cái gì hiệu quả thì cứ giữ mà làm.”
+
+***
+
+Mỗi lần nói chuyện kinh doanh, mắt ông lại sáng rực. Dù hồi đó tôi khá vụng về ở cửa hàng, tôi vẫn học được từ ông vô số bài học đi suốt cuộc đời. Tôi kể lại câu chuyện này để tri ân những bài học đó.
+
+### **Mô Tả**
+
+`The Classic Upsell` chào bán giải pháp cho vấn đề tiếp theo của khách hàng _ngay khoảnh khắc_ họ nhận thức được nó. Tôi giải thích `The Classic Upsell` trước tiên vì nó cực kỳ sinh lời, dễ làm và ai cũng áp dụng được. Lý do chính: khách hàng hiện tại _luôn_ có xác suất mua cao hơn người xa lạ. Và nếu canh đúng thời điểm, khách hàng sẽ tự `upsell` chính mình.
+
+`The Classic Upsell` dựa trên việc hiểu vấn đề của khách hàng hơn chính họ. Mà bạn _phải_ hiểu rõ — đó là nghề của bạn cơ mà. Ý tưởng rất đơn giản: `Core Offer` của bạn giải quyết một vấn đề và làm nảy sinh vấn đề tiếp theo. _`Upsell` của bạn lập tức giải quyết vấn đề kế tiếp đó._ Nhờ vậy `Classic Upsell` có cấu trúc “Bạn không thể có X mà thiếu Y”. Giống câu chuyện thuê xe. Không thể thuê xe mà thiếu bảo hiểm. Không thể có xe mà thiếu xăng. Không thể có chuyến đi trọn vẹn mà không trả xe muộn. Tất cả những thứ đó hiện ra rõ mồn một _ngay khi_ khách hoàn tất lần mua đầu tiên.
+
+**Tóm lại:** Nếu một vấn đề xuất hiện và bạn giải quyết được nó ngay lập tức — để đổi lấy tiền — _hãy làm ngay!_
+
+### **Ví Dụ**
+
+#### **Dịch Vụ Rửa Xe Địa Phương**
+
+- **Mua lần đầu:** Rửa xe
+- **`Upsell`:** Phủ bóng bảo vệ (`Sealant`)
+
+_Chẳng ai muốn rửa xe mà thiếu lớp phủ bóng bảo vệ đâu. Tiền nào của nấy, xứng đáng hơn nhiều._
+
+#### **Sản Phẩm Vật Lý**
+
+- **Mua lần đầu:** Xe đạp
+- **`Upsell #1`:** Mũ bảo hiểm
+- **`Upsell #2`:** Đèn xe
+- **`Upsell #3`:** Lốp chống đinh
+
+_Không thể mua xe đạp mà thiếu mũ bảo hiểm!_
+
+#### **Sản Phẩm Số**
+
+- **Mua lần đầu:** Khóa học tập luyện
+- **`Upsell`:** Khóa học dinh dưỡng
+
+_Bạn không thể tập bù cho một chế độ ăn tệ… nên bạn sẽ rất cần khóa học dinh dưỡng của chúng tôi._
+
+### **Lưu Ý Quan Trọng**
+
+**Thực Sự Làm Đi.** Bạn sẽ ngạc nhiên khi thấy có biết bao doanh nghiệp tìm đến tôi mà chỉ bán đúng một thứ. Tôi thường nói thẳng: “Bạn hầu như chưa có một doanh nghiệp — bạn chỉ có phần đầu phễu thôi. Nghĩ xem tiếp theo sẽ bán gì đi.” Vài tháng sau, tôi nghe tin họ tăng doanh thu gấp 5 lần thật chỉ vì họ _thực sự_ tung ra một `Upsell`.
+
+**Chào `Upsell` Lợi Nhuận Cao Hơn Trước.** Nếu tôi có hai sản phẩm mà một cái lãi cao hơn cái kia, tôi luôn chào món lãi cao hơn trước.
+
+**Khiến Họ “Nói Không Để Đồng Ý”.** Tôi luôn kinh ngạc về tần suất ông chủ áo khoác lông thú chốt được đơn nhờ chữ “không”. Ông biết người ta vốn được rèn phản xạ nói “không” khi nghe câu “chắc không cần thêm gì nữa đâu nhỉ?”. Nhưng cách hỏi đó lại biến “không” thành “có”. Khi `upsell`, câu hỏi thực chất mang nghĩa: _Bạn không muốn thêm gì [ngoài thứ tôi vừa chào] nữa đúng không?_ Nghệ thuật bán hàng thông minh. Cứ để những chữ “không” (_thực ra là “có”_) ùn ùn kéo về đi.
+
+**Tạo Bất Ngờ Và Thích Thú (`Surprise And Delight`).** Giả sử bạn có bốn quà tặng kèm (`Bonuses`) để dành thuyết phục những ai còn lưỡng lự. Hãy thêm từng món một. Nếu họ đồng ý trước khi bạn kịp cộng hết, hãy vẫn tặng đủ cả bốn món. Họ sẽ cực kỳ bất ngờ và vui sướng. Thêm nữa, cách đó đảm bảo ai cũng nhận đúng cùng một gói sản phẩm nên về sau không ai thấy thiệt thòi.
+
+**Bán Nhiều Hơn Khi Họ Đang Hào Hứng Mua — Chu Kỳ Mua Sắm Cao Độ (`Hyper Buying Cycle`).** Hầu hết người mua bước vào chu kỳ “mua sắm cao độ” khi quyết định làm một điều mới mẻ. Đó là khoảng thời gian ngắn khi họ hào hứng nhất với dự định sắp tới, và chi một khoản tiền lớn trong thời gian ngắn. Hãy nghĩ tới đám cưới, bắt đầu sở thích mới, sinh con, chuyển nhà, v.v. Nếu doanh nghiệp của bạn phục vụ các bài toán kiểu đó, đừng ngại tung ra `Upsell Offers`. _Đón lấy nó… và tiếp tục đưa ra `Offer`._
+
+**Dùng Quà Tặng Miễn Phí Để Tạo Ra Vấn Đề Cho `Upsell` Giải Quyết.** Quà tặng kèm giải quyết vấn đề — đó là lý do chúng có giá trị. Và theo chu trình vấn đề → giải pháp, chúng cũng làm lộ ra vấn đề mới. `Upsells` giải quyết chính vấn đề mới đó. Đôi chụp tai trong câu chuyện trên tốn nguyên liệu và nhân công, nhưng họ “tặng miễn phí” được bằng cách thu $30 phí bảo quản cho món đồ _khách vừa được tặng không_.
+
+**Tiếp Cận Càng Nhanh, Khách Càng Đánh Giá Cao.** Một thứ trị giá $10,000 nhận về sau luôn kém giá trị hơn $10,000 nhận ngay lúc này. Càng mất lâu để chạm tay vào sản phẩm, giá trị của nó tại khoảnh khắc đó càng thấp. Vậy nên muốn tăng khả năng khách chốt `Upsell`, hãy giao nó sớm nhất có thể. Cộng điểm nếu bạn đặt thẳng vào tay họ trước khi họ kịp gật đầu — trả lại một món đồ bao giờ cũng khó hơn nói “không”.
+
+**Nếu Gộp Nhiều `Upsell`, Hãy Đặt Tên Cho Gói.** Bán một món luôn dễ hơn bán chín món. Khi đóng gói chung lại, bạn chỉ cần “hỏi” một lần nhưng thu được chín lượt bán. Tôi đặt tên gói dựa trên nhóm khách hàng _và/hoặc_ kết quả — ví dụ gói “Kết quả nhanh nhất”, gói “Chuyển đổi”, hay gói “Tối thiểu”. Tất cả đều tăng số `upsell` trên mỗi người. Cuối cùng, bạn có thể “bóc bớt” vài sản phẩm/tính năng ra khỏi gói để làm `Downsell`. Chi tiết sẽ có ở Phần IV: `Downsell Offers`.
+
+**Lồng Ghép `Upsell` Vào Trong Các `Offer` Khác.** Biến thứ bạn muốn `upsell` thành một phần trong cách bạn bàn giao các `Offer` khác, thế là sẽ có nhiều khách mua hơn. Thực đơn của tôi luôn kèm gợi ý thực phẩm bổ sung tùy chọn — nên khi trao đổi dinh dưỡng, khách tự hỏi về thực phẩm bổ sung. Khóa đào tạo bán hàng và Marketing của Gym Launch cũng gợi ý phần mềm tùy chọn — kéo các chủ phòng gym tự mua chúng. Cứ cài món tiếp theo bạn muốn bán vào ngay trong món đầu tiên họ mua.
+
+**Áp Dụng Triệt Để `BAMFAM` (`Book-A-Meeting-From-A-Meeting`).** Càng nhiều lần được `upsell`, bạn càng `upsell` được nhiều người. Càng `upsell` nhiều người, bạn càng kiếm nhiều tiền. Thế nên… hãy kết thúc mọi cuộc hẹn bằng cách đặt lịch cuộc hẹn tiếp theo. Đừng để họ rời đi khi chưa đặt lịch! Như người bạn CEO công ty đại chúng cực ngầu Sharran của tôi vẫn nói: _“Khách hàng phải biết lần tiếp theo gặp lại bạn là khi nào — và để làm gì — trước khi họ rời khỏi chỗ ngồi.”_ Nếu hai bên đồng ý gặp lại, _hãy chốt lý do và thời gian ngay tại đó._
+
+**`Upsell` Nhiều Lần Hết Mức Hợp Lý.** Công ty cho thuê xe có hàng loạt `upsell`. Tiệm burger có hàng loạt `upsell`. Phòng gym của tôi có hàng loạt `upsell`. Gym Launch có hàng loạt `upsell`. Có bao nhiêu vấn đề bạn giải quyết được, hãy chào bấy nhiêu giải pháp. Đừng ngại. Giải quyết được thì cứ đề xuất. Chuyện tệ thứ hai xảy ra là họ nói không. _Chuyện tệ nhất là khi họ sẵn sàng nói có, nhưng bạn chưa từng hỏi._
+
+### **Cách `Upsell` _Nhiều Hơn Cùng Một Loại_**
+
+Nếu bạn có hai lựa chọn và muốn bán một lựa chọn cụ thể, hãy thêm lựa chọn thứ ba để đẩy khách về phía món bạn muốn bán. Rạp chiếu phim làm đúng chiêu này với nước ngọt và bắp rang bơ:
+
+Mức giá Nhỏ – Vừa – Lớn của họ kiểu như sau:
+
+- **A — Nhỏ:** $5
+- **B — Vừa:** $8 _(thay vì mức hợp lý là $7)_
+- **C — Lớn:** $9
+
+**Kết quả:** Nhiều người chọn cỡ Lớn hơn. Ai vốn chọn Nhỏ vẫn chọn Nhỏ. Ai vốn chọn Lớn vẫn chọn Lớn. _Nhưng những người bình thường hay chọn Vừa giờ nhiều khả năng sẽ nhảy lên cỡ Lớn._
+
+Nếu muốn đẩy nhiều người mua cỡ _Vừa_ hơn, bạn định giá như sau:
+
+- **Nhỏ:** $6 _(thay vì mức hợp lý là $5)_
+- **Vừa:** $7
+- **Lớn:** $9
+
+**Kết quả:** Chiêu này `upsell` nhiều người lên cỡ Vừa hơn, vì lúc này _đa số ai định mua Nhỏ sẽ chuyển sang mua Vừa._
+
+![Sơ đồ The Magnetic Middle: điều chỉnh giá cỡ Vừa để đẩy lên cỡ Lớn hoặc từ Nhỏ lên Vừa](../assets/images/100m-money-models/03-01-05.png)
+
+**Tóm lại:** Nếu nhiều khách mua Nhỏ, hãy đẩy họ lên Vừa. Nếu nhiều khách mua Vừa, hãy đẩy họ lên Lớn. Nếu nhiều khách đã mua Lớn, hãy tăng giá _tất cả_.
+
+**`Upsell` Cam Kết, Bảo Hành Và Bảo Hiểm.** Nhiều doanh nghiệp cung cấp cam kết (`guarantees`), bảo hành (`warranties`) và bảo hiểm (`insurance`) cho sản phẩm. Bạn có thể `upsell` tất cả. _Thay vì cho miễn phí, hãy cộng thêm 5%–50% vào giá để đổi lấy cam kết rằng sản phẩm làm đúng những gì bạn nói._ Ví dụ: một xưởng tranh từng miễn phí thay thế các bức chân dung bị hư. Tôi bảo họ thử hỏi khách có trả thêm 10% để có dịch vụ đó không. Giờ đây 30% khách hàng trả tiền cho thứ xưởng tranh từng cho không. Lợi nhuận thuần tuyệt đối!
+
+### **Tóm Tắt**
+
+- `Attraction Offer` của bạn làm lộ ra một vấn đề. `Upsells` (bất cứ thứ gì bạn chào tiếp theo) giải quyết nó.
+- Dùng `The Classic Upsell` cho những vấn đề _tức thời_ lộ ra từ `Offer` trước đó.
+- Hỏi _“Chắc không cần gì thêm nữa đâu nhỉ?”_ khiến khách đồng ý bằng cách nói “không”. Cực kỳ hiệu quả.
+- Tăng tỷ lệ khách chốt `Upsell` bằng cách cho họ tiếp cận sản phẩm càng sớm càng tốt.
+- Tặng quà kèm (`Bonuses`) để tạo ra cơ hội `Upsell` — cách tuyệt vời để kiếm thêm tiền mặt.
+- Để có thêm cơ hội `upsell`, hãy biến `BAMFAM` thành lối sống.
+- Bạn có thể tung ra bao nhiêu `Upsell Offer` tùy thích miễn là còn giải quyết được vấn đề.
+- Bạn chẳng mất gì khi đề nghị giải quyết vấn đề cho ai đó.
+- Nếu hợp với ngành của bạn, hãy tính phí cho cam kết, bảo hành hoặc bảo hiểm thay vì tặng không.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Xem Video Đào Tạo `The Classic Upsell` [Không Cần `Opt-in`]**
+
+`Upsell` đầu tiên ai cũng nên học là `The Classic Upsell`. Có hàng tá mẹo nhỏ tạo nên khác biệt lớn. Tôi đã làm hẳn một video đào tạo để đảm bảo bạn không bỏ lỡ bất kỳ chi tiết nào. Xem miễn phí tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để vào nhanh.
+
+![Mã QR video đào tạo miễn phí The Classic Upsell](../assets/images/100m-money-models/03-01-qr-85.png)
+
+### **`Menu Upsell` (`Upsell` Dạng Thực Đơn)**
+
+_Bạn không cần món đó đâu… bạn cần món này._
+
+![Hình vẽ tay minh họa 4 bước của Menu Upsell](../assets/images/100m-money-models/03-02-01.png)
+
+_Tháng 12 năm 2013._
+
+Khách vẫn đăng ký phòng tập đều đặn như thường lệ, nhưng chẳng ai ngó ngàng tới thực phẩm bổ sung của tôi. Tôi từng đọc ở đâu đó rằng cứ chất đầy kệ là nhiều người mua hơn. Thế là tôi xếp các hộp sản phẩm thẳng tắp trên kệ. Không ăn thua. Tôi lại đọc được rằng cứ giảng giải cho mọi người về khoa học thú vị đằng sau chúng là họ sẽ mua. Cũng chẳng hiệu quả nốt. Lác đác vài hội viên thân thiết mua ủng hộ vì thương tình, nhưng rõ ràng tôi đang làm sai nghiêm trọng. _Sao mình tệ dữ vậy trời?_
+
+Vào một ngày đặc biệt bết bát, tôi tư vấn dinh dưỡng cho mười chín người và chẳng ai mua lấy một món. Thảm hại thực sự. Rồi ca hẹn thứ hai mươi bước vào. Chị ấy đeo túi xách xịn và chiếc nhẫn kim cương to đùng trên tay. _Nếu không bán nổi cho chị này nữa thì dẹp luôn cho rồi._ Nhưng tôi chợt nhớ… _trên kệ đang nằm $5,000 tiền hàng tồn kho — buộc phải tìm ra cách thôi!_
+
+Chúng tôi đi qua phần tư vấn dinh dưỡng và tôi bắt đầu run. Run tới mức quên sạch kịch bản. Thay vì thao thao bất tuyệt về mấy thứ khoa học, tôi buột miệng hỏi thẳng: “Bữa sáng chị có một ly protein shake, chị thích vị sô-cô-la hay va-ni?”
+
+“Em thích vị nào nhất?” chị ấy hỏi lại.
+
+“Sô-cô-la ạ.”
+
+“Tuyệt. Chị lấy một hộp vị đó.”
+
+_Khoan, chuyện gì vừa xảy ra thế? Mình chưa hề nói lời nào về lợi ích hay công dụng. Mình chỉ hỏi chị ấy thích gì… và chị ấy chọn luôn!_ Bắt được tín hiệu, tôi chuyển ngay sang món tiếp theo.
+
+“Chị muốn loại uống trước tập (`pre-workout`) vị kiwi hay dâu chanh?” — rồi tôi sực nhớ câu hỏi ban nãy của chị ấy — “…Em thích vị dâu chanh.”
+
+Chị ấy mỉm cười: “Tuyệt, chị lấy loại đó.”
+
+Tôi vẫn còn sản phẩm khác, nhưng bán được hai món đã là kỷ lục rồi và tôi không muốn làm chị ấy hoảng mà đổi ý. Vẫn còn bước thu tiền. Tôi cầm hợp đồng hội viên vốn đã ghi sẵn thông tin thẻ của chị ấy lên và hỏi: “Chị dùng luôn thẻ đang lưu trên hệ thống nhé?”
+
+“Ừ — được em.”
+
+Sau cuộc trò chuyện đó, tôi chốt liền một mạch hai mươi khách tiếp theo. Cuối ngày, tôi đứng nhìn cái kệ trống trơn không tin nổi vào mắt mình. _Mình biết cách bán thực phẩm bổ sung rồi._
+
+**Bài học rút ra:** Tôi tình cờ va phải hai chiến thuật làm thay đổi hoàn toàn cuộc chơi `upsell` của mình mãi mãi. Thứ nhất, **`A/B Upsell`** — hỏi _họ thích sản phẩm nào hơn_ thay vì hỏi _họ có muốn mua hay không_. Thứ hai, hỏi _họ có muốn dùng thẻ lưu sẵn (`Card On File`) không_ thay vì bắt họ rút thẻ ra lại. Tới tận hôm nay tôi vẫn dùng cả hai.
+
+_Tháng 8 năm 2014._
+
+Lúc này tôi chốt đơn lia lịa. Nhanh gọn lẹ. Chưa phải đơn khủng gì, nhưng bán rất đều tay. Mỗi tháng tôi mở một nhóm thử thách mới, và đều như vắt chanh tôi `upsell` được $5,000 đến $10,000 tiền thực phẩm bổ sung. Quá ổn cho một ngày làm việc!
+
+Nhưng có một hôm tôi gặp một chị khách hỏi không ngừng nghỉ. Chị ấy cứ đòi thêm thông tin mãi: uống thế nào, bao nhiêu viên, khi nào, mấy giờ, lúc đi làm thì sao, ở nhà thì sao, ở phòng tập thì sao. Không dứt ra được. Tôi sắp trễ ca tư vấn tiếp theo rồi. Cuối cùng tôi lật mặt sau tờ giấy nháp, ghi thẳng hướng dẫn từng bước: _Tối uống một viên này. Sau bữa trưa uống hai viên này. Tập xong uống ly này. Vân vân._
+
+Tôi chỉ lại từng dòng vừa ghi rồi hỏi: “Dễ hiểu chứ chị?”
+
+Chị ấy gật đầu: “Cảm ơn em!” rồi cầm tờ giấy rời đi.
+
+Khách hẹn tiếp theo đã nghe lỏm toàn bộ cuộc nói chuyện. Vừa ngồi xuống, chị ấy hỏi ngay: “Em ghi rõ ra cho chị giống chị vừa nãy được không?” Tôi cố nén tiếng thở dài — _nhưng thất bại._ Lại sắp trễ ca sau _nữa rồi._
+
+Dù vậy tôi vẫn làm theo lời chị ấy. Lần này tôi viết hướng dẫn ngay trên phiếu đặt hàng. Cạnh mỗi sản phẩm, tôi ghi liều lượng và thời điểm dùng. Và vì không muốn lùi lịch hẹn thêm mười lăm phút nữa, tôi vào thẳng bước chốt `upsell`.
+
+“Em ghi đủ hướng dẫn của chị ở đây rồi, chị dùng luôn thẻ đang lưu trên hệ thống nhé?” tôi hỏi.
+
+“Ừ, được em.”
+
+_Trời đất ơi._ Chị ấy vừa mua toàn bộ số sản phẩm đó… mà tôi còn chưa hề hỏi chị ấy muốn mua món nào. _Tôi bảo thẳng chị ấy._ Và chị ấy làm theo. Như phép màu.
+
+Từ ngày đó trở đi tôi làm y hệt, và lợi nhuận 30 ngày của tôi phóng vọt lên trời.
+
+**Bài học rút ra:** Hướng dẫn _chi tiết_ và _cá nhân hóa_ giúp `upsell` nhiều người hơn hẳn những gợi ý chung chung mơ hồ. Tôi gọi đây là **`Prescription Upselling`** (`Upsell` kê đơn).
+
+_Tháng 11 năm 2016._
+
+Tới lúc này tôi đã rong ruổi khắp nơi khai trương phòng tập cho các chủ gym khác — bao gồm cả việc bán thực phẩm bổ sung. Tôi bán cho hàng nghìn người. Mỗi ngày gặp 40 đến 50 khách. Hai người mỗi 30 phút. Suốt 12 tiếng liên tục. Riêng tiền lãi từ những buổi “marathon bán thực phẩm bổ sung” đã đủ trả vé máy bay, khách sạn _và_ chi phí quảng cáo. Tôi bán mát tay tới mức thường xuyên cháy hàng. Hôm đó cũng là một ngày như vậy.
+
+Tôi vừa bán cho một chị khách hộp cuối cùng của bốn dòng sản phẩm khác nhau. Gặp cảnh này, thường tôi sẽ chào bất cứ món gì còn sót lại cho người kế tiếp. Nhưng tôi chưa kịp mở lời, chị khách sau đã buột miệng: “Cho chị lấy y hệt bộ của chị vừa nãy được không?” _Ôi thôi rồi._
+
+Tôi đáp: “Xin lỗi chị, em vừa hết sạch món đó rồi. Nhưng nói thật, chị ghé cửa hàng cuối phố mua loại gần giống vậy rẻ hơn khoảng $20 đấy. Không tốt bằng, nhưng dùng tạm tháng đầu vẫn ổn. Được chứ chị?”
+
+“Cảm ơn em nhiều lắm vì đã chỉ giúp chị.” Trông chị ấy biết ơn ra mặt. Cảm giác đó dễ chịu thật. Thế là tôi tiếp tục _gỡ bán_ (`unselling`).
+
+“Món thứ hai này cũng y vậy. Không xịn bằng, nhưng đủ cho chị dùng hết tháng đầu.” Chị ấy vui hẳn lên. Lúc này tôi không dừng lại được nữa — tôi bắt đầu gạch bỏ luôn cả những thứ _đằng nào tôi cũng chẳng định bán cho chị ấy._
+
+“Chị đâu có định tăng cân đúng không?” tôi đùa.
+
+“Trời ơi không đời nào!” chị ấy bật cười.
+
+“Tuyệt. Vậy chị không cần món này đâu,” tôi gạch chéo dòng sữa tăng cân. “À, chị cũng đâu định tăng testosterone đúng không?”
+
+“Không haha. Chắc chắn là không rồi,” chị ấy nói.
+
+“Tuyệt. Vậy món này chị cũng chẳng cần.” Tôi gạch bỏ tiếp. Rồi tôi bắt đầu gợi ý từ những món mình còn trên kệ: “Ok, vậy chị sẽ cần uống hai viên này… ba viên này…” và cứ thế tiếp tục. Chị ấy mê tít _và mua ngay không chút do dự_.
+
+**Bài học rút ra:** Tôi chủ động gạch bỏ những thứ khách không cần, từ đó xây dựng đủ thiện cảm để `upsell` đúng những thứ họ _thực sự cần_. Về sau, tôi thậm chí giữ lại vài sản phẩm trên menu _chỉ để gạch chéo chúng đi!_ Tôi gọi quy trình này là **`Unselling`** (Gỡ bán).
+
+### **Mô Tả**
+
+Trong **`Menu Upsell`**, bạn nói cho khách hàng biết những lựa chọn nào họ không cần; sau đó cho họ biết thứ họ thực sự cần, hỏi sở thích của họ, _và_ chỉ cách dùng để nhận tối đa giá trị. `Menu Upsells` kết hợp tối đa bốn chiến thuật: **Gỡ bán (`Unselling`)**, **`Upsell` kê đơn (`Prescription Upselling`)**, **`A/B Upselling`**, và **Thẻ lưu sẵn (`Card On File`)**.
+
+1. Đầu tiên, tôi gỡ bỏ những thứ khách không cần (`Unsell`).
+2. Thứ hai, tôi kê đơn những thứ họ thực sự cần (`Prescribe`).
+3. Thứ ba, tôi hỏi sở thích của họ giữa **A và B**.
+4. Cuối cùng, tôi giúp việc thanh toán dễ dàng bằng cách hỏi họ có muốn dùng **thẻ lưu sẵn (`Card On File`)** không.
+
+- **Gỡ bán (`Unselling`).** Bạn chỉ rõ khách không cần thứ gì để làm nổi bật thứ họ thực sự cần. Thay vì hỏi **_liệu_** họ có muốn mua không, bạn giải thích **_thứ họ không cần_** để **_khiến họ hào hứng với thứ họ cần._** Món gỡ bỏ thay đổi tùy nhu cầu từng khách. Khi vài lựa chọn phù hợp nhất, cứ gạch chéo phần còn lại. Sau khi chỉ ra thứ họ không cần…
+- **`Upsell` kê đơn (`Prescription Upsell`).** Ta nói rõ thứ họ cần. Chiến thuật này rất hợp khi đưa nhiều lựa chọn gây rối và bạn chỉ có đúng một giải pháp tối ưu cho vấn đề đó. `Prescription Upselling` có hai thành phần quan trọng: một là giải thích nó kết hợp thế nào với những `Offer` họ vừa mua; hai là cá nhân hóa và chỉ dẫn chi tiết cách dùng để đạt giá trị cao nhất. Thay vì hỏi **_liệu_** họ muốn mua không, bạn hướng dẫn **_cách sử dụng_** như thể họ đã mua rồi. Một lần nữa, ta bỏ lựa chọn “không mua” để giảm xác suất từ chối. Và khi tôi đã chỉ rõ họ sẽ dùng mọi thứ ra sao…
+- **`A/B Upsell`.** Ta hỏi sở thích của họ. `A/B Upsells` áp dụng khi _có nhiều `Offer` cùng giải quyết một vấn đề_. Thay vì hỏi khách có muốn mua sản phẩm hay không (có/không), ta hỏi họ **_thích loại nào hơn:_** A hay B. Chọn bên nào cũng dẫn tới một `upsell`. Về bản chất, khi bạn cho người ta lựa chọn không mua, một số sẽ không mua. Nên tôi đổi thành lựa chọn mua một trong hai thứ tương tự nhau. Khi họ đã biết mình lấy món nào và dùng ra sao, tôi gợi ý cách trả tiền nhẹ nhàng nhất…
+- **Thẻ lưu sẵn (`Card On File`).** Trái anh đào đặt trên đỉnh toàn bộ quy trình `upsell` này. Tôi hỏi đúng một câu: “Bạn dùng luôn thẻ đang lưu trên hệ thống nhé?” Thay vì hỏi **_liệu_** họ có muốn trả tiền không, bạn **_nhắc lại_** phương thức thanh toán họ đã dùng sẵn. Điều này giúp nhiều người mua hơn vì giảm hàng loạt “chi phí ẩn” của việc mua sắm: nghĩ xem quẹt thẻ nào, rút ví lấy thẻ, nhớ lại mấy lần tiêu tiền hớ trong quá khứ, sự phiền phức khi đang vội… và còn bao nhiêu rào cản ngầm khác. Chỉ cần nhớ: bạn làm việc mua hàng càng dễ, càng nhiều người mua.
+
+**Tôi mất mười năm mới học được điều này. Mong bạn nhận trọn giá trị đó trong mười phút.**
+
+### **Ví Dụ**
+
+#### **Chuyên Viên Trị Liệu Massage**
+
+- **`Unsell`:** Bên em có massage hệ bạch huyết, nhưng chị đâu đang mang thai hay vừa phẫu thuật xong đúng không ạ? Vậy mình gạch gói đó đi nhé.
+- **`Prescribe`:** Vì vai chị đang đau, bên em sẽ chườm nóng trước, ấn mở các điểm co thắt (`trigger points`), rồi kết thúc bằng vài động tác giãn cơ động.
+- **`A/B`:** Chị muốn làm trước giờ đi làm hay trên đường về nhà tiện hơn ạ?
+- **`Card On File`:** Chị dùng luôn thẻ đang lưu trên hệ thống nhé?
+
+#### **Thức Ăn Cho Chó**
+
+- **`Unsell`:** Anh không cần bao nhỏ này hay dòng cho chó con đâu — chó nhà anh to thế cơ mà! Anh cũng chẳng cần lọ vitamin này vì trong thức ăn có sẵn hết rồi.
+- **`Prescribe`:** Anh sẽ cần cho bé nhai một viên bổ khớp này vào mỗi bữa ăn. Và cứ mỗi 90 ngày, cho bé uống một viên phòng giun tim này. À, nhớ đưa bé quay lại vào tháng sau nhé — để em đặt lịch ngay bây giờ luôn cho anh.
+- **`A/B`:** Chó nhà anh thích vị bò hay vị gà hơn ạ?
+- **`Card On File`:** Anh dùng luôn thẻ đang lưu trên hệ thống nhé?
+
+#### **Sản Phẩm Số (`Digital Product`)**
+
+- **`Unsell`:** Bạn chưa cần mua hết cả tám khóa học đâu. Bạn chỉ cần xử lý X, Y và Z thôi. Thế này nhé: tôi gửi tặng bạn vài tài liệu miễn phí giải quyết gọn X và Y. Rồi bạn chỉ cần đúng một khóa cho vấn đề Z…
+- **`Prescribe`:** Nhưng để xử lý dứt điểm Z, bạn chắc chắn nên học khóa này theo _đúng lộ trình_ này. Bạn dành ra một tiếng mỗi ngày được chứ? Ok — tuyệt. Cách này sẽ ngăn mọi rắc rối Z khác phát sinh về sau.
+- **`A/B`:** Bạn thích được hỗ trợ qua tin nhắn trực tiếp hay điện thoại hơn? Tuyệt. Bạn muốn bắt đầu ngay hôm nay hay thứ Hai?
+- **`Card On File`:** Quá chuẩn. Bạn dùng luôn thẻ đang lưu trên hệ thống nhé?
+
+> **Mẹo chuyên gia:** Áp dụng tinh thần `Card On File` cho lần mua đầu tiên — _“Bạn muốn dùng thẻ nào?”_
+
+### **Lưu Ý Quan Trọng**
+
+**Biến Mọi Thứ Thành Lựa Chọn `A/B`.** Bạn có thể biến _bất cứ thứ gì_ thành một `Offer` dạng A/B. Vài gợi ý nhanh: số lượng (một lọ hay hai lọ?), ngày bắt đầu (ngày mai hay thứ Hai?), hình thức thanh toán (tiền mặt hay thẻ?), hương vị (sô-cô-la hay va-ni?), khung giờ (sáng hay chiều?), định dạng (đọc hay nghe?), tốc độ giao hàng (tiêu chuẩn hay qua đêm?), kích cỡ (nhỏ hay vừa?), màu sắc (đen hay trắng?), chất liệu (giấy hay nhựa?), nhân sự phụ trách (John hay Sara?), kênh liên lạc (gọi hay nhắn tin?). Chỉ cần chút sáng tạo, _bất cứ thứ gì_ cũng thành `A/B Upsell` được.
+
+**Khi Đưa Lựa Chọn `A/B`, Hãy Kèm Một Cú Đẩy Nhẹ (`Nudge`).** Nếu khách hàng chưa rành sản phẩm/dịch vụ của bạn, hãy gợi ý nhẹ cho họ: _“Món này tôi thích nhất”_, _“X thường là lựa chọn an toàn”_, _“rất nhiều người mê loại này”_, _“lớp thứ Ba vắng hơn một chút nếu bạn thích yên tĩnh”_, hoặc _“Amy kèm học sinh cấp ba cực mát tay”_. Những câu ngắn gọn đó giúp chốt đơn trôi chảy hơn hẳn. *(Gợi ý: muốn đẩy món nào đi nhanh hơn, cứ nghiêng gợi ý về món đó.)*
+
+**Nếu Đã Cháy Hàng, Cứ Thu Tiền Trước Và Hẹn Giao Sau.** Về sau tôi học được rằng mình cứ bán bình thường, đặt hàng về rồi thống nhất rõ ngày khách nhận được. Nhờ vậy tôi bán được danh mục đa dạng hơn nhiều mà chẳng cần ôm tồn kho. Nếu hết hàng, hãy cân nhắc thu tiền trước và hẹn lại lịch giao. Bạn sẽ bất ngờ vì độ hiệu quả của nó đấy.
+
+**Nhân Viên Rất Thích `Unselling`.** Nhân viên thường _thích_ cảm giác giúp khách “lách hệ thống” để có lợi nhất. _Cứ để họ làm._ Hãy khuyến khích nhân viên chủ động giúp khách tối ưu theo cách có chủ đích. Nhân viên nắm rõ thông tin nội bộ, nên hãy cho phép họ chỉ khách cách lấy được nhiều giá trị nhất từ những gì bạn bán. Tất cả cùng thắng.
+
+_(Xem sơ đồ “Chiêu `The Economist`” dưới đây để thấy minh họa trực quan.)_
+
+### **Nếu Bạn Có Hai Lựa Chọn Và Muốn Khách Mua Cả Hai**
+
+![Sơ đồ The Economist Play: thêm lựa chọn mồi nhử thứ 3 cùng mức giá để khách chọn gói kết hợp A+B](../assets/images/100m-money-models/03-02-02.png)
+
+Cuối thập niên 1990, tạp chí _The Economist_ bắt đầu mở gói đọc bản điện tử vì ngày càng nhiều người đọc tin trên mạng. Nhưng họ vẫn muốn giữ mảng báo in vốn rất lời. Nghĩ rằng người đọc sẽ mua cả hai, _The Economist_ đưa ra bảng giá:
+
+- **A — Bản điện tử (`Digital`):** $59/năm
+- **B — Bản điện tử + Báo in (`Digital + Print`):** $125/năm
+
+**Kết quả:** Doanh số báo in _lao dốc_ vì khách đổ xô chọn gói rẻ hơn. Hỏng rồi.
+
+Để sửa sai, họ thêm một lựa chọn mồi nhử _có cùng mức giá_ với gói gộp:
+
+- **A — Bản điện tử (`Digital`):** $59/năm
+- **_B — Chỉ Báo in (`Print`): $125/năm_**
+- **C — Bản điện tử + Báo in (`Digital + Print`):** $125/năm
+
+**Kết quả:** Khách hàng chuyển sang chọn phương án **C — Điện tử + Báo in** với giá $125/năm.
+
+**Tóm lại:** Hãy trình bày ba lựa chọn: A, B và C (Cả hai)… nhưng đặt giá của (C) bằng đúng giá của lựa chọn đắt hơn (B). Miễn là bạn định giá sao cho giữ vững biên lợi nhuận, bạn vừa giúp khách dễ quyết định _vừa bán được cả hai_.
+
+### **Tóm Tắt Ý Chính**
+
+`Menu Upsells` phát huy mạnh nhất khi bạn có nhiều `Offer` khác nhau. `Menu Upsells` kết hợp tối đa bốn chiến thuật:
+
+- **`Unselling` (Gỡ bán):** Nói cho khách biết thứ họ không cần.
+- **`Prescribing` (Kê đơn):** Chỉ rõ thứ họ thực sự cần và cách dùng.
+- **`A/B Offer`:** Hỏi họ thích phương án A hay B hơn.
+- **`Card On File`:** Giúp việc mua cực dễ bằng cách hỏi họ có muốn dùng thẻ lưu sẵn trên hệ thống không.
+- Gỡ bỏ những món biên lợi nhuận thấp khi phù hợp sẽ thúc đẩy khách mua các `upsell` có biên lợi nhuận cao hơn.
+- Khuyến khích nhân viên chủ động `unsell` và giúp khách “tối ưu hệ thống” có chủ đích; đẩy nhẹ khách mới về phía lựa chọn hợp lý nhất cho họ.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Xem Đào Tạo `Menu Upsell`**
+
+Tôi hiếm khi ra lệnh. Nhưng hãy làm đi. Xem video này đi. Tôi có thể dạy cả một lớp masterclass chỉ riêng về chiêu `upsell` này — nó đã kiếm cho tôi hàng triệu đô-la. Vậy thôi. Truy cập **acquisition.com/training/money**. Miễn phí 100%, và bạn sẽ không hối tiếc đâu. Quét mã QR dưới đây để vào nhanh.
+
+![Mã QR video đào tạo miễn phí Menu Upsell](../assets/images/100m-money-models/03-02-qr-94.png)
+
+### **`Anchor Upsell` (`Upsell` Mỏ Neo)**
+
+_Điều duy nhất tệ hơn việc chào một `Offer` $1,000 cho người chỉ có ngân sách $100…_
+
+_là chào một `Offer` $100 cho người có ngân sách $1,000._
+
+![Hình vẽ tay minh họa Anchor Upsell: từ cú há hốc mồm (*GASP*) tới cảm giác nhẹ nhõm (*RELIEF*)](../assets/images/100m-money-models/03-03-01.png)
+
+_Năm 2016. Sau khi mở Gym Launch, nhưng trước khi kiếm được tiền._
+
+Suốt năm năm trước đó tôi sống đầu bù tóc rối, quanh năm mặc quần nỉ với áo ba lỗ. Nhưng giờ tôi đã có Gym Launch, và một cậu bạn sành điệu bảo tôi nên ăn vận chuyên nghiệp hơn: “Doanh nhân không mặc áo ba lỗ đâu Alex. Tôi quen chủ một tiệm vest địa phương. Tôi sẽ báo trước anh ấy là cậu qua.” Tôi nghe lời và tới đó.
+
+Tôi dự trù $500 cho một bộ vest — khoản chi lớn vào lúc bấy giờ. Bước vào tiệm, tôi chào hỏi vài câu xã giao. Ông chủ biết trước tôi sẽ tới. _Wow._ Tôi kể mình vừa mở công ty mới và muốn tìm một “bộ vest ra dáng sếp”. Ông đo số đo của tôi rồi lấy hai bộ vest trên giá xuống. Tôi mặc thử bộ đầu tiên.
+
+“Trông thế nào? Cậu thấy sao?”
+
+Tôi mỉm cười. _Thấy ngầu thật._ Như một gã nhà giàu. Rất sướng. Ông nói thêm về vài món phụ kiện nhưng tôi chẳng nghe lọt mấy — lúc đó thấy mình “ngầu quá” rồi (ha!). _Bộ này đỉnh lắm đây._ Nhân lúc ông quay sang trao đổi với nhân viên, tôi lật mác giá lên xem…
+
+… _$16,000._ Mặt tôi đỏ bừng. Trong đầu chỉ nghĩ _bạn mình đã nhờ ông chủ dành thời gian đón tiếp mà mình chẳng mua nổi món nào ở đây._ Tôi kinh hãi thực sự. Tôi cúi gằm mặt cố giấu cơn choáng. Hít sâu một hơi rồi ngẩng lên — thất bại hoàn toàn. Ông đã thấy tôi đỏ mặt.
+
+Lập tức ra tay giải vây, ông hỏi: “Cậu có quan trọng nhà thiết kế lắm không?”
+
+“Không hề ạ.”
+
+Tôi gần như chưa dứt câu, ông chủ đã xoay người khoác ngay bộ vest thứ hai lên vai tôi: “Thử bộ này xem vừa không.”
+
+Tôi nhìn vào gương. _Đẹp đấy._
+
+Rồi tôi cúi nhìn mác giá… _$2,200._
+
+_Không phải $500. Nhưng cũng chẳng phải $16,000._ _Thở phào nhẹ nhõm._
+
+“Vâng. Bộ này ổn đấy. Tôi lấy bộ này.”
+
+Ông nháy mắt gật đầu: “Có ngay thưa sếp.”
+
+Ông chủ bán thêm cho tôi vài đôi tất, khăn cài túi áo và một chiếc sơ mi đi kèm. Tổng cộng thêm $300 nữa. Nhưng sau khi nhìn thấy con số $16,000 ở bộ đầu tiên, _mọi thứ_ đều trông rẻ bèo.
+
+***
+
+Nhìn lại mới thấy, đây đâu phải lần đầu ông chủ làm chiêu này. Ông là một cao thủ thực thụ. Tôi đã chi gấp năm lần ngân sách dự tính mà vẫn thấy ổn. Mãi về sau tôi mới nhận ra ông đã dùng một **neo giá (`Price Anchor`)**.
+
+### **Mô Tả**
+
+Với **`Anchor Upsells`**, bạn chào gói cao cấp đắt nhất trước. Nếu khách hàng sững người há hốc mồm, bạn đưa ra phương án thay thế rẻ hơn nhưng vẫn hoàn toàn đáp ứng nhu cầu.
+
+Về cơ bản, nếu bạn đưa thẳng gói chính (`Main Offer`) ra trước, _một số_ người sẽ mua — hiển nhiên rồi. Nhưng nếu bạn đưa ra bản cao cấp đắt gấp 5–10 lần trước tiên, rất nhiều người sẽ lắc đầu. Rồi khi bạn trình bày gói chính, nó bỗng trông như một _món hời ngon hơn hẳn_. Thế là nhiều người mua hơn. Aha! Đó chính là sức mạnh của `Anchor Upsells`.
+
+`Anchor Upsells` phát huy mạnh nhất khi gói giá thấp hơn vẫn giữ nguyên các _chức năng cốt lõi_ như gói cao cấp. Chẳng hạn, tôi đâu quan tâm thương hiệu nhà thiết kế — tôi chỉ cần một bộ vest đẹp. Nên đặt cạnh bộ $16,000, bộ $2,200 là một _món hời rõ rệt_.
+
+`Anchor Upsells` còn tặng kèm hai lợi ích tuyệt vời. Thứ nhất, khách đã được neo giá luôn chi nhiều hơn mức họ định tiêu ban đầu. Thứ hai, _một số khách vẫn mua luôn gói siêu đắt kia._
+
+Quy trình thực hiện gồm 5 bước:
+
+1. **Đưa ra Mỏ Neo (`Anchor`)** — gói siêu đắt đỏ.
+2. **Đón nhận “Cú Há Hốc Mồm” (`The Gasp`)** — chờ phản ứng choáng giá của khách.
+3. **Ra tay giải vây** — hỏi xem họ có thực sự quan tâm tới _yếu tố làm nên mức giá cao cấp đó_ không.
+4. **Đưa ra gói chính (`Main Offer`)** — để khách thở phào nhẹ nhõm và thấy ngay _món hời tốt hơn_.
+5. **Hỏi cách thanh toán** — _“Bạn muốn dùng thẻ nào?”_
+
+#### **Mẹo Chuyên Gia: Điều Duy Nhất Tệ Hơn Việc Chào `Offer` $1,000 Cho Người Có Ngân Sách $100… Là Chào `Offer` $100 Cho Người Có Ngân Sách $1,000**
+
+Ở tình huống đầu, bạn mất $100. Ở tình huống hai, bạn mất $900. Tôi từng đánh rơi vô số khách hàng và cả núi tiền _chỉ vì_ khách muốn chi nhiều hơn những gì tôi có để bán. Quá phí. Thế nên giờ tôi luôn chuẩn bị sẵn các gói `Premium Upsell`. Chỉ một nhúm nhỏ khách hàng mua chúng, nhưng nhúm nhỏ đó mang lại _lợi nhuận khổng lồ_. Hãy luôn có sẵn gói cao cấp _kể cả khi đa số không mua_. Nhớ nhé: bạn không mất khách vì chào gói cao cấp trước, _nhưng bạn CHẮC CHẮN mất tiền nếu không chào._
+
+### **Ví Dụ**
+
+#### **Dịch Vụ Địa Phương: Chăm Sóc Sân Vườn**
+
+- **`Premium Anchor`:** Có số di động cá nhân của tôi, lớp phủ hữu cơ cao cấp, diệt côn trùng tự nhiên, bảo dưỡng sân hai tuần một lần — **$1,000/tuần**
+- **Gói chính (`Main Offer`):** Có số của đội ngũ tôi, lớp phủ tiêu chuẩn, kiểm soát côn trùng tiêu chuẩn, bảo dưỡng sân hai tuần một lần — **$200/tuần**
+
+#### **Sản Phẩm Vật Lý: Một Bức Tranh**
+
+- **`Premium Anchor`:** Đóng gói siêu bảo vệ + bảo hiểm 20 năm + gói quà sang trọng = **$1,000**
+- **Gói chính (`Main Offer`):** Đóng gói tiêu chuẩn + bảo hiểm 1 năm + nhãn dán = **$200**
+
+#### **Sản Phẩm Số: Bản Tin (`Newsletter`)**
+
+- **`Premium Anchor`:** Toàn bộ số cũ + các số mới + nhận sớm 24 giờ = **$199/tháng**
+- **Gói chính (`Main Offer`):** Chỉ nhận số mới + đúng giờ phát hành = **$19/tháng**
+
+### **Lưu Ý Quan Trọng**
+
+**Nếu Bạn Xem Mỏ Neo Là Đồ Giả, Khách Hàng Cũng Thấy Vậy.** Có người nghe kỹ thuật này xong làm thử, nói lướt qua gói cao cấp cho xong chuyện _rồi kêu nó không hiệu quả_. Làm kiểu đó thì khách chưa bao giờ thực sự cân nhắc gói cao cấp vì bạn đâu thực sự chào bán nó — bạn chỉ _diễn cho đủ thủ tục_. Muốn chiêu này chạy được, bạn phải bán thật và khách phải suy nghĩ thật. Chỉ sau khi họ khựng lại, ngập ngừng hoặc hỏi lựa chọn khác, bạn mới chuyển sang gói tiếp theo.
+
+**Hãy Thiết Kế Một Gói Cao Cấp Mà Bạn Thực Sự Muốn Khách Mua.** Một người bạn của tôi từng loay hoay mãi với chiêu này. Tôi chỉ cần nghe đúng một cuộc gọi là bắt được bệnh: cậu ấy bịa đại ra một gói vớ vẩn mà chính cậu ấy cũng chẳng muốn giao. Chúng tôi chỉnh lại thành một gói mà cậu ấy _thực sự_ vui vẻ thực thi nếu khách chịu chi… và khách mua thật. _Lợi nhuận tăng gấp ba lần._ Hãy trình bày gói cao cấp như thể bạn _thực sự muốn_ họ chọn nó. Khi bạn làm thế, sẽ có người mua. Mà nếu họ không mua, bạn vẫn neo giá thành công.
+
+**Một Mỏ Neo Chuẩn Phải Tạo Ra “Cú Há Hốc Mồm” (`The Gasp`).** Khi bạn làm `Anchor Upsell` đúng cách, khách hàng sẽ thoáng giật mình hoảng nhẹ. Tôi gọi đó là “Cú Há Hốc Mồm”. Ngày trước mỗi lần khách phản ứng vậy là tôi căng thẳng lắm. Nhưng rồi tôi nhận ra một sự thật lớn: khách càng há hốc mồm mạnh, về sau họ mua càng nhiều.
+
+**Ngay Khi Có Cú Há Hốc Mồm — Hãy Ra Tay Giải Vây.** Trong câu chuyện tiệm vest, tôi đã đứng hình. Ông chủ lập tức giữ thể diện cho tôi bằng câu hỏi tôi có quan tâm nhà thiết kế không. Khi tôi nói không, ông đưa ngay bộ vest thứ hai. Điểm mấu chốt: ông đã lấy sẵn bộ vest giá bằng 1/8 kia ra khỏi kệ từ trước khi tôi kịp phản ứng. Ông _biết trước_ khả năng cao tôi sẽ choáng giá. Còn nếu khách của bạn không hề giật mình? Tức là họ thấy gói cao cấp của bạn hợp lý đấy… cứ hỏi luôn họ có muốn dùng thẻ lưu sẵn trên hệ thống không (ha! Chốt luôn đi!). Chỉ nhớ là đừng tự mình há hốc mồm khi họ gật đầu nhé. Không có gì — bữa nào mời tôi ly bia là được.
+
+**Muốn Nhiều Người Mua Gói Chính Hơn, Hãy Biến Nó Thành Món Hời Rõ Rệt.** Chỉ cần thay đổi vài tính năng từ gói cao cấp để tạo ra gói chính. Mọi `Offer` đều có nhiều tính năng; có cái quan trọng hơn cái khác. Hãy giữ nguyên các tính năng cốt lõi. Ít người quan tâm tới tính năng phụ hơn, _nên hãy cắt hoặc đổi phần đó_. Nhờ vậy khách hàng vẫn nhận đủ tính năng cốt lõi với _mức giá hời hơn hẳn_. Đa số chỉ cần một bộ vest đẹp; chỉ số ít cần vest hàng hiệu xa xỉ. Bộ vest là tính năng chính; chất liệu hiếm hay tên nhà thiết kế là tính năng phụ. Sau khi đã neo giá, chào toàn bộ tính năng chính chỉ với 1/5 mức giá sẽ biến gói chính thành _món hời không thể chối từ._
+
+### **Tóm Tắt**
+
+- Nếu bạn đưa ra một `Offer` đắt hơn trước một `Offer` rẻ hơn, số người mua gói rẻ hơn sẽ cao hơn hẳn so với khi bạn chỉ chào độc mỗi gói đó.
+- Đưa mỏ neo (`Anchor`) → Đón cú há hốc mồm → Ra tay giải vây → Trình bày gói chính (`Core Offer` / `Main Offer`) → Chốt thanh toán.
+- Để mỏ neo hiệu quả nhất, hãy định giá gói cao cấp đắt gấp 5–10 lần.
+- Khách đã được neo giá thường chi nhiều hơn dự tính ban đầu.
+- Đừng xem mỏ neo là đồ giả, kẻo khách cũng thấy vậy — vừa mất niềm tin _vừa_ tốn thời gian.
+- Quan trọng: Sẽ có khách hàng mua luôn gói cao cấp.
+- Gói cao cấp đắt tiền mang về lợi nhuận đột biến dù số đơn ít hơn.
+- Gói chính và gói cao cấp phải có cùng các tính năng cốt lõi; gói cao cấp chỉ khác ở các tính năng phụ “xa xỉ”.
+- Sau khi neo giá, chào đầy đủ tính năng chính với mức giá bằng 1/5 khiến gói chính trở thành _món hời lớn_ — nhận “về cơ bản là cùng một thứ” nhưng rẻ hơn _rất nhiều_.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Anchor Upsell`**
+
+Chiêu này có thể giúp bạn tạo ra lợi nhuận khổng lồ chỉ sau một đêm — thực sự thay đổi cuộc chơi. Tôi đã quay thêm một video miễn phí dành riêng cho bạn tại **acquisition.com/training/money**. Quét mã QR dưới đây để truy cập nhanh.
+
+![Mã QR video đào tạo miễn phí Anchor Upsell](../assets/images/100m-money-models/03-03-qr-100.png)
+
+### **`Rollover Upsell` (`Upsell` Chuyển Đổi Số Dư)**
+
+_Chuyển luôn khoản tiền đó sang gói tiếp theo nhé?_
+
+![Hình vẽ tay minh họa Rollover Upsell: khấu trừ đơn trước chia đều trong 12 tháng](../assets/images/100m-money-models/03-04-01.png)
+
+_Tháng 6 năm 2014._
+
+Suốt một năm trước đó, tôi vẫn chạy `Win Your Money Back Offer` (`Attraction Offer #1`) ở phòng gym của mình — một chương trình tập luyện giá $600 mà hội viên có thể lấy lại toàn bộ tiền _nếu đạt mục tiêu_. Chương trình nổ đơn giòn giã. Tôi bán được vô số suất.
+
+Nhưng có một rắc rối. Phòng gym tốt phải có nhiều doanh thu định kỳ. _Còn tôi thì bằng không._ Đa số người thắng giải dùng $600 đó đổi thành ba tháng hội viên. Cũng ổn thôi. Nhưng rồi họ rời bỏ (`churn`) ngay trước kỳ trả tiền túi đầu tiên. Thế là thực chất tôi đang bán gói “mua 6 tuần tặng 3 tháng miễn phí”, xong họ nghỉ luôn. Chẳng ổn chút nào.
+
+Gói $600 kia là nguồn thu _duy nhất_ của tôi. Nên dù kéo cả đống người bước qua cửa, doanh thu mỗi đầu tháng của tôi vẫn quay về con số không tròn trĩnh. Áp lực khủng khiếp. Tôi buộc phải tìm cách tốt hơn để tăng lợi nhuận.
+
+Đúng lúc đó, cậu bạn Justin của tôi đăng bài khoe vừa cộng _thêm_ một trăm hội viên nữa vào doanh thu định kỳ. Cậu ấy cũng kéo khách bằng `Win Your Money Back Offer`. Nhưng có một điểm khác biệt: khách của tôi bỏ đi, còn _khách của cậu ấy cứ tiếp tục mua thêm mãi._ Thế là tôi tự mời mình sang chỗ cậu ấy “do thám”. Justin thoải mái nhận lời. Tôi ở đó hai ngày. Hai đứa vận hành vài khâu hơi khác nhau, nhưng chẳng có điểm nào đủ giải thích vì sao cậu ấy làm _tốt hơn tôi xa đến vậy_.
+
+“Bên ông có nhiều người thắng lại tiền không?”
+
+“Nhiều chứ,” cậu ấy đáp.
+
+“Thế ông xoay xở kiểu gì với đống thời gian tập miễn phí phải tặng cho họ?”
+
+“Thời gian miễn phí á? Ha! Tôi chỉ _chuyển đổi_ (`roll over`) khoản tiền thưởng đó sang gói hội viên một năm thôi.”
+
+“Cái gì cơ?”
+
+“Ừ — phải làm vậy để rải khoản tiền đó ra theo thời gian chứ.”
+
+“Rải tiền ra? Ông nói cái gì thế?”
+
+“Nói thật đấy à? Đừng bảo là… ông tặng hết ngay từ đầu nhé?” Chẳng đợi tôi trả lời, cậu ấy nói tiếp: “Bên tôi chỉ giảm $50 mỗi tháng suốt một năm thôi.”
+
+“Tức là dù họ đã thắng lại tiền, _họ vẫn bắt đầu trả phí ngay lập tức á?_”
+
+“Tất nhiên rồi. Tôi đâu muốn khách không trả tiền. Doanh nghiệp kiểu gì mà lại không có khách hàng trả tiền chứ??” Cậu ấy bật cười. “Họ vẫn lấy lại đủ tiền của mình… chỉ là rải ra trong một năm thôi.”
+
+Bùm. Chính là nó. Mắt xích còn thiếu trong `Money Model` của tôi đây rồi.
+
+***
+
+Chỉ _một_ chiêu này thôi — **`Rollover Upsell`** — đã thay đổi cuộc đời tôi, cuộc đời hàng nghìn chủ phòng gym và cả khách hàng của chúng tôi. `Rollover Upsell` thay đổi _tất cả_.
+
+Giờ đây, thay vì ngồi _hy vọng_ khách chịu chi tiền lần nữa, tôi chuyển thẳng chi phí của món họ vừa mua _sang gói tiếp theo._ Và khi ghép với những `Offer` đắt hơn, nó đẩy lợi nhuận 30 ngày tăng vọt.
+
+Dù tôi học được `Rollover Upsell` từ bối cảnh đó, bạn chẳng cần chạy `Win Your Money Back` mới dùng được nó. Bạn có thể **`Rollover Upsell` cho _bất kỳ ai, với bất kỳ thứ gì_.** (Thậm chí là cả những món họ từng mua ở chỗ khác… mwahaha).
+
+### **Mô Tả**
+
+**`Rollover Upsells`** khấu trừ một phần hoặc toàn bộ các giao dịch trước đó của khách hàng sang `Offer` tiếp theo của bạn. Theo kinh nghiệm của tôi, chiêu này khiến _nhiều người hơn hẳn_ đồng ý mua. Một khi biết mình sẵn sàng khấu trừ bao nhiêu, tôi xác định ba thứ: _`upsell` cho ai_, _`upsell` cái gì_, và _chuyển đổi khoản tín dụng đó như thế nào_.
+
+**Về đối tượng (_ai_):** Tôi dùng `Rollover Upsells` trong bốn tình huống:
+
+1. Kéo lại những khách hàng cũ đã rời đi từ lâu.
+2. Giữ chân những khách đang không hài lòng như một phương án tốt hơn hoàn tiền.
+3. “Giải cứu” những khách đang không hài lòng của _đối thủ_.
+4. `Upsell` khách hàng thông thường hiện tại.
+
+**Về sản phẩm (_cái gì_):** Hãy nhớ bạn có thể `upsell` _nhiều hơn thứ họ vừa nhận_, _một phiên bản tốt hơn_, hoặc _một thứ mới mẻ khác biệt_. Muốn có lãi: hãy chuyển khoản tín dụng đó sang một gói đắt tiền hơn.
+
+**Về cách thức (_như thế nào_):** Bạn có thể trừ toàn bộ hoặc một phần ngay từ đầu, hoặc rải đều theo thời gian.
+
+### **Ví Dụ Về `Rollover Upsells`**
+
+#### **Phòng Khám Nắn Chỉnh Cột Sống (`Chiropractor`): _Kéo Lại Bệnh Nhân Cũ Bằng Chiến Dịch “Winback”_**
+
+- **Đối tượng:** Khách đã 6 tháng chưa quay lại | **Sản phẩm:** Phác đồ mới | **Cách trừ:** Trừ ngay từ đầu.
+
+Liên hệ lại với bệnh nhân cũ, xem lịch sử chi tiêu của họ, rồi đề nghị khấu trừ một phần hoặc toàn bộ khoản họ từng trả sang một gói đắt hơn gói cũ.
+
+> _Ví dụ: “Chào cô Banks, cháu gọi để hoàn lại tiền cho cô đây, cô có tiện nghe máy một phút không ạ? Tuyệt quá. Cháu muốn hỏi thăm lưng cô dạo này sao rồi? Ồ, tiếc quá ạ. Nhưng cháu có tin vui đây: thay lời cảm ơn, cháu muốn hoàn lại $500 cô từng chi dưới dạng tín dụng để chuyển sang liệu trình giúp cô hết đau lưng dứt điểm. Cô có quan tâm không ạ? Tuyệt… để cháu xếp lịch mời cô qua nhé…”_
+
+#### **Nha Khoa: _Giữ Lại Khách Đang Chưa Hài Lòng Bằng `Rollover Upsell`_**
+
+- **Đối tượng:** Khách chưa hài lòng | **Sản phẩm:** Gói tẩy trắng răng | **Cách trừ:** Trừ thẳng $200 ngay từ đầu.
+
+Khách trả $200 lấy cao răng nhưng thấy răng chưa trắng hơn. Ta giải thích muốn trắng hơn thì cần liệu trình chuyên sâu hơn, rồi `upsell` sang gói tẩy trắng gồm nhiều buổi tại phòng khám, bộ khay tại nhà và các lần làm sạch sâu — đồng thời khấu trừ trọn $200 tiền lấy cao răng vào gói tẩy trắng đó.
+
+#### **Phần Mềm (`Software`): _Giải Cứu (Khụ… Cuỗm Luôn) Khách Bất Mãn Của Đối Thủ_**
+
+- **Đối tượng:** Khách hàng của đối thủ | **Sản phẩm:** Hợp đồng dịch vụ | **Cách trừ:** Cấn trừ chi phí hủy hợp đồng cũ.
+
+Bạn tìm những khách đang bất mãn với đối thủ và khấu trừ khoản họ đã trả (hoặc còn kẹt) bên kia sang hợp đồng mới dài hạn hơn với bạn.
+
+> _Ví dụ: “Chào John, tôi vừa đọc đánh giá 1 sao của anh về sản phẩm bên kia và thấy bức xúc thay cho anh. Để bù đắp, tôi sẽ khấu trừ toàn bộ các kỳ thanh toán anh còn vướng bên họ khi anh chuyển sang bên tôi. Như vậy anh chẳng mất đồng nào mà bắt đầu nhận kết quả ngay từ bây giờ. Hợp lý chứ?”_
+
+#### **Gói Hội Viên (`Membership`): _Rải Đều Giao Dịch Đầu Tiên Theo Kỳ Hạn_**
+
+- **Đối tượng:** Khách hàng hiện tại | **Sản phẩm:** Gói hội viên 12 tháng | **Cách trừ:** Rải đều đơn đầu tiên.
+
+Khách mua một gói dịch vụ nhỏ hoặc hội viên ngắn hạn. Ngay lúc họ vừa mua (hoặc bất cứ lúc nào sau đó — dù tôi thích làm ngay lập tức nhất), bạn đề nghị khấu trừ toàn bộ khoản đó sang gói dài hạn hơn như 12 tháng. Chi phí đơn đầu được chia thành mức giảm hàng tháng suốt hợp đồng dài hạn: ví dụ đơn đầu $600 biến thành mức giảm $50/tháng trong 12 tháng.
+
+### **Lưu Ý Quan Trọng**
+
+**Dùng `Rollover Offers` Để Thu Hút Khách Mới.** Bạn khấu trừ một phần hoặc toàn bộ tiền khách đã trả cho bên khác _sang sản phẩm của mình._ Bạn có thể tìm `Leads` bằng cách thu thập thông tin liên hệ từ các đánh giá tiêu cực công khai về sản phẩm đối thủ. Thế là có ngay một danh sách `Leads` nóng bỏng đang cần đúng thứ bạn bán. Mẹo cộng thêm: tự tạo một kênh để người ta vào than phiền về các sản phẩm trong ngành của bạn (bất kỳ kênh truyền thông nào cho để lại bình luận), rồi `Rollover Upsell` toàn bộ nhóm đó. Cao tay thực sự.
+
+**Chạy `Rollover Upsell` _Trước Khi_ Hoàn Tiền.** Chiêu này đã giữ lại cho tôi vô số khách hàng và tiền mặt. Nếu bạn lỡ làm chưa tốt (chuyện đôi khi vẫn xảy ra), hãy chuyển đổi số tiền đó để “làm lại cho đàng hoàng”. Còn nếu họ muốn thứ khác, hãy khấu trừ khoản tiền họ đã trả sang món đó.
+
+**Khách Cũ Vẫn Là Khách. Hãy `Upsell` Họ.** Liên hệ lại nhóm khách cũ (trên 6 tháng chưa mua lại). Xem trước đây họ đã chi bao nhiêu, quyết định mức bạn sẵn sàng khấu trừ rồi gửi lời mời. Hãy làm thật đi! Tôi gọi đây là các “chiến dịch `winback`”. Tôi từng quay video cá nhân hóa cho 200 khách hàng cũ, tặng mỗi người $4,000 tín dụng để quay lại. Khoảng 20% đồng ý. Chỉ một ngày ngồi quay video đã mang về thêm xấp xỉ $1,900,000 doanh thu hàng năm. Quá xứng đáng.
+
+**Thêm Tính Cấp Bách (`Urgency`) — Biến Nó Thành Cơ Hội Duy Nhất Một Lần.** Nếu muốn mạnh tay hơn, hãy quy định khoảnh khắc bạn đưa ra `Offer` cũng là cơ hội duy nhất để nhận nó — ưu đãi một lần trong suốt vòng đời khách hàng. _Không có chuyện về nhà ngủ một giấc suy nghĩ._ Đúng là họ không ngờ tới — và đó chính là mục đích! Bạn muốn tạo bất ngờ và hào hứng. Muốn nhận khoản tín dụng đó thì chốt _ngay bây giờ_; còn không cũng chẳng sao, về sau họ vẫn mua được với giá gốc.
+
+**Cách Định Giá `Rollover Upsell`.** Muốn có lãi trên một gói giảm giá, sau khi trừ ưu đãi bạn vẫn phải còn biên lợi nhuận. Vì tôi thích có lãi, tôi luôn định giá gói `upsell` cao gấp ít nhất **4 lần** khoản tín dụng chuyển đổi. Nhờ vậy, kể cả khi trừ 100% giá trị đơn đầu, mức giảm tối đa cũng chỉ là **25%**. Hãy nhớ quy luật giảm giá: giảm càng sâu thì lãi trên mỗi đơn càng mỏng, đổi lại số đơn chốt được càng nhiều.
+
+**Không Bắt Buộc Phải Khấu Trừ Toàn Bộ Đơn Đầu Tiên.** Bạn muốn chuyển sang bao nhiêu tùy ý. Tôi chọn con số đủ sức tạo động lực để họ mua gói tiếp theo. Hãy thử nghiệm để tìm ra điểm cân bằng tối ưu.
+
+![Sơ đồ Gift Card Play: bán thẻ quà tặng $200 với giá $20 (giảm 90%), giới hạn 2 thẻ và chỉ dùng để tặng bạn bè](../assets/images/100m-money-models/03-04-02.png)
+
+**Chiêu Thẻ Quà Tặng (`Gift Card Play`) “Trứ Danh” Của Tôi.** Bạn có thể biến `Rollover Upsell` thành một `Attraction Offer` cho cả khách mới _lẫn_ khách hiện tại bằng cách bán thẻ quà tặng giảm từ 90% trở lên — ví dụ thẻ quà tặng $200 bán giá $20. Giới hạn tối đa hai thẻ mỗi khách kèm điều kiện _chỉ được dùng để tặng người khác_. Họ sẽ mua làm quà tặng bạn bè — cực kỳ hợp làm `Offer` dịp lễ Tết.
+
+Khi khách mua thẻ quà tặng, hỏi xem họ định tặng ai và nhờ họ kết nối giới thiệu trước. Rồi khi người bạn đó ghé tới, hãy `roll over` chiếc thẻ quà tặng kia vào gói tiếp theo. Đặt _mệnh giá_ thẻ quà tặng bằng 20% giá bán gói bạn định chào tiếp. Trong ví dụ này, ta bán thẻ $200 với giá $20, rồi khấu trừ $200 đó vào một `Offer` có giá tối thiểu $1,000. Khách hàng trả tiền cho bạn để được giới thiệu bạn bè tới mua hàng của bạn. Quá tuyệt. Chưa kể bạn còn bỏ túi thêm tiền lẻ từ những thẻ quà tặng không bao giờ được dùng tới.
+
+### **Tóm Tắt Ý Chính**
+
+- `Rollover Upsells` khấu trừ một phần hoặc toàn bộ giao dịch trước của khách sang `Offer` tiếp theo.
+- Để triển khai `Rollover Upsells`, xác định rõ: `upsell` cho ai, `upsell` cái gì, và chuyển khoản tín dụng ra sao.
+- **Cho ai:** khách cũ, khách đang không hài lòng, khách bất mãn của đối thủ, và khách hiện tại.
+- **Cái gì:** nhiều hơn thứ vừa mua, phiên bản tốt hơn, hoặc thứ mới/khác biệt — miễn vẫn có lãi sau khi trừ tín dụng.
+- **Như thế nào:** khấu trừ toàn phần hoặc một phần; trừ ngay từ đầu hoặc rải đều theo kỳ hạn.
+- Định giá `Offer` tiếp theo cao gấp _ít nhất_ 4 lần khoản tín dụng (tương đương mức giảm tối đa 25%).
+- Để tăng tỷ lệ chốt, hãy gắn tính cấp bách (`Urgency`) — biến `Rollover Upsell` thành ưu đãi chỉ xuất hiện đúng một lần.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Rollover Upsell`**
+
+Đây là chiêu `upsell` tôi dùng thường xuyên nhất vì nó vừa có tính cấp bách tinh tế vừa tạo thiện cảm lớn. Tôi đã quay sẵn một video đi qua các mẫu lời thoại để bạn xem trực tiếp cách tôi triển khai. Miễn phí, không cần `opt-in` tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để xem ngay.
+
+![Mã QR video đào tạo miễn phí Rollover Upsell](../assets/images/100m-money-models/03-04-qr-107.png)
 
 ---
 
-# **PHẦN IV: DOWNSELL OFFERS (GÓI ƯU ĐÃI HẠ GIÁ)**
+### **Kết Luận `Upsell Offers`**
 
-_Phải chào bán gì khi khách hàng nói không._
+_Hãy giải quyết vấn đề của người giàu — họ trả hậu hĩnh hơn._
 
-Ở phần trước, chúng ta dùng các Gói Upsell để khuyến khích khách hàng mua thêm nhiều thứ. Nếu làm tốt, chúng ta đã có lợi nhuận. Lại tiến thêm một bước nữa! Tuyệt vời... nhưng nhỡ họ nói không thì sao? → _Chúng ta tiến hành downsell._
+![Biểu tượng mũi tên kết thúc Phần III Upsell Offers](../assets/images/100m-money-models/03-04-03.png)
 
-Downsell là việc tinh chỉnh gói ưu đãi ban đầu để tìm ra giải pháp có giá trị cao nhất **phù hợp với ngân sách của khách hàng**. Do đó, bất kỳ lời đề nghị nào bạn đưa ra sau khi khách hàng từ chối đều được gọi là downsell.
+Bất cứ khi nào bạn chào bán một thứ _tiếp theo_, bạn đang `upsell`. `Upsells` giữ vai trò sống còn trong `Money Models` vì giúp thu nhiều tiền mặt hơn từ khách hàng với tốc độ _nhanh hơn_ hẳn. Và nếu `Attraction Offer` đã bù đắp xong chi phí kéo khách lẫn chi phí cung ứng dịch vụ — thì _thêm tiền mặt chẳng bao giờ là chuyện xấu._
 
-Tôi thường downsell theo hai cách: Thay đổi cách họ thanh toán hoặc thay đổi _<u>những gì họ nhận được</u>_. Về cách thanh toán, tôi cân đối giữa số tiền trả ngay và số tiền trả góp theo thời gian. Về những gì họ nhận được, tôi thay đổi số lượng, chất lượng hoặc đổi sang một sản phẩm/dịch vụ khác.
+Tôi đã chỉ cho bạn bốn `Upsells` mạnh nhất tôi dùng: `The Classic Upsell`, `Menu Upsells`, `Anchor Upsells` và `Rollover Upsells`. Chúng là trụ cột trong thành công kinh doanh của tôi. `Upsells` thay đổi mọi thứ — biến nhiều doanh nghiệp từ cảnh đốt tiền sang in tiền _chỉ sau một đêm_.
 
-Đầu tiên, chúng ta sẽ điểm qua các nguyên tắc downsell của tôi — _chúng áp dụng cho mọi quy trình downsell._ Sau đó, khi đi sâu vào từng gói ưu đãi cụ thể, bạn có thể áp dụng ngay lập tức và downsell mượt mà như một chuyên gia thực thụ.
+Nhưng như bạn biết đấy, thương trường đâu chỉ toàn nắng ấm với cầu vồng. Đôi khi, _người ta vẫn nói không_. Điều đó dẫn chúng ta tới mảnh ghép tiếp theo của một _`$100M Money Model`_ — **`Downsell Offers`**: _phải làm gì khi họ từ chối…_
 
-#### **Cách Downsell "Vào Xe" — Câu chuyện thực tế từ một người bạn.**
+## **Phần IV: `Downsell Offers` (Ưu Đãi Hạ Cấp)**
 
-_“Tôi đang đi mua ô tô và nhân viên bán hàng cố gạ mua thêm bảo hiểm xe hơi. Mức giá ban đầu anh ta đưa ra là 5.000 USD. Tôi nói không. Ngay lập tức, anh ta hạ giá xuống. Tôi lại từ chối lần nữa. Anh ta cứ liên tục giảm giá cho đến khi_ **_chính gói bảo hiểm ban đầu_** _được chào giá 5.000 USD giờ chỉ còn 400 USD! Tôi vẫn từ chối. Lúc đầu tôi từ chối vì nó quá đắt, nhưng đến phút chót tôi từ chối vì không thể tin tưởng nổi gã này. Cảm giác mọi thứ thật mờ ám. Rồi tôi tự hỏi, liệu anh ta có đang lừa mình tiền mua xe luôn không? Lúc đó, tôi chẳng buồn mua xe từ gã này nữa!”_
+_Chào bán gì khi khách hàng nói không._
 
-Nhiều người hạ giá để chốt đơn bằng mọi giá. Nhưng ngay cả khi bạn chốt được đơn này, khách hàng sẽ luôn hoài nghi mọi mức giá bạn đưa ra kể từ thời điểm đó... và họ sẽ kể lại cho bất kỳ ai họ gặp. Bạn đánh đổi niềm tin lấy vài đồng bạc lẻ. Không đáng chút nào.
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Downsells](../assets/images/100m-money-models/04-01-01.png)
 
-**Lưu ý:** Bạn hoàn toàn có thể bán một thứ khác với giá rẻ hơn. Bạn chỉ **không được** bán _cùng một thứ_ với giá rẻ hơn. Nếu nhân viên kia chào bán một gói bảo hiểm _khác_ với mức giá thấp hơn, thay vì giảm giá sốc cho _chính gói bảo hiểm đó_, có lẽ anh ta đã giữ được lòng tin của khách hàng và chốt được đơn hàng.
+Ở phần trước, chúng ta đã dùng `Upsell Offers` để khách hàng mua thêm nhiều thứ hơn. Nếu làm tốt, ta cũng đã có lãi rồi. Lại tiến thêm một bước! Tuyệt vời… nhưng nhỡ họ nói không thì sao? → _Ta `downsell` họ._
+
+`Downselling` là điều chỉnh `Offer` ban đầu để tìm ra giải pháp mang lại giá trị cao nhất _trong tầm ngân sách của khách hàng._ Vì vậy, bất kỳ `Offer` nào bạn đưa ra sau khi ai đó nói “không” đều là một `Downsell`.
+
+Tôi `downsell` theo hai hướng: đổi _cách họ trả tiền_ hoặc đổi **_thứ họ nhận được_**. Về cách trả tiền, tôi cân đối giữa số tiền họ trả ngay bây giờ với số tiền trả dần theo thời gian. Về thứ họ nhận được, tôi điều chỉnh số lượng, chất lượng hoặc đổi sang một phương án khác.
+
+Trước hết, hãy nắm bộ nguyên tắc `downsell` của tôi — _chúng áp dụng cho mọi quy trình `downsell`._ Sau đó, khi đi vào từng loại `Offer` cụ thể, bạn có thể áp dụng ngay và `downsell` mượt như chuyên gia.
+
+### **Cách _Không Nên_ `Downsell` — Câu Chuyện Có Thật Từ Một Người Bạn**
+
+> _“Tôi đi mua ô tô và nhân viên bán hàng cố `upsell` gói bảo hiểm xe. Giá gói bảo hiểm anh ta đưa ra lúc đầu là $5,000. Tôi nói không. Thế là anh ta hạ giá xuống. Tôi lại nói không. Anh ta cứ giảm mãi cho đến khi **đúng gói bảo hiểm ban đầu** giá $5,000 giờ chỉ còn $400! Tôi vẫn nói không. Lúc đầu tôi từ chối vì quá đắt, nhưng đến cuối tôi từ chối vì không còn tin nổi gã này nữa. Cả trải nghiệm mang lại cảm giác mờ ám bẩn thỉu. Rồi tôi tự hỏi: liệu hắn có đang chặt chém mình cả chiếc xe luôn không? Thế là tôi chẳng muốn mua xe từ hắn nữa!”_
+
+Nhiều người hạ giá để ráng chốt một đơn hàng. Nhưng kể cả khi chốt được đơn đó, khách hàng sẽ nghi ngờ mọi mức giá bạn đưa ra từ giây phút ấy trở đi… và kể lại với bất kỳ ai họ gặp. Đánh đổi niềm tin lấy vài đồng bạc lẻ — không đáng chút nào.
+
+**Lưu ý:** Bạn có thể chào bán một thứ _khác_ với giá thấp hơn. Bạn chỉ không được chào _đúng thứ y hệt_ với giá thấp hơn. Giá như cậu nhân viên kia chào một gói bảo hiểm _khác_ rẻ hơn thay vì giảm giá cho _cùng một gói bảo hiểm_, có lẽ cậu ta đã giữ được niềm tin và chốt được đơn.
+
+![Biểu tượng Downsells](../assets/images/100m-money-models/04-01-02.png)
+
+### **Các Nguyên Tắc Của `Downselling`**
+
+**Hãy Nhớ: Họ Nói Không Với `Offer` _Này_, Chứ Không Phải _Mọi_ `Offer`.** Đôi khi (thực ra là rất nhiều khi) khách hàng nói không… _và chuyện đó hoàn toàn bình thường._ Họ từ chối _`Offer` này_ không có nghĩa là họ từ chối _con người bạn_. Bị từ chối thì ai cũng thấy nhói lòng, tôi hiểu. Nhưng hãy nhìn đúng bản chất: đó là cơ hội tìm ra thứ họ thực sự muốn và kiếm lời từ nó. Thay vì rụt đầu vùi xuống cát, hãy đứng vững và đưa ra một `Offer` khác. _“Không” nghĩa là không với món này, chứ không phải không với tất cả._
+
+**`Downsells` Là Sự Trao Đổi (`Trades`).** Khi `downsell`, bạn cùng khách hàng tìm điểm khớp giữa “bớt đi” và “đổi lại”. **Nếu bạn nhượng bộ một thứ, hãy nhận lại một thứ tương xứng.**
+
+**Cá Nhân Hóa, Đừng Gây Áp Lực.** Tìm hiểu xem họ thích gì và không thích gì; rồi tăng phần họ thích, bớt phần họ không cần — _kèm mức giá tương ứng._ Bạn đang cá nhân hóa cho họ. Nếu ai đó từ chối ly nước ngọt cỡ lớn tôi vừa `upsell`, tôi có thể chào cỡ nhỏ, nước ép hoặc cà phê. Hỏi vậy có khiếm nhã không? Hoàn toàn không. Ngược lại, nếu có thể phục vụ họ tốt hơn mà _không hỏi_ mới là thiếu sót.
+
+**Chào Bán Cùng Những Thứ Bạn Đã Có Theo Cách Mới.** Trong thế giới hoàn hảo, bạn có hàng trăm sản phẩm khác nhau để ai cũng mua được gì đó. Trong thế giới thực, bạn giới hạn `downsell` quanh những gì mình sẵn có. Nếu không, bạn sẽ tự ôm khối lượng sản phẩm (và rắc rối) của cả trăm doanh nghiệp — lựa chọn quá ngớ ngẩn. Hãy xem `downselling` đơn giản là hàng trăm cách đóng gói lại những thứ bạn đang có sẵn.
+
+**Đừng Hạ Giá Chỉ Để Chốt Cho Bằng Được.** Thứ nhất, tự dưng hạ giá không phải `downselling`, _mà là giảm giá (`discounting`)_. Nếu ai đó muốn sản phẩm của bạn nhưng không chịu trả đúng giá — thì đành chịu thôi. Đổi lại, bạn _có thể_ cho họ trả ít hơn _bây giờ_ và trả nhiều hơn theo thời gian — tức gói trả góp (`payment plan`). Dù làm gì, tuyệt đối đừng tự ý sửa giá ngay tại bàn chỉ để ráng chốt một người, bởi vì…
+
+**Khách Hàng Luôn Bàn Tán Về Giá.** Cứ thoải mái thử nghiệm giá — lên kế hoạch chào một mức giá cụ thể cho một số lượng khách cụ thể _từ trước_. Chuyện đó khác hẳn việc bỗng dưng tính rẻ hơn ngay trước mặt khách chỉ vì bạn sợ hụt đơn _lúc đó_. Khách hàng nói chuyện với nhau. Nếu họ phát hiện người khác mua y hệt với giá rẻ hơn _“chẳng vì lý do gì”_ — bạn sẽ làm mất lòng tất cả. Với tôi, đó còn là vấn đề đạo đức kinh doanh. Tránh xa nó ra.
+
+### **Tiếp Theo…**
+
+Tôi sử dụng ba quy trình `downsell` đơn giản và hiệu quả đến tàn nhẫn:
+
+1. **`Payment Plan Downsells`** (`Downsell` trả góp — _đổi cách họ trả tiền_)
+2. **`Trial With Penalty`** (Dùng thử kèm điều kiện phạt — _đổi cách họ trả tiền_)
+3. **`Feature Downsells`** (`Downsell` cắt giảm tính năng — _đổi thứ họ nhận được_)
+
+Ba quy trình `downsell` này tiếp tục đẩy lợi nhuận 30 ngày lên cao hơn nữa nhờ chốt thêm hàng loạt đơn mà đáng lẽ khách đã từ chối. Và tôi mê chúng vì chỉ cần tinh chỉnh đôi chút, bạn lắp thẳng vào doanh nghiệp mình và hái quả ngọt ngay hôm nay.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo `Downsell Offers`**
+
+Khách nói không — đừng cuống. Hãy tập trung và biết chắc mình sẽ chào gì tiếp theo. Tôi đã làm sẵn một video đi sâu vào chương này cho bạn, xem miễn phí tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để truy cập nhanh.
+
+![Mã QR video đào tạo miễn phí Downsell Offers](../assets/images/100m-money-models/04-01-qr-112.png)
 
 ---
 
-### **Các Nguyên Tắc Downsell**
+### **`Downsell` Trả Góp (`Payment Plan Downsells`)**
 
-**Hãy nhớ rằng, họ từ chối** **_Gói ưu đãi này_, chứ không phải** **_Tất cả ưu đãi_.** Đôi khi (thậm chí là rất nhiều lần) khách hàng sẽ nói không... _và điều đó hoàn toàn bình thường._ Việc họ từ chối _gói ưu đãi này_ không có nghĩa là họ từ chối _bạn_. Bị từ chối thì ai mà chẳng chạnh lòng, tôi hiểu chứ. Nhưng hãy nhìn nhận nó đúng bản chất — đó là cơ hội để tìm hiểu xem họ thực sự muốn gì và kiếm lợi nhuận từ đó. Thay vì né tránh sự thật, hãy hiên ngang đứng vững và đưa ra một lựa chọn khác. _Nói không với việc này không có nghĩa là từ chối tất cả._
+_Hôm nay bạn có thể đặt trước bao nhiêu?_
 
-**Downsell là một cuộc trao đổi giá trị (Trades).** Khi downsell, bạn cùng khách hàng tìm kiếm sự cân bằng giữa "cho đi" và "nhận lại" cho đến khi khớp lệnh. _<u>Nếu bạn định nhượng bộ điều gì, hãy đổi lại một quyền lợi tương xứng.</u>_
+![Hình vẽ tay minh họa các bậc Payment Plan Downsell](../assets/images/100m-money-models/04-01-03.png)
 
-**Cá nhân hóa, đừng ép buộc.** Hãy tìm hiểu xem khách hàng thích gì và ghét gì. Sau đó, cung cấp nhiều hơn những thứ họ thích và ít đi những thứ họ ghét — _đi kèm mức giá tương ứng._ Đây là quá trình cá nhân hóa. Nếu ai đó từ chối cỡ nước lớn (large) trong phần upsell của tôi, tôi có thể đưa ra các lựa chọn thay thế. Tôi có thể hỏi xem họ muốn cỡ nhỏ, nước ép hay cà phê không? Tôi có đang làm phiền họ không? Hoàn toàn không. Thực tế, nếu tôi có thể phục vụ họ tốt hơn, việc _không đưa ra lựa chọn thay thế_ mới là thiếu sót.
+_Tháng 8 năm 2013._
 
-**Đóng gói những thứ quen thuộc theo cách mới.** Ở một thế giới lý tưởng, bạn có vô vàn sản phẩm để bán cho đến khi ai cũng tìm được món đồ ưng ý. Nhưng trong thực tế, bạn chỉ có thể giới hạn downsell trong những gì bạn đang có sẵn. Bằng không, bạn sẽ tự vẽ ra khối lượng sản phẩm (và rắc rối) khổng lồ tương đương cả trăm doanh nghiệp. Đó là một sự lựa chọn ngớ ngẩn. Vì vậy, hãy xem downsell đơn giản là hàng trăm cách khác nhau để chào bán những gì bạn đã có sẵn trong tay.
+Đó là tháng kinh doanh thực thụ đầu tiên của tôi. Cả gia tài tiết kiệm chỉ còn đúng một tháng tiền thuê mặt bằng… và _tôi chưa từng thuyết phục nổi một người lạ nào đưa tiền cho mình._ Vậy mà giờ tôi phải khiến hàng chục người lạ rút ví trong vài tuần tới — chỉ để giữ đèn phòng tập còn sáng.
 
-**Đừng giảm giá chỉ để ép khách mua.** Trước hết, giảm giá không thực sự được gọi là downsell, đó là _chiết khấu (discount)_. Nếu khách hàng thực sự muốn sản phẩm của bạn nhưng tiếc tiền không chịu trả mức giá đó — thì chịu thua, không có cách nào khác. Mặt khác, bạn _có thể_ đề xuất họ trả ít tiền _ngay lúc này_ và trả phần còn lại theo thời gian — tức là chia nhỏ thanh toán (payment plan). Dù làm gì đi nữa, tuyệt đối đừng thay đổi giá niêm yết chỉ vì muốn chốt đơn nhanh, bởi vì...
+Tuần đầu tiên chỉ lác đác vài đơn. Cứ đà đó là đói tới nơi. Đêm nào tôi cũng gặp ác mộng cảnh vác mặt thất bại trở về nhà. Nghĩ thôi đã không chịu nổi. Tôi rơi vào thế cùng đường.
 
-**Khách hàng luôn bàn tán về giá cả.** Dĩ nhiên, việc test (thử nghiệm) các mức giá là cần thiết. Hãy lên kế hoạch chào bán sản phẩm ở một mức giá cố định, cho một nhóm đối tượng cụ thể, _từ trước_. Việc đó hoàn toàn khác với việc bỗng dưng hạ giá cho ai đó ngay tại thời điểm giao dịch chỉ vì bạn sợ mất hợp đồng. Khách hàng luôn nói chuyện với nhau. Nếu họ phát hiện ra ai đó mua được sản phẩm y hệt với giá rẻ hơn _“chỉ vì lý do ngẫu hứng nào đó”_ — bạn sẽ làm khách hàng phật lòng. Chưa kể, đó còn là vấn đề về đạo đức kinh doanh, ít nhất là đối với quan điểm của tôi. Hãy tránh xa điều này.
+Sáng hôm sau, một `Lead` bước vào và tôi trình bày bài bán hàng quen thuộc. Cô ấy đáp: “Tôi không kham nổi.” Bình thường tới đây là tôi bỏ cuộc. Nhưng tôi _thực sự_ cần tiền. Trong cơn tuyệt vọng, tôi buột miệng: “Ok, thế ngày nào chị nhận lương?”
 
-### **Phần Tiếp Theo…** 
+“Ngày mùng một.”
 
-Tôi sử dụng ba quy trình downsell (bán hạ giá/gói thấp hơn) cực kỳ đơn giản nhưng tàn nhẫn và hiệu quả: 
+“Vậy hôm nay chị đóng trước một nửa, nửa còn lại đóng khi nhận lương nhé.”
 
-Downsell theo Hình thức Trả góp (_cách họ thanh toán_) 
+“Tôi cũng không đủ luôn.”
 
-Dùng thử kèm Điều kiện phạt (_cách họ thanh toán_) 
+“Ok — chị có thực sự muốn tham gia chương trình này không?”
 
-Downsell theo Tính năng (_những gì họ nhận được_) 
+“Có chứ, tôi muốn lắm.”
 
-Các quy trình downsell này sẽ đẩy lợi nhuận 30 ngày của bạn lên một tầm cao mới. Chúng làm được điều đó bằng cách chốt thêm vô số đơn hàng từ những khách hàng suýt nữa đã nói "không". Và tôi cực kỳ thích chúng, bởi vì chỉ với vài tinh chỉnh nhỏ, bạn có thể áp dụng ngay vào doanh nghiệp của mình và gặt hái thành quả ngay hôm nay. 
+“Thế chia làm ba kỳ, hôm nay chị chỉ đặt trước một phần ba thôi thì sao?”
 
-#### **QUÀ TẶNG MIỄN PHÍ: Video Đào tạo về Chiến lược Downsell** 
+“Vẫn không xoay nổi.”
 
-Mọi người sẽ nói "không". Đừng có hoảng loạn. Hãy tập trung. Phải biết rõ bạn chuẩn bị tung ra "vũ khí" gì tiếp theo. Tôi đã quay sẵn một video mổ xẻ chi tiết chương này dành cho bạn. Xem ngay hoàn toàn miễn phí tại acquisition.com/training/money. Tôi đã đính kèm mã QR để bạn quét cho nhanh. 
+“Hmm… Vậy hôm nay chị _có thể_ đóng được bao nhiêu?”
 
+“Nói thật là không đồng nào cả. Nhưng tới mùng một tôi trả trọn gói một lần được.”
 
+Tiền thuê mặt bằng của tôi hạn chót vào mùng năm. _Trúng phóc._ “Nghe ổn đấy. Chị đưa thẻ đây, mùng hai tôi mới quẹt nhé. Được chứ?”
 
+“Được — tuyệt quá!”
 
+Hai tuần sau, tôi quẹt thẻ. _Và thanh toán thành công._ Gói trả góp đầu tiên trong đời tôi — thắng lợi mỹ mãn. Hallelujah.
 
-### **Downsell theo Hình thức Trả góp (Payment Plan Downsells)** 
+***
 
-_Hôm nay anh/chị có thể thanh toán trước bao nhiêu?_ 
+`Payment Plan Downsells` hiệu quả bất kể mác giá có bao nhiêu con số không. Tôi đã kiếm hàng chục triệu đô-la từ chúng và vẫn dùng đến tận hôm nay. Tuy nhiên, trả góp là một canh bạc — bạn phải biết cách chơi. Tôi biết _chính xác_ cách chơi và sẽ chỉ lại toàn bộ cho bạn.
 
+Trả góp là canh bạc vì nó giúp bạn kiếm tiền theo một đường, _nhưng có thể làm bạn mất tiền theo hai đường_. Bạn kiếm nhiều tiền hơn khi kéo thêm được khách mới và họ đóng đủ các kỳ. Bạn kiếm ít tiền đi khi khách hủy giữa chừng trước khi bạn kịp có lãi. Và bạn lỗ nặng nhất khi những người vốn sẵn sàng trả đứt một lần lại chuyển sang trả góp — rồi bỏ ngang từ sớm.
 
+Chương này giúp bạn tối đa hóa khoản thu được và tối thiểu hóa khoản thất thoát từ trả góp. Tôi chỉ đặt cược khi biết chắc mình thắng. Với tấm bản đồ này, bạn cũng vậy.
 
-_Tháng 8 năm 2013._ 
+### **Mô Tả**
 
-Đó là tháng kinh doanh thực chiến đầu tiên của tôi. Trong tài khoản tiết kiệm, tôi chỉ còn đúng tiền thuê nhà cho một tháng duy nhất… và _tôi chưa từng moi được một cắc từ người lạ nào cả._ Giờ đây, tôi buộc phải thuyết phục hàng tá người xa lạ rút ví đưa tiền cho mình trong vài tuần tới—chỉ để duy trì sự sống cho doanh nghiệp. 
+Khi nghe từ “downsell”, đa số nghĩ ngay tới gói nhỏ hơn, chất lượng thấp hơn, rẻ tiền hơn… Cũng hợp lý. Nhưng tôi thích `downsell` bằng cách chào lại _đúng sản phẩm đó_. Nghe hơi điên đúng không, nhưng cứ nghe tôi giải thích đã. Thay vì đổi sang sản phẩm khác, tôi chia nhỏ chi phí bằng cách thu trước một phần và xếp phần còn lại vào lịch thanh toán định kỳ. Tôi gọi đây là **`Payment Plan Downsell`**.
 
-Tuần đầu tiên, tôi chỉ lèo tèo vài đơn. Cứ đà này thì có nước móm sớm. Tôi từng gặp ác mộng về cảnh phải xách gói về quê với hai bàn tay trắng. Nghĩ đến thôi đã thấy nhục nhã không chịu nổi. Tôi bắt đầu túng quẫn. 
+Rất nhiều người từ chối `Offer` vì “đắt quá”. Đôi khi đúng là vậy. Phản xạ quen thuộc của chủ doanh nghiệp và dân bán hàng là lập tức giảm giá hoặc lôi món rẻ hơn ra bán _chỉ để nghe khách gật đầu_. Tuy nhiên, trong một tỷ lệ _khổng lồ_ các trường hợp, “đắt quá” _thực chất có nghĩa là_ “khoản **trả trước ngay lúc này** nặng quá”. Nói cách khác, người ta tưởng giảm giá hiệu quả vì khách trả tổng tiền ít hơn; nhưng bóc sâu thêm một lớp, lý do thật sự là khách phải móc ví ít hơn _ngay tại khoảnh khắc đó._ Nhờ vậy, trả góp gặt trọn cả đôi đường: chốt được nhiều khách hơn vì số tiền chi ngay lúc đó thấp xuống, đồng thời tăng lợi nhuận vì theo thời gian khách vẫn trả đủ giá gốc.
 
-Sáng hôm sau, một khách hàng tiềm năng bước vào và tôi lại diễn bài pitch (thuyết trình bán hàng) quen thuộc của mình. Cô ấy phán luôn: “Tôi không đủ tiền.” Thông thường, đến đây là tôi bỏ cuộc. Nhưng tình thế lúc đó ép tôi phải bám lấy từng xu. Thế là, trong cơn cùng quẫn, tôi buột miệng thốt lên: “Thế khi nào chị nhận lương?” 
+Quy trình `Payment Plan Downsell` của tôi có tối đa **bảy bước**, dịch chuyển dần từ thu nhiều tiền mặt ngay lúc đầu sang thu dần theo thời gian. Khách chốt ở bước nào, tôi dừng ở bước đó:
 
-“Mùng một.” 
+1. Thưởng cho việc trả đứt một lần thay vì phạt việc trả góp
+2. Đề xuất tài trợ qua bên thứ ba (`3rd-party financing`), thẻ tín dụng, hoặc đặt cọc trả dần trước khi nhận hàng (`layaway`)
+3. Đề xuất nửa hôm nay, nửa kỳ sau
+4. Kiểm tra xem họ còn thực sự muốn sản phẩm không
+5. Đề xuất chia làm ba kỳ thanh toán
+6. Đề xuất rải đều các kỳ thanh toán
+7. Đề xuất Dùng thử miễn phí (`Free Trial`)
 
-“Được rồi, thế hôm nay trả trước một nửa, nửa còn lại tính khi chị nhận lương nhé.” 
+Hãy đi lần lượt từng bước.
 
-- “Tôi vẫn không kham nổi.” 
+### **Ví Dụ Quy Trình `Payment Plan Downsell`**
 
-“Thế à—chị có thực sự muốn tham gia chương trình này không?” 
+**Bước 1) Thưởng Cho Việc Trả Đứt Thay Vì Phạt Khi Trả Góp.** Nếu tôi gánh rủi ro cho khách trả góp, tôi phải nâng tổng giá lên. Doanh nghiệp bình thường làm việc đó bằng cách cộng lãi suất. Tôi làm bằng cách tặng **ưu đãi giảm giá** _nếu họ thanh toán trọn gói một lần_.
 
-- “Có, tôi muốn chứ.” 
+Hãy xem cách thông thường người ta tính lãi: _“Trả ngay hôm nay là $10, còn trả góp là $15 vì bên tôi tính $5 tiền lãi.”_ Nghe mất hứng hẳn.
 
-“Hay là thế này, mình chia làm ba lần đóng, hôm nay chị chỉ cần trả trước một phần ba thôi?” 
+Thay vào đó, tôi nói: _“Gói này giá $15… nhưng nếu thanh toán trọn gói hôm nay thì chỉ còn $10. Bạn tiết kiệm được $5… đa số mọi người đều chọn cách này.”_ Tức là tôi công bố mức giá _đã cộng sẵn phần lãi_, rồi chào phương án trả trước như một ưu đãi tiết kiệm. Vừa thân thiện hơn _vừa_ tận dụng được hiệu ứng neo giá (`Price Anchor`). Cùng một phép toán, nhưng cảm giác dễ chịu hơn hẳn.
 
+Nếu họ từ chối, tôi bắt đầu hạ bậc thanh toán — nhưng vẫn ưu tiên thu tiền trọn vẹn ngay trước tiên…
 
+**Bước 2) Đề Xuất Tài Trợ Bên Thứ Ba, Thẻ Tín Dụng Và Trả Dần Trước Khi Nhận (`Layaway`).**
 
-“Vẫn chịu, tôi không đóng nổi.” 
+- **Tài trợ bên thứ ba (`3rd-Party Financing`):** Một công ty tài chính trả đủ tiền cho tôi ngay hôm nay, còn khách hàng trả góp _với công ty đó._ Các đại lý ô tô làm việc này suốt — đại lý nhận tiền hôm nay, khách trả dần cho bên tài chính vào ngày mai. *(Lưu ý: thiết lập đối tác tài chính bên thứ ba khá tốn công, nhưng hoàn toàn xứng đáng.)*
+- **Thẻ tín dụng (`Credit Card`):** Chỉ cần hỏi: _“Bạn muốn tôi quyết định kỳ hạn thanh toán của bạn hay bạn tự quyết định?”_ Họ sẽ bảo muốn tự quyết định. Lúc đó tôi bảo họ quẹt thẻ tín dụng — tôi nhận tiền ngay hôm nay, còn họ tự chia kỳ trả dần cho ngân hàng phát hành thẻ. Thật khó tin là cách đóng khung lại câu chữ này vẫn hiệu quả đều đặn. Tôi không phán xét, tôi cứ dùng thôi.
+- **Trả dần trước khi nhận (`Layaway`):** Khách trả góp xong _trước khi_ nhận sản phẩm. Họ muốn chia bao nhiêu kỳ tùy ý trong khung thời gian hợp lý, nhưng chỉ nhận sản phẩm _sau khi đã đóng đủ 100%._ Đây là phương án linh hoạt nhất cho khách và rủi ro bằng không cho chúng ta.
 
-“Hừm… Thế anh/chị lo được bao nhiêu? 
+Nếu họ lắc đầu với cả ba, tôi chuyển sang Bước 3.
 
-“Thành thật là chẳng bao nhiêu cả. Nhưng đến mùng một thì tôi trả trọn gói được.” 
+**Bước 3) Đề Xuất “Nửa Hôm Nay, Nửa Kỳ Sau”.** Tôi mở lời: _“Khi nào tới kỳ nhận lương tiếp theo của bạn?”_ Rồi hỏi tiếp: _“Hay hôm nay bạn đặt trước một nửa, phần còn lại thanh toán vào ngày nhận lương nhé?”_ Nếu họ vẫn chưa kham nổi, tôi hỏi: _“Mức tối đa hôm nay bạn đặt trước được là bao nhiêu?”_ Khi họ nói một con số: _“Tuyệt. Vậy hôm nay mình đặt khoản đó trước, phần còn lại chốt vào ngày bạn nhận lương nhé. Hợp lý chứ?”_ Tôi thích khớp lịch thu tiền theo kỳ lương vì phần lớn mọi người nhận lương hai tuần một lần — giúp lợi nhuận 30 ngày tăng mạnh hơn hẳn so với thu theo tháng.
 
-Tiền thuê nhà của tôi đến mùng năm là phải đóng. _Trúng tủ_ . “Nghe hợp lý đấy. Đưa thẻ đây, tôi sẽ quẹt vào ngày mùng hai nhé. Được chứ?” 
+Nếu họ vẫn không xoay được… tôi tạm dừng một nhịp để chắc chắn họ thực sự muốn sản phẩm.
 
-“Được—tuyệt vời!” 
+**Bước 4) Kiểm Tra Xem Họ Còn Thực Sự Muốn Mua Không.** Chẳng có lịch trả góp nào cứu nổi một người vốn không muốn mua. Hãy xác nhận họ thực sự khao khát sản phẩm trước khi tốn thêm công chốt: _“Tôi hiểu rồi, tiền nong hiện đang hơi kẹt. Cho tôi hỏi nhanh để chắc chắn nhé: trên thang điểm từ 1–10, bạn muốn làm việc này đến mức nào?”_ Nếu họ chấm từ **8 trở lên**, hãy tiếp tục tìm phương án thanh toán: _“Tuyệt. Đừng lo, mình sẽ cùng tìm cách để bạn tham gia được.”_ Nếu họ chấm **7 trở xuống**, hỏi _“Sao chưa phải là 10?”_ rồi chuyển hướng: _“Bạn nói đúng đấy. Tôi nghĩ bên tôi có một gói khác hợp với bạn lúc này hơn.”_ Lúc đó bạn chuyển sang bán gói khác (`Feature Downsells` — sẽ học ở chương kế sau).
 
-Hai tuần sau. Tôi quẹt thẻ. _Và giao dịch thành công._ Kế hoạch trả góp đầu tiên trong đời tôi—đã thành công mỹ mãn. Hallelujah. 
+**Bước 5) Đề Xuất Chia Làm Ba Kỳ Thanh Toán.** Nếu họ chấm 8–10 điểm, tôi hạ mức đặt trước từ 1/2 xuống 1/3: đóng ⅓ ngay hôm nay và ⅓ vào hai kỳ lương kế tiếp — hoặc ⅓ hôm nay và ⅓ vào hai tháng kế tiếp.
 
-_***_ 
+**Bước 6) Đề Xuất Rải Đều Các Kỳ Thanh Toán.** Nếu vẫn chưa gánh nổi, tôi chia đều thanh toán xuyên suốt thời gian sử dụng dịch vụ. Chẳng hạn chương trình Gym Launch kéo dài 16 tuần, tôi thu đều mỗi tuần một kỳ (tổng cộng 16 kỳ). Nếu cách đó vẫn vướng, tôi chuyển sang Bước 7.
 
-Payment Plan Downsells (Downsell theo hình thức trả góp) luôn hiệu quả bất chấp tấm bảng giá có bao nhiêu số không. Tôi đã kiếm được hàng chục triệu đô-la nhờ chúng và vẫn dùng đều đặn cho đến tận ngày nay. Tuy nhiên, trả góp cũng giống như một ván bài đỏ đen. Bạn phải biết cách chơi. Và tôi biết _chính xác_ cách chơi đó, tôi sẽ chỉ lại cho bạn ngay sau đây. 
+**Bước 7) Đề Xuất Dùng Thử Miễn Phí (`Free Trial`).** Tôi triển khai `Free Trial` theo một cơ chế rất riêng nên dành trọn chương kế tiếp cho nó. Cuộc chốt đơn tạm khép lại tại đây.
 
-Trả góp là một canh bạc bởi vì nó có thể giúp bạn kiếm tiền từ một hướng, _nhưng lại có thể khiến bạn mất tiền từ hai hướng_. Bạn kiếm được nhiều tiền hơn khi có thêm khách hàng và họ hoàn tất các kỳ thanh toán. Bạn kiếm ít tiền hơn khi họ bỏ cuộc trước khi bạn kịp có lãi. Và bạn mất trắng nhiều nhất khi những người đáng lẽ có thể trả một cục (paid in full) lại chọn mua trả góp—rồi bùng ngang xương từ sớm. 
+Quy trình `Payment Plan Downsell` này tạo ra tới _chín_ lời chào khác nhau. Nếu bạn thấy thế là điên rồ, khả năng cao bạn đang kiếm ít tiền hơn và phục vụ ít khách hàng hơn rất nhiều so với tiềm năng thực sự của mình.
 
-Chương này sẽ giúp bạn tối đa hóa số tiền kiếm được từ các kế hoạch trả góp và tối thiểu hóa số tiền bị thất thoát. Tôi chỉ xuống tiền khi biết chắc phần thắng thuộc về mình. Với cẩm nang chiến thuật (playbook) này, bạn cũng có thể làm được điều tương tự. 
+### **Lưu Ý Quan Trọng**
 
-### **Định nghĩa** 
+**`Downsell` Kiểu “Bập Bênh” (`Seesaw Downselling`).** Nếu bạn muốn quy trình gọn hơn hoặc đội bán hàng còn non kinh nghiệm, hãy dùng cách này. Thay vì báo thẳng tổng giá một cục, hãy hỏi: _“Bạn thích khoản trả hàng tháng to đùng hay nhỏ xíu?”_ Họ sẽ chọn nhỏ xíu. Bạn nói tiếp: _“Bình thường gói này giá XXX. Nếu bạn thanh toán trọn gói hôm nay, bạn được giảm một khoản cực lớn và tiền đóng hàng tháng bằng 0. Ổn chứ?”_ Cách nói này biến trả góp thành phương án kém hấp dẫn và tôn bật lợi ích của trả đứt.
 
-Khi nghe đến từ "downsell", hầu hết mọi người thường liên tưởng đến một mức giá thấp hơn, chất lượng kém hơn, hàng rẻ tiền hơn, vâng vâng và mây mây. Cũng có lý. Nhưng tôi thích downsell bằng cách chào bán lại chính sản phẩm đó. Nghe có vẻ điên rồ đúng không, nhưng hãy nghe tôi giải thích cái đã _._ Thay vì đổi sang một món khác, tôi xé nhỏ tổng chi phí ra: yêu cầu khách trả trước một phần, phần còn lại chia nhỏ theo lịch thanh toán định kỳ. Tôi gọi đây là Payment Plan Downsell. Hãy cùng mổ xẻ cách vận hành của nó nhé. 
+Nếu họ bảo chưa đủ tiền trả ngay, hãy giải thích nguyên lý bập bênh: trả trước hôm nay càng nhiều thì phí hàng tháng càng nhẹ. _“Nếu chưa tiện trả trọn gói ngay thì tôi hiểu hoàn toàn. Mình cứ chỉnh khoản đặt trước tới khi ra mức đóng hàng tháng bạn thấy thoải mái nhé.”_ Cách này vẫn khuyến khích khách đặt trước tối đa có thể. Nếu họ vẫn từ chối, hỏi lại thang điểm mong muốn; nếu vẫn muốn mua, hãy kéo ghế sang ngồi cùng phía với họ và cùng rà các phương án — biến buổi bán hàng thành sự hợp tác chung của hai người.
 
-Nhiều người từ chối offer (lời đề nghị) vì lý do “quá đắt”. Đôi khi điều đó là sự thật. Nhưng để đối phó, các chủ doanh nghiệp và dân sales thường ngay lập tức giảm giá hoặc lôi mấy món rẻ tiền ra bán _chỉ để đổi lấy cái gật đầu của khách_. Tuy nhiên, trong phần lớn trường hợp, câu nói “đắt quá” _thực chất lại mang ý nghĩa là_ 
+**Gói Trả Góp Có Sẵn Cơ Hội `Upsell` Bên Trong.** Trong suốt thời gian khách đang trả góp, thỉnh thoảng hãy chào lại ưu đãi “giảm giá trả đứt ban đầu”: nếu tất toán phần dư nợ còn lại ngay, họ vẫn được hưởng mức chiết khấu trả trọn gói lúc đầu. Chiêu này chạy cực tốt vì khách thường quên mất lựa chọn đó; khi được nhắc lại, nhiều người chớp ngay. Hãy thưởng hoa hồng cho nhân viên bán hàng tương đương lúc chốt mới để họ tích cực chăm sóc thu hồi công nợ. Và hãy nhớ: _cho khách lựa chọn trả chậm, họ sẽ trả chậm; tạo động lực để họ trả nhanh, họ sẽ trả nhanh._
 
+**Giảm Tỷ Lệ Quẹt Thẻ Thất Bại (`Declined Payments`).** Khớp ngày thu tiền trùng với ngày nhận lương của khách. Tiền lương của mỗi người đổ về tài khoản ở các khung giờ khác nhau trong ngày, nên nếu sáng quẹt bị từ chối, hãy chạy lại vài lần trong ngày hôm đó. Tôi học mẹo này từ chú John — chỉ một thao tác nhỏ này đã giúp tôi thu hồi lại khoảng 1/3 số giao dịch bị từ chối.
 
+**Cách Đảm Bảo Trả Góp Thực Sự Mang Lại Thêm Tiền.** Sau khi mở trả góp, tỷ lệ chốt tổng thể tất nhiên phải tăng. Nhưng nếu số lượng khách trả đứt 100% bị tụt xuống, bạn đang gặp vấn đề: bạn vừa đẩy những người lẽ ra trả đứt sang trả góp! Mục tiêu đúng là _chốt được tổng số khách cao hơn nhưng vẫn giữ nguyên tỷ lệ khách trả đứt như cũ._
 
-“món này _<u>trả trước</u>_ <u>đắt quá</u>.” Nói cách khác, người ta nghĩ các chương trình giảm giá phát huy tác dụng là do khách được mua rẻ. Nhưng bóc lớp vỏ đó ra, thực chất là vì họ phải móc hầu bao ít hơn _ngay tại thời điểm đó_. Vậy nên Payment Plan (Kế hoạch trả góp) chính là giải pháp "vẹn đôi đường". Nó giúp bạn câu được nhiều cá hơn vì khách hàng phải trả ít tiền hơn ở hiện tại. Nhưng đồng thời, nó vẫn tối đa hóa lợi nhuận cho bạn vì về lâu dài, khách hàng vẫn phải trả đủ 100% giá trị sản phẩm. 
+- **Ví dụ:** Gặp 10 `Leads`, trước đây tôi chốt được 3 người trả đứt. Khi có thêm `downsell` trả góp, tôi chốt thêm 3 người nữa (tổng cộng 6 người): vẫn thu trọn tiền mặt trả trước từ 3 người đầu _cộng thêm_ dòng tiền trả góp từ 3 người sau. Có vậy `downsell` mới thực sự làm tăng lợi nhuận 30 ngày.
 
-Quy trình Payment Plan Downsell của tôi bao gồm tối đa bảy bước. Quy trình này dịch chuyển từ việc đòi hỏi thanh toán nhiều hơn ở hiện tại sang việc thu gom dần theo thời gian. Tôi sẽ dừng lại ngay khi họ đồng ý chốt đơn. Dưới đây là các bước cụ thể: 
+**Thêm Một Lý Do Để Bắt Đầu Từ Kỳ Thanh Toán Lớn Rồi Mới Hạ Dần.** ProfitWell (nền tảng phân tích thuê bao) đã khảo sát dữ liệu rời bỏ (`Churn`) của 14,000 doanh nghiệp và phát hiện ra quy luật vàng này trên _mọi ngành nghề_: chu kỳ thu tiền ảnh hưởng trực tiếp tới tỷ lệ hủy hàng tháng:
 
-1. Thưởng cho việc thanh toán toàn bộ (Pay in full) thay vì phạt khi trả góp 
+- **Thu theo tháng (12 lần/năm):** tỷ lệ hủy **10.7%/tháng**.
+- **Thu theo quý (4 lần/năm):** tỷ lệ hủy **5%/tháng**.
+- **Thu theo năm (1 lần/năm):** tỷ lệ hủy chỉ còn **2%/tháng**.
 
-2. Cung cấp các tùy chọn tài chính từ bên thứ ba, thẻ tín dụng, hoặc mua trả chậm (layaway) 
+Vốn dĩ tôi đã trình bày giá theo thứ tự từ thu nhiều tiền mặt trả trước nhất xuống ít nhất; tình cờ thay, cách đó cũng giúp giữ chân khách hàng lâu hơn và nâng cao giá trị vòng đời (`LTV`). Hãy luôn bắt đầu từ gói lớn (ít kỳ, mỗi kỳ lớn) rồi mới hạ dần xuống.
 
-3. Đề xuất trả trước một nửa, nửa còn lại tính sau 
+**Tóm lại:** Thay đổi _cách khách hàng trả tiền_ tạo ra khác biệt _khổng lồ_ lên thời gian họ gắn bó với bạn. Ta sẽ đào sâu hơn về doanh thu định kỳ và tỷ lệ rời bỏ ở Phần V: `Continuity Offers`.
 
-4. Kiểm tra xem họ còn thực sự muốn món hàng đó nữa không 
+### **Tóm Tắt Ý Chính**
 
-5. Đề nghị chia nhỏ thành ba lần thanh toán 
+- `Payment Plan Downsells` chia nhỏ chi phí sản phẩm bằng cách thu trước một phần và xếp phần còn lại vào lịch thanh toán định kỳ.
+- Trả góp giúp chốt thêm người mua giống như giảm giá, nhưng giữ được lợi nhuận cao hơn vì khách đồng ý trả đủ tổng giá theo thời gian.
+- Trả góp chỉ giúp doanh nghiệp tăng trưởng khi kéo thêm khách mới _và_ những khách đó thực sự hoàn tất thanh toán.
+- **Bước 1:** Báo giá gốc (đã tính phần chênh trả góp) rồi tặng ưu đãi giảm giá nếu trả đứt một lần.
+- **Bước 2:** Tài trợ bên thứ ba → Thẻ tín dụng → Đặt cọc trả dần trước khi nhận (`Layaway`).
+- **Bước 3:** Chia đôi thanh toán (nửa hôm nay, nửa vào kỳ lương kế tiếp).
+- **Bước 4:** Hỏi mức độ mong muốn trên thang 1–10 (cần đạt từ 8 trở lên).
+- **Bước 5:** Chia làm ba kỳ theo ngày nhận lương hoặc theo tháng.
+- **Bước 6:** Rải đều các kỳ thanh toán xuyên suốt thời hạn dịch vụ.
+- **Bước 7:** Chào Dùng thử miễn phí (`Free Trial`) đổi lấy thẻ lưu trên hệ thống (chương tiếp theo).
+- `Seesaw Downselling` dịch chuyển mượt từ trả đứt sang trả góp theo nguyên lý bập bênh giữa tiền đặt trước và tiền đóng hàng tháng.
+- `Upsell` ngay trong quá trình trả góp: cho phép khách hưởng lại mức giảm trả đứt ban đầu nếu tất toán sớm phần dư nợ.
+- Khớp lịch trừ tiền với ngày nhận lương để giảm tối đa giao dịch bị từ chối.
 
-6. Đề xuất các khoản thanh toán được dàn đều 
+Đi hết chừng ấy bước mà khách _vẫn_ chưa chịu trả đồng nào ngay hôm nay, ta mới tung ra **`Free Trial`** đổi lấy thẻ lưu trên hệ thống. Nhưng đây không phải kiểu dùng thử miễn phí thông thường — tôi thiết kế nó theo cách rất đặc biệt sau nhiều năm tinh chỉnh. Sang chương kế tiếp thôi — _bạn sẽ mê nó cho mà xem._
 
-7. Cung cấp một bản Dùng thử Miễn phí (Free Trial) 
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo `Payment Plan Downsells`**
 
-Bây giờ, chúng ta sẽ đi sâu vào từng bước một theo thứ tự nhé.
+Lịch trả góp thiết kế chuẩn gần như luôn mang về thêm đơn hàng và lợi nhuận. Tôi đã quay lại cảnh mình trực tiếp thực hiện từng bậc hạ thanh toán để bạn dễ dàng áp dụng cho sản phẩm của mình. Xem miễn phí tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để truy cập nhanh.
 
-### **Ví Dụ Về Quy Trình Giảm Cấp (Downsell) Gói Thanh Toán**
+![Mã QR video đào tạo thực chiến Payment Plan Downsells](../assets/images/100m-money-models/04-01-qr-120.png)
 
-**Bước 1) Thưởng Cho Việc Thanh Toán Một Lần Thay Vì Phạt Trả Dần.** Nếu tôi phải chịu rủi ro khi cho khách hàng trả góp, tôi sẽ tăng giá lên. Các doanh nghiệp thông thường làm điều này bằng cách tính lãi suất. Nhưng tôi làm khác đi: tôi tặng một khoản <u>chiết khấu</u> *nếu họ thanh toán toàn bộ ngay từ đầu*. 
+### **Dùng Thử Kèm Điều Kiện Phạt (`Trial With Penalty`)**
 
-Hãy nghĩ về cách các doanh nghiệp thường tính lãi suất—họ kiểu như… _“Giá là 10 đô nếu anh mua ngay bây giờ, nhưng là 15 đô nếu trả góp vì chúng tôi tính 5 đô tiền lãi.”_ Nghe chẳng mấy lọt tai. 
+_Nếu bạn làm X, Y, Z, tôi sẽ cho bạn bắt đầu miễn phí._
 
-Thay vào đó, tôi nói: _“Giá là 15 đô… nhưng chỉ còn 10 đô nếu anh thanh toán trước. Anh tiết kiệm được 5 đô… đó cũng là lựa chọn của đa số mọi người.”_ Để làm được điều này, tôi đưa ra mức giá *đã bao gồm lãi suất*. Sau đó, tôi đề xuất việc thanh toán trước như một cách để nhận ưu đãi giảm giá. Bằng cách này, chúng ta làm cho **Core Offer** trở nên thiện cảm hơn *đồng thời* tận dụng được hiệu ứng mỏ neo về giá (price anchor). Toán học vẫn vậy, nhưng cảm giác mang lại thì tuyệt vời hơn hẳn. 
+![Hình vẽ tay minh họa Trial With Penalty](../assets/images/100m-money-models/04-02-01.png)
 
-Nếu họ từ chối, tôi bắt đầu hạ cấp gói thanh toán (downsell). Nhưng dù vậy, tôi vẫn ưu tiên việc nhận tiền trước… 
+_Mùa xuân năm 2018._
 
-**Bước 2) Đề Xuất Các Lựa Chọn: Tài Chính Bên Thẻ Tín Dụng, Thẻ Tín Dụng và Trả Chậm (Layaway).** 
+Gym Launch đang mở rộng quy mô cực nhanh. Đội ngũ vượt mốc 100 nhân sự và còn tiếp tục tăng, nên Leila cần một giải pháp nhân sự (`HR`) bài bản hơn để quản lý tất cả. Sau hàng tháng liền gọi tư vấn với các công ty phần mềm nhân sự, cô ấy chọn được một bên ưng ý. Điều làm tôi ngạc nhiên là sản phẩm của họ chẳng có gì đặc biệt — trông chẳng khác mấy bên còn lại.
 
-<u>Tài chính bên thứ ba:</u> Điều này có nghĩa là một công ty khác sẽ trả tiền cho tôi ngay lập tức, còn khách hàng sẽ trả góp *cho công ty đó*. Các đại lý ô tô làm việc này suốt. Đại lý nhận tiền từ công ty tài chính ngay hôm nay, và khách hàng sẽ trả tiền cho công ty tài chính vào ngày mai. 
+“Đúng là phần mềm của họ phức tạp thật,” cô ấy nói. “Nhưng họ chốt được em rồi.”
 
-**Lưu ý:** Sẽ mất công để thiết lập hệ thống tài chính bên thứ ba. Nhưng hoàn toàn bõ công sức bỏ ra. 
+“Thật á? Họ làm kiểu gì thế?”
 
-<u>Thẻ tín dụng:</u> Chỉ cần hỏi: _“Anh muốn tôi quyết định điều khoản thanh toán hay anh tự quyết định?”_ Họ sẽ nói là họ thích tự quyết định hơn. Khi họ nói vậy, tôi bảo họ dùng thẻ tín dụng. Bằng cách đó, tôi nhận được tiền ngay hôm nay và họ có thể trả dần cho công ty phát hành thẻ tín dụng. Thật điên rồ khi cách đảo ngược vấn đề (reframe) này lại hiệu quả. Nhưng sự thật là nó hiệu quả. Tôi không phán xét, tôi hành động. 
+“Họ có một gói dùng thử với biến tấu hơi lạ. Thông minh lắm.”
 
-<u>Trả chậm (Layaway):</u> Layaway nghĩa là thanh toán hết tiền cho sản phẩm *trước khi* nhận hàng. Khách hàng có thể chia thành bao nhiêu kỳ tùy thích. Họ có thể mất một khoảng thời gian hợp lý để trả. Nhưng họ chỉ nhận được sản phẩm *sau khi đã thanh toán đủ 100%*. Đây *chắc chắn* là phương án linh hoạt nhất cho họ và ít rủi ro nhất cho chúng ta. 
+“Họ chào gì nào?”
 
-Nếu họ từ chối cả những cách này, tôi chuyển sang bước 3. 
+“Họ bảo nếu em tham gia đầy đủ khóa hướng dẫn của họ thì được miễn phí thiết lập ban đầu (`Onboarding`). Còn nếu em bỏ buổi hướng dẫn thì phải trả tiền cho khoản đó!”
 
-**Bước 3) Đề Xuất Phương Án ‘Nửa Bây Giờ, Nửa Lần Sau’.** Tôi bắt đầu bằng câu hỏi: _“Lần tới khi nào anh nhận lương?”_ Sau đó, tôi hỏi tiếp: _“Hay là hôm nay trả trước một nửa, phần còn lại thanh toán khi anh nhận lương nhé?”_ Nếu họ không thể làm vậy, tôi hỏi: _“Số tiền tối đa anh có thể trả ngay hôm nay là bao nhiêu?”_ Khi họ đưa ra một con số, hãy nói: _“Tuyệt vời. Chúng ta sẽ chốt số tiền này hôm nay, và phần còn lại sẽ thanh toán khi anh có lương. Hợp lý chứ?”_ Tôi thích lên lịch thanh toán dựa trên kỳ nhận lương vì phần lớn mọi người nhận lương hai tuần một lần. Cách này giúp tăng lợi nhuận trong 30 ngày đầu vượt trội so với trả góp hàng tháng. 
+“Thế em làm sao?”
 
-Nếu họ vẫn không kham nổi... tôi sẽ dừng lại một nhịp để đảm bảo thực sự họ có muốn mua món hàng này hay không. 
+“Thì tất nhiên là em đi học đầy đủ rồi.”
 
-**Bước 4) Kiểm Tra Xem Họ Còn Muốn Mua Nữa Không.** Không có gói thanh toán nào làm vừa lòng một khách hàng vốn dĩ không muốn mua sản phẩm. Vì vậy, hãy chắc chắn rằng họ thực sự khao khát món hàng của bạn trước khi đổ thêm công sức để chốt đơn. Tôi thường nói đại loại như: _“Tôi hiểu rồi. Vậy là tài chính đang hơi căng thẳng phải không? Cho tôi hỏi nhanh một câu để chắc chắn nhé. Thang điểm từ 1 đến 10 thì anh muốn làm việc này đến mức nào?”_ Nếu họ trả lời từ 8 trở lên, hãy tiếp tục tung ra các gói thanh toán và nói: _“Tuyệt vời. Đừng lo. Chúng ta sẽ tìm ra cách để biến điều này thành hiện thực cho anh.”_ Nếu họ trả lời từ 7 trở xuống, hãy hỏi: _“Tại sao lại không đạt điểm 10?”_ rồi nói tiếp: _“Anh nói phải. Tôi nghĩ chúng ta có một giải pháp khác phù hợp hơn với anh lúc này.”_ Lúc đó, bạn sẽ chuyển sang bán cho họ một thứ khác (Feature Downsells—chúng ta sẽ bàn kỹ hơn ở phần sau). 
+“Tức là họ lấy thẻ tín dụng của em, em hoàn thành phần hướng dẫn — _rồi không phải trả phí `Onboarding` nữa?_”
 
-**Bước 5) Đề Xuất Chia Thành Ba Lần Thanh Toán.** Nếu họ chấm từ 8–10 điểm, tôi tiếp tục hạ mức trả trước từ một nửa xuống còn một phần ba. Tôi đưa ra tùy chọn chia làm ba lần: ⅓ ngay bây giờ và ⅓ trong hai kỳ nhận lương tiếp theo—hoặc—⅓ ngay bây giờ và ⅓ trong hai tháng tới. 
+“Chuẩn!” cô ấy nhếch mép cười. “Mà giờ em còn biết dùng thành thạo cái phần mềm phức tạp đó luôn.”
 
-**Bước 6) Đề Xuất Rải Đều Các Khoản Thanh Toán.** Nếu họ vẫn không thể xoay xở, tôi sẽ rải đều các khoản thanh toán xuyên suốt thời gian diễn ra dịch vụ. Ví dụ, chương trình Gym Launch kéo dài mười sáu tuần, vậy nên tôi thu tiền của họ mỗi tuần (tổng cộng mười sáu lần). Nếu cách đó vẫn gây rắc rối, tôi chuyển sang bước 7. 
+_Khoảnh khắc bừng sáng._
 
-**Bước 7) Đề Xuất Dùng Thử Miễn Phí (Free Trial).** Tôi triển khai **Free Trial** theo một cách rất đặc biệt. Vì vậy, tôi đã dành hẳn chương tiếp theo để nói về nó. Nhưng cuộc bán hàng sẽ kết thúc ở đây. Ít nhất là ở thời điểm hiện tại. 
+“Khoan đã… ban đầu em đã nói không. Rồi họ `downsell` em sang bản dùng thử miễn phí với điều kiện được _phạt phí_ nếu em _không_ sử dụng nó?”
 
-Quy trình giảm cấp gói thanh toán (Payment Plan Downsell) này tạo ra tới *chín* lời đề nghị khác nhau. Và nếu bạn thấy điều đó thật điên rồ, có lẽ bạn đang kiếm được ít tiền hơn và phục vụ được ít khách hàng hơn rất nhiều so với tiềm năng thực tế của mình.
+“Đại loại vậy. Mà hợp lý mà anh — nó buộc em phải học cách dùng, và giờ em chẳng muốn tốn công học lại phần mềm phức tạp của bên nào khác nữa… nên mình cứ gắn bó với họ thôi!”
 
-### **Lưu ý quan trọng**
+“Em nói đúng. Chiêu đó thông minh thật.”
 
-**Hạ giá kiểu "Bập bênh" (Seesaw Downselling)**. Nếu bạn thích quy trình ít bước hơn, hoặc đội ngũ sales chưa có nhiều kinh nghiệm, bạn có thể áp dụng cách hạ giá theo phương án trả góp này. Thay vì đòi thanh toán toàn bộ ngay từ đầu, hãy hỏi thẳng: *"Anh/chị thích trả góp khoản tiền lớn mỗi tháng hay khoản nhỏ xíu thôi?"* Họ sẽ chọn khoản nhỏ. Sau đó, bạn nói tiếp: *"Giá gốc là XXX. Nếu thanh toán trước hôm nay, anh/chị được giảm giá cực sâu và không phải trả góp đồng nào nữa. Chốt phương án này nhé?"* Cách này biến phương án trả góp thành một lựa chọn bất lợi và làm nổi bật lợi ích của việc thanh toán trước.
+***
 
-Tiếp theo, nếu họ vẫn kêu không đủ tiền, hãy nói rằng trả trước càng nhiều thì tiền góp mỗi tháng càng ít. *"Nếu anh/chị chưa đủ tiền thanh toán ngay, em hoàn toàn hiểu được. Chúng ta cứ linh hoạt điều chỉnh khoản tiền trả trước cho đến khi ra được mức góp hàng tháng anh/chị thấy thoải mái."* Cách này vẫn tạo động lực để họ trả trước nhiều hơn nhằm giảm tiền góp hàng tháng. Nếu họ vẫn lắc đầu, hãy hỏi xem họ thực sự còn muốn sở hữu sản phẩm nữa không. Nếu có, hãy kéo ghế sang ngồi cạnh họ và cùng gỡ rối từng tùy chọn. Lúc này, việc chốt đơn trở thành một nỗ lực đồng đội. Vô cùng thực chiến và rõ ràng.
+Công ty phần mềm kia dùng `Trial With Penalty` làm `Attraction Offer` — nhưng cá nhân tôi thích dùng bản dùng thử để _`downsell`_ hơn. Tức là tôi chỉ đưa ra bản dùng thử khi khách đã từ chối `Offer` đầu tiên. Và nếu bạn làm đúng cách tôi sắp chỉ dưới đây, nó chỉ thay đổi số tiền họ trả _hôm nay_ — chứ không đổi tổng số tiền họ trả _về tổng thể_.
 
-**Trả góp có sẵn các đợt Upsell nội tại**: Hãy thỉnh thoảng tung ra ưu đãi giảm giá khi trả đứt (paid-in-full discount) ban đầu trong suốt thời hạn trả góp của họ. Nếu họ tất toán số dư sớm, họ vẫn được hưởng mức "giảm giá khi trả trước" như ban đầu. Mẹo này cực kỳ hiệu quả vì khách hàng thường quên mất mình có đặc quyền đó. Thế nên, khi chúng ta nhắc khéo, một số người sẽ chớp lấy thời cơ ngay. Hãy áp dụng chính sách thưởng tương tự cho đội ngũ sales khi họ chốt tất toán số dư để tạo động lực cho họ theo sát khách hàng. Và hãy nhớ rằng: _nếu bạn cho phép khách hàng trả chậm, họ sẽ trả chậm. Nếu bạn tạo động lực để họ trả nhanh, họ sẽ trả nhanh._ Vì vậy, nếu muốn họ thanh toán nhanh hơn, hãy đưa ra một lý do thật thuyết phục.
+### **Mô Tả**
 
-**Hạn chế tối đa tình trạng từ chối thanh toán (Declined Payments).** Hãy đồng bộ lịch trừ tiền với lịch nhận lương của khách hàng. Nếu bạn quẹt thẻ vào đúng những ngày họ nhận lương, tỷ lệ thanh toán thành công sẽ cao hơn. Thêm nữa, thời điểm tiền về tài khoản của mỗi người là khác nhau, thế nên nếu lần đầu giao dịch bị từ chối, hãy thử chạy lại vài lần vào ngày hôm đó. Tôi học được chiến lược này từ John (người thầy đầu tiên của tôi). Tôi thường cứu vãn được tới 1/3 số giao dịch bị từ chối chỉ bằng cách áp dụng quy trình nhỏ này.
+Trong **`Trial With Penalty Offer`**, khách hàng được dùng thử sản phẩm hoặc dịch vụ miễn phí _miễn là họ tuân thủ đầy đủ các điều kiện của bạn_. Để dễ so sánh: `Win Your Money Back Offers` (`Attraction Offer #1`) cho khách cơ hội nhận lại tiền _nếu họ hoàn thành điều kiện_; còn với `Trial With Penalty Offers`, khách chỉ phải trả tiền _nếu họ không hoàn thành điều kiện._
 
-**Cách đảm bảo phương án trả góp thực sự sinh lời cho bạn.** Sau khi áp dụng trả góp, tỷ lệ chốt đơn (close rate) của bạn chắc chắn phải tăng lên. Hiển nhiên rồi. Nhưng nếu số lượng khách trả đứt (paid-in-full) lại giảm xuống, thì bạn đang gặp vấn đề lớn. Bạn vừa biến những người vốn sẵn sàng trả đứt thành khách mua trả góp mất rồi! Do đó, _mục tiêu của bạn là chốt được nhiều cuộc hẹn hơn tổng thể, nhưng vẫn giữ nguyên tỷ lệ phần trăm khách trả đứt._
+Lý tưởng nhất, bộ điều kiện này chính là những hành động tạo ra một khách hàng xuất sắc — tương tự bộ hành động và kết quả trong `Win Your Money Back Offer`. Chỉ khác là lần này ta dùng động lực _tránh bị trừ phí_ (thay vì lấy lại tiền) để giữ họ tuân thủ kỷ luật.
 
-<u>Ví dụ: Nếu tôi tư vấn cho mười Leads, tôi có thể chốt ba người. Nếu có thêm phương án downsell, tôi có thể chốt thêm ba người nữa (tổng cộng là sáu).</u> Thế nên, ở kịch bản thứ hai, tôi vừa thu được tiền mặt ngay lập tức từ ba người đầu, *vừa* có thêm dòng tiền trả góp từ ba người tiếp theo. Điều này đảm bảo các phương án downsell thực sự làm gia tăng lợi nhuận trong 30 ngày của bạn.
+Vì vậy, `Trial With Penalty` không phải kiểu “sản phẩm của tôi đây — cứ thử xem có thích không”. Mà là: _“Sản phẩm của tôi đây, bạn được dùng miễn phí **miễn là làm đủ mấy việc này**… những việc sẽ biến bạn thành ứng viên hoàn hảo cho `Offer` tiếp theo của tôi. Còn nếu không làm, bạn phải trả phí.”_
 
-**Một lý do nữa để bắt đầu từ mức giá cao trước khi hạ dần.** Profitwell (một công ty chuyên quản lý các dịch vụ thuê bao) đã công bố dữ liệu rời bỏ (churn data) từ 14.000 doanh nghiệp. Họ đã tìm ra một "viên ngọc quý" này. Trên *toàn bộ các ngành kinh doanh*, tần suất thanh toán (billing cadence) có ảnh hưởng trực tiếp đến tỷ lệ hủy thuê bao hàng tháng (monthly churn).
+Khi triển khai `Trial With Penalty Downsell`, bạn cần xác định rõ khách phải làm gì để không mất phí và cơ chế thu phí ra sao. Thông thường, bạn chốt được một nhóm khách mua ngay gói chính (`Main Offer`) — hãy chào gói đó trước. Phần còn lại bạn hứng tiếp bằng cú `downsell` này. Giả sử cứ 10 người nghe `Attraction Offer`, bình thường bạn chốt được 3 người. Giờ bạn `downsell` _thêm_ 4 người vào gói `Trial With Penalty`. Kết thúc đợt dùng thử, bạn `upsell` thành công 3 trong 4 người đó. Từ 3 đơn bạn nhảy lên 6 đơn — _nhân đôi_ lượng khách hàng! Nếu chỉ có độc một `Offer`, bạn mất trắng mọi người nói “không”. `Downsell` sang dùng thử kèm điều kiện phạt trao cho họ thêm một cơ hội để nói “có”.
 
-<u>Thanh toán theo tháng (12 lần/năm) dẫn đến tỷ lệ hủy 10.7% mỗi tháng.</u>
+Nghĩ lại tôi vẫn tiếc hàng _nghìn_ khách hàng mình từng đánh rơi ở các gói dùng thử miễn phí kiểu cũ suốt bao năm trước khi học được chiêu này. Nhưng giờ ta giữ được họ rồi! `Trial With Penalty` chính là chìa khóa.
 
-<u>Thanh toán theo quý (4 lần/năm) dẫn đến tỷ lệ hủy 5% mỗi tháng.</u>
-<u>Thanh toán theo năm (1 lần/năm) dẫn đến tỷ lệ hủy 2% mỗi tháng.</u>
+### **Ví Dụ**
 
-Tôi vẫn luôn trình bày mức giá theo thứ tự từ nhiều tiền mặt nhất đến ít nhất. Hóa ra cách này vô tình giúp khách hàng trở nên giá trị hơn về lâu dài. Vậy nên, hãy bắt đầu từ mức cao (ít khoản thanh toán nhưng số tiền lớn) rồi mới giảm dần.
+#### **B2C: Lộ Trình 28 Ngày Cai Thói Quen Xấu (`28-Day Kick-That-Habit Blueprint`)**
 
-**Điểm mấu chốt (Bottom Line):** Thay đổi cách khách hàng thanh toán có thể tạo ra sự khác biệt *cực kỳ lớn* về thời gian họ gắn bó với bạn. Chúng tôi sẽ đào sâu hơn về tính liên tục (continuity) và tỷ lệ rời bỏ (churn) tại Phần V: Các ưu đãi duy trì (Continuity Offers).
+Để được dùng thử miễn phí (và không bị trừ phí phạt), bạn phải:
 
----
+- Tham dự đầy đủ tất cả các cuộc gọi tư vấn
+- Đăng tiến độ vào nhóm mỗi tuần một lần
+- Ghi nhật ký mỗi ngày trên ứng dụng của chúng tôi
+- Tham dự buổi phản hồi và buổi đánh giá chuyển đổi *(chính là các cơ hội `upsell`)*
 
-### **Tóm tắt ý chính**
+#### **B2B: Thử Thách 5 Ngày Có 5 Khách Hàng Đầu Tiên (`5-Day Get Your First 5 Customers Challenge`)**
 
-- Phương án trả góp Downsell (Payment Plan Downsells) giúp chia nhỏ chi phí sản phẩm bằng cách thu trước một phần và đưa phần còn lại vào lịch thanh toán định kỳ.
+Để được dùng thử miễn phí (và không bị trừ phí phạt), bạn phải:
 
-- Trả góp thu hút nhiều người mua hơn giống như giảm giá, đồng thời có thể tối ưu lợi nhuận vì họ đồng ý trả đủ 100% giá trị theo thời gian.
+- Gửi 100 tin nhắn tiếp cận chủ động (`outbound`) mỗi ngày
+- Báo cáo số liệu tin nhắn đã gửi
+- Tham dự buổi đào tạo hàng ngày
+- Đăng bài tập hoàn thành vào nhóm mỗi ngày
+- Tham dự cuộc gọi tốt nghiệp *(cơ hội `upsell`)*
 
-- Trả góp chỉ giúp doanh nghiệp phát triển khi nó kéo về nhiều khách hàng hơn và những khách hàng đó thực sự thanh toán đầy đủ.
+#### **Phần Mềm: $500 Phí `Onboarding` Phần Mềm HR, Sau Đó $99/Tháng**
 
-- Bước 1) Chào giá gốc, sau đó tung ưu đãi giảm giá nếu họ thanh toán trọn gói. Bước 2) Dùng tài chính bên thứ ba, tiếp đến là tùy chọn thẻ tín dụng, rồi mới đến hình thức đặt cọc giữ hàng (layaway).
+`Trial With Penalty`: Bạn không phải trả $500 ngay từ đầu, nhưng bắt buộc phải:
 
-- Bước 3) Chia nhỏ khoản thanh toán thành hai phần. Lên lịch trừ tiền trùng với ngày nhận lương của khách. Bước 4) Hỏi xem họ còn muốn mua sản phẩm trên thang điểm từ 1–10 hay không. Bạn cần điểm số từ 8 trở lên.
+- Tham dự đủ lộ trình `Onboarding` gồm ba buổi Zoom 60 phút *(các cơ hội `upsell`)*
+- Làm đầy đủ bài tập được giao
+- Kích hoạt hồ sơ nhà tuyển dụng
+- Thiết lập xong tài khoản cho nhân viên trước khi kết thúc buổi gọi thứ ba
 
-- Bước 5) Chia nhỏ thành ba lần thanh toán. Lên lịch theo ngày nhận lương hoặc theo tháng.
+_Nếu không hoàn thành, bạn phải thanh toán khoản phí $500 đó._
 
-- Bước 6) Cài đặt các khoản thanh toán đều nhau trong một khoảng thời gian xác định.
+### **Lưu Ý Quan Trọng**
 
-- Bước 7) Cung cấp Dùng thử Miễn phí (Free Trial) đổi lại việc họ lưu thông tin thẻ. Sẽ được đề cập ở chương tiếp theo.
+**Họ Nhận Gì Miễn Phí Và Phải Làm Gì Để Tránh Phí Phạt.** Bạn cần xác định rõ _điều khoản dịch vụ_ của mình. Phần giá trị mang ra cho dùng thử có thể là bản tinh gọn cơ bản (giống `Decoy Offer`) _hoặc_ trọn gói như `Win Your Money Back Offer`. Cách nào cũng chạy tốt, nhưng nếu đủ nguồn lực, tôi khuyên bạn nên trao nhiều hơn là ít. Các tiêu chí đưa ra phải giúp kích hoạt và giữ chân khách hàng — bạn có thể bê nguyên bộ tiêu chí từ chương `Win Your Money Back` (`Attraction Offer #1`) sang dùng.
 
-- Hạ giá kiểu "Bập bênh" (Seesaw Downselling) chuyển dịch dần từ thanh toán trọn gói sang các khoản trả góp đều đặn.
+**Chia Nhỏ Phí Phạt Hay Thu Gộp Một Lần.** Giả sử gói sản phẩm trị giá $500 có 10 đầu việc phải hoàn thành. Tôi thích trừ $50 cho mỗi lần vi phạm hơn là phạt đứt một cục $500 ngay lần trượt đầu tiên. Ngược lại, nếu chỉ bỏ lỡ một bước cũng đủ làm hỏng toàn bộ kết quả của khách, mức phí cần đủ nặng để phản ánh đúng tầm quan trọng đó. Tôi đã thấy cả hai cách đều hiệu quả.
 
-- Upsell trả góp: Khách hàng sẽ nhận được mức giá giảm ban đầu nếu họ tất toán số dư ngay trong hôm nay.
+**Cách `Downsell` Gói Dùng Thử Qua 5 Bước.** Các hình vẽ dưới đây minh họa trực quan quy trình 5 bước tôi triển khai `Trial With Penalty`:
 
-- Đồng bộ lịch thanh toán với ngày nhận lương để giảm thiểu tối đa tình trạng từ chối giao dịch.
+![Bước 1 trong How I Sell Free Trials: chỉ dùng Free Trial làm Downsell cuối cùng](../assets/images/100m-money-models/04-02-02.png)
 
-Đến cuối cùng, nếu ai đó *vẫn* kiên quyết không chịu trả bất kỳ khoản nào, chúng ta sẽ đề nghị họ dùng thử miễn phí (Free Trial) đổi lấy thông tin thẻ tín dụng. Nhưng đây không phải là một bản Free Trial thông thường đâu. Tôi làm nó theo một cách rất đặc biệt, và tôi đã mất nhiều năm để mài giũa nó. Đó sẽ là nội dung ở phần tiếp theo. *Bạn sẽ thích mê cho mà xem*.
+**1. Chỉ Đưa Ra Gói Dùng Thử Ở Bước Cuối Cùng.** Khi khách đã nói rõ họ không mua gói đầu, lúc đó mới `downsell` sang `Trial With Penalty`:
 
-#### **QUÀ TẶNG MIỄN PHÍ: Video Đào tạo về Chiến lược Downsell**
+> _“Hmmm… ca này căng nhỉ. Thôi thế này đi: hay bên tôi cứ cho bạn bắt đầu miễn phí trước nhé, bạn thấy ổn không? Để bên tôi hỗ trợ bạn trước, nếu thấy hợp thì bạn ở lại. Cho tôi mượn giấy tờ tùy thân để mở hồ sơ bắt đầu luôn nhé — hợp lý chứ?”_
 
-Những phương án trả góp được thiết kế chuẩn chỉnh hầu như luôn giúp bạn chốt nhiều đơn hơn và kiếm được nhiều tiền hơn. Tôi đã tự quay lại quá trình mình thực hiện các bước hạ giá này để bạn có thể rập khuôn theo cho bất kỳ sản phẩm nào bạn đang bán. Dành cho những ai thích học qua nhiều định dạng (điều mà tôi rất khuyến khích), bạn có thể xem video tại acquisition.com/training/money. Tôi đã đính kèm mã QR để bạn truy cập nhanh chóng.
+![Bước 2: Luôn lấy thẻ tín dụng lưu trên hệ thống](../assets/images/100m-money-models/04-02-03.png)
 
-### **Dùng thử kèm điều kiện phạt (Trial With Penalty)** 
+**2. Luôn Lấy Thẻ Tín Dụng Lưu Hệ Thống.** Ghi thông tin, cầm giấy tờ tùy thân rồi ra hiệu xin thẻ tín dụng: _“Bạn muốn dùng thẻ nào?”_ **Họ bắt buộc phải để lại thẻ.** Nếu họ khựng lại, chỉ cần nhún vai đáp nhẹ nhàng: _“Từ trước tới giờ bên tôi vẫn luôn làm theo quy trình này.”_ Nếu họ vẫn nhất quyết không đưa thẻ, chúc họ một ngày tốt lành và tiễn khách.
 
-_Nếu bạn làm X, Y, Z, tôi sẽ cho bạn bắt đầu hoàn toàn miễn phí._ 
+> **Mẹo chuyên gia:** Ai không chịu để lại thẻ _và_ cam kết làm bài tập thì tôi không nhận. Nhóm đó phàn nàn nhiều hơn mà chuyển đổi lại thấp hơn — không đáng công mệt người.
 
-*** 
+![Bước 3: Thiết lập trước kỳ vọng ở lại lâu dài và trả phí](../assets/images/100m-money-models/04-02-04.png)
 
-_Mùa xuân năm 2018._ 
+**3. Luôn Bán Tư Duy “Ở Lại Và Trả Phí Dài Hạn”.** Hỏi thẳng: _“Nếu chương trình này mang lại đúng kết quả cho bạn, bạn sẽ tiếp tục đồng hành lâu dài chứ?”_ Bạn cần lời đồng ý gắn bó dài hạn ngay từ đầu; nếu họ nói không, cho dùng thử chẳng có ý nghĩa gì.
 
-Gym Launch đang tăng trưởng tốc độ chóng mặt. Với đội ngũ đã vượt mốc 100 nhân sự, Leila cần những giải pháp nhân sự (HR) tốt hơn để quản lý toàn bộ hệ thống. Sau nhiều tháng liền gọi điện tư vấn với các công ty HR tiềm năng, cô ấy cuối cùng cũng tìm được một bên ưng ý. Nhưng điều làm tôi ngạc nhiên là dịch vụ đó chẳng có gì quá đặc biệt — trông y hệt như bao bên khác ngoài kia. 
+Sau đó ta định khung cuộc trò chuyện như thể chắc chắn họ sẽ đi đường dài, dù hiện chưa thu đồng nào. Nếu họ còn lăn tăn cần giải thích rõ hơn, hãy nói:
 
-“Ờ thì, phần mềm của họ khá phức tạp,” cô ấy chia sẻ. “Nhưng họ đã chốt được em.” 
+> _“Tôi không muốn bạn chỉ ‘thử cho biết’. Tôi muốn bạn đạt kết quả thật. Và vì làm nghề tử tế, tôi muốn đặt kỳ vọng thực tế: bạn sẽ không chạm tới mục tiêu dài hạn chỉ trong đợt dùng thử ngắn này đâu. Nhưng bạn sẽ xây được những thói quen đưa bạn tới đích — và chúng tôi giúp bạn phần khởi đầu đó hoàn toàn miễn phí. Còn để chạm tới kết quả dài hạn, bạn sẽ cần tiếp tục đồng hành sau giai đoạn dùng thử. Tôi chỉ muốn chắc rằng bạn không tìm phép màu ăn xổi — vì đạo đức nghề nghiệp không cho phép tôi hứa điều đó.”_
 
-“Thật á? Họ làm thế nào hay vậy?” 
+Khi họ đồng thuận, chuyển sang bước kế tiếp.
 
-“Họ có một lời chào mời dùng thử với một cú bẻ lái khá dị. Khôn phết đấy chứ.” 
+![Bước 4: Giải thích phí phạt như động lực giúp họ giữ kỷ luật — sau khi đã cầm thẻ](../assets/images/100m-money-models/04-02-05.png)
 
-“Họ đưa ra ưu đãi gì thế?” 
+**4. Giải Thích Các Khoản Phí _Sau Khi_ Đã Cầm Thẻ.** Tôi thường nói:
 
-“Họ bảo nếu em tham gia đầy đủ buổi huấn luyện (training), em sẽ được miễn phí thiết lập ban đầu (onboarding). Nhưng nếu em trốn buổi, em sẽ phải trả tiền cho khoản đó!” 
+> _“Chúng tôi sẽ làm trọn phần trách nhiệm của mình miễn là bạn làm trọn phần của bạn. Công bằng chứ? Giờ tôi chỉ cần bạn đặt cược vào chính mình: nếu bạn bỏ buổi hay trốn bài, kết quả của bạn sẽ tụt ngay. Khoản phí này đặt ra chỉ để giữ bạn đi đúng đường ray. Lỡ trượt một lần cũng chẳng sao — bị trừ một khoản nhỏ để nhắc bạn quay lại quỹ đạo thôi. Còn nếu bạn làm nghiêm túc từ đầu đến cuối, toàn bộ giai đoạn này hoàn toàn miễn phí. Vừa có kết quả đỉnh cao vừa không tốn đồng nào — trọn vẹn cả đôi đường.”_
 
-“Thế em đã làm gì?” 
+**Lưu ý:** Giải thích phí phạt _trước khi_ cầm thẻ sẽ vấp phải kháng cự lớn hơn nhiều. Hãy giải thích _sau khi_ đã lấy thẻ với thái độ bình thản _“bên tôi xưa nay vẫn làm thế”_. Khách vẫn phải đồng ý rõ ràng với điều khoản phí, nhưng tỷ lệ nhận lời cao hơn hẳn. Tôi luôn bắt khách ký nháy riêng ngay cạnh từng dòng điều khoản phí để ép đội ngũ bán hàng phải giải thích minh bạch.
 
-“Thì em xách mông đi học chứ sao.” 
+![Bước 5: Biến các buổi tư vấn kiểm tra tiến độ thành điều kiện bắt buộc](../assets/images/100m-money-models/04-02-06.png)
 
-- “Tức là họ quẹt thẻ của em, em hoàn thành khóa huấn luyện — _rồi em không phải trả_ 
-- _tiền phí onboarding nữa á?_ ” 
+**5. Biến Các Buổi Kiểm Tra Tiến Độ (`Check-ins`) Thành Bắt Buộc.** Giải thích rõ _toàn bộ_ tiêu chí, rồi nhấn mạnh vào các buổi `check-in` (chính là các buổi bán hàng / `upsell` của chúng ta):
 
-“Chuẩn luôn!” cô ấy cười đắc ý. “Và giờ thì em cũng đã tự tay dùng mượt cái phần mềm phức tạp đấy rồi.” 
+> _“Đúng rồi, và bạn đồng ý tham dự đủ cả ba buổi kiểm tra tiến độ 1–1 nhé. Buổi đầu ta làm X để bạn đạt [lợi ích 1], buổi hai làm Y để bạn đạt [lợi ích 2], buổi ba làm Z để bạn đạt [lợi ích 3]… Tất nhiên vắng buổi nào sẽ tính phí buổi đó vì đây là cách duy nhất đảm bảo bạn ra kết quả.”_
 
-*** 
+**Cách Tôi `Upsell` Từ Gói Dùng Thử.** Khi ai đó tham gia dùng thử, chỉ có một trong ba kịch bản xảy ra: họ thích, họ ghét, hoặc họ không dùng. Cách tôi `upsell` trong từng trường hợp:
 
-_Khoảng khắc bóng đèn lóe lên (Lightbulb moment)._ 
+1. **Nếu họ thích:** Ca này dễ nhất — hệ thống đã cài sẵn tự động gia hạn thu phí rồi. Tuyệt! Nhưng vẫn hãy gặp trực tiếp họ để chào gói kỳ hạn dài hơn hoặc cấp độ cao hơn (hoặc cả hai). Khách đã có kết quả tốt thường khai thác được nhiều giá trị hơn nữa từ các gói cao cấp (và sinh lời tốt hơn) của bạn.
+2. **Nếu họ ghét:** _Biến nét nhăn nhó thành nụ cười._ Hỏi xem họ muốn điểm nào khác đi. Công nhận họ hoàn toàn đúng và tỏ ra bực chính bản thân mình vì đã để sót điều đó. _Tuyệt đối đừng đổ lỗi cho khách._ Trong phòng chỉ được phép có một người nổi giận — và người đó phải là bạn. Xin họ một cơ hội bù đắp vì bạn quá bức xúc trước trải nghiệm chưa trọn vẹn của họ; rồi chỉ ra rằng giờ khi đã hiểu rõ nhu cầu thực của họ, gói cấp cao hơn mới là mảnh ghép chuẩn xác dành cho họ — và chào bán nó. Đúng vậy, đây chính là một cuộc chốt đơn. Tôi chuyển đổi được khoảng một nửa nhóm khách này.
+3. **Nếu họ không hề sử dụng:** _Liên hệ nhắc nhở nhiều lần trước khi đi tới bước này._ Nói rõ bạn cần gặp họ, và đề nghị miễn khoản phí phạt nếu họ chịu tới buổi hẹn. Khi gặp mặt, kéo họ quay lại lộ trình hoặc chuyển họ sang gói phù hợp hơn. Cá nhân tôi không thích trừ tiền những người chưa kịp bắt đầu — vài đồng phí phạt không đáng đổi lấy một đánh giá 1 sao. Tất nhiên quyết định cuối vẫn là ở bạn.
 
-“Khoan đã… Ý em là ban đầu em đã từ chối. Sau đó, họ hạ phễu (_downsell_) em bằng một bản dùng thử miễn phí, với điều kiện họ sẽ _phạt_ tiền nếu em _không_ chịu dùng nó à?” 
+**Tinh Chỉnh Gói Dùng Thử Để Tối Đa Hóa Lượng Khách.** Nếu chẳng ai nhận lời dùng thử, hãy hạ bớt yêu cầu hoặc mức phí phạt. Nếu khách nhận dùng thử nhưng không làm bài, hãy nhấn mạnh rõ hơn cách khoản phí giúp ích cho họ và bắt buộc phải có các buổi họp kiểm tra tiến độ. Nếu khách không ở lại trả tiền ở cuối phễu (`Back-End`), hãy làm rõ hơn giá trị của việc đồng hành dài hạn, nâng chất lượng thực thi (`Fulfillment`), và đảm bảo sản phẩm cuối phễu _ăn khớp tự nhiên_ với gói đầu phễu (`Front-End`). Còn khi cỗ máy đã bắt đầu in tiền — đừng dừng lại.
 
-“Đại loại thế. Mà em thấy hợp lý phết chứ bộ. Nó ép em phải học, và giờ thì em chẳng buồn ngó ngàng đến phần mềm phức tạp của bên nào khác nữa… thế nên tụi em cứ gắn bó với họ dài dài!” 
+**Cho Khách Cơ Hội “Làm Bù Để Xóa Phí”.** Khách thường dễ nản sau khi bị trừ phí phạt. Trao cho họ một cơ hội làm bù để hoàn lại/xóa khoản phạt đó là cách tuyệt vời để kéo họ trở lại đường đua và chuyển đổi thành khách dài hạn. Còn nếu họ tiếp tục bỏ lỡ cả cơ hội làm bù, bạn hoàn toàn chính danh khi thu phí.
 
-“Em nói chuẩn. Chiêu này khôn thật.” 
+**Cứ Gọi Đơn Giản Là “Dùng Thử Miễn Phí” (`Free Trial`).** Dù cơ chế bên trong là `Trial With Penalty`, ngoài mặt bạn chỉ nên gọi nó là `Free Trial`. Gọi kèm chữ “phạt” chỉ làm khách sợ và rối trí vô ích. Khi họ hỏi vì sao bản dùng thử lại có quy định như vậy, chỉ cần đáp: _“Bên tôi xưa nay vẫn làm thế”_ hoặc _“Làm cách này học viên mới đạt kết quả tốt nhất.”_
 
-*** 
+**So Sánh `Pay Less Now or Pay More Later` Với `Trial With Penalty`.** Tôi dùng `Pay Less Now or Pay More Later` làm `downsell` cho sản phẩm vật lý hoặc dịch vụ một lần; còn `Trial With Penalty` dùng làm `downsell` cho sản phẩm/dịch vụ thu phí định kỳ. Ngoài ra, tôi mới chỉ thấy mô hình này chạy tốt ở những ngành đòi hỏi khách hàng phải xắn tay thực hiện hành động mới có kết quả — nếu bạn áp dụng thành công cho ngành nào khác, nhớ kể tôi nghe!
 
-Công ty phần mềm đó dùng chiến lược *Dùng thử kèm điều kiện phạt* như một gói ưu đãi thu hút ban đầu (_Attraction offer_) — nhưng cá nhân tôi thích dùng nó để *hạ phễu* (_downsell_) hơn. Nghĩa là, tôi chỉ đưa ra bản dùng thử này khi khách hàng từ chối lời chào mời đầu tiên của tôi. Và nếu bạn áp dụng theo đúng cách tôi sắp chỉ cho bạn sau đây, nó sẽ chỉ thay đổi số tiền họ phải trả *ngày hôm nay* — chứ không làm thay đổi tổng số tiền họ phải chi trả. 
+**Phí Khởi Động Siêu Nhỏ Giúp Lấy Thẻ Dễ Hơn.** Có những người hơi cảnh giác khi nghe “miễn phí” mà vẫn phải đưa thẻ. Đặt một mức giá tượng trưng siêu nhỏ sẽ hợp thức hóa việc quẹt thẻ, đồng thời kiểm tra luôn thẻ có hoạt động thật trước kỳ gia hạn tự động hay không — ví dụ thay vì “tháng đầu miễn phí”, hãy chào “tháng đầu chỉ $1”, sau đó gia hạn $X/tháng.
 
-### **Mô tả chi tiết** 
+### **Tóm Tắt Ý Chính**
 
-Trong ưu đãi *Dùng thử kèm điều kiện phạt*, khách hàng được dùng thử sản phẩm hoặc dịch vụ miễn phí *với điều kiện họ phải tuân thủ các thỏa thuận của bạn*. Để dễ hình dung, các ưu đãi Hoàn tiền nếu không đạt kết quả (Attraction Offer #1) sẽ cho khách hàng cơ hội nhận lại tiền *nếu họ hoàn thành các điều kiện*. Còn với ưu đãi Dùng thử kèm điều kiện phạt, khách hàng sẽ chỉ phải trả tiền *nếu họ không tuân thủ các điều kiện đó*. 
+- Trong `Trial With Penalty`, khách hàng được dùng thử miễn phí _miễn là hoàn thành đúng các điều kiện cam kết_.
+- Dùng `Trial With Penalty` làm `downsell` giúp biến những lời từ chối thành cái gật đầu.
+- Quy trình chuẩn: lấy thẻ lưu hệ thống → chốt cam kết đồng hành dài hạn nếu có kết quả → giải thích điều kiện hành động, các buổi `check-in` bắt buộc và khoản phí nếu bỏ lỡ.
+- `Trial With Penalty` tạo ra nhiều khách trả phí dài hạn hơn hẳn dùng thử miễn phí thông thường vì khách thực sự bắt tay sử dụng và nhận được kết quả.
+- Tái sử dụng đúng bộ tiêu chí của `Win Your Money Back` (`Attraction Offer #1`) để đến cuối kỳ dùng thử, khách vừa có thói quen tốt vừa quảng bá miễn phí cho doanh nghiệp bạn.
+- Có thể chia nhỏ phí theo từng lần vi phạm hoặc thu gộp một lần (tôi thích chia nhỏ hơn).
+- Bạn giàu lên nhờ tạo ra kết quả và biến họ thành khách hàng dài hạn, chứ không phải nhờ tận thu vài đồng phí phạt lẻ tẻ.
+- Tận dụng các buổi `check-in` giữa kỳ để chào thêm `Offer`: khách thích thì bán gói cao/dài hơn; khách chưa ưng thì chuyển sang gói hợp hơn; khách lười dùng thì cho cơ hội làm bù để miễn phí phạt.
 
-Lý tưởng nhất là các điều kiện này phải biến khách hàng thành những người dùng xuất sắc. Do đó, chúng sẽ tái hiện lại các hành động và kết quả từng được áp dụng trong ưu đãi Hoàn tiền. Nhưng lần này, chúng ta dùng việc *né bị phạt tiền* (thay vì nhận lại tiền) làm động lực để ép khách hàng thực hiện đến cùng. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Free Trial`**
 
-Thế nên, *Dùng thử kèm điều kiện phạt* không phải kiểu “đây là món đồ của tôi — xem xem bạn có thích nó không nhé”. Mà nó là _“đây là sản phẩm của tôi, bạn cứ xí phần dùng miễn phí đi_ _<u>với điều kiện phải làm mấy việc này… mà</u> mấy việc đó sẽ biến bạn thành khách hàng hoàn hảo cho gói nâng cấp tiếp theo của tôi. Còn nếu không làm, thì đè cổ ra trả tiền nhé.”_ 
+Không phải ngành nào cũng chạy dùng thử miễn phí được, nhưng nếu ngành của bạn làm được thì đây là cú `downsell` cực kỳ lợi hại. Tôi đã làm sẵn một video miễn phí mổ xẻ toàn bộ chi tiết đúng–sai cho chương này tại **acquisition.com/training/money**. Quét mã QR dưới đây để xem ngay.
 
-Để chốt hạ một cú *downsell* dạng Dùng thử kèm điều kiện phạt, bạn phải xác định rõ khách hàng cần làm gì để tránh mất phí, và cách bạn thu phí họ như thế nào. Bình thường, bạn sẽ chốt được một lượng khách nhất định mua gói Core Offer (Sản phẩm cốt lõi) ngay từ đầu. Cứ bán gói đó trước. Số còn lại, bạn sẽ hốt gọn bằng chiến lược hạ phễu này. Giả sử cứ 10 người nghe tư vấn gói Attraction Offer thì bạn chốt được 3 người mua. Giờ đây, bạn tiếp tục hạ phễu thêm _4_ người nữa bằng gói *Dùng thử kèm điều kiện phạt*. Sau đó, khi thời gian dùng thử kết thúc, bạn tiếp tục upsell (bán chéo/nâng cấp) được 3 người trong số đó. Từ 3 đơn hàng ban đầu, bạn đẩy lên thành 6 đơn — _gấp đôi_ lượng khách hàng! Nếu bạn chỉ có độc nhất một gói offer, bạn sẽ mất trắng những ai nói "không". Việc hạ phễu bằng gói dùng thử kèm điều kiện phạt sẽ cho khách hàng thêm một cơ hội để nói "có". 
+![Mã QR video đào tạo miễn phí Trial With Penalty](../assets/images/100m-money-models/04-02-qr-130.png)
 
-Tôi vẫn thấy tiếc đứt ruột vì hàng *ngàn* khách hàng đã trôi sông trôi biển qua các bản dùng thử miễn phí trong suốt bao năm qua trước khi tôi ngộ ra điều này. Nhưng giờ thì chúng ta đã có cách cứu vãn họ! Chiến lược *Dùng thử kèm điều kiện phạt* chính là chìa khóa. 
+### **Cắt Giảm Tính Năng (`Feature Downsells`)**
 
-### **Ví dụ thực tế** 
+_Hay là mình thử phương án này nhé?_
 
-#### **Ưu đãi B2C (Doanh nghiệp tới Khách hàng tiêu dùng): Bản đồ 28 ngày dứt điểm thói quen xấu** 
+![Hình vẽ tay minh họa Feature Downsells: Cắt bớt tính năng từ Offer gốc để hạ giá phần còn lại](../assets/images/100m-money-models/04-03-01.png)
 
-- Để được dùng thử miễn phí (và né phí phạt), bạn bắt buộc phải… Tham gia toàn bộ các buổi tư vấn 
-- Đăng tải tiến độ của bản thân lên nhóm kín 1 lần/tuần 
-- Viết nhật ký hàng ngày trên app của chúng tôi 
-- Tham gia các buổi đóng góp ý kiến và chuyển đổi (hay còn gọi là — cơ hội để *upsell*) 
+_Tôi không nhớ chính xác thời điểm nào trong năm 2019._
 
-#### **Ưu đãi B2B (Doanh nghiệp tới Doanh nghiệp): Thử thách 5 ngày sở hữu 5 khách hàng đầu tiên** 
+“Cú `downsell` mới này giúp tỷ lệ chốt đơn quý vừa rồi của tôi tăng gấp ba, từ 25% vọt lên 75%. Mà điên rồ hơn nữa là số người mua gói chính lại tăng vọt,” anh bạn vừa ăn vừa kể.
 
-- Để được dùng thử miễn phí (và né phí phạt), bạn bắt buộc phải… Gửi 100 tin nhắn outbound mỗi ngày 
-- Báo cáo số liệu tin nhắn outbound đều đặn 
-- Tham gia các buổi huấn luyện hàng ngày 
-- Đăng bài lên nhóm mỗi ngày sau khi hoàn thành bài tập 
-- Tham gia buổi lễ tốt nghiệp (cơ hội *upsell*) 
+“Ông bắt đầu cho trả góp hay giảm giá à?”
 
-#### **Phần mềm (Software): Phí onboarding phần mềm HR là $500, sau đó $99/tháng** 
+“Không cái nào cả. Trả góp thu tiền lâu quá. Còn giảm giá thì làm mất giá sản phẩm.”
 
-- Dùng thử kèm điều kiện phạt: Bạn không cần trả $500 ngay từ đầu, nhưng bắt buộc phải… 
-- Tham gia đầy đủ buổi Onboarding gồm 3 buổi Zoom, mỗi buổi 60 phút (cơ hội *upsell*) 
-- Hoàn thành đầy đủ bài tập về nhà 
-- Kích hoạt thành công hồ sơ nhà tuyển dụng 
-- Hoàn tất việc thiết lập tài khoản cho nhân viên trước khi kết thúc buổi thứ ba 
-
-_Bằng không, bạn phải thanh toán đủ khoản phí._
-
-### **Lưu ý quan trọng**
-
-**Những gì khách hàng nhận miễn phí và những gì họ phải làm để tránh bị phạt.** Bạn cần nắm rõ các điều khoản dịch vụ (*terms of service*) của mình. Các phần có giá trị sẽ là ưu đãi cơ bản (như Gói Mồi Nhử - *Decoy Offer*) *hoặc* gói Hoàn Lại Tiền (*Win Your Money Back*). Cả hai cách đều hiệu quả. Tôi khuyên bạn nên cho đi nhiều hơn là tiếc rẻ—nếu bạn đủ khả năng. Tiêu chí này phải có tác dụng kích hoạt và giữ chân khách hàng. Bạn có thể áp dụng trực tiếp các phương pháp này từ gói Hoàn Lại Tiền — Ưu đãi thu hút #1 (*Attraction Offer #1*).
-
-**Chia nhỏ phí phạt hay thu một cục.** Giả sử bạn có sản phẩm giá 500 USD với 10 việc cần hoàn thành. Tôi thà thu phí 50 USD cho mỗi lần làm sai, còn hơn phạt nguyên cục 500 USD ngay lần vấp vã đầu tiên. Ngược lại, nếu chỉ cần bỏ lỡ một lần là hỏng cả mục tiêu, bạn cần mức phí tương xứng để họ thấy tầm quan trọng. Tôi đã thấy cả hai cách đều thành công.
-
-**Cách downsell gói dùng thử (Trial).** Dưới đây là biểu đồ minh họa cách tôi downsell gói Dùng Thử Kèm Phí Phạt (*Trial with Penalty*) qua 5 bước. 
-
-**Đưa ra gói Dùng Thử (Trial) vào phút chót.** Nếu khách hàng tỏ rõ thái độ không muốn mua gói sản phẩm ban đầu, hãy chuyển sang downsell gói Dùng Thử Kèm Phí Phạt. Câu thoại sẽ đại loại thế này: *“Hừm... tình hình có vẻ khoai phết nhỉ. Thôi thế này đi. Hay là bọn tôi cho bạn dùng thử miễn phí trước, thấy thế nào? Cứ để bọn tôi hỗ trợ bạn đã, nếu thích thì bạn ở lại tiếp tục đồng hành. Cho tôi xin cái CMND/CCCD để làm thủ tục nhé—chốt vậy nha?”* 
-
-**Luôn phải lấy được thông tin Thẻ tín dụng (Credit Card).** Lưu lại thông tin của họ, giữ giấy tờ tùy thân, rồi cầm lấy thẻ tín dụng và dõng dạc nói: *“Anh/chị muốn dùng thẻ nào ạ?”* <u>Họ bắt buộc phải để lại thông tin thẻ. Nếu họ ngập ngừng, cứ điềm nhiên nói</u> *“Bọn em từ trước đến giờ toàn làm thế này mà.”* Nếu họ vẫn kiên quyết từ chối, hãy chúc họ một ngày tốt lành và tiễn khách. 
-
-**Mẹo chuyên gia:** Nếu khách hàng không chịu đưa thẻ *và* không chịu làm việc, tôi kiên quyết không bán. Mấy thể loại này toàn phàn nàn nhiều hơn là ra tiền, lại chuyển đổi thấp. Không đáng để rước bực vào mình. 
-
-**Luôn bán tư duy "Ở lại và Thanh toán".** Hỏi thẳng thừng: *“Nếu chương trình này mang lại kết quả cho bạn, bạn có cam kết đồng hành lâu dài không?”* Bạn cần họ đồng ý gắn bó lâu dài nếu bạn giúp họ hái ra kết quả. Nếu họ lắc đầu, việc cho dùng thử là vô nghĩa. 
-
-Sau đó, chúng ta dẫn dắt cuộc trò chuyện như thể họ chắc chắn sẽ ở lại lâu dài, ngay cả khi chúng ta chưa bắt đầu tính phí. Thế nên, nếu họ nói ‘không’ nhưng vẫn muốn nghe giải thích thêm, hãy nói thế này: *“Tôi không muốn bạn dùng thử cho biết. Tôi muốn bạn thực sự đạt được kết quả. Và để giữ uy tín, tôi muốn đặt ra những mục tiêu thực tế. Bạn sẽ không thể chạm đến mục tiêu dài hạn chỉ trong thời gian dùng thử này đâu. Nhưng, bạn sẽ thiết lập được những thói quen giúp bạn đi đến đích. Và bọn tôi sẽ giúp bạn làm điều đó hoàn toàn miễn phí. Tuy nhiên, nếu muốn đạt được thành quả dài hạn, bạn phải tiếp tục ở lại sau đó. Tôi chỉ muốn chắc chắn rằng bạn không đang tìm kiếm một giải pháp mì ăn liền—vì về mặt đạo đức, tôi không thể hứa trước điều đó với bạn được.”* 
-
-Khi họ đã gật đầu, hãy chốt deal ngay. 
-
-**Giải thích về các khoản phí *sau khi* đã cầm được thẻ trong tay.** Tôi thường nói thế này: *“Bọn tôi sẽ làm phần việc của mình miễn là bạn hoàn thành phần của bạn. Phóng khoáng thế cho vuông, phải không? Giờ tôi chỉ đề nghị bạn tự đặt cược vào bản thân thôi—nếu bạn bỏ lỡ hoặc trốn tránh bất cứ việc gì, kết quả của chính bạn sẽ đi xuống. Bọn tôi tính phí là để ép bạn bám sát lộ trình. Nếu lỡ bỏ lỡ, không sao cả. Bạn sẽ bị phạt một chút phí nhỏ nhưng bù lại nó sẽ kéo bạn về đúng đường ray. Còn nếu bạn làm đến nơi đến chốn, bạn nhận toàn bộ đống này hoàn toàn miễn phí. Đây là cách tuyệt vời nhất để bọn tôi giúp bạn đạt kết quả đỉnh cao mà vẫn giữ được ưu đãi miễn phí. Lợi cả đôi đường.”* 
-
-**Lưu ý:** Nếu bạn giải thích về phí *trước* khi lấy được thẻ, họ sẽ kháng cự dữ dội hơn. Do đó, hãy giải thích *sau* với thái độ *“từ trước đến giờ bọn em vẫn làm thế”*. Khách hàng vẫn phải đồng ý với các khoản phí, nhưng tỉ lệ chốt thành công sẽ cao hơn rất nhiều nếu bạn làm theo cách này. Tôi luôn yêu cầu khách hàng ký nháy riêng bên cạnh các điều khoản thu phí để buộc đội ngũ sale phải giải thích rõ ràng cho họ. 
-
-**Bắt buộc phải có các buổi Check-in.** Đầu tiên, chúng ta giải thích *toàn bộ* tiêu chí để họ hiểu rõ chi phí và lợi ích của việc tuân thủ quy định. Sau đó, chúng ta hướng sự chú ý vào các buổi check-in (cơ hội upsell của chúng ta): *“Đúng vậy, và bạn đồng ý tham gia đầy đủ cả 3 buổi check-in nhé. Buổi đầu tiên chúng ta làm X để bạn nhận được [lợi ích 1], buổi thứ hai làm Y để bạn nhận [lợi ích 2]…, buổi thứ ba làm Z để bạn nhận [lợi ích 3]… Dĩ nhiên bọn tôi sẽ thu phí nếu bạn vắng mặt, vì đó là cách duy nhất để bọn tôi đảm bảo bạn đạt được kết quả.”* 
-
-**Cách tôi Upsell từ gói Dùng thử (Trial).** Khi ai đó tham gia dùng thử, một trong ba kịch bản sẽ xảy ra: họ thích, họ ghét, hoặc họ chẳng thèm dùng tẹo nào. Dưới đây là cách tôi upsell họ trong từng trường hợp: 
-
-1. <u>Nếu họ thích: Trường hợp này quá dễ. Bạn đã cài đặt sẵn hệ thống thanh toán tự động cho họ rồi.</u> Quá tuyệt! Dù sao thì vẫn hãy gặp trực tiếp họ. Bạn vẫn có thể chào bán một phiên bản dịch vụ dài hạn hơn hoặc cao cấp hơn (hoặc cả hai). Những khách hàng thành công thường có xu hướng khai thác được nhiều giá trị hơn từ các gói dịch vụ xịn sò (và mang lại lợi nhuận cao hơn) của bạn. 
-
-2. <u>Nếu họ ghét:</u> Hãy lật ngược tình thế (*Turn that frown upside down*). Hỏi xem họ muốn mọi thứ khác đi như thế nào. Xác nhận rằng họ hoàn toàn đúng, và tỏ thái độ tức giận với chính bản thân mình vì đã sơ suất. *Tuyệt đối không được đổ lỗi cho họ.* Chỉ có một người được phép tức giận—và đó phải là bạn. Hỏi xem họ có sẵn lòng cho bạn một cơ hội để chuộc lỗi hay không, vì bạn quá bức xúc với trải nghiệm tồi tệ mà họ vừa phải chịu đựng. Giờ đây, khi đã thấu hiểu nhu cầu của họ hơn, hãy chỉ ra rằng họ cực kỳ phù hợp với gói dịch vụ cấp cao hơn của bạn. Sau đó, chốt đơn. Chuẩn xác—đây chính là một pha bán hàng đỉnh cao. Tôi có thể chốt được khoảng một nửa số khách hàng này. 
-
-3. <u>Nếu họ không thèm dùng.</u> *Hãy chủ động liên hệ với họ nhiều lần trước khi đẩy mọi chuyện đến bước này.* Giải thích rằng bạn cần gặp họ trực tiếp. Đề xuất sẽ xóa khoản phí nếu họ chịu xuất hiện. Lúc này, bạn có thể kéo họ quay lại đường đua hoặc chào bán một giải pháp phù hợp hơn. Tôi không thích việc đi thu tiền của những kẻ chưa kịp bắt đầu. Một khoản phí nhỏ chẳng đáng để đánh đổi bằng một bài đánh giá 1 sao đâu. Nhưng dù sao, đó là quyết định của bạn. 
-
-**Tinh chỉnh gói Dùng thử để thu hút lượng khách tối đa.** Nếu chẳng có ma nào thèm lấy gói Dùng thử của bạn, hãy hạ thấp tiêu chuẩn hoặc giảm mức phạt xuống. Nếu khách chịu dùng thử nhưng làm ăn nửa vời, hãy nhấn mạnh việc giải thích lý do các khoản phí sinh ra là để giúp họ, đồng thời bắt buộc phải có các buổi họp bán hàng. Nếu khách không chịu ở lại mua gói dài hạn phía sau, hãy làm nổi bật giá trị của việc gắn bó và thanh toán, nâng cao chất lượng phục vụ, và đảm bảo những gì bạn bán ở backend phải *ăn khớp* với những gì bạn bán ở frontend. Một khi hệ thống đã bắt đầu in tiền, đừng bao giờ dừng lại. 
-
-**Cho phép khách hàng "chuộc lỗi".** Khách hàng thường rất nản chí sau khi bị trừ tiền. Tuy nhiên, bạn hoàn toàn có thể trao cho họ cơ hội để "làm lại từ đầu". Đây là cách cực kỳ hiệu quả để kéo khách hàng trở lại đường đua và chốt thêm đơn hàng. Nhưng nếu họ tiếp tục bỏ lỡ cơ hội đó, bạn hoàn toàn có chính nghĩa để thu phí họ. 
-
-**Cứ gọi nó là Dùng thử miễn phí (Free Trial).** Mặc dù gói Dùng Thử Kèm Phí Phạt có vài “tính năng đặc biệt”, bạn cứ gọi tẹt ga nó là Dùng Thử Miễn Phí cho tôi. Không khéo khách lại sợ hãi và bối rối. Chẳng ai thích bị phạt cả. Và nếu họ thắc mắc tại sao gói dùng thử miễn phí lại kỳ cục thế, cứ điềm nhiên đáp lại: *“Bọn em từ trước đến giờ toàn làm thế này”* hoặc *“Làm thế này khách mới đạt kết quả tốt nhất.”*
-
-**Trả ít hơn ngay hoặc trả nhiều hơn sau so với Dùng thử kèm điều kiện phạt (Trial With Penalty).** Tôi thường dùng "Trả ít hơn ngay hoặc trả nhiều hơn sau" làm chiến lược hạ giá (downsell) cho sản phẩm vật lý hoặc dịch vụ trọn gói một lần. Còn "Dùng thử kèm điều kiện phạt" (Trial With Penalty), tôi dùng làm downsell cho các sản phẩm hoặc dịch vụ định kỳ (recurring). Thêm nữa, tôi thấy mô hình này chỉ thực sự hiệu quả với những loại hình kinh doanh mà khách hàng phải xắn tay vào làm thì mới có kết quả. Nếu bạn tìm ra mô hình nào khác áp dụng được cách này... hãy cho tôi biết nhé!
-
-**Giảm giá giúp lấy được thông tin thẻ (Discounts Get Cards on File).** Nhiều người tỏ ra e ngại khi bạn tặng đồ miễn phí mà lại đòi xin thông tin thẻ thanh toán. Việc đưa ra một mức giá siêu rẻ sẽ là cái cớ hợp lý để bạn yêu cầu họ cung cấp thẻ. Khoản phí nhỏ này đồng nghĩa với việc chiếc thẻ đó nhiều khả năng vẫn sẽ dùng được khi đến kỳ thanh toán tự động tiếp theo. Thế nên, thay vì tặng một tháng miễn phí hoàn toàn, bạn có thể chào mời “tháng đầu tiên chỉ với 1 USD”, sau đó áp dụng mức phí $X cho các tháng tiếp theo.
-
-### **Tóm tắt ý chính**
-
-- Trong một ưu đãi Dùng thử kèm điều kiện phạt (Trial With Penalty), khách hàng được trải nghiệm sản phẩm hoặc dịch vụ miễn phí _với điều kiện họ phải tuân thủ các cam kết của bạn_.
-
-- Các gói downsell dạng Dùng thử kèm điều kiện phạt giúp chốt được những khách hàng từng nói "không".
-
-- Các bước thực hiện: lấy thông tin thẻ, yêu cầu khách cam kết, giải thích rõ những việc họ cần làm cùng các buổi họp bắt buộc để đạt kết quả, và điều gì sẽ xảy ra nếu họ không làm theo.
-
-- Hình thức này giúp thu hút nhiều khách hàng trả phí hơn so với dùng thử miễn phí thông thường, bởi họ sẽ sử dụng sản phẩm nhiều hơn và thực sự nhận được giá trị từ nó.
-
-- Hãy áp dụng chính sách "hoàn tiền" từ chiến lược Giành lại tiền (Win Your Money Back - Attraction Offer #1) để xây dựng tiêu chí cho gói Dùng thử kèm điều kiện phạt. Nhờ đó, khi kết thúc thời gian dùng thử, họ đã hoàn thành những đầu việc tạo nên những khách hàng dài hạn tuyệt vời (đồng thời quảng cáo miễn phí cho doanh nghiệp của bạn).
-
-- Bạn có thể chia nhỏ các khoản phí theo tiêu chí hoặc thu một cục. Tôi thích cách chia nhỏ hơn.
-
-- Bạn kiếm tiền bằng cách giúp khách hàng đạt kết quả và biến họ thành khách hàng trung thành, chứ không phải bằng cách moi tiền họ qua từng khoản phí vụn vặt.
-
-- Hãy tận dụng các buổi kiểm tra giữa chừng (mid-trial check-ins) để tung thêm các offer khác. Nếu họ thích thú, hãy cung cấp thêm những gì họ yêu cầu. Nếu họ gặp vấn đề, hãy đổi sang giải pháp phù hợp hơn với họ. Nếu họ lười dùng, hãy cho họ cơ hội bù đắp để tránh bị phạt phí.
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo về Dùng thử miễn phí (Free Trial Training)**
-
-Không phải mô hình kinh doanh nào cũng làm được dùng thử miễn phí. Nhưng nếu bạn làm được, đây sẽ là một chiêu downsell cực kỳ lợi hại. Dĩ nhiên sẽ có cách làm đúng, cách làm sai, và sẽ có những mô hình phù hợp hay không phù hợp. Tôi đã quay một video miễn phí để giải thích chi tiết nhất có thể về chương trình này. Bạn có thể xem tại acquisition.com/training/money. Tôi có để mã QR ở đây để bạn truy cập nhanh chóng.
-
-### **Downsell theo tính năng (Feature Downsells)**
-
-_Sao chúng ta không thử cách này nhỉ?_
-
-_Tôi không nhớ chính xác lúc nào trong năm 2019._
-
-“Chiêu downsell mới này đã giúp tỷ lệ chốt đơn của tôi tăng gấp ba lần, từ 25% lên 75% trong quý trước. Điên rồ hơn nữa là số lượng người mua gói chính lại tăng lên,” anh ấy vừa nói vừa cắn miếng bánh.
-
-- “Cậu bắt đầu tung ra chính sách trả góp hay giảm giá à?”
-
-- “Không cái nào cả. Trả góp mất thời gian lắm. Còn giảm giá thì làm mất giá trị sản phẩm của tôi.”
-
-_Hửm..._ “Chúng ta đang nói về một sản phẩm phân khúc cao (high-ticket), đúng chứ?”
+_Hửm…_ “Mình đang nói về sản phẩm giá cao (`high-ticket`), đúng không?”
 
 “Chuẩn.”
 
-“Trời. Thế cậu đang làm cách nào thế?
+“Trời. Thế ông làm kiểu gì?”
 
-- “Tôi hạ giá bán, nhưng bù lại tôi cắt bớt một tính năng để biện minh cho việc đó. Bằng cách này, tôi không hề giảm giá.”
+“Tôi hạ giá bán, nhưng hợp thức hóa việc đó bằng cách cắt bớt một tính năng. Làm vậy tôi đâu có giảm giá.”
 
-- “Thế cậu cắt tính năng gì thế?”
+“Thế ông cắt tính năng nào?”
 
-- “Toàn bộ chính sách đảm bảo hoàn tiền của tôi.”
+“Toàn bộ cam kết hoàn tiền 100% của tôi.”
 
-- “Tôi chưa bao giờ nghĩ chính sách bảo hành lại là một tính năng đấy, siêu thú vị l–chờ đã... _cậu downsell bằng cách bỏ luôn chính sách hoàn tiền á?_ ”
+“Tôi chưa bao giờ nghĩ cam kết hoàn tiền (`Guarantee`) lại là một tính năng đấy, hay phết — khoan đã… _ông `downsell` bằng cách cắt luôn cam kết hoàn tiền á?_”
 
-“Đúng vậy. Hiệu quả lắm nhé. Khi gặp phải lời phàn nàn về giá, chúng tôi sẽ hỏi: ‘_Nếu anh/chị không cần lựa chọn hoàn lại tiền, anh/chị có thể trả ít hơn. Hoặc, anh/chị có thể giữ lại chính sách hoàn tiền—anh/chị thích phương án nào hơn?_’ Ngay khi hiểu ra những gì mình sẽ phải đánh đổi, họ thường thốt lên: ‘Thôi dẹp đi, tôi thà giữ chính sách hoàn tiền để còn được nhận lại tiền khi cần’.”
+“Ừ. Hiệu quả cực kỳ. Cứ gặp khách chê đắt là bên tôi hỏi: _‘Nếu anh/chị không cần quyền được hoàn lại tiền, anh/chị có thể trả mức giá thấp hơn. Hoặc anh/chị giữ nguyên cam kết hoàn tiền — anh/chị thích phương án nào hơn?’_ Ngay khi hiểu ra thứ mình sắp phải đánh đổi, họ thường buột miệng: ‘Thôi khỏi, tôi thà giữ cam kết để lỡ có gì còn lấy lại được tiền’.”
 
-“À hiểu rồi... hóa ra họ chỉ nhìn thấy giá trị của chính sách hoàn tiền _sau khi_ bạn tước bỏ nó. Điều đó cũng giải thích tại sao ngày càng nhiều người mua gói chính. Khôn ngoan đấy.” Tôi bồi thêm: “...các con số cụ thể ra sao?”
+“À… ra là họ chỉ nhìn thấy giá trị của cam kết hoàn tiền _sau khi_ ông rút nó đi. Thảo nào lượng người mua gói chính lại tăng mạnh như vậy. Cao tay thật.” Tôi hỏi tiếp: “…tỷ lệ cụ thể chia ra thế nào?”
 
-“Trước đây, tôi chỉ có đúng một lựa chọn giá gốc. Cứ 100 khách gọi tư vấn thì 25 người mua. Giờ đây, có tới 35 người mua gói chính và 40 người chọn gói downsell.”
+“Trước đây tôi chỉ có đúng một mức giá gốc. Cứ 100 khách lên cuộc gọi tư vấn thì 25 người mua. Giờ có tới 35 người mua gói chính và 40 người chọn gói `downsell`.”
 
-“Tuyệt vời! Nó vừa kéo tăng lượng khách mua giá gốc, vừa tăng tỷ lệ chốt đơn tổng thể, _lại còn_ gom được tiền mặt ngay lập tức. Đỉnh thật!”
+“Vậy là vừa tăng khách mua giá gốc, vừa tăng tổng tỷ lệ chốt đơn, _lại vừa_ thu thêm một cục tiền mặt trả trước. Quá đỉnh!”
 
-“Ừ, nó thay đổi cả cuộc đời tôi đấy,” anh ấy nói.
+“Ừ, nó thay đổi cả cuộc đời tôi đấy,” anh ấy đáp.
 
 ***
 
-Hai chương trước chúng ta đã bàn về Downsell bằng hình thức trả góp (Payment Plan Downsells) và Dùng thử kèm điều kiện phạt (Trial With Penalty). Chúng ta thực hiện downsell bằng cách giữ nguyên tổng giá, chỉ thay đổi thời điểm và cách thức thanh toán.
+Hai chương trước chúng ta đã đi qua `Payment Plan Downsells` (Trả góp) và `Trial With Penalty` (Dùng thử kèm điều kiện phạt). Ở đó, ta `downsell` bằng cách giữ nguyên tổng giá bán và chỉ thay đổi thời điểm cùng phương thức thanh toán.
 
-Sang chương này, chúng ta sẽ tìm hiểu về Downsell theo tính năng (Feature Downsells). Với hình thức này, chúng ta downsell bằng cách hạ giá bán. Nhưng thay vì dùng chiêu giảm giá (vẫn sản phẩm đó nhưng rẻ hơn), chúng ta hạ giá _bằng cách thay đổi những gì họ nhận được._
+Sang chương này, ta sẽ mổ xẻ **`Feature Downsells`** (`Downsell` cắt giảm tính năng). Với chiến lược này, ta `downsell` bằng cách hạ giá bán. Nhưng thay vì giảm giá đơn thuần — vốn biến cùng một món hàng thành đồ rẻ tiền hơn — ta hạ giá _bằng cách thay đổi những gì khách nhận được._
 
-### **Mô tả chi tiết**
+### **Mô Tả**
 
-Downsell theo tính năng (Feature Downsells) làm giảm giá bán thông qua việc thay đổi trải nghiệm hoặc quyền lợi của khách hàng. Tôi thường làm điều này bằng cách cung cấp các lựa chọn thay thế với số lượng ít hơn, chất lượng thấp hơn, giá rẻ hơn, hoặc cắt bớt các thành phần không bắt buộc.
+`Feature Downsells` hạ mức giá bằng cách thay đổi thành phần khách hàng nhận được: giảm số lượng, hạ cấp chất lượng, đổi sang phương án thay thế rẻ hơn, hoặc cắt bỏ các cấu phần không bắt buộc.
 
-Mọi tính năng đều đi kèm với một mức giá và một giá trị tương ứng. Nếu bạn bớt đi một thứ, giá giảm xuống là điều hiển nhiên. Nhưng đồng thời, giá trị nhận được cũng sụt giảm. Những tính năng bạn cắt bỏ và mức độ giảm giá sẽ quyết định món hời mà khách hàng nhận được lớn đến mức nào. Sự thay đổi trong tỷ lệ giá-trên-giá trị (price-to-value) này sẽ chi phối hành vi mua hàng của họ. Ai cũng muốn có được _món hời nhất cho riêng mình_.
+Mọi tính năng đều có một mức giá và một giá trị cảm nhận riêng. Khi bạn rút bớt một thứ, tất nhiên giá giảm xuống — nhưng giá trị cũng giảm theo. Việc bạn rút tính năng nào và hạ giá bao nhiêu sẽ quyết định độ hời của thương vụ trong mắt khách hàng. Sự dịch chuyển tỷ lệ giá-trên-giá-trị này điều hướng trực tiếp quyết định mua: ai cũng muốn chốt được _món hời nhất cho riêng mình_.
 
-Ví dụ, nếu bạn loại bỏ những thứ họ ghét và giảm giá thật sâu, họ sẽ cảm thấy đây là một _món hời lớn_. Ngược lại, nếu bạn bỏ đi những thứ họ yêu quý mà chỉ giảm giá một chút, họ sẽ thấy đó là một _món hời tồi_. Cả hai cách đều kích thích khách hàng mua hàng. Trong câu chuyện trên, khách hàng rất thích chính sách bảo hành. _Chính sách bảo hành có giá trị vượt trội so với mức giá của nó._ Thế nên, ngay cả khi họ từ chối ở phút đầu, việc gỡ bỏ chính sách bảo hành đã vạch trần giá trị thực sự của nó ngay tức khắc. Khách hàng nhận ra rằng gói giá cao ban đầu hóa ra lại là _một món hời tốt hơn_. Do đó, sau khi nhìn thấy lựa chọn downsell, họ lại quay sang mua gói ban đầu.
+Chẳng hạn, nếu bạn cắt đi thứ họ vốn chẳng thiết tha mà lại giảm giá sâu, họ được một _món hời hơn hẳn_. Ngược lại, nếu bạn rút đi thứ họ cực kỳ thích mà chỉ giảm giá chút ít, gói `downsell` lập tức trở thành một _kèo thiệt hơn_. Cả hai kịch bản đều thúc khách xuống tiền! Trong câu chuyện mở đầu, khách hàng rất trân trọng cam kết hoàn tiền — _giá trị của lời cam kết đó lớn hơn rất nhiều so với phần chênh lệch giá của nó._ Thế nên dù ban đầu họ lắc đầu, việc tước bỏ cam kết hoàn tiền lập tức phơi bày giá trị thật của nó. Khách hàng nhận ra `Offer` giá cao ban đầu mới là _món hời đáng tiền hơn_ — và quay xe chốt ngay gói gốc sau khi nghe phương án `downsell`.
 
-Khách hàng chỉ thực sự nhận ra giá trị của món đồ bị cắt bỏ _sau khi họ nhìn thấy sự chênh lệch về giá._ Nói cách khác, họ đang cân đo đong đếm giữa số tiền tiết kiệm được và giá trị bị mất đi. Vì vậy, một chiến thuật Downsell theo tính năng khôn ngoan sẽ khiến khách hàng tự “upsell ngược lại” cho các gói đắt tiền hơn. Điều này có nghĩa là bạn nên _cắt bỏ các tính năng từ mức giá trị cao xuống thấp._ Vì ai cũng muốn nhận được <u>nhiều giá trị nhất có thể cho số tiền mình bỏ ra</u>, cách này sẽ thúc đẩy khách hàng lựa chọn gói có giá trị tối ưu nhất cho họ.
+Con người thường chỉ nhận ra giá trị của thứ bị lấy mất _sau khi họ nhìn thấy mức chênh lệch giá_. Họ đặt số tiền tiết kiệm được lên bàn cân so với phần giá trị bị hụt đi. Nhờ vậy, `Feature Downselling` khéo léo sẽ khiến khách tự “`upsell` ngược” bản thân quay về gói đắt tiền hơn. Nguyên tắc ở đây là _cắt các tính năng theo thứ tự từ giá trị cao xuống giá trị thấp_. Vì ai cũng muốn tối đa hóa giá trị trên từng đồng bỏ ra, cách sắp xếp này tạo động lực để khách tự chọn gói mang lại giá trị cao nhất cho họ.
 
-Downsell theo tính năng có một công thức cực kỳ đơn giản: bớt đi một thứ, hạ giá xuống, và dùng những từ ngữ phù hợp để hỏi: “Thế còn phương án này thì sao?”
+Công thức của `Feature Downsells` cực kỳ gọn: rút bớt một thứ, hạ giá xuống, rồi hỏi đại ý: _“Còn phương án này thì sao?”_
 
-### **Ví dụ Về Hạ Cấp Tính Năng (Feature Downsell Examples)** 
+### **Ví Dụ Về `Feature Downsell`**
 
-**Hạ cấp số lượng sản phẩm và dịch vụ.** <u>Đối với dịch vụ,</u> điều này có thể đồng nghĩa với việc giảm bớt khối lượng, ít buổi hơn, thời gian ít hơn hoặc thời lượng ngắn hơn. Đối với sản phẩm, nghĩa là số lượng ít hơn. 
+**`Feature Downsell` Về Số Lượng Sản Phẩm & Dịch Vụ.** Với dịch vụ, đó có thể là khối lượng ít hơn, số buổi ít hơn, thời lượng ngắn hơn hoặc kỳ hạn ngắn hơn. Với sản phẩm vật lý, đó là số lượng đơn vị ít hơn.
 
-<u>Hạ cấp số lượng sản phẩm:</u> _Thay vì dùng gói ba tháng, hay là chúng ta bắt đầu bằng một tháng thôi nhé?_ 
+- **`Downsell` số lượng sản phẩm:** _“Thay vì lấy liệu trình dùng trong ba tháng, hay là mình bắt đầu trước với gói một tháng nhé?”_
+- **`Downsell` số lượng dịch vụ:** _“Thay vì bốn buổi mỗi tháng, sao mình không khởi động ở mức hai buổi một tháng trước?”_
 
-<u>Hạ cấp số lượng dịch vụ:</u> _Thay vì bốn buổi mỗi tháng, sao chúng ta không bắt đầu với hai buổi thôi nhỉ?_ 
+**`Feature Downsell` Về Chất Lượng Sản Phẩm.** Hãy nghĩ tới các phiên bản đời cũ hơn, vật liệu kém bền hơn, hoặc chất liệu mang biểu tượng địa vị thấp hơn, v.v.
 
-**Hạ cấp** **<u>chất lượng sản phẩm.</u>** Hãy nghĩ đến các phiên bản cũ hơn, vật liệu ít bền hơn, vật liệu có "tầm vóc" xã hội thấp hơn, v.v. 
+- **`Downsell` chất lượng sản phẩm:** _“Thay vì ghế bọc da thật, bên tôi có thể đổi sang bản bọc da tổng hợp (`vinyl`), anh/chị thấy sao?”_
 
-<u>Hạ cấp chất lượng sản phẩm:</u> _Thay vì ghế da, chúng ta đổi sang ghế giả da nhé, ý bạn thế nào?_ 
+**`Feature Downsell` Về Chất Lượng Dịch Vụ.** Mảng này có vô vàn biến số để điều chỉnh. Dưới đây là những chiều kích tôi thường dùng để thay đổi cấp độ chất lượng dịch vụ *(Gợi ý: Bạn hoàn toàn có thể đảo chiều danh sách này để nâng cấp chất lượng làm gói `Upsell`)*:
 
-**Hạ cấp chất lượng dịch vụ.** Điều này bao gồm rất nhiều khía cạnh. Tôi sẽ chỉ cho bạn một vài cách tôi thường dùng để thay đổi chất lượng dịch vụ. Gợi ý: Cách này cũng dùng để _nâng cao_ chất lượng dịch vụ được luôn. 
+- **`Downsell` chất lượng dịch vụ:** _“Thay vì gói phản hồi siêu tốc trong 5 phút, hay là mình bắt đầu với gói phản hồi qua ngày hôm sau? Bạn vẫn nhận được đầy đủ câu trả lời mà tiết kiệm được một khoản kha khá — chỉ chậm hơn chút xíu thôi.”_
 
-<u>Hạ cấp chất lượng dịch vụ:</u> _Thay vì thời gian phản hồi trong 5 phút, sao chúng ta không bắt đầu với mức phản hồi vào ngày hôm sau nhỉ? Bạn sẽ tiết kiệm được một chút chi phí mà vẫn nhận được câu trả lời—chỉ là chậm hơn một chút thôi._ 
+**Các biến số điều chỉnh chất lượng dịch vụ phổ biến:**
 
-<u>Các đặc điểm hạ cấp chất lượng dịch vụ khác:</u> 
+- **Khung thời gian phục vụ:** Chỉ đi vào khung giờ cố định so với đến bất cứ lúc nào tùy thích
+  - Ngày trong tuần: Thứ Hai / Thứ Tư / Thứ Sáu so với Tất cả các ngày trong tuần
+  - Giờ trong ngày: Hành chính 9h–17h so với 24/24
+  - Thời lượng: Cuộc gọi hỗ trợ 15 phút so với Cuộc gọi hỗ trợ 60 phút
+- **Phạm vi địa điểm:** Chỉ dùng tại 1 cơ sở cố định so với toàn bộ chuỗi cơ sở
+- **Chính sách hủy/đổi lịch:** Mất phí đổi lịch so với đổi lịch miễn phí
+- **Tốc độ phản hồi:** Phản hồi trong vài phút so với vài giờ so với vài ngày, v.v.
+- **Tốc độ bàn giao:** Xếp hàng chờ tới lượt so với luồng ưu tiên; nhận ngay trong ngày / hôm sau so với tuần kế tiếp, v.v.
+- **Tỷ lệ phục vụ:** Kèm 1–1 so với 1–nhiều (nhóm) so với nhiều–1 (cả đội ngũ chăm sóc một khách)
+- **Kênh giao tiếp:** Hỗ trợ qua tin nhắn văn bản so với chat trực tuyến so với gọi video, v.v.
+- **Cấp bậc nhân sự thực thi:** Đích thân chủ doanh nghiệp làm so với chuyên viên kỳ cựu so với nhân viên mới
+- **Trực tiếp (`Live`) so với Ghi hình sẵn (`Recorded`):** Xem ngay lúc sự kiện đang diễn ra so với xem lại bản thu _sau khi_ đã kết thúc
+- **Trực tiếp tại chỗ (`In-Person`) so với Từ xa (`Remote`):** Có mặt tận nơi so với theo dõi từ xa
+- **`DIY`, `DWY`, `DFY`:** Tự làm (`Do It Yourself`) so với Cùng làm với chuyên gia (`Done With You`) so với Làm trọn gói từ A–Z (`Done For You`)
+- **Thời hạn hiệu lực:** Quyền truy cập trọn đời so với giới hạn trong thời gian X so với chỉ mở vào khung giờ nhất định
+- **Mức độ cá nhân hóa:** Phiên bản tiêu chuẩn đại trà so với thiết kế may đo cho riêng bạn
+- **Bảo hiểm / Cam kết (`Insurance/Guarantee`):**
+  - Thời hạn: Cam kết 1 năm so với Cam kết trọn đời
+  - Phạm vi bảo vệ: Chỉ bảo vệ trước một rủi ro cụ thể so với mọi rủi ro phát sinh
+  - Điều khoản: Vô điều kiện so với Có điều kiện (chỉ áp dụng khi bạn hoàn thành đủ X, Y, Z)
 
-- <u>Khung thời gian tiếp cận: Đến theo khung giờ cố định so với bất cứ lúc nào bạn muốn.</u> 
-   - Ngày trong tuần: Thứ Hai/Thứ Tư/Thứ Sáu so với Tất cả các ngày 
-   - Giờ trong ngày: 9 đến 5 giờ so với 24/7 
-   - Thời lượng: Cuộc gọi hỗ trợ 15 phút so với Cuộc gọi hỗ trợ 60 phút 
+**`Downsell` Bằng Cách Cắt Bỏ Hoàn Toàn Một Tính Năng.** Thay vì giảm số lượng hay hạ chất lượng, bạn gỡ hẳn tính năng đó ra khỏi gói. Trong câu chuyện đầu chương, người bán đã gỡ bỏ toàn bộ cam kết hoàn tiền.
 
-- <u>Địa điểm áp dụng: Tại một cơ sở cố định so với toàn bộ các cơ sở của chúng tôi.</u> 
-- <u>Chính sách hủy lịch: Phí đổi lịch so với miễn phí.</u> 
+- **`Downsell` gỡ bỏ hẳn tính năng:** _“Thay vì gói đầy đủ gồm chat ưu tiên, hỗ trợ email và gọi điện định kỳ, sao mình không giữ lại chat với email thôi và bỏ phần gọi điện để giảm chi phí cho bạn? Mọi thắc mắc của bạn vẫn được giải đáp trọn vẹn, chỉ là đỡ tốn thời gian gọi của đôi bên nên bên tôi trừ thẳng khoản tiết kiệm đó vào giá cho bạn.”_
 
-- <u>Tốc độ phản hồi: Phản hồi tính bằng phút so với giờ so với ngày, v.v.</u> 
+**`Feature Downsell` Từ Làm Trọn Gói (`Done-For-You`) Xuống Tự Làm (`Do-It-Yourself`).** Nếu khách đã từ chối sạch mọi gói `downsell` dịch vụ của bạn, bạn vẫn có thể `downsell` sang một sản phẩm tự làm khác giải quyết cùng vấn đề đó:
 
-- <u>Tốc độ bàn giao: Xếp hàng chờ so với ưu tiên, làm trong ngày/hôm sau so với tuần tới, v.v.</u> 
+- **Bác sĩ nắn chỉnh cột sống (`Chiropractor`):** _“Thay vì các buổi nắn chỉnh trực tiếp tại phòng khám, hay là mình bắt đầu trước với bộ dụng cụ hỗ trợ để bạn tự chăm sóc tại nhà?”_ — rồi bán máy massage cầm tay, con lăn giãn cơ (`foam roller`), thảm tập, v.v.
+- **Thầu sơn nhà:** _“Nếu ngân sách chưa đủ thuê đội tôi sơn trọn gói cả căn nhà, hay để tôi bán sơn chuẩn cho anh rồi cho anh thuê máy phun sơn công nghiệp tính giá theo ngày?”_
+- **Alex Hormozi:** _“Thay vì để tôi và đội ngũ mua lại cổ phần rồi trực tiếp xắn tay vận hành mở rộng công ty bạn, sao bạn không tham dự một kỳ `workshop` thực chiến trước?”_ *(Khụ khụ — ghé **acquisition.com** nhé).*
 
-- <u>Tỷ lệ phục vụ: Một-kèm-một so với một-kèm-nhiều so với nhiều-kèm-một.</u> 
+### **Lưu Ý Quan Trọng**
 
-- <u>Phương thức giao tiếp: Hỗ trợ qua tin nhắn (Text Support) so với Hỗ trợ qua chat (Chat Support) so với Hỗ trợ qua gọi video (Video Call Support), v.v.</u> 
+**Hãy Nhớ: Tuyệt Đối Không Mặc Cả Giá.** Những kẻ đòi trả ít tiền hơn cho đúng món hàng y hệt là “khủng bố kinh doanh”. Mà tôi thì không đàm phán với khủng bố. Muốn trả ít tiền hơn ngay lúc này — chào gói trả góp (`Payment Plan`). Muốn tổng số tiền phải trả thấp hơn — chào gói cắt giảm tính năng (`Feature Downsell`). Chấm hết. Không ai được trả rẻ hơn _chỉ vì họ đòi thế_.
 
-- <u>Trình độ nhân sự hỗ trợ:</u> Chủ doanh nghiệp so với nhân viên lâu năm so với nhân viên mới, v.v. 
+**Giữ Vững Tâm Thế Người Dẫn Đường Tận Tâm.** Hãy nhớ, bản chất của `Feature Downselling` là cùng khách tìm ra _thương vụ hời nhất và hợp nhất với họ_. Tâm thế đó giữ cuộc trò chuyện ở thế đồng hành hợp tác thay vì đấu trí đối kháng. Nếu bạn chèo kéo ép mua, khách sẽ kiệt sức rất nhanh. Còn khi bạn thực sự là người dẫn đường tận tâm, bạn có thể `downsell` qua nhiều nấc liên tiếp mà khách vẫn thoải mái lắng nghe.
 
-- <u>Trực tiếp (Live) so với Ghi hình sẵn (Recorded): Xem sự việc đang diễn ra ngay lúc đó so với xem lại _sau_ khi sự việc đã kết thúc.</u> 
+**Liên Tục Tinh Chỉnh Quy Trình `Feature Downsell`.** Việc của chúng ta là tối đa hóa tỷ lệ giá trị trên chi phí _trong mắt khách hàng_. Thời gian đầu, bạn chưa thể nắm hết gu ưu tiên của họ. Nhưng khi giải quyết cùng một bài toán lặp đi lặp lại cho cùng một tệp khách hàng, bạn sẽ nhìn ra chính xác đâu là tính năng họ coi như vàng. Khi đã nắm rõ, hãy chuẩn hóa lộ trình `Feature Downsell`. Tỷ lệ chốt đơn tăng vọt khi bạn biết trước tổ hợp tính năng nào cần rút ra ở từng nấc.
 
-- <u>Trực tiếp tại chỗ (In-Person) so với Từ xa (Remote): Xem tận mắt tại nơi xảy ra so với xem từ một nơi khác.</u> 
+**Cách Tôi Chuẩn Hóa Lộ Trình `Downsell` Của Mình.** Nấc đầu tiên, tôi cắt đi một tính năng giá trị cao và chỉ hạ giá _một chút_ — chủ đích để họ tiếc mà quay lại chốt `Offer` và mức giá gốc. Nếu họ vẫn chưa mua, tôi mới tiếp tục gỡ dần từng tính năng và hạ giá sâu hơn cho tới khi chạm điểm họ gật đầu. Tôi thà để khách sở hữu _một phần giải pháp_ còn hơn ra về tay trắng.
 
-- <u>DIY, DWY, DFY (Tự làm, Đồng hành cùng làm, Làm trọn gói): Do It Yourself (Tự làm) so với Done With You (Làm cùng bạn) so với Done For You (Làm trọn gói cho bạn).</u> 
+**Đặt Tên Hấp Dẫn Cho Các Tổ Hợp Tính Năng.** Hãy đặt tên gói cao cấp nhất theo một vị thế đáng khao khát đối với khách hàng của bạn — ví dụ “Gói Cá Voi” (`The Whale Package`), “Lột Xác Toàn Diện” (`The Total Transformation`), “Gói Đại Gia” (`High Roller`), v.v.
 
-- <u>Thời hạn hiệu lực: Dùng vĩnh viễn so với dùng trong X khoảng thời gian so với dùng vào các thời điểm cụ thể.</u> 
+Hãy nhìn cách các hãng hàng không phân hạng ghế và tạo ra hệ thống **Hạng Nhất (`First Class`) → Hạng Thương Gia (`Business Class`) → Hạng Phổ Thông (`Economy`)** của riêng bạn.
 
-- <u>Tính cá nhân hóa: Sản phẩm đại trà so với thiết kế riêng cho bạn.</u> 
+**Tôi Đặt Tên Gói Thấp Nhất Là “Gói Tối Thiểu” (`The Minimum`).** Tôi khoái cái tên này vì nó ngầm định rằng họ _ít nhất_ cũng phải lấy từ mức đó trở lên. Khi khách đã lắc đầu với mọi gói cao hơn, tôi chỉ hỏi nhẹ: _“Vậy mình không lấy gì thêm ngoài Gói Tối Thiểu nữa đúng không?”_ — gài phản xạ nói “không” để chốt “có” giống hệt kỹ thuật `Classic Upsell`.
 
-- <u>Bảo hiểm / Bảo hành:</u> 
-   - Thời gian bảo hành: Trong một năm so với Trọn đời. 
-   - Phạm vi bảo hiểm: Một sự cố tồi tệ cụ thể xảy ra so với Bất kỳ sự cố tồi tệ nào xảy ra. 
-   - Điều khoản: Vô điều kiện so với Chỉ áp dụng khi bạn thực hiện XYZ. 
+**Đo Nhiệt Độ Sau Hai Lần `Downsell` (Giống Quy Trình Trả Góp).** Nếu bạn đã điều chỉnh hai nấc liên tiếp mà khách vẫn từ chối, hãy kiểm tra lại xem họ có thực sự muốn giải quyết vấn đề không: _“Tôi hiểu. Cho tôi hỏi nhanh một câu để chắc chắn nhé: trên thang điểm từ 1 đến 10, mức độ bạn thực sự muốn đạt được kết quả này là bao nhiêu?”_
 
-**Hạ cấp bằng cách** **<u>Loại Bỏ Hoàn Toàn Tính Năng.</u>** Thay vì giảm số lượng hoặc chất lượng, bạn cắt bỏ hẳn tính năng đó. Trong câu chuyện, anh ấy đã cắt bỏ một gói bảo hành. 
+**Nếu Họ Chấm Từ 8 Trở Lên, Chuyển Sang `Payment Plan Downsell`.** _“Tuyệt vời. Vậy bạn yên tâm, mình sẽ tìm cách thu xếp phương án thanh toán để bạn bắt đầu được.”_ Còn nếu họ chấm 7 trở xuống, hãy hỏi: _“Vậy gói như thế nào sẽ là điểm 10 với bạn?”_ — rồi sắp xếp lại tổ hợp tính năng sao cho tiệm cận điểm 10 đó. Lưu ý: bạn hoàn toàn có thể đan xen linh hoạt giữa `Feature Downsell` và `Payment Plan Downsell`. Kết hợp nhuần nhuyễn cả hai vũ khí này, khách gần như không còn lý do để từ chối bạn.
 
-<u>Hạ cấp bằng cách loại bỏ hoàn toàn tính năng:</u> _Thay vì hỗ trợ ưu tiên qua chat, email và cuộc gọi, sao chúng ta không giữ lại hỗ trợ qua chat và email nhưng bỏ bớt các cuộc gọi để giúp bạn tiết kiệm chi phí? Bạn vẫn sẽ nhận được câu trả lời, chỉ là giúp chúng ta tiết kiệm thời gian hơn và chúng tôi có thể chuyển phần tiết kiệm đó cho bạn._ 
+**Sau Mỗi Lần `Downsell`, Hãy Hỏi “Chốt Nhé?” (`Deal?`) Hoặc “Hợp Lý Chứ?” (`Fair Enough?`).** Câu hỏi ngắn này hiệu quả đến _kinh ngạc_. Hiếm ai thấy bạn vừa chủ động điều chỉnh quyền lợi vì họ xong lại mở miệng bảo “Không, thế chẳng công bằng chút nào”. Bạn có thể nghe trực tiếp cách tôi dẫn dắt `Feature Downsells` trong Tập 202 trên podcast _The Game_: _“How to close everyone: downselling like a pro”_ (Cách chốt mọi khách hàng: `downsell` như một chuyên gia).
 
-**Hạ cấp từ Làm Trọn Gói (Done-For-You) xuống Tự Làm (Do-It-Yourself).** Nếu khách hàng từ chối tất cả các gói downsell dịch vụ của bạn, bạn có thể downsell sang một sản phẩm khác giải quyết cùng một vấn đề. 
+**Buổi Định Hướng Miễn Phí (`Free Orientation`) Thúc Đẩy Mạnh Các Gói `DIY Downsell`.** Khi ai đó đã từ chối toàn bộ các gói dịch vụ làm trọn gói (`DFY`), tôi sẽ nói: _“Dù đợt này mình chưa đồng hành trực tiếp cùng nhau trong gói X được, tôi vẫn muốn hỗ trợ bạn. Hay ngày mai bạn cứ ghé buổi định hướng miễn phí về X nhé?”_ Cuối buổi định hướng đó, tôi chào một sản phẩm tự làm (`DIY`) giải quyết cùng bài toán với dịch vụ `DFY`. Chẳng hạn, với những khách từ chối gói huấn luyện thể hình, tôi mời họ tham dự buổi định hướng _miễn phí_. Khoảng một nửa số khách nhận lời có mặt, và gần như toàn bộ số đó đều mua thực phẩm bổ sung ngay cuối buổi. Doanh thu rơi thẳng vào túi từ những người vốn dĩ đã nói không — gần như tiền tươi cộng thêm mà chẳng tốn thêm mấy công sức.
 
-<u>Downsell sản phẩm từ Làm Trọn Gói xuống Tự Làm:</u> 
+**Đưa Chính Cam Kết (`Guarantee`) Vào Kịch Bản `Feature Downsell`.** Nếu `Offer` của bạn đang có sẵn cam kết hoàn tiền hoặc cam kết kết quả, hãy biến thao tác gỡ bỏ cam kết đó thành một bước trong quy trình `Feature Downsell`. Ai cũng chuộng cảm giác an toàn; việc rút cam kết đi sẽ khiến hàng loạt khách hàng chợt bừng tỉnh về giá trị của nó và lật kèo từ “không” quay lại “có”.
 
-- <u>Bác sĩ nắn chỉnh xương khớp (Chiropractor):</u> _Thay vì các buổi nắn chỉnh trực tiếp, hay là chúng ta bắt đầu bằng một số dụng cụ để bạn có thể tự làm tại nhà?_ Sau đó, bạn có thể bán các dụng cụ mát-xa tại nhà, ống lăn bọt biển (foam rollers), thảm tập, v.v. 
+**`Feature Downsell` Cho Chính Khách Hàng Hiện Tại.** Những khách hàng khai thác hết mọi tính năng họ trả tiền luôn gắn bó lâu hơn hẳn nhóm đóng tiền mà bỏ không. Vì vậy, hễ thấy khách hàng nào lâu không đụng tới một tính năng, hãy chủ động đề xuất hạ giá gói — để họ chỉ trả tiền cho những gì thực sự dùng. Một là họ sẽ bảo muốn giữ lại và tích cực xài tính năng đó trở lại; hai là họ cực kỳ hài lòng vì bạn chủ động trao cho họ _món hời công bằng hơn_. Tốn chút công chăm sóc, nhưng ăn đứt cảnh họ hủy gói rời bỏ (`Churn`). _Sự thật thú vị:_ Nhóm khách hàng được chúng tôi chủ động `downsell` xuống gói thấp hơn _may đo riêng cho nhu cầu thực của họ_ lại là tệp có giá trị vòng đời (`LTV`) cao thứ nhì trong toàn bộ tập khách hàng của tôi! Khi người ta cầm trong tay sản phẩm mình thích ở mức giá mình thấy công bằng, họ cứ thế trả tiền mãi.
 
-- <u>Thợ sơn nhà (Painter):</u> _Nếu bạn không đủ tiền thuê tôi sơn nhà trọn gói, sao tôi không cung cấp sơn cho bạn và cho bạn thuê máy phun sơn tính cước theo ngày nhỉ?_ 
+**Đổi Giảm Giá Lấy Đánh Giá, Chứng Thực Và Lời Giới Thiệu (`Reviews`, `Testimonials`, `Referrals`).** Hàng đổi hàng là phương thức giao thương cổ xưa nhất nhân loại — hòn đá sắc của tôi đổi lấy tấm da thỏ của bạn. Và tôi cực mê trao đổi kiểu này. Khi vấp phải phản đối về giá, đôi lúc tôi giảm giá để đổi lấy hoạt động quảng bá từ khách. Ví dụ: _“Tôi sẽ bớt ngay $100 nếu bạn cam kết đủ 4 việc: 1) Viết đánh giá cho tôi trên tất cả các trang review; 2) Quay một video chứng thực kết quả (`testimonial`); 3) Đăng bài công khai trên mạng xã hội ở đầu kỳ, giữa kỳ và cuối chương trình để cập nhật tiến trình thay đổi của bạn; 4) Giới thiệu cho tôi hai người bạn mà bạn muốn rủ đi tập cùng. Chốt nhé?”_ Với tôi, giá trị truyền thông kia lời gấp bội tờ $100. Còn với khách, bỏ vài phút đăng bài lại nhẹ nhàng hơn nhiều so với tờ $100 tiền mặt. Đôi bên cùng thắng!
 
-- <u>Alex Hormozi:</u> _Thay vì tôi và đội ngũ mua lại công ty của bạn và trực tiếp vực dậy doanh nghiệp của bạn, sao bạn không đến tham gia một buổi workshop nhỉ?_ (*Hắng giọng* Hãy truy cập acquisition.com).
+### **Tóm Tắt Ý Chính**
 
-### **Lưu ý quan trọng**
+- `Feature Downsells` hạ giá bán bằng cách rút bớt thành phần trong `Offer`.
+- Công thức cốt lõi: lấy bớt một thứ ra, hạ giá xuống, rồi hỏi _“còn mức này thì sao?”_
+- Các hướng `Feature Downsell` điển hình gồm: giảm số lượng, hạ cấp chất lượng, đổi sang phương án thay thế rẻ hơn, hoặc cắt bỏ hẳn tính năng.
+- Khách hàng thường chỉ thấm thía giá trị của tính năng bị cắt _sau khi thấy khoản chênh lệch giá_ — nhờ đó đẩy nhiều người quay lại chốt gói giá cao ban đầu.
+- Cắt thứ họ ghét + giảm giá sâu → nhiều người chốt gói `downsell`.
+- Cắt thứ họ mê + giảm giá ít → nhiều người quay về chốt `Offer` gốc.
+- Cú `downsell` đầu tiên nhắm tới việc kéo họ _cân nhắc lại `Offer` gốc_. Các cú `downsell` kế tiếp nhắm tới việc tìm ra _gói hời nhất phù hợp với túi tiền của họ_.
+- Nếu khách từ chối liên tiếp nhiều nấc `downsell`, hãy đo lại thang điểm khao khát (1–10) trước khi chào tiếp.
+- Nếu khách đã ưng tổ hợp tính năng nhưng vẫn kẹt ở tổng giá, hãy chuyển sang `Payment Plan Downsell` — cực kỳ sắc bén.
+- Chủ động `Feature Downsell` cho khách hàng hiện tại _trước khi_ họ nảy sinh ý định hủy dịch vụ.
+- Bạn luôn có thể đổi khoản ưu đãi giá lấy cam kết viết đánh giá, quay `testimonial` và giới thiệu bạn bè quảng bá cho doanh nghiệp.
 
-**Hãy nhớ: Tuyệt đối không bao giờ thương lượng về giá.** Những kẻ đòi trả ít tiền hơn cho cùng một sản phẩm/dịch vụ chính là "những kẻ khủng bố kinh doanh". Tôi không đàm phán với khủng bố. Nếu họ muốn trả ít hơn ở hiện tại—hãy đề xuất phương án trả góp (payment plan). Nếu họ muốn tổng chi phí rẻ hơn—hãy dùng chiến thuật hạ cấp tính năng (Feature Downsell). Tuyệt đối không để ai được trả ít đi *chỉ vì họ thích thế*. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Chuyên Sâu Về `Feature Downsell` [Không Cần Điền Thông Tin]**
 
-**Giữ vững vị thế của một người dẫn đường tận tâm.** Hãy nhớ, Feature Downsell nghĩa là cố gắng tìm ra *món hời tốt nhất dành riêng cho họ*. Điều này biến cuộc trò chuyện thành sự hợp tác thay vì đối đầu. Nếu bạn tỏ ra ép buộc, khách hàng sẽ nhanh chóng kiệt quệ sự kiên nhẫn. Còn nếu giữ vững vai trò người dẫn đường tận tâm, bạn có thể hạ cấp gói dịch vụ bao nhiêu lần tùy ý mà không làm khách hàng mệt mỏi.
+Nắm vững nghệ thuật bóc tách tính năng trong sản phẩm và dịch vụ sẽ trao cho bạn lợi thế cạnh tranh khổng lồ — giúp gói hàng vừa siêu lợi nhuận _vừa_ giữ trọn sức hút trong mắt người mua. Đây là một trong những chủ đề tâm đắc nhất của tôi, nên tôi đã quay riêng một bài đào tạo bổ sung gửi tặng bạn. Như thường lệ, bạn có thể xem ngay tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để truy cập tức thì.
 
-**Tinh chỉnh quy trình Feature Downsell của bạn.** Nhiệm vụ của chúng ta là làm sao để sản phẩm đạt mức giá trị so với chi phí cao nhất *trong mắt khách hàng*. Nhưng ở giai đoạn đầu, bạn sẽ chưa hiểu rõ sở thích của họ. Vì vậy, khi giải quyết cùng một vấn đề cho cùng một tệp khách hàng, bạn sẽ dần học được đâu là thứ họ trân trọng nhất. Một khi đã nắm được điều đó, bạn có thể chuẩn hóa quy trình Feature Downsell của mình. Feature Downsell sẽ chốt sale tốt hơn rất nhiều khi bạn biết trước nên kết hợp những tính năng nào để chào hàng.
+![Mã QR video đào tạo miễn phí Feature Downsell](../assets/images/100m-money-models/04-03-qr-139.png)
 
-**Cách tôi chuẩn hóa quy trình Downsell.** Đầu tiên, tôi cắt bớt một thứ có giá trị và giảm giá *một chút*. Tôi làm điều này để họ cân nhắc lại offer/mức giá ban đầu. Nếu cách đó thất bại, tôi tiếp tục cắt giảm tính năng và hạ giá cho đến khi họ chịu mua. Tôi thà để mọi người nhận được *một phần gì đó* còn hơn là tay trắng ra về.
+### **Kết Luận Phần `Downsell Offers`**
 
-**Đặt tên cho các tổ hợp tính năng của bạn.** Hãy đặt tên cho gói đắt nhất theo một mốc thành tựu hoặc vị thế mà khách hàng khao khát, chẳng hạn như “Gói Cá Voi” (The Whale Package), “Gói Lột Xác Toàn Diện” (The Total Transformation), “Gói Dân Chơi” (High Roller), v.v. 
+_Ai rồi cũng mua một thứ gì đó._
 
-Hãy nhìn các hãng hàng không. Hãy tạo ra phiên bản Thương gia (First Class) → Phổ thông đặc biệt (Business Class) → Phổ thông (Economy) của riêng bạn.
+![Biểu tượng mũi tên đô-la đi xuống kết luận Phần Downsell Offers](../assets/images/100m-money-models/04-03-02.png)
 
-**Tôi đặt tên cho gói rẻ nhất của mình là “Gói Tối Thiểu” (The Minimum).** Tôi thích cái tên này vì nó ngụ ý rằng họ phải nhận được *ít nhất* là mức đó. Nếu ai đó từ chối tất cả các gói khác, tôi chỉ đơn giản nói: *"Vậy không thể thấp hơn gói Tối Thiểu được nữa phải không?"* để khiến họ nói "không" thành "có" (giống như chiến thuật Classic Upsell).
+`Downsells` trao cho bạn thêm những cơ hội quý giá để giữ khách ở lại bằng cách xoay chuyển tiếng _“không”_ thành tiếng _“có”_. Xét cho cùng, bí quyết không nằm ở việc chế ra cả trăm sản phẩm khác nhau với cùng một cách chào bán, mà nằm ở việc _thiết kế cả trăm `Offer` linh hoạt cho cùng một sản phẩm cốt lõi_. Nhưng dù biến hóa thế nào đi nữa, nguyên tắc bất di bất dịch vẫn là: _không bao giờ bán đúng thứ y hệt với giá rẻ hơn_. Chúng ta chỉ liên tục điều chỉnh cấu trúc `Offer` cho đến khi chạm đúng _món hời tối ưu nhất dành riêng cho người khách trước mặt_. Dòng tiền mặt thu thêm từ những thương vụ tưởng chừng đã tuột tay ấy sẽ làm bùng nổ lợi nhuận 30 ngày đầu và đưa doanh nghiệp bạn bứt phá vượt xa mọi mục tiêu.
 
-**Kiểm tra độ “nóng” sau hai lần Downsell (Giống như với phương án trả góp).** Nếu bạn đổi ý liên tục hai lần mà họ vẫn từ chối, hãy kiểm tra xem họ có thực sự muốn sản phẩm đó hay không. Tôi thường nói đại loại như: _“Hiểu rồi. Nhanh một chút nhé, tôi chỉ muốn chắc chắn thôi. Theo thang điểm từ 1 đến 10, bạn khao khát món này đến mức nào?”_ 
+Vậy là đến đây, chúng ta đã dùng `Attraction Offers` để kéo khách hàng _mua lần đầu tiên_. Chúng ta đã dùng `Upsells` để dẫn dắt họ mua thêm giải pháp kế tiếp. Và giờ tôi vừa trao trọn cho bạn ba quy trình `Downsell` uy lực nhất _phòng khi họ nói lời từ chối_: `Payment Plan Downsells`, `Trial With Penalty`, và `Feature Downsells`.
 
-**Nếu họ nói từ 8 trở lên, hãy chuyển sang Downsell bằng phương án trả góp (payment plan).** _“Tuyệt vời. Đừng lo. Chúng ta sẽ tìm cách biến nó thành hiện thực cho bạn.”_ Nếu họ nói từ 7 trở xuống, hãy hỏi: _“Điểm 10 thì trông sẽ thế nào nhỉ?”_, sau đó tái cấu trúc các tính năng để đáp ứng mức "điểm 10" đó của họ. Lưu ý: Điều này có nghĩa là bạn có thể linh hoạt chuyển đổi qua lại giữa phương án trả góp và Feature Downsell. Khi kết hợp cả hai, bạn sẽ trở thành một đối tượng cực kỳ khó bị từ chối.
+Tiếp theo, chúng ta sẽ bước vào mảnh ghép cuối cùng của một **`$100M Money Model`** (Mô hình Kiếm tiền Trăm triệu đô) — **`Continuity Offers`** (Các `Offer` Doanh thu Định kỳ): _làm thế nào để khách hàng tiếp tục mua và gắn bó dài lâu._
 
-**Sau mỗi lần Downsell, hãy hỏi “Chốt nhé?” (Deal?) hoặc “Hợp lý chứ?” (Fair Enough?).** Cách này mang lại hiệu quả *kinh ngạc*. Rất ít khách hàng thấy bạn thay đổi offer vì họ rồi lại thốt lên rằng “Không, thế vẫn chưa công bằng”. Hãy nghe cách tôi trình bày Feature Downsell trong Tập 202 của podcast *The Game*, với chủ đề “Cách chốt mọi khách hàng: Downsell như mộtpro”.
+## **Phần V: `Continuity Offers` (Ưu Đãi Doanh Thu Định Kỳ)**
 
-**Các buổi định hướng miễn phí giúp thúc đẩy Feature Downsell dạng Tự làm (Do-It-Yourself).** Khi ai đó đã từ chối mọi dịch vụ Trọn gói (Done For You - DFY), tôi sẽ hỏi: _“Dù chúng ta không làm việc cùng nhau về vấn đề X, tôi vẫn muốn giúp bạn. Hay là thế này, ngày mai bạn cứ ghé tham gia một buổi định hướng miễn phí về X nhé?”_ Vào cuối buổi định hướng, tôi sẽ chào bán một sản phẩm tự làm (DIY) giúp giải quyết chính xác vấn đề đó. Ví dụ, tôi từng tặng một buổi định hướng *miễn phí* cho những ai từ chối gói dịch vụ thể hình của mình. Trong số những người đến tham gia (khoảng một nửa), hầu như tất cả họ đều mua thực phẩm bổ sung. Nó mang lại cho tôi nguồn tiền từ những kẻ lẽ ra đã từ chối. Tiền tươi thóc thật mà chẳng tốn thêm mấy công sức.
+_Bạn có thể xén lông một con cừu suốt cả đời, nhưng chỉ lột da nó được đúng một lần. — John, một người thầy thuở đầu của tôi_
 
-**Feature Downsell các chính sách bảo hành (Guarantees) của bạn.** Nếu bạn đã có sẵn chính sách bảo hành, hãy biến việc gỡ bỏ nó thành một phần trong quy trình Feature Downsell. Mọi người đều coi trọng sự an toàn, vì vậy việc loại bỏ bảo hành sẽ khiến nhiều người nhận ra giá trị thực sự của nó. Điều này thường xoay chuyển một lời từ chối ban đầu thành một cái gật đầu đồng ý.
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Continuity](../assets/images/100m-money-models/05-01-01.png)
 
-**Feature Downsell với <u>Khách hàng hiện tại.</u>** Những khách hàng sử dụng mọi tính năng mà họ đã trả tiền sẽ duy trì việc thanh toán lâu hơn những người khác. Vì vậy, một khi bạn thấy khách hàng nào đó không sử dụng một tính năng nào đó, hãy đề xuất một mức giá thấp hơn—chỉ trả tiền cho những tính năng họ thực sự dùng. Họ sẽ hoặc là nói rằng họ muốn giữ lại tính năng đó và bắt đầu dùng nó—hoặc là cảm thấy vui vì bạn đã cho họ một *món hời tốt hơn*. Việc này đòi hỏi chút công sức, nhưng vẫn tốt chán so với việc họ hủy gói. <u>Thú vị là:</u> Những khách hàng được chúng tôi downsell xuống một gói thấp hơn *dành riêng cho họ* lại sở hữu giá trị vòng đời cao thứ hai trong số tất cả khách hàng của tôi. Khi mọi người có trong tay sản phẩm họ thích với mức giá mà họ cho là công bằng, họ sẽ tiếp tục trả tiền.
+Tôi là một tín đồ của mô hình doanh thu định kỳ (`Continuity`) suốt cả sự nghiệp: từ huấn luyện thể hình cá nhân, mở chuỗi phòng gym, cấp phép mô hình phòng gym (`Gym Launch`), thực phẩm bổ sung, phần mềm, cho đến hiện tại với Acquisition.com… và hàng loạt mảng khác. Khỏi cần nói cũng biết tôi mê mô hình này đến nhường nào. Lý do cốt lõi: khi làm `Continuity` đúng cách, bạn vừa thu hút được nhiều khách hàng hơn _vừa_ kiếm được nhiều tiền hơn từ mỗi người. **`Continuity Offers`** _cung cấp giá trị liên tục mà khách hàng trả phí định kỳ — cho đến khi họ hủy dịch vụ_. Chúng khuếch đại lợi nhuận trên từng khách hàng và trao cho bạn thêm một mảnh ghép cuối cùng để chào bán. Cái hay tuyệt đối của `Continuity Offers` nằm ở chỗ: bạn chỉ chốt bán một lần, nhưng tiền cứ thế chảy về lặp đi lặp lại.
 
-**Đổi chác bằng Review, Testimonial (Lời chứng thực) và Giới thiệu (Referrals).** Trao đổi hiện vật/dịch vụ là hình thức giao thương cổ xưa nhất. Hòn đá sắc bén của tôi đổi lấy tấm da thỏ của bạn. Và tôi cực kỳ thích kiểu trao đổi này. Nếu gặp phải sự phản đối về giá, đôi khi tôi sẽ đề nghị giảm giá đổi lại việc quảng cáo giúp tôi. Ví dụ: _“Tôi sẽ trừ thẳng 100 đô vào giá nếu bạn: 1) Để lại đánh giá trên mọi nền tảng review 2) Quay một video testimonial 3) Đăng bài công khai lên mạng xã hội vào lúc bắt đầu, giữa chừng và khi kết thúc chương trình để khoe tiến độ của bạn 4) Giới thiệu cho tôi hai người bạn mà bạn muốn cùng tham gia việc này. Chốt nhé?”_ Với tôi, giá trị của việc quảng cáo đáng giá hơn khoản giảm giá 100 đô. Với họ, 100 đô ít giá trị hơn việc phải làm mấy thứ quảng cáo kia. Cả hai cùng thắng (Win-win).
+Để tôi làm một phép tính nhỏ.
 
----
+Giả sử bạn chào một gói giá $1,000 cho 100 người và 10 người mua — bạn thu về $10,000 (`10 × $1,000`).
 
-### **Tóm tắt cốt lõi**
+Giờ vẫn tiếp cận đúng 100 người đó, nhưng thay vì bán gói $1,000 một cục… bạn chuyển nó thành gói định kỳ $50/tháng. Ở ngưỡng $50 nhẹ nhàng này, ta dễ dàng chốt được 40 trên 100 người. Và nếu giữ chân được nhóm khách đó trong 20 tháng, _bạn vẫn thu về đủ $1,000 từ mỗi khách hàng._ Từ chỗ thu $10,000 hôm nay và $0 về sau, bạn chuyển sang thu $2,000 ngay hôm nay và **$40,000** theo thời gian!
 
-- Feature Downsell giúp giảm giá bằng cách cắt bớt các thành phần.
+Chưa hết, còn một khoản lãi kép ẩn đằng sau: ở trường hợp đầu, bán được cho 10 khách nghĩa là về sau bạn chỉ có vỏn vẹn 10 người để `upsell` tiếp. Còn khi dùng `Continuity Offer` chốt được 40 khách, bạn có tệp khách hàng lớn **gấp bốn lần** để `upsell` các giải pháp khác về sau. Khác biệt một trời một vực.
 
-- Bạn lấy đi một thứ, hạ giá xuống, và hỏi “thế này thì sao?”.
+Ví dụ trên phơi bày rõ cả mặt mạnh lẫn mặt yếu của `Continuity`: bạn kéo được lượng khách đông hơn hẳn so với các gói đắt tiền, nhưng dòng tiền mặt thu về _ngay lúc này_ lại mỏng hơn _rất nhiều_. Chính đặc điểm đó khiến `Continuity` rất khó đứng _độc lập một mình_ làm `Attraction Offer`. Dù tiềm năng sinh lời ngày mai có dồi dào đến mấy, dùng `Continuity` làm mồi thu hút đầu phễu một mình vẫn dễ đẩy bạn vào cảnh hụt hơi tiền mặt ngay hôm nay.
 
-- Các hình thức Feature Downsell điển hình gồm: giảm số lượng, giảm chất lượng, thay thế bằng lựa chọn rẻ hơn, hoặc xóa bỏ hẳn tính năng.
+Ngược lại, khi đặt `Continuity Offers` ở _chặng cuối cùng_, chúng ta gom trọn tinh hoa của cả hai thế giới: vừa đút túi tiền tươi dồi dào ngay hôm nay từ `Attraction Offers`, `Upsell Offers` và `Downsell Offers`; vừa thu thêm một khoản nhỏ hôm nay kèm cả núi dòng tiền đều đặn trong tương lai từ `Continuity Offers`.
 
-- Mọi người có xu hướng nhìn ra giá trị của thứ bạn vừa cắt bỏ *sau khi họ nhìn thấy sự chênh lệch về giá*. Điều này có thể thuyết phục nhiều người quay sang chọn gói đắt tiền hơn.
+Nói rõ để bạn linh hoạt: bạn vẫn có thể triển khai `Continuity Offers` ở bất cứ vị trí nào và theo bất kỳ cách nào mình muốn — dùng để thu hút khách mới, `upsell` hay `downsell` khách hiện tại, hoặc kéo khách cũ quay trở lại đều được.
 
-- Nếu bạn cắt bỏ những thứ họ ghét và giảm giá thật sâu, sẽ có nhiều người đồng ý mua gói downsell.
+Ngoài ra, chỉ _một số_ sản phẩm/dịch vụ mới thực sự hợp với `Continuity Offer`. Bắt khách đóng tiền định kỳ… mãi mãi cho một buổi `workshop` gói gọn trong một ngày thì thật ngớ ngẩn — với sản phẩm kiểu đó, khách chỉ nên trả dần cho tới khi hết giá trị gói, tức là mô hình trả góp (`Payment Plan`). Ở chiều ngược lại, thu một mức giá trọn gói duy nhất (dù cao đến mấy) để cam kết phục vụ khách mãi mãi cũng thường là sai lầm chí mạng. Hễ khách hàng còn nhận được giá trị liên tục theo thời gian, việc họ thanh toán định kỳ theo thời gian là hoàn toàn hợp lẽ.
 
-- Nếu bạn cắt bỏ những thứ họ thích và chỉ giảm giá một chút, nhiều người sẽ chọn lại gói ban đầu.
+### **Ba Loại `Continuity Offers`**
 
-- Lần downsell đầu tiên giúp họ *cân nhắc lại offer ban đầu của tôi*. Những lần downsell tiếp theo giúp họ tìm ra *món hời tối ưu nhất cho riêng mình*.
+Mọi `Offer` đều sống nhờ khả năng khiến khách hàng mở ví mua lần đầu. Riêng `Continuity Offers` còn sống nhờ khả năng khiến khách hàng _tiếp tục trả tiền kỳ này qua kỳ khác_. Tôi giải quyết gọn cả hai vế đó bằng cách kết hợp quà tặng (`bonuses`), ưu đãi chiết khấu (`discounts`) và điều khoản phí (`fees`):
 
-- Nếu khách hàng tiềm năng từ chối nhiều lần downsell liên tiếp, hãy kiểm tra xem họ có thực sự muốn sản phẩm đó hay không trước khi tiếp tục.
+- **`Continuity Bonus Offers`** (Ưu đãi Quà tặng kèm Định kỳ)
+- **`Continuity Discount Offers`** (Ưu đãi Giảm giá Định kỳ)
+- **`Waived Fee Offer`** (Ưu đãi Miễn Phí Khởi tạo)
 
-- Nếu khách hàng thích tổ hợp tính năng nhưng vẫn chê đắt, hãy chuyển sang phương án downsell bằng trả góp. Cực kỳ hiệu quả.
+Xong phần bức tranh tổng thể. Bạn không thể giữ chân khách hàng gắn bó lâu dài nếu họ còn chưa bước chân vào gói định kỳ… nên ta hãy bắt đầu ngay từ khâu kéo họ gia nhập!
 
-- Hãy Feature Downsell với khách hàng hiện tại *trước khi* họ kịp hủy dịch vụ.
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Về `Continuity` Và `Continuity Offers`**
 
-- Bạn có thể giảm giá cho khách hàng để đổi lấy việc họ quảng bá cho doanh nghiệp của bạn.
+Hầu như mọi doanh nghiệp tôi từng gây dựng đều có động cơ tăng trưởng từ doanh thu định kỳ (`Continuity`). Nó giống hệt một quả cầu tuyết càng lăn càng phình đại. Tôi đã quay sẵn một video hệ thống hóa sâu hơn chủ đề này dành tặng bạn — xem hoàn toàn miễn phí (không cần để lại email) tại **acquisition.com/training/money** hoặc quét mã QR dưới đây.
 
----
+![Mã QR video đào tạo miễn phí Continuity Offers](../assets/images/100m-money-models/05-01-qr-143.png)
 
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Feature Downsell [Không cần đăng ký]**
+***
 
-Thấu hiểu các tính năng bên trong dịch vụ và sản phẩm sẽ mang lại cho bạn lợi thế khổng lồ. Nó giúp bạn tối ưu hóa lợi nhuận *trong khi* vẫn giữ được sức hút đối với khách hàng. Đây là một trong những chủ đề yêu thích nhất của tôi và tôi đã làm riêng cho bạn một bài đào tạo chuyên sâu về nó. Bạn có thể xem ngay tại acquisition.com/training/money như thường lệ. Tôi đã đính kèm mã QR để bạn truy cập nhanh chóng và dễ dàng.
+### **Ưu Đãi Quà Tặng Kèm Định Kỳ (`Continuity Bonus Offers`)**
 
-### **Lời kết về Downsell Offers** 
+_Nếu bạn đã thích món này, bạn sẽ phát mê thứ tôi sắp tặng tiếp theo…_
 
-_Ai rồi cũng phải mua một thứ gì đó._ 
+![Hình vẽ tay minh họa Continuity Bonus Offers: Mua lẻ $600 hoặc nhận miễn phí khi đăng ký hội viên $200/tháng](../assets/images/100m-money-models/05-01-02.png)
 
+_Mùa thu năm 2019 — Thời điểm tôi phát hiện ra quà tặng (`bonuses`) kéo lượng người gia nhập gói định kỳ tăng vọt như thế nào…_
 
+Hồi đó tôi dạy các chủ phòng gym bán chương trình thử thách 6 tuần (`six-week challenges`) và họ kiếm tiền như hái. Tuy nhiên, một số chủ phòng tập lại làm chưa khéo khâu chuyển đổi học viên sang thẻ hội viên định kỳ sau khi kết thúc 6 tuần. Rồi đùng một cái… tôi thấy một phòng gym trước giờ vốn lẹt đẹt bỗng báo cáo bảng số liệu _vượt xa_ cả những cơ sở xuất sắc nhất hệ thống.
 
-Downsells mang đến cho bạn cơ hội thứ hai để chốt khách bằng cách biến lời từ chối thành những cái gật đầu đồng ý. Vì vậy, vấn đề không nằm ở việc có hàng trăm sản phẩm khác nhau với cùng một offer, mà là việc <u>có hàng trăm offer khác nhau cho cùng một sản phẩm. Nhưng dù thế nào đi nữa, offer đó</u> _chắc chắn không phải là bán đồ rẻ hơn với chất lượng kém hơn._ Chúng ta chỉ đơn giản là tinh chỉnh offer cho đến khi nó trở thành _món hời tuyệt đối dành riêng cho họ_ . Khoản doanh thu dôi dư này sẽ làm bùng nổ lợi nhuận 30 ngày của bạn và phóng xe băng băng vượt qua mọi mục tiêu. 
+Tất nhiên tôi lập tức gọi điện điều tra…
 
-Tóm lại, chúng ta đã dùng Attraction Offers để khiến khách hàng _mua hàng lần đầu_. Chúng ta đã dùng Upsells để khiến họ mua món tiếp theo. Và giờ đây, tôi đã chia sẻ với bạn ba chiến lược Downsell mạnh mẽ nhất của mình _để phòng hờ trường hợp họ từ chối_: Trả góp định kỳ (Payment Plan Downsells), Dùng thử kèm điều kiện phạt (Trial With Penalty), và Cắt giảm tính năng (Feature Downsells). 
+“Ông bạn — số liệu bên ông điên rồ thật sự. Làm cách nào ông chuyển đổi được lắm hội viên đến thế?” tôi hỏi.
 
-Tiếp theo, chúng ta sẽ bước vào giai đoạn cuối cùng của mô hình kiếm tiền triệu đô *$100M Money Model* —đó chính là Continuity Offers (Offer duy trì): _bí quyết giữ chân khách hàng mua hàng mãi mãi._ 
+“Thực ra tôi đâu còn chạy thử thách 6 tuần theo kiểu cũ nữa,” anh ta đáp.
 
+“Khoan. Ý ông là sao? Ông vẫn đang chạy quảng cáo thu khách bằng chương trình thử thách 6 tuần cơ mà?”
 
+“Đúng. Nhưng khi khách bước chân vào phòng tập, tôi chào họ một phương án khác.”
 
-# **PHẦN V: CONTINUITY OFFERS** 
+“Ok… kể rõ tôi nghe xem nào.”
 
-_Bạn có thể cạo lông cừu suốt đời, nhưng chỉ lột da nó được đúng một lần. - John, một người thầy đời đầu_ 
+“Bên tôi vẫn tư vấn theo đúng kịch bản chuẩn, vẫn báo giá chương trình thử thách như bình thường. Nhưng ngay khoảnh khắc khách gật đầu tỏ ý muốn tham gia, chúng tôi hỏi luôn: _‘Bạn có muốn được tặng miễn phí toàn bộ chương trình này không?’_ Tất nhiên ai chẳng đáp có. Lúc đó tôi mới mở bài: nếu họ đăng ký làm hội viên định kỳ ngay hôm nay, bên tôi tặng miễn phí luôn khóa thử thách 6 tuần đó — khách mê tít. Chưa dừng lại ở đó, khi trở thành hội viên, _họ còn được mở khóa_ hàng loạt đặc quyền chỉ dành riêng cho hội viên: ưu tiên chọn khung giờ tập đẹp, dùng buồng nhuộm da (`tanning booth`), vé dự sự kiện VIP và đủ thứ hay ho khác. Tỷ lệ chốt cao khủng khiếp. Cuối cùng, bọn tôi `upsell` thêm gói đóng trước dài hạn có chiết khấu.”
 
+“Bước `upsell` đó diễn ra thế nào?” tôi hỏi tiếp.
 
+“Ngay khi ai vừa đồng ý làm hội viên, bọn tôi bồi liền một câu: _‘Bạn có muốn tiết kiệm thêm một khoản nữa không?’_ Khách lập tức nghiêng người lắng nghe. Thế là chúng tôi chào ưu đãi chiết khấu kèm quà tặng đặc biệt nếu họ thanh toán trước 6 tháng hội viên.”
 
-Tôi đã gắn bó với mô hình continuity suốt cả sự nghiệp: từ thể hình cá nhân, phòng gym, nhượng quyền phòng gym, thực phẩm bổ sung, phần mềm, cho đến hiện tại là Acquisition.com… và rất nhiều thứ khác nữa. Khỏi phải nói, tôi là một fan cuồng của mô hình này. Lý do chính rất đơn giản: khi bạn làm đúng continuity, bạn sẽ thu hút được nhiều khách hàng hơn _và_ kiếm được nhiều tiền hơn từ họ. Continuity Offers _cung cấp giá trị liên tục mà khách hàng sẽ trả tiền định kỳ—cho đến khi họ hủy dịch vụ_ . Chúng giúp tối đa hóa lợi nhuận từ mọi khách hàng và trao cho bạn một thứ cuối cùng để chào bán. Sức mạnh của Continuity Offers nằm ở chỗ bạn chỉ bán một lần, nhưng tiền cứ thế chảy vào túi hết lần này đến lần khác. 
+“Đỉnh thật. Thế giờ còn ai mua gói thử thách 6 tuần lẻ ban đầu nữa không?”
 
-Để tôi giải thích rõ hơn nhé. 
+“Vẫn có một số người chọn chứ. Tiền mặt trả trước một cục mà, sao phải chê.”
 
-Giả sử bạn chào bán một sản phẩm trị giá $1,000 cho 100 người và có 10 người mua—bạn đút túi $10,000 (10 x $1,000). 
+“Quá hay. Ông bóc tách cụ thể mấy con số trước – sau cho tôi xem với?”
 
-Giờ thì, giả sử bạn tiếp cận đúng 100 người đó nhưng thay vì bán gói $1,000… bạn đổi thành $50 mỗi tháng. Với mức giá 50 đô này, chúng ta có thể chốt được 40/100 người mua. 
+“Trước đây, cứ 100 người tới tư vấn thì bọn tôi chốt được 34 người mua thử thách 6 tuần. Vài tuần sau kết thúc khóa, chuyển đổi được một nửa (_17 người_) ở lại đóng phí hội viên. Còn bây giờ, chỉ khoảng 15 người mua lẻ gói thử thách, nhưng có tới _40 người_ vào thẳng gói hội viên định kỳ ngay từ đầu! Và trong 40 người đó, khoảng 8 người chốt tiếp gói `upsell` trả trước 6 tháng.”
 
+“Để tôi tóm lại xem có chuẩn không nhé… ông _tăng gấp ba_ doanh số hội viên định kỳ… _vẫn_ thu tiền tươi từ nhóm mua thử thách lẻ… _lại còn_ chồng thêm một cục tiền mặt trả trước từ gói 6 tháng nữa??”
 
+Anh chàng gần như không kìm nổi nụ cười ngoác tới mang tai. Mà tự hào cũng xứng đáng thôi — một cú tinh chỉnh nhỏ xíu nhưng đúng chất thiên tài.
 
-Và, nếu bạn giữ chân được những khách hàng đó trong suốt hai mươi tháng, _tổng số tiền bạn thu về từ mỗi khách hàng vẫn là $1,000._ Thay vì thu về $10,000 ngay lập tức và $0 về lâu dài, bạn sẽ nhận được $2,000 ngay hôm nay và $40,000 trong tương lai. 
+### **Mô Tả**
 
-Một điểm cộng tuyệt vời nữa: ở ví dụ đầu tiên, nếu bạn chỉ bán được cho 10 khách hàng, bạn sẽ chỉ có vỏn vẹn 10 người để upsell về sau. Còn nếu bạn dùng Continuity Offer và chốt được 40 khách hàng, bạn sẽ có lượng khách hàng lớn gấp bốn lần để upsell sau này. Một sự khác biệt một trời một vực. 
+Với **`Continuity Bonus Offers`**, bạn tặng khách hàng một món quà cực kỳ giá trị _nếu_ họ đăng ký gói định kỳ ngay hôm nay. Thông thường, bản thân món quà tặng kèm có giá trị cảm nhận lớn hơn cả kỳ thanh toán định kỳ đầu tiên. Toàn bộ bí quyết chỉ gói gọn có vậy.
 
-Ví dụ này cho thấy rõ ưu và nhược điểm của continuity. Bạn có thể thu hút nhiều khách hàng hơn so với việc bán một sản phẩm đắt đỏ, nhưng số tiền bạn kiếm được _ngay lúc này_ lại ít hơn _rất nhiều_. Điều đó khiến nó trở nên khó khăn nếu dùng làm Attraction Offer _<u>độc lập</u>_ <u>.</u> Ngay cả khi tiềm năng kiếm tiền trong tương lai có lớn đến đâu, các Continuity Attraction Offers vẫn sẽ khiến bạn thiếu hụt dòng tiền trầm trọng ở hiện tại. 
+- **Quà tặng (`Bonus`) — cộng thêm giá trị:** Với sản phẩm vật lý, bạn có thể tặng nhiều món phụ kiện nhỏ hoặc một sản phẩm lớn bổ trợ trực tiếp cho gói đặt mua định kỳ. Với dịch vụ, bạn tặng một lộ trình chuyên biệt, buổi thiết lập & định hướng đầu vào (`Onboarding`), công cài đặt hệ thống, hoặc mở khóa một tính năng giá trị cao.
+- **Giảm giá (`Discount`) — gọt bớt chi phí:** Hãy nhớ, bất cứ thứ gì bạn tặng miễn phí đều có thể trình bày dưới góc độ ưu đãi giảm giá và ngược lại. Cả đồ miễn phí lẫn mức giảm giá đều tác động mạnh lên tâm lý ra quyết định, nên ta kết hợp _cả hai_ để hưởng trọn sức mạnh kép.
 
-Bằng cách đặt các Continuity Offers ở _bước cuối cùng_, chúng ta sẽ có được tất cả những gì tinh túy nhất. Chúng ta vừa có dòng tiền ngay lập tức từ Attraction Offers, Upsell Offers và Downsell Offers; lại vừa có một ít tiền tươi hôm nay cùng núi tiền trong tương lai từ Continuity Offers. 
+Khi chào `Continuity Offers`, lượng khách chịu _bắt đầu gia nhập_ luôn tăng mạnh hễ tôi bồi thêm nhiều thứ đáng thèm muốn (`bonuses`) và gỡ bớt rào cản chi phí (`discounts`). Tất nhiên, công thức này càng bốc hơn khi thêm chút tính cấp bách (`Urgency`) — chỉ áp dụng nếu họ tham gia _ngay lúc này_. Ngoài ra, bạn có thể cho phép mua lẻ món quà đó như một gói độc lập, hoặc quy định _chỉ_ ai đăng ký gói định kỳ mới được nhận. Cả hai hướng đều chạy tốt.
 
-Nói cho rõ ràng nhé—bạn có thể tung ra Continuity Offers ở bất cứ đâu và bằng bất cứ cách nào bạn muốn. Chúng có thể dùng để thu hút khách hàng mới, upsell và downsell khách hàng hiện tại, hoặc tái kích hoạt khách hàng cũ. 
+Nếu đứng lẻ một mình, `Continuity Offers` thu về ít tiền mặt tức thời nên rất chật vật để bù đắp chi phí quảng cáo có lãi. Nhưng với cấu trúc phối hợp của tôi, doanh nghiệp vẫn cán đích mục tiêu lợi nhuận 30 ngày ngon lành: đầu tiên, tôi triển khai trọn bộ các `Attraction`, `Upsell` và `Downsell Offers` để gom dòng tiền lớn trước. Kế đến, `Continuity Offers` cộng thêm một khoản tiền mặt từ kỳ thanh toán tháng đầu tiên. Ngay sau đó, với những khách vừa đăng ký trả theo tháng, tôi chào tiếp ưu đãi chiết khấu nếu họ trả gộp trước nhiều tháng. Nước đi liên hoàn này vừa đẩy vọt lợi nhuận 30 ngày để có dư tiền tái đầu tư quảng cáo, _vừa_ bồi đắp dòng doanh thu định kỳ (`recurring revenue`) dày lên từng tháng. Quá đẹp!
 
-Thêm nữa, chỉ có _một số_ mặt hàng mới phù hợp với Continuity Offer. Thật ngớ ngẩn nếu bắt ai đó trả tiền cho một workshop một ngày… mãi mãi. Nó chỉ hợp lý khi họ trả tiền cho đến khi hoàn vốn—và lúc đó nó biến thành một hình thức trả góp. Ngược lại, bạn chắc chắn sẽ sai lầm nếu bán một mức giá cố định (dù là giá cao) cho một dịch vụ được cung cấp mãi mãi. Nếu khách hàng nhận được giá trị đều đặn theo thời gian, họ cũng nên trả tiền đều đặn theo thời gian. 
+**Ghi chú của Tác giả:** Trong suốt sự nghiệp, tôi chưa từng thấy doanh nghiệp `Continuity` thành công nào chỉ bán trơ trọi một gói thẻ hội viên đơn lẻ. Tất cả đều thiết kế thêm các cấu phần phụ trợ để `upsell`. Lý do rất thực tế: chạy quảng cáo bán thẳng gói định kỳ cực khó có lãi ngay, vì chẳng ai muốn gánh cam kết trừ tiền hàng tháng cho một thứ mình còn chưa thử. Để hóa giải, các doanh nghiệp khôn ngoan thu hút khách bằng bản dùng thử hoặc chương trình đầu phễu trước; rồi ngay khi khách bước vào, họ `upsell` thêm tính năng nâng cao và các gói trả trước dài hạn — vừa gom đủ tiền tươi nuôi quảng cáo _vừa_ tích lũy nền doanh thu định kỳ bền vững.
 
-### **Ba loại Continuity Offers** 
+### **Ví Dụ Thực Tế Để Kéo Khách Bắt Đầu Gói Định Kỳ**
 
-Mọi offer đều phụ thuộc vào việc khiến khách hàng rút hầu bao mua hàng. Tuy nhiên, Continuity Offers đòi hỏi bạn phải khiến khách hàng tiếp tục mua hàng dài dài. Tôi đạt được cả hai mục tiêu này bằng cách kết hợp các gói quà tặng (bonuses), ưu đãi giảm giá (discounts) và phí (fees). 
+#### **Sản Phẩm Vật Lý: `Continuity Offer` Thức Ăn Thú Cưng**
 
-Continuity: Bonus Offers (Ưu đãi quà tặng) 
+- **Quà tặng một lần (`One-Time Bonus`):** Tặng miễn phí trọn bộ sưu tập đồ chơi cho cún chúng tôi từng sản xuất (trị giá $800) khi bạn đăng ký gói giao thức ăn cho cún định kỳ $59/tháng.
+- **Quà tặng hàng tháng (`Monthly Bonuses`):** Mỗi tháng hội viên được tặng kèm một món đồ chơi mới tinh cho cún cưng.
 
-- Continuity: Discount Offers (Ưu đãi giảm giá) 
-- Waived Fee Offer (Ưu đãi miễn phí) 
+#### **Dịch Vụ: `Offer` Chương Trình Tăng Tốc Ngắn Hạn (`Short-Term Accelerator`)**
 
+- **Quà tặng một lần:** Khóa Tăng Tốc Ngắn Hạn có giá bán lẻ $1,000. Nhận hoàn toàn miễn phí khi bạn đăng ký làm hội viên định kỳ ở mức $100/tháng.
+- **Gói đặc quyền hội viên (`Bonus Package`):** Thành viên cộng đồng VIP được ưu tiên giữ chỗ đầu tiên tại mọi sự kiện, khung giờ hỗ trợ dài hơn, đội ngũ chuyên viên chăm sóc cấp cao hơn, v.v.
 
+#### **Sản Phẩm Số (`Digital Product Offer`)**
 
-Giờ chúng ta đã nắm rõ phần nền tảng. Bạn không thể giữ chân khách hàng ở lại với mô hình continuity nếu họ còn chưa chịu bắt đầu… thế nên hãy bắt đầu từ vạch xuất phát trước đã. 
+- **Quà tặng một lần:** Nhận trọn bộ 40 ấn phẩm bản tin chuyên sâu trước đây của tôi (tổng trị giá $15,880) ngay khi đăng ký hội viên hôm nay với mức phí $399/tháng sau 30 ngày dùng thử miễn phí.
+- **Ưu đãi giá trọn đời + Quà tặng trọn đời (`Lifetime Discount + Lifetime Bonuses`):** Nếu kích hoạt thanh toán ngay hôm nay, bạn được khóa mức giá ưu đãi trọn đời chỉ còn $299/tháng, đồng thời nhận bản điện tử sớm hơn _kèm_ một ấn bản in giấy gửi tận nhà mỗi tháng.
 
-**QUÀ TẶNG MIỄN PHÍ: Đào tạo về Continuity và Continuity Offers** Hầu như mọi doanh nghiệp tôi từng xây dựng đều được vận hành dựa trên mô hình continuity. Nó giống như một quả cầu tuyết càng lăn càng lớn. Tôi đã làm riêng cho bạn một video hướng dẫn chi tiết hơn về chủ đề này. Bạn có thể xem hoàn toàn miễn phí (không cần để lại email) tại acquisition.com/training/money. Hãy quét mã QR nhé. 
+*(Lưu ý: Hãy tận dụng chính danh sách biến số dịch vụ ở chương `Feature Downsells` trước đó để chế ra những gói `Bonus` sắc bén hơn).*
 
+### **Lưu Ý Quan Trọng**
 
+**Quảng Bá Món Quà Tặng (`Bonus`), Đừng Quảng Bá Thẻ Hội Viên.** Câu mời _“Hãy tham gia chương trình hội viên của tôi”_ nhạt nhòa hơn gấp bội so với _“Nhận miễn phí món quà cực giá trị này”_. Hãy đưa món quà lên tuyến đầu quảng cáo; đợi khi khách hào hứng bước vào rồi mới giải thích cơ chế hội viên đi kèm.
 
+**Thiết Kế `Bonuses` Theo Tư Duy Tương Tự `Upsells`.**
 
+- **Thêm số lượng cùng loại (`More of the same`):** Tặng miễn phí kho lưu trữ bản tin suốt 2 năm qua khi đăng ký hội viên.
+- **Bổ trợ chéo (`Complementary`):** Tặng kèm gói tư vấn dinh dưỡng miễn phí khi đăng ký thẻ hội viên tập luyện thể hình.
+- **Nâng hạng đặc quyền (`Upgrade`):** Tặng miễn phí đặc quyền thẻ Vàng khi đăng ký gói thẻ Đồng *(số lượng giới hạn)*.
 
-### **Continuity Bonus Offers** 
+**Giữ Quà Tặng Gắn Chặt Với `Core Offer`.** Nếu món quà lệch pha quá xa so với sản phẩm cốt lõi, bạn sẽ _hút nhầm tệp khách hàng_. Ví dụ: đừng tặng áo phông miễn phí để kéo khách cho dịch vụ công nghệ B2B; nhưng tặng áo phông in mẫu miễn phí để chốt gói thuê bao dịch vụ in ấn áo đồng phục thì lại chuẩn không cần chỉnh.
 
-_Nếu bạn thích món này, bạn sẽ phát cuồng vì món tiếp theo tôi sắp giới thiệu đấy…_ 
+**Ưu Tiên Biến Những Thứ Bạn _Đang Có Sẵn Và Vẫn Phải Làm_ Thành Quà Tặng.** Chẳng hạn, kho bản tin 2 năm cũ không tốn của bạn thêm một giây sản xuất nào nhưng lại mang giá trị tham khảo cực lớn. Hay quy trình định hướng đầu vào (`Onboarding`) đằng nào bạn cũng bắt buộc phải làm để khách biết đường sử dụng dịch vụ — vậy sao không gắn cho nó một mức giá đàng hoàng rồi trao tặng như một phần quà giá trị? Khi chính bạn trân trọng và định giá rõ ràng cho nó, khách hàng cũng sẽ trân trọng nó.
 
+**Tặng Quà Vật Lý Cho Sản Phẩm Số, Và Tặng Quà Số Cho Sản Phẩm Vật Lý.** Nếu bán gói hội viên nội dung số, tôi có thể tặng mũ, áo hoặc bộ công cụ vật lý gắn liền với chương trình. Ngược lại, nếu bán dịch vụ/sản phẩm vật lý như thẻ hội viên CLB quyền Anh (`boxing`), việc tặng kèm quyền xem các lớp tập phát trực tiếp (`livestream`) tại nhà sẽ kéo thêm rất nhiều người đăng ký. Chiến lược đan chéo này thường giúp kéo giảm chi phí thu hút một khách hàng (`CAC`) xuống sâu hơn nhiều so với giá vốn món quà — và đó chính là đích nhắm của chúng ta. Kể cả có vài người lấy quà xong rồi hủy sớm, phần chi phí quảng cáo tiết kiệm được vẫn dư sức bù đắp. Nếu `CAC` của bạn đang quá đắt đỏ, hãy thử ngay đòn này.
 
+**Định Giá Neo Cho Quà Tặng Phải Thực Tế Và Đáng Tin.** Mức neo giá trị (`value-anchor`) của quà tặng càng lớn thì `Offer` càng cuốn hút — nhưng con số đó bắt buộc phải hợp lý và thuyết phục. Nhiều chủ doanh nghiệp tự bịa ra những mức giá trên trời vô căn cứ; làm vậy chẳng những không neo được giá mà còn đánh sập niềm tin nơi khách hàng. Cách hay nhất là đem tặng chính những sản phẩm/chương trình bạn từng bán thật trước đây: lịch sử giá bán thực tế sẽ biến chúng thành mức chiết khấu và quà tặng _thật 100%_ không ai bắt bẻ được.
 
-_Mùa thu năm 2019. Thời điểm tôi nhận ra rằng các gói quà tặng (bonuses) giúp lôi kéo nhiều người tham gia chương trình continuity hơn…_ 
+**Trao Danh Hiệu Cấp Bậc Cũng Là Một Dạng `Bonus` Quyền Lực.** Hãy cân nhắc phong danh hiệu cho khách hàng khi họ chạm các cột mốc gắn bó 3 tháng, 6 tháng, 12 tháng và xa hơn — ví dụ Bạc, Vàng, Kim Cương, Kim Cương Đôi (`Double Diamond`), v.v. Một người bạn thân của tôi áp dụng chiêu này và phát hiện ra sau một thời gian, hội viên còn tự hào và khao khát danh hiệu hơn bất kỳ món quà vật chất nào khác — thậm chí khi gặp cô ấy, họ còn tự giới thiệu bản thân kèm theo cấp bậc danh hiệu của mình! Thế nên nếu bí ý tưởng quà tặng, chí ít hãy trao cho khách hàng một danh xưng thật đáng tự hào.
 
-Tôi từng dạy các chủ phòng gym cách bán thử thách sáu tuần (six-week challenges) và họ đã kiếm được bộn tiền. Nhưng một số người trong số họ lại kém khoản chuyển đổi khách hàng sang gói continuity sau khi kết thúc thử thách. Rồi bỗng nhiên… tôi thấy một phòng gym trước đây từng chật vật nay lại khoe những con số vượt trội _vung trời_ so với những cơ sở top đầu của chúng tôi. 
+**Linh Hoạt Hoán Đổi Giữa “Quà Tặng Miễn Phí” Và “Giảm Giá Sâu”.**
 
-Tự nhiên thấy tò mò, tôi liền vào cuộc điều tra… 
+- **Dạng Quà tặng miễn phí:** Đăng ký hội viên $200/tháng, nhận ngay chương trình trị giá $1,000 hoàn toàn miễn phí!
+- **Dạng Giảm giá sâu:** Mua chương trình $1,000 với giá chỉ **$1** khi bạn đăng ký hội viên $200/tháng.
 
-“Này anh bạn—số liệu của cậu khủng thật đấy. Bí quyết nào giúp cậu chốt được nhiều hội viên thế?” Tôi hỏi. 
+**Khi Trình Bày `Continuity Offer`, Hãy Neo Giá Vào Món Quà Trước.** Bước một, hãy bán thật kỹ giá trị và lợi ích của món quà tuyệt vời kia — khoan nói về gói định kỳ, chỉ tập trung làm họ thèm muốn _món quà_ và báo mức giá bán lẻ của nó làm mỏ neo. Con số đó có thể làm họ hơi giật mình — _càng tốt!_ Vì ngay nhịp sau bạn sẽ mỉm cười hỏi: _“Bạn có muốn biết cách sở hữu toàn bộ gói này hoàn toàn miễn phí không?”_ Khi họ gật đầu (mà chắc chắn họ sẽ gật đầu), bạn mới tung lời giải: _“Chỉ cần đăng ký làm hội viên VIP hôm nay, bạn sẽ được tặng trọn bộ hoàn toàn miễn phí ngay khi gia nhập. Hoặc bạn cũng có thể mua lẻ nó với giá $XXX — bạn thích phương án nào hơn?”_
 
-“Thực ra tôi có làm mấy cái thử thách sáu tuần nữa đâu,” cậu ta đáp. 
+**Cộng Dồn Nhiều Tầng Quà Tặng (`Bonus Stacking`) Để Kéo Thêm Người Tham Gia.** Sau khi tiết lộ họ được nhận miễn phí món quà chính khi làm hội viên, hãy bồi tiếp: _“Chưa hết đâu… ngay khi trở thành hội viên, bạn còn được nhận thêm [đặc quyền tuyệt vời 1], [đặc quyền tuyệt vời 2], [đặc quyền tuyệt vời 3].”_ Nhớ đọc rõ mức giá trị quy đổi bằng tiền của _từng món một_ để đóng cọc mỏ neo giá trị. Xếp chồng quà tặng theo nhịp này sẽ đẩy tỷ lệ gia nhập gói định kỳ lên cao hơn nữa.
 
-“Khoan đã. Ý cậu là sao? Cậu vẫn đang chạy marketing cho thử thách sáu tuần cơ mà, đúng không?” 
+**Khóa Độc Quyền Quà Tặng Cho Hội Viên Khi Muốn Dồn 100% Khách Vào Gói Định Kỳ.** Nếu mục tiêu của bạn là đưa tất cả mọi người vào đường ray doanh thu định kỳ, hãy biến tư cách hội viên thành cánh cửa duy nhất — tức là không bán lẻ món quà ở ngoài, _chỉ_ ai đăng ký hội viên mới được chạm tay vào nó.
 
-“Đúng thế. Nhưng khi họ bước chân đến đây, tôi mời họ một thứ khác cơ.” 
+**Tỷ Lệ Định Giá Giữa Gói Mua Đứt Một Lần (`Standalone`) Và Gói Định Kỳ (`Continuity`).** Dù vì lý do tâm lý gì đi nữa, luôn có một bộ phận khách hàng thích trả đứt một lần hơn là bị trừ tiền hàng tháng… _ngay cả khi giá mua đứt đắt hơn hẳn._ Vì vậy, bạn có thể mở song song một lựa chọn mua lẻ trả một lần ở mức giá cao hơn: nhóm chọn mua đứt bơm cho bạn nhiều tiền mặt _ngay hôm nay_, còn nhóm chọn gói hội viên tích lũy dòng thu định kỳ cho _ngày mai_. Tùy mục tiêu ưu tiên ở từng thời điểm mà ta vặn núm tỷ lệ giá. Tôi đã thử nghiệm thực chiến hàng loạt mức giá và dữ liệu trong biên độ này hiện lên cực kỳ rõ nét:
 
-“Được rồi… giải thích cho tôi nghe xem nào.” 
+![Biểu đồ tương quan giữa hệ số giá mua đứt một lần và tỷ lệ khách hàng chọn gói định kỳ](../assets/images/100m-money-models/05-01-03.png)
 
-“Thì chúng tôi vẫn dẫn dắt theo kịch bản tư vấn thông thường. Báo giá. Bla bla các thứ. Ngay khi họ bày tỏ sự hứng thú, chúng tôi hỏi họ có muốn tham gia miễn phí không. Dĩ nhiên là họ gật đầu cái rụp. Sau đó, tôi nói với họ rằng nếu họ đăng ký làm hội viên chính thức, 
+- Để **50%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **1.33 lần**. *VD: Mua đứt $399 ($266/tháng) hoặc hội viên $199/tháng.*
+- Để **60%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **1.66 lần**. *VD: Mua đứt $499 ($333/tháng) hoặc hội viên $199/tháng.*
+- Để **70%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2 lần**. *VD: Mua đứt $599 ($399/tháng) hoặc hội viên $199/tháng.*
+- Để **80%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2.33 lần**. *VD: Mua đứt $699 ($466/tháng) hoặc hội viên $199/tháng.*
+- Để **90%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2.66 lần**. *VD: Mua đứt $799 ($532/tháng) hoặc hội viên $199/tháng.*
 
+Con số tuyệt đối không quan trọng bằng quy luật vận hành đằng sau: _Khoảng cách giữa giá mua đứt và giá định kỳ càng hẹp, càng nhiều người chọn mua đứt. Giá mua đứt càng bỏ xa giá định kỳ, càng nhiều người nghiêng hẳn sang gói định kỳ._
 
+**Nếu Bạn Cần Dòng Tiền Mặt Trả Trước (`Up Front Cash`) Dày Hơn.** Hãy tách riêng gói “chỉ mua lẻ món quà” và gói “`Continuity` + quà tặng” thành hai phương án độc lập. Định giá gói mua lẻ thanh toán một lần cao gấp `1.33x` đến `2.66x` kỳ thanh toán tháng đầu của gói `Continuity` kèm quà. Chênh lệch càng cao thì số người mua đứt càng giảm, nhưng biên tiền tươi thu ngay trên mỗi đơn mua đứt lại càng đậm. Nhìn vào bảng dữ liệu trên mà xem: người ta sẵn sàng trả đắt hơn 33% chỉ để _né_ cam kết trả phí hàng tháng — nói cách khác, dù bạn thu đắt hơn 33% cho lựa chọn trả một lần, vẫn có tới một nửa số khách vui vẻ rút thẻ!
 
-chúng tôi sẽ miễn phí hoàn toàn, và họ cực kỳ thích điều đó. Thêm vào đó, nếu trở thành hội viên, _họ còn nhận được_ những quyền lợi đặc quyền chỉ dành riêng cho hội viên. Hội viên sẽ được chọn khung giờ tập đẹp hơn, dùng phòng tắm nắng (tanning booth), tham gia các sự kiện VIP và tỉ thứ cực ngầu khác. Tỷ lệ chuyển đổi cứ gọi là đỉnh chóp. Cuối cùng, chúng tôi upsell thêm một gói hội viên trả trước có chiết khấu.” 
+**Nếu Muốn Bơm Tiền Mặt Mạnh Hơn Nữa — Hãy `Upsell` Gói Trả Trước Nhiều Tháng Có Chiết Khấu (`Bulk Prepaid Discounts`).** Các cú `upsell` trả gộp nhiều kỳ định kỳ đẩy lợi nhuận 30 ngày đầu tăng vọt. Giả sử bạn chào gói _“đóng 5 tháng tặng thêm 1 tháng miễn phí”_: chỉ cần vỏn vẹn _1 trên 8 khách hàng_ gật đầu với cú `upsell` này là tổng lợi nhuận 30 ngày của bạn đã tăng thêm **50%**! Khoản chênh lệch đó thừa sức quyết định thành bại của cả một `Money Model`. *(Lưu ý: Quy luật giảm giá luôn đúng ở đây — chiết khấu trả gộp càng hấp dẫn, tỷ lệ khách chốt càng cao).*
 
-“Mọi chuyện diễn ra thế nào?” Tôi hỏi. 
+**Nếu Muốn Đổi Lấy Cam Kết Dài Hạn — Hãy Sẵn Sàng Đánh Đổi.** Muốn khách cam kết kỳ hạn dài, hãy dùng chính món quà `Bonus` làm điều kiện trao đổi: ví dụ chỉ tặng quà khi khách ký cam kết tối thiểu 3, 6 hoặc 12+ tháng. Tất nhiên, khi khóa chặt điều kiện như vậy, bạn sẽ đánh mất nhóm khách vốn chỉ định đăng ký trả từng tháng để lấy quà. Tổng số đơn đầu vào sẽ ít đi, nhưng đổi lại bạn thu về tệp khách hàng cam kết gắn bó thực chất hơn. Đó là bài toán đánh đổi do bạn chủ động chọn theo mục tiêu.
 
-_<u>thậm chí còn đỉnh hơn</u>_ “À, với bất kỳ ai đồng ý tham gia, chúng tôi sẽ bồi ngay câu: ‘ _muốn tiết kiệm tiền không?’_ Họ chồm người lên lắng nghe. Thế là chúng tôi tung ra ưu đãi giảm giá khi trả trước kèm theo các quà tặng độc quyền cho gói hội viên sáu tháng.” 
+### **Tóm Tắt Ý Chính**
 
-“Nghe bén thật đấy. Còn ai mặn mà với offer thử thách ban đầu nữa không?” 
+Tựu trung lại, sự kết hợp giữa mức ưu đãi giá thực chất và những phần quà tặng kèm (`bonuses`) miễn phí giàu giá trị sẽ khiến khách hàng _hào hứng thực sự_ trước `Offer` của bạn. Và ngay khi họ gật đầu bước vào gói định kỳ, bạn có thể bồi thêm cú `upsell` trả gộp theo quý/năm để khuếch đại lợi nhuận 30 ngày đầu lên mức tối đa.
 
-“Vẫn có vài người chứ. Ai lại đi chê tiền tươi rói trả ngay lúc đầu bao giờ.” 
+- Với `Continuity Bonus Offers`, bạn tặng khách hàng một món quà cực chất _nếu_ họ đăng ký ngay hôm nay — thông thường giá trị món quà vượt xa khoản phí định kỳ tháng đầu tiên.
+- Nếu dùng `Continuity` làm `Attraction Offer` đầu phễu, hãy quảng cáo rầm rộ _thứ bạn tặng miễn phí_, đừng quảng cáo thứ bạn bán.
+- Giữ quà tặng liên quan mật thiết tới `Core Offer` để thu hút đúng tệp `Leads` chuẩn.
+- Ưu tiên tận dụng những tài sản/quy trình bạn đang có sẵn và vẫn làm hàng ngày làm quà tặng — không tốn công đẻ thêm sản phẩm mới hay xáo trộn vận hành.
+- Càng bồi thêm quà giá trị và gỡ bớt rào cản chi phí, lượng người bắt đầu tham gia gói định kỳ càng đông.
+- Nguyên tắc thêm `Bonus`: cộng thêm quyền lợi hấp dẫn _chỉ mở khóa_ khi khách đăng ký.
+- Nguyên tắc `Discount`: gọt bớt chi phí trên những sản phẩm, dịch vụ hoặc tính năng có giá bán thật của bạn.
+- Hãy bán thật đắt giá trị của món quà _trước khi_ tiết lộ cách khách có thể nhận nó miễn phí.
+- Mở thêm phương án mua đứt món quà với giá cao hơn nếu muốn thu thêm tiền mặt tức thời (`up front cash`).
+- Nếu muốn khoảng một nửa lượng khách chọn mua đứt trả một lần, hãy đặt giá mua đứt cao hơn 33% (`1.33x`) so với gói định kỳ.
+- Khuếch đại tiền mặt đầu kỳ mạnh hơn nữa bằng cách chào chiết khấu khi khách thanh toán gộp nhiều tháng một lúc.
 
-“Tôi thích cách này rồi đấy. Cậu có thể bóc tách vài con số cụ thể cho tôi nghe được không?” 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Chuyên Sâu Về `Continuity Bonus Offers`**
 
-“Trước đây, cứ 100 người thì chúng tôi chốt được 34 người đăng ký thử thách. Rồi vài tuần sau, chúng tôi chuyển đổi được một nửa trong số đó (tức _17 người_) ở lại. Giờ đây, chúng tôi chỉ chốt được khoảng 15 người đăng ký thử thách ban đầu, nhưng lại có tới _40 người_ nhảy thẳng vào gói continuity. Và trong số 40 người đó, có khoảng 8 người chốt luôn gói upsell trả trước sáu tháng.” 
+Còn vô số cách cấu trúc quà tặng đầy sáng tạo để kích nổ doanh số gói định kỳ. Tôi đã quay riêng một video đào tạo đi sâu vào chương này cùng nhiều biến thể thực chiến xuất sắc khác mà tôi từng chứng kiến. Bạn có thể xem hoàn toàn miễn phí tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để truy cập nhanh.
 
-“Ý cậu là… cậu đã _gấp ba_ doanh số bán thẻ hội viên… _vẫn_ hốt được tiền mặt ngay từ các thử thách… _và_ còn gom thêm đống tiền mặt trả trước từ các gói hội viên dài hạn nữa á??” 
+![Mã QR video đào tạo miễn phí Continuity Bonus Offers](../assets/images/100m-money-models/05-01-qr-152.png)
 
-Cậu ta cười toe toét đến tận mang tai. Và hoàn toàn có lý do để làm vậy. Nước đi tinh chỉnh nhỏ xíu của cậu ta quả là một thiên tài.
+### **Ưu Đãi Giảm Giá Định Kỳ (`Continuity Discount Offers`)**
 
-### **Mô tả**
+_Nếu bạn đăng ký hôm nay, bạn sẽ nhận được X thời gian miễn phí._
 
-Với **Continuity Bonus** (Thưởng duy trì), bạn tặng khách hàng một món hời cực khủng _nếu_ họ đăng ký ngay hôm nay. Thông thường, giá trị của món quà này còn lớn hơn cả khoản phí duy trì của tháng đầu tiên. Đơn giản vậy thôi!
+![Sơ đồ Continuity Discount Offers: Thời gian miễn phí cộng thêm thời hạn cam kết hợp đồng](../assets/images/100m-money-models/05-02-01.png)
 
-_Quà tặng (Bonus)—gia tăng giá trị._ Đối với sản phẩm vật lý, bạn có thể tặng kèm nhiều món nhỏ hoặc một sản phẩm lớn có tính chất bổ trợ cho gói thuê bao. Đối với dịch vụ, bạn có thể tặng một chương trình đào tạo chuyên biệt, quy trình onboarding (hướng dẫn nhập môn), chi phí thiết lập (setup), hoặc một tính năng độc quyền giúp gia tăng giá trị.
+_Mùa xuân năm 2018._
 
-_Giảm giá (Discount)—cắt giảm chi phí._ Hãy nhớ rằng, bất cứ thứ gì bạn tặng miễn phí, bạn cũng có thể quy đổi thành hình thức giảm giá. Cả quà tặng lẫn giảm giá đều tác động mạnh mẽ đến tâm lý ra quyết định. Vì vậy, chúng ta muốn áp dụng _cả hai_ để tận dụng tối đa lợi ích từ cả hai phương pháp này.
+Tôi và Leila vừa chuyển đến một trong những khu ngoại ô đáng sống nhất ở Austin. Trong buổi đi dạo buổi chiều, một người hàng xóm mỉm cười và vẫy tay gọi chúng tôi qua. Trông có vẻ như cô ấy muốn làm quen kiểu xã giao “chào mừng đến với khu phố”. _Tôi ghét xã giao._ Nhưng khi tiến lại gần hơn, tôi bắt đầu thấy tò mò. Khu vườn được chăm chút hoàn hảo. Một chiếc Ferrari ló ra từ gara giống như đang để “dọn dẹp mùa xuân”. Chiếc bàn ngoài hiên ngổn ngang đầu thuốc lá và lon bia. _Hả?_
 
-Khi thiết kế **Continuity Offer** (Ưu đãi duy trì), tỷ lệ chốt đơn sẽ cao hơn đáng kể nếu tôi kết hợp việc gia tăng "lợi ích" (tặng Bonus) và cắt giảm "rào cản" (giảm giá). Và tất nhiên, mọi thứ sẽ càng hiệu quả hơn nữa nếu cho thêm một chút gia vị cấp bách _—_ yêu cầu họ phải tham gia ngay _ngay bây giờ_. Ngoài ra, bạn có thể bán món quà tặng đó như một sản phẩm độc lập, hoặc _chỉ_ mở khóa nó khi họ đăng ký gói **Continuity** của bạn. Phương án nào cũng khả thi cả.
+“Xin chào, chào mừng đến với khu phố... để tôi gọi chồng tôi ra nhé.” Tôi cười gượng gạo qua kẽ răng. _Lại bắt đầu rồi._ Bước ra là một người đàn ông kỳ lạ — đội mũ ngược, đi dép lê, nói giọng miền Trung Tây đặc sệt, nói nhanh như bắn liên thanh, và nở nụ cười rộng đến tận mang tai.
 
-Bản thân các **Continuity Offer** thường mang lại ít tiền mặt ngay lập tức, điều này khiến việc kiếm khách hàng có lãi trở nên khó khăn hơn. Nhưng theo cách tôi áp dụng, chúng ta vẫn có thể đạt được mục tiêu lợi nhuận trong 30 ngày. Bí quyết là đây: Đầu tiên, tôi tung ra tất cả các ưu đãi cốt lõi thu về dòng tiền lớn như **Attraction**, **Upsell**, và **Downsell**. Sau đó, **Continuity Offer** sẽ thu về một khoản tiền nhỏ từ phí tháng đầu tiên. Tiếp theo, tôi đề xuất những khách hàng đã mua 1 tháng được hưởng mức giá ưu đãi nếu họ trả trước cho nhiều tháng tiếp theo. Bước này giúp tối đa hóa lợi nhuận 30 ngày, mang lại cho tôi thêm nguồn lực để chạy **Paid Ads** (Quảng cáo trả phí), _đồng thời_ tích lũy dòng doanh thu định kỳ (**recurring revenue**). Không tệ chút nào đúng không?
+“Chào cậu! Rất vui được gặp. Nhìn trẻ thế này tôi biết ngay cậu không phải bác sĩ hay luật sư chuyển đến đây rồi. Thế cậu đang làm ăn kiểu gì thế?” Anh ấy đi thẳng vào vấn đề luôn. _Thở phào nhẹ nhõm._
 
-**Lưu ý từ Tác giả:** Chưa có một mô hình kinh doanh **continuity** thành công nào mà tôi từng thấy lại chỉ bán mỗi một gói hội viên đơn lẻ. Tất cả bọn họ đều có các "chiêu bài" đi kèm để **upsell**. Lý do chính là: Các **Continuity Offer** rất khó quảng cáo sao cho có lãi. Chẳng ai muốn cam kết trả phí định kỳ cho một thứ mà họ chưa từng trải nghiệm. Để bù đắp cho điểm yếu này, các doanh nghiệp thường thu hút khách hàng bằng các chương trình dùng thử (trials). Sau đó, một khi khách hàng đã tham gia, họ sẽ tiến hành **upsell** các tính năng khác hoặc các gói trả trước dài hạn. Cách này vừa mang lại dòng tiền cần thiết để chạy **Paid Ads**, _vừa_ giúp xây dựng dòng doanh thu định kỳ vững chắc.
+Tôi kể cho anh ấy nghe một chút về các phòng tập của tôi, cách tôi khai trương các phòng tập, và sự trỗi dậy của Gym Launch. Anh ấy gật đầu tỏ vẻ tán thưởng và bảo rất thích có một chủ doanh nghiệp khác sống cùng dãy phố.
 
----
+“Còn anh thì sao?” Tôi hỏi lại.
 
-### **Ví dụ thực chiến: Thuyết phục khách hàng tham gia gói Continuity**
+Anh ấy nhếch mép cười khẩy. “_Rác._”
 
-#### <u>Sản phẩm vật lý: Gói Continuity Thức ăn cho thú cưng</u>
+“Hả?”
 
-_Quà tặng một lần (One-Time Bonus):_ Nhận toàn bộ đồ chơi chó mèo mà chúng tôi từng sản xuất hoàn toàn miễn phí (trị giá lên tới 800 USD) khi bạn đăng ký gói giao thức ăn định kỳ 59 USD/tháng.
+“_Rác._”
 
-_Quà tặng hàng tháng (Monthly Bonuses):_ Bạn sẽ nhận được một món đồ chơi cho chó mới mỗi tháng với tư cách là hội viên.
+Thấy vẻ mặt ngơ ngác của tôi, anh ấy nói tiếp:
 
-#### <u>Dịch vụ: Gói Tăng tốc Ngắn hạn (Short-Term Accelerator)</u>
+“Ờ thì, hồi mới làm ngành rác thải tôi nhận ra chẳng có mấy đối thủ cạnh tranh. Mấy tòa nhà thương mại lớn đều thuê chung một chỗ cho nhu cầu xử lý rác của họ.”
 
-_Quà tặng một lần:_ Gói Tăng tốc Ngắn hạn có giá 1.000 USD nếu mua lẻ. Nhận ngay miễn phí khi bạn đăng ký gói hội viên 100 USD/tháng.
+“Thế anh đã làm gì?”
 
-_Gói quà tặng (Bonus Package):_ Các thành viên VIP cộng đồng sẽ được ưu tiên tham gia các sự kiện của chúng tôi, thời gian hỗ trợ dài hơn, được chăm sóc bởi đội ngũ support tốt nhất, v.v.
+“Thì, tôi có một chiếc xe tải, cầm tấm thẻ tín dụng trong tay, và tôi chơi một ván bài liều lĩnh.” Anh ấy kể tiếp. “Tôi đến tất cả các khu chung cư lớn và tuyên bố sẽ thu gom rác miễn phí cho họ trong cả một năm, đổi lại họ ký hợp đồng trả phí 5 năm tiếp theo. Mọi chuyện suôn sẻ phết. Chẳng mấy chốc mà tất cả đều biến tôi thành đơn vị thu rác độc quyền của họ.”
 
-#### <u>Sản phẩm số (Digital Product)</u>
+“Chà,” tôi thốt lên. “Anh dám gánh trước cả một năm á?”
 
-_Quà tặng một lần:_ Nhận toàn bộ 40 bản tin trước đây của tôi trị giá 15.880 USD khi đăng ký làm hội viên ngay hôm nay với giá chỉ 399 USD/tháng (sau 30 ngày dùng thử miễn phí). 
+“Ừ. Và tôi nói thật nhé, _đó là việc khó khăn nhất tôi từng làm_. Chẳng ai thèm đầu tư vào việc kinh doanh của tôi cả, kể cả gia đình. Ai cũng bảo tôi điên rồi. Nhưng sau khi mốc một năm đó trôi qua, tiền chảy vào ngập mặt. Tôi ăn nên làm ra _thực sự_. Và sau vài năm áp dụng mô hình đó, tôi đã bán đứt toàn bộ cơ ngơi với một món tiền kếch xù.”
 
-_Giảm giá trọn đời + Quà tặng trọn đời (Lifetime Discount + Lifetime Bonuses):_ Nếu thanh toán ngay hôm nay, bạn sẽ được khóa mức giá ưu đãi trọn đời chỉ 299 USD/tháng. Nhận quyền truy cập bản số sớm _và_ một bản in vật lý hàng tháng.
+“Tuyệt vời đấy. Tôi chưa bao giờ nghĩ kiếm được nhiều tiền từ rác đến thế.” “Trong rác có tiền đấy bạn ạ, tôi biết nói gì hơn đây. À phải rồi... cậu muốn uống bia không, hay tính sao?”
 
-**Lưu ý:** Hãy tận dụng các chiến thuật từ chương trình **Feature Downsell** để thiết kế ra những gói **bonus** hấp dẫn hơn nữa.
+Khỏi phải nói, chúng tôi vẫn giữ tình bạn cho đến tận bây giờ.
 
-### **Lưu ý quan trọng**
+***
 
-**Tập trung vào quà tặng (Bonus), không phải tư cách thành viên.** Lời mời gọi “Hãy tham gia chương trình thành viên của tôi” không có sức nặng bằng “Nhận ngay món quà giá trị này hoàn toàn miễn phí”. Vậy nên, hãy quảng cáo món quà đó trước. Sau khi họ đã tỏ ra quan tâm, bạn mới giải thích các phần còn lại.
+Lắng nghe câu chuyện thành công của anh ấy đã cho tôi thấy sức mạnh tuyệt đối của một `Offer` đơn giản nhưng được triển khai đúng cách. Dù vậy, hãy cùng điểm qua một số yếu tố quan trọng để bạn có thể áp dụng nó hiệu quả như anh ấy.
 
-**Quà tặng hoạt động gần giống như các sản phẩm nâng cấp (Upsell).** 
+Ngoài ra, nếu bạn nghĩ cách này giống mô hình “Mua X Tặng Y Miễn Phí” áp dụng cho các gói định kỳ, thì bạn đoán chuẩn rồi đấy. Tuy nhiên, có những điểm khác biệt đặc thù của mô hình định kỳ đủ để nó xứng đáng có một chương sách riêng.
 
-_Tăng số lượng (More of the same):_ Tặng kèm hai năm bản tin cũ miễn phí khi khách hàng đăng ký thành viên. 
+### **Mô Tả**
 
-_Bổ trợ (Complementary):_ Tặng kèm gói dịch vụ dinh dưỡng miễn phí khi khách hàng đăng ký thẻ tập gym. 
+Để tạo ra một `Continuity Discount Offer` (ưu đãi giảm giá định kỳ), bạn tặng miễn phí sản phẩm hoặc dịch vụ nếu khách hàng cam kết mua thêm _trong tương lai._ Cách này hút hàng đống khách hàng tiềm năng và tạo ra cú chốt đơn dễ dàng mà ai cũng làm được.
 
-_Nâng cấp (Upgrade):_ Tặng thẻ thành viên hạng Vàng khi khách hàng mua thẻ hạng Đồng (số lượng có hạn). 
+Nếu nhìn xung quanh, bạn sẽ thấy `Offer` này xuất hiện ở vô số ngành nghề khác nhau. Nó thực sự hiệu quả. Hãy nghĩ đến internet, dịch vụ dọn bể bơi, thẻ hội viên phòng gym, dịch vụ cảnh quan, và bất kỳ thứ gì có thể cho thuê. Bạn có thể áp dụng mô hình này cho mọi doanh nghiệp miễn là nắm rõ hai điều. Thứ nhất, cách bạn áp dụng mức giảm giá — tôi thường làm theo bốn cách. Thứ hai, chính sách hủy dịch vụ — vì không phải lúc nào khách hàng cũng giữ đúng cam kết.
 
-**Giữ cho quà tặng liên quan chặt chẽ đến Core Offer (Gói sản phẩm cốt lõi) của bạn.** Nếu món quà quá khác biệt, bạn sẽ _thu hút nhầm đối tượng khách hàng._ Ví dụ: Đừng quảng cáo áo thun miễn phí để upsell các dịch vụ công nghệ. Nhưng, tặng áo thun miễn phí để upsell dịch vụ in áo thun thì hoàn toàn hợp lý. 
+### **Ví Dụ**
 
-**Biến những thứ bạn <u>đang sẵn có và đang làm</u> thành quà tặng.** Ví dụ, hai năm bản tin cũ không tốn thêm một phút thời gian nào của bạn nhưng lại có giá trị cực kỳ cao. Hay quy trình đón tiếp khách hàng (onboarding) là việc thế nào bạn cũng phải làm với họ, vậy thì hãy dán mác giá tiền cho nó và tặng kèm như một món quà. Nếu bạn định giá cao nó, khách hàng cũng sẽ trân trọng nó. 
+**Tôi áp dụng giảm giá theo bốn cách:** Giảm ngay từ đầu, giảm vào cuối kỳ, chia đều theo thời gian, hoặc giảm sau 1–2 lần thanh toán đầu tiên.
 
-**Quà tặng vật lý cho sản phẩm số (Digital Products) và quà tặng số cho sản phẩm vật lý (Physical Products).** Nếu tôi bán tư cách thành viên số (Digital membership), tôi có thể tặng kèm nón, áo, hoặc công cụ,... liên quan đến ưu đãi đó. Ngược lại, nếu tôi kinh doanh sản phẩm hoặc dịch vụ vật lý, chẳng hạn như phòng tập boxing, việc tặng kèm các lớp học livestream trực tuyến sẽ giúp chốt đơn nhiều khách hàng hơn. Chiến lược này thường giúp giảm chi phí kiếm khách hàng (CAC) 
+![Cách 1: Giảm ngay từ đầu (Up Front) — 3 tháng miễn phí cộng thêm 12 tháng cam kết hợp đồng](../assets/images/100m-money-models/05-02-02.png)
 
+**Giảm ngay từ đầu (Up Front).** Bạn áp dụng giảm giá ngay từ đầu và kéo dài thời hạn hợp đồng. Nghĩa là thời gian “chính thức” chỉ bắt đầu sau khi thời gian miễn phí kết thúc. Cách này hiệu quả nhất ở các ngành có truyền thống thực thi hợp đồng nghiêm ngặt (điện thoại di động, kho bãi, bất động sản, thiết bị, hoặc bất cứ thứ gì có tài sản thế chấp). Hai lưu ý: Thứ nhất, nếu tỷ lệ rời bỏ (`Churn`) trước giờ của bạn cao, hãy bỏ qua cách này. Thứ hai, nó không sinh lời ngay — giúp kéo khách nhưng làm chậm dòng tiền. Muốn kiếm tiền nhanh hơn, đọc tiếp.
 
+![Cách 2: Giảm vào cuối kỳ (At The End) — 12 tháng cam kết hợp đồng cộng thêm 3 tháng miễn phí](../assets/images/100m-money-models/05-02-03.png)
 
-nhiều hơn so với chi phí của món quà tặng. Và đó chính là mấu chốt. Hơn nữa, ngay cả khi một số khách hàng nhận quà xong rồi chuồn mất, chi phí quảng cáo được tối ưu vẫn có thể bù đắp lại điều đó. Nếu chi phí tìm kiếm khách hàng quá đắt đỏ, hãy thử ngay cách này. 
+**Giảm vào cuối kỳ (At The End).** Bạn có thể áp dụng toàn bộ mức giảm giá vào cuối kỳ và kéo dài thời hạn hợp đồng tương ứng. Miễn là họ thực hiện mọi khoản thanh toán _đúng hạn_... họ sẽ nhận được thời gian thưởng tương ứng với giá trị giảm giá. Họ phải _tự kiếm lấy_ thời gian miễn phí đó.
 
-**Định giá quà tặng thực tế.** Mức mỏ neo giá trị (value-anchor) cho món quà càng lớn, ưu đãi càng hấp dẫn. Tuy nhiên, bạn cũng phải làm cho mức neo đó trông đáng tin cậy. Một số chủ doanh nghiệp tự bịa ra những con số giá trị trên trời. Đừng làm vậy. Khách hàng sẽ không bị thuyết phục bởi mỏ neo đó và bạn sẽ đánh mất lòng tin của họ. Đây là cơ hội tuyệt vời để tặng đi những sản phẩm bạn từng bán trước đây. Bạn có thể neo giá gốc của chúng thành những mức giảm giá và quà tặng *thực tế*. 
+![Cách 3: Chia đều theo thời gian (Spread Over Time) — chia mức giảm đều cho toàn bộ chu kỳ thanh toán](../assets/images/100m-money-models/05-02-04.png)
 
-**Bạn có thể "tặng" khách hàng bằng cách ban cho họ các danh xưng.** Hãy cân nhắc trao danh hiệu cho khách hàng sau khi họ gắn bó 3, 6, 12 tháng hoặc lâu hơn. Các danh hiệu như Bạc, Vàng, Kim cương, Siêu kim cương, v.v. Một người bạn thân của tôi đang làm cách này, và sau một thời gian, cô ấy nhận ra khách hàng của mình còn quan tâm đến danh hiệu hơn bất kỳ món quà nào khác. Cô ấy kể rằng họ thậm chí còn tự giới thiệu bản thân bằng chính danh hiệu đó! Thế nên, nếu bạn chẳng nghĩ ra món quà nào để tặng, thì ít nhất, hãy gọi họ bằng một cái tên thật đặc biệt. 
+**Chia đều theo thời gian (Spread Over Time).** Phân bổ mức giảm giá xuyên suốt thời hạn hợp đồng. Giả sử bạn tặng ba tháng miễn phí cho cam kết thời hạn một năm. Với mức $200 mỗi tháng, bạn đã giảm tổng cộng $600. Bằng cách chia đều $600 này cho 12 tháng, họ sẽ được giảm $600 / 12 tháng = $50 _mỗi tháng_. Bạn cũng có thể nói với họ rằng nếu họ thanh toán đúng hạn trong suốt thời gian đó, họ sẽ được giữ nguyên mức giảm giá đó trọn đời sau khi hợp đồng kết thúc.
 
-**Bạn có thể biến quà tặng miễn phí thành giảm giá, và biến giảm giá thành quà tặng miễn phí.** 
+![Cách 4: Sau 1–2 lần thanh toán đầu tiên (After the First 1–2 Payments) — thu trước tháng đầu và cuối, tháng cuối, hoặc phí một lần](../assets/images/100m-money-models/05-02-05.png)
 
-Quà tặng miễn phí: Trở thành thành viên với giá $200, bạn sẽ nhận ngay chương trình trị giá $1.000 làm quà tặng miễn phí! Giảm giá sâu: Nhận chương trình trị giá $1.000 với giá chỉ $1 nếu bạn đăng ký thành viên $200. 
+**Sau 1–2 lần thanh toán đầu tiên (After the first 1–2 payments).** Khách hàng thanh toán một vài lần rồi mới nhận được ưu đãi giảm giá một lần. Bằng cách này, bạn thu về một khoản tiền mặt kha khá để bù đắp chi phí quảng cáo và một phần chi phí cung ứng dịch vụ. Tôi thích trình bày `Offer` này dưới dạng _“tháng đầu và tháng cuối”_, _“thanh toán trước tháng cuối”_, hoặc tính thêm một khoản _phí kích hoạt_ nào đó trước khi trao giá trị quà tặng. Cách này cũng đảm bảo rằng khách hàng đang sử dụng phương thức thanh toán hợp lệ... một chi tiết nhỏ nhưng vô cùng quan trọng khi bạn vận hành doanh nghiệp.
 
-**Khi chào bán Gói doanh thu định kỳ (Continuity Offer), hãy neo giá vào quà tặng.** Đầu tiên, hãy bán cho họ lợi ích của món quà tuyệt vời đó. Không phải Gói Continuity Offer của bạn _—_ mà là món quà. Sau đó, dùng món quà giá trị cao này làm mỏ neo. Nó có thể khiến họ ngạc nhiên _—_ và _điều đó hoàn toàn ổn_ . Vì ngay sau đó, bạn sẽ hỏi: “Bạn có muốn biết làm thế nào để nhận món quà này miễn phí không?”. Nếu họ đồng ý (và chắc chắn là họ sẽ đồng ý), hãy giải thích cách thức: “_Trở thành thành viên VIP ngay hôm nay và bạn sẽ nhận được toàn bộ gói quà này miễn phí khi tham gia. Hoặc, bạn có thể mua đứt nó với giá $XXX—bạn muốn chọn phương án nào hơn?”_ 
+### **Những Lưu Ý Quan Trọng**
 
-**Nhiều quà tặng hơn sẽ thu hút nhiều người tham gia hơn.** Sau khi hỏi xem họ có muốn biết cách nhận quà miễn phí không, bạn thông báo rằng họ sẽ nhận được nó khi gia nhập. <u>Sau đó bạn nói</u> “_chưa hết đâu..._ khi trở thành thành viên, bạn sẽ nhận được... tính năng/món quà tuyệt vời 1, tuyệt vời 2, tuyệt vời 3.” _Hãy nêu rõ giá trị bằng tiền của từng món để neo giá trị._ Việc xếp chồng các quà tặng (bonus stacking) theo cách này sẽ kéo thêm nhiều khách hàng tham gia gói định kỳ của bạn. 
+**Lưu ý đáng giá nhất trên từng chữ trong cuốn sách này.** Hãy bỏ qua nếu bạn ghét tiền. Hãy tính phí _hàng tuần_ (hàng tuần, 2 tuần một lần, 4 tuần một lần, 12 tuần một lần, v.v.). Đây là lý do tại sao. Một năm có 12 tháng, nhưng lại có đến 13 chu kỳ 4 tuần. _Đó là mức chênh lệch 8.3%._ Nếu tôi bán sản phẩm của mình với giá “$100 mỗi bốn tuần” (thay vì $100 một tháng), số lượng khách hàng mua vẫn giữ nguyên. Nhưng tôi lại kiếm thêm được 8.3% doanh thu hàng năm. Đặt vấn đề này vào bức tranh thực tế: nếu biên lợi nhuận của doanh nghiệp bạn là 20%, con số này sẽ thổi bùng lợi nhuận hàng năm lên tới 41%. Và điều tuyệt vời nhất là bạn chẳng phải làm thêm bất kỳ việc gì. Chỉ cần thay đổi vài từ. Còn cách hợp pháp nào khác có thể kiếm được từng ấy tiền mà tốn ít công sức đến vậy không? Điều này thực sự đã mang lại cho tôi _hàng triệu đô-la lợi nhuận ròng_. Vậy nên, hãy làm ngay đi.
 
-**Chỉ cung cấp quà tặng cho những ai chịu tham gia.** Nếu bạn muốn ép tất cả mọi người vào mô hình doanh thu định kỳ (continuity), hãy biến gói định kỳ thành lựa chọn duy nhất. Nói cách 
+**Đừng Cắt Xén Thời Hạn Bằng Chiết Khấu, Hãy Kéo Dài Nó!** Giả sử bạn tặng ba tháng miễn phí khi khách hàng đăng ký gói một năm. Điều đó có thể có nghĩa là họ trả tiền cho 9 tháng và nhận 3 tháng miễn phí (tổng cộng 12 tháng). Hoặc, điều đó có nghĩa là họ trả tiền cho 12 tháng và nhận 3 tháng miễn phí (tổng cộng 15 tháng). _Tôi thích bắt đầu bằng việc kéo dài thời hạn trước. Sau đó, tôi có thể dùng `Feature Downsell` (giảm bớt tính năng) cho một gói ngắn hơn._
 
+**Thu Về Thêm 3% Doanh Thu Chỉ Với Năm Từ.** “Vâng, tổng chi phí là $X _cộng thêm 3% phí xử lý giao dịch._” Trong suốt cuộc đời kinh doanh của mình, tôi chưa từng thấy ai từ chối mua hàng chỉ vì một khoản phí xử lý. Nhưng 3% được cộng thẳng vào doanh thu tổng (topline) _mà không tốn thêm một chút công sức nào_ sẽ đi thẳng vào lợi nhuận ròng (bottom line) của bạn. Nếu bạn đang vận hành một doanh nghiệp có biên lợi nhuận 10%, và cộng thêm 3% này, bạn vừa gia tăng 30% lợi nhuận của mình. Quá đáng giá. Và chiêu này phát huy hiệu quả cực kỳ tốt khi đi kèm với…
 
+**Lấy Hai Hình Thức Thanh Toán.** Các mô hình kinh doanh định kỳ (`Continuity`) thường thất thoát một núi tiền chỉ vì các vấn đề xử lý thanh toán. Thứ nhất, khách hàng không hề muốn hủy dịch vụ nhưng thông tin thanh toán của họ lại thay đổi hoặc hết hạn. Thứ hai, khách hàng quẹt thẻ vượt hạn mức hoặc tài khoản không đủ số dư. Chúng ta giải quyết cả hai vấn đề này chỉ bằng một giải pháp duy nhất. Tôi hỏi họ xem họ có muốn nhận mức chiết khấu 3% hay không (một mức phí xử lý giao dịch khá tiêu chuẩn). _“Anh/chị có muốn tiết kiệm phí xử lý giao dịch không? …tuyệt vời. Hãy cung cấp cho chúng tôi hình thức thanh toán thứ hai để phòng hờ trường hợp hình thức đầu tiên gặp trục trặc.”_ Nếu họ hỏi lý do — trường hợp này rất hiếm khi xảy ra — hãy cứ nói rằng: _“Chúng tôi chỉ thu phí xử lý giao dịch vì chúng tôi tốn rất nhiều công sức để cập nhật lại thông tin thanh toán hàng tháng từ khách hàng. Thế nên, nếu anh/chị giúp chúng tôi tiết kiệm thời gian, chúng tôi sẽ chuyển phần tiết kiệm đó lại cho anh/chị.”_
 
-khác, hãy biến các quà tặng trở thành đặc quyền _chỉ dành riêng_ cho những ai tham gia chương trình thành viên. 
+**Lấy ACH Nếu Có Thể.** Nếu bạn lấy được hình thức thanh toán thứ hai, hãy cố gắng lấy ACH (Automated Clearing House — Thanh toán bù trừ tự động). Đây là hình thức thanh toán liên kết trực tiếp với tài khoản ngân hàng của khách hàng. Đây là cách giao dịch rẻ nhất bên cạnh tiền mặt. Nếu bạn chưa biết ACH là gì, hãy tra cứu ngay.
 
-**Định giá cho Gói Định Kỳ (Continuity) so với Thanh Toán Một Lần (Up Front Cash).** Vì lý do nào đó, một số khách hàng vẫn chuộng thanh toán một lần hơn là thanh toán định kỳ... _ngay cả khi số tiền thanh toán một lần cao hơn._ Vậy nên, hãy cung cấp lựa chọn thanh toán một lần với mức giá cao hơn. Bằng cách này, một số khách hàng sẽ mang lại nhiều tiền hơn cho bạn _ngay hôm nay_, trong khi số khác sẽ tích lũy dòng doanh thu định kỳ cho _ngày mai_. Chúng tôi thay đổi mức giá tùy thuộc vào mục tiêu kinh doanh. Tôi đã thử nghiệm điều này rất nhiều lần và, ít nhất là với trường hợp của tôi, dữ liệu cho thấy một bức tranh rất rõ ràng. Hãy xem: 
+**Thẻ Quà Tặng (`Gift Cards`).** Hãy trao phần thời gian được giảm giá dưới dạng một chiếc thẻ quà tặng vật lý. Bạn có thể gửi bưu điện cho họ nếu họ ở xa. Khách hàng có thể áp dụng mức giảm giá bất cứ lúc nào họ muốn _sau khoảng ba lần thanh toán đầu tiên_. Sau đó, bạn có thể nói rằng họ cũng có thể tặng nó cho một người bạn nếu muốn. Và thế là bạn đã có ngay một `Lead Magnet` tuyệt vời! Hơn thế nữa, rất nhiều người thường quên sử dụng nó. Trong trường hợp đó, bạn nghiễm nhiên thu được một khách hàng đăng ký với giá đầy đủ. Quá tuyệt!
 
+**Thử Nghiệm Mức Giảm Giá Trọn Đời Tại Điểm Rời Bỏ (`Churn`) Cao Nhất.** Bạn quảng cáo về mức giảm giá trọn đời. Nhưng bạn phải để khách hàng _tự giành lấy nó_. Họ sẽ nhận được mức giá thấp hơn _nếu_ họ duy trì qua thời điểm X. Hãy đặt mốc X là tháng mà khách hàng trung bình của bạn thường rời đi.
 
+Giả sử bạn biết rằng mỗi khách hàng ở lại trung bình bốn tháng. Bạn sẽ nói với tất cả mọi người ngay từ đầu rằng họ sẽ nhận được mức giảm giá trọn đời sau tháng thứ tư. Khi thời điểm đó đến gần, hãy nhắc họ rằng mức giá ưu đãi mới đang ở ngay trước mắt.
 
-Để 50% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt (standalone offer) cao hơn 1.33 lần. Ví dụ: Mua đứt $399 ($266/tháng) hoặc thành viên $199/tháng. 
+Ví dụ thực tế: Tôi thấy một công ty kinh doanh gạo bán được (rất) nhiều gạo. Họ đưa ra ba lựa chọn giá: 1) mua một lần, 2) giảm 5% khi đăng ký gói định kỳ, 3) giảm 15% _nếu bạn duy trì gói định kỳ liên tục trong năm tháng._ Bạn đã tự mình giành lấy mức giá trọn đời rẻ hơn. Tôi chắc chắn họ đã tính toán được rằng mốc thời gian đó nằm ngay sau thời điểm mà hầu hết mọi người thường hủy đăng ký.
 
-Để 60% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 1.66 lần. Ví dụ: Mua đứt $499 ($333/tháng) hoặc thành viên $199/tháng. 
+#### **Chính Sách Hủy Dịch Vụ (`CANCELLATIONS`)**
 
-Để 70% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao gấp 2 lần. 
-Ví dụ: Mua đứt $599 ($399/tháng) hoặc thành viên $199/tháng. 
+**Bạn Cần Phải Chuẩn Bị Sẵn Một Chính Sách Hủy Dịch Vụ Từ Trước.** Có rất nhiều chính sách phổ biến: thông báo trước 30 hoặc 60 ngày, phí hủy dịch vụ, hủy bất cứ lúc nào, v.v. Vì tất cả mọi người đều tham gia các Ưu Đãi Định Kỳ (`Continuity Offers`) của tôi với một hình thức giảm giá nào đó, nên đây là cách tôi thích nhất:
 
-Để 80% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 2.33 lần. Ví dụ: Mua đứt $699 ($466/tháng) hoặc thành viên $199/tháng. 
+Hãy đặt mức phí hủy dịch vụ _đúng bằng mức giảm giá mà họ đã đồng ý nhận._ Vì vậy, nếu họ nhận được khoản giảm giá $600 nhờ cam kết, họ có thể trả $600 bất cứ khi nào họ muốn hủy. Điều này cực kỳ đơn giản để giải thích.
 
-Để 90% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 2.66 lần. Ví dụ: Mua đứt $799 ($532/tháng) hoặc thành viên $199/tháng. 
+**Đảm Bảo Khách Hàng Biết Cách Hủy Dịch Vụ.** Nếu khách hàng không có nơi nào để phàn nàn bên trong doanh nghiệp của bạn, họ chắc chắn sẽ phàn nàn _bên ngoài_ doanh nghiệp của bạn. Nếu bạn không đưa ra một cách thức rõ ràng để họ hủy dịch vụ, ngày càng có nhiều người biến mất _và_ phàn nàn. Bằng cách thiết lập một lối đi rõ ràng để họ liên hệ với bạn, bạn sẽ có cơ hội thực sự để giữ chân họ. _Các doanh nghiệp nhỏ không thể trở nên giàu có bằng cách làm khó khách hàng của mình._ Nếu bạn làm mọi thứ trở nên dễ dàng, bạn sẽ gánh ít đánh giá 1 sao hơn và có cơ hội cứu vãn tình hình mỗi khi họ muốn rời đi — bởi vì bạn đã nắm bắt được vấn đề.
 
+**Nếu Khách Hàng Muốn Hủy, Hãy Đề Nghị Phỏng Vấn Rời Đi (`Exit Interview`).** Một số người thích được xả giận. Hãy để họ làm điều đó. Hãy tỏ ra bức xúc với vấn đề đó nhiều hơn cả họ. Họ có khi lại là người quay sang xoa dịu bạn. Đôi khi, họ sẽ tự cứu vãn quyết định của chính mình! Nếu họ phàn nàn về một vấn đề mà bạn có thể giải quyết ngay lúc đó, thì hãy giải quyết nó ngay. Và nếu họ muốn một sản phẩm tốt hơn, hãy thực hiện `Rollover Upsell` lên một cấp độ dịch vụ cao hơn nếu bạn có sẵn để cung cấp. Tôi đã từng gặp rất nhiều trường hợp khách hàng mua một gói giá rẻ rồi phàn nàn vì thực ra họ muốn các tính năng của gói đắt tiền. Thế là tôi đề xuất các tính năng cao cấp hơn, và họ mua luôn. Đúng vậy. Chuyện đó vẫn xảy ra. Và đúng vậy, nó mang lại hiệu quả thực tế.
 
+**Sử Dụng Phí Hủy Dịch Vụ Làm Lợi Thế Cho Khách Hàng.** Tôi thường nói rằng: “Tôi sẽ miễn khoản phí hủy dịch vụ cho anh/chị nếu anh/chị vào đây và nói cho tôi biết mình có thể làm tốt hơn ở điểm nào.” Điều này mang lại cho khách hàng một lý do _thực sự_ để đưa ra phản hồi. Sau đó, tôi có thể dùng phản hồi của họ để khắc phục vấn đề — hoặc — cung cấp một thứ gì đó phù hợp hơn với họ. Ít nhất, họ sẽ có những lời hay ý đẹp hơn để nói về doanh nghiệp nếu tôi thực sự nỗ lực giải quyết vấn đề. Tôi thường xuyên cứu vãn được một phần ba số khách hàng đồng ý tham gia phỏng vấn rời đi.
 
-Các con số chính xác không quan trọng bằng nguyên lý cốt lõi. _Giá mua đứt càng rẻ so với giá định kỳ, càng có nhiều người chọn mua đứt. Giá mua đứt càng cao so với giá định kỳ, càng có nhiều người chọn hình thức định kỳ._ 
+### **Tóm Tắt Ý Chính**
 
-**Nếu bạn muốn thu tiền mặt ngay lập tức (Up Front Cash).** Hãy tách biệt quà tặng và gói (định kỳ + quà tặng) thành các _ưu đãi riêng biệt_. Hãy đặt giá cho gói chỉ có quà tặng (mua một lần) đắt hơn từ 1.33 đến 2.66 lần so với tháng đầu tiên của gói (định kỳ + quà tặng). Chênh lệch giá càng lớn, số lượng người mua đứt sẽ càng ít đi. Tuy nhiên, số tiền mặt bạn thu về ngay từ mỗi khách hàng sẽ càng lớn. Dựa trên dữ liệu tôi vừa chia sẻ, khách hàng sẵn sàng trả cao hơn 33% chỉ để _tránh_ hình thức thanh toán định kỳ. Nói cách khác, ngay cả khi bạn hét giá cao hơn 33% cho một lần thanh toán, một nửa số họ vẫn sẽ mua! 
+- `Continuity Discount Offers` tặng miễn phí thời gian sử dụng gói định kỳ _nếu_ khách hàng đăng ký ngay hôm nay.
 
-**Nếu bạn muốn thu về nhiều tiền mặt hơn nữa — Hãy đưa ra ưu đãi trả trước hàng loạt (Bulk Prepaid Discounts).** Các gói upsell định kỳ trả trước (bulk continuity upsells) sẽ làm tăng vọt lợi nhuận 30 ngày đầu tiên. Giả sử bạn tung ra chương trình “mua 5 tháng tặng 1 tháng”. Chỉ cần _cứ 8 người thì có 1 người_ đồng ý mua upsell là lợi nhuận trong 30 ngày của bạn đã tăng vọt 50%! Điều đó có thể tạo ra hoặc phá hỏng Mô hình kiếm tiền (Money Model) của bạn. <u>Lưu ý: Các quy luật giảm giá vẫn áp dụng — mức giảm giá càng lớn,</u> càng có nhiều người chốt đơn. 
+- Giảm giá dồn ở đầu (frontloaded discounts) giúp chuyển đổi nhiều khách hàng hơn, nhưng tỷ lệ rời bỏ (`Churn`) có thể cao hơn.
 
-**Nếu bạn muốn sự cam kết — Hãy sẵn sàng đánh đổi.** Nếu bạn muốn khách hàng cam kết lâu dài, hãy dùng quà tặng để đổi lấy sự cam kết đó. Ví dụ, chỉ cho phép khách hàng nhận quà nếu họ cam kết gắn bó 3 - 6 - 12 tháng trở lên. Khi bạn chỉ trao quà cho những khách hàng chịu cam kết, bạn sẽ mất đi những người vốn chỉ định đăng ký theo từng tháng cốt để húp trọn món quà. Cách này sẽ đem lại ít đơn hàng hơn, nhưng đổi lại bạn có những khách hàng thực sự gắn bó. Đó là sự đánh đổi mà bạn phải chấp nhận.
+- Giảm giá dồn ở cuối (backloading discounts) chuyển đổi ít khách hàng hơn, bù lại tỷ lệ rời bỏ (`Churn`) thấp hơn.
 
-### **Tóm tắt cốt lõi** 
+- Phân bổ đều mức giảm giá giúp dòng tiền lưu thông ổn định mà vẫn trao trọn vẹn mức ưu đãi cho khách hàng.
 
-Nói cho cùng, việc đưa ra các chương trình giảm giá thực chất kèm theo các quà tặng (bonus) miễn phí đầy giá trị sẽ _kích thích khách hàng vô cùng_ với offer của bạn. Sau đó, nếu họ đồng ý tham gia chương trình gói thành viên định kỳ (continuity offer), bạn có thể tiếp tục upsell các gói thời gian dài hơn để tối đa hóa lợi nhuận 30 ngày đầu tiên.
+- Sử dụng thẻ quà tặng để trao ưu đãi cho khách hàng mới và cho phép họ tặng lại cho bạn bè hoặc tự dùng sau này. Bạn vừa có khách hàng mới trả mức giá đầy đủ, vừa kiếm thêm một lời giới thiệu (`Referral`)!
 
-- Với Quà tặng định kỳ (Continuity Bonuses), bạn trao cho khách hàng một món hời lớn _nếu_ họ đăng ký ngay hôm nay. Thông thường, giá trị của món quà này còn lớn hơn cả khoản thanh toán định kỳ đầu tiên. 
+- Cho phép khách hàng nhận mức giảm giá trọn đời _vào đúng tháng có tỷ lệ rời bỏ cao nhất_ để khuyến khích họ vượt qua giai đoạn đó và hưởng mức phí thấp hơn mãi mãi.
 
+- Điều khoản hủy dịch vụ dễ thở thu hút nhiều người đăng ký hơn nhưng cũng khiến nhiều người rời đi hơn. Điều khoản chặt chẽ hơn sẽ ít người đăng ký hơn nhưng giữ chân họ tốt hơn. Tôi thích cách để khách hàng hủy dịch vụ bằng cách hoàn lại khoản tiền họ đã được giảm nhờ cam kết ban đầu. Cách này đưa họ trở lại mức giá đóng theo tháng (month-to-month).
 
+- Đảm bảo khách hàng biết cách hủy dịch vụ.
 
-- Nếu bạn dùng Continuity làm offer thu hút, hãy quảng cáo những gì bạn tặng, _chứ đừng_ quảng cáo những gì bạn bán. 
+- Nếu khách hàng muốn hủy, hãy đề nghị một buổi phỏng vấn rời đi (`Exit Interview`). Khuyến khích họ bằng cách nói rằng bạn sẽ miễn khoản phí hủy dịch vụ nếu họ đồng ý tham gia. Bạn thường có thể giữ chân hoặc `Upsell` họ từ cuộc trò chuyện đó. Ít nhất, bạn cũng hiểu rõ điều gì đã sai để cải thiện chất lượng dịch vụ.
 
-- Hãy thiết kế quà tặng liên quan trực tiếp đến core offer (sản phẩm/dịch vụ cốt lõi) để thu hút đúng đối tượng **leads** tiềm năng. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Về `Continuity Discount Offers`**
 
-- Nếu có thể, hãy dùng những thứ bạn đang sẵn có và đang làm để làm quà tặng. Bằng cách này, bạn chẳng cần phải thay đổi mô hình kinh doanh hay tốn công tạo ra sản phẩm mới. 
+Giống như các khoản thưởng (`Bonuses`), giới hạn duy nhất của giảm giá chính là sự sáng tạo của bạn. Trong chương này, tôi đã cung cấp cho bạn những nền tảng cốt lõi. Tôi cũng làm một video tổng hợp những cách sáng tạo mà tôi từng thấy. Như thường lệ, bạn có thể xem miễn phí (không cần đăng ký email) tại **acquisition.com/training/money**. Hoặc quét mã QR. Chúc bạn học tập hiệu quả.
 
-- Sẽ có nhiều khách hàng tham gia gói định kỳ hơn nếu bạn tung ra nhiều quà tặng và ưu đãi giảm giá hơn. 
+![Mã QR video đào tạo Continuity Discount Offers](../assets/images/100m-money-models/05-02-qr-160.png)
 
-- Cách thêm quà tặng—chỉ thêm những thứ giá trị _kịch trần_ nếu họ đăng ký. 
+### **Ưu Đãi Miễn Phí Khởi Tạo (`Waived Fee Offer`)**
 
-- Cách giảm giá—trừ trực tiếp chi phí của các sản phẩm, dịch vụ và tính năng thực tế mà bạn đang bán. 
+_Bạn có thể đăng ký gói thanh toán hàng tháng kèm phí thiết lập, hoặc tôi sẽ miễn khoản phí này nếu bạn cam kết một năm._
 
-- Hãy bán giá trị của món quà _trước khi_ bật mí cách họ có thể nhận nó miễn phí. 
-
-- Biến quà tặng thành một lựa chọn mua đứt bán đoạn (standalone option) để thu về nhiều tiền mặt ngay lập tức (up front cash). 
-
-- Nếu bạn muốn một nửa số khách hàng chốt đơn gói mua đứt, hãy định giá nó cao hơn 33% so với gói định kỳ của bạn. 
-
-- Đẩy mạnh lượng tiền mặt thu về ban đầu hơn nữa bằng cách giảm giá gói định kỳ khi khách hàng mua sỉ (mua với số lượng lớn). 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Chiến lược Quà tặng Định kỳ** 
-
-Có vô vàn cách điên rồ để cấu trúc quà tặng nhằm bùng nổ doanh số gói định kỳ. Tôi đã làm một video dành riêng cho bạn, tổng hợp chương trình này cùng những cách sáng tạo khác mà tôi từng chứng kiến. Bạn có thể xem hoàn toàn miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng và dễ dàng. 
-
-
-
-
-
-### **Ưu đãi Giảm giá Định kỳ (Continuity Discount Offers)** 
-
-_Nếu bạn đăng ký hôm nay, bạn sẽ nhận được X thời gian miễn phí._ 
-
-
-
-_Mùa xuân năm 2018._ 
-
-Tôi và Leila vừa chuyển đến một trong những khu ngoại ô đáng sống nhất ở Austin. Trong buổi đi dạo buổi chiều, một người hàng xóm mỉm cười và vẫy tay gọi chúng tôi qua. Trông có vẻ như cô ấy muốn làm quen kiểu xã giao "chào mừng đến với khu phố". _Tôi ghét xã giao._ Nhưng khi tiến lại gần hơn, tôi bắt đầu thấy tò mò. Khu vườn được chăm chút hoàn hảo. Một chiếcếc xe Ferrari ló ra từ gara giống như đang để "dọn dẹp mùa xuân". Chiếc bàn ngoài hiên ngổn ngang vỏ thuốc lá và lon bia. _Hả_ ? 
-
-"Xin chào, chào mừng đến với khu phố... để tôi gọi chồng tôi ra nhé." Tôi cười gượng gạo qua kẽ răng. _Lại đây nào._ Bước ra là một gã kỳ lạ—đội mũ ngược, đi dép lê, nói giọng miền Trung Tây đặc sệt, tốc độ bắn thanh quản thuộc hàng tên lửa, và nụ cười rộng đến tận mang tai. 
-
-"Chào người anh em! Rất vui được gặp cậu. Nhìn trẻ thế này tao biết ngay mày không phải bác sĩ hay luật sư chuyển đến đây rồi. Thế mày đang làm ăn lớn kiểu gì thế?" Gã cũng đi thẳng vào vấn đề luôn. _Thở phào nhẹ nhõm._ 
-
-Tôi kể cho gã nghe một chút về các phòng tập của tôi, cách tôi launch các phòng tập, và sự trỗi dậy của Gym Launch. Gã gật đầu tỏ vẻ tán thưởng. Gã bảo thích có một chủ doanh nghiệp khác sống cùng dãy phố. 
-
-"Còn mày thì sao?" Tôi hỏi lại. 
-
-Gã nhếch mép cười khẩy. " _Đồ phế thải (Trash)._" 
-
-"Hả?" 
-
-"_Đồ phế thải._" 
-
-Thấy vẻ mặt ngơ ngác của tôi, gã nói tiếp: 
-
-"Ờ thì, tao nhận ra từ hồi còn làm ngành rác thải rằng chẳng có mấy đối thủ cạnh tranh. Mấy tòa nhà thương mại lớn hay trung tâm lớn đều đổ chung một chỗ cho nhu cầu xử lý rác của họ." 
-
-"Thế mày đã làm gì?" 
-
-"Thì, tao có một chiếc xe tải, cầm tấm thẻ tín dụng trong tay, và tao chơi một ván bài liều lĩnh." Gã kể tiếp. "Tao đến tất cả các khu chung cư lớn và tuyên bố sẽ xử lý rác miễn phí cho họ trong cả một năm, đổi lại họ ký hợp đồng trả phí 5 năm tiếp theo cho tao. Mọi chuyện suôn sẻ phết. Chẳng mấy chốc mà tất cả đều biến tao thành gã thu rác độc quyền của họ." 
-
-"Đồ khỉ," tôi thốt lên. "Mày dám gánh trước cả một năm chi phí á?" 
-
-"Ừ-hứ. Và tao nói cho mày biết, _đó là việc khó khăn nhất mà tao từng làm_. Chẳng ai thèm đầu tư vào việc kinh doanh của tao cả, kể cả gia đình tao. Ai cũng bảo tao điên rồi. Nhưng qua mốc một năm đó, tiền chảy vào ngập mặt. Tao đã phất lên _thực sự_. Và sau vài năm áp dụng mô hình đó, tao đã bán đứt toàn bộ cơ ngơi với một món tiền kếch xù." 
-
-"Tuyệt vời đấy ông bạn. Tôi chưa bao giờ nghĩ kiếm được nhiều tiền từ rác đến thế." "Có tiền trong rác đấy cưng, tao biết nói gì hơn đây. Ờ phải rồi... mày muốn uống bia không, hay tính sao?" 
-
-Khỏi phải nói, chúng tôi vẫn giữ tình bạn cho đến tận bây giờ. 
-
-*** 
-
-Lắng nghe câu chuyện thành công của gã đã cho tôi thấy sức mạnh tuyệt đối của một offer đơn giản nhưng được triển khai đúng cách. Dù vậy, hãy cùng điểm qua một số yếu tố quan trọng để bạn có thể áp dụng nó hiệu quả như gã. 
-
-Ngoài ra, nếu bạn nghĩ cách này giống mô hình "Mua X Tặng Y" áp dụng cho các gói định kỳ, thì bạn đoán chuẩn rồi đấy. Tuy nhiên, có những điểm khác biệt đặc thù của mô hình định kỳ đủ để nó xứng đáng có một chương sách riêng. 
-
-### **Mô tả** 
-
-Để tạo ra một chương trình giảm giá định kỳ một lần (one-time continuity discount), bạn tặng miễn phí sản phẩm hoặc dịch vụ nếu khách hàng cam kết mua thêm các sản phẩm và dịch vụ _trong tương lai._ Cách này có thể thu hút hàng đống khách hàng tiềm năng và tạo ra một cú chốt sale dễ dàng mà bất cứ ai cũng có thể thực hiện. 
-
-Nếu nhìn xung quanh, bạn sẽ thấy offer này xuất hiện ở vô số ngành nghề khác nhau. Nó thực sự hiệu quả. Hãy nghĩ đến internet, dịch vụ dọn bể bơi, thẻ thành viên phòng gym, dịch vụ cảnh quan, và bất kỳ thứ gì có thể cho thuê. Tôi chỉ nêu ra những ngành phổ biến, nhưng bạn có thể áp dụng mô hình này cho bất kỳ doanh nghiệp nào miễn là bạn nắm rõ hai điều. Thứ nhất, cách bạn áp dụng mức giảm giá—tôi thường làm theo bốn cách. Thứ hai, chính sách hủy dịch vụ của bạn—vì không phải lúc nào khách hàng cũng giữ đúng cam kết. 
-
-
-
-### **Ví dụ** 
-
-**Tôi áp dụng giảm giá theo bốn cách:** Giảm ngay từ đầu, giảm vào phút chót, chia đều, hoặc giảm sau tháng đầu tiên hoặc hai tháng đầu tiên. 
-
-
-
-
-
-<u>Giảm ngay từ đầu (Up Front).</u> Bạn áp dụng giảm giá ngay từ đầu và kéo dài thời hạn hợp đồng. Nghĩa là, khoảng thời gian "chính thức" chỉ bắt đầu sau khi thời gian miễn phí của họ kết thúc. Cách này hoạt động hiệu quả nhất ở các ngành có lịch sử thực thi hợp đồng chặt chẽ (điện thoại di động, kho bãi, bất động sản, thiết bị, hoặc bất cứ thứ gì có tài sản thế chấp). Hai lưu ý: Thứ nhất, nếu tỷ lệ khách hàng rời bỏ (churn rate) trong lịch sử của bạn cao, hãy bỏ qua cách này và cân nhắc các cách khác. Thứ hai, cách này không mang lại lợi nhuận ngay lập tức. Nó giúp kiếm khách hàng, nhưng lại làm chậm dòng tiền. Vì vậy, nếu bạn muốn các phương án sinh lời nhanh hơn, hãy đọc tiếp. 
-
-
-
-<u>Giảm vào cuối kỳ (At The End). Bạn có thể áp dụng toàn bộ mức giảm giá vào cuối</u> kỳ và kéo dài thời hạn hợp đồng tương ứng. Miễn là họ thực hiện mọi khoản thanh toán _đúng hạn_… họ sẽ nhận được thời gian thưởng tương ứng với giá trị giảm giá. Họ phải _tự kiếm lấy_ thời gian miễn phí đó. 
-
-
-
-
-
-<u>Chia đều theo thời gian (Spread Over Time).</u> Phân bổ mức giảm giá xuyên suốt thời hạn hợp đồng. Giả sử bạn tặng ba tháng miễn phí cho cam kết thời hạn một năm. Với mức 200 USD mỗi tháng, bạn đã giảm tổng cộng 600 USD. Bằng cách chia đều 600 USD này cho 12 tháng, họ sẽ được giảm 600 USD / 12 tháng = 50 USD _mỗi tháng_. Bạn cũng có thể nói với họ rằng nếu họ thanh toán đúng hạn trong suốt thời gian qua, họ sẽ được giữ nguyên mức giảm giá đó trọn đời sau khi hợp đồng kết thúc. 
-
-
-
-<u>Sau 1–2 lần thanh toán đầu tiên (After the first 1–2 payments). Khách hàng thanh toán</u> một vài lần rồi mới nhận được ưu đãi giảm giá một lần. Bằng cách này, bạn thu về một khoản tiền mặt kha khá để bù đắp chi phí quảng cáo và một phần chi phí cung cấp dịch vụ. Tôi thích trình bày offer này dưới dạng _"tháng đầu và tháng cuối"_ , _"thanh toán trước tháng cuối"_ , hoặc tính thêm một khoản _phí kích hoạt_ 
-
-
-
-_nào đó_ trước khi trao giá trị quà tặng. Cách này cũng đảm bảo rằng khách hàng đang sử dụng phương thức thanh toán hợp lệ... một chi tiết nhỏ nhưng vô cùng quan trọng khi bạn vận hành doanh nghiệp.
-
-### **Những Lưu Ý Quan Trọng** 
-
-****Đoạn văn đáng giá từng xu trong toàn bộ cuốn sách này**** <u>Hãy lướt qua nếu bạn ghét tiền.</u> Hãy tính phí _hàng tuần_ (hàng tuần, 2 tuần một lần, 4 tuần một lần, 12 tuần một lần, v.v.). Đây là lý do tại sao. Một năm có 12 tháng, nhưng lại có đến 13 chu kỳ 4 tuần. _Đó là mức chênh lệch 8.3%._ Nếu tôi bán sản phẩm của mình với giá “100 đô la mỗi bốn tuần” (thay vì 100 đô la một tháng), số lượng khách hàng mua vẫn giữ nguyên. Nhưng, tôi lại kiếm thêm được 8.3% doanh thu hàng năm. Đặt vấn đề này vào bức tranh thực tế: nếu biên độ lợi nhuận của doanh nghiệp bạn là 20%, con số này sẽ thổi bùng lợi nhuận hàng năm lên tới 41%. Và điều tuyệt vời nhất là bạn chẳng phải làm thêm bất kỳ việc gì. Chỉ cần thay đổi vài từ. Còn cách hợp pháp nào khác có thể kiếm được từng ấy tiền mà tốn ít công sức đến vậy không? Điều này thực sự đã mang lại cho tôi _hàng triệu đô la lợi nhuận ròng_. Vậy nên, hãy làm ngay đi. 
-
-**Đừng Cắt Xén Thời Hạn Bằng Chiết Khấu, Hãy Kéo Dài Nó!** Giả sử bạn tặng ba tháng miễn phí khi khách hàng đăng ký gói một năm. Điều đó có thể có nghĩa là họ trả tiền cho 9 tháng và nhận 3 tháng miễn phí (tổng cộng 12 tháng). Hoặc, điều đó có nghĩa là họ trả tiền cho 12 tháng và nhận 3 tháng miễn phí (tổng cộng 15 tháng). <u>Tôi thích bắt đầu bằng việc kéo dài thời hạn trước. Sau đó, tôi có thể dùng chiến lược giảm giá dòng sản phẩm (Feature Downsell) cho một gói ngắn hơn.</u> 
-
-**Thu Về Thêm 3% Doanh Thu Chỉ Với Năm Từ.** “Vậy, tổng chi phí là $X _<u>cộng thêm 3% phí xử lý giao dịch.</u>_” Trong suốt cuộc đời kinh doanh của mình, tôi chưa từng thấy ai từ chối mua hàng chỉ vì một khoản phí xử lý. Nhưng 3% được cộng thẳng vào doanh thu hàng đầu (topline) _mà không tốn thêm một chút công sức nào_ sẽ đi thẳng vào lợi nhuận ròng (bottom line) của bạn. Nếu bạn đang vận hành một doanh nghiệp có biên lợi nhuận 10%, và cộng thêm 3% này, bạn vừa gia tăng 30% lợi nhuận của mình. Quá đáng giá. Và chiêu này phát huy hiệu quả cực kỳ tốt khi đi kèm với… 
-
-**Lấy Hai Hình Thức Thanh Toán.** Các mô hình kinh doanh định kỳ (Recurring) thường thất thoát một núi tiền chỉ vì các vấn đề xử lý thanh toán. Thứ nhất, khách hàng không hề muốn hủy dịch vụ nhưng thông tin thanh toán của họ lại thay đổi hoặc hết hạn. Thứ hai, khách hàng quẹt thẻ vượt hạn mức hoặc tài khoản không đủ số dư. Chúng ta giải quyết cả hai vấn đề này chỉ bằng một giải pháp duy nhất. Tôi hỏi họ xem họ có muốn nhận mức chiết khấu 3% hay không (một mức phí xử lý giao dịch khá tiêu chuẩn). _“Anh/chị có muốn tiết kiệm phí xử lý giao dịch không? …tuyệt vời. Hãy cung cấp cho chúng tôi hình thức thanh toán thứ hai để phòng hờ trường hợp hình thức đầu tiên gặp trục trặc.”_ Nếu họ hỏi lý do — trường hợp này rất hiếm khi xảy ra — hãy cứ nói rằng: _“Chúng tôi chỉ thu phí xử lý giao dịch vì chúng tôi tốn rất nhiều công sức để cập nhật lại thông tin thanh toán hàng tháng từ khách hàng. Thế nên, nếu anh/chị giúp chúng tôi tiết kiệm thời gian, chúng tôi sẽ chuyển phần tiết kiệm đó lại cho anh/chị.”_ 
-
-**Sử Dụng Phương Thức ACH Nếu Có Thể.** Nếu bạn lấy được hình thức thanh toán thứ hai, hãy cố gắng lấy ACH (Automated Clearing House - Thanh toán bù trừ tự động). Đây là hình thức thanh toán liên kết trực tiếp với tài khoản ngân hàng của khách hàng. Đây là cách giao dịch rẻ nhất bên cạnh tiền mặt. Nếu bạn chưa biết ACH là gì, hãy tra cứu ngay. 
-
-**Thẻ Quà Tặng (Gift Cards).** Hãy trao phần thời gian được chiết khấu dưới dạng một chiếc thẻ quà tặng vật lý. Bạn có thể gửi bưu điện cho họ nếu họ ở xa. Khách hàng có thể áp dụng mức chiết khấu bất cứ lúc nào họ muốn _sau khoảng ba lần thanh toán đầu tiên_. Sau đó, bạn có thể nói rằng họ cũng có thể tặng nó cho một người bạn nếu muốn. Và thế là bạn đã có ngay một Lead Magnet tuyệt vời! Hơn thế nữa, rất nhiều người thường quên sử dụng nó. Trong trường hợp đó, bạn nghiễm nhiên thu được một khách hàng đăng ký với giá đầy đủ. Quá tuyệt! 
-
-**Thử Nghiệm Mức Chiết Khấu Trọn Đời Tại Điểm Khách Hàng Rời Bỏ (Churn) Cao Nhất.** Bạn quảng cáo về mức chiết khấu trọn đời. Nhưng, bạn phải bắt khách hàng _phải giành lấy nó_. Họ sẽ nhận được mức giá thấp hơn _nếu_ họ duy trì qua thời điểm X. Hãy đặt mốc X là tháng mà khách hàng trung bình của bạn thường rời đi. 
-
-Giả sử bạn biết rằng mỗi khách hàng ở lại trung bình bốn tháng. Bạn sẽ nói với tất cả mọi người ngay từ đầu rằng họ sẽ nhận được mức chiết khấu trọn đời sau tháng thứ tư. Khi thời điểm đó đến gần, hãy nhắc họ rằng mức giá ưu đãi mới đang ở ngay trước mắt. 
-
-Ví dụ thực tế: Tôi thấy một công ty kinh doanh gạo bán được (rất) nhiều gạo. Họ đưa ra ba lựa chọn giá: 1) mua một lần, 2) giảm 5% khi đăng ký gói định kỳ, 3) giảm 15% _nếu bạn duy trì gói định kỳ liên tục trong năm tháng._ Bạn đã tự mình giành lấy mức giá trọn đời rẻ hơn. Tôi chắc chắn họ đã tính toán được rằng mốc thời gian đó nằm ngay sau thời điểm mà hầu hết mọi người thường hủy đăng ký. 
-
-#### **CÁC VẤN ĐỀ HỦY DỊCH VỤ (CANCELLATIONS)** 
-
-**Bạn Cần Phải Chuẩn Bị Sẵn Một Chính Sách Hủy Dịch Vụ Từ Trước**. Có rất nhiều chính sách phổ biến. Thông báo trước 30 hoặc 60 ngày. Phí hủy dịch vụ. Hủy bất cứ lúc nào. V.v. Vì tất cả mọi người đều tham gia các Giao Hẹn Tiếp Tục (Continuity Offers) của tôi với một hình thức chiết khấu nào đó, nên đây là cách tôi thích nhất: 
-
-Hãy làm cho phí hủy dịch vụ _đúng bằng với mức chiết khấu mà họ đã đồng ý nhận._ Vì vậy, nếu họ nhận được khoản chiết khấu 600 đô la nhờ cam kết, họ có thể trả 600 đô la bất cứ khi nào họ muốn hủy. Điều này cực kỳ đơn giản để giải thích. 
-
-**Đảm Bảo Khách Hàng Biết Cách Hủy Dịch Vụ.** Nếu khách hàng không có nơi nào để phàn nàn bên trong doanh nghiệp của bạn, họ chắc chắn sẽ phàn nàn _bên ngoài_ doanh nghiệp của bạn. Nếu bạn không đưa ra một cách thức rõ ràng để họ hủy dịch vụ, ngày càng có nhiều người biến mất _và_ phàn nàn. Bằng cách thiết lập một lối đi rõ ràng để họ liên hệ với bạn, bạn sẽ có cơ hội thực sự để giữ chân họ. _Các doanh nghiệp nhỏ không thể trở nên giàu có bằng cách làm khó khách hàng của mình._ Nếu bạn làm mọi thứ trở nên dễ dàng, bạn sẽ gánh ít đánh giá 1 sao hơn và có cơ hội cứu vãn tình hình mỗi khi họ muốn rời đi — bởi vì bạn đã nắm bắt được vấn đề. 
-
-**Nếu Khách Hàng Muốn Hủy, Hãy Đề Nghị Thực Hiện Phỏng Vấn Rời Đi (Exit Interview).** Một số người thích được xả giận. Hãy để họ làm điều đó. Hãy tỏ ra bức xúc với vấn đề đó nhiều hơn cả họ. Họ có khi lại là người quay sang xoa dịu bạn. Đôi khi, họ sẽ tự cứu vãn quyết định của chính mình! Nếu họ phàn nàn về một vấn đề mà bạn có thể giải quyết ngay lúc đó, thì ôi chao, hãy giải quyết nó ngay. Và nếu họ muốn một sản phẩm tốt hơn, hãy thực hiện chiến lược bán chéo nâng cấp (rollover upsell) lên một cấp độ dịch vụ cao hơn nếu bạn có sẵn để cung cấp. Tôi đã từng gặp rất nhiều trường hợp khách hàng mua một gói giá rẻ rồi phàn nàn vì thực ra họ muốn các tính năng của gói đắt tiền. Thế là tôi đề xuất các tính năng cao cấp hơn, và họ mua luôn. Đúng vậy. Chuyện đó vẫn xảy ra. Và đúng vậy, nó mang lại hiệu quả thực tế. 
-
-**Sử Dụng Phí Hủy Dịch Vụ Làm Lợi Thế Cho Khách Hàng.** Tôi thường nói rằng: “Tôi sẽ miễn phí hủy dịch vụ cho anh/chị nếu anh/chị vào đây và nói cho tôi biết mình có thể làm tốt hơn ở điểm nào.” Điều này mang lại cho khách hàng một lý do _thực sự_ để đưa ra phản hồi. Sau đó, tôi có thể dùng phản hồi của họ để khắc phục vấn đề — hoặc — cung cấp một thứ gì đó phù hợp hơn với họ. Ít nhất, họ sẽ có những lời hay ý đẹp hơn để nói về doanh nghiệp nếu tôi thực sự nỗ lực giải quyết vấn đề. Tôi thường xuyên cứu vãn được một phần ba số khách hàng đồng ý tham gia phỏng vấn rời đi.
-
-### **Tóm tắt ý chính**
-
-- **Ưu đãi giảm giá gói định kỳ (Continuity Discount Offers):** Cho phép khách hàng dùng thử gói định kỳ miễn phí _nếu_ họ đăng ký ngay hôm nay.
-
-- **Giảm giá dồn ở đầu (Frontloaded discounts):** Giúp chuyển đổi nhiều khách hàng hơn, nhưng tỷ lệ rời bỏ (churn) có thể cao hơn.
-
-- **Giảm giá dồn ở cuối (Backloading discounts):** Chuyển đổi ít khách hàng hơn, bù lại tỷ lệ rời bỏ (churn) thấp hơn.
-
-- **Phân bổ đều mức giảm giá:** Giúp dòng tiền (cash flow) lưu thông ổn định mà vẫn áp dụng trọn vẹn mức ưu đãi cho khách hàng.
-
-- **Sử dụng thẻ quà tặng (gift cards):** Dùng để tặng ưu đãi cho khách hàng mới, cho phép họ tặng lại cho bạn bè hoặc tự dùng sau này. Bạn vừa có khách hàng mới trả mức giá chuẩn, vừa kiếm thêm một khách hàng giới thiệu (referral)!
-
-- **Cho phép khách hàng nhận ưu đãi trọn đời _vào đúng tháng có tỷ lệ rời bỏ cao nhất_:** Giúp họ vượt qua giai đoạn nhạy cảm để đổi lấy mức phí thấp hơn mãi mãi.
-
-- **Điều khoản hủy dịch vụ dễ thở:** Thu hút nhiều người đăng ký hơn nhưng cũng khiến nhiều người ra đi hơn. Điều khoản ngặt nghèo hơn sẽ ít người đăng ký hơn nhưng giữ chân họ tốt hơn. Tôi thích cách để khách hàng hủy dịch vụ bằng cách hoàn lại khoản tiền họ đã được giảm nhờ cam kết ban đầu. Cách này sẽ đưa họ trở lại mức giá đóng theo tháng (month-to-month).
-
-- **Đảm bảo khách hàng biết cách hủy dịch vụ.**
-
-- **Khi khách hàng muốn hủy, hãy tổ chức phỏng vấn rời đi (exit interview):** Đưa ra ưu đãi như miễn phí hủy dịch vụ nếu họ đồng ý tham gia. Buổi nói chuyện này thường giúp bạn giữ chân họ hoặc bán thêm (upsell). Ít nhất, bạn cũng hiểu rõ điều gì đã sai để cải thiện chất lượng dịch vụ.
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo về Ưu đãi giảm giá gói định kỳ (Continuity Discount Offers Training)**
-
-Giống như các khoản thưởng (bonuses), giới hạn duy nhất của giảm giá chính là sự sáng tạo của bạn. Trong chương này, tôi đã cung cấp cho bạn những nền tảng cốt lõi. Tôi cũng làm một video tổng hợp những cách sáng tạo mà tôi từng thấy. Như thường lệ, bạn có thể xem miễn phí tại acquisition.com/training/money hoặc quét mã QR. Chúc bạn học tập hiệu quả.
-
----
-
-### **Ưu đãi miễn phí khởi tạo (Waived Fee Offer)**
-
-_Bạn có thể chọn gói thanh toán hàng tháng (month-to-month) kèm phí thiết lập, hoặc tôi sẽ miễn phí khoản phí này nếu bạn cam kết đồng hành trong một năm._
+![Sơ đồ Waived Fee Offer: So sánh Lựa chọn A trả phí khởi tạo theo tháng và Lựa chọn B miễn phí khởi tạo khi cam kết 12 tháng](../assets/images/100m-money-models/05-03-01.png)
 
 _Tháng 1 năm 2021._
 
-Nhiều năm qua, tôi từng nghe nhiều giai thoại về một bậc thầy bán hàng high-ticket (sản phẩm giá cao). Hôm nay, cuối cùng tôi cũng được gặp ông ấy. Nhưng rồi, mọi thứ bắt đầu trở nên kỳ lạ. Bạn sẽ nghĩ một người có tiếng tăm lừng lẫy như vậy sẽ rất cuồng công việc, nhưng không hề. Thậm chí, quan điểm về công việc của ông ấy gần như _trái ngược_ với tôi — ông ấy muốn _làm việc ít nhất có thể_. Thú thực, những kẻ theo đuổi phong cách sống “lifestyle” kiểu đó thường làm tôi chùn bước. Nhưng ông ấy nổi tiếng chắc chắn phải có lý do. Điều đó lại càng khiến tôi tò mò hơn…
+Nhiều năm qua, tôi từng nghe nhiều giai thoại về một bậc thầy bán hàng giá cao (`high-ticket`). Hôm nay, cuối cùng tôi cũng được gặp ông ấy. Nhưng rồi, mọi thứ bắt đầu trở nên kỳ lạ. Bạn sẽ nghĩ một người có tiếng tăm lừng lẫy như vậy sẽ rất cuồng công việc, nhưng không hề. Thậm chí, quan điểm về công việc của ông ấy gần như _trái ngược_ với tôi — ông ấy muốn _làm việc ít nhất có thể_. Và những người theo đuổi phong cách sống “lifestyle” kiểu đó thường khiến tôi khó chịu. Nhưng ông ấy nổi tiếng chắc chắn phải có lý do. Điều đó lại càng khiến tôi tò mò hơn…
 
 “Tôi thà kiếm vài triệu đô-la một năm với số nhân viên bằng không và những khách hàng tuyệt vời, còn hơn là xây dựng một doanh nghiệp khổng lồ phải nịnh bợ bất cứ kẻ nào chịu dúi vào tay tôi một đô,” ông ấy nói. “Tôi chẳng cần phải nuôi dưỡng cái tôi làm gì, cứ thu tiền hàng tháng rồi thảnh thơi tận hưởng thôi.”
 
-_Ghê nhỉ._ “Thu tiền hàng tháng á? Nghe có vẻ kém thảnh thơi hơn là thu tiền một cục upfront (trả trước) đấy chứ. Anh không phải vật lộn với tỷ lệ rời bỏ (churn), khách lật lọng và đủ thứ phiền toái khác của mô hình định kỳ (continuity) sao?” tôi hỏi.
+_Ừ, cứ cho là vậy đi._ “Thu tiền hàng tháng á? Nghe có vẻ kém thảnh thơi hơn là thu tiền trả trước một cục đấy chứ. Anh không phải vật lộn với tỷ lệ rời bỏ (`Churn`), khách lật lọng và đủ thứ phiền toái khác của mô hình định kỳ (`Continuity`) sao?” tôi hỏi.
 
 “Không hề. Chẳng có gì to tát cả. Cách tôi bán hàng đơn giản đến mức nghe xong cậu sẽ phải tự đấm vào đầu mình vì tiếc đấy,” ông ấy đáp.
 
 “Tôi đang lắng nghe đây.”
 
-“Tôi bảo khách hàng rằng họ có hai sự lựa chọn: _‘Cậu có thể đi theo gói hàng tháng (month-to-month) với khoản phí thiết lập khá mặn. Nó bù đắp chi phí đưa cậu vạch xuất phát, nhưng cậu có thể rời đi bất cứ lúc nào. Hoặc, nếu cậu cam kết một năm, tôi sẽ miễn luôn khoản phí đó.’_ Và tôi cố tình hét giá phí khởi tạo thật cao, để người mua buộc phải cam kết nhằm né nó. Tôi cũng bắt họ ký tắt (initial) vào hợp đồng để xác nhận họ hiểu rằng họ vẫn có thể nghỉ sớm nếu họ chịu trả phần phí đã được miễn.”
+“Tôi bảo khách hàng rằng họ có hai lựa chọn: _‘Cậu có thể đi theo gói hàng tháng với khoản phí thiết lập khá lớn. Nó bù đắp chi phí đưa cậu vào guồng hoạt động, nhưng cậu có thể rời đi bất cứ lúc nào. Hoặc, nếu cậu cam kết một năm, tôi sẽ miễn luôn khoản phí đó.’_ Và tôi cố tình đặt phí khởi tạo thật cao, để người mua cam kết nhằm né nó. Tôi cũng yêu cầu họ ký tắt vào hợp đồng để xác nhận họ hiểu rằng họ vẫn có thể nghỉ sớm nếu chịu trả phần phí đã được miễn.”
 
 “Sao lại đặt phí cao thế?” tôi hỏi.
 
-“Chi phí để rút lui lúc ban đầu là rất đắt, thế nên nó buộc họ phải gắn kết và—” 
-
-Tôi chen vào: “Và một khi họ đã vượt qua mốc đó, chi phí hủy ngang cũng ngấp nghé ngang bằng với việc cứ tiếp tục đi tiếp. Thế là, họ cứ tiếp tục ở lại.”
+“Chi phí để rút lui lúc ban đầu là rất đắt, thế nên nó giữ họ gắn kết và —” Tôi chen vào: “Và một khi họ đã vượt qua mốc đó, chi phí hủy ngang cũng xấp xỉ với việc cứ tiếp tục đi tiếp. Thế là họ cứ tiếp tục ở lại.”
 
 “Bingo.”
 
----
+### **Mô Tả**
 
-### **Mô tả**
+Mô hình `Waived Fee Offer` hoạt động thế này. Đầu tiên, bạn yêu cầu khách hàng trả một khoản phí khởi tạo (`startup fee`) khi tham gia chương trình thanh toán theo tháng (`month-to-month`). Thông thường, tôi đặt mức phí gấp 3–5 lần giá gói hàng tháng của mình. Sau đó, bạn đề xuất miễn _toàn bộ_ khoản phí đó _nếu_ họ cam kết dài hạn. Nhưng nếu họ hủy ngang trong thời hạn cam kết, họ phải trả khoản phí đó.
 
-Mô hình Waived Fee Offer hoạt động thế này. Đầu tiên, bạn yêu cầu khách hàng trả một khoản phí khởi tạo (startup fee) khi tham gia chương trình thanh toán theo tháng (month-to-month). Thông thường, tôi lấy gấp 3–5 lần giá trị gói hàng tháng của mình. Sau đó, bạn đề xuất giảm _toàn bộ_ khoản phí đó _nếu_ họ cam kết dài hạn. Nhưng nếu họ hủy ngang trước thời hạn, họ phải trả khoản phí đó.
+Khách hàng có thể chọn trả một khoản phí đáng kể để giữ quyền tự do rời đi bất cứ lúc nào, hoặc cam kết 12 tháng để được miễn phí khởi tạo. Rất nhiều người sẽ chọn cam kết để né khoản phí lớn kia.
 
-Khách hàng có quyền chọn trả một khoản phí đáng kể để giữ quyền tự do rời đi bất cứ lúc nào, hoặc cam kết 12 tháng để được miễn phí khởi tạo. Rất nhiều người sẽ chọn cam kết để né khoản phí khổng lồ kia.
+_Chúng ta_ gánh rủi ro lớn hơn nếu khách hàng chọn trả theo tháng. Nhưng _họ_ lại gánh rủi ro lớn hơn nếu ký cam kết. Nếu khách hàng chọn gói theo tháng, chúng ta giảm rủi ro bằng khoản phí khởi tạo. Ngược lại, chúng ta giảm rủi ro cho _họ_ từ năm này sang năm khác bằng cách miễn khoản phí đó. Và nếu họ đã cam kết mà muốn nghỉ sớm? Cũng ổn thôi. Họ sẽ trả tiền _như thể_ họ đã chọn gói “thanh toán hàng tháng” ngay từ đầu. Đơn giản vậy thôi.
 
-_Chúng ta_ sẽ gánh rủi ro lớn hơn nếu khách hàng chọn trả theo tháng. Nhưng _họ_ lại gánh rủi ro lớn hơn nếu ký cam kết. Nếu khách hàng chọn gói theo tháng, chúng ta giảm thiểu rủi ro bằng khoản phí khởi tạo. Ngược lại, chúng ta giảm rủi ro cho _họ_ từ năm này sang năm khác bằng cách miễn khoản phí đó. Và nếu họ đã cam kết mà vẫn muốn nghỉ sớm? Thì cứ OK thôi. Họ sẽ phải trả tiền _giống như thể_ họ đã chọn gói “thanh toán hàng tháng” ngay từ vạch xuất phát. Đơn giản vậy thôi.
+**Điểm mấu chốt:** Khách hàng sẽ ở lại lâu hơn nếu chi phí rời đi cao hơn chi phí ở lại.
 
-**Điểm mấu chốt (Bottom Line):** Khách hàng sẽ ở lại lâu hơn nếu việc rời đi tốn nhiều tiền hơn việc ở lại.
+### **Ví Dụ**
 
----
+Vì `Offer` này tập trung nhiều hơn vào bài toán định giá, nó có cấu trúc tương tự ở mọi doanh nghiệp kinh doanh mô hình định kỳ (`Continuity`). Ví dụ dưới đây bám sát câu chuyện trên để giúp bạn nắm rõ hơn về cơ chế hoạt động.
 
-### **Ví dụ**
-
-Vì ưu đãi này tập trung nhiều hơn vào bài toán định giá (pricing), nó sẽ có cấu trúc tương tự ở mọi doanh nghiệp kinh doanh mô hình định kỳ (continuity). Ví dụ dưới đây bám sát câu chuyện trên để giúp bạn nắm rõ hơn về cơ chế hoạt động.
-
-#### <u>Miễn phí khởi tạo khi có cam kết (Waived Fees With Commitment).</u>
+#### **Miễn Phí Khởi Tạo Khi Có Cam Kết (`Waived Fees With Commitment`).**
 
 1. Thời hạn cam kết: 12 tháng
 
-2. Giá cước hàng tháng: $1,000 / tháng
+2. Giá hàng tháng: $1,000 / tháng
 
 3. Phí khởi tạo: $5,000 _nếu trả theo tháng_.
 
-<u>Lựa chọn A: Trả một lần phí $5,000_cộng thêm_ $1,000 cho tháng đầu tiên. Sau đó tiếp tục trả $1,000 mỗi tháng. Hủy bất cứ lúc nào bạn muốn.</u>
+**Lựa chọn A:** Trả một lần phí $5,000 _cộng thêm_ $1,000 cho tháng đầu tiên. Sau đó tiếp tục trả $1,000 mỗi tháng. Hủy bất cứ lúc nào bạn muốn.
 
-<u>Lựa chọn B: Miễn phí $5,000 nếu bạn cam kết đồng hành 12 tháng. Chỉ cần trả $1,000 mỗi tháng. Sẽ chỉ phải trả khoản phí $5,000 nếu bạn phá vỡ cam kết trước thời hạn.</u>
+**Lựa chọn B:** Miễn phí $5,000 nếu bạn cam kết 12 tháng. Chỉ cần trả $1,000 mỗi tháng. Chỉ phải trả khoản phí $5,000 nếu bạn phá vỡ cam kết trước thời hạn.
 
-### **Lưu ý quan trọng**
+### **Lưu Ý Quan Trọng**
 
-**Phí kích hoạt giúp họ bắt đầu.** Mọi người nhận được giá trị từ việc cam kết *ngay lập tức* vì họ tránh được một khoản phí. Ai cũng muốn né phí. Kết quả là, nhiều người hơn đăng ký tham gia mô hình **Continuity** (Gói dịch vụ duy trì định kỳ). Nhiệm vụ hoàn thành.
+**Phí Khởi Tạo Giúp Họ Bắt Đầu.** Mọi người nhận được giá trị từ việc cam kết _ngay lập tức_ vì họ tránh được một khoản phí. Ai cũng muốn né phí. Kết quả là, nhiều người đăng ký tham gia mô hình `Continuity` hơn. Nhiệm vụ hoàn thành.
 
-**Phí giúp họ gắn bó.** Khách hàng sẽ tiếp tục gắn bó vì đúng lý do khiến họ bắt đầu. <u>Bằng cách gắn bó, họ né được khoản phí đó.</u> Người ta rời đi vì hàng triệu lý do khác nhau. Nhưng khi đối mặt với một khoản phí phạt hủy dịch vụ lớn hơn *để đổi lấy* quyền dừng lại, lý do ban đầu của họ bỗng trở nên nhỏ bé so với giá trị của việc né khoản phí này. Nói một cách dễ hiểu: nếu chi phí rời đi cao hơn chi phí ở lại, họ có khả năng cao sẽ ở lại.
+**Phí Giúp Họ Gắn Bó.** Khách hàng sẽ tiếp tục gắn bó vì đúng lý do khiến họ bắt đầu. Bằng cách gắn bó, _họ né được khoản phí đó._ Người ta rời đi vì hàng triệu lý do khác nhau. Nhưng khi đối mặt với một khoản phí lớn hơn _để_ hủy dịch vụ, lý do ban đầu của họ bỗng trở nên nhỏ bé so với giá trị của việc né khoản phí này. Nói một cách dễ hiểu: nếu chi phí rời đi vượt quá chi phí ở lại, họ nhiều khả năng sẽ ở lại.
 
-**Cách trình bày về khoản phí.** Hãy biện minh cho khoản phí này bằng cách giải thích các chi phí khi tiếp nhận khách hàng mới cho các chương trình dài hạn. Cơ bản là, nếu họ muốn sự linh hoạt trong ngắn hạn, *họ phải tự chịu chi phí thiết lập.* Nhưng nếu họ cam kết gắn bó dài hạn, *chúng tôi sẽ gánh chi phí thiết lập đó thay họ*. Nếu ai đó hỏi thêm lý do, hãy nói thẳng: *“Chúng tôi tốn tiền để đưa bạn vạch xuất phát. Nếu bạn chỉ muốn dùng thử, bạn tự chịu khoản phí đó. Nếu bạn cam kết lâu dài, tôi lo phần đó cho bạn.”*
+**Cách Trình Bày Về Khoản Phí.** Hãy biện minh cho khoản phí này bằng cách giải thích các chi phí khi tiếp nhận khách hàng mới cho các chương trình dài hạn. Cơ bản là, nếu họ muốn sự linh hoạt ngắn hạn, _họ tự trả chi phí thiết lập của mình._ Nhưng nếu họ cam kết gắn bó dài hạn, _chúng tôi trả chi phí thiết lập đó thay họ._ Nếu ai đó hỏi thêm lý do, hãy nói thẳng: _“Chúng tôi tốn tiền để bắt đầu triển khai cho bạn. Nếu bạn chỉ muốn thử nghiệm, bạn tự chịu phần chi phí đó. Nếu bạn cam kết lâu hơn, tôi lo phần đó cho bạn.”_
 
-**Nếu <u>có hơn 5%</u> số người muốn hủy sớm, hãy xem xét lại.** Mức giá có tính chất *khuyến khích* sự gắn bó nhưng nó không thể (và *không nên*) che lấp một sản phẩm tồi tệ. Bạn muốn thúc đẩy họ, chứ không phải còng tay ép họ trả tiền cho thứ họ căm ghét. Nếu làm vậy, họ chỉ kết thúc bằng sự căm hận dành cho bạn.
+**Nếu Có Hơn 5% Số Người Muốn Hủy Sớm, Hãy Xem Xét Lại.** Mức giá chỉ _khuyến khích_ sự gắn bó chứ không thể (và _không nên_) che lấp một sản phẩm tồi tệ. Bạn muốn thúc đẩy nhẹ họ, chứ không phải còng tay ép người ta trả tiền cho thứ họ căm ghét. Làm vậy họ chỉ ghét bạn mà thôi.
 
-**Nếu bạn muốn nhiều tiền mặt ngay từ đầu, hãy đặt mức phí nhỏ hơn.** Mức phí nhỏ sẽ khuyến khích mọi người chọn gói theo tháng. Mức phí lớn sẽ thúc đẩy họ đưa ra cam kết dài hạn. Nhưng nếu bạn cần dòng tiền ngay lập tức, bạn có thể đẩy mức phí lên gấp 1.5–3 lần giá gói tháng. Khi làm vậy, sẽ có nhiều người chọn hơn, và bạn thu về nhiều tiền mặt hơn ở giai đoạn đầu.
+**Nếu Bạn Muốn Nhiều Tiền Mặt Ngay Từ Đầu, Hãy Đặt Mức Phí Nhỏ Hơn.** Mức phí nhỏ khuyến khích mọi người chọn gói theo tháng. Mức phí lớn thúc đẩy họ cam kết dài hạn. Nhưng nếu bạn cần nhiều tiền mặt ngay từ đầu, bạn có thể hạ mức phí xuống còn 1.5–3 lần giá gói tháng. Khi làm vậy, sẽ có nhiều người chọn gói theo tháng hơn, và bạn thu về nhiều tiền mặt hơn ở giai đoạn đầu.
 
-**Miễn phí hủy sau khi khách hàng hoàn thành cam kết.** Nếu một khách hàng đi trọn vẹn thời gian cam kết và sau đó muốn hủy, họ hoàn toàn xứng đáng được hủy miễn phí. Khoản phí này không đeo bám họ mãi mãi. Điều này đảm bảo tính công bằng.
+**Bỏ Khoản Phí Sau Khi Khách Hàng Hoàn Thành Cam Kết.** Nếu ai đó đi trọn vẹn thời gian cam kết rồi mới muốn hủy, họ hoàn toàn xứng đáng được hủy miễn phí. Khoản phí này không đeo bám họ mãi mãi. Điều này đảm bảo tính công bằng.
 
-**Tôi ưu tiên mô hình này cho các cam kết từ một năm trở lên.** Cam kết càng dài, mô hình này hoạt động càng hiệu quả. Nó đặc biệt phát huy tác dụng với các dịch vụ mất nhiều thời gian để thấy kết quả (SEO, Đầu tư, Giảm cân, v.v.). Nó giữ chân khách hàng vững vàng *những lúc* cảm xúc của họ lung lay.
+**Tôi Ưu Tiên `Offer` Này Cho Các Cam Kết Từ Một Năm Trở Lên.** Cam kết càng dài, mô hình này hoạt động càng hiệu quả. Nó đặc biệt phát huy tác dụng với các dịch vụ mất nhiều thời gian để thấy kết quả (SEO, Đầu tư, Giảm cân, v.v.). Nó giữ chân khách hàng cam kết ngay cả _khi_ cảm xúc của họ dao động.
 
-**Phí hủy dịch vụ vì một… lý do chính đáng?** Nếu bạn muốn giữ động lực cho khách hàng ở mức cao nhất, bạn có thể quyên góp khoản phí đó cho một tổ chức mà họ *<u>vô cùng căm ghét</u>*. Ví dụ: “Tổ chức nào khiến bạn ghét cay ghét đắng?... *Tuyệt. Nếu bạn hủy sớm, tôi sẽ quyên góp phí thiết lập của bạn cho họ.*” Cách này cho họ *hai* lý do để ở lại. Thứ nhất, vì họ không muốn mất tiền oan. Thứ hai, vì họ không đời nào muốn cái tổ chức họ ghét nhận được số tiền đó.
+**Phí Hủy Dịch Vụ Vì Một… Lý Do Chính Đáng?** Nếu bạn muốn giữ động lực cho khách hàng ở mức cao nhất, bạn có thể quyên góp khoản phí đó cho một tổ chức/mục đích mà họ _chống lại_. Ví dụ: “Tổ chức nào mà bạn cực kỳ căm ghét?... _Tuyệt. Nếu bạn hủy sớm, tôi sẽ quyên góp phí thiết lập của bạn cho họ._” Cách này cho họ _hai_ lý do để ở lại. Thứ nhất, vì họ không muốn mất tiền. Thứ hai, vì họ không đời nào muốn thứ họ ghét nhận được khoản tiền đó.
 
-### **Tóm tắt cốt lõi**
+### **Tóm Tắt Ý Chính**
 
-- **Waived Fee Offers** (Ưu đãi miễn phí kích hoạt nếu cam kết) đưa ra lựa chọn trả theo tháng kèm phí, hoặc miễn phí đó nếu họ chịu cam kết.
+- `Waived Fee Offers` đưa ra lựa chọn trả theo tháng kèm một khoản phí, hoặc miễn khoản phí đó nếu họ cam kết.
 
 - Tôi thường đặt mức phí gấp 3–5 lần giá gói tháng của mình.
 
 - Thời gian cam kết tối thiểu nên là một năm.
 
-- Phí càng lớn, càng nhiều người mua chọn cam kết. Phí càng nhỏ, bạn càng gom được nhiều tiền mặt upfront (trả trước) ngay từ đầu.
+- Phí càng lớn, càng nhiều người mua chọn cam kết. Phí càng nhỏ, bạn càng thu được nhiều tiền mặt trả trước hơn.
 
 - Nếu khách hàng hoàn thành cam kết, khoản phí đó chính thức biến mất.
 
-#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo Về Ưu Đãi Miễn Phí Kích Hoạt (Waived Fee)**
+#### **QUÀ TẶNG MIỄN PHÍ: Video Đào Tạo Về `Waived Fee`**
 
-Mô hình Waived Fee hiệu quả vô cùng tận. Tôi rất nóng lòng chờ bạn áp dụng và tự mình kiểm chứng kết quả. Để đảm bảo bạn hoàn toàn tự tin triển khai độc lập, tôi đã chuẩn bị sẵn một video hướng dẫn chi tiết từng bước. Như thường lệ, bạn có thể xem miễn phí tại acquisition.com/training/money, hoặc quét mã QR. Chúc bạn tận hưởng giá trị từ nó.
+Mô hình `Waived Fee` hiệu quả vô cùng tận. Tôi rất nóng lòng chờ bạn áp dụng và tự mình kiểm chứng. Để đảm bảo bạn hoàn toàn tự tin triển khai độc lập, tôi đã làm một video hướng dẫn chi tiết từng bước. Như thường lệ, bạn có thể xem miễn phí (không cần đăng ký email) tại **acquisition.com/training/money**. Hoặc bạn có thể quét mã QR. Chúc bạn học tập hiệu quả.
 
----
+![Mã QR video đào tạo Waived Fee Offer](../assets/images/100m-money-models/05-02-qr-160.png)
 
-### **Kết luận về Gói dịch vụ duy trì định kỳ (Continuity Offers)**
+***
 
-*Điều tuyệt vời thứ nhì sau việc bán hàng thành công lần đầu, chính là khiến họ tiếp tục mua lần nữa.*
+### **Kết Luận Về `Continuity Offers`**
 
-Các **Continuity Offers** mang lại *giá trị xuyên suốt mà khách hàng thanh toán định kỳ cho đến khi họ hủy dịch vụ*. Rất nhiều doanh nghiệp sử dụng **Continuity Offers** để thu hút khách hàng với chi phí thấp hơn. Tuy nhiên, điều này làm sập nguồn lợi nhuận trong 30 ngày đầu, khiến việc chạy **Paid Ads** có lãi trở nên cực kỳ khó khăn.
+_Điều duy nhất tuyệt vời hơn việc khiến ai đó mua một lần, chính là khiến họ tiếp tục mua lần nữa._
 
-Tôi sử dụng **Continuity Offers** theo một cách khác. Tôi làm cho chúng *bền vững*. Tôi bắt đầu với các **Attraction Offers** (Ưu đãi thu hút) có lợi nhuận. Sau đó tung ra **Upsell Offers** (Ưu đãi bán thêm) và **Downsell Offers** (Ưu đãi bán hạ giá). *Cuối cùng*, tôi mới tung ra **Continuity**. Và nếu họ đồng ý, tôi sẽ chốt **Upsell** một gói thời gian hoặc sản phẩm lớn với giá ưu đãi. Sau đó, họ sẽ tự động bước vào chu kỳ **Continuity** sau khi đã dùng hết gói mua sỉ đó. Bằng cách này, tôi thu về nhiều tiền mặt hơn *đồng thời* tận dụng được lợi ích dòng tiền định kỳ từ các khách hàng **Continuity** khác.
+![Biểu tượng Continuity Offers: vòng lặp doanh thu định kỳ](../assets/images/100m-money-models/05-03-02.png)
 
-**Continuity Offers** hoạt động dựa trên phần thưởng hoặc hình phạt. Tôi thích dùng phần thưởng hơn. Và hai trong số ba **Continuity Offers** tôi vừa giải thích đều áp dụng cách này. Dù vậy, sẽ luôn có những thời điểm mà một bản hợp đồng truyền thống tỏ ra hợp lý hơn. Trong những tình huống đó, tôi chuộng **Waived Fee Offers**.
+`Continuity Offers` mang lại _giá trị liên tục mà khách hàng trả tiền định kỳ cho đến khi họ hủy dịch vụ_. Nhiều doanh nghiệp dùng `Continuity Offers` để thu hút khách hàng với mức giá thấp hơn. Nhưng điều đó làm sập lợi nhuận trong 30 ngày đầu, khiến việc chạy quảng cáo có lãi trở nên khó khăn.
 
-Ở phần tiếp theo, chúng ta sẽ kiến tạo nên **$100M Money Model** (Mô hình tiền tỷ) bằng cách kết hợp cả bốn loại ưu đãi: **Attraction Offers**, **Upsell Offers**, **Downsell Offers** và **Continuity Offers**. Giờ thì chốt hạ nào!
+Tôi dùng `Continuity Offers` theo một cách khác. Tôi đặt chúng ở _bước cuối cùng._ Tôi bắt đầu bằng các `Attraction Offers` có lợi nhuận. Sau đó tung ra `Upsell Offers` và `Downsell Offers`. _Rồi sau đó,_ tôi mới đưa ra `Continuity`. Và nếu họ đồng ý, tôi sẽ `Upsell` một lượng lớn thời gian hoặc sản phẩm với giá ưu đãi. Sau đó, họ tự động bước vào chu kỳ `Continuity` sau khi dùng hết gói mua số lượng lớn đó. Bằng cách này, tôi thu về nhiều tiền mặt hơn nữa _và_ vẫn hưởng lợi từ dòng tiền định kỳ của các khách hàng `Continuity` khác.
 
-# **PHẦN VI: THIẾT KẾ MÔ HÌNH TIỀN TỆ (MONEY MODEL)**
+`Continuity Offers` hoạt động dựa trên phần thưởng hoặc hình phạt. Tôi thích dùng phần thưởng hơn. Và hai trong số ba `Continuity Offers` tôi vừa giải thích đều áp dụng cách này. Nhưng sẽ luôn có những lúc một bản hợp đồng truyền thống tỏ ra hợp lý hơn. Trong những tình huống đó, tôi thích `Waived Fee Offers`.
 
-_Cách Thống Trị Toàn Bộ Thị Trường Của Bạn_ 
+Ở phần tiếp theo, chúng ta sẽ xây dựng Mô Hình Kiếm Tiền $100M (`$100M Money Model`) của mình bằng cách kết hợp cả bốn loại `Offer`: `Attraction Offers`, `Upsell Offers`, `Downsell Offers` và `Continuity Offers`. Giờ thì hoàn thiện mảnh ghép cuối cùng nào!
 
-_Nhìn lại quá trình tiến hóa của Mô Hình Tiền Tệ (Money Model) trị giá 100 triệu đô của Gym Launch._ 
+## **Phần VI: Xây Dựng Mô Hình Kiếm Tiền (`Money Model`) Của Riêng Bạn**
 
-Tôi tình cờ phát hiện ra mô hình nhượng quyền của Gym Launch. Thay vì bay khắp nơi để vực dậy các phòng tập, tôi đóng gói thành các tài liệu hướng dẫn và nhượng quyền những gì mình từng làm. Bằng cách này, các chủ phòng tập có thể tự vận hành lấy. 
+_Cách Thống Trị Toàn Bộ Thị Trường Của Bạn_
 
-Nhìn lại, mọi thứ khởi nguồn từ một <u>Đề Xuất Mồi (Decoy Offer).</u> Tôi thu hút khách hàng mới bằng vô số khóa học, sách, video hướng dẫn, buổi huấn luyện trực tiếp miễn phí—tất cả đều xoay quanh chủ đề phát triển phòng tập. Đi kèm với mỗi sản phẩm miễn phí là một buổi tư vấn 1-1 miễn phí để giúp họ áp dụng kiến thức. Trong cuộc gọi đó, tôi sẽ đưa ra lựa chọn: 
+![Sơ đồ lộ trình Phần VI: Make Your Money Model — ghép nối cả 4 loại Offer](../assets/images/100m-money-models/06-01-01.png)
 
-_<u>Đề Xuất Mồi (Decoy Offer):</u>_ Giờ bạn đã có kế hoạch rồi đấy, cứ tự làm một mình đi hoàn toàn miễn phí. 
+_Nhìn lại quá trình tiến hóa của `Money Model` trị giá $100M của Gym Launch ngày hôm nay._
 
-Hoặc… 
+Tôi tình cờ phát hiện ra mô hình nhượng quyền của Gym Launch. Thay vì bay khắp nơi để vực dậy các phòng tập, tôi đóng gói lại những thứ mình từng dùng khi làm việc đó. Bằng cách này, các chủ phòng tập có thể tự triển khai lấy.
 
-_<u>Đề Xuất Cao Cấp (Premium Offer):</u>_ Chúng tôi có thể giúp bạn triển khai toàn bộ những thứ này với giá 16.000 USD trong 16 tuần. 
+Nhìn lại, mọi thứ khởi nguồn từ một `Decoy Offer` (ưu đãi mồi nhử). Tôi thu hút khách hàng mới bằng vô số khóa học, sách, video hướng dẫn, buổi huấn luyện trực tiếp miễn phí — tất cả đều xoay quanh chủ đề phát triển phòng tập. Đi kèm với mỗi sản phẩm miễn phí là một cuộc gọi tư vấn miễn phí để giúp chủ phòng tập áp dụng kiến thức. Trong cuộc gọi đó, tôi sẽ đưa ra lựa chọn:
 
+**`Decoy Offer`:** Giờ bạn đã có kế hoạch rồi đấy, cứ tự làm một mình hoàn toàn miễn phí.
 
+Hoặc…
 
-Nếu họ chọn gói cao cấp, họ sẽ nhận được một kho tàng chiến thuật kiếm tiền—những bí quyết mà tôi mất nhiều năm trời mới đúc kết được. Khách hàng chốt đơn rào rào. **_Và thế là, chỉ trong vòng ba tháng, Đề Xuất Mồi đã đẩy doanh thu của tôi lên 476.000 USD mỗi tháng_** _. Không phải lỗi đánh máy đâu nhé._ 
+**`Premium Offer`:** Chúng tôi có thể giúp bạn triển khai toàn bộ những thứ này với giá $16,000 trong 16 tuần.
 
-Nhưng tôi sớm vấp phải một vấn đề. Vì chỉ có đúng một sản phẩm để bán, doanh thu của tôi sẽ chững lại *rất nhanh*. Tôi buộc phải có một sản phẩm nâng cấp (upsell) để đẩy lợi nhuận lên, nếu không Gym Launch sẽ giậm chân tại chỗ. Thế là tôi thiết kế một <u>Đề Xuất Nâng Cấp (Upsell Offer)</u> dành riêng cho những chủ phòng tập dày dặn kinh nghiệm hơn. Tôi gọi nó là “Gym Lords” với mức giá 42.000 USD/năm. Tôi áp dụng chiến lược <u>Nâng Cấp Kinh Điển (Classic Upsell)</u> để cung cấp các cẩm nang vận hành và dịch vụ nâng cao. Kèm theo đó là một cộng đồng để giao lưu các kinh nghiệm thực chiến xuất sắc nhất như một <u>Quyền Lợi Trợ Giúp (Continuity Bonus).</u> **Tôi bắt đầu bằng việc** tung ra mức _giảm giá đậm sâu 6.000 USD_ cho ai trả trước toàn bộ. Nhiều chủ phòng tập đã quẹt thẻ ngay lập tức bằng chính số tiền mà tôi vừa giúp họ kiếm được. Với những ai chưa sẵn sàng, tôi tung ra <u>Đề Xuất Hạ Cấp Thanh Toán (Payment Plan Downsell).</u> 
+Nếu họ chọn gói cao cấp, họ sẽ nhận được một kho tàng chiến thuật kiếm tiền — những bí quyết mà tôi mất nhiều năm trời mới tìm ra. Khách hàng chốt đơn rào rào. **_Và vèo một cái, `Decoy Offer` đã đưa tôi lên $476,000 mỗi tháng chỉ trong vòng ba tháng._** _Không phải lỗi đánh máy đâu._
 
-Nếu họ lắc đầu, tôi lùi về mốc trả trước 10.000 USD và chia nhỏ phần còn lại theo thời gian. Nếu họ vẫn từ chối, tôi đổi chiến thuật sang trả khoảng 800 USD mỗi tuần trong suốt 52 tuần. Nếu họ *vẫn tiếp tục* lắc đầu, tôi cho phép họ bắt đầu hoàn toàn miễn phí. Tôi dùng một <u>Ưu Đãi Trợ Giúp (Continuity Discount)</u> để giãn thời gian dùng thử miễn phí cho đến khi họ trả góp xong gói đầu tiên. Sau đó, họ sẽ tự động bước tiếp vào gói nâng cấp định kỳ của tôi. Nhờ vậy, dòng tiền từ họ vẫn được duy trì liên tục. **_Và vút… Sự kết hợp giữa Nâng Cấp Kinh Điển + Quyền Lợi Trợ Giúp + Hạ Cấp Thanh Toán + Ưu Đãi Trợ Giúp đã đẩy doanh thu của tôi lên mức ~1.500.000 USD mỗi tháng._** 
+Nhưng tôi gặp phải một vấn đề. Vì chỉ có đúng một thứ để bán, tôi biết doanh thu của mình sẽ chững lại _rất nhanh_. Tôi cần một `Upsell` để đẩy lợi nhuận lên, nếu không Gym Launch sẽ giậm chân tại chỗ. Thế là tôi tạo ra một `Upsell Offer` dành cho những chủ phòng tập dày dặn kinh nghiệm hơn. Tôi gọi nó là “Gym Lords” với mức giá $42,000/năm. Tôi áp dụng `Classic Upsell` để cung cấp các cẩm nang vận hành và dịch vụ nâng cao. Kèm theo đó là một cộng đồng để chia sẻ các kinh nghiệm thực chiến xuất sắc nhất như một `Continuity Bonus`. Tôi bắt đầu bằng việc tung ra mức _giảm giá $6,000_ cho ai trả trước toàn bộ. Nhiều chủ phòng tập đã trả trước ngay bằng chính số tiền mà tôi vừa giúp họ kiếm được. Với những ai chưa làm được, tôi đưa ra `Payment Plan Downsell`.
 
-Tôi đã có thêm sản phẩm thứ hai để bán. Tuyệt vời! Nó thổi một luồng sinh khí mới, đưa Mô Hình Tiền Tệ của Gym Launch lên một tầm cao mới. Nhưng tôi vẫn còn việc phải làm. Dù quy trình upsell và downsell hoạt động rất hiệu quả, *vẫn có một số chủ phòng tập liên tục nói không.* Tôi lại phải quay về vạch xuất phát. 
+Nếu họ nói không, tôi đề xuất trả trước $10,000 và chia nhỏ phần còn lại theo thời gian. Nếu họ vẫn nói không, tôi đổi sang khoảng $800 mỗi tuần trong 52 tuần. Nếu họ _vẫn tiếp tục_ nói không, tôi bảo họ có thể bắt đầu miễn phí. Tôi dùng `Continuity Discount` để đẩy thời gian miễn phí lên trước cho đến khi họ trả góp xong gói đầu tiên. Sau đó, họ sẽ chuyển thẳng sang gói `Upsell` định kỳ của tôi. Nhờ vậy, các khoản thanh toán của họ vẫn được duy trì liên tục. **_Và vút… `Classic Upsell` + `Continuity Bonus` + `Payment Plan Downsell` + `Continuity Discount` đã đưa tôi lên mức ~$1,500,000 mỗi tháng._**
 
-Tôi nghĩ ra một <u>Đề Xuất Nâng Cấp Dạng Thực Đơn (Menu Upsell)</u> cá nhân hóa hơn với nhiều cấp độ dịch vụ khác nhau. Tôi cung cấp dịch vụ chạy quảng cáo trọn gói (done-for-you). Tôi huấn luyện đội ngũ sale. Tôi cung cấp các chiến dịch "mì ăn liền" giúp họ gom tiền mặt nhanh chóng. Và cuối cùng, tôi đưa ra một gói tối thiểu—quyền truy cập liên tục vào tài liệu gốc của Gym Launch kèm theo _hỗ trợ kỹ thuật_ với mức phí hàng tháng ưu đãi. Nếu họ không muốn mua trọn gói, tôi dùng các <u>Đề Xuất Cắt Giảm Tính Năng (Feature Downsells)</u> để tìm ra phương án phù hợp nhất. Gần như chẳng ai ra về mà không mua thứ gì đó. 
+Tôi đã có thêm thứ khác để bán. Tuyệt vời! Và nó thổi bùng `Money Model` của Gym Launch lên một tầm cao mới. Nhưng tôi vẫn còn việc phải làm. Dù quy trình `Upsell` và `Downsell` hoạt động rất tốt, _vẫn có một số chủ phòng tập liên tục nói không._ Tôi lại quay về bàn vẽ.
 
-**_Và chát bôm bốp… Menu Upsell kết hợp Feature Downsell đã đẩy doanh thu lên 2.300.000 USD mỗi tháng._** _Tất cả chỉ trong vòng 14 tháng._ 
+Tôi nghĩ ra một `Menu Upsell` cá nhân hóa hơn với nhiều cấp độ dịch vụ khác nhau. Tôi cung cấp dịch vụ chạy quảng cáo trọn gói (`done-for-you`). Tôi huấn luyện đội ngũ sale. Tôi cung cấp các chiến dịch trọn gói giúp họ tạo tiền mặt nhanh. Và cuối cùng, tôi đưa ra một gói tối thiểu — quyền truy cập liên tục vào tài liệu gốc của Gym Launch _kèm hỗ trợ kỹ thuật_ với mức phí hàng tháng ưu đãi. Nếu họ không muốn trọn gói, tôi dùng `Feature Downsells` để tìm phương án phù hợp nhất với họ. Gần như ai cũng ở lại với một gói nào đó.
 
-Sau đó, chúng tôi thành lập Prestige Labs và tích hợp nó vào hệ sinh thái Gym Launch. Một mảng kinh doanh hoàn toàn khác biệt với Mô Hình Tiền Tệ riêng. Đến tháng thứ 20, chúng 
+**_Và rầm… `Menu Upsells` + `Feature Downsells` đã đưa tôi lên $2,300,000 mỗi tháng._** _Tất cả chỉ trong vòng 14 tháng._
 
+Sau đó, chúng tôi thành lập Prestige Labs và tích hợp nó vào Gym Launch. Một mảng kinh doanh hoàn toàn khác biệt với `Money Model` riêng. Đến tháng thứ 20, chúng tôi đã thu về $4,400,000 _mỗi tháng_. Đó là bước ngoặt thay đổi cuộc đời. Và nó _chỉ_ cần một _vài sản phẩm thực sự tốt_ cùng với một _`$100M Money Model`_ để làm được điều đó.
 
+***
 
-tôi đã đút túi 4.400.000 USD _mỗi tháng_. Đó là một bước ngoặt thay đổi cuộc đời. Và nó *chỉ* đòi hỏi một _vài sản phẩm thực sự chất lượng_ cùng với một _Mô Hình Tiền Tệ 100 triệu đô_ để làm được điều đó. 
+**Ghi chú của Tác giả:** Khi mới bắt đầu, tôi chẳng biết gì về mấy thứ `Money Model` này cả. Mọi thứ chỉ trông gọn gàng khi nhìn lại. Nhưng tôi hy vọng điều này sẽ đơn giản hóa mọi thứ để bạn tốn ít thời gian hơn tôi.
 
-*** 
+### **Mô Tả**
 
-**Ghi chú của Tác giả:** Khi mới bắt đầu, tôi mù tịt về mấy thứ Mô Hình Tiền Tệ này. Mọi thứ trông có vẻ mượt mà chỉ khi nhìn lại quá khứ. Nhưng tôi hy vọng điều này sẽ giúp đơn giản hóa mọi thứ để bạn không phải mất nhiều thời gian mày mò như tôi. 
+Một `Money Model` là _một chuỗi các `Offer` có chủ đích_. Đó là những gì bạn bán, khi nào bạn bán, và cách bạn bán chúng để kiếm nhiều tiền nhất có thể nhanh nhất có thể. Lý tưởng nhất là kiếm đủ tiền từ một khách hàng để thu hút và phục vụ _ít nhất_ hai khách hàng nữa _trong chưa đầy 30 ngày._ Thực tế thì nó hiếm khi gọn gàng, nhưng tôi chia các `$100M Money Models` thành ba giai đoạn:
 
-### **Mô Tả Chi Tiết** 
+- **Giai đoạn I: Kiếm Tiền Mặt (`Get Cash`)** — `Attraction Offers` mang lại nhiều khách hàng hơn với chi phí thấp hơn.
 
-Mô Hình Tiền Tệ chính là _một chuỗi đề xuất được tính toán kỹ lưỡng_ (deliberate sequence of offers). Đó là những gì bạn bán, thời điểm bạn bán, và cách bạn bán chúng để gom về nhiều tiền nhất có thể trong thời gian ngắn nhất có thể. Lý tưởng nhất là kiếm đủ tiền từ một khách hàng để có chi phí thu hút và phục vụ _ít nhất_ hai khách hàng mới _chỉ trong vòng chưa đầy 30 ngày._ Trực tế thì nó hiếm khi mượt mà ngay từ đầu, nhưng tôi chia Mô Hình Tiền Tệ 100 triệu đô thành ba giai đoạn chính: 
+- **Giai đoạn II: Kiếm Thêm Tiền Mặt (`Get More Cash`)** — `Upsell & Downsell Offers` giúp bạn kiếm thêm tiền từ họ nhanh hơn.
 
-- Giai đoạn I: Thu Tiền Mặt (Get Cash) — Các Đề Xuất Thu Hút (Attraction Offers) giúp mang lại nhiều khách hàng hơn với chi phí thấp hơn.
+- **Giai đoạn III: Kiếm Nhiều Tiền Mặt Nhất (`Get The Most Cash`)** — `Continuity Offers` tối đa hóa tổng số tiền họ chi tiêu.
 
-- Giai đoạn II: Kiếm Thêm Tiền Mặt (Get More Cash) — Các Đề Xuất Nâng Cấp & Hạ Cấp (Upsell & Downsell Offers) giúp vắt kiệt giá trị và gom tiền từ họ nhanh hơn. 
+Tôi chia `$100M Money Model` thành các giai đoạn này vì sự tăng trưởng của `Money Model` diễn ra _song song_ với sự phát triển của doanh nghiệp. Nói cách khác, nếu bạn cố gắng _khởi nghiệp_ tự lực, từ con số không, một mình, với một `Money Model` “hoàn thiện”… nó sẽ sụp đổ _đè bẹp bạn_. Trên thực tế, _không_ có doanh nghiệp nào của tôi bắt đầu với một `Money Model` hoàn chỉnh cả. Tất cả _đều_ bắt đầu ở Giai đoạn I. Ngay cả Acquisition.com cũng vậy! Theo kinh nghiệm của tôi, các `Money Model` tiến hóa như sau:
 
-- Giai đoạn III: Tối Đa Hóa Tiền Mặt (Get The Most Cash) — Các Đề Xuất Định Kỳ (Continuity Offers) tối đa hóa tổng số tiền họ chi tiêu. 
+- Đầu tiên, tôi kiếm khách hàng đều đặn _rồi sau đó_
 
-Tôi chia Mô Hình Tiền Tệ 100 triệu đô thành các giai đoạn này bởi vì sự tăng trưởng của nó luôn diễn ra _song song_ với sự phát triển của doanh nghiệp. Nói cách khác, nếu bạn cố gắng _khởi nghiệp_ từ con số không, tự thân vận động, với một Mô Hình Tiền Tệ “hoàn thiện” ngay từ đầu… nó sẽ sập sập sùi đè bẹp bạn. Trên thực tế, _không_ có một mô hình kinh doanh nào của tôi bắt đầu với một Mô Hình Tiền Tệ hoàn chỉnh cả. Tất cả _đều_ bắt đầu từ Giai đoạn I. Ngay cả Acquisition.com cũng không ngoại lệ! Theo kinh nghiệm của tôi, các Mô Hình Tiền Tệ phát triển theo thứ tự này: 
+- Tôi đảm bảo họ tự chi trả cho chính họ đều đặn _rồi sau đó_
 
-- Đầu tiên, tôi kiếm khách hàng một cách ổn định _rồi sau đó_ 
+- Tôi đảm bảo họ chi trả cho các khách hàng khác đều đặn _rồi sau đó_
 
-- Tôi đảm bảo họ tự chi trả sòng phẳng cho chi phí của chính họ _rồi sau đó_ 
+- Tôi bắt đầu tối đa hóa giá trị dài hạn (`LTV`) của từng khách hàng _rồi sau đó_
 
-- Tôi đảm bảo họ đủ tiền tài trợ cho các khách hàng tiếp theo _rồi sau đó_ 
+- Tôi chi càng nhiều tiền quảng cáo càng tốt để in ra càng nhiều tiền càng tốt.
 
-- Tôi bắt đầu tối đa hóa giá trị trọn đời (LTV) của từng khách hàng _rồi sau đó_ 
+Các `Money Model` của tôi phát triển theo cách này vì tôi đảm bảo _mỗi giai đoạn đều trả chi phí cho giai đoạn tiếp theo_. Chúng tôi liên tục cải tiến từng giai đoạn cho đến khi nó đạt độ _ổn định_. Ngoài ra, điều này có nghĩa là ổn định cả về mặt tài chính _lẫn_ vận hành. Vì vậy xin cảnh báo trước: khi `Money Model` của bạn bắt đầu chạy tốt, doanh nghiệp của bạn bắt đầu _gặp trục trặc_. Một phần của cuộc chơi. Thế nên tôi khuyên bạn hãy tìm một người có thể xây dựng và dẫn dắt đội ngũ biến tầm nhìn của bạn thành hiện thực. Khi tìm được người đó, tôi đã cưới cô ấy. Mong rằng bạn cũng gặp may mắn tương tự.
 
-- Tôi đốt bao nhiêu tiền quảng cáo tùy thích để in ra càng nhiều tiền càng tốt. 
+**Ghi chú của Tác giả:** Tôi muốn nói thật rõ ràng điều này. Có _rất nhiều_ `$100M Money Models` tồn tại ngoài kia. Tôi dám cá là mỗi doanh nghiệp $100M đều có một `$100M Money Model` riêng! Hãy nhớ rằng, rất nhiều doanh nghiệp kiếm bộn tiền bằng nhiều cách khác nhau. Tôi chỉ chia sẻ những cách _tôi đã thực sự làm._
 
+### **Ví Dụ Về Các `Money Model`**
 
+#### **Phân Tích `Money Model` Của Gym Launch (Dịch Vụ)**
 
-Các Mô Hình Tiền Tệ của tôi phát triển theo cách này vì tôi luôn đảm bảo _giai đoạn trước gánh chi phí cho giai đoạn sau_. Chúng tôi liên tục cải tiến từng giai đoạn cho đến khi nó đạt độ _ổn định_. Thêm một lưu ý nữa: sự ổn định này bao gồm cả _<u>tài chính</u>_ và _<u>vận hành</u>_. Vậy nên xin hãy cẩn trọng: khi Mô Hình Tiền Tệ của bạn bắt đầu vận hành trơn tru, cũng là lúc doanh nghiệp của bạn bắt đầu _phát sinh lỗi hệ thống_. Đó là một phần của cuộc chơi. Thế nên tôi khuyên bạn hãy tìm ngay một người có năng lực xây dựng và dẫn dắt đội ngũ biến tầm nhìn của bạn thành hiện thực. Khi tìm được người đó, tôi đã cưới cô ấy làm vợ. Mong rằng bạn cũng gặp may mắn tương tự. 
+**Giai đoạn I — `Attraction Offer`:** `Decoy Offer`
 
-**Ghi chú của Tác giả:** Tôi muốn khẳng định lại một cách dõng dạc thế này. Có _rất nhiều_ _Mô Hình Tiền Tệ 100 triệu đô_ ngoài kia. Tôi dám cá là cứ có một doanh nghiệp trị giá 100 triệu đô thì sẽ có tương ứng một _Mô Hình Tiền Tệ 100 triệu đô_ phù hợp! Hãy nhớ rằng, có vô số doanh nghiệp kiếm bộn tiền bằng vô vàn cách khác nhau. Tôi ở đây chỉ chia sẻ những cách mà _tôi đã thực sự làm và kiểm chứng_.
+_Bản tự làm miễn phí làm mồi nhử so với gói chuyển giao cao cấp $16,000 (Done-With-You Licensing)_
 
-### **Ví dụ về Mô hình Kiếm tiền (Money Models)** 
+**Giai đoạn II — `Upsell Offer`:** `Classic Upsell`
 
-<u>Phân tích Mô hình Kiếm tiền của Gym Launch (Mảng Dịch vụ)</u> 
+_Một khi bạn biết cách kéo khách về, bạn phải biết cách giữ chân họ._
 
-**Giai đoạn I - Giai đoạn Thu hút (Attraction Offer):** Gói Mồi nhử (Decoy Offer) 
+$42,000/năm ($36,000 trả trước) cho các dịch vụ kinh doanh nâng cao.
 
-_Bản tự tập miễn phí làm mồi nhử vs. Gói chuyển giao độc quyền cao cấp trị giá 16.000 USD (Done-With-You Licensing)_ 
+**Giai đoạn II — `Downsell Offer`:** `Payment Plan Downsell`
 
-**Giai đoạn II - Giai đoạn Bán chéo/Nâng cấp (Upsell Offer):** Gói Nâng cấp Kinh điển (Classic Upsell) 
+`Seesaw Downsell`: _Bắt đầu bằng $10,000 trả trước, phần còn lại chia đều trong 52 tuần._
 
-_Biết cách hút khách rồi thì phải biết cách giữ khách._ 
+Gói trả góp cuối cùng: _$800 mỗi tuần trong 52 tuần._
 
-42.000 USD mỗi năm (36.000 USD trả trước) cho các dịch vụ kinh doanh nâng cao. 
+**Giai đoạn III — `Continuity Offer`:** `Menu Close` + `Feature Downsell`
 
-**Giai đoạn II - Giai đoạn Bán hạ giá/Hạ gói (Downsell Offer):** Hạ gói theo Hình thức Trả góp (Payment Plan Downsell) 
+Gói toàn diện: $800 mỗi tuần
 
-Hạ gói dạng bập bênh (Seesaw Downsell): _Trả trước 10.000 USD, phần còn lại chia đều trong 52 tuần._ 
+_Tính năng: Quảng cáo trọn gói (`Done-For-You Advertising`): $300/tuần_
+_Tính năng: Đào tạo bán hàng phòng gym hằng ngày: $200/tuần_
+_Tính năng: Ấn phẩm mới phát hành hằng tháng: $500/tuần_
+_Tính năng: Tài liệu nhượng quyền gốc kèm hỗ trợ kỹ thuật: $100/tuần_
 
-Gói trả góp cuối cùng: _800 USD mỗi tuần trong 52 tuần._ 
+Gói tối thiểu: $100 mỗi tuần
 
-**Giai đoạn III - Giai đoạn Duy trì (Continuity Offer):** Chốt đơn theo Menu kết hợp Hạ gói Tính năng (Menu Close + Feature Downsell) 
+#### **Phân Tích `Money Model` Của Phòng Gym Nhỏ (`Micro Gyms` — Doanh Nghiệp Địa Phương)**
 
-Gói toàn diện: 800 USD mỗi tuần 
+**Giai đoạn I — `Attraction Offer`:** `Win Your Money Back`
 
-_Tính năng: Làm trọn gói quảng cáo (Done-For-You Advertising): 300 USD/tuần_  
-_Tính năng: Đào tạo kỹ năng bán hàng cho phòng tập mỗi ngày: 200 USD/tuần_  
-_Tính năng: Cập nhật tài nguyên mới hàng tháng: 500 USD/tuần_  
+_Thử thách thể hình đóng phí tham gia. Hoàn tiền nếu bạn đạt mục tiêu._
 
-_Tính năng: Tài liệu nhãn quyền gốc kèm hỗ trợ kỹ thuật: 100 USD/tuần_ 
+**Giai đoạn I — `Downsell Offer`:** `Payment Plan Downsell`
 
-Gói tối thiểu: 100 USD mỗi tuần 
+Chia nhỏ thanh toán (`Split Pay`) → Trả 3 đợt (`Three-Pay`) → Dùng thử miễn phí kèm điều kiện (`Free Trial With Penalty`)
 
-#### <u>Phân tích Mô hình Kiếm tiền của Micro Gyms (Doanh nghiệp Địa phương)</u> 
+**Giai đoạn II — `Upsell Offer`:** `Menu Upsell`
 
-**Giai đoạn I - Giai đoạn Thu hút (Attraction Offer):** Thử thách Hoàn tiền (Win Your Money Back) 
+_Bạn sẽ không thể đạt kết quả tốt nhất nếu thiếu thực phẩm bổ sung phù hợp._
+Gói thực phẩm bổ sung: Gói lớn cá nhân hóa theo mục tiêu
 
-_Thử thách thể hình đóng phí tham gia. Hoàn lại tiền nếu đạt mục tiêu._ 
+**Giai đoạn II — `Downsell Offer`:** `Feature Downsell`
 
-**Giai đoạn I - Giai đoạn Hạ gói (Downsell Offer):** Hạ gói theo Hình thức Trả góp (Payment Plan Downsell) 
+Thực phẩm bổ sung: Gói lớn → Gói nhỏ → Gói đăng ký hằng tháng
 
-Chia nhỏ thanh toán (Split Pay) → Trả làm 3 đợt (Three-Pay) → Dùng thử miễn phí kèm điều kiện phạt (Free Trial With Penalty) 
+**Giai đoạn III — `Continuity Offer`:** `Rollover Upsell` + Giảm giá trọn đời (`Lifetime Discount`)
 
-**Giai đoạn II - Giai đoạn Bán chéo/Nâng cấp (Upsell Offer):** Bán nâng cấp theo Menu (Menu Upsell) 
+Giảm $50/tháng trọn đời khi cam kết 12 tháng
 
-_Không thể có <u>kết quả tốt nhất</u> nếu thiếu các sản phẩm bổ trợ phù hợp._ 
-Bộ sản phẩm bổ sung: Gói lớn cá nhân hóa theo mục tiêu 
+#### **Bản Tin (`Newsletter` — Sản Phẩm Số)**
 
-**Giai đoạn II - Giai đoạn Hạ gói (Downsell Offer):** Hạ gói Tính năng (Feature Downsell) 
+**Giai đoạn I — `Attraction Offer`:** Dùng thử miễn phí (`Free Trial`)
 
-Sản phẩm bổ sung: Gói lớn → Gói nhỏ → Thuê bao hàng tháng 
-**Giai đoạn III - Giai đoạn Duy trì (Continuity Offer):** Nâng cấp chuyển đổi + Giảm giá trọn đời (Rollover Upsell + Lifetime Discount) 
-Giảm 50 USD mỗi tháng trọn đời khi cam kết đồng hành 12 tháng. 
+$0, sau đó $399 mỗi tháng sau 30 ngày
 
-#### <u>Bản tin (Sản phẩm Kỹ thuật số)</u> 
+**Giai đoạn II & III — `Upsell` + `Continuity`:** `Pay Less Now / Pay More Later` + Giảm giá trọn đời (`Lifetime Discount`)
 
-**Giai đoạn I - Giai đoạn Thu hút (Attraction Offer):** Dùng thử Miễn phí (Free Trial) 
+Trả ngay $297 và giữ mức giá đó trọn đời
 
-0 USD, sau đó là 399 USD mỗi tháng sau 30 ngày 
+**Ghi chú của Tác giả:** Tôi cực kỳ thích `Offer` này. Nó quá sắc bén. Nó kết hợp dùng thử miễn phí, trả ít bây giờ/trả nhiều sau, giảm giá trọn đời, và đồng thời là một `Attraction Offer`, một `Upsell Offer`, và một `Continuity Offer`. Một con quái vật kiếm tiền sáu đầu. Đây chỉ là một “chút vị” để bạn thấy mình có thể sáng tạo đến mức nào khi kết hợp chúng lại với nhau.
 
-**Giai đoạn II & III - Nâng cấp + Duy trì (Upsell + Continuity):** Trả ít hơn bây giờ/Trả nhiều hơn sau + Giảm giá trọn đời (Pay Less Now/Pay More Later + Lifetime Discount) 
+#### **Thức Ăn Cho Chó (Sản Phẩm Vật Lý)**
 
-Trả ngay 297 USD và giữ mức giá đó trọn đời 
+**Giai đoạn I — `Attraction Offer`:** `Buy X Get Y Free`
 
-**Ghi chú của Tác giả:** Tôi cực kỳ thích offer này. Nó quá đỉnh. Nó kết hợp dùng thử miễn phí, trả ít trước trả nhiều sau, giảm giá trọn đời; đồng thời vừa là offer thu hút, vừa là offer nâng cấp, lại vừa là offer duy trì. Một con quái vật kiếm tiền sáu đầu. Đây chỉ là một "chút vị" để bạn thấy mình có thể sáng tạo đến mức nào khi kết hợp chúng lại với nhau. 
+Mua 4 tháng thức ăn, tặng 2 tháng miễn phí
 
-#### <u>Thức ăn cho Chó (Sản phẩm Vật lý)</u> 
+**Giai đoạn II — `Upsell Offer`:** `Classic Upsell` _(giống câu chuyện thuê xe ô tô)_
 
-#### **Giai đoạn I - Giai đoạn Thu hút (Attraction Offer):** Mua X Tặng Y (Buy X Get Y Free) 
+Bạn muốn mua theo tháng → Đồ chơi cho chó? → Vitamin cho chó?
 
-Mua 4 tháng thức ăn, tặng 2 tháng miễn phí 
+**Giai đoạn II — `Downsell Offer`:** `Feature Downsell`
 
-**Giai đoạn II - Giai đoạn Bán chéo/Nâng cấp (Upsell Offer):** Nâng cấp Kinh điển _(giống câu chuyện cho thuê xe ô tô)_ 
+_Chỉ lấy dòng thức ăn cao cấp thôi sao? Bạn không muốn lấy gì thêm nữa à?_
 
-Bạn muốn mua theo tháng → Đồ chơi cho chó? → Vitamin cho chó? 
+**Giai đoạn III — `Continuity Offer`:** Tự động gia hạn sau lần mua số lượng lớn đầu tiên.
 
-**Giai đoạn II - Giai đoạn Hạ gói (Downsell Offer):** Hạ gói Tính năng (Feature Downsell) 
+_Sau sáu tháng, gói tiếp tục gia hạn theo tháng. Hủy bất cứ lúc nào!_
 
-_Chỉ lấy dòng thức ăn cao cấp thôi sao? Bạn không muốn lấy gì thêm nữa à?_ 
-**Giai đoạn III - Giai đoạn Duy trì (Continuity Offer):** Tự động gia hạn sau đơn hàng mua sỉ đầu tiên. 
-_Sau sáu tháng đầu, hợp đồng sẽ tiếp tục tính theo từng tháng. Hủy bất cứ lúc nào!_ 
+### **Tự Xây Dựng `Money Model` Cho Riêng Bạn**
 
-### **Tự xây dựng Mô hình Kiếm tiền cho riêng bạn** 
+![Sơ đồ bàn tay lắp ghép 4 mảnh ghép: Attraction, Upsell, Downsell, Continuity](../assets/images/100m-money-models/06-01-02.png)
 
-**Bước 1) Bắt đầu với Giai đoạn Thu hút (Attraction Offer)**. Mục tiêu là biến những người xa lạ thành khách hàng và bù đắp chi phí ban đầu. Do đó, hãy xác định xem bạn sẽ bán cái gì. Sau đó, tìm cách trình bày nó tốt nhất. Phần Giai đoạn Thu hút có những chiến lược yêu thích nhất của tôi: Hoàn tiền, Quà tặng, Gói Mồi nhử, Mua X Tặng Y, Trả ít bây giờ hoặc Trả nhiều sau. Tiếp theo, hãy *chạy quảng cáo* (advertise it). Nếu bạn có Leads và chuyển đổi họ thành khách hàng, bạn đang đi đúng hướng. Việc tìm ra phương án tối ưu nhất có thể mất tới một năm. Nếu bạn muốn tìm hiểu thêm về quảng cáo, hãy đọc ngay cuốn sách thứ hai của tôi: _$100M Leads_. 
+**Bước 1) Bắt Đầu Với Một `Attraction Offer`.** Mục tiêu là biến người lạ thành khách hàng và bù đắp chi phí của chúng ta. Vì vậy, hãy xác định xem bạn sẽ bán thứ gì. Sau đó, tìm cách tốt nhất để trình bày nó. Phần `Attraction Offers` có những chiến lược yêu thích nhất của tôi: `Win Your Money Back`, `Giveaways`, `Decoy Offers`, `Buy X Get Y Free`, `Pay Less Now or Pay More Later`. Tiếp theo, hãy _quảng cáo nó_. Nếu bạn có `Leads` chuyển đổi thành khách hàng, bạn đang đi đúng hướng. Tìm ra cách hiệu quả nhất có thể mất tới một năm. Nếu bạn muốn tìm hiểu thêm về quảng cáo, hãy đọc cuốn sách thứ hai của tôi _`$100M Leads`_.
 
-**Bước 2) Chọn Giai đoạn Bán chéo/Nâng cấp (Upsell Offer)**. Mục tiêu là đạt được lợi nhuận trong 30 ngày *vượt xa* chi phí tìm kiếm khách hàng mới và chi phí thực hiện cam kết với họ. Hãy nhớ rằng, khi bạn giải quyết xong một vấn đề, vấn đề mới sẽ xuất hiện. Những vấn đề đó cũng cần được giải quyết. Bạn giải quyết các vấn đề do Giai đoạn Thu hút tạo ra bằng các Upsell Offer. Vì vậy, hãy chọn Upsell Offer phù hợp nhất với vấn đề bạn đang giải quyết và cách bạn giải quyết nó. Phần Upsell Offer sẽ cung cấp 4 lựa chọn yêu thích của tôi: Nâng cấp Kinh điển, Nâng cấp theo Menu, Nâng cấp mỏ neo (Anchor Upsell), và Nâng cấp chuyển đổi (Rollover Upsell). Sau đó, hãy đưa ra offer đúng thời điểm khách hàng có nhu cầu cao nhất. 
+**Bước 2) Chọn Một `Upsell Offer`.** Mục tiêu là đạt lợi nhuận 30 ngày _cao hơn hẳn_ chi phí thu hút một khách hàng mới và chi phí thực thi dịch vụ cho họ. Hãy nhớ, một khi bạn giải quyết xong một vấn đề, vấn đề khác sẽ xuất hiện. Những vấn đề đó cũng cần giải pháp. Bạn giải quyết những vấn đề do `Attraction Offer` tạo ra bằng các `Upsell Offers`. Vì vậy hãy chọn `Upsell Offer` khớp nhất với vấn đề bạn giải quyết và cách bạn giải quyết nó. Phần `Upsell Offers` cho bạn bốn lựa chọn yêu thích của tôi: `The Classic Upsell`, `Menu Upsell`, `Anchor Upsell`, `Rollover Upsell`. Sau đó, hãy đưa ra `Offer` đúng vào lúc họ có nhu cầu lớn nhất.
 
-**Bước 3) Chọn Giai đoạn Hạ gói (Downsell Offer)**. Mục tiêu là thuyết phục những khách hàng đã từ chối offer trước đó gật đầu với một offer khác. Bằng cách này, bạn sẽ bán được cho *nhiều khách hàng hơn hẳn* so với bình thường — từ đó thu về nhiều tiền hơn *từ chính số lượng Leads đó*. Phần Downsell Offer sẽ giới thiệu 3 phương pháp yêu thích của tôi. Nếu bạn muốn giữ nguyên giá bán, hãy *thay đổi cách họ thanh toán* bằng hình thức Trả góp hoặc Dùng thử. Nếu bạn muốn giảm giá, hãy *thay đổi những gì họ nhận được* bằng cách Hạ gói tính năng. Tuyệt vời hơn hết, bạn có thể luân phiên áp dụng các cách này ngay trong cùng một thương vụ. Offer càng linh hoạt, càng có nhiều khách hàng mua. 
+**Bước 3) Chọn Một `Downsell Offer`.** Mục tiêu là khiến những khách hàng đã nói không với `Offer` trước đó nói có với một `Offer` khác. Bằng cách này, bạn sẽ bán được cho _nhiều người hơn hẳn_ bình thường — nên bạn kiếm được tổng tiền mặt lớn hơn _từ cùng một số lượng `Leads`._ Phần `Downsell Offers` chỉ cho bạn ba lựa chọn yêu thích của tôi. Nếu bạn muốn giữ nguyên mức giá, hãy _thay đổi cách họ thanh toán_ bằng `Payment Plan Downsells` hoặc các gói dùng thử. Nếu bạn muốn thu ít tiền hơn, hãy thay đổi _những gì họ nhận được_ bằng `Feature Downsells`. Và tuyệt nhất là bạn có thể luân phiên giữa chúng ngay trong cùng một cuộc bán hàng. `Offer` của bạn càng linh hoạt, càng nhiều người mua chúng.
 
-**Bước 4) Chọn Giai đoạn Duy trì (Continuity Offer)**. Mục tiêu ở đây là chốt thêm một đơn hàng cuối cùng trong khung thời gian 30 ngày và tích luỹ dòng tiền định kỳ (recurring cash). Do đó, tôi luôn cố gắng tích hợp tính năng duy trì vào mô hình kinh doanh *về lâu dài*. Ba Continuity Offer yêu thích nhất của tôi là: Thưởng duy trì (Continuity Bonuses), Giảm giá duy trì (Continuity Discounts), và Miễn phí phí khởi tạo (Waived Fee Offers). 
+**Bước 4) Chọn Một `Continuity Offer`.** Mục tiêu ở đây là chốt thêm một đơn hàng cuối cùng trong khung 30 ngày và tích lũy dòng tiền định kỳ. Vì vậy, tôi cố gắng đưa yếu tố định kỳ vào doanh nghiệp _về lâu dài_. Ba `Continuity Offers` yêu thích nhất của tôi là: `Continuity Bonuses`, `Continuity Discounts`, và `Waived Fee Offers`.
 
-Đôi khi, thời điểm vàng cho Continuity Offer lại xuất hiện *sau* 30 ngày đầu tiên, và điều đó hoàn toàn bình thường. *Đưa ra offer đúng thời điểm vẫn hơn là cố ép nó vào một thời điểm sai lầm.* 
+Đôi khi thời điểm tốt nhất cho `Continuity Offers` xảy ra _sau_ 30 ngày đầu tiên, và điều đó hoàn toàn ổn. _Đưa ra `Offer` vào đúng thời điểm vẫn tốt hơn là cố ép nó vào sai thời điểm._
 
-**Ghi chú của Tác giả: Doanh nghiệp tự lực (Bootstrapped Businesses) phải kiếm được khách hàng có lãi.** 
+**Ghi chú của Tác giả: Doanh Nghiệp Tự Lực (`Bootstrapped Businesses`) Bắt Buộc Phải Kiếm Khách Hàng Có Lãi.**
 
-Trừ khi bạn huy động được quỹ đầu tư bên ngoài… có sẵn một gia tài… hoặc có nguồn khách hàng miễn phí vô tận… việc xây dựng thành công một *Mô hình Kiếm tiền (Money Model) là con đường duy nhất giúp bạn scale (mở rộng quy mô) có lãi*. Bằng không, bạn sẽ cạn vốn và sập tiệm trước khi kịp có cơ hội thành công.
+Trừ khi bạn có nhà đầu tư bên ngoài… bắt đầu với một gia tài… hoặc có nguồn khách hàng miễn phí vô tận… xây dựng được một _`Money Model` là con đường duy nhất để bạn mở rộng quy mô có lãi_. Nếu không, bạn sẽ cạn tiền mặt và đóng cửa trước khi kịp có cơ hội.
 
 ### **Những Lưu Ý Quan Trọng**
 
-**Mỗi Lần Chỉ Làm Một Core Offer Duy Nhất.** Rất dễ có cám dỗ muốn triển khai toàn bộ Money Model ngay lập tức. Đừng làm vậy. Hãy bám sát giai đoạn hiện tại của bạn. Chọn một offer. Thử nghiệm nó. Làm liên tục cho đến khi nó chạy ổn định. Sau đó, khi đã trơn tru, hãy lặp lại thật nhiều lần đến mức nó trở thành tự động hóa. *Rồi sau đó* mới chuyển sang giai đoạn tiếp theo.
+**Hoàn Thiện Từng `Offer` Một.** Rất dễ bị cám dỗ triển khai cả một `Money Model` cùng một lúc. Đừng làm vậy. Hãy bám sát giai đoạn của bạn. Chọn một `Offer`. Thử nghiệm nó. Tiếp tục làm cho đến khi nó chạy ổn định. Sau khi đã ổn định, lặp lại nhiều lần đến mức nó trở thành tự động. _Rồi sau đó,_ mới sang giai đoạn tiếp theo.
 
-Kiên nhẫn vẫn là con đường ngắn nhất dẫn đến mục tiêu. Vậy nên, hãy đo lường theo quý, chứ không phải theo tuần. Bạn hoặc là xây dựng nó cho đúng, hoặc là phải xây lại từ đầu. Hết lần này đến lần khác. Việc xây lại—dù có nhanh đến đâu—vẫn tốn nhiều thời gian hơn là làm chuẩn ngay từ đầu.
+Kiên nhẫn vẫn là cách nhanh nhất để đạt mục tiêu. Vì vậy bạn cần đo lường theo quý, không phải theo tuần. Bạn hoặc là xây cho đúng, hoặc là xây lại. Lặp đi lặp lại. Xây lại — dù nhanh đến đâu — vẫn tốn nhiều thời gian hơn là xây đúng ngay lần đầu.
 
-**Tăng Giá Theo Từng Giai Đoạn.** Ban đầu, hãy để giá các offer mới thật rẻ. Sau đó, khi đã nhận được nhiều cái gật đầu, hãy tăng giá lên. Những cái gật đầu từ sớm sẽ mang lại feedback (phản hồi) từ khách hàng và giúp sản phẩm ngày càng hoàn thiện hơn. Khi offer đã ổn định, hãy bắt đầu tăng giá. Và cứ tiếp tục tăng cho đến khi số tiền kiếm thêm từ những người đồng ý không thể bù đắp nổi doanh thu mất đi từ những người từ chối. Nói cách khác, hãy tăng giá cho đến khi doanh thu của bạn bắt đầu giảm xuống.
+**Tăng Giá Theo Từng Giai Đoạn.** Ban đầu hãy để các `Offer` mới có giá rẻ. Sau đó, khi nhận được nhiều cái gật đầu, hãy tăng giá lên. Nhiều cái gật đầu sớm giúp thu phản hồi từ khách hàng và làm sản phẩm tốt hơn. Rồi khi `Offer` đã ổn định, hãy bắt đầu tăng giá. Và cứ tiếp tục tăng cho đến khi phần tiền tăng thêm từ những người nói có không bù lại được những người nói không. Nói cách khác, cứ tăng giá cho đến khi bạn kiếm ít tiền hơn.
 
-**Đơn Giản Thì Đẻ Ra Tiền, Phức Tạp Thì Ăn Cám.** Hãy khai thác tối đa những gì bạn đang có trong tay. Hãy nhớ rằng, vấn đề không nằm ở việc bạn có 100 sản phẩm để bán, mà là bạn có 100 cách để bán sản phẩm đó. Hãy nghĩ về nhiều cách hơn để bán cùng một món hàng, chứ đừng đẻ ra thêm nhiều món hàng để bán. Nếu tôi làm dịch vụ personal training (huấn luyện viên cá nhân), tôi có thể bán gói một, hai, ba, bốn... buổi mỗi tuần. *Cách này biến một sản phẩm thành nhiều offer khác nhau.*
+**Đơn Giản Để Nhân Rộng. Cầu Kỳ Dễ Thất Bại.** Hãy khai thác tối đa những gì bạn có. Hãy nhớ rằng, vấn đề không nằm ở việc có 100 sản phẩm để bán, mà là có 100 cách để chào bán sản phẩm của bạn. Hãy nghĩ nhiều cách hơn để bán cùng một thứ, chứ đừng nghĩ thêm nhiều thứ để bán. Nếu tôi bán dịch vụ huấn luyện cá nhân (`personal training`), tôi có thể chào gói một, hai, ba, bốn... buổi mỗi tuần. _Cách này biến một sản phẩm thành nhiều `Offer` khác nhau._
 
-***QUAN TRỌNG* — Affiliate (Tiếp thị liên kết) Giúp Lấp Đầy Các Khoảng Trống Trong Money Model.** Mối quan hệ affiliate đơn giản là bạn bán sản phẩm của người khác để nhận hoa hồng. Nếu bạn chưa có gì để bán mà muốn khởi nghiệp, bạn có thể bán sản phẩm của người khác. Nếu bạn đã có một offer và muốn bổ sung thêm nhiều offer khác vào Money Model của mình, bạn có thể bán sản phẩm của người khác. Nếu bạn đang vận hành một doanh nghiệp quy mô trăm triệu đô và muốn kiếm thêm tiền mà không phải đau đầu vận hành, bạn cũng có thể bán sản phẩm của người khác. Tóm lại, bạn luôn có thể đưa sản phẩm của người khác vào Money Model của mình. Dưới đây là một vài ví dụ:
+**QUAN TRỌNG — Sản Phẩm Liên Kết (`Affiliate`) Có Thể Lấp Đầy Khoảng Trống Trong `Money Model`.** Quan hệ tiếp thị liên kết chỉ đơn giản là bạn bán sản phẩm của người khác để nhận hoa hồng. Nếu bạn không có gì để bán mà muốn khởi nghiệp, bạn có thể bán đồ của người khác. Nếu bạn đã có một `Offer` và muốn thêm nhiều `Offer` vào `Money Model` của mình, bạn có thể bán đồ của người khác. Nếu bạn có một doanh nghiệp $100M và muốn kiếm thêm tiền mà không thêm đau đầu vận hành, bạn có thể bán đồ của người khác. Tóm lại, bạn luôn có thể bán đồ của người khác trong `Money Model` của mình. Dưới đây là vài ví dụ:
 
-- <u>Dịch vụ (Service):</u> Một agency nha khoa giới thiệu khách hàng niềng răng của họ cho một nhà sản xuất khí cụ nha khoa. Nhà sản xuất sẽ trả hoa hồng cho mỗi khách hàng nha khoa được giới thiệu. Kiếm thêm tiền. Không tẻ thêm việc. Xong phim.
+- **Dịch vụ (`Service`):** Một agency nha khoa giới thiệu khách hàng nha sĩ của họ tới một nhà sản xuất niềng răng. Nhà sản xuất gửi hoa hồng cho mỗi khách hàng nha sĩ mà họ giới thiệu. Thêm tiền. Không thêm việc. Xong.
 
-- <u>Doanh nghiệp địa phương (Local Business):</u> Một chuyên viên massage bán cho khách hàng của mình các dụng cụ massage tại nhà, dây kháng lực, bóng tập,... từ một bên khác. Khách hàng thanh toán qua chuyên viên massage, và công ty kia sẽ ship hàng thẳng đến tay khách. Thêm vài lời giới thiệu. Kiếm bộn tiền. Không phát sinh thêm khâu phục vụ nào.
+- **Doanh nghiệp địa phương (`Local Business`):** Một chuyên viên massage bán cho khách hàng các dụng cụ massage tại nhà, dây kháng lực, bóng tập... của người khác. Khách hàng thanh toán qua chuyên viên massage, và công ty kia giao thẳng cho khách. Thêm vài câu nói. Rất nhiều tiền thêm. Không phát sinh thêm khâu phục vụ nào.
 
-- <u>Sản phẩm số (Digital Product):</u> Một chuyên gia tư vấn khuyên khách hàng sử dụng một phần mềm chăm sóc khách hàng cụ thể. Công ty phần mềm sẽ trả hoa hồng cho chuyên gia đó với mỗi lượt đăng ký thành công.
+- **Sản phẩm số (`Digital Product`):** Một nhà đào tạo khuyên khách hàng dùng một phần mềm chăm sóc khách hàng cụ thể. Công ty phần mềm trả hoa hồng cho mỗi lượt đăng ký.
 
-**Biến Attraction Offer (Offer Thu Hút) Thành Continuity Offer (Offer Duy Trì) Bằng Tính Năng Tự Động Gia Hạn.** Điều này tạo ra một mũi tên trúng hai đích. Ví dụ, nếu bạn tung ra chương trình "Mua 6 tháng tặng 6 tháng", khách hàng có thể tự động chuyển sang hình thức đăng ký theo tháng (subscription) khi hết thời hạn 12 tháng. Cách này giúp bạn vừa húp trọn lợi ích của Attraction Offer, vừa có được dòng tiền từ Continuity Offer. Một mẹo nhỏ nhưng mang lại *cú hích* khổng lồ.
+**Biến `Attraction Offers` Thành `Continuity Offers` Bằng Tự Động Gia Hạn.** Cách này tạo hiệu quả hai trong một. Ví dụ, nếu bạn làm ưu đãi Mua 6 Tháng Tặng 6 Tháng Miễn Phí, khách hàng có thể tự động chuyển sang gói đăng ký theo tháng khi kết thúc 12 tháng. Cách này giúp bạn hưởng lợi của cả `Attraction Offer` lẫn `Continuity Offer`. Một mẹo nhỏ nhưng tác động _cực lớn_.
 
-**Bạn Có Thể Phối Trộn Các Offer Theo Bất Cứ Cách Nào Bạn Muốn.** Tôi trình bày các offer theo cách này vì đó là cách tôi áp dụng chúng. Nhưng nếu bạn nhớ lại, tôi đã học được rất nhiều trong số chúng từ những người sử dụng khác với tôi! Bạn có thể dùng nhiều offer trong số này ở *bất cứ đâu*. Bạn có thể áp dụng chiến thuật Upsell (Bán thêm) ngay trong Attraction Offer của mình. 
+**Bạn Có Thể Phối Trộn Các `Offer` Theo Bất Cứ Cách Nào Bạn Muốn.** Tôi trình bày các `Offer` theo cách này vì đó là cách tôi dùng chúng. Nhưng nếu bạn còn nhớ, tôi học được rất nhiều trong số đó từ những người sử dụng khác với tôi! Bạn có thể dùng nhiều `Offer` trong số này ở _bất cứ đâu_. Bạn có thể dùng chiến thuật `Upsell` ngay trong `Attraction Offer` của mình.
 
-Bạn có thể cài cắm quy trình Downsell (Bán hạ cấp) với *mọi* offer. Bạn có thể dùng Continuity Offer để thu hút khách hàng mới. Chẳng có quy tắc cứng nhắc nào cả. Bạn thích làm gì cũng được. Tôi hướng dẫn bạn theo một cách, *nhưng tôi hoàn toàn kỳ vọng bạn sẽ biến tấu nó theo cách của riêng mình.* Vì vậy, hãy bắt đầu với cách tôi gợi ý. Sau đó, khi đã cứng tay hơn, hãy thử nghiệm. Đó là cách tôi đã học được những thứ này. Và đó cũng là cách bạn sẽ làm chủ nó.
+Bạn có thể cài quy trình `Downsell` với _mọi_ `Offer`. Bạn có thể dùng một `Continuity Offer` để thu hút khách hàng mới. Chẳng có quy tắc cứng nhắc nào cả. Bạn thích làm gì cũng được. Tôi chỉ bạn theo một cách, _nhưng tôi hoàn toàn kỳ vọng bạn sẽ dùng nó theo cách khác._ Vì vậy, hãy bắt đầu với cách tôi gợi ý. Sau đó, khi đã giỏi hơn, hãy thử nghiệm. Đó là cách tôi học được những thứ này. Và đó cũng là cách bạn sẽ học được chúng.
 
-### **Tóm Lược**
+### **Tóm Tắt**
 
-- Money Model là một chuỗi các offer được sắp xếp có chủ đích.
+- Một `Money Model` là một chuỗi các `Offer` có chủ đích.
 
-- Money Model gồm ba giai đoạn: Kiếm Tiền Mặt (Attraction Offers), Kiếm Thêm Tiền Mặt (Upsells & Downsells), và Kiếm Nhiều Tiền Mặt Nhất (Continuity Offers).
+- `Money Models` có ba giai đoạn: Kiếm Tiền Mặt (`Attraction Offers`), Kiếm Thêm Tiền Mặt (`Upsells & Downsells`), Kiếm Nhiều Tiền Mặt Nhất (`Continuity Offers`).
 
-- Để xây dựng Money Model của riêng bạn, hãy bắt đầu với một Attraction Offer. Khi nó đã mang lại khách hàng và tiền, hãy bổ sung Upsell Offer. Từ đó, thêm các Downsell Offer để chốt thêm nhiều người mua hơn nữa. Cuối cùng, hãy đưa Continuity Offer vào hệ thống.
+- Để xây dựng `Money Model` của riêng bạn, hãy bắt đầu với một `Attraction Offer`. Khi nó mang lại khách hàng và tiền mặt, hãy thêm một `Upsell Offer`. Từ đó, thêm các `Downsell Offers` để khiến nhiều người mua hơn nữa. Cuối cùng, thêm `Continuity Offer` vào.
 
-- Đừng cố triển khai toàn bộ Money Model ngay từ ngày đầu. Nó sẽ làm sập doanh nghiệp của bạn đấy.
+- Đừng cố triển khai cả một `Money Model` cùng một lúc. Nó sẽ làm sập doanh nghiệp của bạn đấy.
 
-- Đừng mở thêm công ty chỉ để có thêm offer mà bán. Vấn đề không nằm ở việc có 100 sản phẩm để bán, mà là có 100 cách để bán sản phẩm đó.
+- Đừng mở thêm doanh nghiệp chỉ để tạo thêm `Offer`. Vấn đề không nằm ở việc có 100 sản phẩm để bán, mà là có 100 cách để chào bán sản phẩm của bạn.
 
-- Để bán được nhiều hàng hơn mà không phải thành lập 100 công ty, hãy bán sản phẩm của *các doanh nghiệp khác* và *để họ lo khâu giao hàng.*
+- Để bán thêm nhiều thứ mà không phải mở 100 doanh nghiệp, hãy bán sản phẩm của các doanh nghiệp _khác_ và _để họ giao hàng._
 
-- Mối quan hệ Affiliate có thể lấp đầy các khoảng trống trong Money Model mà không bắt bạn phải đau đầu khâu vận hành.
+- Quan hệ `Affiliate` có thể lấp đầy khoảng trống trong `Money Model` mà không phải đau đầu khâu cung ứng.
 
-- Hãy định giá các offer mới ở mức đủ rẻ để nhận lại thật nhiều cái gật đầu. Dùng feedback của khách hàng để nâng cấp sản phẩm. Sau đó, bắt đầu tăng giá cho đến khi doanh thu bắt đầu khựng lại.
+- Định giá các `Offer` mới đủ thấp để nhận nhiều cái gật đầu. Dùng phản hồi khách hàng để cải thiện sản phẩm. Sau đó, bắt đầu tăng giá cho đến khi bạn không còn kiếm thêm được nhiều tiền nữa.
 
-- Một *Money Model Trăm Triệu Đô ($100M Money Model)* sẽ loại bỏ bài toán thiếu vốn ra khỏi danh sách những nút thắt cản trở tăng trưởng. Nhiệm vụ hoàn thành.
+- Một _`$100M Money Model`_ loại bỏ tiền mặt khỏi vai trò nút thắt cổ chai cản trở tăng trưởng. Nhiệm vụ hoàn thành.
 
-**QUÀ TẶNG MIỄN PHÍ: Chương Trình Đào Tạo Từng Bước Xây Dựng Money Model Của Riêng Bạn**
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Từng Bước Tự Xây Dựng `Money Model`**
 
-Phù. Chương này có quá nhiều thứ để tiêu hóa. Và thú thật, đây cũng có thể coi là chương quan trọng nhất trong cả cuốn sách. Thế nên, để đảm bảo bạn không bị kẹt lại ở đâu, tôi đã quay sẵn một video hướng dẫn chi tiết từng bước quy trình này. Như thường lệ, bạn có thể xem hoàn toàn miễn phí (không cần đăng ký email) tại acquisition.com/training/money. Hoặc quét mã QR bên dưới.
+Phù. Chương này có rất nhiều kiến thức. Có thể nói đây là chương quan trọng nhất trong cuốn sách. Vì vậy, để đảm bảo bạn không bị mắc kẹt, tôi đã làm một video hướng dẫn từng bước quy trình này. Như thường lệ, bạn có thể xem miễn phí (không cần đăng ký email) tại **acquisition.com/training/money**. Hoặc bạn có thể quét mã QR.
 
-### **Mười Năm Trong Mười Phút**
+![Mã QR video đào tạo từng bước xây dựng Money Model](../assets/images/100m-money-models/05-02-qr-160.png)
 
-*_Điều tuyệt vời nhất mà một con người có thể làm là giúp người khác hiểu biết thêm một chút. - Charlie Munger_*
+## **Mười Năm Trong Mười Phút**
 
-### **Money Model Nằm Ở Đâu Trong Bức Tranh Tổng Thể?**
+_Điều tuyệt vời nhất mà một con người có thể làm là giúp người khác hiểu biết thêm. — Charlie Munger_
 
-Cuốn sách đầu tiên của tôi, ***$100M Offers***, đã trả lời cho câu hỏi: *Tôi nên bán cái gì?* Câu trả lời: Một offer ngon đến mức khách hàng thấy mình thật ngốc nếu từ chối. Cuốn sách thứ hai, ***$100M Leads***, trả lời câu hỏi tiếp theo mang tính tất yếu: *Làm sao để tìm ra những con người này?* Câu trả lời: Bạn phải chạy quảng cáo. Còn cuốn sách này, ***$100M Money Models***, sẽ giải đáp câu hỏi cốt lõi tiếp theo: *Làm thế nào để bắt họ móc hầu bao?* Câu trả lời: Một Money Model chuẩn chỉnh.
+![Bản đồ tóm tắt: 10 Years In 10 Min](../assets/images/100m-money-models/06-02-01.png)
 
-### **Tổng Kết Những Gì Chúng Ta Đã Đi Qua**
+#### **`Money Models` Nằm Ở Đâu Trong Bức Tranh Tổng Thể**
 
-Chúng ta đã đi qua rất nhiều nội dung. Và tôi nghĩ việc hệ thống hóa những gì đã học vào một nơi sẽ giúp bạn dễ ngấm hơn. Vì vậy, tôi đã phác thảo nhanh "trên một tờ giấy ăn" danh sách những gì chúng ta đã thảo luận và lý do tại sao chúng lại quan trọng.
+Cuốn sách đầu tiên của tôi, _`$100M Offers`_, trả lời câu hỏi: _Tôi nên bán gì?_ Câu trả lời: một `Offer` tốt đến mức người ta cảm thấy ngu ngốc khi nói không. Cuốn sách thứ hai, _`$100M Leads`_, trả lời câu hỏi tự nhiên tiếp theo: _Làm sao tìm ra những người này?_ Câu trả lời: Bạn chạy quảng cáo. Cuốn sách này, _`$100M Money Models`_, trả lời câu hỏi tự nhiên tiếp theo: _Làm sao để họ mua nó?_ Câu trả lời: Một `Money Model`.
 
-1. **Mô hình tiền tệ (Money Model)** là một chuỗi các **Core Offer** (Sản phẩm cốt lõi) được thiết kế nhằm gia tăng số lượng khách hàng, số tiền họ chi trả, và tốc độ họ thanh toán.
+#### **Những Gì Chúng Ta Đã Đi Qua**
 
-2. **Một Mô hình tiền tệ tốt** _sẽ tạo ra lợi nhuận từ một khách hàng cao hơn chi phí để có được và phục vụ họ ngay trong 30 ngày đầu tiên_. Đó là tiêu chuẩn tối thiểu.
+Chúng ta đã đi qua rất nhiều nội dung. Và tôi nghĩ việc sắp xếp những gì đã học vào một chỗ sẽ giúp bạn dễ thấm hơn. Vì vậy tôi đã lập danh sách “mặt sau tờ giấy ăn” này về những gì chúng ta đã đi qua và lý do tại sao.
 
-3. **Mô hình tiền tệ trị giá 100 triệu đô** _sẽ tạo ra lợi nhuận từ một khách hàng cao hơn chi phí để có được và phục vụ NHIỀU khách hàng trong 30 ngày đầu tiên_. Điều này giúp loại bỏ hoàn toàn bài toán dòng tiền vốn là rào cản kìm hãm sự bứt phá của doanh nghiệp.
+1. Một **`Money Model`** là một chuỗi các `Offer` được thiết kế để tăng số lượng khách hàng bạn có được, số tiền họ trả, và tốc độ họ thanh toán.
 
-4. Các Mô hình tiền tệ bao gồm **bốn loại offer**: Attraction Offer (Ưu đãi thu hút), Upsell Offer (Ưu đãi gia tăng giá trị), Downsell Offer (Ưu đãi hạ cấp), và Continuity Offer (Ưu đãi duy trì định kỳ).
+2. **Một `Money Model` tốt** _kiếm được nhiều lợi nhuận từ một khách hàng hơn chi phí thu hút và phục vụ họ trong 30 ngày đầu tiên_. Đó là mức tối thiểu.
 
-5. **Attraction Offer** giúp thu hút khách hàng bằng cách cung cấp thứ gì đó miễn phí hoặc giảm giá. Thông thường, chúng cũng tạo ra doanh thu bằng cách đưa ra một _mức giá hời hơn_ ở phân khúc cao hơn. Chúng ta đã điểm qua 5 loại:
+3. **Một `$100M Money Model`** _kiếm được nhiều lợi nhuận từ một khách hàng hơn chi phí thu hút và phục vụ nhiều khách hàng trong 30 ngày đầu tiên,_ giúp loại bỏ tiền mặt khỏi vai trò yếu tố giới hạn quy mô doanh nghiệp của bạn.
 
-   - a. <u>Hoàn tiền nếu đạt mục tiêu (Win Your Money Back):</u> _Bạn_ đặt ra mục tiêu cho khách hàng _và_ hướng dẫn họ cách đạt được nó. Nếu họ thành công, họ sẽ được hoàn lại tiền _hoặc_ nhận tiền dưới dạng tín dụng cửa hàng (store credit).
+4. Các `Money Model` có **bốn loại `Offer`**: `Attraction Offers`, `Upsell Offers`, `Downsell Offers`, và `Continuity Offers`.
 
-   - b. <u>Tặng quà (Giveaways): Bạn quảng cáo cơ hội trúng một giải thưởng lớn để đổi lấy thông tin liên hệ</u> và bất kỳ dữ liệu nào khác bạn muốn. Sau khi chọn ra người chiến thắng, bạn chào bán giải thưởng lớn đó cho tất cả những người còn lại với mức giá ưu đãi.
+5. **`Attraction Offers`** thu hút khách hàng bằng cách tặng thứ gì đó miễn phí hoặc giảm giá. Thường thì chúng cũng kiếm tiền bằng cách đưa ra một _gói hời hơn_ ở mức giá cao hơn. Chúng ta đã đi qua năm loại.
 
-   - c. <u>Ưu đãi chim mồi (Decoy Offers): Bạn quảng cáo một sản phẩm miễn phí hoặc giảm giá.</u> Khi khách hàng tiềm năng (**Lead**) hỏi thêm chi tiết, bạn _đồng thời_ giới thiệu một gói cao cấp giá trị hơn. Gói cao cấp này bao gồm nhiều tính năng, lợi ích, quà tặng, bảo hành hơn, v.v.
+   - a. **Hoàn tiền nếu đạt mục tiêu (`Win Your Money Back`):** _Bạn_ đặt mục tiêu cho khách hàng _và_ chỉ cho họ cách đạt được nó. Nếu họ đạt được, họ đủ điều kiện nhận lại tiền _hoặc_ nhận dưới dạng tín dụng cửa hàng (`store credit`).
 
-   - d. <u>Mua X tặng Y (Buy X Get Y Free): Bạn tặng quà miễn phí cho khách hàng</u> để đổi lấy việc họ mua các sản phẩm khác bằng tiền. Càng tặng nhiều quà và giá trị quà càng cao, khách hàng mua càng nhiều.
+   - b. **Tặng quà (`Giveaways`):** Bạn quảng cáo cơ hội trúng giải thưởng lớn để đổi lấy thông tin liên hệ và bất cứ thứ gì khác bạn muốn. Sau khi chọn người thắng cuộc, bạn chào bán giải thưởng lớn đó cho tất cả những người còn lại với giá ưu đãi.
 
-   - e. <u>Trả ít hơn ngay bây giờ hoặc trả nhiều hơn sau (Pay Less Now or Pay More Later): Bạn cho khách hàng lựa chọn</u> trả giá đầy đủ vào thời điểm sau HOẶC trả mức giá ưu đãi ngay bây giờ _và_ nhận thêm các quà tặng kèm.
+   - c. **Ưu đãi mồi nhử (`Decoy Offers`):** Bạn quảng cáo một `Offer` miễn phí hoặc giảm giá. Khi `Lead` hỏi tìm hiểu thêm, bạn _đồng thời_ giới thiệu một gói cao cấp giá trị hơn. Gói cao cấp này bao gồm nhiều tính năng, lợi ích, quà tặng kèm, cam kết (`Guarantee`), v.v.
 
-6. **Upsell Offer** là bất cứ thứ gì bạn chào bán tiếp theo. Thông thường, đó là phiên bản nhiều hơn, tốt hơn hoặc mới hơn của sản phẩm họ vừa mua. Những offer này giúp bạn thu về lượng tiền mặt lớn một cách nhanh chóng. Chúng ta đã đi qua 4 loại:
+   - d. **Mua X tặng Y miễn phí (`Buy X Get Y Free`):** Bạn tặng đồ miễn phí cho khách hàng để đổi lấy việc họ mua đồ khác bằng tiền. Càng tặng nhiều đồ miễn phí và giá trị càng cao, càng nhiều người mua.
 
-   - a. <u>Upsell cổ điển (The Classic Upsell): Bạn cung cấp giải pháp cho vấn đề tiếp theo</u> của khách hàng ngay khoảnh khắc họ nhận thức được nó. _Không thể có X nếu thiếu Y!_
+   - e. **Trả ít hơn bây giờ hoặc trả nhiều hơn sau (`Pay Less Now or Pay More Later`):** Bạn cho mọi người lựa chọn trả giá đầy đủ sau HOẶC trả giá ưu đãi ngay bây giờ _và_ nhận thêm quà tặng kèm.
 
-   - b. <u>Upsell dạng thực đơn (Menu Upsells): Bạn chỉ cho khách hàng thấy những lựa chọn nào họ KHÔNG cần.</u> Sau đó, cho họ biết thứ họ THỰC SỰ cần _và_ cách khai thác giá trị từ nó. _Bạn không cần thứ đó... bạn cần thứ này._
+6. **`Upsell Offers`** là bất cứ thứ gì bạn chào tiếp theo. Thông thường là phiên bản nhiều hơn, tốt hơn hoặc mới hơn của thứ họ vừa mua. Những `Offer` này mang lại nhiều tiền mặt nhanh chóng. Chúng ta đã đi qua bốn loại.
 
-   - c. <u>Upsell mỏ neo (Anchor Upsells): Bạn chào bán sản phẩm đắt nhất trước. Nếu</u> khách hàng chần chừ, bạn đưa ra phương án thay thế rẻ hơn nhiều nhưng vẫn hoàn toàn hợp lý. _Không sao cả. Nếu bạn không quan tâm đến X, lựa chọn này có lẽ sẽ phù hợp hơn với bạn._
+   - a. **`Upsell` cổ điển (`The Classic Upsell`):** Bạn chào giải pháp cho vấn đề tiếp theo của khách hàng ngay khoảnh khắc họ nhận thức được nó. _Bạn không thể có X nếu thiếu Y!_
 
-   - d. <u>Upsell chuyển đổi số dư (Rollover Upsells): Bạn quy đổi một phần hoặc toàn bộ số tiền mua hàng trước đó</u> của khách hàng thành khoản thanh toán cho offer tiếp theo. _Vì bạn đã chi 500$, tôi sẽ trừ thẳng số tiền đó vào gói cam kết trọn vẹn một năm của bạn._
+   - b. **`Upsell` dạng thực đơn (`Menu Upsells`):** Bạn chỉ ra những lựa chọn mà khách hàng không cần. Sau đó, nói cho họ biết họ cần gì _và_ cách khai thác giá trị từ nó. _Bạn không cần thứ đó… bạn cần thứ này._
 
-7. **Downsell Offer** là bất cứ thứ gì bạn chào bán sau khi khách hàng nói "Không". Bằng cách biến những lời từ chối thành sự đồng ý, bạn sẽ kiếm được nhiều tiền hơn. Chúng ta đã điểm qua 3 loại:
+   - c. **`Upsell` mỏ neo (`Anchor Upsells`):** Bạn chào thứ đắt nhất trước. Nếu khách hàng chùn bước, bạn đưa ra lựa chọn thay thế rẻ hơn nhiều nhưng vẫn hoàn toàn chấp nhận được. _Không sao đâu. Nếu bạn không quan tâm đến X, lựa chọn này có lẽ hợp với bạn hơn._
 
-   - a. <u>Downsell theo hình thức trả góp (Payment Plan Downsells): Bạn cung cấp cùng một sản phẩm với</u> cùng mức giá, nhưng khách hàng sẽ trả trước một phần và phần còn lại thanh toán dần theo thời gian. _Khi nào bạn nhận lương? Chúng ta chia đôi: một nửa trả ngay, một nửa trả vào ngày đó nhé?_
+   - d. **`Upsell` chuyển đổi (`Rollover Upsells`):** Bạn ghi có một phần hoặc toàn bộ số tiền mua hàng trước đó của khách hàng vào `Offer` tiếp theo. _Vì bạn đã chi $500, tôi sẽ trừ thẳng khoản đó vào gói ở lại trọn vẹn một năm._
 
-   - b. <u>Dùng thử kèm điều kiện (Trial With Penalty): Bạn cho phép khách hàng dùng thử sản phẩm hoặc dịch vụ</u> miễn phí _với điều kiện họ phải tuân thủ các quy tắc của bạn._ Nếu họ hoàn thành, cơ hội họ trở thành khách hàng trả phí sẽ cao hơn. Nếu không, họ sẽ phải thanh toán. _Nếu bạn làm đúng X, Y, Z, tôi sẽ cho bạn bắt đầu miễn phí._
+7. **`Downsell Offers`** là bất cứ thứ gì bạn chào sau khi ai đó nói không. Và bằng cách biến những lời từ chối thành cái gật đầu, bạn kiếm được nhiều tiền hơn. Chúng ta đã đi qua ba loại.
 
-   - c. <u>Downsell cắt giảm tính năng (Feature Downsells): Bạn hạ giá thành bằng cách thay đổi những gì khách hàng nhận được.</u> Tôi cung cấp các lựa chọn thay thế với số lượng ít hơn, chất lượng thấp hơn, giá rẻ hơn, hoặc cắt bỏ hoàn toàn các thành phần không bắt buộc. _Nếu bạn không cần chính sách bảo hành, tôi có thể giảm ngay 400$._
+   - a. **`Downsell` theo hình thức trả góp (`Payment Plan Downsells`):** Bạn chào cùng sản phẩm đó với cùng mức giá, nhưng họ trả một phần ngay và phần còn lại theo thời gian. _Khi nào bạn có lương? Chúng ta chia đôi: một nửa bây giờ và một nửa lúc đó nhé?_
 
-8. **Continuity Offer** (Ưu đãi duy trì định kỳ) mang lại giá trị liên tục mà khách hàng sẽ trả tiền định kỳ—cho đến khi họ hủy bỏ. Những offer này giúp tối đa hóa lợi nhuận từ mỗi khách hàng và là vũ khí bán hàng cuối cùng của bạn. Chúng ta đã xem xét 3 loại:
+   - b. **Dùng thử kèm điều kiện (`Trial With Penalty`):** Bạn để khách hàng dùng thử sản phẩm hoặc dịch vụ miễn phí _miễn là họ đáp ứng điều kiện của bạn._ Nếu họ làm được, khả năng cao họ trở thành khách hàng trả phí. Nếu không, họ phải trả tiền. _Nếu bạn làm X, Y, Z, tôi sẽ cho bạn bắt đầu miễn phí._
 
-   - a. <u>Quà tặng kèm định kỳ (Continuity Bonus Offers): Bạn tặng khách hàng một món quà tuyệt vời</u> _nếu_ họ đăng ký ngay hôm nay. Thông thường, giá trị của món quà tặng kèm này còn lớn hơn cả khoản thanh toán định kỳ đầu tiên. _Nếu bạn đăng ký hôm nay, bạn cũng sẽ nhận được món quà XYZ cực kỳ giá trị này._
+   - c. **`Downsell` cắt giảm tính năng (`Feature Downsells`):** Bạn hạ giá bằng cách thay đổi những gì khách hàng nhận được. Tôi đưa ra số lượng ít hơn, chất lượng thấp hơn, phương án giá thấp hơn, hoặc cắt bỏ hoàn toàn các thành phần tùy chọn. _Nếu bạn ổn với việc không có cam kết (`Guarantee`), tôi có thể giảm $400._
 
-   - b. <u>Ưu đãi giảm giá định kỳ (Continuity Discount Offers): Bạn tặng khách hàng thời gian sử dụng miễn phí,</u> ngay bây giờ hoặc sau này, _nếu_ họ đăng ký ngay hôm nay.
+8. **`Continuity Offers`** mang lại giá trị liên tục mà khách hàng thanh toán định kỳ — cho đến khi họ hủy. Những `Offer` này nâng cao lợi nhuận trên mỗi khách hàng và cho bạn một thứ cuối cùng để bán. Chúng ta đã đi qua ba loại.
 
-   - c. <u>Miễn phí khởi tạo có điều kiện (Waived Fee Offers): Đầu tiên, bạn yêu cầu khách hàng trả một khoản phí khởi tạo</u> khi tham gia chương trình thanh toán hàng tháng. Sau đó, bạn đề xuất miễn phí _toàn bộ_ khoản phí đó _nếu_ họ cam kết tham gia trong dài hạn. Nếu họ hủy hợp đồng trước thời hạn cam kết, họ sẽ phải trả khoản phí đó.
+   - a. **Quà tặng kèm định kỳ (`Continuity Bonus Offers`):** Bạn tặng khách hàng một thứ tuyệt vời _nếu_ họ đăng ký hôm nay. Thông thường, bản thân món quà tặng có giá trị lớn hơn khoản thanh toán định kỳ đầu tiên. _Nếu bạn đăng ký hôm nay, bạn cũng nhận được món XYZ giá trị này._
 
-9. Bạn xây dựng các Mô hình tiền tệ **từng bước một**.
+   - b. **Ưu đãi giảm giá định kỳ (`Continuity Discount Offers`):** Bạn tặng khách hàng thời gian sử dụng miễn phí, ngay bây giờ hoặc sau này, _nếu_ họ đăng ký hôm nay.
 
-   - a. Một khi tôi đã có khách hàng một cách ổn định, _sau đó_ tôi đảm bảo họ tự chi trả cho chi phí mua họ một cách ổn định, _sau đó_ tôi đảm bảo họ đủ bù đắp chi phí để thu hút những khách hàng khác một cách ổn định, _sau đó_ tôi bắt đầu tối đa hóa **LTV** (Giá trị trọn đời của khách hàng). _Lúc đó_, tôi sẽ in tiền nhiều nhất có thể.
+   - c. **Miễn phí khởi tạo có điều kiện (`Waived Fee Offers`):** Đầu tiên, bạn yêu cầu khách hàng trả một khoản phí khởi tạo khi tham gia chương trình thanh toán theo tháng. Sau đó, bạn đề xuất miễn _toàn bộ_ khoản phí đó _nếu_ họ cam kết dài hạn hơn. Nếu họ hủy trong thời hạn cam kết, họ phải trả khoản phí đó.
 
-**Điểm mấu chốt:** Kiến thức trong những gạch đầu dòng này đã mang lại cho tôi lượng khách hàng miễn phí _và_ sinh lời nhiều đến mức tôi dùng không xuể. Nếu được thực thi đúng cách, chúng cũng sẽ mang lại kết quả tương tự cho bạn. Và từ đó, dòng tiền sẽ không bao giờ còn là xiềng xích kìm hãm doanh nghiệp của bạn nữa. Tôi hy vọng cuốn sách này sẽ giúp bạn nuôi dưỡng ước mơ của mình lớn mạnh _đúng như những gì bạn hằng mong ước._
+9. Bạn xây dựng `Money Models` **từng giai đoạn một**.
 
-Ngoài ra, vì bạn là một trong số ít người thực sự làm đến nơi đến chốn những gì mình bắt đầu, tôi muốn để lại cho bạn một món quà chia tay: vài lời nhắn nhủ tâm huyết đã giúp tôi vượt qua những giai đoạn khó khăn nhất.
+   - a. Một khi tôi kiếm khách hàng ổn định _rồi_ tôi đảm bảo họ tự chi trả cho chính họ ổn định _rồi_ tôi đảm bảo họ chi trả cho các khách hàng khác ổn định _rồi_ tôi bắt đầu tối đa hóa giá trị dài hạn (`LTV`) của mỗi khách hàng. _Sau đó_, tôi in càng nhiều tiền càng tốt.
 
-### **Suy Nghĩ Cuối Cùng** 
+**Điểm mấu chốt:** Kiến thức trong những gạch đầu dòng này mang lại cho tôi nhiều khách hàng miễn phí _và_ có lãi đến mức không xuể. Nếu thực thi, chúng cũng sẽ làm điều tương tự cho bạn. Và nhờ đó, tiền mặt sẽ không còn kìm hãm doanh nghiệp của bạn nữa. Tôi hy vọng cuốn sách này giúp bạn nuôi dưỡng ước mơ _lớn đến mức bạn hằng mong muốn._
 
-_Bạn không trở nên tự tin bằng cách đứng trước gương hô khẩu hiệu: Bạn xây dựng sự tự tin bằng cách tích lũy những bằng chứng thép chứng minh bạn chính là con người mà bạn vẫn hay nói. Hãy làm việc chăm chỉ hơn để đè bẹp sự hoài nghi trong chính mình._ 
+Ngoài ra, vì bạn là một trong số ít người thực sự hoàn thành những gì mình bắt đầu, tôi muốn để lại cho bạn một món quà chia tay: vài lời tâm huyết đã giúp tôi vượt qua những thời khắc khó khăn.
 
+## **Suy Nghĩ Cuối Cùng**
 
+_Bạn không trở nên tự tin bằng cách đứng trước gương hô khẩu hiệu: Bạn trở nên tự tin bằng cách tạo cho mình một chồng bằng chứng không thể chối cãi rằng bạn đúng là con người mà bạn tự nhận. Hãy làm việc vượt xa sự tự ti của chính mình._
 
-Một bài đăng thực tế tôi đã chia sẻ vào ngày 25 tháng 7 năm 2020. _Trước khi_ tôi đưa cuộc sống cá nhân ra ánh sáng công chúng. 
+Một bài đăng thực tế tôi viết vào ngày 25 tháng 7 năm 2020. _Trước khi_ tôi đưa cuộc sống ra công chúng.
 
-_***_ 
+![Ảnh so sánh Tháng 7 năm 2013 ngủ trên sàn cỏ gym và Tháng 7 năm 2020 trên chuyên cơ riêng](../assets/images/100m-money-models/06-02-02.png)
 
-_Leila chụp lén khoảnh khắc này khi tôi không để ý, và tôi kiểu như: “Vãi chưởng, trông mình đăm chiêu phết”_ 😂 
+***
 
-_Dù sao đi nữa, đây là lần thứ hai chúng tôi đi chuyên cơ riêng. Và... Phải nói là cực kỳ phê._ 
+_Leila chụp lén bức này khi tôi không để ý và tôi kiểu như “VÃI, trông mình đăm chiêu vãi”_ 😂
 
-_Họ nghĩ rằng nếu máy bay có gặp nạn, dây an toàn cũng chẳng cứu được bạn đâu. Bỏ qua chuyện đó đi—gửi tới mọi nhà khởi nghiệp đang khiến bố mẹ, vợ, chồng, bạn bè, bạn giả trân và những kẻ hoài nghi bạn phải thất vọng:_ 
+_Dù sao thì đây là lần thứ hai chúng tôi đi chuyên cơ riêng. Và... nó thật sự đỉnh._
 
-_<u>#1</u> TÔI LÀ FAN LỚN NHẤT CỦA BẠN._ 
+_Người ta nghĩ rằng nếu bạn lao xuống cùng con tàu, dây an toàn cũng chẳng cứu được bạn. Bất kể thế nào — gửi tới mọi nhà khởi nghiệp đang làm bố mẹ, vợ, chồng, bạn bè, bạn giả tạo và tất cả những ai nghi ngờ bạn phải thất vọng._
 
-_<u>#2</u> Cuộc chơi sắp trở nên khốc liệt thực sự rồi, thế nên hãy lỳ đòn và tôi luyện bản thân thật nhanh._ 
+_#1 TÔI LÀ FAN LỚN NHẤT CỦA BẠN._
 
-_<u>#3</u> Bạn không thể thua nếu bạn không bỏ cuộc. Tôi đã từng lặp đi lặp lại câu nói đó trong đầu hàng nghìn lần khi bản thân muốn buông xuôi._ 
+_#2 Cuộc chơi sắp trở nên thật sự khốc liệt rồi, nên hãy rắn rỏi lên thật nhanh._
 
-_Nếu bạn cảm thấy tuyệt vọng... Chào mừng bạn đến với thế giới kinh doanh. Nếu bạn cảm thấy mình sẽ chẳng bao giờ thành công... Bạn đang đi đúng hướng rồi đấy. Nếu bạn cảm thấy mình là nỗi thất vọng của tất cả mọi người... Hãy. Tiếp. Tục. Tiến. Lên. Bởi vì ở cuối cầu vồng không phải là hũ vàng đâu. Mà chính là bạn._ 
+_#3 Bạn không thể thua nếu bạn không bỏ cuộc. Tôi đã từng lặp đi lặp lại câu đó với chính mình hết lần này đến lần khác mỗi khi tôi không muốn làm tiếp nữa._
 
+_Nếu bạn cảm thấy tuyệt vọng... chào mừng đến với tinh thần khởi nghiệp. Nếu bạn cảm thấy mình sẽ không bao giờ làm được... bạn đang đi đúng hướng đấy. Nếu bạn cảm thấy mình là nỗi thất vọng của tất cả mọi người xung quanh... Cứ. Tiếp. Tục. Tiến. Lên. Bởi vì ở cuối cầu vồng không phải là hũ vàng. Mà chính là bạn._
 
+_Con người thật của bạn._
 
-_Con người thật của bạn._ 
+_Kẻ vẫn luôn ở sâu bên trong thì thầm bên tai bạn — chỉ thêm một bước nữa thôi... một cuộc gọi nữa... một đơn hàng nữa._
 
-_Kẻ vẫn luôn ẩn nấy bấy lâu nay, thì thầm bên tai bạn rằng... cố thêm một bước nữa thôi... gọi thêm một cuộc nữa thôi... chốt thêm một đơn nữa thôi._ 
+_Khi tôi nói tôi là fan lớn nhất của bạn, đó là vì tôi đã từng ở đó. Và tôi hiểu bạn vì tôi biết CHÍNH XÁC cảm giác đó NHƯ THẾ NÀO. Vừa có 100% tự tin vừa có 1,000% hoài nghi. Cùng một lúc. Tất cả những gì bạn phải làm là: Cứ tiếp tục bước tới._
 
-_Khi tôi nói tôi là fan lớn nhất của bạn, ấy là bởi vì tôi đã từng trải qua cảm giác đó. Tôi hiểu bạn, vì tôi THẤU CẢM TRỌN VẸN cảm giác ấy. Vừa có 100% sự tự tin, lại vừa mang trong mình 1.000% sự hoài nghi. Cùng một lúc. Tất cả những gì bạn cần làm là: Cứ tiếp tục tiến bước._ 
+_Cứ chiến đấu. Cứ tiến bộ. Thời của bạn rồi sẽ đến. Thành công là cách trả thù duy nhất._
 
-_Hãy chiến đấu tiếp. Hãy hoàn thiện bản thân mỗi ngày. Thời của bạn rồi sẽ đến. Thành công là cách trả thù ngọt ngào nhất._ 
+***
 
-*** 
+Vì vậy, ngay lúc này có thể bạn đang ở đúng nơi tôi từng đứng khi mới bắt đầu. Làm việc trong một chiếc “quan tài bê tông”, dưới ánh đèn huỳnh quang chói lóa, chỉ muốn thoát ra. Có thể bạn đang choáng ngợp trước mọi thứ phải làm để thành công. Nhưng giữa sự bất định đó, hãy biết rằng mọi nhà khởi nghiệp, quá khứ lẫn hiện tại, đều cùng gánh vác gánh nặng này với bạn. Tôi đã từng ở đó. Họ đã từng ở đó. Bạn không cô độc. Tôi chia sẻ những câu chuyện này đúng như tôi từng trải qua để bạn có thể hưởng lợi từ chúng giống như tôi đã từng.
 
-Thế nên, ngay lúc này, có thể bạn đang đứng ở đúng nơi mà tôi từng bắt đầu. Làm việc trong một chiếc "cỗ quan tài bằng bê tông", dưới ánh đèn huỳnh quang chói lóa, chỉ chực chờ thoát thân. Có thể bạn đang ngộp thở trước núi công việc phải làm để chạm tay đến thành công. Nhưng giữa sự bất định đó, hãy nhớ rằng mọi doanh nhân, từ quá khứ đến hiện tại, đều đang cùng bạn gánh vác sức nặng này. Tôi đã từng ở đó. Họ đã từng ở đó. Bạn không hề cô độc. Tôi chia sẻ những câu chuyện này đúng như những gì tôi từng trải qua, để bạn có thể rút ra bài học cho riêng mình, giống như tôi đã từng. 
+Nên đây là lời hứa của tôi: làm theo các bài học, tiền sẽ đến.
 
-Vậy nên đây là lời hứa của tôi: Hãy làm theo những bài học này, tiền tài sẽ tự khắc đến. 
+Hãy là người duy nhất của số không (`Be one of zero`).
 
-Hãy là người khác biệt tuyệt đối (Be one of zero). 
+![Chữ ký tay của Alex Hormozi](../assets/images/100m-money-models/06-02-03.png)
 
+Alex Hormozi, Nhà sáng lập, Acquisition.com
 
+Tái bút — Tôi có vài món quà miễn phí dành cho bạn vì đã hoàn thành trọn vẹn những gì bạn bắt đầu.
 
-Alex Hormozi, Người sáng lập, Acquisition.com 
+## **Quà Tặng Miễn Phí**
 
-Tái bút - Tôi có vài món quà miễn phí dành tặng bạn vì đã đọc đến tận trang cuối cùng này. 
+_Chén thôi nào._
 
+![Lộ trình hoàn tất: Free Money đang chờ bạn](../assets/images/100m-money-models/06-02-04.png)
 
+Cũng giống như đoạn hé lộ sau khi dòng credit kết thúc, nếu bạn vẫn còn ở lại với tôi, tôi muốn tặng bạn một tá quà tặng giá trị.
 
-### **Quà Tặng Miễn Phí** 
+1. **Nếu bạn đang chật vật tìm xem phải bán cho _ai_**, tôi đã phát hành một chương mang tên “Chân Dung Khách Hàng Mục Tiêu Đầu Tiên Của Bạn” (*Your First Avatar*). Bạn có thể nhận miễn phí tại **Acquisition.com/avatar**. Chỉ cần nhập email và chúng tôi sẽ gửi sang cho bạn.
 
-_Ăn ngon miệng nhé._ 
+2. **Nếu bạn đang chật vật tìm xem nên bán _gì_**, bạn có thể lên Amazon hoặc bất cứ nơi nào bán sách và tìm “Alex Hormozi” cùng _`$100M Offers`_. Nó sẽ đưa bạn đi đúng hướng.
 
+3. **Nếu bạn đang chật vật khiến mọi người quan tâm đến thứ bạn bán,** bạn có thể lên Amazon hoặc bất cứ nơi nào bán sách và tìm “Alex Hormozi” cùng _`$100M Leads`_. Nó sẽ đưa bạn đi đúng hướng.
 
+4. **Nếu công ty của bạn đạt trên $1M lợi nhuận EBITDA**, chúng tôi rất muốn giúp bạn mở rộng quy mô. Thật vui khi biết có những công ty đã phát triển lớn hơn và nhanh hơn cả công ty của tôi _vì họ tránh được những sai lầm mà tôi từng mắc phải_. Nếu bạn muốn chúng tôi xem xét bộ máy vận hành và xem có thể giúp gì không, hãy truy cập **Acquisition.com**.
 
-Giống như đoạn phim ngắn hé lộ phần sau khi credit vừa chạy xong, nếu bạn vẫn đang đồng hành cùng tôi ở đây, tôi muốn gửi tặng bạn một tá quà tặng giá trị. 
+5. **Nếu bạn muốn một công việc tại Acquisition.com** hoặc ở một trong các công ty của chúng tôi — chúng tôi rất thích tuyển người từ cộng đồng `#mozination`. Khoản đầu tư sinh lời nhất của chúng tôi đến từ việc đầu tư vào những con người xuất sắc. Hãy truy cập **Acquisition.com/careers/open-jobs**, bạn sẽ thấy toàn bộ các vị trí đang tuyển.
 
-1. **Nếu bạn đang chật vật không biết phải bán hàng cho <u>ai</u>**, tôi đã viết riêng một chương mang tên "Chân dung khách hàng mục tiêu đầu tiên của bạn" (Your First Avatar). Bạn có thể nhận miễn phí tại **<u>Acquisition.com/avatar</u>**. Chỉ cần điền email, chúng tôi sẽ gửi ngay cho bạn. 
+6. Để nhận **các bản sách tải về miễn phí và video đào tạo** đi kèm cuốn sách này, hãy truy cập **Acquisition.com/training/money**.
 
-2. **Nếu bạn đang đau đầu không biết nên bán <u>gì</u>**, bạn có thể lên Amazon hoặc bất kỳ hiệu sách nào và tìm kiếm từ khóa "Alex Hormozi" kèm cuốn **_<u>$100M Offers</u>_** (Những Mức Giá Trăm Triệu Đô). Nó sẽ vạch đường chỉ lối cho bạn. 
+7. **Nếu bạn thích nghe podcast và muốn nghe thêm**, tại thời điểm viết sách này, podcast của tôi nằm trong top 5 về khởi nghiệp và top 15 về kinh doanh tại Mỹ. Bạn có thể tìm nghe bằng cách gõ “Alex Hormozi” ở bất cứ ứng dụng nào. Hoặc truy cập **Acquisition.com/podcast**. Tôi chia sẻ những câu chuyện hữu ích và thú vị, các bài học giá trị và những mô hình tư duy cốt lõi mà tôi dựa vào mỗi ngày.
 
-3. **Nếu bạn đang chật vật trong việc thu hút sự quan tâm của khách hàng đối với sản phẩm**, hãy lên Amazon hoặc bất kỳ nền tảng mua sách nào, tìm kiếm "Alex Hormozi" và cuốn **_<u>$100M Leads</u>_** (Thu hút Khách hàng Trăm Triệu Đô). Sách sẽ giúp bạn đi đúng hướng. 
+8. **Nếu bạn thích xem video**, chúng tôi đầu tư rất nhiều nguồn lực vào các khóa đào tạo miễn phí, dành cho tất cả mọi người. Chúng tôi hướng tới việc làm chúng tốt hơn bất kỳ nội dung trả phí nào ngoài kia, và để bạn tự quyết định xem chúng tôi có thành công hay không. Bạn có thể tìm video của chúng tôi trên YouTube hoặc bất cứ đâu bằng cách tìm “Alex Hormozi”.
 
-4. **Nếu công ty của bạn đã đạt mốc doanh thu trên 1 triệu đô-la EBITDA (lợi nhuận trước thuế, lãi vay và khấu hao)**, chúng tôi rất sẵn lòng giúp bạn scale-up (mở rộng quy mô). Thật tuyệt vời khi biết rằng có những doanh nghiệp đã phát triển lớn mạnh và nhanh chóng hơn cả công ty của tôi _chỉ vì họ đã né được những sai lầm mà tôi từng vấp phải_. Nếu bạn muốn chúng tôi soi chiếu lại bộ máy vận xem có thể hỗ trợ gì không, hãy truy cập **<u>Acquisition.com</u>**. 
+9. **Và nếu bạn thích video ngắn**, hãy xem những nội dung súc tích mà chúng tôi đăng hằng ngày tại **Acquisition.com/media**. Bạn sẽ thấy tất cả các nền tảng chúng tôi đăng và có thể chọn nơi bạn thích nhất.
 
-5. **Nếu bạn muốn gia nhập đội ngũ tại Acquisition.com** hoặc các công ty trong hệ sinh thái của chúng tôi—chúng tôi cực kỳ thích tuyển dụng từ cộng đồng #mozination. Những khoản đầu tư sinh lời tốt nhất của chúng tôi chính là đầu tư vào những con người xuất sắc. Hãy ghé thăm **<u>Acquisition.com/careers/open-jobs</u>** để xem toàn bộ các vị trí đang tuyển dụng. 
-
-6. Để tải về **các cuốn sách miễn phí và video đào tạo** đi kèm, hãy truy cập **<u>Acquisition.com/training/money</u>**. 
-
-7. **Nếu bạn là tín đồ của podcast và muốn nghe thêm nhiều nội dung giá trị**, tại thời điểm tôi viết những dòng này, podcast của tôi đang nằm trong top 5 về khởi nghiệp và top 15 về kinh doanh tại Mỹ. Bạn có thể tìm kiếm từ khóa "Alex Hormozi" trên bất kỳ ứng dụng nghe podcast nào, hoặc truy cập trực tiếp **<u>Acquisition.com/podcast</u>**. Tôi chia sẻ ở đó những câu chuyện hữu ích, thú vị, các bài học xương máu và những mô hình tư duy cốt lõi mà tôi ứng dụng mỗi ngày. 
-
-8. **Nếu bạn thích xem video**, chúng tôi đã đầu tư rất nhiều nguồn lực để xây dựng các chương trình đào tạo miễn phí cho tất cả mọi người. Mục tiêu của chúng tôi là làm cho chúng chất lượng hơn bất kỳ khóa học trả phí nào ngoài kia, và để chính bạn là người phán xem chúng tôi đã thành công hay chưa. Bạn có thể tìm thấy các video của chúng tôi trên YouTube hoặc bất kỳ nền tảng xem video nào bằng cách gõ "Alex Hormozi". 
-
-9. **Và nếu bạn là fan của video ngắn (short-form videos)**, hãy ghé qua kho nội dung súc tích, thực chiến được chúng tôi sản xuất đều đặn mỗi ngày tại **<u>Acquisition.com/media</u>**. Bạn sẽ thấy toàn bộ các kênh chúng tôi đang vận hành và có thể chọn theo dõi những kênh hợp rơ nhất với mình. 
-
-Cuối cùng, một lần nữa xin cảm ơn bạn. Hãy trở thành một người sẵn sàng cho đi và **chia sẻ cuốn sách này với các nhà khởi nghiệp khác bằng cách để lại một bài đánh giá (review)**. Điều đó có ý nghĩa vô cùng lớn lao với tôi. Tôi đang gửi trọn nguồn năng lượng xây dựng doanh nghiệp từ chiếc bàn làm việc của mình. Tôi ngồi ở đó suốt, nên năng lượng nhiều lắm đấy. 
-
-Chúc cho khao khát của bạn lớn hơn mọi chông gai trước mắt.
-
+Và cuối cùng, một lần nữa cảm ơn bạn. Hãy trở thành một trong những người cho đi và **chia sẻ cuốn sách này với các nhà khởi nghiệp khác bằng cách để lại đánh giá**. Điều đó có ý nghĩa vô cùng lớn với tôi. Tôi đang gửi nguồn năng lượng xây dựng doanh nghiệp từ chiếc bàn làm việc của mình. Tôi dành rất nhiều thời gian ở đó, nên năng lượng dồi dào lắm. Chúc khao khát của bạn lớn hơn mọi chông gai trước mắt.

@@ -1,0 +1,263 @@
+{
+ "source": ".source/Gym-Launch-Secrets-Alex_Hormozi_vi.md",
+ "folder": "vi/Gym-Launch-Secrets-Alex_Hormozi_vi",
+ "title": "Gym Launch Secrets — Alex Hormozi (Bản dịch Tiếng Việt)",
+ "groups": [
+  {
+   "heading": "Mở đầu & Mục lục (Front Matter)",
+   "shards": [
+    {
+     "file": "00a-praise.md",
+     "title": "Lời khen dành cho Gym Launch Secrets",
+     "summary": "Tổng hợp lời khen và kết quả doanh thu thực tế từ các chủ phòng gym áp dụng Gym Launch.",
+     "start": 1,
+     "end": 494
+    },
+    {
+     "file": "00b-contents-and-intro.md",
+     "title": "Mục lục & Mở đầu",
+     "summary": "Trang tên sách, Mục lục toàn sách và câu chuyện khởi nguồn Gym Launch của Alex Hormozi.",
+     "start": 495,
+     "end": 705
+    }
+   ]
+  },
+  {
+   "heading": "Phần I: Thu hút khách hàng (Acquisition)",
+   "shards": [
+    {
+     "file": "ch01-selling-your-soul.md",
+     "title": "Phần I & Chương 1: Vấn Đề “Bán Linh Hồn”",
+     "summary": "Vì sao Groupon, tập thử miễn phí và mô hình agency chạy lead thông thường phá hỏng biên lợi nhuận phòng gym.",
+     "start": 706,
+     "end": 818
+    },
+    {
+     "file": "ch02-client-financed-acquisition-model.md",
+     "title": "Chương 2: Mô Hình Kiếm Khách Thực Chiến",
+     "summary": "Phễu thu hút khách hàng tự tài trợ và 8 nguyên tắc thiết kế Front-End Offer chuyển đổi cao.",
+     "start": 819,
+     "end": 1066
+    },
+    {
+     "file": "ch03-get-paid-to-get-clients.md",
+     "title": "Chương 3: Được Trả Tiền Để Thu Hút Khách Hàng",
+     "summary": "Cách viết quảng cáo thu hút Lead chất lượng cao, cấu trúc mẫu quảng cáo và các nguyên tắc chạy Paid Ads.",
+     "start": 1067,
+     "end": 1281
+    },
+    {
+     "file": "ch04-get-them-to-show.md",
+     "title": "Chương 4: Khiến Họ Xuất Hiện",
+     "summary": "Tốc độ chăm sóc Lead, quy trình đặt lịch hẹn và nhắc lịch giúp tối đa hóa tỷ lệ khách đến phòng tập.",
+     "start": 1282,
+     "end": 1377
+    },
+    {
+     "file": "ch05-get-them-to-buy.md",
+     "title": "Chương 5: Chốt Sale (Get Them To Buy)",
+     "summary": "Thiết lập quy trình tiếp đón, khu vực chờ, phòng tư vấn và cách xử lý câu hỏi giá thẻ hội viên.",
+     "start": 1378,
+     "end": 1519
+    },
+    {
+     "file": "ch06-closer-formula.md",
+     "title": "Chương 6: Công thức C-L-O-S-E-R",
+     "summary": "Kịch bản chốt sale từng bước theo công thức C-L-O-S-E-R: Clarify, Label, Overview, Sell, Explain, Reinforce.",
+     "start": 1520,
+     "end": 1799
+    }
+   ]
+  },
+  {
+   "heading": "Phần II: Nâng cấp & Tối ưu lợi nhuận (Ascension)",
+   "shards": [
+    {
+     "file": "ch07-lose-money-business-formula.md",
+     "title": "Phần II & Chương 7: Công Thức Kinh Doanh Càng Làm Càng Lỗ",
+     "summary": "Vì sao mô hình phòng gym giá rẻ luôn chạm trần thua lỗ và 3 đòn bẩy lợi nhuận vĩ mô: Giá, Công suất, Chi phí chung.",
+     "start": 1800,
+     "end": 2002
+    },
+    {
+     "file": "ch08-price-profit-levers.md",
+     "title": "Chương 8: Đòn bẩy Giá cả & Lợi nhuận",
+     "summary": "Các đòn bẩy vi mô về giá: tăng phí hội viên, đổi chu kỳ thu phí theo tuần, chiết khấu cam kết dài hạn và Downsell.",
+     "start": 2003,
+     "end": 2423
+    },
+    {
+     "file": "ch09-capacity-profit-levers.md",
+     "title": "Chương 9: Đòn Bẩy Công Suất & Lợi Nhuận",
+     "summary": "5 đòn bẩy tối đa hóa sức chứa: bỏ gói không giới hạn, kiểm soát lịch đặt chỗ, buổi tập 45 phút, tối ưu mặt bằng và giáo án 2 cấp độ.",
+     "start": 2424,
+     "end": 2726
+    },
+    {
+     "file": "ch10-overhead-lever.md",
+     "title": "Chương 10: Đòn Bẩy Chi Phí Chung (Overhead)",
+     "summary": "Cắt giảm các khung giờ tập vắng khách và hiệu chuẩn cơ cấu lương HLV để tăng biên lợi nhuận gộp dịch vụ.",
+     "start": 2727,
+     "end": 2915
+    },
+    {
+     "file": "ch11-new-gym-on-paper.md",
+     "title": "Chương 11: Mô Hình Phòng Gym Mới Trên Giấy Của Bạn",
+     "summary": "Bài toán mô phỏng chi tiết trên giấy so sánh phòng gym cũ với 3 kịch bản chuyển đổi mô hình lợi nhuận.",
+     "start": 2916,
+     "end": 3209
+    },
+    {
+     "file": "ch12-making-the-shift.md",
+     "title": "Chương 12: Tạo Sự Chuyển Dịch (Making The Shift)",
+     "summary": "Kịch bản họp đội ngũ HLV, mẫu thư thông báo hội viên và cách ứng phó với nhóm khách hàng phản ứng khi chuyển đổi.",
+     "start": 3210,
+     "end": 3373
+    }
+   ]
+  },
+  {
+   "heading": "Phần III: Giữ chân khách hàng (Retention)",
+   "shards": [
+    {
+     "file": "ch13-attrition-leaky-bucket.md",
+     "title": "Phần III & Chương 13: Sự thất thoát hội viên (Attrition)",
+     "summary": "Toán học dòng tiền giữ chân khách hàng, nguyên nhân thất thoát hội viên mới so với nhóm OGs và lòng trắc ẩn cấp độ chiến lược.",
+     "start": 3374,
+     "end": 3657
+    },
+    {
+     "file": "ch14-how-retention-multiplies-revenue.md",
+     "title": "Chương 14: Cách Tỷ Lệ Giữ Chân Làm Tăng Doanh Thu",
+     "summary": "Phương trình chiếc bánh (Pie Equation) tính trần EFT tối đa và tổng quan 3 trụ cột chống rời bỏ: Quy trình, Con người, Sản phẩm.",
+     "start": 3658,
+     "end": 3807
+    },
+    {
+     "file": "ch15-process-consistent-experience.md",
+     "title": "Chương 15: QUY TRÌNH — Trải Nghiệm Khách Hàng Tuyệt Vời Nhất Quán",
+     "summary": "Thiết lập hành trình khách hàng lý tưởng qua 4 cột mốc cốt lõi: Kết nối (Connect), Giới thiệu (Refer), Chứng thực (Testify) và Thăng hạng (Ascend).",
+     "start": 3808,
+     "end": 3895
+    },
+    {
+     "file": "ch16-process-five-horsemen-of-retention.md",
+     "title": "Chương 16: QUY TRÌNH — Ngũ Kỵ Sĩ Giữ Chân Khách Hàng",
+     "summary": "5 công cụ thực thi giữ chân hội viên: chủ động nhắn tin hàng tuần, thiệp viết tay, sự kiện cộng đồng, phỏng vấn hủy thẻ và quy trình Onboarding.",
+     "start": 3896,
+     "end": 4157
+    },
+    {
+     "file": "ch17-people-dream-team.md",
+     "title": "Chương 17: CON NGƯỜI — Xây Dựng Đội Ngũ Trong Mơ",
+     "summary": "Sơ đồ tổ chức phòng gym, phân vai trách nhiệm và chính sách đãi ngộ nhân sự theo từng quy mô phát triển.",
+     "start": 4158,
+     "end": 4247
+    },
+    {
+     "file": "ch18-people-communication-cycles.md",
+     "title": "Chương 18: CON NGƯỜI — Chu Kỳ và Nhịp Điệu Giao Tiếp",
+     "summary": "Nhịp điệu họp giao ban ngày, họp tuần, 1-1 và đánh giá tháng để giữ đội ngũ vận hành đồng bộ.",
+     "start": 4248,
+     "end": 4346
+    },
+    {
+     "file": "ch19-people-five-musts.md",
+     "title": "Chương 19: CON NGƯỜI — Năm Yêu Cầu Cốt Lõi Cho Mọi Vị Trí",
+     "summary": "5 tiêu chuẩn bắt buộc cho mọi vị trí trong phòng gym từ tuyển dụng, đào tạo, checklist đến KPI kiểm soát chất lượng.",
+     "start": 4347,
+     "end": 4548
+    },
+    {
+     "file": "ch20-product-unmotivated-trainers.md",
+     "title": "Chương 20: SẢN PHẨM — Cách Truyền Lửa Cho Huấn Luyện Viên",
+     "summary": "Thiết kế cơ chế thưởng tài chính và ghi nhận giúp HLV gắn chặt quyền lợi với kết quả và tỷ lệ ở lại của hội viên.",
+     "start": 4549,
+     "end": 4706
+    },
+    {
+     "file": "ch21-product-killer-workout.md",
+     "title": "Chương 21: SẢN PHẨM — Vận Hành Buổi Tập Đỉnh Cao Mọi Thời Điểm",
+     "summary": "Quy chuẩn điều phối một buổi tập tràn đầy năng lượng từ đầu đến cuối và tổng kết giải pháp cho 3 vấn đề lớn của phòng gym.",
+     "start": 4707,
+     "end": 4840
+    }
+   ]
+  },
+  {
+   "heading": "Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)",
+   "shards": [
+    {
+     "file": "ch22-wedding-cake-gym-profit-model.md",
+     "title": "Phần IV & Chương 22: Mô Hình Lợi Nhuận Phòng Gym Kiểu Bánh Cưới",
+     "summary": "Tổng quan mô hình lợi nhuận nhiều tầng kiểu Bánh Cưới: kết hợp Lớp nhóm lớn, Bán riêng tư, Thực phẩm bổ sung và Chiến dịch nội bộ.",
+     "start": 4841,
+     "end": 5085
+    },
+    {
+     "file": "ch23-tier1-large-group-training.md",
+     "title": "Chương 23: Tầng 1 — Đào Tạo Nhóm Lớn (Large-Group Training)",
+     "summary": "Chiến lược chuyển đổi khách hàng từ chương trình thử thách đầu phễu sang hội viên đóng phí định kỳ (EFT) lớp nhóm lớn.",
+     "start": 5086,
+     "end": 5294
+    },
+    {
+     "file": "ch24-tier2-semi-privates.md",
+     "title": "Chương 24: Tầng 2 — Tập Luyện Bán Riêng Tư (1 kèm 4)",
+     "summary": "Cách đóng gói, định giá, chốt sale và vận hành gói tập bán riêng tư giá cao (1 HLV kèm 4 học viên).",
+     "start": 5295,
+     "end": 5538
+    },
+    {
+     "file": "ch25-tier3-supplement-sales.md",
+     "title": "Chương 25: Tầng 3 — Bán Thực Phẩm Bổ Sung (Supplement Sales)",
+     "summary": "Tích hợp tư vấn dinh dưỡng và bán thực phẩm bổ sung định kỳ để gia tăng biên lợi nhuận trên mỗi hội viên.",
+     "start": 5539,
+     "end": 5729
+    },
+    {
+     "file": "ch26-sprinkles-internal-plays.md",
+     "title": "Chương 26: Lớp Phủ Trang Trí (Sprinkles) — Các Chiến Thuật Nội Bộ",
+     "summary": "Các chiến dịch kích cầu nội bộ tạo dòng tiền đột biến từ tệp hội viên sẵn có và khách hàng cũ.",
+     "start": 5730,
+     "end": 5967
+    }
+   ]
+  },
+  {
+   "heading": "Kết luận, Bonus Xử lý từ chối & Phụ lục",
+   "shards": [
+    {
+     "file": "90-conclusion.md",
+     "title": "Lời Kết (Conclusion)",
+     "summary": "Lời kết và thông điệp hành động thực thi trọn bộ hệ thống Gym Launch.",
+     "start": 5968,
+     "end": 6063
+    },
+    {
+     "file": "91a-bonus-obstacle-overcomes-time-and-spouse.md",
+     "title": "BONUS (Phần 1): Xử lý từ chối — Ví, Do dự, Thời gian & Vợ/Chồng",
+     "summary": "Kịch bản thoại xử lý từ chối thực chiến cho lý do quên ví, lưỡng lự, quá bận rộn và xin ý kiến vợ/chồng.",
+     "start": 6064,
+     "end": 6308
+    },
+    {
+     "file": "91b-bonus-obstacle-overcomes-money-and-program.md",
+     "title": "BONUS (Phần 2): Xử lý từ chối — Tiền bạc, Tập luyện, Lịch & Sức khỏe",
+     "summary": "Kịch bản thoại xử lý từ chối về tài chính/giá đắt, nỗi sợ chấn thương, lịch bắt đầu, bệnh lý đặc biệt và chế độ ăn.",
+     "start": 6309,
+     "end": 6536
+    },
+    {
+     "file": "92-appendix-and-backmatter.md",
+     "title": "Phụ lục, Lời cảm ơn & Về tác giả",
+     "summary": "Phụ lục tổng hợp các sơ đồ minh họa, Lời cảm ơn và giới thiệu Về tác giả Alex Hormozi.",
+     "start": 6537,
+     "end": 6771
+    }
+   ]
+  }
+ ],
+ "frontmatter_lines": 0,
+ "sub_maps": []
+}
