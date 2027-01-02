@@ -5,189 +5,183 @@ summary: Cách Upsell hoạt động và mô hình Upsell cổ điển kèm ví 
 group: 'Phần III: Upsell Offers (Ưu Đãi Bán Gia Tăng)'
 ---
 
-# **PHẦN III: UPSELL OFFERS (ƯU ĐÃI BÁN GIA TĂNG)** 
+## **Phần III: `Upsell Offers` (Ưu Đãi Bán Gia Tăng)**
 
-_Anh có muốn dùng thêm khoai tây chiên không? — Câu nói kinh điển của McDonald’s về Upsell_ 
+_Bạn có muốn dùng thêm khoai tây chiên không?_ — Câu `Upsell` nổi tiếng của McDonald’s
 
-Khi đã thiết lập sẵn sàng một Attraction Offer, trong tay bạn đã có sẵn khách hàng và dòng tiền. Nếu làm tốt, chúng ta thậm chí đã có ngay lợi nhuận. Tuyệt vời! Giờ là lúc tối ưu hóa lợi nhuận trong 30 ngày đầu tiên. Vậy chúng ta cần làm gì? Câu trả lời: Kiếm thêm nhiều tiền hơn nữa. Để làm được điều đó, chúng ta tung ra các Upsell Offers. Xét cho cùng, Upsell đơn giản là _bất cứ thứ gì chúng ta chào bán tiếp theo._
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Upsells](../../assets/images/100m-money-models/03-01-01.png)
 
-### **Upsell Hoạt động Thế Nào?** 
+Khi đã có sẵn một `Attraction Offer`, bạn đã có khách hàng và tiền mặt. Nếu làm tốt, bạn cũng đã có lãi rồi. Tuyệt! Giờ ta muốn tối đa hóa lợi nhuận trong 30 ngày đầu. Vậy ta làm gì? Đáp án: kiếm nhiều tiền hơn. Để làm vậy, ta tung ra `Upsell Offers`. Nói gọn lại, `Upsells` chỉ đơn giản là _bất cứ thứ gì ta chào bán tiếp theo._
 
-Khi một **Core Offer** (Sản phẩm cốt lõi) giải quyết được một vấn đề, một vấn đề mới sẽ xuất hiện. Bạn tiến hành _upsell_ (bán gia tăng) giải pháp cho chính rắc rối mà sản phẩm của bạn vừa bóc trần. Nói cách khác, mọi **Core Offer** đều mở ra cánh cửa cho các **Upsell**… kể cả các bản thân các upsell cũng vậy! Thường thì, các **Upsell** chiếm phần lớn lợi nhuận. Chúng là yếu tố quyết định sự sống còn của một **Money Model** (Mô hình kiếm tiền). Hãy để tôi chứng minh cho bạn thấy con số lớn đến mức nào. 
+![Biểu tượng Upsells](../../assets/images/100m-money-models/03-01-02.png)
 
-Giả sử một cửa hàng burger thu về 0,25 USD lợi nhuận từ chiếc burger giá 2,00 USD. Nếu đó là sản phẩm duy nhất họ có, họ sẽ phải bán khoảng 10.000 chiếc burger mỗi ngày để trang trải chi phí và… _vừa đủ_ sống qua ngày. Chúc bạn may mắn nếu chọn cách đó. Nhưng may thay, họ còn có những sản phẩm khác ngoài chiếc burger. Họ hỏi khách: _“Anh/chị có muốn dùng thêm khoai tây chiên không?”_ Nếu khách đồng ý, họ đút túi thêm 0,75 USD lợi nhuận và tiếp tục hỏi: _“Anh/chị có muốn nâng cấp thành suất ăn kèm nước ngọt không?”_ Nếu khách lại đồng ý, họ có thêm _hơn_ 1,75 USD. Lợi nhuận vọt từ 0,25 USD lên 2,00 USD — _tăng gấp 8 lần_. Chưa hết, họ tung ra thêm một **Upsell** thứ ba: _“Anh/chị có muốn tăng kích cỡ suất ăn chỉ với thêm đúng một đô la không?”_ Khoản lợi nhuận còm cõi 0,25 USD ban đầu nay chạm mốc 3,00 USD — _tăng tới 11,6 lần._ Và giờ thì cửa hàng burger nhỏ bé này mới thực sự có cơ hội phất lên. 
+### **Cách `Upsells` Hoạt Động**
 
-Tôi đưa ra ví dụ cơ bản (và cực kỳ phổ biến!) này để chỉ ra một chân lý — sản phẩm đầu tiên của bạn _không phải lúc nào cũng_ mang lại lợi nhuận. Nói cách khác, _thứ bạn bán chạy nhất chưa chắc là thứ mang lại nhiều tiền nhất cho bạn_. Bạn kiếm tiền từ sản phẩm thứ hai, thứ ba, và trong trường hợp của tiệm burger, là từ sản phẩm thứ tư trở đi. Nếu McDonald’s không bán kèm khoai tây chiên và nước ngọt, sẽ chẳng có một đế chế McDonald’s nào tồn tại. Nếu bạn muốn thắng, bạn phải tìm ra phiên bản _“Anh/chị có dùng thêm khoai tây chiên không?”_ của riêng mình. Nếu bạn không làm, đối thủ sẽ làm thay bạn. 
+Khi một `Offer` giải quyết một vấn đề, một vấn đề khác sẽ xuất hiện. Bạn `upsell` giải pháp cho vấn đề mà `Offer` trước vừa làm lộ ra. Vì thế, mọi `Offer` đều mở ra cánh cửa cho một `Upsell`… kể cả bản thân các `Upsell`! Thường thì `Upsells` tạo ra phần lớn lợi nhuận. Chúng quyết định sự thành bại của một `Money Model`. Để tôi cho bạn thấy khác biệt lớn đến mức nào.
 
-Các **Upsell** thường thất bại khi: 
+Giả sử một tiệm burger lãi $0.25 trên mỗi chiếc burger giá $2.00. Nếu đó là `Offer` duy nhất họ có, họ phải bán xấp xỉ 10,000 chiếc burger mỗi ngày mới đủ bù chi phí và _tạm_ kiếm sống qua ngày. Chúc may mắn! Nhưng họ còn nhiều `Offer` khác ngoài chiếc burger. Họ hỏi: _“Bạn có muốn thêm khoai tây chiên không?”_ Nếu khách gật đầu, họ lãi thêm $0.75 rồi hỏi tiếp: _“Bạn có muốn nâng thành suất ăn (kèm nước) không?”_ Nếu khách đồng ý, họ lãi _thêm_ $1.75. Lợi nhuận vọt từ $0.25 lên $2.00 — _tăng gấp 8 lần_. Chưa hết, họ còn đưa ra `Upsell` thứ ba: _“Bạn có muốn phóng to suất ăn chỉ thêm $1 không?”_ Thế là lợi nhuận từ $0.25 bèo bọt nhảy lên tới $3.00 — _tăng gấp 11.6 lần._ Và giờ tiệm burger nhỏ bé này mới thực sự có cửa thắng.
 
-- Bạn chào bán thứ mà khách không muốn (quá khác biệt hoặc không giải quyết được vấn đề của họ). 
+![Sơ đồ Burger, Fries & Soda Method: lợi nhuận tăng gấp 8x và 11.6x](../../assets/images/100m-money-models/03-01-03.png)
 
-- Bạn chào bán sai thời điểm (khi họ còn chưa nhận ra vấn đề). 
+Tôi nêu ví dụ cơ bản (và quen thuộc!) này để chỉ ra một điều: `Offer` đầu tiên của bạn _không phải lúc nào cũng_ là nơi tạo ra lợi nhuận. Nói cách khác, _thứ bạn bán nhiều nhất chưa chắc là thứ giúp bạn lãi nhiều nhất._ Bạn kiếm lợi nhuận từ `Offer` thứ hai, thứ ba, và trong trường hợp tiệm burger, là `Offer` thứ tư trở đi. Nếu McDonald’s không `upsell` khoai tây chiên và nước ngọt, đã chẳng có đế chế McDonald’s. Muốn thắng, bạn phải tìm ra phiên bản _“Bạn có muốn dùng thêm khoai tây chiên không?”_ của riêng mình. Nếu bạn không làm, người khác sẽ làm.
 
-- Bạn chào bán sai cách (họ không tin bạn). 
+`Upsells` thất bại khi:
 
-- Hoặc là sự kết hợp của các yếu tố trên. 
+- Bạn chào thứ họ không muốn (quá khác biệt hoặc không giải quyết vấn đề của họ).
+- Bạn chào sai thời điểm (trước khi họ gặp phải vấn đề).
+- Bạn chào sai cách (họ không tin bạn).
+- Hoặc kết hợp các lỗi trên.
 
-Tóm lại, các **Upsell** thường xoay quanh việc cung cấp: 
+Tóm lại, `Upsells` thường chào bán:
 
-- _Nhiều hơn_ những gì họ vừa nhận (hãy nghĩ đến số lượng) — _Tại sao chỉ ăn một cái burger trong khi bạn có thể quất hẳn hai cái?_ 
+- **_Nhiều hơn_** thứ họ vừa mua (nghĩ tới số lượng) — _Sao chỉ ăn một chiếc burger khi bạn có thể ăn hai chiếc?_
+- Phiên bản **_tốt hơn_** (nghĩ tới chất lượng) — _Sao phải ăn thịt không rõ loại khi bạn có thể ăn thăn bò hảo hạng?_
+- Thứ **_mới mẻ_** hoặc bổ trợ (nghĩ tới sự khác biệt) — _Bạn có muốn thêm khoai tây chiên và nước ngọt với chiếc burger đó không?_
 
-- Phiên bản _tốt hơn_ (hãy nghĩ đến chất lượng) — _Tại sao phải ăn thịt không rõ nguồn gốc trong khi bạn có thể xơi thịt bò thăn hảo hạng?_ 
+#### **Tôi Dùng 4 Loại `Upsell Offers` Đơn Giản Và Hiệu Quả Đến Tàn Nhẫn:**
 
-- Những thứ _mới mẻ_ hoặc mang tính bổ trợ (hãy nghĩ đến sự khác biệt) — _Anh/chị có muốn gọi thêm khoai tây chiên và nước ngọt dùng kèm chiếc burger đó không?_ 
+- `The Classic Upsell` (`Upsell` cổ điển)
+- `Menu Upsells` (`Upsell` dạng thực đơn)
+- `Anchor Upsells` (`Upsell` mỏ neo)
+- `Rollover Upsells` (`Upsell` chuyển đổi số dư)
 
-#### **Tôi Sử Dụng 4 Dạng Upsell Đơn Giản Và Hiệu Quả Đến Tàn Nhẫn:** 
+Chỉ cần tinh chỉnh đôi chút, bạn có thể áp dụng chúng vào doanh nghiệp mình ngay hôm nay. **Cảnh báo:** Phần này hiệu quả đến đáng sợ và phải được sử dụng có đạo đức. Nói rồi đấy — giờ thì kiếm tiền thôi nào.
 
-- The Classic Upsell (Upsell Cổ điển) 
+#### **QUÀ TẶNG MIỄN PHÍ: `Upsell Offers` [Không Cần `Opt-in`]**
 
-- Menu Upsells (Upsell Thực đơn) 
+Muốn tăng lợi nhuận trên mỗi khách hàng, bạn phải bán cho họ nhiều thứ hơn. Biết đúng thời điểm, đúng cách và đúng sản phẩm để bán là chìa khóa. Tôi đã trả giá đủ nhiều khi làm sai. Hy vọng tôi giúp bạn tránh được mấy vết xe đổ đó và làm đúng ngay từ lần đầu. Tôi có làm sẵn video đào tạo bổ sung cho chương này, xem miễn phí tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để vào nhanh.
 
-- Anchor Upsells (Upsell Mỏ neo) 
-
-- Rollover Upsells (Upsell Cuốn chiếu) 
-
-Và chỉ với vài thao tác tinh chỉnh nhỏ, bạn có thể áp dụng ngay chúng vào doanh nghiệp của mình từ hôm nay. **Cảnh báo**: Phần này mang lại hiệu quả cực kỳ cao và phải được sử dụng một cách có đạo đức. Dù sao đi nữa, giờ thì kiếm tiền thôi nào. 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Các Mẫu Upsell [Không cần Opt-in]** 
-
-Nếu muốn tối ưu lợi nhuận trên mỗi khách hàng, bạn buộc phải bán cho họ nhiều thứ hơn. Nắm bắt đúng thời điểm, đúng cách và đúng sản phẩm để bán chính là chìa khóa. Tôi đã trả giá không ít lần vì làm sai cách. Tôi hy vọng mình có thể giúp bạn tránh những vết xe đổ đó và làm đúng ngay từ lần đầu tiên. Tôi đã chuẩn bị sẵn một video đào tạo bổ sung về chương này, bạn có thể xem miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng. 
-
-### **The Classic Upsell (Upsell Cổ Điển)** 
-
-_Đã có X thì phải có Y!_ 
-
-#### _Mùa hè năm 2016._ 
-
-Ông ấy là một đại lý áo khoác lông thú hàng đầu, một bậc thầy kinh doanh đời thứ tư, và là người thầy thời thơ ấu của tôi. Chúng tôi ngồi xuống để trò chuyện tại một nhà hàng sang trọng nằm đối diện cửa hàng của ông. Chỉ chưa đầy một phút sau khi gọi món, đĩa cá hồi đã được bưng lên. 
-
-“Cậu nghĩ nhà hàng này vốn nhập đĩa cá hồi này bao nhiêu? Ba đô? Hay thêm vài xu tiền rau thơm trang trí? Nhìn vào thực đơn đi — họ đang hét giá tận ba mươi mốt đô! Thật khó tin… nhưng… chúng ta vẫn ngoan ngoãn trả tiền.” Ông cắn một miếng cá hồi, cười khúc khích rồi nói tiếp. 
-
-“Nghe nói cậu cũng dấn thân vào thương trường rồi đấy — khá lắm. Tôi chưa từng nghĩ điều đó hồi cậu còn làm việc ở cửa hàng của tôi. Cậu trông cứ ngơ ngơ ngác ngác thế nào ấy.” 
-
-“Biết sao giờ? Chải liền tù tì bảy nghìn chiếc áo khoác lông thú đã làm não tôi tan chảy rồi.” Tôi cười trừ, “Ông vẫn kiếm bộn từ món đó chứ?” 
-
-Một nụ cười ngượng nghịu thoáng hiện trên môi ông. “Ừ. Và đó chưa phải là phần hay nhất đâu, con trai tôi vừa nghĩ ra một chiêu thiên tài.” Con trai ông chính là _chủ doanh nghiệp đời thứ năm_. 
-
-“Kể nghe xem nào.” Tôi giục. 
-
-“Bên chú quảng cáo dịch vụ bảo quản áo khoác sẽ được tặng kèm bịt tai giữ ấm miễn phí. Và nghe này nhé. Khi khách đến lấy bịt tai và gửi áo khoác, nó sẽ nói: _‘Tuyệt vời. Và chúng tôi sẽ cất luôn chỗ bịt tai đó với giá 30 USD nhé. Chắc anh/chị không muốn vứt xó món đồ nào khác nữa đâu nhỉ?’_ Và dĩ nhiên, khách hàng sẽ đáp là không.” 
-
-“Đợi chút, tức là các bác ép họ phải trả phí bảo quản cho chính món quà bịt tai miễn phí bằng cách khéo léo lái họ nói 'không'? Các bác đúng là bậc thầy.” 
-
-“Bọn chú á? Khônggggg. Bọn chú chỉ giữ cho đầu óc luôn sáng tạo… và nếu chiêu nào hiệu quả, cứ thế mà triển tiếp thôi.” 
-
-*** 
-
-Mỗi khi nói chuyện kinh doanh, đôi mắt ông lại ánh lên đầy nhiệt huyết. Dù tôi từng là một kẻ vụng về quanh quẩn trong cửa hàng của ông, tôi đã học được vô số bài học xương máu từ ông. Tôi kể lại câu chuyện này như một lời tri ân dành cho những bài học quý giá đó. 
-
-### **Mô Tả** 
-
-**The Classic Upsell** cung cấp giải pháp cho rắc rối tiếp theo của khách hàng _ngay tại khoảnh khắc_ họ nhận thức được vấn đề đó. Tôi giải thích về **The Classic Upsell** đầu tiên vì nó cực kỳ sinh lợi, dễ làm và bất kỳ ai cũng có thể áp dụng. Lý do chính là: khách hàng hiện tại _luôn_ có tỷ lệ mua hàng cao hơn hẳn những kẻ qua đường xa lạ. Hơn thế nữa, nếu tính toán thời điểm chuẩn xác, khách hàng sẽ tự **upsell** chính họ. 
-
-**The Classic Upsell** đòi hỏi bạn phải am hiểu về vấn đề của khách hàng hơn chính bản thân họ. Và đương nhiên bạn phải làm được điều đó — rốt cuộc thì đó cũng là công việc kinh doanh của bạn cơ mà. Ý tưởng rất đơn giản: **Core Offer** của bạn giải quyết một vấn đề và đồng thời đẻ ra một vấn đề mới. _Upsell của bạn sẽ ngay lập tức giải quyết rắc rối tiếp theo đó._ Điều này tạo nên cấu trúc “Đã có X thì phải có Y” đặc trưng của mô hình này. Giống như câu chuyện thuê xe ô tô vậy. Bạn không thể thuê xe mà không mua bảo hiểm. Bạn không thể lái xe mà không đổ xăng. Bạn không thể có một chuyến đi trọn vẹn nếu không trả phòng muộn (late checkout). Vân vân và mây mây. Và tất cả những nhu cầu này sẽ hiển hiện rõ mồn một _ngay khi_ khách hàng vừa hoàn tất giao dịch đầu tiên. 
-
-**Điểm mấu chốt:** Nếu một vấn đề phát sinh, và bạn có thể giải quyết nó ngay lập tức — để đổi lấy tiền — _hãy làm ngay đi!_ 
-
-### **Ví Dụ** 
-
-<u>Dịch vụ Rửa xe Địa phương</u> 
-
-Giao dịch 1: Rửa xe 
-
-Upsell: Phủ bóng bảo vệ (Sealant) 
-
-_Anh/chị không thể rửa xe mà bỏ qua bước phủ bóng được. Tiền nào của nấy, anh/chị sẽ nhận lại giá trị vượt trội._ 
-
-#### <u>Sản Phẩm Vật Lý</u> 
-
-Giao dịch 1: Xe đạp 
-Upsell #1: Mũ bảo hiểm 
-Upsell #2: Đèn xe 
-Upsell #3: Lốp xe chống đinh 
-_Đã mua xe đạp thì không thể thiếu mũ bảo hiểm!_ 
-
-#### <u>Sản Phẩm Số (Digital Product)</u> 
-
-Giao dịch 1: Khóa học thể hình 
-Upsell: Khóa học dinh dưỡng 
-_Bạn không thể tập luyện bù lại một chế độ ăn uống tồi tệ… thế nên bạn sẽ cực kỳ cần khóa học dinh dưỡng của chúng tôi._
-
-### **Những Lưu Ý Quan Trọng** 
-
-**Thực Thi Ngay Đi.** Bạn sẽ phải ngạc nhiên khi thấy có bao nhiêu doanh nghiệp tìm đến tôi mà chỉ bán đúng một sản phẩm duy nhất. Tôi thường nói thẳng với họ rằng: *"Anh/chị làm gì có doanh nghiệp thực sự—anh/chị mới chỉ có một cái mặt tiền mà thôi. Lo mà nghĩ xem bước tiếp theo sẽ bán gì đi."* Vài tháng sau, tôi nhận được tin họ đã nhân 5 lần doanh thu chỉ vì họ _thực sự_ tung ra các gói **Upsell** (Bán chéo/Bán nâng cấp). 
-
-**Ưu Tiên Bán Các Gói Upsell Lợi Nhuận Cao Trước.** Nếu tôi có hai sản phẩm và một sản phẩm mang lại biên lợi nhuận cao hơn, tôi sẽ chào bán lựa chọn có lợi nhuận cao hơn trước tiên. 
-
-**Biến “Từ Chối” Thành “Đồng Ý.”** Tôi luôn kinh ngạc về việc tay buôn áo lông thú thường xuyên chèo kéo khách mua hàng thành công như thế nào chỉ bằng cách dùng từ “không”. Hắn thừa biết khách hàng đã được “lập trình” để thốt lên chữ “không” khi nghe câu hỏi kiểu như: *"Anh/chị không muốn mua thêm gì nữa phải không?"* Nhưng cách này thực chất lại bẻ lái từ “không” thành “có”. Thế nên, khi thực hiện upsell, câu hỏi thực chất sẽ là: _Anh/chị không muốn mua thêm món nào khác [ngoài món tôi vừa giới thiệu] nữa đúng không?_ Đúng là một ngón đòn bán hàng đỉnh cao. C cứ để những lời từ chối (thực chất là _lời đồng ý_) ùn ùn kéo đến đi. 
-
-**Tạo Bất Ngờ Và Vui Sướng (Surprise And Delight).** Giả sử bạn có bốn món quà tặng kèm (bonuses) để chốt những khách hàng còn đang lưỡng lự. Hãy tung ra từng món một. Nếu họ đã gật đầu đồng ý trước khi bạn kịp tung hết quà, hãy cứ tặng họ đủ cả bốn món. Điều đó sẽ mang lại cho họ sự bất ngờ và thích thú. Thêm nữa, nó đảm bảo bạn vẫn bán đúng một gói sản phẩm cho tất cả mọi người, khiến không ai cảm thấy bị bỏ lại hay thiệtòi về sau. 
-
-**Bán Nhiều Hơn Khi Khách Đang Hứng Mua—Chu kỳ Mua Sắm Cực Độ (Hyper Buying Cycle)**. Hầu hết khách hàng đều bước vào trạng thái “mua sắm cực độ” khi họ quyết định làm một điều gì đó mới mẻ. Đây là một khoảng thời gian ngắn ngủi mà họ cảm thấy hào hứng nhất với dự định sắp tới của mình. Đây cũng là lúc họ vung ra một đống tiền trong một thời gian ngắn. Hãy nghĩ đến việc cưới hỏi, bắt đầu sở thích mới, có em bé, chuyển nhà, v.v. Nếu doanh nghiệp của bạn giải quyết những vấn đề dạng này, đừng ngần ngại triển khai các **Upsell Offers** (Gói bán nâng cấp). _Hãy tận dụng triệt để... và liên tục tung ra các ưu đãi._ 
-
-**Dùng Quà Tặng Miễn Phí Để Tạo Ra Vấn Đề, Rồi Dùng Upsell Để Giải Quyết Nó.** Quà tặng sinh ra là để giải quyết vấn đề. Đó là lý do khiến chúng có giá trị. Và nhờ chu trình vấn đề - giải pháp, chúng cũng đồng thời vạch trần những vấn đề tiềm ẩn. Các gói Upsell chính là chìa khóa giải quyết những rắc rối mới phát sinh đó. Lấy ví dụ, đôi bịt tai giữ ấm tốn tiền nguyên liệu và nhân công, nhưng họ có thể “tặng không” nó bằng cách khiến khách hàng sẵn lòng trả 30 USD để mua... tủ đựng món đồ _mà họ vừa nhận miễn phí đó_. 
-
-**Người Dùng Càng Sớm Tiếp Cận Sản Phẩm, Họ Càng Đánh Giá Cao Nó.** Trị giá 10.000 USD nhận được trong tương lai chắc chắn không đáng giá bằng 10.000 USD nhận được ngay lúc này. Phải mất càng lâu để chạm tay vào sản phẩm, giá trị của nó trong mắt khách hàng tại thời điểm đó càng sụt giảm. Thế nên, nếu bạn muốn tăng tỷ lệ khách chốt đơn upsell, hãy cung cấp nó nhanh nhất có thể. Điểm cộng tuyệt đối nếu bạn đặt nó vào tay họ trước khi họ kịp nói lời đồng ý. Trả lại một thứ gì đó luôn khó hơn rất nhiều so với việc nói từ “không”. 
-
-**Nếu Bạn Đóng Gói Các Gói Upsell, Hãy Đặt Tên Cho Chúng.** Bán cho ai đó một món rõ ràng là dễ hơn bán chín món. Bằng cách gộp chung các sản phẩm lại thành một bundle (gói combo), bạn chỉ cần ra một “lệnh chốt” duy nhất nhưng lại ôm về tới chín doanh thu. Tôi thường đặt tên cho các gói này dựa trên nhóm khách hàng _và/hoặc_ kết quả đạt được. Ví dụ: gói “Kết quả nhanh nhất”, gói “Chuyển hóa toàn diện” hoặc gói “Tối thiểu”. Tất cả những điều này sẽ đẩy mạnh tỷ lệ upsell-per-person (doanh thu/khách hàng). Cuối cùng, bạn có thể “bóc tách” một vài sản phẩm hoặc tính năng ra khỏi gói combo để làm **Downsell** (Bán hạ giá/Gói rút gọn). Tôi sẽ nói kỹ hơn về điều này ở Phần IV: Downsell Offers. 
-
-**Tích Hợp Upsell Vào Các Offer Khác Của Bạn.** Hãy biến những sản phẩm bạn muốn upsell thành một phần trong cách bạn bàn giao các offer chính. Khi đó, sẽ có nhiều khách hàng tự nguyện mua hơn. Thực đơn ăn uống của tôi luôn đi kèm các gợi ý thực phẩm bổ sung tùy chọn. Thế là khi tư vấn dinh dưỡng, khách hàng tự khắc hỏi mua thêm thực phẩm bổ sung. Các chương trình đào tạo sales và marketing của Gym Launch cũng khéo léo gợi ý các phần mềm bổ trợ tùy chọn, và điều đó đã dẫn dắt các chủ phòng gym xuống tiền mua chúng. Hãy cài cắm món tiếp theo bạn muốn bán ngay vào món đầu tiên mà họ mua. 
-
-**Luôn Áp Dụng Công Thức BAMFAM (Book-A-Meeting-From-A-Meeting - Cuộc họp sau đẻ ra cuộc họp trước).** Bạn thực hiện upsell bao nhiêu lần, bạn sẽ chốt được bấy nhiêu khách. Chốt được càng nhiều khách, bạn càng bỏ túi nhiều tiền. Vì bạn chắc chắn muốn điều đó... hãy luôn kết thúc mọi cuộc hẹn bằng cách lên lịch cho cuộc hẹn tiếp theo. Đừng để họ rời đi mà chưa chốt lịch! Đúng như lời người bạn tỷ phú kiêm CEO đình đám của tôi, Sharran, từng nói: *"Khách hàng phải biết khi nào họ sẽ gặp lại bạn—và để làm gì—trước khi họ bước chân ra về."* Thế nên, nếu hai bên đã đồng ý gặp lại nhau, _hãy chốt ngay lý do và thời điểm ngay lúc đó._ 
-
-**Upsell Thường Xuyên Hết Mức Có Thể (Miễn Là Nó Hợp Lý).** Các công ty cho thuê xe ô tô có vô số gói upsell. Tiệm bánh burger có vô số gói upsell. Các phòng gym của tôi có vô số gói upsell. Gym Launch cũng có vô số gói upsell. Hãy đưa ra bao nhiêu giải pháp tương ứng với bấy nhiêu vấn đề mà bạn có thể giải quyết. Đừng ngại ngùng. Nếu bạn giải quyết được, hãy chào bán. Tình huống tồi tệ thứ hai có thể xảy ra là họ lắc đầu từ chối. _Tình huống tồi tệ nhất chính là khi họ đã sẵn sàng nói “đồng ý” nhưng bạn lại chẳng mở lời._ 
+![Mã QR video đào tạo miễn phí về Upsell Offers](../../assets/images/100m-money-models/03-01-qr-78.png)
 
 ---
 
-### **Cách Upsell _Nhiều Hơn Cùng Một Loại Sản Phẩm_** 
+### **`Upsell` Cổ Điển (`The Classic Upsell`)**
 
-Nói tóm lại, nếu bạn có hai sản phẩm muốn bán nhưng lại muốn đẩy mạnh một bên, hãy thêm lựa chọn thứ ba để định hướng (nudge) khách hàng chọn sản phẩm bạn muốn bán. Các rạp chiếu phim luôn áp dụng chiêu này với nước ngọt và bắp rang bơ. Cách làm như sau: 
+_Bạn Không Thể Có X Mà Thiếu Y!_
 
-Mức giá cho ba cỡ Nhỏ - Vừa - Lớn sẽ được thiết kế thế này: 
+![Hình vẽ tay minh họa The Classic Upsell](../../assets/images/100m-money-models/03-01-04.png)
 
-A - Cỡ Nhỏ - 5 USD 
+_Mùa hè năm 2016._
 
-B - Cỡ Vừa - 8 USD _(Thay vì mức giá hợp lý là 7 USD)_ 
+Ông là một đại lý áo khoác lông thú hàng đầu, bậc thầy kinh doanh đời thứ tư, và là người thầy thời thơ ấu của tôi. Chúng tôi ngồi ôn lại chuyện cũ trong một nhà hàng sang trọng đối diện cửa hàng của ông. Gọi món chưa đầy một phút, đĩa cá hồi đã được bưng lên.
 
-C - Cỡ Lớn - 9 USD 
+“Cậu nghĩ đĩa cá hồi này tốn của nhà hàng bao nhiêu? Ba đô? Thêm vài xu rau trang trí nữa chứ gì? Nhìn thực đơn đi — họ tính tận ba mươi hai đô! Không thể tin nổi… nhưng… ta vẫn trả.” Ông cắn miếng đầu tiên, cười khẽ rồi nói tiếp.
 
-<u>Kết quả: Sẽ có nhiều người chọn cỡ Lớn hơn.</u> Những ai từ trước đến nay chỉ quen mua cỡ Nhỏ sẽ vẫn chọn cỡ Nhỏ. Những ai thích cỡ Lớn sẽ vẫn chọn cỡ Lớn. _Nhưng những người bình thường hay chọn cỡ Vừa giờ đây khả năng cao sẽ quất luôn cỡ Lớn._ 
+“Nghe bảo cậu bước chân vào thương trường rồi — mừng cho cậu. Hồi cậu còn làm ở cửa hàng tôi thì tôi chẳng bao giờ đoán ra nổi đâu. Hồi đó cậu hơi ngơ ngơ.”
 
-Còn nếu bạn muốn dụ thêm nhiều người mua cỡ _Vừa_, bảng giá sẽ là: 
+“Biết sao được ạ? Chải liền bảy nghìn chiếc áo khoác lông thú làm não em tan chảy luôn.” Tôi cười đáp: “Ông vẫn kiếm đậm từ vụ đó chứ ạ?”
 
-Cỡ Nhỏ - 6 USD _(Thay vì mức giá hợp lý là 5 USD)_ 
+Một nụ cười ranh mãnh thoáng hiện. “Ừ. Mà chưa hết đâu, con trai tôi mới nghĩ ra một chiêu thiên tài.” Con trai ông sẽ là _chủ đời thứ năm._
 
-Cỡ Vừa - 7 USD 
+“Kể em nghe đi ạ,” tôi hỏi.
 
-Cỡ Lớn - 9 USD 
+“Chúng tôi quảng cáo tặng kèm chụp tai giữ ấm miễn phí khi gửi bảo quản áo khoác. Và nghe này: khi khách tới nhận chụp tai và gửi áo, nó nói: _‘Tuyệt ạ. Bên em sẽ cất bảo quản luôn đôi chụp tai đó với giá $30 nhé. Chắc anh/chị không muốn gửi thêm món gì nữa đâu nhỉ?’_ Và tất nhiên, họ trả lời là không.”
 
-<u>Kết quả: Thao tác này sẽ upsell được nhiều khách hơn vào lựa chọn cỡ Vừa,</u> bởi vì giờ đây, _hầu hết những ai vốn định mua cỡ Nhỏ sẽ chuyển sang mua cỡ Vừa._ 
+“Khoan đã, tức là bên ông khiến họ trả thêm tiền bảo quản cho chính đôi chụp tai miễn phí bằng cách khiến họ nói ‘không’ á? Đúng là huyền thoại!”
 
-**Đúc Kết Lại** : Nếu bạn có quá nhiều khách mua cỡ Nhỏ, hãy đẩy họ lên cỡ Vừa. Nếu bạn có quá nhiều khách mua cỡ Vừa, hãy đẩy họ lên cỡ Lớn. Còn nếu khách của bạn đã mua toàn cỡ Lớn rồi, hãy tăng _toàn bộ_ giá sản phẩm lên. 
+“Bọn tôi á? Khôngggg. Chỉ là luôn sáng tạo thôi… và cái gì hiệu quả thì cứ giữ mà làm.”
 
-**Upsell Các Gói Bảo Hành, Cam Kết Và Bảo Hiểm.** Rất nhiều doanh nghiệp cung cấp cam kết cho sản phẩm. Rất nhiều doanh nghiệp cung cấp bảo hành cho sản phẩm. Rất nhiều doanh nghiệp cung cấp bảo hiểm cho sản phẩm. Bạn hoàn toàn có thể upsell tất cả những thứ đó. _Thay vì làm không công, hãy cộng thêm 5–50% vào giá bán để đổi lấy cam kết rằng sản phẩm của bạn sẽ hoạt động đúng như những gì bạn quảng cáo_. Ví dụ: Một xưởng tranh trước đây thường thay thế miễn phí những bức chân dung bị hỏng cho khách. Tôi bảo họ hãy bắt đầu hỏi xem khách hàng có sẵn sàng trả thêm 10% phí bảo hiểm không. Giờ đây, 30% khách hàng sẵn sàng trả tiền cho dịch vụ mà trước đó xưởng tranh này toàn cho không. Lợi nhuận ròng 100% chứ đi đâu mà thiệt, bạn tôi ơi.
+***
 
-### **Tóm tắt**
+Mỗi lần nói chuyện kinh doanh, mắt ông lại sáng rực. Dù hồi đó tôi khá vụng về ở cửa hàng, tôi vẫn học được từ ông vô số bài học đi suốt cuộc đời. Tôi kể lại câu chuyện này để tri ân những bài học đó.
 
-- **Core Offer** (Sản phẩm cốt lõi) của bạn vạch trần một vấn đề. Các bản **Upsell** (bất cứ thứ gì bạn chào bán tiếp theo) sẽ giải quyết vấn đề đó. 
+### **Mô Tả**
 
-- Hãy áp dụng **The Classic Upsell** (Bản upsell kinh điển) cho những vấn đề *phát sinh ngay lập tức* do sản phẩm trước đó lộ ra. 
+`The Classic Upsell` chào bán giải pháp cho vấn đề tiếp theo của khách hàng _ngay khoảnh khắc_ họ nhận thức được nó. Tôi giải thích `The Classic Upsell` trước tiên vì nó cực kỳ sinh lời, dễ làm và ai cũng áp dụng được. Lý do chính: khách hàng hiện tại _luôn_ có xác suất mua cao hơn người xa lạ. Và nếu canh đúng thời điểm, khách hàng sẽ tự `upsell` chính mình.
 
-- Câu hỏi "Chắc là bạn không cần gì thêm nữa đâu nhỉ?" khiến khách hàng gật đầu đồng ý bằng cách nói "không". Chiêu này cực kỳ hiệu nghiệm. 
+`The Classic Upsell` dựa trên việc hiểu vấn đề của khách hàng hơn chính họ. Mà bạn _phải_ hiểu rõ — đó là nghề của bạn cơ mà. Ý tưởng rất đơn giản: `Core Offer` của bạn giải quyết một vấn đề và làm nảy sinh vấn đề tiếp theo. _`Upsell` của bạn lập tức giải quyết vấn đề kế tiếp đó._ Nhờ vậy `Classic Upsell` có cấu trúc “Bạn không thể có X mà thiếu Y”. Giống câu chuyện thuê xe. Không thể thuê xe mà thiếu bảo hiểm. Không thể có xe mà thiếu xăng. Không thể có chuyến đi trọn vẹn mà không trả xe muộn. Tất cả những thứ đó hiện ra rõ mồn một _ngay khi_ khách hoàn tất lần mua đầu tiên.
 
-- Tăng tỷ lệ khách hàng chốt **Upsell** bằng cách cho họ quyền truy cập vào sản phẩm đó càng sớm càng tốt. 
+**Tóm lại:** Nếu một vấn đề xuất hiện và bạn giải quyết được nó ngay lập tức — để đổi lấy tiền — _hãy làm ngay!_
 
-- Tặng các **Bonuses** (Quà tặng kèm) giúp tạo ra cơ hội **Upsell**. Đây là cách tuyệt vời để gom thêm tiền mặt. 
+### **Ví Dụ**
 
-- Để có thêm nhiều cơ hội **Upsell** khách hàng, hãy biến BAMFAM (Book A Meeting From A Meeting - Đặt lịch họp tiếp theo ngay trong cuộc họp hiện tại) thành kim chỉ nam trong vận hành. 
+#### **Dịch Vụ Rửa Xe Địa Phương**
 
-- Bạn có thể tung ra bao nhiêu gói **Upsell** tùy thích, miễn là chúng giải quyết được vấn đề của khách hàng. 
+- **Mua lần đầu:** Rửa xe
+- **`Upsell`:** Phủ bóng bảo vệ (`Sealant`)
 
-- Bạn chẳng mất gì khi đề xuất giải quyết rắc rối cho ai đó. 
+_Chẳng ai muốn rửa xe mà thiếu lớp phủ bóng bảo vệ đâu. Tiền nào của nấy, xứng đáng hơn nhiều._
 
-- Nếu phù hợp với mô hình kinh doanh, bạn hoàn toàn có thể tính phí cho các khoản bảo hành, bảo hiểm hoặc cam kết thay vì cho không chúng. 
+#### **Sản Phẩm Vật Lý**
 
-#### **QUÀ TẶNG MIỄN PHÍ: Xem Video Đào tạo về Upsell Kinh Điển [Không cần để lại thông tin]** 
+- **Mua lần đầu:** Xe đạp
+- **`Upsell #1`:** Mũ bảo hiểm
+- **`Upsell #2`:** Đèn xe
+- **`Upsell #3`:** Lốp chống đinh
 
-Bản upsell đầu tiên mà ai cũng phải nằm lòng chính là bản upsell kinh điển. Có hàng tá mẹo nhỏ nhưng có võ tạo nên khác biệt lớn. Tôi đã quay một video hướng dẫn để đảm bảo bạn không bỏ sót bất kỳ chi tiết nhỏ nhặt nào. Bạn có thể xem miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng.
+_Không thể mua xe đạp mà thiếu mũ bảo hiểm!_
 
+#### **Sản Phẩm Số**
+
+- **Mua lần đầu:** Khóa học tập luyện
+- **`Upsell`:** Khóa học dinh dưỡng
+
+_Bạn không thể tập bù cho một chế độ ăn tệ… nên bạn sẽ rất cần khóa học dinh dưỡng của chúng tôi._
+
+### **Lưu Ý Quan Trọng**
+
+**Thực Sự Làm Đi.** Bạn sẽ ngạc nhiên khi thấy có biết bao doanh nghiệp tìm đến tôi mà chỉ bán đúng một thứ. Tôi thường nói thẳng: “Bạn hầu như chưa có một doanh nghiệp — bạn chỉ có phần đầu phễu thôi. Nghĩ xem tiếp theo sẽ bán gì đi.” Vài tháng sau, tôi nghe tin họ tăng doanh thu gấp 5 lần thật chỉ vì họ _thực sự_ tung ra một `Upsell`.
+
+**Chào `Upsell` Lợi Nhuận Cao Hơn Trước.** Nếu tôi có hai sản phẩm mà một cái lãi cao hơn cái kia, tôi luôn chào món lãi cao hơn trước.
+
+**Khiến Họ “Nói Không Để Đồng Ý”.** Tôi luôn kinh ngạc về tần suất ông chủ áo khoác lông thú chốt được đơn nhờ chữ “không”. Ông biết người ta vốn được rèn phản xạ nói “không” khi nghe câu “chắc không cần thêm gì nữa đâu nhỉ?”. Nhưng cách hỏi đó lại biến “không” thành “có”. Khi `upsell`, câu hỏi thực chất mang nghĩa: _Bạn không muốn thêm gì [ngoài thứ tôi vừa chào] nữa đúng không?_ Nghệ thuật bán hàng thông minh. Cứ để những chữ “không” (_thực ra là “có”_) ùn ùn kéo về đi.
+
+**Tạo Bất Ngờ Và Thích Thú (`Surprise And Delight`).** Giả sử bạn có bốn quà tặng kèm (`Bonuses`) để dành thuyết phục những ai còn lưỡng lự. Hãy thêm từng món một. Nếu họ đồng ý trước khi bạn kịp cộng hết, hãy vẫn tặng đủ cả bốn món. Họ sẽ cực kỳ bất ngờ và vui sướng. Thêm nữa, cách đó đảm bảo ai cũng nhận đúng cùng một gói sản phẩm nên về sau không ai thấy thiệt thòi.
+
+**Bán Nhiều Hơn Khi Họ Đang Hào Hứng Mua — Chu Kỳ Mua Sắm Cao Độ (`Hyper Buying Cycle`).** Hầu hết người mua bước vào chu kỳ “mua sắm cao độ” khi quyết định làm một điều mới mẻ. Đó là khoảng thời gian ngắn khi họ hào hứng nhất với dự định sắp tới, và chi một khoản tiền lớn trong thời gian ngắn. Hãy nghĩ tới đám cưới, bắt đầu sở thích mới, sinh con, chuyển nhà, v.v. Nếu doanh nghiệp của bạn phục vụ các bài toán kiểu đó, đừng ngại tung ra `Upsell Offers`. _Đón lấy nó… và tiếp tục đưa ra `Offer`._
+
+**Dùng Quà Tặng Miễn Phí Để Tạo Ra Vấn Đề Cho `Upsell` Giải Quyết.** Quà tặng kèm giải quyết vấn đề — đó là lý do chúng có giá trị. Và theo chu trình vấn đề → giải pháp, chúng cũng làm lộ ra vấn đề mới. `Upsells` giải quyết chính vấn đề mới đó. Đôi chụp tai trong câu chuyện trên tốn nguyên liệu và nhân công, nhưng họ “tặng miễn phí” được bằng cách thu $30 phí bảo quản cho món đồ _khách vừa được tặng không_.
+
+**Tiếp Cận Càng Nhanh, Khách Càng Đánh Giá Cao.** Một thứ trị giá $10,000 nhận về sau luôn kém giá trị hơn $10,000 nhận ngay lúc này. Càng mất lâu để chạm tay vào sản phẩm, giá trị của nó tại khoảnh khắc đó càng thấp. Vậy nên muốn tăng khả năng khách chốt `Upsell`, hãy giao nó sớm nhất có thể. Cộng điểm nếu bạn đặt thẳng vào tay họ trước khi họ kịp gật đầu — trả lại một món đồ bao giờ cũng khó hơn nói “không”.
+
+**Nếu Gộp Nhiều `Upsell`, Hãy Đặt Tên Cho Gói.** Bán một món luôn dễ hơn bán chín món. Khi đóng gói chung lại, bạn chỉ cần “hỏi” một lần nhưng thu được chín lượt bán. Tôi đặt tên gói dựa trên nhóm khách hàng _và/hoặc_ kết quả — ví dụ gói “Kết quả nhanh nhất”, gói “Chuyển đổi”, hay gói “Tối thiểu”. Tất cả đều tăng số `upsell` trên mỗi người. Cuối cùng, bạn có thể “bóc bớt” vài sản phẩm/tính năng ra khỏi gói để làm `Downsell`. Chi tiết sẽ có ở Phần IV: `Downsell Offers`.
+
+**Lồng Ghép `Upsell` Vào Trong Các `Offer` Khác.** Biến thứ bạn muốn `upsell` thành một phần trong cách bạn bàn giao các `Offer` khác, thế là sẽ có nhiều khách mua hơn. Thực đơn của tôi luôn kèm gợi ý thực phẩm bổ sung tùy chọn — nên khi trao đổi dinh dưỡng, khách tự hỏi về thực phẩm bổ sung. Khóa đào tạo bán hàng và Marketing của Gym Launch cũng gợi ý phần mềm tùy chọn — kéo các chủ phòng gym tự mua chúng. Cứ cài món tiếp theo bạn muốn bán vào ngay trong món đầu tiên họ mua.
+
+**Áp Dụng Triệt Để `BAMFAM` (`Book-A-Meeting-From-A-Meeting`).** Càng nhiều lần được `upsell`, bạn càng `upsell` được nhiều người. Càng `upsell` nhiều người, bạn càng kiếm nhiều tiền. Thế nên… hãy kết thúc mọi cuộc hẹn bằng cách đặt lịch cuộc hẹn tiếp theo. Đừng để họ rời đi khi chưa đặt lịch! Như người bạn CEO công ty đại chúng cực ngầu Sharran của tôi vẫn nói: _“Khách hàng phải biết lần tiếp theo gặp lại bạn là khi nào — và để làm gì — trước khi họ rời khỏi chỗ ngồi.”_ Nếu hai bên đồng ý gặp lại, _hãy chốt lý do và thời gian ngay tại đó._
+
+**`Upsell` Nhiều Lần Hết Mức Hợp Lý.** Công ty cho thuê xe có hàng loạt `upsell`. Tiệm burger có hàng loạt `upsell`. Phòng gym của tôi có hàng loạt `upsell`. Gym Launch có hàng loạt `upsell`. Có bao nhiêu vấn đề bạn giải quyết được, hãy chào bấy nhiêu giải pháp. Đừng ngại. Giải quyết được thì cứ đề xuất. Chuyện tệ thứ hai xảy ra là họ nói không. _Chuyện tệ nhất là khi họ sẵn sàng nói có, nhưng bạn chưa từng hỏi._
+
+### **Cách `Upsell` _Nhiều Hơn Cùng Một Loại_**
+
+Nếu bạn có hai lựa chọn và muốn bán một lựa chọn cụ thể, hãy thêm lựa chọn thứ ba để đẩy khách về phía món bạn muốn bán. Rạp chiếu phim làm đúng chiêu này với nước ngọt và bắp rang bơ:
+
+Mức giá Nhỏ – Vừa – Lớn của họ kiểu như sau:
+
+- **A — Nhỏ:** $5
+- **B — Vừa:** $8 _(thay vì mức hợp lý là $7)_
+- **C — Lớn:** $9
+
+**Kết quả:** Nhiều người chọn cỡ Lớn hơn. Ai vốn chọn Nhỏ vẫn chọn Nhỏ. Ai vốn chọn Lớn vẫn chọn Lớn. _Nhưng những người bình thường hay chọn Vừa giờ nhiều khả năng sẽ nhảy lên cỡ Lớn._
+
+Nếu muốn đẩy nhiều người mua cỡ _Vừa_ hơn, bạn định giá như sau:
+
+- **Nhỏ:** $6 _(thay vì mức hợp lý là $5)_
+- **Vừa:** $7
+- **Lớn:** $9
+
+**Kết quả:** Chiêu này `upsell` nhiều người lên cỡ Vừa hơn, vì lúc này _đa số ai định mua Nhỏ sẽ chuyển sang mua Vừa._
+
+![Sơ đồ The Magnetic Middle: điều chỉnh giá cỡ Vừa để đẩy lên cỡ Lớn hoặc từ Nhỏ lên Vừa](../../assets/images/100m-money-models/03-01-05.png)
+
+**Tóm lại:** Nếu nhiều khách mua Nhỏ, hãy đẩy họ lên Vừa. Nếu nhiều khách mua Vừa, hãy đẩy họ lên Lớn. Nếu nhiều khách đã mua Lớn, hãy tăng giá _tất cả_.
+
+**`Upsell` Cam Kết, Bảo Hành Và Bảo Hiểm.** Nhiều doanh nghiệp cung cấp cam kết (`guarantees`), bảo hành (`warranties`) và bảo hiểm (`insurance`) cho sản phẩm. Bạn có thể `upsell` tất cả. _Thay vì cho miễn phí, hãy cộng thêm 5%–50% vào giá để đổi lấy cam kết rằng sản phẩm làm đúng những gì bạn nói._ Ví dụ: một xưởng tranh từng miễn phí thay thế các bức chân dung bị hư. Tôi bảo họ thử hỏi khách có trả thêm 10% để có dịch vụ đó không. Giờ đây 30% khách hàng trả tiền cho thứ xưởng tranh từng cho không. Lợi nhuận thuần tuyệt đối!
+
+### **Tóm Tắt**
+
+- `Attraction Offer` của bạn làm lộ ra một vấn đề. `Upsells` (bất cứ thứ gì bạn chào tiếp theo) giải quyết nó.
+- Dùng `The Classic Upsell` cho những vấn đề _tức thời_ lộ ra từ `Offer` trước đó.
+- Hỏi _“Chắc không cần gì thêm nữa đâu nhỉ?”_ khiến khách đồng ý bằng cách nói “không”. Cực kỳ hiệu quả.
+- Tăng tỷ lệ khách chốt `Upsell` bằng cách cho họ tiếp cận sản phẩm càng sớm càng tốt.
+- Tặng quà kèm (`Bonuses`) để tạo ra cơ hội `Upsell` — cách tuyệt vời để kiếm thêm tiền mặt.
+- Để có thêm cơ hội `upsell`, hãy biến `BAMFAM` thành lối sống.
+- Bạn có thể tung ra bao nhiêu `Upsell Offer` tùy thích miễn là còn giải quyết được vấn đề.
+- Bạn chẳng mất gì khi đề nghị giải quyết vấn đề cho ai đó.
+- Nếu hợp với ngành của bạn, hãy tính phí cho cam kết, bảo hành hoặc bảo hiểm thay vì tặng không.
+
+#### **QUÀ TẶNG MIỄN PHÍ: Xem Video Đào Tạo `The Classic Upsell` [Không Cần `Opt-in`]**
+
+`Upsell` đầu tiên ai cũng nên học là `The Classic Upsell`. Có hàng tá mẹo nhỏ tạo nên khác biệt lớn. Tôi đã làm hẳn một video đào tạo để đảm bảo bạn không bỏ lỡ bất kỳ chi tiết nào. Xem miễn phí tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để vào nhanh.
+
+![Mã QR video đào tạo miễn phí The Classic Upsell](../../assets/images/100m-money-models/03-01-qr-85.png)

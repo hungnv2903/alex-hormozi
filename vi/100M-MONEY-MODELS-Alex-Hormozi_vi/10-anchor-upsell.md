@@ -5,127 +5,113 @@ summary: Cơ chế Anchor Upsell, ví dụ, lưu ý quan trọng và tóm tắt.
 group: 'Phần III: Upsell Offers (Ưu Đãi Bán Gia Tăng)'
 ---
 
-### **Anchor Upsell (Upsell Dùng Điểm Neo)** 
+### **`Anchor Upsell` (`Upsell` Mỏ Neo)**
 
-_Thứ duy nhất tồi tệ hơn việc chào bán gói $1,000 cho một người chỉ có ngân sách $100..._ 
+_Điều duy nhất tệ hơn việc chào một `Offer` $1,000 cho người chỉ có ngân sách $100…_
 
-_chính là chào bán gói $100 cho một người có ngân sách $1,000._ 
+_là chào một `Offer` $100 cho người có ngân sách $1,000._
 
-_Năm 2016. Sau khi khởi động Gym Launch, nhưng trước khi kiếm được tiền._ 
+![Hình vẽ tay minh họa Anchor Upsell: từ cú há hốc mồm (*GASP*) tới cảm giác nhẹ nhõm (*RELIEF*)](../../assets/images/100m-money-models/03-03-01.png)
 
-Tôi đã trải qua 5 năm trời đầu tắt mặt tối, diện đồ thể thao và áo ba lỗ. Nhưng giờ tôi đã có Gym Launch, và một người bạn sành điệu bảo rằng tôi nên trông có vẻ chuyên nghiệp hơn. "Doanh nhân không mặc áo ba lỗ đâu Alex. Tôi biết chủ một cửa hàng âu phục ở địa phương. Tôi sẽ báo hắn là cậu tới." Tôi nghe lời anh ấy và lên đường. 
+_Năm 2016. Sau khi mở Gym Launch, nhưng trước khi kiếm được tiền._
 
-Tôi trù tính ngân sách $500 cho một bộ vest—một khoản chi lớn vào thời điểm đó. Tôi bước vào cửa hàng và trò chuyện xã giao. Chủ tiệm đã được báo trước là tôi sẽ tới. _Tuyệt thật_. Tôi bảo anh ta rằng tôi vừa khởi nghiệp và muốn tìm một bộ "đồ cho sếp". Anh ta lấy số đo của tôi, rồi với lấy hai bộ vest từ trên giá treo. Tôi mặc thử bộ đầu tiên vào. 
+Suốt năm năm trước đó tôi sống đầu bù tóc rối, quanh năm mặc quần nỉ với áo ba lỗ. Nhưng giờ tôi đã có Gym Launch, và một cậu bạn sành điệu bảo tôi nên ăn vận chuyên nghiệp hơn: “Doanh nhân không mặc áo ba lỗ đâu Alex. Tôi quen chủ một tiệm vest địa phương. Tôi sẽ báo trước anh ấy là cậu qua.” Tôi nghe lời và tới đó.
 
-"Trông thế nào? Cậu cảm thấy sao?" 
+Tôi dự trù $500 cho một bộ vest — khoản chi lớn vào lúc bấy giờ. Bước vào tiệm, tôi chào hỏi vài câu xã giao. Ông chủ biết trước tôi sẽ tới. _Wow._ Tôi kể mình vừa mở công ty mới và muốn tìm một “bộ vest ra dáng sếp”. Ông đo số đo của tôi rồi lấy hai bộ vest trên giá xuống. Tôi mặc thử bộ đầu tiên.
 
-Tôi mỉm cười. _Tôi thấy mình thật ngầu_. Giống như một đại gia vậy. Quá tuyệt. Anh ta nói về một số phụ kiện đi kèm nhưng tôi chẳng để tâm mấy. Lúc đó tôi thấy mình "quá ngầu" để mà nghe nữa (ha!). _Bộ này sẽ đỉnh lắm đây_. Anh ta quay sang nói chuyện với nhân viên. Tôi lật ngược mác giá lên để xem... 
+“Trông thế nào? Cậu thấy sao?”
 
-... _$16,000_. Mặt tôi đỏ bừng. Trong đầu tôi lúc đó chỉ nghĩ _bạn mình đã nhờ chủ tiệm dành thời gian tiếp đón mà mình chẳng có nổi tiền để mua bất cứ thứ gì ở đây_. Tôi hoảng hốt thực sự. Tôi cắm mặt xuống để cố che giấu sự sốc tận óc. Tôi hít một hơi thật sâu và ngẩng đầu lên. Thất bại tập 1. Anh ta đã thấy tôi đỏ mặt. 
+Tôi mỉm cười. _Thấy ngầu thật._ Như một gã nhà giàu. Rất sướng. Ông nói thêm về vài món phụ kiện nhưng tôi chẳng nghe lọt mấy — lúc đó thấy mình “ngầu quá” rồi (ha!). _Bộ này đỉnh lắm đây._ Nhân lúc ông quay sang trao đổi với nhân viên, tôi lật mác giá lên xem…
 
-Để cứu vãn tình hình, anh ta hỏi: "Cậu có quan trọng thương hiệu thiết kế lắm không?" "Không hề." 
+… _$16,000._ Mặt tôi đỏ bừng. Trong đầu chỉ nghĩ _bạn mình đã nhờ ông chủ dành thời gian đón tiếp mà mình chẳng mua nổi món nào ở đây._ Tôi kinh hãi thực sự. Tôi cúi gằm mặt cố giấu cơn choáng. Hít sâu một hơi rồi ngẩng lên — thất bại hoàn toàn. Ông đã thấy tôi đỏ mặt.
 
-Gần như chưa dứt lời, chủ tiệm quay phắt lại và khoác bộ vest tiếp theo lên vai tôi. "Cậu mặc thử bộ này xem vừa vặn không." anh ta nói. 
+Lập tức ra tay giải vây, ông hỏi: “Cậu có quan trọng nhà thiết kế lắm không?”
 
-Tôi soi gương. _Trông ổn phết._ 
+“Không hề ạ.”
 
-Rồi tôi nhìn xuống mác giá... _$2,200._ 
+Tôi gần như chưa dứt câu, ông chủ đã xoay người khoác ngay bộ vest thứ hai lên vai tôi: “Thử bộ này xem vừa không.”
 
-_Nó không phải $500. Nhưng cũng chẳng phải $16,000_. _Phào nhẹ nhõm._ 
+Tôi nhìn vào gương. _Đẹp đấy._
 
-"Ừ. Bộ này ổn đấy. Tôi lấy bộ này." 
+Rồi tôi cúi nhìn mác giá… _$2,200._
 
-Anh ta nháy mắt và gật đầu. "Chốt đơn nhé sếp." 
+_Không phải $500. Nhưng cũng chẳng phải $16,000._ _Thở phào nhẹ nhõm._
 
-Chủ tiệm bán thêm cho tôi vài đôi tất, một chiếc khăn tay và một chiếc áo sơ mi để mặc cùng bộ vest. Tính ra, tốn thêm $300 nữa. Nhưng, sau khi nhìn thấy mức giá $16,000 của bộ vest đầu tiên, _mọi thứ_ bỗng trở nên rẻ bèo. 
+“Vâng. Bộ này ổn đấy. Tôi lấy bộ này.”
 
-*** 
+Ông nháy mắt gật đầu: “Có ngay thưa sếp.”
 
-Nhìn lại thì, đây không phải là "lính mới" trên thương trường. Anh ta là một tay chơi thực thụ. Tôi đã vung tay quá trán, chi gấp 5 lần ngân sách ban đầu mà vẫn thấy hoàn toàn thoải mái. Mãi sau này tôi mới nhận ra anh ta đã dùng một đòn bẩy gọi là _Price Anchor (Điểm neo giá)_. 
+Ông chủ bán thêm cho tôi vài đôi tất, khăn cài túi áo và một chiếc sơ mi đi kèm. Tổng cộng thêm $300 nữa. Nhưng sau khi nhìn thấy con số $16,000 ở bộ đầu tiên, _mọi thứ_ đều trông rẻ bèo.
 
-### **Mô Tả** 
+***
 
-Với Anchor Upsells, bạn chào bán những thứ cao cấp (premium) trước. Nếu khách hàng há hốc mồm kinh ngạc, bạn sẽ đưa ra một phương án thay thế rẻ hơn nhưng vẫn chấp nhận được. 
+Nhìn lại mới thấy, đây đâu phải lần đầu ông chủ làm chiêu này. Ông là một cao thủ thực thụ. Tôi đã chi gấp năm lần ngân sách dự tính mà vẫn thấy ổn. Mãi về sau tôi mới nhận ra ông đã dùng một **neo giá (`Price Anchor`)**.
 
-Nói một cách đơn giản, nếu bạn giới thiệu Core Offer (Sản phẩm cốt lõi) ngay từ đầu, _một số_ khách hàng sẽ mua. Quá rõ ràng. Nhưng, nếu trước tiên bạn tung ra một phiên bản cao cấp có giá đắt gấp 5–10 lần, rất nhiều người sẽ lắc đầu từ chối. Sau đó, khi bạn đưa ra Core Offer, nó bỗng trở thành một _món hời lớn_. Kết quả là sẽ có nhiều người mua hơn. Aha! Đó chính là sức mạnh của Anchor Upsells. 
+### **Mô Tả**
 
-Anchor Upsells hoạt động hiệu quả nhất khi sản phẩm giá rẻ hơn vẫn có các _core functions (tính năng cốt lõi)_ giống hệt bản cao cấp. Ví dụ, tôi chẳng quan tâm mấy đến thương hiệu thiết kế. Tôi chỉ cần một bộ vest. Thế nên, so với bộ vest $16,000, bộ $2,200 quả thực là một _món hời trông thấy_. 
+Với **`Anchor Upsells`**, bạn chào gói cao cấp đắt nhất trước. Nếu khách hàng sững người há hốc mồm, bạn đưa ra phương án thay thế rẻ hơn nhưng vẫn hoàn toàn đáp ứng nhu cầu.
 
-Anchor Upsells còn mang lại hai lợi ích kèm theo tuyệt vời không kém. Thứ nhất, những khách hàng bị "neo giá" thường chi tiêu nhiều hơn mức bình thường. Thứ hai, _vẫn có những khách hàng "chịu chơi" quất luôn món đồ siêu đắt đỏ._ 
+Về cơ bản, nếu bạn đưa thẳng gói chính (`Main Offer`) ra trước, _một số_ người sẽ mua — hiển nhiên rồi. Nhưng nếu bạn đưa ra bản cao cấp đắt gấp 5–10 lần trước tiên, rất nhiều người sẽ lắc đầu. Rồi khi bạn trình bày gói chính, nó bỗng trông như một _món hời ngon hơn hẳn_. Thế là nhiều người mua hơn. Aha! Đó chính là sức mạnh của `Anchor Upsells`.
 
-Dưới đây là các bước thực hiện: 
+`Anchor Upsells` phát huy mạnh nhất khi gói giá thấp hơn vẫn giữ nguyên các _chức năng cốt lõi_ như gói cao cấp. Chẳng hạn, tôi đâu quan tâm thương hiệu nhà thiết kế — tôi chỉ cần một bộ vest đẹp. Nên đặt cạnh bộ $16,000, bộ $2,200 là một _món hời rõ rệt_.
 
-1. Đưa ra Anchor—món đồ cực kỳ đắt đỏ. 
+`Anchor Upsells` còn tặng kèm hai lợi ích tuyệt vời. Thứ nhất, khách đã được neo giá luôn chi nhiều hơn mức họ định tiêu ban đầu. Thứ hai, _một số khách vẫn mua luôn gói siêu đắt kia._
 
-2. Chờ đón "Cú há hốc mồm" (The Gasp)—dự đoán khách hàng sẽ tá hoả vì mức giá trên trời. 
+Quy trình thực hiện gồm 5 bước:
 
-3. Ra tay cứu vớt—hỏi xem họ có thực sự quan tâm đến _những yếu tố tạo nên sự cao cấp đó không._ 
+1. **Đưa ra Mỏ Neo (`Anchor`)** — gói siêu đắt đỏ.
+2. **Đón nhận “Cú Há Hốc Mồm” (`The Gasp`)** — chờ phản ứng choáng giá của khách.
+3. **Ra tay giải vây** — hỏi xem họ có thực sự quan tâm tới _yếu tố làm nên mức giá cao cấp đó_ không.
+4. **Đưa ra gói chính (`Main Offer`)** — để khách thở phào nhẹ nhõm và thấy ngay _món hời tốt hơn_.
+5. **Hỏi cách thanh toán** — _“Bạn muốn dùng thẻ nào?”_
 
-4. Chào bán Core Offer—lúc này khách hàng sẽ cảm thấy nhẹ nhõm và thấy sản phẩm của bạn là một _món hời lớn_. 
+#### **Mẹo Chuyên Gia: Điều Duy Nhất Tệ Hơn Việc Chào `Offer` $1,000 Cho Người Có Ngân Sách $100… Là Chào `Offer` $100 Cho Người Có Ngân Sách $1,000**
 
-5. Hỏi hình thức thanh toán—_Anh/chị muốn dùng thẻ nào ạ?_ 
+Ở tình huống đầu, bạn mất $100. Ở tình huống hai, bạn mất $900. Tôi từng đánh rơi vô số khách hàng và cả núi tiền _chỉ vì_ khách muốn chi nhiều hơn những gì tôi có để bán. Quá phí. Thế nên giờ tôi luôn chuẩn bị sẵn các gói `Premium Upsell`. Chỉ một nhúm nhỏ khách hàng mua chúng, nhưng nhúm nhỏ đó mang lại _lợi nhuận khổng lồ_. Hãy luôn có sẵn gói cao cấp _kể cả khi đa số không mua_. Nhớ nhé: bạn không mất khách vì chào gói cao cấp trước, _nhưng bạn CHẮC CHẮN mất tiền nếu không chào._
 
-**Mẹo chuyên gia: Thứ Duy Nhất Tồi Tệ Hơn Việc Chào Bán Gói $1,000 Cho Một Người Chỉ Có Ngân Sách $100... Chính Là Chào Bán Gói $100 Cho Một Người Có Ngân Sách $1,000.** 
+### **Ví Dụ**
 
-Ở tình huống đầu tiên, bạn mất $100. Ở tình huống thứ hai, bạn mất tới $900. Tôi đã mất vô số khách hàng và cả núi tiền chỉ _vì_ khách hàng muốn mua nhiều hơn những gì tôi có sẵn để cung cấp. Thật tệ hại. Thế nên, giờ đây tôi luôn chuẩn bị sẵn các gói premium upsell. Chỉ một nhóm nhỏ khách hàng mua chúng, nhưng nhóm khách hàng đó lại đem về _lợi nhuận khổng lồ._ Vì vậy, hãy luôn có sẵn các offer cao cấp _ngay cả khi phần lớn mọi người không mua_. Hãy nhớ rằng, bạn sẽ không mất khách hàng nào chỉ vì chào bán đồ cao cấp trước cả _, nhưng BẠN SẼ MẤT TIỀN nếu không làm vậy_. 
+#### **Dịch Vụ Địa Phương: Chăm Sóc Sân Vườn**
 
-### **Ví Dụ** 
+- **`Premium Anchor`:** Có số di động cá nhân của tôi, lớp phủ hữu cơ cao cấp, diệt côn trùng tự nhiên, bảo dưỡng sân hai tuần một lần — **$1,000/tuần**
+- **Gói chính (`Main Offer`):** Có số của đội ngũ tôi, lớp phủ tiêu chuẩn, kiểm soát côn trùng tiêu chuẩn, bảo dưỡng sân hai tuần một lần — **$200/tuần**
 
-#### <u>Dịch Vụ Địa Phương: Chăm Sóc Sân Vườn</u> 
+#### **Sản Phẩm Vật Lý: Một Bức Tranh**
 
-_Premium Anchor:_ Có số điện thoại cá nhân của tôi, mùn cưa cao cấp, dịch vụ kiểm soát côn trùng tự nhiên, bảo dưỡng sân vườn hai tuần/lần — $1,000/tuần 
+- **`Premium Anchor`:** Đóng gói siêu bảo vệ + bảo hiểm 20 năm + gói quà sang trọng = **$1,000**
+- **Gói chính (`Main Offer`):** Đóng gói tiêu chuẩn + bảo hiểm 1 năm + nhãn dán = **$200**
 
-_Main Offer:_ Có số điện thoại của đội ngũ tôi, mùn cưa thông thường, kiểm soát côn trùng thông thường, bảo dưỡng sân vườn hai tuần/lần — $200/tuần 
+#### **Sản Phẩm Số: Bản Tin (`Newsletter`)**
 
-#### <u>Sản Phẩm Vật Lý: Tranh Nghệ Thuật</u> 
+- **`Premium Anchor`:** Toàn bộ số cũ + các số mới + nhận sớm 24 giờ = **$199/tháng**
+- **Gói chính (`Main Offer`):** Chỉ nhận số mới + đúng giờ phát hành = **$19/tháng**
 
-_Premium Anchor:_ Bao bì siêu bảo vệ + bảo hiểm 20 năm + gói quà tặng = $1,000 
+### **Lưu Ý Quan Trọng**
 
-_Main Offer:_ Bao bì thông thường + bảo hiểm 1 năm + sticker = $200 
+**Nếu Bạn Xem Mỏ Neo Là Đồ Giả, Khách Hàng Cũng Thấy Vậy.** Có người nghe kỹ thuật này xong làm thử, nói lướt qua gói cao cấp cho xong chuyện _rồi kêu nó không hiệu quả_. Làm kiểu đó thì khách chưa bao giờ thực sự cân nhắc gói cao cấp vì bạn đâu thực sự chào bán nó — bạn chỉ _diễn cho đủ thủ tục_. Muốn chiêu này chạy được, bạn phải bán thật và khách phải suy nghĩ thật. Chỉ sau khi họ khựng lại, ngập ngừng hoặc hỏi lựa chọn khác, bạn mới chuyển sang gói tiếp theo.
 
-#### <u>Sản Phẩm Kỹ Thuật Số: Bản Tin (Newsletter)</u> 
+**Hãy Thiết Kế Một Gói Cao Cấp Mà Bạn Thực Sự Muốn Khách Mua.** Một người bạn của tôi từng loay hoay mãi với chiêu này. Tôi chỉ cần nghe đúng một cuộc gọi là bắt được bệnh: cậu ấy bịa đại ra một gói vớ vẩn mà chính cậu ấy cũng chẳng muốn giao. Chúng tôi chỉnh lại thành một gói mà cậu ấy _thực sự_ vui vẻ thực thi nếu khách chịu chi… và khách mua thật. _Lợi nhuận tăng gấp ba lần._ Hãy trình bày gói cao cấp như thể bạn _thực sự muốn_ họ chọn nó. Khi bạn làm thế, sẽ có người mua. Mà nếu họ không mua, bạn vẫn neo giá thành công.
 
-_Premium Anchor:_ Tất cả các số báo cũ + số báo mới + đọc sớm trước 24 tiếng = $199/tháng 
+**Một Mỏ Neo Chuẩn Phải Tạo Ra “Cú Há Hốc Mồm” (`The Gasp`).** Khi bạn làm `Anchor Upsell` đúng cách, khách hàng sẽ thoáng giật mình hoảng nhẹ. Tôi gọi đó là “Cú Há Hốc Mồm”. Ngày trước mỗi lần khách phản ứng vậy là tôi căng thẳng lắm. Nhưng rồi tôi nhận ra một sự thật lớn: khách càng há hốc mồm mạnh, về sau họ mua càng nhiều.
 
-_Main Offer:_ Chỉ nhận số báo mới + đúng giờ = $19/tháng
+**Ngay Khi Có Cú Há Hốc Mồm — Hãy Ra Tay Giải Vây.** Trong câu chuyện tiệm vest, tôi đã đứng hình. Ông chủ lập tức giữ thể diện cho tôi bằng câu hỏi tôi có quan tâm nhà thiết kế không. Khi tôi nói không, ông đưa ngay bộ vest thứ hai. Điểm mấu chốt: ông đã lấy sẵn bộ vest giá bằng 1/8 kia ra khỏi kệ từ trước khi tôi kịp phản ứng. Ông _biết trước_ khả năng cao tôi sẽ choáng giá. Còn nếu khách của bạn không hề giật mình? Tức là họ thấy gói cao cấp của bạn hợp lý đấy… cứ hỏi luôn họ có muốn dùng thẻ lưu sẵn trên hệ thống không (ha! Chốt luôn đi!). Chỉ nhớ là đừng tự mình há hốc mồm khi họ gật đầu nhé. Không có gì — bữa nào mời tôi ly bia là được.
 
-### **Những Lưu Ý Quan Trọng**
-
-**Nếu bạn đối xử với mức giá mồi nhử (Anchor) như một trò đùa, khách hàng cũng sẽ làm vậy.** Nhiều người nghe về kỹ thuật này, áp dụng thử, lướt qua nhanh gói cao cấp _rồi kết luận rằng nó không hiệu quả_. Nhưng thực tế, khách hàng chưa bao giờ thực sự cân nhắc gói đó, bởi vì bạn có thực sự chào bán nó đâu? Bạn chỉ đang _làm cho có lệ_ mà thôi. Để phương pháp này phát huy tác dụng, bạn phải thực sự bán nó và khách hàng phải thực sự cân nhắc nó. Chỉ khi họ khựng lại, do dự, hoặc hỏi xem có lựa chọn nào khác không, bạn mới chuyển sang bước tiếp theo.
-
-**Hãy tung ra một gói cao cấp mà bạn thực sự muốn khách hàng mua.** Một người bạn của tôi từng chật vật áp dụng chiến lược này mãi không xong. Tôi chỉ cần nghe lại một cuộc gọi của cậu ấy là tìm ra ngay vấn đề: Cậu ấy bịa ra một gói vớ vẩn nào đó mà bản thân chẳng hề muốn khách hàng mua chút nào. Thế là chúng tôi điều chỉnh lại gói đó thành một sản phẩm mà cậu ấy cảm thấy _thực sự_ hào hứng khi bàn giao nếu có người trả tiền... và kết quả là họ đã mua thật. _Lợi nhuận tăng gấp ba lần._ Hãy tự tin chào bán gói cao cấp cứ như thể bạn _rất muốn_ họ chốt đơn vậy. Khi bạn làm thế, sẽ có người mua. Còn nếu họ từ chối, bạn vẫn đã thiết lập thành công mức giá mồi nhử (Anchor).
-
-**Một mức giá mồi nhử (Anchor) chuẩn chỉnh sẽ khiến khách hàng phải “Há hốc mồm”.** Khi bạn thực hiện kỹ thuật nâng hạng (upsell) với giá mồi nhử một cách chính xác, khách hàng sẽ trải qua một cơn hoảng loạn nhẹ. Tôi gọi đây là khoảnh khắc “Há Hốc Mồm”. Trước đây, những khoảnh khắc này từng khiến tôi vô cùng căng thẳng. Nhưng rồi tôi nhận ra một chân lý động trời: Khách hàng há hốc mồm càng to, họ mua hàng càng nhiều.
-
-**Ngay khi khách hàng há hốc mồm — Hãy ra tay cứu vớt họ.** Trong câu chuyện trên, tôi đã “Há hốc mồm”. Ngay lập tức, chuyên gia bán hàng liền cứu vớt cái tôi của tôi bằng cách hỏi xem tôi có quan tâm đến thương hiệu của nhà thiết kế đó không. Khi tôi đáp là không, anh ấy liền trưng ra bộâu phục tiếp theo. Điểm mấu chốt ở đây: anh ta đã chuẩn bị sẵn bộâu phục có giá bằng 1/8 kia trước cả khi tôi kịp phản ứng. Anh ta _biết thừa_ là tôi thế nào cũng há hốc mồm. Và nếu khách hàng của bạn không há hốc mồm, có lẽ họ thấy gói cao cấp của bạn quá hợp lý... vậy thì cứ việc hỏi xem họ có muốn dùng thẻ đã lưu trong hệ thống hay không (ha! Cứ mạnh dạn lên!). Chỉ là đừng có há hốc mồm theo khi họ đồng ý là được. Không có chi, bạn có thể mời tôi một ly bia sau nhé.
-
-**Để có nhiều người mua gói Core Offer (Sản phẩm chính) hơn, hãy biến nó thành một món hời.** Bạn chỉ cần tinh chỉnh một vài tính năng từ gói cao cấp (Premium Offer) để tạo ra gói Core Offer. Bất kỳ sản phẩm nào cũng có các tính năng của nó. Sẽ có những tính năng quan trọng hơn các tính năng khác. Bạn hãy giữ nguyên các tính năng cốt lõi. Rất ít khách hàng quan tâm đến các tính năng phụ, _vậy thì hãy thay đổi những thứ đó_. Cách này giúp khách hàng nhận được toàn bộ các tính năng cốt lõi với một _mức giá hời hơn rất nhiều_. Hầu hết mọi người chỉ cần một bộâu phục bình thường. Chỉ một số ít muốn một bộâu phục sang chảnh. Bộâu phục chính là tính năng cốt lõi. Chất liệu, nhà thiết kế, v.v. là tính năng phụ. Sau khi đã đặt giá mồi nhử (Anchor), việc cung cấp các tính năng cốt lõi với mức giá chỉ bằng một phần năm sẽ biến Core Offer thành một _món hời không thể chối từ_.
+**Muốn Nhiều Người Mua Gói Chính Hơn, Hãy Biến Nó Thành Món Hời Rõ Rệt.** Chỉ cần thay đổi vài tính năng từ gói cao cấp để tạo ra gói chính. Mọi `Offer` đều có nhiều tính năng; có cái quan trọng hơn cái khác. Hãy giữ nguyên các tính năng cốt lõi. Ít người quan tâm tới tính năng phụ hơn, _nên hãy cắt hoặc đổi phần đó_. Nhờ vậy khách hàng vẫn nhận đủ tính năng cốt lõi với _mức giá hời hơn hẳn_. Đa số chỉ cần một bộ vest đẹp; chỉ số ít cần vest hàng hiệu xa xỉ. Bộ vest là tính năng chính; chất liệu hiếm hay tên nhà thiết kế là tính năng phụ. Sau khi đã neo giá, chào toàn bộ tính năng chính chỉ với 1/5 mức giá sẽ biến gói chính thành _món hời không thể chối từ._
 
 ### **Tóm Tắt**
 
-- Nếu bạn giới thiệu một gói đắt tiền trước một gói rẻ tiền, số lượng người mua gói rẻ tiền sẽ nhiều hơn hẳn so với việc bạn chỉ chào bán độc nhất gói rẻ tiền đó từ đầu.
+- Nếu bạn đưa ra một `Offer` đắt hơn trước một `Offer` rẻ hơn, số người mua gói rẻ hơn sẽ cao hơn hẳn so với khi bạn chỉ chào độc mỗi gói đó.
+- Đưa mỏ neo (`Anchor`) → Đón cú há hốc mồm → Ra tay giải vây → Trình bày gói chính (`Core Offer` / `Main Offer`) → Chốt thanh toán.
+- Để mỏ neo hiệu quả nhất, hãy định giá gói cao cấp đắt gấp 5–10 lần.
+- Khách đã được neo giá thường chi nhiều hơn dự tính ban đầu.
+- Đừng xem mỏ neo là đồ giả, kẻo khách cũng thấy vậy — vừa mất niềm tin _vừa_ tốn thời gian.
+- Quan trọng: Sẽ có khách hàng mua luôn gói cao cấp.
+- Gói cao cấp đắt tiền mang về lợi nhuận đột biến dù số đơn ít hơn.
+- Gói chính và gói cao cấp phải có cùng các tính năng cốt lõi; gói cao cấp chỉ khác ở các tính năng phụ “xa xỉ”.
+- Sau khi neo giá, chào đầy đủ tính năng chính với mức giá bằng 1/5 khiến gói chính trở thành _món hời lớn_ — nhận “về cơ bản là cùng một thứ” nhưng rẻ hơn _rất nhiều_.
 
-- Đặt giá mồi nhử (Anchor). Chờ khách há hốc mồm. Ra tay cứu vớt. Giới thiệu Core Offer. Chốt thanh toán.
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Anchor Upsell`**
 
-- Để đạt hiệu quả cao nhất, hãy định giá gói cao cấp (Premium Offer) đắt gấp 5–10 lần.
+Chiêu này có thể giúp bạn tạo ra lợi nhuận khổng lồ chỉ sau một đêm — thực sự thay đổi cuộc chơi. Tôi đã quay thêm một video miễn phí dành riêng cho bạn tại **acquisition.com/training/money**. Quét mã QR dưới đây để truy cập nhanh.
 
-- Khách hàng sau khi bị "mồi nhử" thường sẽ chi tiêu nhiều hơn dự tính ban đầu một chút.
-
-- Đừng đối xử với mức giá mồi nhử như một trò đùa, nếu không khách hàng cũng sẽ cư xử y hệt. Bạn vừa mất đi lòng tin _lại vừa_ lãng phí thời gian.
-
-- Quan trọng: Sẽ có những khách hàng thực sự mua gói cao cấp.
-
-- Các gói cao cấp đắt đỏ sẽ đem lại khoản lợi nhuận khổng lồ dù số lượng bán ra ít hơn.
-
-- Core Offer và gói cao cấp (Premium Offer) phải sở hữu chung các tính năng cốt lõi.
-
-- Gói cao cấp sẽ có các tính năng phụ khác biệt — hay còn gọi là các tính năng ‘cao cấp’.
-
-- Sau khi áp dụng giá mồi nhử (Anchor), việc cung cấp các tính năng cốt lõi với giá bằng một phần năm sẽ biến Core Offer thành một _món hời lớn_. Nó mang lại cho khách hàng ‘gần như trọn vẹn trải nghiệm tương tự’ nhưng với mức giá _thấp hơn nhiều_.
-
-**QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Anchor Upsell**
-
-Chiêu bài này có thể giúp bạn tạo ra những khoản lợi nhuận điên rồ chỉ sau một đêm. Thực sự thay đổi cuộc đời đấy. Tôi đã làm riêng một video hướng dẫn cho bạn. Đừng lo, hoàn toàn miễn phí. Hãy xem ngay tại acquisition.com/training/money. Tôi đã để sẵn mã QR để bạn truy cập nhanh chóng.
-
----
-
+![Mã QR video đào tạo miễn phí Anchor Upsell](../../assets/images/100m-money-models/03-03-qr-100.png)

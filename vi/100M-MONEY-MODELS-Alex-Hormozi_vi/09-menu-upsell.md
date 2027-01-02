@@ -5,182 +5,175 @@ summary: Khung Menu Upsell, ví dụ và các ý tóm tắt chính.
 group: 'Phần III: Upsell Offers (Ưu Đãi Bán Gia Tăng)'
 ---
 
-### **Menu Upsell** 
+### **`Menu Upsell` (`Upsell` Dạng Thực Đơn)**
 
-_Bạn không cần món đó đâu… bạn cần món này cơ_ 
+_Bạn không cần món đó đâu… bạn cần món này._
 
-#### _Tháng 12 năm 2013._ 
+![Hình vẽ tay minh họa 4 bước của Menu Upsell](../../assets/images/100m-money-models/03-02-01.png)
 
-Khách vẫn vào phòng tập đều đều, nhưng chẳng mảy may quan tâm đếnámấy hũ thực phẩm bổ sung của tôi. Tôi đọc đâu đó rằng cứ chất đầy kệ là khách sẽ mua. Thế là tôi bày biện đủ các nhãn hiệu tăm tắp lên kệ. Chẳng ăn thua. Tôi lại đọc được là cứ giảng giải cho họ nghe về khoa học đằng sau mấy món này thì họ sẽ mua. Cũng đổ sông đổ biển. Tôi chỉ bán được vài món do hội viên thương hại, nhưng rõ ràng tôi đang làm sai bét nhè. _Sao mình kém cỏi thế không biết?_ 
+_Tháng 12 năm 2013._
 
-Vào một ngày tồi tệ đỉnh điểm, tôi tư vấn dinh dưỡng cho mười chín ca, và chẳng ma nào mua một món. Thật thảm hại. Rồi ca thứ hai mươi bước vào. Chị ta mang túi hiệu, tay đeo nhẫn kim cương chà bá. _Nếu ca này mà không chốt được nữa thì nghỉ bán cho rồi._ Nhưng rồi tôi sực nhớ ra… _Còn đống hàng tồn trị giá 5.000 đô trên kệ kìa—phải tìm cách tống đi thôi!_ 
+Khách vẫn đăng ký phòng tập đều đặn như thường lệ, nhưng chẳng ai ngó ngàng tới thực phẩm bổ sung của tôi. Tôi từng đọc ở đâu đó rằng cứ chất đầy kệ là nhiều người mua hơn. Thế là tôi xếp các hộp sản phẩm thẳng tắp trên kệ. Không ăn thua. Tôi lại đọc được rằng cứ giảng giải cho mọi người về khoa học thú vị đằng sau chúng là họ sẽ mua. Cũng chẳng hiệu quả nốt. Lác đác vài hội viên thân thiết mua ủng hộ vì thương tình, nhưng rõ ràng tôi đang làm sai nghiêm trọng. _Sao mình tệ dữ vậy trời?_
 
-Chúng tôi đi hết buổi tư vấn dinh dưỡng và tôi bắt đầu thấy căng thẳng. Căng đến mức quên luôn cả kịch bản. Thay vì huyên thuyên về khoa học 
+Vào một ngày đặc biệt bết bát, tôi tư vấn dinh dưỡng cho mười chín người và chẳng ai mua lấy một món. Thảm hại thực sự. Rồi ca hẹn thứ hai mươi bước vào. Chị ấy đeo túi xách xịn và chiếc nhẫn kim cương to đùng trên tay. _Nếu không bán nổi cho chị này nữa thì dẹp luôn cho rồi._ Nhưng tôi chợt nhớ… _trên kệ đang nằm $5,000 tiền hàng tồn kho — buộc phải tìm ra cách thôi!_
 
-các thứ, tôi bèn hỏi thẳng: “Chị uống shake (sinh tố) protein vào bữa sáng, chị thích vị sô-cô-la hay va-ni?” 
+Chúng tôi đi qua phần tư vấn dinh dưỡng và tôi bắt đầu run. Run tới mức quên sạch kịch bản. Thay vì thao thao bất tuyệt về mấy thứ khoa học, tôi buột miệng hỏi thẳng: “Bữa sáng chị có một ly protein shake, chị thích vị sô-cô-la hay va-ni?”
 
-“Em thích vị nào nhất?” Chị ta hỏi lại. 
+“Em thích vị nào nhất?” chị ấy hỏi lại.
 
-“Sô-cô-la.” 
+“Sô-cô-la ạ.”
 
-“Tuyệt. Chị lấy một hộp vị đó.” 
+“Tuyệt. Chị lấy một hộp vị đó.”
 
-_Khoan, chuyện gì vừa xảy ra vậy? Mình có nói gì về công dụng hay lợi ích đâu. Mình chỉ hỏi chị ấy thích gì… và chị ấy trả lời!_ Hiểu ý ngay, tôi chuyển sang món tiếp theo. 
+_Khoan, chuyện gì vừa xảy ra thế? Mình chưa hề nói lời nào về lợi ích hay công dụng. Mình chỉ hỏi chị ấy thích gì… và chị ấy chọn luôn!_ Bắt được tín hiệu, tôi chuyển ngay sang món tiếp theo.
 
-“Chị muốn pre-workout (thực phẩm bổ sung trước khi tập) vị kiwi hay chanh dây dâu?”—rồi tôi nhớ lại câu hỏi lúc nãy của chị ấy—“...Chị thích chanh dây dâu.” 
+“Chị muốn loại uống trước tập (`pre-workout`) vị kiwi hay dâu chanh?” — rồi tôi sực nhớ câu hỏi ban nãy của chị ấy — “…Em thích vị dâu chanh.”
 
-Cười tươi, chị bảo: “Tuyệt, chị lấy loại đó.” 
+Chị ấy mỉm cười: “Tuyệt, chị lấy loại đó.”
 
-Tôi vẫn còn nhiều sản phẩm khác, nhưng bán được hai món là kỷ lục rồi và tôi không muốn dọa khách chạy mất dép. Vẫn còn một bước chớp nhoáng: xin tiền. Thế là tôi với lấy hợp đồng hội viên (trên đó đã lưu sẵn thông tin thẻ của chị ấy) và hỏi: “Chị dùng luôn thẻ đang lưu trong hệ thống nhé?” 
+Tôi vẫn còn sản phẩm khác, nhưng bán được hai món đã là kỷ lục rồi và tôi không muốn làm chị ấy hoảng mà đổi ý. Vẫn còn bước thu tiền. Tôi cầm hợp đồng hội viên vốn đã ghi sẵn thông tin thẻ của chị ấy lên và hỏi: “Chị dùng luôn thẻ đang lưu trên hệ thống nhé?”
 
-“Ừ—được em.” 
+“Ừ — được em.”
 
-Sau cuộc trò chuyện đó, tôi chốt liền tù tì hai mươi khách tiếp theo. Cuối ngày, tôi ngẩn ngơ nhìn cái kệ trống hoác. _Hóa ra mình cũng biết bán thực phẩm bổ sung cơ à._ 
+Sau cuộc trò chuyện đó, tôi chốt liền một mạch hai mươi khách tiếp theo. Cuối ngày, tôi đứng nhìn cái kệ trống trơn không tin nổi vào mắt mình. _Mình biết cách bán thực phẩm bổ sung rồi._
 
-**Bài học rút ra:** Tôi tình cờ vớ được hai chiến thuật đã thay đổi hoàn toàn cuộc chơi **upsell** của mình. Thứ nhất, **A/B Upsell**—tôi hỏi _khách thích sản phẩm nào hơn_ thay vì hỏi _họ có muốn mua sản phẩm đó hay không_. Thứ hai, hỏi _khách có muốn dùng thẻ đã lưu trên hệ thống không_ thay vì bắt họ lôi ví ra quẹt lại từ đầu. Đến tận bây giờ tôi vẫn áp dụng cả hai chiêu này. 
+**Bài học rút ra:** Tôi tình cờ va phải hai chiến thuật làm thay đổi hoàn toàn cuộc chơi `upsell` của mình mãi mãi. Thứ nhất, **`A/B Upsell`** — hỏi _họ thích sản phẩm nào hơn_ thay vì hỏi _họ có muốn mua hay không_. Thứ hai, hỏi _họ có muốn dùng thẻ lưu sẵn (`Card On File`) không_ thay vì bắt họ rút thẻ ra lại. Tới tận hôm nay tôi vẫn dùng cả hai.
 
-_Tháng 8 năm 2014._ 
+_Tháng 8 năm 2014._
 
-Lúc này, tôi chốt đơn ào ào. Nhanh gọn lẹ. Dù không phải những đơn hàng khổng lồ gì, nhưng tôi bán đều đặn. Cứ mỗi tháng tôi lại mở một nhóm thử thách mới. Và đều như vắt chanh, tôi **upsell** thêm được từ 5.000 đến 10.000 đô tiền thực phẩm bổ sung. Quá ngon cho một ngày công! 
+Lúc này tôi chốt đơn lia lịa. Nhanh gọn lẹ. Chưa phải đơn khủng gì, nhưng bán rất đều tay. Mỗi tháng tôi mở một nhóm thử thách mới, và đều như vắt chanh tôi `upsell` được $5,000 đến $10,000 tiền thực phẩm bổ sung. Quá ổn cho một ngày làm việc!
 
-Nhưng có một hôm, gặp ngay một chị khách hỏi lắm không chịu được. Chị ta cứ đòi hỏi tỉ mỉ từng chi tiết. Cách dùng thế nào. Uống bao nhiêu viên. Mấy giờ uống. Lúc nào thì dùng. Lúc đi làm thì sao. Lúc ở nhà thì sao. Lúc ở phòng tập thì sao. Đúng là dai như đỉa đói. Tôi sắp muộn giờ tư vấn ca tiếp theo rồi. Thế là túng quá hóa liều, tôi vớ lấy tờ giấy nháp, viết thẳng hướng dẫn từng bước ra mặt sau. _Tối uống một viên này. Sau bữa trưa uống hai viên này. Tập xong uống ly này. Bla bla bla._ 
+Nhưng có một hôm tôi gặp một chị khách hỏi không ngừng nghỉ. Chị ấy cứ đòi thêm thông tin mãi: uống thế nào, bao nhiêu viên, khi nào, mấy giờ, lúc đi làm thì sao, ở nhà thì sao, ở phòng tập thì sao. Không dứt ra được. Tôi sắp trễ ca tư vấn tiếp theo rồi. Cuối cùng tôi lật mặt sau tờ giấy nháp, ghi thẳng hướng dẫn từng bước: _Tối uống một viên này. Sau bữa trưa uống hai viên này. Tập xong uống ly này. Vân vân._
 
-Tôi rà lại những gì mình vừa viết và hỏi: “Chị hiểu chưa?” 
+Tôi chỉ lại từng dòng vừa ghi rồi hỏi: “Dễ hiểu chứ chị?”
 
-Gật đầu cái rụp. “Cảm ơn em!” Chị ta cầm tờ giấy rồi chuồn thẳng. 
+Chị ấy gật đầu: “Cảm ơn em!” rồi cầm tờ giấy rời đi.
 
-Ca tiếp theo ngồi nghe trọn vẹn từ đầu đến cuối cuộc hội thoại của chúng tôi. Vừa đặt mông xuống ghế, chị ta đã hỏi ngay: “Em viết hướng dẫn cho chị giống như cái cô vừa nãy được không?” Tôi cố kìm một tiếng thở dài—_hỏng bét_. Lại sắp muộn ca tiếp theo _nữa rồi_. 
+Khách hẹn tiếp theo đã nghe lỏm toàn bộ cuộc nói chuyện. Vừa ngồi xuống, chị ấy hỏi ngay: “Em ghi rõ ra cho chị giống chị vừa nãy được không?” Tôi cố nén tiếng thở dài — _nhưng thất bại._ Lại sắp trễ ca sau _nữa rồi._
 
-Nhưng thôi, khách hàng là thượng đế. Lần này, tôi viết thẳng hướng dẫn lên ngay phiếu đặt hàng. Cạnh mỗi sản phẩm, tôi ghi rõ liều lượng và thời điểm uống. Và vì không muốn lịch tư vấn bị lùi lại thêm mười phút nữa, tôi tung đòn **upsell** luôn. 
+Dù vậy tôi vẫn làm theo lời chị ấy. Lần này tôi viết hướng dẫn ngay trên phiếu đặt hàng. Cạnh mỗi sản phẩm, tôi ghi liều lượng và thời điểm dùng. Và vì không muốn lùi lịch hẹn thêm mười lăm phút nữa, tôi vào thẳng bước chốt `upsell`.
 
-“Em ghi hết hướng dẫn vào đây rồi, chị dùng luôn thẻ đang lưu trong hệ thống nhé?” Tôi hỏi. 
+“Em ghi đủ hướng dẫn của chị ở đây rồi, chị dùng luôn thẻ đang lưu trên hệ thống nhé?” tôi hỏi.
 
-“Ừ, được em.” 
+“Ừ, được em.”
 
-_Đỉnh của chóp._ Chị ta vừa mua sạch đống sản phẩm đó… mà tôi còn chẳng thèm chào bán câu nào. _Tôi bảo chị ấy mua._ Và chị ấy làm theo thật. Tựa như phép thuật vậy. 
+_Trời đất ơi._ Chị ấy vừa mua toàn bộ số sản phẩm đó… mà tôi còn chưa hề hỏi chị ấy muốn mua món nào. _Tôi bảo thẳng chị ấy._ Và chị ấy làm theo. Như phép màu.
 
-Từ ngày hôm đó trở đi, tôi cứ thế mà làm, và lợi nhuận 30 ngày của tôi tăng vọt. 
+Từ ngày đó trở đi tôi làm y hệt, và lợi nhuận 30 ngày của tôi phóng vọt lên trời.
 
-**Bài học rút ra:** Tôi nhận ra những hướng dẫn **chi tiết** và **cá nhân hóa** sẽ giúp **upsell** được nhiều người hơn những lời gợi ý chung chung, mơ hồ. Tôi gọi đây là <u>prescription upselling (upsell theo dạng kê đơn).</u> 
+**Bài học rút ra:** Hướng dẫn _chi tiết_ và _cá nhân hóa_ giúp `upsell` nhiều người hơn hẳn những gợi ý chung chung mơ hồ. Tôi gọi đây là **`Prescription Upselling`** (`Upsell` kê đơn).
 
-_Tháng 11 năm 2016._ 
+_Tháng 11 năm 2016._
 
-Lúc này, tôi đang đi "lưu diễn" để set-up phòng tập cho người khác, và tất nhiên là bao gồm cả việc bán thực phẩm bổ sung. Tôi đã bán cho hàng ngàn người. Một ngày gặp 40 đến 50 khách. Cứ hai người. Mỗi 30 phút. Suốt 12 tiếng đồng hồ liền. Chỉ riêng việc cày cuốc bán thực phẩm bổ sung đã đủ bù đắp tiền vé máy bay, khách sạn _và cả_ chi phí quảng cáo. Tôi thành thục đến mức gần như bán sạch bách chẳng còn gì để bán. Hôm nay lại rơi vào một ngày như thế. 
+Tới lúc này tôi đã rong ruổi khắp nơi khai trương phòng tập cho các chủ gym khác — bao gồm cả việc bán thực phẩm bổ sung. Tôi bán cho hàng nghìn người. Mỗi ngày gặp 40 đến 50 khách. Hai người mỗi 30 phút. Suốt 12 tiếng liên tục. Riêng tiền lãi từ những buổi “marathon bán thực phẩm bổ sung” đã đủ trả vé máy bay, khách sạn _và_ chi phí quảng cáo. Tôi bán mát tay tới mức thường xuyên cháy hàng. Hôm đó cũng là một ngày như vậy.
 
-Tôi vừa bán cho một chị khách món hàng cuối cùng trong tổng số bốn sản phẩm khác nhau. Trong tình huống này, thường thì tôi sẽ nhồi nhét bất cứ món gì còn sót lại cho khách tiếp theo. Nhưng chưa kịp mở miệng chào hàng, chị ta đã nhanh nhẩu thốt lên: “Cho em lấy y hệt những món của cô vừa nãy nhé?” _Ối giời ơi._ 
+Tôi vừa bán cho một chị khách hộp cuối cùng của bốn dòng sản phẩm khác nhau. Gặp cảnh này, thường tôi sẽ chào bất cứ món gì còn sót lại cho người kế tiếp. Nhưng tôi chưa kịp mở lời, chị khách sau đã buột miệng: “Cho chị lấy y hệt bộ của chị vừa nãy được không?” _Ôi thôi rồi._
 
-Tôi đáp: “Em xin lỗi, vừa hết sạch hàng mất rồi. Nhưng nói thật nhé, chị có thể qua cửa hàng sát góc phố mua loại gần giống thế, rẻ hơn khoảng 20 đô. Không xịn bằng, nhưng dùng tạm tháng đầu thì vẫn ổn. Chị thấy sao?” 
+Tôi đáp: “Xin lỗi chị, em vừa hết sạch món đó rồi. Nhưng nói thật, chị ghé cửa hàng cuối phố mua loại gần giống vậy rẻ hơn khoảng $20 đấy. Không tốt bằng, nhưng dùng tạm tháng đầu vẫn ổn. Được chứ chị?”
 
-“Cảm ơn em đã mách nước nhé.” Trông chị ta có vẻ rất biết ơn. Cảm giác thật Yomost. Thế là tôi tiếp tục màn... **unsell** (bán ngược/khuyên không mua). 
+“Cảm ơn em nhiều lắm vì đã chỉ giúp chị.” Trông chị ấy biết ơn ra mặt. Cảm giác đó dễ chịu thật. Thế là tôi tiếp tục _gỡ bán_ (`unselling`).
 
-“Chị không có ý định tăng cân đúng không?” Tôi đùa. 
+“Món thứ hai này cũng y vậy. Không xịn bằng, nhưng đủ cho chị dùng hết tháng đầu.” Chị ấy vui hẳn lên. Lúc này tôi không dừng lại được nữa — tôi bắt đầu gạch bỏ luôn cả những thứ _đằng nào tôi cũng chẳng định bán cho chị ấy._
 
-“Trời ơi, dẹp ngay ý định đó đi em!” chị ta cười lớn. 
+“Chị đâu có định tăng cân đúng không?” tôi đùa.
 
-“Ok tuyệt vời. Thế thì chị không cần món này đâu,” tôi gạch phăng hộp sữa tăng cân đi. “À, mà chắc chị cũng không cần tăng cường testosterone chứ nhỉ?” 
+“Trời ơi không đời nào!” chị ấy bật cười.
 
-“Không haha. Chắc là không,” chị ta đáp. 
+“Tuyệt. Vậy chị không cần món này đâu,” tôi gạch chéo dòng sữa tăng cân. “À, chị cũng đâu định tăng testosterone đúng không?”
 
-“Tuyệt. Món này cũng dẹp luôn nhé.” Tôi lại gạch tiếp. Sau đó, tôi bắt đầu gợi ý dựa trên những gì tôi thực sự còn. “Rồi. Vậy là chị sẽ cần uống hai viên này… ba viên này…” cứ thế tôi tư vấn tiếp. Chị ta cực kỳ thích thú _và chốt đơn không cần suy nghĩ_. 
+“Không haha. Chắc chắn là không rồi,” chị ấy nói.
 
-**Bài học rút ra:** Tôi đã chủ động gạch bỏ những thứ mà khách không cần. Chính điều này đã tạo ra đủ thiện cảm (goodwill) để tôi **upsell** những thứ họ _thực sự cần_. Về sau, tôi thậm chí còn giữ lại vài sản phẩm... _chỉ để gạch bỏ chúng đi!_ Tôi gọi tiến trình này là <u>unselling (bán ngược).</u>
+“Tuyệt. Vậy món này chị cũng chẳng cần.” Tôi gạch bỏ tiếp. Rồi tôi bắt đầu gợi ý từ những món mình còn trên kệ: “Ok, vậy chị sẽ cần uống hai viên này… ba viên này…” và cứ thế tiếp tục. Chị ấy mê tít _và mua ngay không chút do dự_.
 
-### **Mô tả**
+**Bài học rút ra:** Tôi chủ động gạch bỏ những thứ khách không cần, từ đó xây dựng đủ thiện cảm để `upsell` đúng những thứ họ _thực sự cần_. Về sau, tôi thậm chí giữ lại vài sản phẩm trên menu _chỉ để gạch chéo chúng đi!_ Tôi gọi quy trình này là **`Unselling`** (Gỡ bán).
 
-Trong chiến lược Bán chéo theo thực đơn (Menu Upsell), bạn sẽ chỉ cho khách hàng thấy những lựa chọn nào họ **không** cần. Sau đó, bạn nói cho họ biết họ thực sự cần gì, sở thích của họ là gì, **và** làm thế nào để tận dụng tối đa giá trị từ đó. Menu Upsell kết hợp tối đa bốn chiến thuật: Gỡ bán (Unselling), Bán theo toa (Prescription Upselling), Bán theo lựa chọn A/B (A/B Upselling), và Dùng thẻ lưu sẵn (Card On File).
+### **Mô Tả**
 
-Đầu tiên, tôi gỡ bỏ những thứ khách hàng không cần.
+Trong **`Menu Upsell`**, bạn nói cho khách hàng biết những lựa chọn nào họ không cần; sau đó cho họ biết thứ họ thực sự cần, hỏi sở thích của họ, _và_ chỉ cách dùng để nhận tối đa giá trị. `Menu Upsells` kết hợp tối đa bốn chiến thuật: **Gỡ bán (`Unselling`)**, **`Upsell` kê đơn (`Prescription Upselling`)**, **`A/B Upselling`**, và **Thẻ lưu sẵn (`Card On File`)**.
 
-Thứ hai, tôi "kê đơn" những gì họ thực sự cần.
+1. Đầu tiên, tôi gỡ bỏ những thứ khách không cần (`Unsell`).
+2. Thứ hai, tôi kê đơn những thứ họ thực sự cần (`Prescribe`).
+3. Thứ ba, tôi hỏi sở thích của họ giữa **A và B**.
+4. Cuối cùng, tôi giúp việc thanh toán dễ dàng bằng cách hỏi họ có muốn dùng **thẻ lưu sẵn (`Card On File`)** không.
 
-Thứ ba, tôi hỏi về sở thích giữa <u>A và B.</u>
+- **Gỡ bán (`Unselling`).** Bạn chỉ rõ khách không cần thứ gì để làm nổi bật thứ họ thực sự cần. Thay vì hỏi **_liệu_** họ có muốn mua không, bạn giải thích **_thứ họ không cần_** để **_khiến họ hào hứng với thứ họ cần._** Món gỡ bỏ thay đổi tùy nhu cầu từng khách. Khi vài lựa chọn phù hợp nhất, cứ gạch chéo phần còn lại. Sau khi chỉ ra thứ họ không cần…
+- **`Upsell` kê đơn (`Prescription Upsell`).** Ta nói rõ thứ họ cần. Chiến thuật này rất hợp khi đưa nhiều lựa chọn gây rối và bạn chỉ có đúng một giải pháp tối ưu cho vấn đề đó. `Prescription Upselling` có hai thành phần quan trọng: một là giải thích nó kết hợp thế nào với những `Offer` họ vừa mua; hai là cá nhân hóa và chỉ dẫn chi tiết cách dùng để đạt giá trị cao nhất. Thay vì hỏi **_liệu_** họ muốn mua không, bạn hướng dẫn **_cách sử dụng_** như thể họ đã mua rồi. Một lần nữa, ta bỏ lựa chọn “không mua” để giảm xác suất từ chối. Và khi tôi đã chỉ rõ họ sẽ dùng mọi thứ ra sao…
+- **`A/B Upsell`.** Ta hỏi sở thích của họ. `A/B Upsells` áp dụng khi _có nhiều `Offer` cùng giải quyết một vấn đề_. Thay vì hỏi khách có muốn mua sản phẩm hay không (có/không), ta hỏi họ **_thích loại nào hơn:_** A hay B. Chọn bên nào cũng dẫn tới một `upsell`. Về bản chất, khi bạn cho người ta lựa chọn không mua, một số sẽ không mua. Nên tôi đổi thành lựa chọn mua một trong hai thứ tương tự nhau. Khi họ đã biết mình lấy món nào và dùng ra sao, tôi gợi ý cách trả tiền nhẹ nhàng nhất…
+- **Thẻ lưu sẵn (`Card On File`).** Trái anh đào đặt trên đỉnh toàn bộ quy trình `upsell` này. Tôi hỏi đúng một câu: “Bạn dùng luôn thẻ đang lưu trên hệ thống nhé?” Thay vì hỏi **_liệu_** họ có muốn trả tiền không, bạn **_nhắc lại_** phương thức thanh toán họ đã dùng sẵn. Điều này giúp nhiều người mua hơn vì giảm hàng loạt “chi phí ẩn” của việc mua sắm: nghĩ xem quẹt thẻ nào, rút ví lấy thẻ, nhớ lại mấy lần tiêu tiền hớ trong quá khứ, sự phiền phức khi đang vội… và còn bao nhiêu rào cản ngầm khác. Chỉ cần nhớ: bạn làm việc mua hàng càng dễ, càng nhiều người mua.
 
-Cuối cùng, tôi chốt đơn siêu dễ bằng cách hỏi xem họ có muốn dùng <u>thẻ đã lưu trong hệ thống hay không.</u>
+**Tôi mất mười năm mới học được điều này. Mong bạn nhận trọn giá trị đó trong mười phút.**
 
-_Gỡ bán (Unselling)._ Bạn thực hiện việc này bằng cách chỉ cho khách hàng thấy những thứ họ không cần để làm nổi bật những thứ họ thực sự cần. Thay vì hỏi xem họ **_<u>có muốn mua</u>_** hay không, bạn giải thích **_<u>thứ gì họ không cần</u>_** như một cách để **_<u>khiến họ hào hứng với những gì họ thực sự nên mua.</u>_** Gỡ bán sẽ linh hoạt tùy theo nhu cầu của từng khách hàng. Khi một vài lựa chọn tỏ ra hiệu quả nhất, bạn có thể loại bỏ phần còn lại. Sau khi nói cho họ biết những gì họ <u>không cần…</u>
+### **Ví Dụ**
 
-_Bán theo toa (Prescription Upsell)._ Chúng ta chỉ cho họ biết họ thực sự cần gì. Chiến thuật này phát huy tác dụng cực tốt khi việc đưa ra quá nhiều lựa chọn trở nên bất tiện và bạn chỉ có đúng một giải pháp duy nhất để giải quyết vấn đề. Bán theo toa gồm hai yếu tố cốt lõi. Đầu tiên, bạn phải giải thích nó tích hợp như thế nào với những gói họ đã mua. Thứ hai, bạn cá nhân hóa và hướng dẫn chi tiết cách tối đa hóa giá trị của nó. Ở đây, thay vì hỏi xem họ **_<u>có muốn mua</u>_** hay không, bạn giải thích **_<u>cách sử dụng</u>_** như thể họ đã sở hữu nó rồi. Một lần nữa, chúng ta loại bỏ lựa chọn "không mua" để triệt tiêu tỷ lệ từ chối. Và một khi tôi đã hướng dẫn họ tường tận cách sử dụng mọi thứ…
+#### **Chuyên Viên Trị Liệu Massage**
 
-_Bán theo lựa chọn A/B (A/B Upsell)._ Chúng ta hỏi về sở thích của họ. Chiến thuật này áp dụng hoàn hảo cho các **_nhiều sản phẩm cùng giải quyết một vấn đề_**. Bạn tạo ra các lựa chọn A/B bằng cách hỏi xem họ thích phương án nào hơn. Thay vì đặt câu hỏi đóng (có/không) xem khách hàng có muốn mua sản phẩm hay không, chúng ta hỏi họ **_<u>thích sản phẩm nào hơn:</u>_** A hay B. Dù chọn phương án nào thì bạn vẫn chốt được upsell. Cơ bản là thế này: khi bạn cho người ta quyền "không mua", chắc chắn sẽ có người không mua. Thế nên, tôi đổi quyền lựa chọn thành việc "chọn mua giữa hai thứ tương tự nhau". Một khi họ đã biết mình mua gì và dùng nó ra sao, tôi sẽ đề xuất cách thanh toán nhanh gọn nhất…
+- **`Unsell`:** Bên em có massage hệ bạch huyết, nhưng chị đâu đang mang thai hay vừa phẫu thuật xong đúng không ạ? Vậy mình gạch gói đó đi nhé.
+- **`Prescribe`:** Vì vai chị đang đau, bên em sẽ chườm nóng trước, ấn mở các điểm co thắt (`trigger points`), rồi kết thúc bằng vài động tác giãn cơ động.
+- **`A/B`:** Chị muốn làm trước giờ đi làm hay trên đường về nhà tiện hơn ạ?
+- **`Card On File`:** Chị dùng luôn thẻ đang lưu trên hệ thống nhé?
 
-_Dùng thẻ lưu sẵn (Card On File)._ Đây là lớp kem phủ hoàn hảo trên đỉnh chiếc bánh ngọt ngào này. Tôi nói thẳng thừng: “Anh/chị có muốn dùng luôn thẻ đã lưu trong hệ thống không?”. Ở đây, thay vì hỏi xem họ **_<u>có muốn thanh toán</u>_** hay không, bạn đang **_<u>nhắc đến</u>_** phương thức thanh toán họ đã sẵn có. Cách này giúp chốt đơn nhiều hơn vì nó đánh bay những “chi phí ẩn” trong tâm lý mua hàng: Phải chọn dùng thẻ nào? Phải lục ví lấy thẻ ra? Phải nhớ lại những cú mua sắm hớ hênh trong quá khứ? Hay thậm chí là sự phiền toái khi phải mua đồ trong lúc vội vàng… và tỉ thứ linh tinh khác. Chỉ cần nhớ rằng: bạn càng làm cho việc mua sắm trở nên dễ dàng bao nhiêu, càng có nhiều người mua bấy nhiêu.
+#### **Thức Ăn Cho Chó**
 
-<u>Tôi mất mười năm mới đúc kết được điều này. Chúc bạn thu về giá trị tương đương chỉ trong mười phút đọc.</u>
+- **`Unsell`:** Anh không cần bao nhỏ này hay dòng cho chó con đâu — chó nhà anh to thế cơ mà! Anh cũng chẳng cần lọ vitamin này vì trong thức ăn có sẵn hết rồi.
+- **`Prescribe`:** Anh sẽ cần cho bé nhai một viên bổ khớp này vào mỗi bữa ăn. Và cứ mỗi 90 ngày, cho bé uống một viên phòng giun tim này. À, nhớ đưa bé quay lại vào tháng sau nhé — để em đặt lịch ngay bây giờ luôn cho anh.
+- **`A/B`:** Chó nhà anh thích vị bò hay vị gà hơn ạ?
+- **`Card On File`:** Anh dùng luôn thẻ đang lưu trên hệ thống nhé?
 
-### **Ví dụ**
+#### **Sản Phẩm Số (`Digital Product`)**
 
-#### <u>Chuyên viên Massage</u>
+- **`Unsell`:** Bạn chưa cần mua hết cả tám khóa học đâu. Bạn chỉ cần xử lý X, Y và Z thôi. Thế này nhé: tôi gửi tặng bạn vài tài liệu miễn phí giải quyết gọn X và Y. Rồi bạn chỉ cần đúng một khóa cho vấn đề Z…
+- **`Prescribe`:** Nhưng để xử lý dứt điểm Z, bạn chắc chắn nên học khóa này theo _đúng lộ trình_ này. Bạn dành ra một tiếng mỗi ngày được chứ? Ok — tuyệt. Cách này sẽ ngăn mọi rắc rối Z khác phát sinh về sau.
+- **`A/B`:** Bạn thích được hỗ trợ qua tin nhắn trực tiếp hay điện thoại hơn? Tuyệt. Bạn muốn bắt đầu ngay hôm nay hay thứ Hai?
+- **`Card On File`:** Quá chuẩn. Bạn dùng luôn thẻ đang lưu trên hệ thống nhé?
 
-- _<u>Gỡ bán (Unsell):</u>_ Bên em có dịch vụ massage bạch huyết, nhưng hiện tại chị không mang bầu hay vừa mới phẫu thuật xong đúng không ạ? Vậy mình loại bỏ lựa chọn này nhé. _<u>Kê đơn (Prescribe):</u>_ Vì vai của chị đang bị đau nên đầu tiên tụi em sẽ chườm ấm, sau đó tác động vào các điểm kích hoạt (trigger points), và cuối cùng là các bài tập giãn cơ động.
+> **Mẹo chuyên gia:** Áp dụng tinh thần `Card On File` cho lần mua đầu tiên — _“Bạn muốn dùng thẻ nào?”_
 
-- _<u>A/B:</u>_ Vậy chị làm trước giờ đi làm hay trên đường đi làm về tiện hơn ạ? _<u>Card On File:</u>_ Em quẹt luôn thẻ đã lưu nhé chị?
+### **Lưu Ý Quan Trọng**
 
-#### <u>Thức ăn cho Chó</u>
+**Biến Mọi Thứ Thành Lựa Chọn `A/B`.** Bạn có thể biến _bất cứ thứ gì_ thành một `Offer` dạng A/B. Vài gợi ý nhanh: số lượng (một lọ hay hai lọ?), ngày bắt đầu (ngày mai hay thứ Hai?), hình thức thanh toán (tiền mặt hay thẻ?), hương vị (sô-cô-la hay va-ni?), khung giờ (sáng hay chiều?), định dạng (đọc hay nghe?), tốc độ giao hàng (tiêu chuẩn hay qua đêm?), kích cỡ (nhỏ hay vừa?), màu sắc (đen hay trắng?), chất liệu (giấy hay nhựa?), nhân sự phụ trách (John hay Sara?), kênh liên lạc (gọi hay nhắn tin?). Chỉ cần chút sáng tạo, _bất cứ thứ gì_ cũng thành `A/B Upsell` được.
 
-- _<u>Gỡ bán (Unsell):</u>_ Anh không cần mua túi nhỏ này hay dòng cho cún con đâu _—_ cún nhà anh lớn xác thế cơ mà! Anh cũng chẳng cần mua vitamin này nọ làm gì vì trong thức ăn đã có sẵn rồi.
+**Khi Đưa Lựa Chọn `A/B`, Hãy Kèm Một Cú Đẩy Nhẹ (`Nudge`).** Nếu khách hàng chưa rành sản phẩm/dịch vụ của bạn, hãy gợi ý nhẹ cho họ: _“Món này tôi thích nhất”_, _“X thường là lựa chọn an toàn”_, _“rất nhiều người mê loại này”_, _“lớp thứ Ba vắng hơn một chút nếu bạn thích yên tĩnh”_, hoặc _“Amy kèm học sinh cấp ba cực mát tay”_. Những câu ngắn gọn đó giúp chốt đơn trôi chảy hơn hẳn. *(Gợi ý: muốn đẩy món nào đi nhanh hơn, cứ nghiêng gợi ý về món đó.)*
 
-- _<u>Prescribe:</u>_ Anh sẽ cần bổ sung cho cún nhà mình một viên nhai hỗ trợ khớp này trong mỗi bữa ăn. Cứ mỗi 90 ngày, cho cún uống thêm một viên tẩy giun tim này nhé. À, nhớ đưa bé quay lại đây vào tháng tới đấy. Để em đặt lịch trước cho anh luôn nha.
+**Nếu Đã Cháy Hàng, Cứ Thu Tiền Trước Và Hẹn Giao Sau.** Về sau tôi học được rằng mình cứ bán bình thường, đặt hàng về rồi thống nhất rõ ngày khách nhận được. Nhờ vậy tôi bán được danh mục đa dạng hơn nhiều mà chẳng cần ôm tồn kho. Nếu hết hàng, hãy cân nhắc thu tiền trước và hẹn lại lịch giao. Bạn sẽ bất ngờ vì độ hiệu quả của nó đấy.
 
-- _<u>A/B:</u>_ Thế cún nhà anh thích vị bò hay vị gà hơn ạ?
+**Nhân Viên Rất Thích `Unselling`.** Nhân viên thường _thích_ cảm giác giúp khách “lách hệ thống” để có lợi nhất. _Cứ để họ làm._ Hãy khuyến khích nhân viên chủ động giúp khách tối ưu theo cách có chủ đích. Nhân viên nắm rõ thông tin nội bộ, nên hãy cho phép họ chỉ khách cách lấy được nhiều giá trị nhất từ những gì bạn bán. Tất cả cùng thắng.
 
-- _<u>Card On File:</u>_ Em dùng luôn thẻ đã lưu nhé anh?
+_(Xem sơ đồ “Chiêu `The Economist`” dưới đây để thấy minh họa trực quan.)_
 
-#### <u>Sản phẩm Số (Digital Product)</u>
+### **Nếu Bạn Có Hai Lựa Chọn Và Muốn Khách Mua Cả Hai**
 
-- _<u>Gỡ bán (Unsell):</u>_ Bạn chưa cần phải mua cả 8 khóa học đâu. Bạn chỉ cần giải quyết các vấn đề X, Y và Z trước mắt thôi. Nói thế này nhé, tôi sẽ gửi cho bạn một vài tài liệu miễn phí để giải quyết gọn ghẽ vấn đề X và Y. Sau đó, bạn chỉ cần đúng một khóa học duy nhất cho vấn đề Z là đủ…
+![Sơ đồ The Economist Play: thêm lựa chọn mồi nhử thứ 3 cùng mức giá để khách chọn gói kết hợp A+B](../../assets/images/100m-money-models/03-02-02.png)
 
-- _<u>Prescribe:</u>_ Nhưng để giải quyết dứt điểm Z, chắc chắn bạn sẽ muốn học khóa học này theo _đúng phương pháp_ này. Bạn có thể dành ra 1 tiếng mỗi ngày cho nó chứ? Okay _—_ tuyệt vời. Cách này sẽ chặn đứng mọi rắc rối liên quan đến Z có thể mọc lên trong tương lai.
+Cuối thập niên 1990, tạp chí _The Economist_ bắt đầu mở gói đọc bản điện tử vì ngày càng nhiều người đọc tin trên mạng. Nhưng họ vẫn muốn giữ mảng báo in vốn rất lời. Nghĩ rằng người đọc sẽ mua cả hai, _The Economist_ đưa ra bảng giá:
 
-- _<u>A/B:</u>_ Bạn muốn nhận hỗ trợ qua tin nhắn trực tiếp (DM) hay qua điện thoại? Okay, tuyệt. Thế bạn muốn bắt đầu từ hôm nay hay thứ Hai tới? _<u>Card On File:</u>_ Quá đẹp. Dùng luôn thẻ đã lưu nhé bạn?
+- **A — Bản điện tử (`Digital`):** $59/năm
+- **B — Bản điện tử + Báo in (`Digital + Print`):** $125/năm
 
-**Mẹo chuyên gia:** Áp dụng “Card On File” ngay cho giao dịch đầu tiên — _Anh/chị muốn dùng thẻ nào để thanh toán ạ?_
+**Kết quả:** Doanh số báo in _lao dốc_ vì khách đổ xô chọn gói rẻ hơn. Hỏng rồi.
 
-### **Lưu ý quan trọng:**
+Để sửa sai, họ thêm một lựa chọn mồi nhử _có cùng mức giá_ với gói gộp:
 
-**Biến bất cứ thứ gì thành lựa chọn A/B.** Bạn có thể biến _<u>bất kỳ thứ gì</u>_ thành một offer A/B. Gợi ý vài thứ cho bạn nhé… Số lượng (lấy một chai hay hai chai?), Ngày bắt đầu (bắt đầu từ ngày mai hay thứ Hai?), Hình thức thanh toán (tiền mặt hay thẻ?), Hương vị (chocolate hay vani?), Khung giờ (sáng hay chiều?), Định dạng tiếp thu (đọc hay nghe?), Tốc độ giao hàng (tiêu chuẩn hay giao nhanh hỏa tốc?), Kích thước (nhỏ hay vừa?), Màu sắc (đen hay trắng?), Chất liệu (giấy hay nhựa?), Nhân sự phụ trách (John hay Sara?), Kênh liên lạc (gọi điện hay nhắn tin?). Chỉ cần chút sáng tạo, bạn có thể biến _<u>mọi thứ</u>_ thành một chiến thuật A/B upsell.
+- **A — Bản điện tử (`Digital`):** $59/năm
+- **_B — Chỉ Báo in (`Print`): $125/năm_**
+- **C — Bản điện tử + Báo in (`Digital + Print`):** $125/năm
 
-**Đã tung offer A/B, nhớ "thêm chút mồi chài" (Nudge).** Nếu khách hàng chưa có nhiều kinh nghiệm với sản phẩm hoặc dịch vụ của bạn, hãy mớm lời cho họ. _“Đây là món tôi thích nhất”_ hoặc _“Lựa chọn X thường là phương án an toàn”_ hoặc _“Rất nhiều khách hàng mê món này”_ hoặc _“Buổi học ngày Thứ Ba lớp thường ít đông hơn, nếu anh/chị thích sự yên tĩnh”_ hoặc _“Bạn Amy làm việc với học sinh cấp 3 cực kỳ mát tay”_. Những câu chêm này thực sự gia tăng tốc độ chốt đơn đáng kể. (Gợi ý: Nếu bạn muốn đẩy mạnh tiêu thụ một sản phẩm cụ thể nào đó, hãy "mồi chài" sản phẩm đó nhiều hơn).
+**Kết quả:** Khách hàng chuyển sang chọn phương án **C — Điện tử + Báo in** với giá $125/năm.
 
-**Hết hàng ư? Cứ nhận tiền trước, hẹn giao hàng sau.** Sau này tôi nhận ra rằng mình hoàn toàn có thể bán hàng, đặt đơn, và thỏa thuận trước với khách về thời gian giao hàng. Chiêu này giúp tôi bán được đa dạng sản phẩm hơn rất nhiều vì tôi chẳng cần phải ôm hàng tồn kho. Nếu lỡ hết hàng, hãy cứ tính tiền trước và điều chỉnh kỳ vọng về thời gian giao hàng với khách. Bạn sẽ phải ngạc nhiên vì cách này hiệu quả đến mức nào đấy.
+**Tóm lại:** Hãy trình bày ba lựa chọn: A, B và C (Cả hai)… nhưng đặt giá của (C) bằng đúng giá của lựa chọn đắt hơn (B). Miễn là bạn định giá sao cho giữ vững biên lợi nhuận, bạn vừa giúp khách dễ quyết định _vừa bán được cả hai_.
 
-**Nhân viên cực kỳ khoái việc Gỡ bán (Unselling).** Nhân viên thường _rất thích_ cảm giác giúp khách hàng “hack hệ thống”. _Hãy để họ làm điều đó._ Khuyến khích nhân viên chủ động giúp khách hàng tối ưu hóa chi phí và lợi ích một cách thông minh. Nhân viên của bạn nắm rõ "bí kíp" bên trong, vì vậy hãy để họ chỉ cho khách cách vắt kiệt giá trị từ những gì bạn đang cung cấp. Tất cả cùng thắng.
+### **Tóm Tắt Ý Chính**
 
-**_Xem phần “Mô hình của tạp chí The Economist” dưới đây để có hình dung trực quan nhất._**
+`Menu Upsells` phát huy mạnh nhất khi bạn có nhiều `Offer` khác nhau. `Menu Upsells` kết hợp tối đa bốn chiến thuật:
 
-### **Khi Bạn Có Hai Lựa Chọn Và Muốn Khách Hàng Mua Cả Hai** 
+- **`Unselling` (Gỡ bán):** Nói cho khách biết thứ họ không cần.
+- **`Prescribing` (Kê đơn):** Chỉ rõ thứ họ thực sự cần và cách dùng.
+- **`A/B Offer`:** Hỏi họ thích phương án A hay B hơn.
+- **`Card On File`:** Giúp việc mua cực dễ bằng cách hỏi họ có muốn dùng thẻ lưu sẵn trên hệ thống không.
+- Gỡ bỏ những món biên lợi nhuận thấp khi phù hợp sẽ thúc đẩy khách mua các `upsell` có biên lợi nhuận cao hơn.
+- Khuyến khích nhân viên chủ động `unsell` và giúp khách “tối ưu hệ thống” có chủ đích; đẩy nhẹ khách mới về phía lựa chọn hợp lý nhất cho họ.
 
-Vào cuối những năm 1990, tạp chí _The Economist_ bắt đầu cung cấp gói đăng ký kỹ thuật số vì ngày càng nhiều người đọc tin tức trực tuyến. Nhưng họ cũng muốn giữ lại mảng báo in đang đem lại lợi nhuận cao. Do đó, với suy nghĩ khách hàng sẽ mua cả hai, _The Economist_ đã tung ra bảng giá sau: 
+#### **QUÀ TẶNG MIỄN PHÍ: Xem Đào Tạo `Menu Upsell`**
 
-A - Gói Kỹ thuật số (Digital): $59/năm 
+Tôi hiếm khi ra lệnh. Nhưng hãy làm đi. Xem video này đi. Tôi có thể dạy cả một lớp masterclass chỉ riêng về chiêu `upsell` này — nó đã kiếm cho tôi hàng triệu đô-la. Vậy thôi. Truy cập **acquisition.com/training/money**. Miễn phí 100%, và bạn sẽ không hối tiếc đâu. Quét mã QR dưới đây để vào nhanh.
 
-B - Gói Kỹ thuật số + Báo in (Digital + Print): $125/năm 
-
-Kết quả: Doanh số báo in _rơi tự do_ khi khách hàng đổ xô chọn phương án rẻ hơn. Ôi thôi xong. 
-
-Để cứu vãn tình hình, họ thêm một lựa chọn đánh lạc hướng (decoy option) _có cùng mức giá_ với gói kết hợp: 
-A - Gói Kỹ thuật số: $59/năm 
-
-**_B - Gói Báo in (Print): $125/năm_** 
-
-C - Gói Kỹ thuật số + Báo in: $125/năm 
-
-Kết quả: Lúc này, khách hàng lại chọn phương án C - Digital + Print với giá $125/năm. **Điểm mấu chốt:** Hãy đưa ra ba lựa chọn. Lựa chọn A, Lựa chọn B và Lựa chọn C (Cả hai)... nhưng hãy để giá của (C) bằng với gói đắt hơn (B). Miễn là bạn định giá để vừa bảo vệ được biên lợi nhuận _vừa bán được cả hai_, bạn sẽ khiến việc ra quyết định của khách hàng trở nên dễ dàng. 
-
-### **Tóm Tắt Ý Chính** 
-
-Menu Upsells (Upsell theo dạng thực đơn) phát huy hiệu quả tốt nhất khi bạn có nhiều offer sẵn có. Menu Upsells kết hợp tối đa bốn chiến thuật: 
-
-   - <u>Unselling (Khuyên không mua): Nói cho khách hàng biết họ không cần thứ gì. Prescribing (Kê đơn): Cho họ biết thứ họ thực sự cần là gì.</u> 
-
-   - <u>A/B Offer (Chào giá A/B): Hỏi xem họ thích phương án nào hơn.</u> 
-
-   - Cuối cùng, tôi giúp việc mua hàng trở nên dễ dàng bằng cách hỏi xem họ có muốn dùng <u>Card On File (Thẻ đã lưu trong hệ thống) hay không.</u> 
-
-- Unselling những món có biên lợi nhuận thấp ở những thời điểm phù hợp sẽ kích thích khách hàng chốt các gói upsell có biên lợi nhuận cao hơn. 
-
-- Khuyến khích nhân viên chủ động unsell và "lách hệ thống" một cách có chủ đích. Dắt tay khách hàng mới hướng đến lựa chọn thực sự phù hợp với họ. 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Xem Khóa Đào Tạo Về Menu Upsell** 
-
-Tôi hiếm khi ra lệnh. Nhưng hãy làm đi. Hãy xem nó. Tôi có thể dạy một masterclass về chiêu upsell này. Nó đã kiếm cho tôi hàng triệu đô la. Thế thôi. Chỉ cần truy cập acquisition.com/training/money. Vâng, nó hoàn toàn miễn phí. Không, bạn sẽ không phải hối tiếc đâu. Quét mã QR để truy cập nhanh chóng. 
-
+![Mã QR video đào tạo miễn phí Menu Upsell](../../assets/images/100m-money-models/03-02-qr-94.png)

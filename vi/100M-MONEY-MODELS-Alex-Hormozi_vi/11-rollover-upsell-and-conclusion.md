@@ -5,146 +5,143 @@ summary: Mô hình Rollover Upsell, ví dụ và tổng kết Phần III.
 group: 'Phần III: Upsell Offers (Ưu Đãi Bán Gia Tăng)'
 ---
 
-### **Rollover Upsell (Nâng hạng chuyển đổi)**
+### **`Rollover Upsell` (`Upsell` Chuyển Đổi Số Dư)**
 
-_Muốn chuyển số tiền đó sang lần mua tiếp theo luôn chứ?_
+_Chuyển luôn khoản tiền đó sang gói tiếp theo nhé?_
+
+![Hình vẽ tay minh họa Rollover Upsell: khấu trừ đơn trước chia đều trong 12 tháng](../../assets/images/100m-money-models/03-04-01.png)
 
 _Tháng 6 năm 2014._
 
-Trong suốt một năm qua, tôi vẫn đang áp dụng chương trình "Hoàn tiền nếu đạt mục tiêu" (Attraction Offer #1 - Gói ưu đãi thu hút #1) tại phòng gym của mình. Một chương trình thể hình trị giá 600 USD, nơi các hội viên có thể nhận lại toàn bộ tiền nếu họ đạt được mục tiêu đề ra. Nó thực sự bùng nổ. Tôi bán được vô số gói như vậy.
+Suốt một năm trước đó, tôi vẫn chạy `Win Your Money Back Offer` (`Attraction Offer #1`) ở phòng gym của mình — một chương trình tập luyện giá $600 mà hội viên có thể lấy lại toàn bộ tiền _nếu đạt mục tiêu_. Chương trình nổ đơn giòn giã. Tôi bán được vô số suất.
 
-Nhưng ngặt một nỗi, các phòng gym chất lượng luôn cần dòng tiền định kỳ (recurring revenue). _Còn tôi thì chẳng có đồng nào._ Hầu hết những người thắng cuộc đều dùng khoản tiền 600 USD đó để quy đổi thành ba tháng tập luyện tiếp theo. Ổn thôi. Nhưng ngặt nỗi là họ lại bỏ tập ngay trước khi phải móc tiền túi ra thanh toán kỳ đầu tiên. Thế nên về bản chất, tôi đang bán gói “mua sáu tuần tặng ba tháng miễn phí”. Sau đó, họ biến mất. Không ổn chút nào.
+Nhưng có một rắc rối. Phòng gym tốt phải có nhiều doanh thu định kỳ. _Còn tôi thì bằng không._ Đa số người thắng giải dùng $600 đó đổi thành ba tháng hội viên. Cũng ổn thôi. Nhưng rồi họ rời bỏ (`churn`) ngay trước kỳ trả tiền túi đầu tiên. Thế là thực chất tôi đang bán gói “mua 6 tuần tặng 3 tháng miễn phí”, xong họ nghỉ luôn. Chẳng ổn chút nào.
 
-Khoản 600 USD đó là nguồn thu nhập _duy nhất_ của tôi. Thế nên dù tôi lôi kéo được một tá người bước chân qua cửa, doanh thu của tôi vẫn cứ quay về vạch xuất phát bằng không vào mỗi đầu tháng. Quá ư là căng thẳng. Tôi buộc phải tìm ra một cách khác ngon nghẻ hơn để tối đa hóa lợi nhuận.
+Gói $600 kia là nguồn thu _duy nhất_ của tôi. Nên dù kéo cả đống người bước qua cửa, doanh thu mỗi đầu tháng của tôi vẫn quay về con số không tròn trĩnh. Áp lực khủng khiếp. Tôi buộc phải tìm cách tốt hơn để tăng lợi nhuận.
 
-Đó là lúc người bạn Justin của tôi đăng bài khoe cậu ấy đã kéo thêm được _hàng trăm_ hội viên vào dòng doanh thu định kỳ của mình thế nào. Cậu ấy cũng dùng chương trình "Hoàn tiền nếu đạt mục tiêu" để thu hút khách hàng. Nhưng có một điểm khác biệt: khách hàng của tôi thì chuồn mất dép, còn _khách của cậu ấy thì cứ mua đồ liên tục._ Thế là, tôi tự mặt dày sang nhà cậu ấy để thám thính. Cậu ấy hoàn toàn thoải mái với chuyện đó. Tôi đã ở lại đó hai ngày. Cậu ấy và tôi vận hành mọi thứ có chút khác biệt, nhưng chẳng có điểm nào giải thích nổi tại sao cậu ấy lại làm ăn _phất_ hơn tôi nhiều đến thế.
+Đúng lúc đó, cậu bạn Justin của tôi đăng bài khoe vừa cộng _thêm_ một trăm hội viên nữa vào doanh thu định kỳ. Cậu ấy cũng kéo khách bằng `Win Your Money Back Offer`. Nhưng có một điểm khác biệt: khách của tôi bỏ đi, còn _khách của cậu ấy cứ tiếp tục mua thêm mãi._ Thế là tôi tự mời mình sang chỗ cậu ấy “do thám”. Justin thoải mái nhận lời. Tôi ở đó hai ngày. Hai đứa vận hành vài khâu hơi khác nhau, nhưng chẳng có điểm nào đủ giải thích vì sao cậu ấy làm _tốt hơn tôi xa đến vậy_.
 
-“Cậu có nhiều người giành lại được tiền hoàn không?”
+“Bên ông có nhiều người thắng lại tiền không?”
 
-“Có chứ,” cậu ấy đáp.
+“Nhiều chứ,” cậu ấy đáp.
 
-“Thế cậu giải quyết thế nào với quỹ thời gian tập miễn phí khổng lồ phải cắt ra cho họ?” 
-“Thời gian miễn phí á? Ha! Tớ chỉ đơn giản là _chuyển đổi_ số tiền thắng cược đó thành một gói hội viên thời hạn một năm.”
+“Thế ông xoay xở kiểu gì với đống thời gian tập miễn phí phải tặng cho họ?”
 
-“Cái gì?”
+“Thời gian miễn phí á? Ha! Tôi chỉ _chuyển đổi_ (`roll over`) khoản tiền thưởng đó sang gói hội viên một năm thôi.”
 
-“Ừ—bọn tớ phải làm vậy để giãn số tiền đó ra chứ.”
+“Cái gì cơ?”
 
-“Giãn tiền ra là sao? Cậu đang nói cái quái gì thế?”
+“Ừ — phải làm vậy để rải khoản tiền đó ra theo thời gian chứ.”
 
-“Thật á? Bộ cậu... đưa hết tiền mặt cho họ ngay từ đầu luôn hả?” Cậu ấy chẳng đợi tôi trả lời mà nói tiếp. “Bọn tớ chỉ trừ thẳng năm mươi đô mỗi tháng trong suốt một năm.”
+“Rải tiền ra? Ông nói cái gì thế?”
 
-“Nghĩa là dù họ đã thắng tiền hoàn, _họ vẫn phải bắt đầu trả tiền ngay lập tức á?”_
+“Nói thật đấy à? Đừng bảo là… ông tặng hết ngay từ đầu nhé?” Chẳng đợi tôi trả lời, cậu ấy nói tiếp: “Bên tôi chỉ giảm $50 mỗi tháng suốt một năm thôi.”
 
-“Đương nhiên rồi. Tớ đời nào lại để khách hàng không chịu trả phí. Làm gì có thể loại kinh doanh nào mà lại không có khách hàng trả tiền cơ chứ??” Cậu ấy cười lớn. “Họ vẫn nhận lại tiền mà... chỉ là quá trình đó kéo dài một năm thôi.”
+“Tức là dù họ đã thắng lại tiền, _họ vẫn bắt đầu trả phí ngay lập tức á?_”
 
-Bùm. Ra là thế mảnh ghép còn thiếu trong Mô hình Kiếm Tiền (Money Model) của tôi đây rồi.
+“Tất nhiên rồi. Tôi đâu muốn khách không trả tiền. Doanh nghiệp kiểu gì mà lại không có khách hàng trả tiền chứ??” Cậu ấy bật cười. “Họ vẫn lấy lại đủ tiền của mình… chỉ là rải ra trong một năm thôi.”
+
+Bùm. Chính là nó. Mắt xích còn thiếu trong `Money Model` của tôi đây rồi.
 
 ***
 
-Chính _chiêu thức duy nhất_ này — Rollover Upsell — đã thay đổi cuộc đời tôi, cuộc đời của hàng ngàn chủ phòng gym khác, và cả khách hàng của chúng tôi nữa. Rollover Upsell đã thay đổi _tất cả_.
+Chỉ _một_ chiêu này thôi — **`Rollover Upsell`** — đã thay đổi cuộc đời tôi, cuộc đời hàng nghìn chủ phòng gym và cả khách hàng của chúng tôi. `Rollover Upsell` thay đổi _tất cả_.
 
-Giờ đây, thay vì ngồi _hy vọng_ khách hàng sẽ chịu chi tiền lần nữa, tôi tự động chuyển đổi chi phí của món hàng họ vừa mua _sang sản phẩm tiếp theo._ Và khi kết hợp với các gói sản phẩm đắt tiền hơn, nó sẽ phóng vù vù mức lợi nhuận trong 30 ngày lên đỉnh điểm.
+Giờ đây, thay vì ngồi _hy vọng_ khách chịu chi tiền lần nữa, tôi chuyển thẳng chi phí của món họ vừa mua _sang gói tiếp theo._ Và khi ghép với những `Offer` đắt hơn, nó đẩy lợi nhuận 30 ngày tăng vọt.
 
-Và mặc dù tôi học được chiêu Rollover Upsell theo cách đó, bạn không nhất thiết phải có một gói ưu đãi thu hút kiểu Hoàn Tiền mới dùng được nó. Bạn hoàn toàn có thể áp dụng <u>Rollover Upsell</u> cho _<u>bất kỳ ai, với bất kỳ thứ gì</u>_<u>.</u> (Thậm chí là cả những món đồ mà khách đã mua ở các cơ sở kinh doanh khác... mwahaha).
+Dù tôi học được `Rollover Upsell` từ bối cảnh đó, bạn chẳng cần chạy `Win Your Money Back` mới dùng được nó. Bạn có thể **`Rollover Upsell` cho _bất kỳ ai, với bất kỳ thứ gì_.** (Thậm chí là cả những món họ từng mua ở chỗ khác… mwahaha).
 
-### **Mô tả**
+### **Mô Tả**
 
-Upsell Chuyển đổi (Rollover Upsells) cho phép cộng dồn một phần hoặc toàn bộ số tiền khách hàng đã thanh toán trước đó vào **Core Offer** (Gói sản phẩm cốt lõi) tiếp theo. Theo kinh nghiệm của tôi, cách này giúp tỷ lệ chốt đơn tăng lên *vượt trội*. Ngay khi xác định được hạn mức cộng dồn, tôi sẽ giải quyết 3 bài toán: *ai* là người được nhận upsell, *sản phẩm* nào để upsell, và *cách thức* chuyển đổi khoản tiền đó ra sao.
+**`Rollover Upsells`** khấu trừ một phần hoặc toàn bộ các giao dịch trước đó của khách hàng sang `Offer` tiếp theo của bạn. Theo kinh nghiệm của tôi, chiêu này khiến _nhiều người hơn hẳn_ đồng ý mua. Một khi biết mình sẵn sàng khấu trừ bao nhiêu, tôi xác định ba thứ: _`upsell` cho ai_, _`upsell` cái gì_, và _chuyển đổi khoản tín dụng đó như thế nào_.
 
-<u>Về đối tượng (</u>_<u>ai</u>_<u>):</u> Tôi áp dụng Upsell Chuyển đổi trong 4 trường hợp:
+**Về đối tượng (_ai_):** Tôi dùng `Rollover Upsells` trong bốn tình huống:
 
-Thứ nhất, để tái tương tác với những khách hàng đã rời đi từ lâu.
+1. Kéo lại những khách hàng cũ đã rời đi từ lâu.
+2. Giữ chân những khách đang không hài lòng như một phương án tốt hơn hoàn tiền.
+3. “Giải cứu” những khách đang không hài lòng của _đối thủ_.
+4. `Upsell` khách hàng thông thường hiện tại.
 
-Thứ hai, để "cứu vớt" những khách hàng đang bất mãn, thay vì phải hoàn tiền (refund).
+**Về sản phẩm (_cái gì_):** Hãy nhớ bạn có thể `upsell` _nhiều hơn thứ họ vừa nhận_, _một phiên bản tốt hơn_, hoặc _một thứ mới mẻ khác biệt_. Muốn có lãi: hãy chuyển khoản tín dụng đó sang một gói đắt tiền hơn.
 
-Thứ ba, để "giật lại" những khách hàng đang bất mãn với *đối thủ*.
+**Về cách thức (_như thế nào_):** Bạn có thể trừ toàn bộ hoặc một phần ngay từ đầu, hoặc rải đều theo thời gian.
 
-Thứ tư, để upsell khách hàng hiện tại.
+### **Ví Dụ Về `Rollover Upsells`**
 
-<u>Về sản phẩm (</u>_<u>sản phẩm nào</u>_<u>):</u> Hãy nhớ rằng bạn có thể upsell *phiên bản cao cấp hơn của món họ vừa mua*, *một giải pháp tốt hơn*, hoặc *một thứ hoàn toàn mới*. Để kiếm được nhiều tiền: Hãy quy đổi khoản tiền cũ thành số dư để mua một gói cao cấp hơn.
+#### **Phòng Khám Nắn Chỉnh Cột Sống (`Chiropractor`): _Kéo Lại Bệnh Nhân Cũ Bằng Chiến Dịch “Winback”_**
 
-<u>Về cách thức (</u>_<u>làm thế nào</u>_<u>):</u> Bạn có thể áp dụng toàn bộ hoặc một phần ưu đãi ngay từ đầu, hoặc chia nhỏ nó theo thời gian.
+- **Đối tượng:** Khách đã 6 tháng chưa quay lại | **Sản phẩm:** Phác đồ mới | **Cách trừ:** Trừ ngay từ đầu.
 
----
+Liên hệ lại với bệnh nhân cũ, xem lịch sử chi tiêu của họ, rồi đề nghị khấu trừ một phần hoặc toàn bộ khoản họ từng trả sang một gói đắt hơn gói cũ.
 
-### **Ví dụ về Upsell Chuyển đổi**
+> _Ví dụ: “Chào cô Banks, cháu gọi để hoàn lại tiền cho cô đây, cô có tiện nghe máy một phút không ạ? Tuyệt quá. Cháu muốn hỏi thăm lưng cô dạo này sao rồi? Ồ, tiếc quá ạ. Nhưng cháu có tin vui đây: thay lời cảm ơn, cháu muốn hoàn lại $500 cô từng chi dưới dạng tín dụng để chuyển sang liệu trình giúp cô hết đau lưng dứt điểm. Cô có quan tâm không ạ? Tuyệt… để cháu xếp lịch mời cô qua nhé…”_
 
-**Phòng khám Cơ Xương Khớp:** *Tái kích hoạt khách hàng cũ bằng Chiến dịch "Winback"*
-<u>Đối tượng: Khách hàng đã im hơi lặng tiếng từ 6 tháng trở lên | Sản phẩm: Gói liệu trình mới | Hình thức: Trừ trực tiếp vào đơn hàng đầu.</u>
+#### **Nha Khoa: _Giữ Lại Khách Đang Chưa Hài Lòng Bằng `Rollover Upsell`_**
 
-Hãy liên hệ lại với các bệnh nhân cũ. Xem lại lịch sử mua hàng của họ và đề xuất áp dụng một phần hoặc toàn bộ số tiền họ từng chi để đổi lấy một liệu trình cao cấp hơn.
+- **Đối tượng:** Khách chưa hài lòng | **Sản phẩm:** Gói tẩy trắng răng | **Cách trừ:** Trừ thẳng $200 ngay từ đầu.
 
-*Ví dụ: "Chào chị Vân, em muốn gửi lại chị một khoản tiền, chị có rảnh một phút không? Tuyệt vời. Em muốn hỏi dạo này lưng chị thế nào rồi? Ồ, nghe vậy em rất tiếc. Dù sao em có một tin vui. Để thay lời cảm ơn, em muốn hoàn lại cho chị 500k dưới dạng điểm tín dụng để đổi lấy một liệu trình giúp chị dứt điểm cơn đau vẹn toàn. Chị có hứng thú không? Tuyệt quá... để em xếp lịch cho chị nhé..."*
+Khách trả $200 lấy cao răng nhưng thấy răng chưa trắng hơn. Ta giải thích muốn trắng hơn thì cần liệu trình chuyên sâu hơn, rồi `upsell` sang gói tẩy trắng gồm nhiều buổi tại phòng khám, bộ khay tại nhà và các lần làm sạch sâu — đồng thời khấu trừ trọn $200 tiền lấy cao răng vào gói tẩy trắng đó.
 
-**Nha khoa:** *Giữ chân khách hàng bất mãn của chính bạn bằng Upsell Chuyển đổi*
-<u>Đối tượng: Khách hàng đang bất mãn | Sản phẩm: Gói tẩy trắng răng | Hình thức: Tặng trước 200k tiền tín dụng.</u>
+#### **Phần Mềm (`Software`): _Giải Cứu (Khụ… Cuỗm Luôn) Khách Bất Mãn Của Đối Thủ_**
 
-Khách hàng trả 200k để cạo vôi răng nhưng cảm thấy răng không trắng hơn. Chúng ta giải thích rằng họ cần đầu tư sâu hơn, sau đó upsell sang gói tẩy trắng răng bao gồm nhiều buổi, bộ kit chăm sóc tại nhà và các lần làm sạch sâu. Bạn đề nghị trừ thẳng 200k tiền cạo vôi răng vào gói tẩy trắng này.
+- **Đối tượng:** Khách hàng của đối thủ | **Sản phẩm:** Hợp đồng dịch vụ | **Cách trừ:** Cấn trừ chi phí hủy hợp đồng cũ.
 
-**Phần mềm (Software):** *Cứu vớt (*hèm*, cướp)* *khách hàng bất mãn của đối thủ*
-<u>Đối tượng: Khách hàng của đối thủ | Sản phẩm: Hợp đồng dịch vụ | Hình thức: Chuyển đổi chi phí để phá vỡ hợp đồng cũ.</u>
+Bạn tìm những khách đang bất mãn với đối thủ và khấu trừ khoản họ đã trả (hoặc còn kẹt) bên kia sang hợp đồng mới dài hạn hơn với bạn.
 
-Bạn tìm những khách hàng đang bất mãn với đối thủ và quy đổi những khoản thanh toán cũ của họ thành giá trị mua hàng bên bạn. Chuyển phần tiền họ còn nợ bên kia thành số dư để ký một hợp đồng dài hạn hơn với bạn.
+> _Ví dụ: “Chào John, tôi vừa đọc đánh giá 1 sao của anh về sản phẩm bên kia và thấy bức xúc thay cho anh. Để bù đắp, tôi sẽ khấu trừ toàn bộ các kỳ thanh toán anh còn vướng bên họ khi anh chuyển sang bên tôi. Như vậy anh chẳng mất đồng nào mà bắt đầu nhận kết quả ngay từ bây giờ. Hợp lý chứ?”_
 
-*Ví dụ: "Chào John, tôi thấy đánh giá tiêu cực của bạn về sản phẩm của họ và tôi rất lấy làm tiếc. Để bù đắp cho bạn, tôi sẽ cấn trừ mọi khoản phí còn lại của bạn bên đó khi bạn chuyển sang dùng bên chúng tôi. Bằng cách này, bạn chẳng mất gì lại còn nhận được giá trị ngay lập tức. Công bằng chứ?"*
+#### **Gói Hội Viên (`Membership`): _Rải Đều Giao Dịch Đầu Tiên Theo Kỳ Hạn_**
 
-**Hạng thành viên (Membership):** *Phân bổ giao dịch đầu tiên thành nhiều kỳ*
-<u>Đối tượng: Khách hàng hiện tại | Sản phẩm: Thẻ thành viên 12 tháng | Hình thức: Trải đều giao dịch đầu.</u>
+- **Đối tượng:** Khách hàng hiện tại | **Sản phẩm:** Gói hội viên 12 tháng | **Cách trừ:** Rải đều đơn đầu tiên.
 
-Khách hàng mua một gói dịch vụ nhỏ hoặc thẻ thành viên ngắn hạn. Ngay khi họ mua, bạn đề nghị quy đổi toàn bộ số tiền đó thành thời gian dài hạn hơn—ví dụ như 12 tháng. Tôi có thể thực hiện thao tác này bất cứ lúc nào, nhưng thích nhất là chốt luôn ngay tại thời điểm đó. Khi đó, bạn lấy chi phí của đơn hàng đầu tiên và rải nó thành khoản giảm giá cho một hợp đồng dài hạn. Ví dụ, đơn hàng đầu 600 USD sẽ trở thành mức giảm giá 50 USD/tháng trong suốt 12 tháng.
+Khách mua một gói dịch vụ nhỏ hoặc hội viên ngắn hạn. Ngay lúc họ vừa mua (hoặc bất cứ lúc nào sau đó — dù tôi thích làm ngay lập tức nhất), bạn đề nghị khấu trừ toàn bộ khoản đó sang gói dài hạn hơn như 12 tháng. Chi phí đơn đầu được chia thành mức giảm hàng tháng suốt hợp đồng dài hạn: ví dụ đơn đầu $600 biến thành mức giảm $50/tháng trong 12 tháng.
 
----
+### **Lưu Ý Quan Trọng**
 
-### **Lưu ý quan trọng**
+**Dùng `Rollover Offers` Để Thu Hút Khách Mới.** Bạn khấu trừ một phần hoặc toàn bộ tiền khách đã trả cho bên khác _sang sản phẩm của mình._ Bạn có thể tìm `Leads` bằng cách thu thập thông tin liên hệ từ các đánh giá tiêu cực công khai về sản phẩm đối thủ. Thế là có ngay một danh sách `Leads` nóng bỏng đang cần đúng thứ bạn bán. Mẹo cộng thêm: tự tạo một kênh để người ta vào than phiền về các sản phẩm trong ngành của bạn (bất kỳ kênh truyền thông nào cho để lại bình luận), rồi `Rollover Upsell` toàn bộ nhóm đó. Cao tay thực sự.
 
-**Dùng Ưu đãi Chuyển đổi để thu hút khách hàng mới.** Ví dụ, bạn cho phép khách hàng chuyển đổi một phần hoặc toàn bộ số tiền họ đã trả cho *người khác* thành tiền mua sản phẩm của bạn. Bạn có thể quét thông tin liên hệ từ các bài đánh giá sản phẩm tiêu cực của đối thủ để tìm **Leads**. Thế là xong—một danh sách **Leads** nóng hổi đang cực kỳ cần sản phẩm của bạn. Điểm cộng: Hãy tạo một kênh chuyên để người ta phàn nàn về sản phẩm trong ngành của bạn (ví dụ bất kỳ mạng xã hội nào cho phép để lại bình luận). Sau đó, áp dụng Upsell Chuyển đổi cho toàn bộ số người đó. Quá đỉnh!
+**Chạy `Rollover Upsell` _Trước Khi_ Hoàn Tiền.** Chiêu này đã giữ lại cho tôi vô số khách hàng và tiền mặt. Nếu bạn lỡ làm chưa tốt (chuyện đôi khi vẫn xảy ra), hãy chuyển đổi số tiền đó để “làm lại cho đàng hoàng”. Còn nếu họ muốn thứ khác, hãy khấu trừ khoản tiền họ đã trả sang món đó.
 
-**Chạy Upsell Chuyển đổi *trước* khi hoàn tiền (refund).** Mẹo này đã cứu tôi khỏi việc mất vô số khách hàng và tiền bạc. Nếu bạn làm tệ (chuyện này đôi khi vẫn xảy ra), hãy dùng chiêu chuyển đổi để "làm lại từ đầu". Còn nếu họ muốn một thứ khác, hãy chuyển số tiền họ đã mua sang món đồ đó.
+**Khách Cũ Vẫn Là Khách. Hãy `Upsell` Họ.** Liên hệ lại nhóm khách cũ (trên 6 tháng chưa mua lại). Xem trước đây họ đã chi bao nhiêu, quyết định mức bạn sẵn sàng khấu trừ rồi gửi lời mời. Hãy làm thật đi! Tôi gọi đây là các “chiến dịch `winback`”. Tôi từng quay video cá nhân hóa cho 200 khách hàng cũ, tặng mỗi người $4,000 tín dụng để quay lại. Khoảng 20% đồng ý. Chỉ một ngày ngồi quay video đã mang về thêm xấp xỉ $1,900,000 doanh thu hàng năm. Quá xứng đáng.
 
-**Khách hàng cũ vẫn là khách hàng. Hãy Upsell họ.** Liên hệ lại với khách hàng cũ (đã im ắng từ 6 tháng trở lên). Xem họ từng chi bao nhiêu. Quyết định xem bạn sẵn sàng chuyển đổi bao nhiêu tiền. Đưa ra đề nghị. Hãy làm điều này ngay! Tôi gọi đây là các "chiến dịch winback" (tái chinh phục). Tôi từng quay video cá nhân hóa gửi cho 200 khách hàng cũ, tặng họ 4.000 USD tiền tín dụng để quay lại. Khoảng 20% đã chốt đơn. Chỉ một ngày quay video mang về cho chúng tôi thêm khoảng ~1.900.000 USD doanh thu hằng năm. Quá đáng giá!
+**Thêm Tính Cấp Bách (`Urgency`) — Biến Nó Thành Cơ Hội Duy Nhất Một Lần.** Nếu muốn mạnh tay hơn, hãy quy định khoảnh khắc bạn đưa ra `Offer` cũng là cơ hội duy nhất để nhận nó — ưu đãi một lần trong suốt vòng đời khách hàng. _Không có chuyện về nhà ngủ một giấc suy nghĩ._ Đúng là họ không ngờ tới — và đó chính là mục đích! Bạn muốn tạo bất ngờ và hào hứng. Muốn nhận khoản tín dụng đó thì chốt _ngay bây giờ_; còn không cũng chẳng sao, về sau họ vẫn mua được với giá gốc.
 
-**Tạo tính khẩn cấp (Urgency) cho Upsell Chuyển đổi. Chỉ áp dụng một lần duy nhất.** Nếu bạn thích chơi lớn, hãy chốt đơn ngay tại thời điểm bạn đưa ra đề nghị. Một cơ hội chỉ có một lần trong đời khách hàng. *Họ không có thời gian để suy nghĩ.* Và vâng, tôi biết họ có thể không ngờ tới điều đó. Đó chính là mục đích! Bạn muốn tạo sự ngạc nhiên và thích thú. Vậy nên nếu họ muốn khoản tiền tín dụng đó, họ phải chốt *ngay lập tức*. Nếu không, chẳng sao cả. Sau này họ vẫn có thể mua với giá gốc.
+**Cách Định Giá `Rollover Upsell`.** Muốn có lãi trên một gói giảm giá, sau khi trừ ưu đãi bạn vẫn phải còn biên lợi nhuận. Vì tôi thích có lãi, tôi luôn định giá gói `upsell` cao gấp ít nhất **4 lần** khoản tín dụng chuyển đổi. Nhờ vậy, kể cả khi trừ 100% giá trị đơn đầu, mức giảm tối đa cũng chỉ là **25%**. Hãy nhớ quy luật giảm giá: giảm càng sâu thì lãi trên mỗi đơn càng mỏng, đổi lại số đơn chốt được càng nhiều.
 
-**Cách định giá Upsell Chuyển đổi.** Để có lãi từ một ưu đãi giảm giá, bạn phải đảm bảo vẫn còn biên lợi nhuận sau khi trừ đi mức ưu đãi đó. Vì tôi thích có lời, nên tôi luôn đặt giá gói upsell cao gấp ít nhất 4 lần số tiền quy đổi. Nhờ vậy, ngay cả khi tôi trừ toàn bộ giá trị đơn hàng đầu tiên, mức giảm giá tối đa cũng chỉ là 25%. Hãy nhớ các quy tắc giảm giá: Giảm giá sâu hơn sẽ làm giảm biên lợi nhuận trên mỗi đơn, nhưng đổi lại bạn sẽ bán được nhiều hàng hơn.
+**Không Bắt Buộc Phải Khấu Trừ Toàn Bộ Đơn Đầu Tiên.** Bạn muốn chuyển sang bao nhiêu tùy ý. Tôi chọn con số đủ sức tạo động lực để họ mua gói tiếp theo. Hãy thử nghiệm để tìm ra điểm cân bằng tối ưu.
 
-**Bạn không bắt buộc phải quy đổi toàn bộ số tiền của đơn hàng đầu.** Bạn có thể chọn quy đổi nhiều hay ít tùy ý. Tôi thường quy đổi một khoản vừa đủ để tạo động lực cho họ mua món tiếp theo. Hãy thử nghiệm để tìm ra "điểm ngọt" (sweet spot).
+![Sơ đồ Gift Card Play: bán thẻ quà tặng $200 với giá $20 (giảm 90%), giới hạn 2 thẻ và chỉ dùng để tặng bạn bè](../../assets/images/100m-money-models/03-04-02.png)
 
-**Chiêu thức Thẻ quà tặng (Gift Card) "huyền thoại" của tôi.** Bạn có thể dùng Upsell Chuyển đổi làm **Attraction Offer** (Ưu đãi thu hút) cho cả khách hàng mới lẫn khách hàng hiện tại bằng cách bán thẻ quà tặng giảm giá từ 90% trở lên. Ví dụ: Thẻ quà tặng 200 USD bán với giá 20 USD. Giới hạn tối đa 2 thẻ mỗi khách và ra điều kiện: *họ chỉ được dùng để tặng người khác.* Họ sẽ mua làm quà và biếu bạn bè. Điều này biến nó thành một **Holiday Offer** (Ưu đãi dịp lễ) hoàn hảo.
+**Chiêu Thẻ Quà Tặng (`Gift Card Play`) “Trứ Danh” Của Tôi.** Bạn có thể biến `Rollover Upsell` thành một `Attraction Offer` cho cả khách mới _lẫn_ khách hiện tại bằng cách bán thẻ quà tặng giảm từ 90% trở lên — ví dụ thẻ quà tặng $200 bán giá $20. Giới hạn tối đa hai thẻ mỗi khách kèm điều kiện _chỉ được dùng để tặng người khác_. Họ sẽ mua làm quà tặng bạn bè — cực kỳ hợp làm `Offer` dịp lễ Tết.
 
-Khi khách mua thẻ quà tặng, hãy hỏi xem họ muốn tặng ai và có thể giới thiệu giúp bạn không. Sau đó, khi người được tặng ghé qua, hãy áp dụng hình thức quy đổi thẻ quà tặng đó. Hãy làm sao để *giá trị* của thẻ quà tặng chiếm khoảng 20% giá bán của món hàng bạn muốn upsell tiếp theo. Trong ví dụ trên, chúng ta bán thẻ 200 USD với giá 20 USD. Sau đó, áp dụng khoản giá trị 200 USD đó vào một gói sản phẩm có giá từ 1.000 USD trở lên. Khách hàng tự bỏ tiền ra để giới thiệu bạn bè cho bạn. Quá tuyệt vời phải không? Thêm nữa, bạn vẫn kiếm được chút tiền từ những chiếc thẻ quà tặng không bao giờ được sử dụng đến.
+Khi khách mua thẻ quà tặng, hỏi xem họ định tặng ai và nhờ họ kết nối giới thiệu trước. Rồi khi người bạn đó ghé tới, hãy `roll over` chiếc thẻ quà tặng kia vào gói tiếp theo. Đặt _mệnh giá_ thẻ quà tặng bằng 20% giá bán gói bạn định chào tiếp. Trong ví dụ này, ta bán thẻ $200 với giá $20, rồi khấu trừ $200 đó vào một `Offer` có giá tối thiểu $1,000. Khách hàng trả tiền cho bạn để được giới thiệu bạn bè tới mua hàng của bạn. Quá tuyệt. Chưa kể bạn còn bỏ túi thêm tiền lẻ từ những thẻ quà tặng không bao giờ được dùng tới.
 
-### **Tóm tắt ý chính**
+### **Tóm Tắt Ý Chính**
 
-- **Rollover Upsells (Upsell chuyển đổi tín dụng)** cho phép trừ một phần hoặc toàn bộ số tiền khách hàng đã mua trước đó vào gói sản phẩm/dịch vụ tiếp theo của bạn.
+- `Rollover Upsells` khấu trừ một phần hoặc toàn bộ giao dịch trước của khách sang `Offer` tiếp theo.
+- Để triển khai `Rollover Upsells`, xác định rõ: `upsell` cho ai, `upsell` cái gì, và chuyển khoản tín dụng ra sao.
+- **Cho ai:** khách cũ, khách đang không hài lòng, khách bất mãn của đối thủ, và khách hiện tại.
+- **Cái gì:** nhiều hơn thứ vừa mua, phiên bản tốt hơn, hoặc thứ mới/khác biệt — miễn vẫn có lãi sau khi trừ tín dụng.
+- **Như thế nào:** khấu trừ toàn phần hoặc một phần; trừ ngay từ đầu hoặc rải đều theo kỳ hạn.
+- Định giá `Offer` tiếp theo cao gấp _ít nhất_ 4 lần khoản tín dụng (tương đương mức giảm tối đa 25%).
+- Để tăng tỷ lệ chốt, hãy gắn tính cấp bách (`Urgency`) — biến `Rollover Upsell` thành ưu đãi chỉ xuất hiện đúng một lần.
 
-- Các bước thực hiện: Xác định khách hàng mục tiêu, chọn sản phẩm/dịch vụ phù hợp để upsell, và quyết định cách chuyển đổi khoản tín dụng đó.
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo `Rollover Upsell`**
 
-- **Khách hàng mục tiêu (Who to upsell):** Khách hàng cũ, khách hàng không hài lòng (cả của bạn lẫn của đối thủ), và khách hàng hiện tại.
+Đây là chiêu `upsell` tôi dùng thường xuyên nhất vì nó vừa có tính cấp bách tinh tế vừa tạo thiện cảm lớn. Tôi đã quay sẵn một video đi qua các mẫu lời thoại để bạn xem trực tiếp cách tôi triển khai. Miễn phí, không cần `opt-in` tại **acquisition.com/training/money**, hoặc quét mã QR dưới đây để xem ngay.
 
-- **Sản phẩm upsell (What to upsell):** Bán nhiều hơn, bán phiên bản tốt hơn, hoặc một thứ gì đó hoàn toàn mới/khác biệt. Hãy đảm bảo bạn vẫn có lợi nhuận sau khi trừ phần tín dụng.
-
-- **Cách chuyển đổi tín dụng (How to roll credit over):** Trừ theo giá trị mua hàng toàn phần hoặc một phần. Có thể áp dụng ngay từ đầu hoặc chia nhỏ theo thời gian.
-
-- Hãy đặt giá cho gói tiếp theo **cao hơn ít nhất 4 lần** khoản tín dụng. Điều này tương đương với mức ưu đãi 25%.
-
-- Để thúc đẩy khách hàng ra quyết định nhanh hơn, hãy tạo sự khan hiếm (urgency). Biến Rollover Upsell thành ưu đãi chỉ có một lần duy nhất.
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Rollover Upsell**
-
-Đây là chiến lược upsell mà tôi áp dụng thường xuyên nhất. Nó vừa tạo được sự khẩn cấp một cách khéo léo, vừa giữ được thiện cảm (goodwill) với khách hàng. Tôi đã quay một video hướng dẫn kịch bản chi tiết để bạn có thể xem trực tiếp cách tôi làm. Hoàn toàn miễn phí và không cần điền thông tin (opt-in). Hãy xem ngay tại **acquisition.com/training/money**. Tôi có đính kèm mã QR để bạn quét cho nhanh.
+![Mã QR video đào tạo miễn phí Rollover Upsell](../../assets/images/100m-money-models/03-04-qr-107.png)
 
 ---
 
-### **Lời kết về Chiến lược Upsell**
+### **Kết Luận `Upsell Offers`**
 
-_Hãy giải quyết vấn đề của người giàu, họ sẽ trả tiền hào phóng hơn._
+_Hãy giải quyết vấn đề của người giàu — họ trả hậu hĩnh hơn._
 
-Bất cứ khi nào bạn chào bán một thứ _tiếp theo_, đó chính là upsell. Upsells đóng vai trò cốt lõi trong **Money Model (Mô hình kiếm tiền)** giúp bạn thu hồi dòng tiền từ khách hàng _nhanh hơn_. Và nếu **Attraction Offer (Gói ưu đãi thu hút)** của bạn đã dư sức bù đắp chi phí tìm kiếm khách hàng (CAC) và chi phí vận hành—thì _có thêm nhiều tiền chẳng bao giờ là thừa cả._
+![Biểu tượng mũi tên kết thúc Phần III Upsell Offers](../../assets/images/100m-money-models/03-04-03.png)
 
-Tôi đã chỉ cho bạn 4 chiến lược Upsell mạnh mẽ nhất mà tôi đang dùng: Classic Upsell (Upsell cổ điển), Menu Upsells (Upsell theo thực đơn), Anchor Upsells (Upsell mỏ neo) và Rollover Upsells (Upsell chuyển đổi tín dụng). Chúng là nền tảng cho thành công kinh doanh của tôi. Upsells thay đổi mọi thứ. Nhiều doanh nghiệp từ chỗ đang "đốt tiền" bỗng chuyển sang "in ra tiền" — _chỉ sau một đêm._
+Bất cứ khi nào bạn chào bán một thứ _tiếp theo_, bạn đang `upsell`. `Upsells` giữ vai trò sống còn trong `Money Models` vì giúp thu nhiều tiền mặt hơn từ khách hàng với tốc độ _nhanh hơn_ hẳn. Và nếu `Attraction Offer` đã bù đắp xong chi phí kéo khách lẫn chi phí cung ứng dịch vụ — thì _thêm tiền mặt chẳng bao giờ là chuyện xấu._
 
-Tuy nhiên, như bạn đã biết, kinh doanh không phải lúc nào cũng màu hồng. Sẽ có lúc, _khách hàng nói không._ Điều này dẫn chúng ta đến thành phần tiếp theo của một **$100M Money Model (Mô hình kiếm tiền trăm triệu đô)** — **Downsell Offers (Gói ưu đãi hạ giá/giảm cấp):** _phải làm gì khi họ từ chối..._
+Tôi đã chỉ cho bạn bốn `Upsells` mạnh nhất tôi dùng: `The Classic Upsell`, `Menu Upsells`, `Anchor Upsells` và `Rollover Upsells`. Chúng là trụ cột trong thành công kinh doanh của tôi. `Upsells` thay đổi mọi thứ — biến nhiều doanh nghiệp từ cảnh đốt tiền sang in tiền _chỉ sau một đêm_.
 
----
-
+Nhưng như bạn biết đấy, thương trường đâu chỉ toàn nắng ấm với cầu vồng. Đôi khi, _người ta vẫn nói không_. Điều đó dẫn chúng ta tới mảnh ghép tiếp theo của một _`$100M Money Model`_ — **`Downsell Offers`**: _phải làm gì khi họ từ chối…_
