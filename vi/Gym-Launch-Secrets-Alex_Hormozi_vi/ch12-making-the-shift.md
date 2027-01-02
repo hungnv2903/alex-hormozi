@@ -47,7 +47,7 @@ Cuộc trò chuyện với các HLV của bạn sẽ diễn ra đại loại nh�
 > 
 > &emsp;Ok, mục tiêu ở đây là chuyển sang mô hình "phân hóa" (bifurcated) hoặc mô hình hai tầng, nói đơn giản là kết hợp giữa lớp nhóm lớn (large group) và lớp nhóm bán riêng tư (semi-private). Điều này sẽ giúp các em kiếm được nhiều tiền hơn còn khách hàng nhận được dịch vụ tốt hơn. Anh chắc chắn chúng ta đều có thể điểm mặt gọi tên vài khách hàng rất muốn nhận được dịch vụ cá nhân hóa và sẵn sàng chi trả cho điều đó. 
 > 
-> &emsp;Với những thay đổi này, em sẽ có cơ hội kiếm thêm từ 2.000 đến 6.000 USD mỗi tháng và hoàn toàn có thể làm full-time, nhưng chúng ta sẽ phải thay đổi rất nhiều thứ trong vận hành để đạt được điều đó. 
+> &emsp;Với những thay đổi này, em sẽ có cơ hội kiếm thêm từ 2,000 đến 6,000 USD mỗi tháng và hoàn toàn có thể làm full-time, nhưng chúng ta sẽ phải thay đổi rất nhiều thứ trong vận hành để đạt được điều đó. 
 > 
 > &emsp;Việc đầu tiên chúng ta làm là chấm dứt việc "bán rẻ sức lao động" ở các lớp nhóm lớn. Thay vào đó, chúng ta sẽ tối ưu để các lớp này mang tính cá nhân hóa hơn một chút. Thay vì cho phép tập không giới hạn, mỗi hội viên sẽ được tập 3 buổi một tuần. Điều đó cho phép chúng ta chăm sóc họ kỹ hơn khi ở phòng tập, đồng thời tăng giá gói tập vì họ nhận được nhiều sự quan tâm hơn. 
 > 
@@ -57,7 +57,7 @@ Cuộc trò chuyện với các HLV của bạn sẽ diễn ra đại loại nh�
 > 
 > &emsp;Và nói thật lòng nhé, rất nhiều người ở đây đang coi phòng tập như một câu lạc bộ giao lưu xã hội. Anh muốn đảm bảo rằng họ thực sự nhận được thứ mà họ đã trả tiền để mua — đó là kết quả. Vì vậy, việc cắt giảm các lớp nhóm lớn rõ ràng sẽ làm giảm tổng số giờ dạy, nhưng nó lại mở ra nhiều thời gian trống hơn để em dạy lớp semi và kiếm được nhiều tiền hơn trên mỗi giờ làm việc. Em thấy điều này có hợp lý không? 
 > 
-> &emsp;Tóm lại, nếu em kèm được 15 khách tập semi, con số đó tương đương khoảng 8.000 USD/tháng. Và em nhận về 25% hoa hồng. Đó là khoản tiền bỏ túi thêm 2.000 USD/tháng, chưa kể em được phục vụ khách hàng ở một đẳng cấp cao hơn. Nếu em kèm được 30 khách semi, con số sẽ là 4.000 USD/tháng cộng thêm vào thu nhập từ lớp nhóm lớn. Hãy coi lớp nhóm lớn chính là phễu để **generate leads** và chốt sale vào các gói semi của em. Em thấy chiến lược này có hợp lý hơn không? 
+> &emsp;Tóm lại, nếu em kèm được 15 khách tập semi, con số đó tương đương khoảng 8,000 USD/tháng. Và em nhận về 25% hoa hồng. Đó là khoản tiền bỏ túi thêm 2,000 USD/tháng, chưa kể em được phục vụ khách hàng ở một đẳng cấp cao hơn. Nếu em kèm được 30 khách semi, con số sẽ là 4,000 USD/tháng cộng thêm vào thu nhập từ lớp nhóm lớn. Hãy coi lớp nhóm lớn chính là phễu để **generate leads** và chốt sale vào các gói semi của em. Em thấy chiến lược này có hợp lý hơn không? 
 > 
 > &emsp;Mục tiêu của anh là giúp tất cả mọi người có một mức thu nhập đủ sống thoải mái chỉ bằng cách mặc đồ tập, giao lưu với bạn bè ở phòng tập cả ngày, đồng thời doanh nghiệp vẫn dư dả để vượt qua những mùa thấp điểm mà không phải lo âu gì. 
 > 

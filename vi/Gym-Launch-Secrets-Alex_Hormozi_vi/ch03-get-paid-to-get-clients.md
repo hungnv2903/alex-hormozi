@@ -27,9 +27,9 @@ Bắn phá thôi nào! Dưới đây là bức tranh trực quan mô tả concep
 | **Tỷ lệ chuyển đổi / Chốt đơn** | 20% | 20% | 20% | 20% | 20% |
 | **Số đơn hàng chốt được** | 2 | 2 | 2 | 2 | 2 |
 | **Giá bán** | \$600 | \$600 | \$600 | \$600 | \$600 |
-| **Doanh thu** | \$1.200 | \$1.200 | \$1.200 | \$1.200 | \$1.200 |
-| **Tiền về tài khoản** | \$0 | \$0 | \$0 | **+\$2.400** | **+\$3.600** |
-| **Số dư tài khoản ngân hàng** | **-\$100** | **-\$200** | **-\$300** | **+\$2.000** | **+\$3.100** |
+| **Doanh thu** | \$1,200 | \$1,200 | \$1,200 | \$1,200 | \$1,200 |
+| **Tiền về tài khoản** | \$0 | \$0 | \$0 | **+\$2,400** | **+\$3,600** |
+| **Số dư tài khoản ngân hàng** | **-\$100** | **-\$200** | **-\$300** | **+\$2,000** | **+\$3,100** |
 
 > **Lưu ý:** Tôi tính toán có độ trễ vì phần lớn các cổng thanh toán/xử lý thẻ (payment processors) mất khoảng 72 giờ để giải ngân tiền về tài khoản ngân hàng của bạn. Do đó, bảng này sẽ phản ánh chính xác các con số dòng tiền thực tế.
 
@@ -53,19 +53,19 @@ Nó hoạt động thế này – bám sát tôi nhé.
 
 &emsp;Tức là từ 10 KHTN, bạn chốt được 2 đơn hàng, tương đương tỷ lệ chuyển đổi (conversion rate) 20%.
 
-&emsp;Điều này có nghĩa là bạn chỉ tốn 100 USD để kiếm về 1.200 USD (2 x 600 USD).
+&emsp;Điều này có nghĩa là bạn chỉ tốn 100 USD để kiếm về 1,200 USD (2 x 600 USD).
 
 &emsp;Tỷ suất hoàn vốn (ROI) là 1 ăn 12.
 
 Chuyện này hoàn toàn bình thường, chẳng có gì lạ cả. Thậm chí chi phí 10 USD cho mỗi **Lead** còn cao hơn mức bình quân mà phần lớn mọi người làm được, nhưng tôi muốn giữ nguyên con số giống với gói ưu đãi 21 ngày điển hình mà tôi từng dùng lúc mới bắt đầu để dễ hình dung.
 
-Trong ví dụ này, tính đến ngày thứ tư, bạn sẽ bỏ túi 3.600 USD (6 đơn hàng x 600 USD).
+Trong ví dụ này, tính đến ngày thứ tư, bạn sẽ bỏ túi 3,600 USD (6 đơn hàng x 600 USD).
 
 Nhưng vì tôi đã làm việc này vô số lần, tôi thừa biết các cổng thanh toán thường giữ tiền từ 2 đến 3 ngày làm việc. Do đó, ít nhất là vào ngày thứ tư của chiến dịch, doanh thu của 1 hoặc 2 ngày đầu tiên mới được chuyển vào tài khoản của bạn.
 
-Tính ra là 2.400 USD trừ đi 400 USD tiền chạy quảng cáo, bạn đút túi khoản lợi nhuận ròng 2.000 USD.
+Tính ra là 2,400 USD trừ đi 400 USD tiền chạy quảng cáo, bạn đút túi khoản lợi nhuận ròng 2,000 USD.
 
-Giờ thì với 2.000 USD này, bạn đã dư sức bù đắp chi phí thu hút khách hàng ban đầu (CAC - Cost of Acquiring Customer), và mọi khoản tiền tiếp theo bạn ném vào chiến dịch này đều là **lợi nhuận ròng 100%**.
+Giờ thì với 2,000 USD này, bạn đã dư sức bù đắp chi phí thu hút khách hàng ban đầu (CAC - Cost of Acquiring Customer), và mọi khoản tiền tiếp theo bạn ném vào chiến dịch này đều là **lợi nhuận ròng 100%**.
 
 Và chu kỳ này cứ thế tiếp diễn cho đến khi bạn kiếm được tiền từ việc... đi kiếm khách hàng.
 
@@ -103,7 +103,7 @@ Giờ thì chúng ta hãy cùng xử lý thử thách tiếp theo—xây dựng 
 
 Bí quyết cốt lõi để làm ra những mẫu quảng cáo triệu view đơn giản chỉ là thử nghiệm thật nhiều ý tưởng khác nhau. Bạn không cần phải quá sáng tạo thiên tài. Bạn cũng chẳng cần phải thuê một **agency** đắt cắt cổ nào cả. Tất cả chỉ là thử và sai (trial and error), đồng thời theo dõi sát sao các chỉ số (data) để mẫu quảng cáo tiếp theo chạy mượt hơn, hiệu quả hơn.
 
-Tôi hy vọng điều đó sẽ giúp bạn đỡ đau đầu hơn. Không có vị thần ma thuật nào tạo ra quảng cáo cả. Cũng chẳng có viên đạn bạc nào ở đây đâu. Đơn giản là liên tục thử nghiệm các mẫu quảng cáo, chọn ra những mẫu hiệu quả nhất, rồi lại tiếp tục thử nghiệm thêm. Khi chúng tôi chạy các chiến dịch thử nghiệm cho các phòng gym của mình, chúng tôi thường thử nghiệm hơn 150 mẫu quảng cáo để tìm ra 5 cú "home run" (những mẫu thắng đậm ở mọi thị trường) và khoảng 15 cú "triple" (những mẫu chiến thắng ở 2/3 thị trường). Tôi đã tự bỏ tiền túi khoảng 100.000 USD cho các quảng cáo tại hơn 100 thị trường để kiểm chứng xem cái gì đang thực sự hiệu quả. Chỉ khi đó, tôi mới trao những quảng cáo chiến thắng này cho các chủ phòng gym cấp cao nhất của chúng tôi (những người mà chúng tôi gọi là Gym Lords - Các Chúa tể Phòng gym).
+Tôi hy vọng điều đó sẽ giúp bạn đỡ đau đầu hơn. Không có vị thần ma thuật nào tạo ra quảng cáo cả. Cũng chẳng có viên đạn bạc nào ở đây đâu. Đơn giản là liên tục thử nghiệm các mẫu quảng cáo, chọn ra những mẫu hiệu quả nhất, rồi lại tiếp tục thử nghiệm thêm. Khi chúng tôi chạy các chiến dịch thử nghiệm cho các phòng gym của mình, chúng tôi thường thử nghiệm hơn 150 mẫu quảng cáo để tìm ra 5 cú "home run" (những mẫu thắng đậm ở mọi thị trường) và khoảng 15 cú "triple" (những mẫu chiến thắng ở 2/3 thị trường). Tôi đã tự bỏ tiền túi khoảng 100,000 USD cho các quảng cáo tại hơn 100 thị trường để kiểm chứng xem cái gì đang thực sự hiệu quả. Chỉ khi đó, tôi mới trao những quảng cáo chiến thắng này cho các chủ phòng gym cấp cao nhất của chúng tôi (những người mà chúng tôi gọi là Gym Lords - Các Chúa tể Phòng gym).
 
 Nhờ vậy, họ luôn đánh trúng những cú "home run". Họ in ra tiền. Họ trả tiền cho chúng tôi để không phải tự mò mẫm thử nghiệm nữa. Một mối quan hệ đôi bên cùng có lợi (Win-win).
 
@@ -208,7 +208,7 @@ Vì "body copy" có thể là một trong những phần khó nhằn nhất đ�
 
 **8. Sử dụng sự khẩn cấp (urgency) và sự khan hiếm (scarcity) bất cứ khi nào có thể.** Và hãy làm cho nó mang tính xác thực. Nó thực sự sẽ mang lại cho bạn nhiều tiền hơn.
 
-**9. Uy tín ngầm ẩn (Implied authority).** Điều này quay trở lại điểm số 1. Nếu bạn là đai đen hai đẳng tuyệt mật duy nhất trong khu vực, hãy nói ra điều đó. Nếu bạn đã chuyển hóa hơn 1.000 người trong 10 năm, hãy nói ra. Nếu bạn có khách hàng là vận động viên chuyên nghiệp, hãy nói ra. Điều đó sẽ tạo ra uy tín ngầm ẩn. Và mọi người luôn lắng nghe cũng như tin tưởng các nhân vật có thẩm quyền hơn.
+**9. Uy tín ngầm ẩn (Implied authority).** Điều này quay trở lại điểm số 1. Nếu bạn là đai đen hai đẳng tuyệt mật duy nhất trong khu vực, hãy nói ra điều đó. Nếu bạn đã chuyển hóa hơn 1,000 người trong 10 năm, hãy nói ra. Nếu bạn có khách hàng là vận động viên chuyên nghiệp, hãy nói ra. Điều đó sẽ tạo ra uy tín ngầm ẩn. Và mọi người luôn lắng nghe cũng như tin tưởng các nhân vật có thẩm quyền hơn.
 
 **10. P.S. = Câu quyền lực (power sentence).** **Headline** và phần P.S. là những phần được đọc nhiều nhất trong bất kỳ quảng cáo nào. Luôn phải có chúng. Và luôn đảm bảo rằng chúng phải thật mạnh mẽ.
 

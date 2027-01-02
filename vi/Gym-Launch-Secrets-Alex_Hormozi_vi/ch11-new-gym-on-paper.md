@@ -15,7 +15,7 @@ Hồi đi học tôi học toán chẳng giỏi giang gì, nhưng tôi nắm mâ
 
 Sau chương này, chúng ta sẽ khép lại phần toán học nặng đô của cuốn sách (_thở phào nhẹ nhõm_). 
 
-Toàn bộ khung chiến lược mà tôi vừa bắt bạn "kinh qua" ở chương trước là đúc kết từ tất cả những gì tôi học được từ việc quản lý 6 phòng gym của chính mình, từ vô số sai lầm, những lần đứt ruột đau đớn, và từ hơn 1.500 phòng gym mà tôi đang trực tiếp cố vấn. 
+Toàn bộ khung chiến lược mà tôi vừa bắt bạn "kinh qua" ở chương trước là đúc kết từ tất cả những gì tôi học được từ việc quản lý 6 phòng gym của chính mình, từ vô số sai lầm, những lần đứt ruột đau đớn, và từ hơn 1,500 phòng gym mà tôi đang trực tiếp cố vấn. 
 
 Tôi đã từng ngồi hàng giờ qua điện thoại với các chủ phòng gym, chia sẻ màn hình hiển thị toàn bộ các con số và bóc tách từng dòng một. Chẳng có quy trình hành chính rườm rà nào ở đây cả. Nó giống như việc tôi đi hỏi về tất cả những điểm vận hành kém hiệu quả mà tôi thường thấy ở họ, rồi từ đó gỡ rối dần dần. Và chúng tôi luôn kết thúc bằng việc cải thiện một cách ngoạn mục lợi nhuận ròng (bottom line) của phòng gym. 
 
@@ -63,8 +63,8 @@ Tôi sẽ sử dụng các con số thống kê của một phòng gym trung bì
 | Max Cap/Session | 16 members |
 | Cost of Trainer/Hour | \$25<br/>_(đã bao gồm thuế phí)_ |
 | Số buổi mà hội viên đăng ký có thể sử dụng | Không giới hạn |
-| Doanh thu | \$11.800/tháng |
-| Chi phí | \$10.000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
+| Doanh thu | \$11,800/tháng |
+| Chi phí | \$10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
 
 Chúng ta sẽ tận dụng mọi đòn bẩy có sẵn để cứu vãn phòng gym giả định này và biến nó thành một cỗ máy in tiền. Sẵn sàng chưa? Bắt đầu nào!
 
@@ -82,8 +82,8 @@ Lưu ý: Tất cả các mục có dấu tích ( ✓ ) đều nằm trong tầm 
 | ✓ | Max Cap/Session | 16 members |
 | ✓ | Cost of Trainer/Hour | \$25<br/>_(đã bao gồm thuế phí)_ |
 | ✓ | Số buổi mà hội viên đăng ký có thể sử dụng | Không giới hạn |
-| ✓ | Doanh thu | \$11.800/tháng |
-| ✓ | Chi phí | \$10.000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
+| ✓ | Doanh thu | \$11,800/tháng |
+| ✓ | Chi phí | \$10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
 
 ##### **Bước 2: Đòn bẩy vĩ mô #1 – Tăng giá và Đổi chu kỳ thanh toán** 
 
@@ -109,7 +109,7 @@ Tiếp theo, chúng ta sẽ chuyển hình thức thanh toán từ \$118 mỗi t
 
 Mức tăng ròng hàng tháng: \$39 x 4,3 = \$168 - \$118 = **Tăng thêm \$50/tháng cho mỗi khách hàng** 
 
-Giả sử tỷ lệ khách rời đi đạt mức cao nhất từng ghi nhận (10%), bạn sẽ còn lại 90 khách hàng đóng \$168, và 90 x \$168 = \$15.120. Đây là mức tăng \$3,320/tháng so với mốc khởi điểm \$11.800 (ngay cả khi đã tính đến việc mất 10% khách hàng). 
+Giả sử tỷ lệ khách rời đi đạt mức cao nhất từng ghi nhận (10%), bạn sẽ còn lại 90 khách hàng đóng \$168, và 90 x \$168 = \$15,120. Đây là mức tăng \$3,320/tháng so với mốc khởi điểm \$11,800 (ngay cả khi đã tính đến việc mất 10% khách hàng). 
 
 Nếu bạn muốn chơi lớn hơn nữa, bạn có thể tung ra gói tập bán riêng tư (1 kèm 4) và thuyết phục 16,6% số khách hàng còn lại nâng cấp lên gói \$129/tuần. Điều này sẽ giúp tăng thêm \$388 mỗi tháng cho mỗi khách hàng đăng ký. Trong trường hợp này, đồng nghĩa với việc bạn có thêm 15 khách hàng cao cấp (high-ticket) mới. Doanh thu gia tăng hay lợi nhuận biên từ động thái này sẽ là... 
 
@@ -117,13 +117,13 @@ $555 - \$167 = \$388/tháng
 
 Đó là số tiền BỔ SUNG bạn kiếm được nhờ có một "higher-ticket offer". 
 
-Chỉ một động thái này thôi sẽ làm doanh thu gộp của bạn tăng thêm \$5.432 mỗi tháng CỘNG DỒN VÀO khoản bạn nhận được nếu những người đó chỉ ở lại lớp nhóm lớn. Bạn có thấy bị ngợp không? 
+Chỉ một động thái này thôi sẽ làm doanh thu gộp của bạn tăng thêm \$5,432 mỗi tháng CỘNG DỒN VÀO khoản bạn nhận được nếu những người đó chỉ ở lại lớp nhóm lớn. Bạn có thấy bị ngợp không? 
 
 - 90 khách hàng (còn lại sau khi tăng giá) → 16,6% (15 người) chịu nâng cấp lên dịch vụ cao cấp hơn 
 
-- 15 x \$388 (khoản tiền chênh lệch so với việc họ chỉ mua dịch vụ thường) = THÊM \$5.820/tháng 
+- 15 x \$388 (khoản tiền chênh lệch so với việc họ chỉ mua dịch vụ thường) = THÊM \$5,820/tháng 
 
-Tính ra là thêm \$69.840 mỗi năm. Đó chính là sức mạnh của các dịch vụ cao cấp (premium services). 
+Tính ra là thêm \$69,840 mỗi năm. Đó chính là sức mạnh của các dịch vụ cao cấp (premium services). 
 
 Nhưng nếu hiện tại bạn vẫn muốn đi những bước cơ bản, hoàn toàn OK thôi. Hãy cứ chuyển từ thanh toán hàng tháng sang hàng tuần (hoặc mỗi 28 ngày), và ấn định mức thanh toán thực tế là \$39 mỗi tuần. 
 
@@ -219,7 +219,7 @@ $25 x 0.75 giờ/buổi x 99 buổi = \$1,856.
 
 ##### **Hành Động nâng cao (Advanced Move)** 
 
-###### **Doanh thu lớp Nhóm Nhỏ (Small-Group Revenue)** 
+##### **Doanh thu lớp Nhóm Nhỏ (Small-Group Revenue)** 
 
 0 đến 15% khách hàng đóng phí thành viên định kỳ (EFT) chuyển sang gói \$129/tuần cho hình thức tập 1 kèm 4: 
 
@@ -233,7 +233,7 @@ Bây giờ, chúng ta sẽ trừ đi khoản doanh thu mà nhóm khách này đ�
 
 Nhưng chẳng có đồng doanh thu gia tăng nào mà lại không tốn chi phí cả. Do đó, đây là những gì bạn cần cộng thêm vào chi phí vận hành (overhead) để phục vụ cho các lớp bán riêng tư (semi-private) ở cấp độ này. 
 
-###### **Chi phí vận hành lớp Bán Riêng Tư (Semi-Private Overhead)** 
+##### **Chi phí vận hành lớp Bán Riêng Tư (Semi-Private Overhead)** 
 
 Bạn sẽ thêm 12 buổi mỗi tuần vào các ngày Thứ Hai, Tư, Sáu (2 buổi sáng, 2 buổi chiều). 
 

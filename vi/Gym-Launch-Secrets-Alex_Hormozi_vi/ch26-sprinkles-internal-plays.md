@@ -5,9 +5,9 @@ summary: Các chiến dịch kích cầu nội bộ tạo dòng tiền đột bi
 group: 'Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)'
 ---
 
-###### **Chương 26**
+#### **Chương 26**
 
-###### **Hạt rắc: Các chiến dịch nội bộ (Internal Plays)**
+#### **Hạt rắc: Các chiến dịch nội bộ (Internal Plays)**
 
 Chiến dịch nội bộ là một chiến dịch Marketing mà bạn nhắm trực tiếp đến tệp khách hàng hiện tại của mình. Chiến dịch này thường là một loại dịch vụ hoặc quyền lợi bổ sung vượt ra ngoài cấp độ hội viên hiện tại của họ. Phần khó nhất để thực hiện một chiến dịch nội bộ thành công – tức là chiến dịch mà đông đảo khách hàng hiện tại đồng ý tham gia – chính là tạo ra một **HOOK** (Cái móc câu/Thông điệp thu hút) thật xuất sắc.
 
@@ -67,13 +67,13 @@ Hook dựa trên Cộng đồng/Trải nghiệm: Đây là những hook dễ th�
 
 ***Hãy để các huấn luyện viên đứng ra bán gói này và tự lập đội của riêng họ.**
 
-###### **Ghi chú nâng cao** 
+#### **Ghi chú nâng cao** 
 
 Bạn không nhất thiết phải giới hạn chương trình nội bộ trong một danh mục cố định. Hoàn toàn có thể kết hợp chúng lại với nhau. Chẳng hạn, nếu bạn đang làm thử thách đánh bay mỡ bụng cứng đầu, hãy lồng ghép thêm yếu tố dinh dưỡng. Nhưng dinh dưỡng không phải là cái móc câu (**hook**) thu hút chính. Bạn chỉ cần hướng dẫn họ các bài tập cơ bụng và áp dụng mức thâm hụt calo vừa phải. Không cần phải làm gì quá đao to búa lớn cả. 
 
 Các mùa trong năm là thứ có thể tạo ra cú hích cực mạnh. Nếu bạn gắn một thử thách với một dịp lễ sắp tới, bạn sẽ được cộng điểm thưởng. Nó cũng giúp trả lời câu hỏi "Tại sao?". Khách hàng tiềm năng (**prospects**) thường tự hỏi: *"Tại sao họ lại làm chương trình này nhỉ?"*, và việc bám lấy một ngày lễ lớn sẽ giải đáp thắc mắc đó một cách cực kỳ gọn gàng.
 
-###### Ví dụ theo các dịp lễ 
+#### Ví dụ theo các dịp lễ 
 
 - Đập tan mỡ thừa đón hè sang (**Slim Down For Summer**) 
 
@@ -105,7 +105,7 @@ Bạn hoàn toàn có thể trả lời nhu cầu này bằng các buổi tập 
 
 Tôi có thể liệt kê dài hoài về mấy món này, nhưng bấy nhiêu thôi cũng đủ để bạn khởi động ngon lành rồi. 
 
-###### **Tại sao chiến dịch nội bộ lại tác động đến toàn bộ "chiếc bánh doanh thu"?** 
+#### **Tại sao chiến dịch nội bộ lại tác động đến toàn bộ "chiếc bánh doanh thu"?** 
 
 Lý do khiến các chiến dịch nội bộ không đứng thành một tầng riêng biệt là vì thực chất chúng giống một nguồn traffic (lưu lượng khách hàng) hơn. 
 
@@ -117,7 +117,7 @@ Chiến dịch nội bộ là một trong những bí mật lớn nhất làm n�
 
 Theo góc nhìn của tôi, đó chính là một cú đánh **Grand Slam** (thắng lợi tuyệt đối). 
 
-###### **Monetization (Kiếm tiền hóa)** 
+#### **Monetization (Kiếm tiền hóa)** 
 
 Có vô vàn cách để kiếm tiền từ những chiến dịch nội bộ này. Nhưng đây là 3 hướng đi mà tôi sẽ xoáy sâu vào: 
 
@@ -129,9 +129,9 @@ Có vô vàn cách để kiếm tiền từ những chiến dịch nội bộ n�
 
 Bạn còn nhớ biểu đồ ba vòng tròn – Thu hút (**Acquire**), Nâng tầm (**Ascend**), Bán lại (**Resell**) – ở Chương 2 chứ? Kiếm thêm khách hàng, tăng giá trị giỏ hàng trung bình, và khiến họóc mua hàng nhiều lần hơn. Chiến dịch nội bộ thỏa mãn trọn vẹn cả ba yếu tố này. 
 
-###### **Gia tăng giá trị khách hàng nhóm lớn (Retention & Blended EFT)** 
+#### **Gia tăng giá trị khách hàng nhóm lớn (Retention & Blended EFT)** 
 
-Hầu hết các phòng tập sẽ thu về trung bình từ \$3.000 đến \$10.000 mỗi 6 tuần từ các chiến dịch nội bộ. Vậy nên hãy cứ lấy con số trung bình khoảng \$4.500/tháng đi. Không phải dạng vừa đâu, và biên độ lợi nhuận (**margin**) lên tới khoảng 90%. 
+Hầu hết các phòng tập sẽ thu về trung bình từ \$3,000 đến \$10,000 mỗi 6 tuần từ các chiến dịch nội bộ. Vậy nên hãy cứ lấy con số trung bình khoảng \$4,500/tháng đi. Không phải dạng vừa đâu, và biên độ lợi nhuận (**margin**) lên tới khoảng 90%. 
 
 Mặc dù nó không tạo ra một cú nổ tiền mặt khủng khiếp như chiến dịch ngoại vi (**external play**) hay thử thách bên ngoài, nhưng đó vẫn là tiền, và nó bơm máu cho doanh nghiệp của bạn. Và đây sẽ là **SỐ TIỀN KIẾM DỄ NHẤT** đời bạn, ngoại trừ việc bán thực phẩm bổ sung. 
 
@@ -161,17 +161,17 @@ Mỗi ngày, tôi sẽ yêu cầu một huấn luyện viên quay một video h�
 
 Vì bạn thường có 25% trên tổng số 120 người nhận offer, tính ra sẽ có khoảng 30 người trong ví dụ này. (Nhưng chúng tôi từng chứng kiến những phòng gym có hơn 100 khách hàng đăng ký tham gia chiến dịch nội bộ một cách đều đặn. Giới hạn duy nhất là bầu trời.)
 
-Mức giá thường dao động từ \$150 đến \$199. Đây là những sản phẩm phân khúc thấp (low-ticket) vì không hề tốn chi phí **marketing**. Bạn đã sẵn có những data khách hàng này rồi, nên chẳng cần phải "gồng" chi phí thu hút khách hàng (CAC) nữa. Tính toán nhanh nhé: Bạn tốn \$0 đồng chi phí và thu về 30 x \$150 = \$4.500 (nói cách khác: tiền rơi từ trên trời xuống).
+Mức giá thường dao động từ \$150 đến \$199. Đây là những sản phẩm phân khúc thấp (low-ticket) vì không hề tốn chi phí **marketing**. Bạn đã sẵn có những data khách hàng này rồi, nên chẳng cần phải "gồng" chi phí thu hút khách hàng (CAC) nữa. Tính toán nhanh nhé: Bạn tốn \$0 đồng chi phí và thu về 30 x \$150 = \$4,500 (nói cách khác: tiền rơi từ trên trời xuống).
 
 **Cách thực hiện (Fulfillment):** Một buổi tập "đặc biệt" mỗi tuần kéo dài 60 phút với HLV theo mô hình 1 chọi 10 vào sáng thứ Bảy hoặc Chủ Nhật (tùy thời gian nào thuận tiện cho nhân sự của bạn).
 
 Tính ra là: 3 buổi x 6 tuần = 18 buổi, mỗi buổi 10 học viên.
 
-Vậy là bạn vừa bỏ túi \$4.500 từ gói 18 buổi, tính ra là \$250 mỗi buổi. Đây chính là PHẦN KEM TRÊN BÁNH (ICING). Bạn thực sự kiếm được tiền ngay trong quá trình thu hút một khách hàng HTP (High-Ticket Program - Chương trình giá trị cao) tiềm năng.
+Vậy là bạn vừa bỏ túi \$4,500 từ gói 18 buổi, tính ra là \$250 mỗi buổi. Đây chính là PHẦN KEM TRÊN BÁNH (ICING). Bạn thực sự kiếm được tiền ngay trong quá trình thu hút một khách hàng HTP (High-Ticket Program - Chương trình giá trị cao) tiềm năng.
 
 Trả lương HLV \$25, bạn đút túi \$225 cho mỗi buổi tập, tương đương biên lợi nhuận (margin) 90% cho dịch vụ này.
 
-Bạn có thấy vui không nếu kiếm thêm được \$4.000 mỗi sáu tuần mà lại xây dựng được một tệp khách hàng gắn kết hơn?
+Bạn có thấy vui không nếu kiếm thêm được \$4,000 mỗi sáu tuần mà lại xây dựng được một tệp khách hàng gắn kết hơn?
 
 Hầu hết các "Đế vương Gym" (Gym Lords) của chúng tôi đều rất thích điều này.
 
@@ -181,9 +181,9 @@ Hầu hết các "Đế vương Gym" (Gym Lords) của chúng tôi đều rất 
 
 $4,500 trong vòng 6 tuần = ~$3,000/tháng
 
-Nếu bạn bỏ túi thêm \$3.000/tháng vào doanh thu, đó là thêm \$25 cho mỗi khách hàng mỗi tháng và gần như toàn bộ là lợi nhuận. Dễ như ăn kẹo.
+Nếu bạn bỏ túi thêm \$3,000/tháng vào doanh thu, đó là thêm \$25 cho mỗi khách hàng mỗi tháng và gần như toàn bộ là lợi nhuận. Dễ như ăn kẹo.
 
-###### **Đưa Các Chiến Dịch Nội Bộ Vào HTP (Funnel)**
+#### **Đưa Các Chiến Dịch Nội Bộ Vào HTP (Funnel)**
 
 Đây là cách quan trọng để duy trì liên tục trung tâm lợi nhuận tuyệt vời gồm mô hình bán riêng tư 1 kèm 4 (semi-private). Giờ thì bạn cũng thấy cơ chế kiếm tiền đầu tiên đã gia tăng giá trị EFT trung bình của nhóm lớn như thế nào rồi đấy. Điều này cho phép bạn "bơm" khách hàng lên tầng thứ hai của chiếc bánh ngọt và mở rộng tệp khách hàng bán riêng tư (quá trình thăng hạng - ascension).
 
@@ -195,7 +195,7 @@ Dòng khách hàng đổ vào này gần như tự động duy trì chương tr�
 
 Vấn đề ở đây là có hàng triệu lẻ một cách để làm marketing với khách hàng hiện tại của bạn. Hãy chắc chắn rằng bạn làm điều đó, giữ chân họ tương tác, thể hiện sự quan tâm bằng cách tạo ra những trải nghiệm mới mẻ, thú vị, và tiện thể bỏ túi thêm một khoản tiền kha khá.
 
-###### **Điểm Chuyển Đổi Cho Thực Phẩm Bổ Sung (Supplements)**
+#### **Điểm Chuyển Đổi Cho Thực Phẩm Bổ Sung (Supplements)**
 
 Một trong những ưu thế lớn nhất của các chiến dịch nội bộ là chúng cho phép bạn tự thiết lập một buổi tư vấn bán hàng có trả phí (paid-for-sales-consultation).
 
@@ -221,13 +221,13 @@ Tỷ lệ chốt (%) / Chi phí ($ / Danh mục chi tiêu theo chiều dọc, S�
 
 **Tổng trung bình trên mỗi khách hàng: \$99 + \$150 + \$137 = \$386**
 
-Vậy nếu bạn chốt được 30 khách và chồng các dịch vụ phụ trợ này lên nhau, bạn sẽ nhảy vọt từ việc kiếm 30 x \$99 = \$2.970 thành 30 x \$386 = **$11.580**. Và tôi mới chỉ tính doanh thu tháng đầu tiên của gói bán riêng tư thôi đấy, để con số không bị bay bổng quá mức phi thực tế.
+Vậy nếu bạn chốt được 30 khách và chồng các dịch vụ phụ trợ này lên nhau, bạn sẽ nhảy vọt từ việc kiếm 30 x \$99 = \$2,970 thành 30 x \$386 = **$11,580**. Và tôi mới chỉ tính doanh thu tháng đầu tiên của gói bán riêng tư thôi đấy, để con số không bị bay bổng quá mức phi thực tế.
 
 Thế này thì chắc chắn là có cái để khoe với mọi người rồi đấy.
 
 Hãy tin tôi khi tôi nói rằng bạn có thể kiếm một số tiền khủng từ phòng gym của mình mà không cần phải vắt kiệt sức làm việc đầu tắt mặt tối hay mở thêm cơ sở mới. Bạn chỉ cần đối xử với nó như một doanh nghiệp thực thụ.
 
-###### **Tóm Tắt Chiến Dịch Nội Bộ (Sprinkles)**
+#### **Tóm Tắt Chiến Dịch Nội Bộ (Sprinkles)**
 
 - Khoảng 25% hội viên của bạn nên chốt các offer nội bộ.
 

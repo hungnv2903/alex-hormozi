@@ -47,7 +47,7 @@ Chẳng có ai khác mà anh muốn có bên cạnh để yểm trợ và cùng 
 
 Nâng ly cho một cuộc đời ngập tràn những điều không tưởng! 
 
-## **<u>Mục Lục</u>** 
+## **Mục Lục** 
 
 - **Mở đầu**
 - **Phần I: Thu hút (Acquisition): Có Thêm Nhiều Khách Hàng**
@@ -55,7 +55,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
    - _2. Mô hình thu hút khách hàng hiệu quả_
    - _3. Được trả tiền để đi kiếm khách hàng_
    - _4. Kéo họ đến phòng tập_
-   - _5. Thuyết phục họóc hàng_
+   - _5. Thuyết phục họ mua hàng_
    - _6. Công thức C-L-O-S-E-R_
 - **Phần II: Tối ưu hóa (Ascension): Gia Tăng Lợi Nhuận**
    - _7. Mô hình lợi nhuận lỗ hổng_
@@ -88,7 +88,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
 
 ## **Mở đầu**
 
-Tôi nghe thấy tiếng cộc cộc nặng nề phát ra từ nhữngh khớp ngón tay đập vào cánh cửa kính phía trước phòng gym. 
+Tôi nghe thấy tiếng cộc cộc nặng nề phát ra từ những khớp ngón tay đập vào cánh cửa kính phía trước phòng gym. 
 
 “Alo? Alex đấy hả?” 
 
@@ -120,7 +120,7 @@ Cách duy nhất để tôi diễn tả cảm giác của mình lúc đó cho nh
 
 Sáu tháng trước, tôi đã bán căn hộ chung cư và từ bỏ công việc tư vấn béo bở tại Washington D.C mà tôi chật vật mới xin được sau khi tốt nghiệp đại học. Tôi đang nộp hồ sơ học cao học kinh doanh (điểm GMAT của tôi còn cao hơn cả mức trung bình của Harvard và tôi cực kỳ tự hào về điều đó) thì nhận ra rằng mình căm ghét công việc hiện tại đến nhường nào và không muốn tiếp tục dấn thân vào con đường đó nữa. Thế là, trong sự bàng hoàng và kinh hãi của gia đình, tôi quyết định rẽ hướng sang thứ mình đam mê và mở một phòng gym. Tôi nhồi nhét mọi thứ có thể vào xe ô tô và lái thẳng đến California—vùng đất của những cơ hội thể hình. Tôi tự nhủ, nếu mình trụ lại được ở đây, mình có thể thành công ở bất cứ đâu.
 
-Sự thật là, tôi chẳng biết mọe gì sảng cả. Tôi hoàn toàn tay trắng và chưa sẵn sàng để vận hành một doanh nghiệp, chứ đừng nói đến một phòng gym. Phao cứu sinh duy nhất của tôi lúc bấy giờ là nỗi sợ thất bại tột độ cùng sự tự ti luôn gặm nhấm, và chính nó đã thôi thúc tôi tiến lên. Tôi không muốn nghe bất kỳ ai trong gia đình, bạn bè hay những kẻ quen biết thốt lên câu “Đã bảo rồi mà không nghe”. Tôi không muốn để bất kỳ ai thỏa mãn khi họ cho rằng mình đã đúng lúc đặt câu hỏi: “Tại sao nó lại đâm đầu vứt bỏ mọi thứ mà nó đã phải đổ bao mồ hôi nước mắt mới gây dựng được?”
+Sự thật là, tôi chẳng biết mọe gì ráo cả. Tôi hoàn toàn tay trắng và chưa sẵn sàng để vận hành một doanh nghiệp, chứ đừng nói đến một phòng gym. Phao cứu sinh duy nhất của tôi lúc bấy giờ là nỗi sợ thất bại tột độ cùng sự tự ti luôn gặm nhấm, và chính nó đã thôi thúc tôi tiến lên. Tôi không muốn nghe bất kỳ ai trong gia đình, bạn bè hay những kẻ quen biết thốt lên câu “Đã bảo rồi mà không nghe”. Tôi không muốn để bất kỳ ai thỏa mãn khi họ cho rằng mình đã đúng lúc đặt câu hỏi: “Tại sao nó lại đâm đầu vứt bỏ mọi thứ mà nó đã phải đổ bao mồ hôi nước mắt mới gây dựng được?”
 
 Tôi rất ước gì mình có thể nói rằng chính tình yêu với việc biến đổi vóc dáng và cuộc đời người khác đã mang lại thành công bước đầu cho phòng gym, nhưng không phải vậy. Ý nghĩ phải đối mặt với phán quyết từ người bố rằng mình là một kẻ thất bại còn đau đớn hơn bất cứ cực hình nào tôi từng trải qua. Ít nhất, tôi vẫn tự nhủ lòng như thế. Tôi không muốn những kẻ từng đặt cược rằng tôi sẽ thất bại lại là người chiến thắng. Chính cái tôi và sự kiêu ngạo mới là động cơ đẩy tôi đi tiếp.
 
@@ -142,7 +142,7 @@ Những ngày làm việc 12 tiếng là chuyện cơm bữa. Làm việc 16 ti�
 
 Thực tế phũ phàng là: Chúng ta dùng sức lao động thuần túy để bù đắp cho sự thiếu hụt về tư duy kinh doanh (business acumen). Chúng ta đang gồng mình bấu víu lấy hy vọng mỏng manh, chờ đợi ngày mà sự chăm chỉ sẽ đơm hoa kết trái và doanh nghiệp sẽ bước sang một chương tươi sáng hơn—nhưng cái ngày mờ ảo đó chẳng bao giờ đến.
 
-Tin vui là: Đã có sẵn một quy trình có thể lặp lại (repeatable process) giúp bạn bứt phá khỏi cái thế tiến thoái lưỡng nan đó để trở thành một chủ doanh nghiệp thực thụ. Đó chính là bí quyết giúp tôi nhân bản từ 1 cơ sở lên tới 6 cơ sở chỉ trong chưa đầy 4 năm kinh doanh, và tất cả đều được mở bằng dòng tiền tự thân (cash flow). Đó cũng là bộ khung chiến lược (framework) mà chúng tôi đang giảng dạy, đã phóng doanh nghiệp hiện tại từ mốc \$0 vọt lên mức doanh thu định hướng (run rate) hơn \$50 triệu đô la chỉ trong chưa đầy 24 tháng.
+Tin vui là: Đã có sẵn một quy trình có thể lặp lại (repeatable process) giúp bạn bứt phá khỏi cái thế tiến thoái lưỡng nan đó để trở thành một chủ doanh nghiệp thực thụ. Đó chính là bí quyết giúp tôi nhân bản từ 1 cơ sở lên tới 6 cơ sở chỉ trong chưa đầy 4 năm kinh doanh, và tất cả đều được mở bằng dòng tiền tự thân (cash flow). Đó cũng là bộ khung chiến lược (framework) mà chúng tôi đang giảng dạy, đã phóng doanh nghiệp hiện tại từ mốc $0 vọt lên mức doanh thu định hướng (run rate) hơn $50 triệu đô la chỉ trong chưa đầy 24 tháng.
 
 Và nó không mất quá nhiều thời gian đâu. Chỉ là nó _khác biệt_ hoàn toàn với những gì bạn mường tượng mà thôi.
 
@@ -164,7 +164,7 @@ Nhiều người trong số chúng ta từng lầm tưởng rằng sở hữu m�
 
 Từ hành trình “đam mê giúp đỡ người khác” đến việc “làm chủ phòng tập đầu tiên”, không biết từ lúc nào, bạn sẽ nhận ra một sự thật phũ phàng: bạn hoàn toàn thiếu những kỹ năng cơ bản nhất để vận hành một doanh nghiệp, chứ đừng nói đến một phòng tập gym. Chúng ta có thể biết rất nhiều về thể hình (fitness), nhưng điều đó không có nghĩa là chúng ta biết mảy may gì về việc kinh doanh phòng tập.
 
-Những gì bạn đang cầm trên tay là thành quả đúc kết từ công việc của tôi cho đến nay với hơn 1.200 chủ phòng tập và hơn 50 chuỗi nhượng quyền tại vô vàn thị trường khác nhau—nhỏ, lớn, bão hòa, trống vắng, giàu có, nghèo khó, mọi sắc tộc, từ Bắc chí Nam, Đông sang Tây, tại Anh, Canada, Australia, Ireland, New Zealand, Đức, cho đến Bỉ. Tôi đã mắc phải mọi sai lầm ngớ ngẩn nhất khi vận hành phòng tập của mình. Và giờ đây, bạn có thể đọc và thực hành những gì tôi đã đúc rút, để không phải đi vào vết xe đổ đó nữa.
+Những gì bạn đang cầm trên tay là thành quả đúc kết từ công việc của tôi cho đến nay với hơn 1,200 chủ phòng tập và hơn 50 chuỗi nhượng quyền tại vô vàn thị trường khác nhau—nhỏ, lớn, bão hòa, trống vắng, giàu có, nghèo khó, mọi sắc tộc, từ Bắc chí Nam, Đông sang Tây, tại Anh, Canada, Australia, Ireland, New Zealand, Đức, cho đến Bỉ. Tôi đã mắc phải mọi sai lầm ngớ ngẩn nhất khi vận hành phòng tập của mình. Và giờ đây, bạn có thể đọc và thực hành những gì tôi đã đúc rút, để không phải đi vào vết xe đổ đó nữa.
 
 _Gym Launch Secrets_ chính là cuốn cẩm nang mà lẽ ra tất cả chúng ta phải nhận được khi bước chân vào ngành fitness. Mục tiêu của tôi là cô đọng tối đa các bài học thành một định dạng logic, dễ tiêu hóa nhất dành cho các chủ phòng tập đang khao khát một khối lượng công việc bền vững và lợi nhuận tăng trưởng phi mã.
 
@@ -186,13 +186,13 @@ Tôi đã mất nhiều năm nghiên cứu về các mô hình doanh thu, tạo 
 
 Cuốn sách này là sự đúc kết của toàn bộ quá trình đó. Tôi đã chắt lọc mọi thứ mình biết về việc sở hữu một phòng tập thành công và viết hết vào đây. Tôi thực sự đau lòng khi thấy các chủ phòng tập vật lộn mưu sinh, bởi vì tôi biết có một con đường tốt hơn thế. Tôi thấu hiểu cảm giác tồi tệ khi phải ăn ngủ ngay tại phòng tập của chính mình. Đó là quãng thời gian đen tối trong cuộc đời tôi. Và tôi không muốn bất kỳ ai khác phải cảm nhận nỗi đau đó nếu tôi có thể giúp họ tránh được.
 
-Tính đến năm 2018, công ty Gym Launch của tôi đã giúp hơn 1.500 phòng tập lội ngược dòng và đạt lợi nhuận khổng lồ. Cộng đồng của chúng tôi đã tạo ra hơn 4.000 việc làm mới và doanh thu vượt mốc 1 tỷ đô-la (dựa trên mức trung bình ngoại suy từ các khảo sát nội bộ vào năm 2018). Chúng tôi đã giúp các chủ phòng tập giành lại quyền kiểm soát thời gian của chính họ, kiếm được nhiều tiền hơn và—tuyệt vời nhất là—tìm lại niềm vui với thể hình. Bởi vì đó chẳng phải là lý do khiến bạn bước chân vào ngành này từ đầu sao? Bạn thực sự yêu thích việc tập luyện và giúp người khác trở nên khỏe mạnh hơn.
+Tính đến năm 2018, công ty Gym Launch của tôi đã giúp hơn 1,500 phòng tập lội ngược dòng và đạt lợi nhuận khổng lồ. Cộng đồng của chúng tôi đã tạo ra hơn 4,000 việc làm mới và doanh thu vượt mốc 1 tỷ đô la (dựa trên mức trung bình ngoại suy từ các khảo sát nội bộ vào năm 2018). Chúng tôi đã giúp các chủ phòng tập giành lại quyền kiểm soát thời gian của chính họ, kiếm được nhiều tiền hơn và—tuyệt vời nhất là—tìm lại niềm vui với thể hình. Bởi vì đó chẳng phải là lý do khiến bạn bước chân vào ngành này từ đầu sao? Bạn thực sự yêu thích việc tập luyện và giúp người khác trở nên khỏe mạnh hơn.
 
 Bạn đã sẵn có cái tâm của người làm nghề.
 
 Giờ đây, tất cả những gì bạn cần để đạt thành công vang dội chỉ là một chút tư duy toán học chuẩn xác.
 
-Đừng để chữ “M” (Math) làm bạn sợ hãi. Nếu bạn không quá mặn mà với các con số hay mô hình kinh doanh, không sao cả. Tôi sẽ dắt tay bạn đi qua từng khái niệm một cách bài bản. Tôi sẽ mổ xẻ chi tiết ba vấn đề lớn nhất, bao gồm cả lý do tại sao chúng lại thất bại. Sau đó, tôi sẽ chỉ cho bạn giải pháp. Và để khép lại hành trình này, tôi sẽ bật mí **Mô hình Lợi nhuận Phòng tập Bánh cưới 100.000 USD/tháng** ($100K/month Wedding Cake Gym Profit Model). Chúng tôi đang áp dụng mô hình này cho mọi phòng tập mà mình đồng hành, và bạn sẽ phải ngạc nhiên về tốc độ mà mọi thứ khởi sắc khi vận hành hệ thống này.
+Đừng để chữ “M” (Math) làm bạn sợ hãi. Nếu bạn không quá mặn mà với các con số hay mô hình kinh doanh, không sao cả. Tôi sẽ dắt tay bạn đi qua từng khái niệm một cách bài bản. Tôi sẽ mổ xẻ chi tiết ba vấn đề lớn nhất, bao gồm cả lý do tại sao chúng lại thất bại. Sau đó, tôi sẽ chỉ cho bạn giải pháp. Và để khép lại hành trình này, tôi sẽ bật mí **Mô hình Lợi nhuận Phòng tập Bánh cưới $100,000/tháng** ($100K/month Wedding Cake Gym Profit Model). Chúng tôi đang áp dụng mô hình này cho mọi phòng tập mà mình đồng hành, và bạn sẽ phải ngạc nhiên về tốc độ mà mọi thứ khởi sắc khi vận hành hệ thống này.
 
 **Bạn Sẽ Nhận Được Gì Từ Cuốn Sách Này?**
 

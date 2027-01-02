@@ -5,11 +5,7 @@ summary: '5 công cụ thực thi giữ chân hội viên: chủ động nhắn 
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-###### **chương 16**
-
-###### **QUY TRÌNH:**
-
-###### **Năm Kỵ Sĩ Giữ Chân Khách Hàng (The Five Horsemen Of Retention)**
+### **Chương 16: QUY TRÌNH — Năm Kỵ Sĩ Giữ Chân Khách Hàng (The Five Horsemen Of Retention)**
 
 Chúng ta sử dụng nhiều “vũ khí” tại mỗi điểm chạm trong vòng đời khách hàng nhằm tăng mức độ tương tác, nâng cao giá trị trọn đời (**LTV - Lifetime Value**), đồng thời dẫn dắt họ tiến xa hơn trên hành trình này. Nói cách khác, khách hàng ở lại càng lâu, họ càng có khả năng hoàn thành bốn cột mốc ở chương trước: Kết nối (Connect), Giới thiệu (Refer), Làm chứng thực (Testify), và Nâng cấp (Ascend). Do đó, mục tiêu của chúng ta là giữ chân họ càng lâu càng tốt để tăng xác suất cả bốn điều trên xảy ra—và hy vọng là diễn ra lặp đi lặp lại.
 
@@ -37,7 +33,7 @@ Và hãy nhớ rằng, việc giảm tỷ lệ rời bỏ từ 9% xuống 3% tí
 
 Bây giờ, hãy cùng mổ xẻ kỹ hơn từng "kỵ sĩ" này.
 
-###### **Công cụ giữ chân #1: Chủ động liên hệ (Reach-Outs)**
+#### **Công cụ giữ chân #1: Chủ động liên hệ (Reach-Outs)**
 
 Tôi có thể cố làm cho nó nghe có vẻ cao siêu, nhưng tất cả những gì bạn cần làm là CÁ NHÂN HÓA việc nhắn tin qua SMS hoặc Messenger cho từng khách hàng cứ sau mỗi 14 ngày. Ai đó trong đội ngũ của bạn phải liên hệ với từng cá nhân trong phòng gym hai lần một tháng giống như một lần đo nhịp tim vậy.
 
@@ -51,7 +47,7 @@ Miễn là mọi người đều được “chạm” đến tối thiểu mỗ
 
 Về cơ bản, bạn có thể chia toàn bộ khách hàng thành các nhóm và phân công mỗi huấn luyện viên phụ trách một nhóm. Điều này phụ thuộc vào quy mô và cơ sở hạ tầng phòng gym của bạn. Việc liên hệ với 200 khách hàng đóng phí tự động hàng tháng (**EFT**) rất khác so với việc liên hệ 600 người trở lên. (Tôi sẽ không bàn sâu về hệ thống dành cho quy mô từ 400+ EFT với mức giá \$200/tháng, vì hầu hết những ai đang đọc sách này chưa vươn tới mức đó).
 
-###### **Giao tiếp chân thành thu hút sự chú ý**
+#### **Giao tiếp chân thành thu hút sự chú ý**
 
 Bạn có biết tại sao khách hàng tập 1-1 (personal training) lại ở lại lâu hơn gấp tỉ lần so với khách hàng phòng gym thông thường không?
 
@@ -63,7 +59,7 @@ Con người luôn khát khao sự kết nối. Họ thèm khát sự quan tâm.
 
 Lời khuyên của tôi là hãy HỆ THỐNG HÓA quy trình giao tiếp, nhưng tuyệt đối ĐỪNG TỰ ĐỘNG HÓA nó, đặc biệt là với khách hàng hiện tại.
 
-Ngay cả khi có hơn 1.000 khách hàng hoạt động (như mô hình Gym Lords của chúng tôi), chúng tôi vẫn sử dụng Google Sheets và các nhân sự đóng vai trò chăm sóc khách hàng (concierge) để đảm bảo mọi người đều nhận được sự quan tâm dồi dào từ chúng tôi. Chúng tôi gửi rất nhiều tin nhắn mang tinh thần “chỉ vì chúng tôi yêu quý bạn”. Thời điểm trước khi công nghệ phát triển như bây giờ, chúng tôi dùng bảng kẹp giấy ghi danh sách toàn bộ hội viên phòng gym. Việc này đòi hỏi *sự nỗ lực*, nhưng nó hoàn toàn xứng đáng. Và cảm giác đối xử với mọi người như những vị vua quả thực rất tuyệt vời.
+Ngay cả khi có hơn 1,000 khách hàng hoạt động (như mô hình Gym Lords của chúng tôi), chúng tôi vẫn sử dụng Google Sheets và các nhân sự đóng vai trò chăm sóc khách hàng (concierge) để đảm bảo mọi người đều nhận được sự quan tâm dồi dào từ chúng tôi. Chúng tôi gửi rất nhiều tin nhắn mang tinh thần “chỉ vì chúng tôi yêu quý bạn”. Thời điểm trước khi công nghệ phát triển như bây giờ, chúng tôi dùng bảng kẹp giấy ghi danh sách toàn bộ hội viên phòng gym. Việc này đòi hỏi *sự nỗ lực*, nhưng nó hoàn toàn xứng đáng. Và cảm giác đối xử với mọi người như những vị vua quả thực rất tuyệt vời.
 
 Dưới đây là một số cách đã phát huy hiệu quả với chúng tôi:
 
@@ -79,7 +75,7 @@ Dưới đây là một số cách đã phát huy hiệu quả với chúng tôi
 
 6. Lập báo cáo vắng mặt - không đến lớp (no-show report - tính năng có sẵn trên hầu hết các nền tảng phần mềm **CRM**). Khách hàng mới KHÔNG THỂ bỏ tập. Đó phải là ưu tiên số một. Hãy chủ động liên hệ và kết nối với họ.
 
-###### **Công cụ giữ chân #2: Theo dõi tần suất tập luyện (Attendance Tracking)**
+#### **Công cụ giữ chân #2: Theo dõi tần suất tập luyện (Attendance Tracking)**
 
 Lại một lần nữa, việc này rất đơn giản nhưng hầu hết các phòng gym lại không làm. Hãy trở nên xuất chúng bằng cách làm những việc tẻ nhạt mà không ai khác muốn làm.
 
@@ -113,7 +109,7 @@ Tuần 5: HỦY GÓI (CANCEL)
 
 Điểm tuyệt vời là khi bạn can thiệp từ Tuần 2, bạn không chỉ giữ lại doanh thu cho doanh nghiệp mà thực chất đang **GIÚP HỌ KIÊN TRÌ VỚI LỐI SỐNG LÀNH MẠNH**. Đó mới là điều cốt lõi.
 
-###### **Công cụ giữ chân #3: Thiệp viết tay (Handwritten Cards)**
+#### **Công cụ giữ chân #3: Thiệp viết tay (Handwritten Cards)**
 
 Bạn sẽ muốn gửi thiệp viết tay ở nhiều thời điểm trong vòng đời khách hàng (customer lifecycle).
 
@@ -149,7 +145,7 @@ Cách thứ ba để sử dụng thiệp là dùng chúng như một điểm ch�
 
 Về tỷ lệ, tôi khuyên cứ một tấm thiệp thăm hỏi bình thường thì tấm tiếp theo sẽ là lời mời gọi/nhờ vả. Dù vậy, nội dung chính của thiệp vẫn phải là ca ngợi người nhận, và chỉ phần tái bút (P.S.) mới là chỗ để đưa ra lời đề nghị (chẳng hạn như mời tham gia sự kiện, kéo theo bạn bè cùng tập, hoặc trải nghiệm một chương trình mới).
 
-###### **Công cụ giữ chân #4: Sự kiện thành viên (Member Events)**
+#### **Công cụ giữ chân #4: Sự kiện thành viên (Member Events)**
 
 Trụ cột tiếp theo là tổ chức các buổi giao lưu định kỳ cho khách hàng, chẳng hạn như một buổi tối chơi golf mini (putt-putt golf) hoặc tiệc hồ bơi (pool party). Những hoạt động này giúp mọi người gắn kết và hòa nhập sâu hơn vào cộng đồng của bạn. Suy cho cùng, trong lúc tập luyện hay lúc đến và rời phòng tập, khách hàng không có nhiều thời gian để trò chuyện—vốn là yếu tố cốt lõi giúp con người xích lại gần nhau. Các sự kiện sẽ giúp các thành viên tề tựu trong một không gian thư giãn hơn, ít áp lực về mục tiêu hơn và chỉ để xả hơi.
 
@@ -215,7 +211,7 @@ Bạn thấy đấy, mọi thứ đang dần khớp với nhau phải không?
 
 - Đánh bóng nhựa Wiffle Ball 
 
-###### **Công cụ giữ chân khách hàng #5: Phỏng vấn khi rời đi (Exit Interviews)** 
+#### **Công cụ giữ chân khách hàng #5: Phỏng vấn khi rời đi (Exit Interviews)** 
 
 Mảnh ghép cuối cùng trong "bộ tứ kỵ sĩ" giữ chân khách hàng cực kỳ đơn giản: phỏng vấn khi khách muốn hủy dịch vụ (exit interviews). 
 

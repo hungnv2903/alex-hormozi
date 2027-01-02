@@ -5,11 +5,7 @@ summary: 'Tổng quan mô hình lợi nhuận nhiều tầng kiểu Bánh Cướ
 group: 'Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)'
 ---
 
-###### **<u>Phần IV</u>**
-
-###### **Nướng Bánh**
-
-241
+## **Phần IV: Nướng Bánh (Baking The Cake)**
 
 Bạn là một trong số ít những người kiêu hãnh đã vượt qua mốc ba phần tư chặng đường của cuốn sách này. Thực tế là, phần lớn mọi người còn chẳng đọc qua nổi chương đầu tiên của bất kỳ cuốn sách nào. Thế nên, việc bạn đang đọc những dòng này đồng nghĩa với việc bạn là một chú kỳ lân độc bản. Xin chúc mừng.
 
@@ -21,7 +17,7 @@ Những gì tôi sắp phác thảo dưới đây chính là mô hình tiên ti�
 
 Khái niệm này rất đơn giản—giống như một chiếc bánh cưới (wedding cake). Có hai động lực chính tạo nên tính lợi nhuận của Mô hình Phòng Gym Bánh Cưới (Wedding Cake Gym Model).
 
-###### **Động lực chính #1: Đường cong mua sắm thích ứng (Accommodating Buying Curve)**
+#### **Động lực chính #1: Đường cong mua sắm thích ứng (Accommodating Buying Curve)**
 
 Động lực đầu tiên trong mô hình này là tối đa hóa lợi nhuận trên mỗi khách hàng. Mỗi người đều chi tiền cho rất nhiều thứ khác nhau. Việc bạn cần làm là tối đa hóa số tiền mình có thể "móc" từ khách hàng dựa trên ưu tiên và sức mua của họ trong một ngách duy nhất.
 
@@ -35,18 +31,18 @@ Hãy tưởng tượng chúng ta chọn ngẫu nhiên 10 khách hàng tại phò
 
 Khi làm được điều này, vì những người giàu thường giàu HƠN RẤT NHIỀU so với mức nghèo của người nghèo, nên rất nhiều lần bạn có thể thu về giá trị gấp 3x, 4x, 5x, hoặc thậm chí 10x từ chính khách hàng đó. Tôi dùng các con số đơn giản ở đây chỉ để dễ minh họa thôi nhé.
 
-###### **VÍ DỤ: Phòng Gym Thông Thường**
+#### **VÍ DỤ: Phòng Gym Thông Thường**
 
 10 khách hàng được đối xử y hệt nhau
-10 x \$100 = Tổng doanh thu hàng tháng \$1.000
+10 x \$100 = Tổng doanh thu hàng tháng \$1,000
 Giá trị trung bình hàng tháng trên mỗi khách hàng = \$100
 
-###### **VÍ DỤ: Đường Cung Mua Sắm Thích Ứng**
+#### **VÍ DỤ: Đường Cung Mua Sắm Thích Ứng**
 
 8 khách hàng "yếu" x \$100 = \$800
-2 khách hàng "mạnh" x \$600 = \$1.200
-$800 + \$1.200 = \$2.000
-Trung bình mỗi khách hàng hàng tháng = \$200 ($2.000 / 10)
+2 khách hàng "mạnh" x \$600 = \$1,200
+$800 + \$1,200 = \$2,000
+Trung bình mỗi khách hàng hàng tháng = \$200 ($2,000 / 10)
 
 Vậy là chỉ bằng cách bổ sung tầng thứ hai này, bạn đã nhân đôi doanh thu VÀ phục vụ khách hàng đúng với cách họ mong muốn được phục vụ nhất.
 
@@ -54,7 +50,7 @@ Và điều này, đổi lại, cho phép bạn gia tăng tổng LTV (Giá trị
 
 Đó là cách đầu tiên để chúng ta tối đa hóa lợi nhuận trên mỗi khách hàng.
 
-###### **Động lực chính #2: Tối đa hóa các đường cong mua sắm trên mỗi khách hàng**
+#### **Động lực chính #2: Tối đa hóa các đường cong mua sắm trên mỗi khách hàng**
 
 Cách thứ hai để tối đa hóa lợi nhuận trên mỗi khách hàng là khai thác các "ví tiền" hoặc các ngách chi tiêu khác nhau.
 
@@ -68,7 +64,7 @@ Bạn càng khai thác được nhiều trung tâm giá trị (value centers) n�
 
 Đó là cách bạn thay đổi thế giới. Bạn tối đa hóa tầm với của mình. Và cách để làm điều đó là phục vụ khách hàng ở càng nhiều cấp độ và càng cao cấp càng tốt. Đó chính là GIÁ TRỊ (VALUE). Đó là cách bạn chiến thắng. Và đó là cách các phòng gym của chúng ta được thiết kế để trở thành những cỗ máy in tiền.
 
-###### **CẢNH BÁO**
+#### **CẢNH BÁO**
 
 Trước khi chúng ta đi quá xa, mô hình tôi sắp trình bày KHÔNG CÓ NGHĨA là lời cổ vũ bạn xách mông lên và đi mở thêm năm công ty khác. Làm vậy với đại đa số người khác chẳng khác nào tự sát.
 
@@ -78,9 +74,7 @@ Tuy nhiên, nếu bạn vắt óc suy nghĩ một chút, bạn vẫn có thể t
 
 Hãy cùng nhìn kỹ hơn vào Mô hình Bánh Cưới.
 
-###### **chương 22**
-
-###### **Mô Hình Lợi Nhuận Phòng Gym Bánh Cưới (The Wedding Cake Gym Profit Model)**
+### **Chương 22: Mô Hình Lợi Nhuận Phòng Gym Bánh Cưới (The Wedding Cake Gym Profit Model)**
 
 Tôi xin thú nhận ngay: mô hình mà tôi chuẩn bị mổ xẻ cho bạn đây còn đỉnh hơn và hiệu quả hơn bất kỳ mô hình nào tôi từng dùng ở cả sáu phòng gym của mình trước đây. Lý do là vì những phòng gym cũ của tôi chỉ mang "phiên bản 1.0". Chúng vận hành ổn, nhưng vẫn còn quá nhiều điểm cần cải tiến.
 
@@ -106,13 +100,13 @@ Cứ như vậy, tất cả mọi người đều thích nghi, triển khai và 
 
 ĐÓ là cách chúng tôi duy trì vị thế dẫn trước và tiếp tục mang lại giá trị cho những chủ phòng gym xuất sắc nhất của mình. Chúng tôi bán cho họ những hệ thống đã được chứng minh là chạy tốt, để họ chỉ việc "cắm vào là chạy" (plug and play) mà không phải gánh chịu chi phí của thất bại hay lãng phí thời gian, công sức. Đó cũng là lý do vì sao rất nhiều người leo lên nấc thang lợi nhuận nhanh đến vậy. Khi bạn có trong tay thông tin đúng đắn, bạn sẽ chẳng mất nhiều thời gian để tạo ra những bước ngoặt khổng lồ.
 
-Chúng tôi chi hơn 100.000 đô-la mỗi tháng chỉ để thử nghiệm các chiến lược cho khách hàng của mình. (Và chắc chắn con số đó còn cao hơn nữa vào thời điểm bạn đọc cuốn sách này). Đó là cách chúng tôi chắc chắn rằng phương pháp của mình luôn hiệu quả… ngay lúc này… ở thời điểm hiện tại.
+Chúng tôi chi hơn 100,000 đô-la mỗi tháng chỉ để thử nghiệm các chiến lược cho khách hàng của mình. (Và chắc chắn con số đó còn cao hơn nữa vào thời điểm bạn đọc cuốn sách này). Đó là cách chúng tôi chắc chắn rằng phương pháp của mình luôn hiệu quả… ngay lúc này… ở thời điểm hiện tại.
 
 Một lưu ý nhỏ bên lề: đây chính là lý do vì sao thông tin là thứ giá trị nhất trên thế giới. Bởi vì nó mua cho bạn THỜI GIAN. Thông tin càng chất lượng, bạn triển khai càng nhanh, thấy kết quả càng sớm và có thể "nhảy cóc" qua cả chặng đường mò mẫm cũ. Đó là cách chúng tôi giúp một phòng gym từ chỗ chật vật kiếm được vài trăm ngàn đô-la mỗi năm vươn lên mốc trên một triệu đô chỉ trong vòng sáu tháng. Không phải chủ phòng gym bỗng dưng mọc ra đôi cánh thần kỳ, mà đơn giản là họ đã nắm bắt được một bộ kỹ năng mới dựa trên những thông tin ưu việt hơn.
 
 Các chủ phòng gym sở hữu đạo đức nghề nghiệp và tinh thần cày cuốc đáng nể hơn bất kỳ nhóm đối tượng nào tôi từng gặp. Làm việc 12 tiếng một ngày là chuyện cơm bữa. Thế nên, nếu phòng gym của bạn vẫn dậm chân tại chỗ, không phải vì bạn cần làm việc chăm chỉ hơn — mà là bạn cần áp dụng sự chăm chỉ đó vào một mô hình tốt hơn. Khi bạn làm được điều đó, phép màu sẽ xuất hiện.
 
-###### **Mô hình Bánh Cưới (The Wedding Cake Model)**
+#### **Mô hình Bánh Cưới (The Wedding Cake Model)**
 
 Vậy bạn đã sẵn sàng đào sâu vào những phần "ngon nghẻ" nhất chưa?
 
@@ -135,7 +129,7 @@ Có hai thành phần chính trong mỗi tầng của Mô hình Lợi nhuận Ph
 
 Bất kỳ chiếc bánh ngon nào cũng phải có đủ cả hai thứ này. (Và nếu bạn giống vợ tôi, bạn sẽ tin rằng một chiếc bánh ngon thực thụ phải có thật nhiều kem). Nhưng vấn đề là, chúng kết hợp với nhau một cách bổ trợ (synergistically), và thực tế là chẳng thể có bên nào tồn tại độc lập nếu thiếu bên kia.
 
-###### **Lớp kem phủ (Icing)**
+#### **Lớp kem phủ (Icing)**
 
 Lớp kem phủ đại diện cho dòng tiền mặt ở giai đoạn đầu (front-end cash flow) từ những khách hàng mới. Điều này giúp bạn có được khách hàng một cách có lãi, đồng thời cung cấp nguồn lực tài chính để mang lại cho họ những trải nghiệm tuyệt vời. Nó cũng cho phép bạn tự do chi trả cho bất kỳ nền tảng truyền thông nào bạn muốn, bởi vì bạn có thể "mua sự chú ý" (buy eyeballs) bằng chính dòng tiền mà khách hàng mang lại. Đây là cách giúp bạn không bao giờ phải lo đói vốn nữa.
 
@@ -145,7 +139,7 @@ Nhưng bạn không thể sống hoàn toàn dựa vào dòng tiền mặt ban �
 
 Vì vậy, bạn không thể làm ra một chiếc bánh chỉ toàn kem phủ, cho dù nó có hấp dẫn và ngon miệng đến đâu đi nữa.
 
-###### **Phần cốt bánh (Cake)**
+#### **Phần cốt bánh (Cake)**
 
 Cốt bánh đại diện cho dòng tiền định kỳ (recurring cash flow) từ những khách hàng cũ đang thăng hạng và tiếp tục chi tiêu. Đây chính là doanh thu từ hội viên dài hạn (EFT) của bạn. Nó là xương sống và là trụ cột vững chắc cho sự ổn định của doanh nghiệp. Bởi vì khi ngày nắng gắt đến và lớp kem phủ tan chảy mỏng tang (điều chắc chắn sẽ xảy ra), bạn sẽ rất cần một tập khách hàng quen thuộc đóng phí đều đặn để vượt qua giông bão.
 
@@ -155,14 +149,13 @@ Hiểu được hai cốt lõi này chính là ranh giới phân định giữa 
 
 Dĩ nhiên, chúng ta không đời nào thỏa mãn với một chiếc bánh ngọt trà chiều nhỏ xinh ở đây. Chúng ta đang xây dựng một mô hình bánh cưới hoành tráng nhiều tầng. Vậy các tầng khác nhau bao gồm những gì?
 
-###### **Tổng quan về Mô hình Bánh Cưới (Wedding Cake Overview)**
+#### **Tổng quan về Mô hình Bánh Cưới (Wedding Cake Overview)**
 
 Mô hình bánh cưới chính gồm có ba tầng — mỗi tầng đều có các lớp kem phủ (dòng tiền ban đầu) và cốt bánh (dòng tiền định kỳ). Điều này có nghĩa là từ ba tầng này, thực chất bạn đang sở hữu tới sáu nguồn doanh thu. Nghe hời hơn hẳn một nguồn đơn lẻ phải không nào?
 
 Bạn có thể quan sát cấu trúc ba tầng được phác thảo trong hình minh họa dưới đây.
 
-<!-- Start of picture text -->
-Lớp kem phủ bề mặt (Icing Cake)<br>Tiền mặt ban đầu & Tiền định kỳ<br>3 6 12 tháng<br>tự động gia hạn (autoship)<br>500 - 700 /tháng<br>1 : 4 tập bán riêng tư (semis eft)<br>ghi nợ định kỳ (recurring eft)<br>500 - 5000<br>Gói cao cấp 12 tuần (high ticket)<br>1500 - 3000<br>167 - 225 /tháng<br>Các gói tập (Packages)<br>200 - 400 /tháng<br>thử thách và<br>chương trình có thời hạn<br>400 - 1000<br>chiến dịch<br>nội bộ<br>tầng 3<br>thực phẩm bổ sung (supps)<br>tầng 2<br>bán riêng tư (semis)<br>tầng 1<br>nhóm lớn<br><!-- End of picture text -->
+![Tổng quan Mô hình Bánh Cưới (Wedding Cake Overview)](../../assets/images/gym-launch/04-22-00.png)
 
 Bạn nên triển khai các hình thức theo đúng thứ tự sau: tập luyện nhóm lớn (large-group), tập bán riêng tư (semi-private), và bán thực phẩm bổ sung (supplements).
 
@@ -176,7 +169,7 @@ Tiếp theo, tôi sẽ vạch ra các trung tâm lợi nhuận dễ hái ra ti�
 
 Tôi có thể hứa với bạn rằng, một khi bạn tận mắt chứng kiến mọi cách thức chúng tôi kiếm tiền từ phòng gym, và cách chúng tôi vận hành nó với mức độ phức tạp tăng dần cho doanh nghiệp, bạn sẽ mê mẩn chúng cho mà xem… mê tơi luôn ấy chứ.
 
-###### **Con Số Thực Tế**
+#### **Con Số Thực Tế**
 
 Hình ảnh phía trên cung cấp cho bạn cái nhìn tổng quan về từng tầng của chiếc bánh. Nhưng tôi muốn bổ sung thêm các con số cụ thể để cho bạn thấy những gì hoàn toàn khả thi.
 
@@ -184,7 +177,7 @@ Lưu ý rằng, đây là các con số trung bình từ một cơ sở không d
 
 Đây là những cột mốc hoàn toàn trong tầm tay mà bạn có thể đạt được chỉ bằng cách để những con người bình thường thực hiện các quy trình kinh doanh bình thường, tẻ nhạt. Còn nếu bạn đang sở hữu một đội ngũ toàn những ngôi sao (rock stars), kết quả bạn đạt được sẽ còn khủng hơn thế nữa.
 
-###### **Các Giả Định**
+#### **Các Giả Định**
 
 - 30 khách hàng mới mỗi tháng từ nguồn tài chính do khách hàng tự tài trợ (client-financed acquisition)
 
@@ -202,37 +195,37 @@ Và việc có một khách hàng mỗi tuần cho các gói high-ticket cũng c
 
 Tất cả những điều này để nói lên rằng: tôi đang cố tình sử dụng những con số thấp đến mức dễ dàng đạt được để bạn có thể thấy được sức mạnh khủng khiếp của mô hình này.
 
-###### **Tầng số #1: Nhóm Lớn (Large Group)**
+#### **Tầng số #1: Nhóm Lớn (Large Group)**
 
-ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu (Front-End Revenue Layer): 30 x \$500 = \$15.000/tháng 
+ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu (Front-End Revenue Layer): 30 x \$500 = \$15,000/tháng 
 
 CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ (Recurring Revenue Layer)
 
 30 khách hàng mới x 0,65 (tỷ lệ chuyển đổi sang định kỳ) / 0,08 (tỷ lệ rời bỏ) = 243
 
-243 khách hàng định kỳ x \$167 = \$40.581/tháng
+243 khách hàng định kỳ x \$167 = \$40,581/tháng
 
-###### **TỔNG CHO TẦNG SỐ #1 = \$55.581**
+#### **TỔNG CHO TẦNG SỐ #1 = \$55,581**
 
-###### **Tầng số #2: Tập Bán Riêng Tư (Semi-Privates)**
+#### **Tầng số #2: Tập Bán Riêng Tư (Semi-Privates)**
 
-ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu: 4 x \$2.500 = \$10.000/tháng
+ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu: 4 x \$2,500 = \$10,000/tháng
 
 CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ
 
 4 khách hàng mới x 0,65 (tỷ lệ chuyển đổi) / 0,08 = 32 khách hàng định kỳ
 
-32 x \$550/tháng = \$17.600/tháng
+32 x \$550/tháng = \$17,600/tháng
 
-###### **TỔNG CHO TẦNG SỐ #2 = \$27.600**
+#### **TỔNG CHO TẦNG SỐ #2 = \$27,600**
 
-###### **Tầng số #3: Thực Phẩm Bổ Sung (Supplements)**
+#### **Tầng số #3: Thực Phẩm Bổ Sung (Supplements)**
 
 ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu
 
 34 (30 nhóm lớn + 4 nhóm nhỏ) x 0,85 (tỷ lệ mua hàng - take rate) = 29 người mua
 
-29 người mua x \$200 (giá vé trung bình - average ticket price) = \$5.800
+29 người mua x \$200 (giá vé trung bình - average ticket price) = \$5,800
 
 Không có bước chuyển đổi nào ở đây cả, nên toàn bộ số này sẽ đổ thẳng vào doanh thu định kỳ. Khoản này sẽ không được cộng dồn vào tổng doanh thu của tầng, vì doanh thu định kỳ đã gộp luôn lần bán đầu tiên này trong công thức dưới đây, nhưng tôi nghĩ sẽ hữu ích nếu bạn thấy cách mình kiếm tiền ngay lập tức từ chi phí khách hàng tự tài trợ (acquisition).
 
@@ -240,11 +233,11 @@ CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ
 
 29 lượt đăng ký mới / 0,23 (tỷ lệ rời bỏ) = 126 khách hàng mua thực phẩm bổ sung định kỳ mỗi tháng
 
-126 x \$200 = \$25.200
+126 x \$200 = \$25,200
 
-###### **TỔNG CHO TẦNG SỐ #3 = \$25.200**
+#### **TỔNG CHO TẦNG SỐ #3 = \$25,200**
 
-Tổng Doanh Thu Cho Mô Hình Bánh Cưới (chỉ tính 3 tầng đầu, chưa gồm hạt kim tuyến) = **$108.381/tháng**
+Tổng Doanh Thu Cho Mô Hình Bánh Cưới (chỉ tính 3 tầng đầu, chưa gồm hạt kim tuyến) = **$108,381/tháng**
 
 Tôi chỉ đang mong bạn hãy đặt trọn niềm tin vào tôi. Và hy vọng rằng sự tò mò của bạn vẫn đang bị kích thích để muốn khám phá chi tiết cách vận hành của từng tầng bánh này.
 

@@ -81,9 +81,9 @@ Nhưng tại sao việc giữ chân khách hàng lại dễ dàng đến vậy �
 
 Áp dụng toàn bộ các hệ thống trong phần này, nếu bạn có thể cắt giảm tỷ lệ khách hàng rời bỏ (churn) từ 10% (mức trung bình ngành) xuống còn 3% (mức mà các phòng gym áp dụng các hệ thống này đạt được), bạn sẽ gia tăng giá trị trọn đời (LTV) của mọi khách hàng tại phòng gym lên gấp 3.3 lần.
 
-Chi phí để giữ chân một khách hàng rơi vào khoảng 10 USD mỗi tháng (bao gồm chi phí thiệp chúc mừng và quỹ lương cho thời gian nhân viên chủ động tương tác). Nhưng việc này cho phép bạn nhân lên 3.3 lần số tiền mà khách hàng đó chi trả cho bạn. Vì vậy, nếu thời hạn thanh toán tự động EFT trung bình của bạn trước khi áp dụng các hệ thống này là 10 tháng với mức 167 USD/tháng, và sau khi áp dụng, bạn giữ chân họ được 33 tháng (10 x 3.3), bạn sẽ đút túi THÊM MỘT KHOẢN 3.841 USD (167 USD x 23). Và để đổi lấy 3.841 USD doanh thu bổ sung này, bạn chỉ đơn giản cần chi ra 10 USD/tháng trong suốt 33 tháng (bởi vì bạn không thể khôn lỏi bắt đầu tính từ tháng thứ 10 được, đúng chứ?).
+Chi phí để giữ chân một khách hàng rơi vào khoảng 10 USD mỗi tháng (bao gồm chi phí thiệp chúc mừng và quỹ lương cho thời gian nhân viên chủ động tương tác). Nhưng việc này cho phép bạn nhân lên 3.3 lần số tiền mà khách hàng đó chi trả cho bạn. Vì vậy, nếu thời hạn thanh toán tự động EFT trung bình của bạn trước khi áp dụng các hệ thống này là 10 tháng với mức 167 USD/tháng, và sau khi áp dụng, bạn giữ chân họ được 33 tháng (10 x 3.3), bạn sẽ đút túi THÊM MỘT KHOẢN 3,841 USD (167 USD x 23). Và để đổi lấy 3,841 USD doanh thu bổ sung này, bạn chỉ đơn giản cần chi ra 10 USD/tháng trong suốt 33 tháng (bởi vì bạn không thể khôn lỏi bắt đầu tính từ tháng thứ 10 được, đúng chứ?).
 
-Câu hỏi tu từ: Bạn có muốn bỏ ra vỏn vẹn 330 USD để đổi lấy 3.841 USD quay trở lại không? (Chưa kể đến tất cả những thứ khác họ sẽ mua, những người bạn mà họ sẽ giới thiệu (referral), và các gói dịch vụ nâng cấp (upsell) mà họ sẽ hướng tới.)
+Câu hỏi tu từ: Bạn có muốn bỏ ra vỏn vẹn 330 USD để đổi lấy 3,841 USD quay trở lại không? (Chưa kể đến tất cả những thứ khác họ sẽ mua, những người bạn mà họ sẽ giới thiệu (referral), và các gói dịch vụ nâng cấp (upsell) mà họ sẽ hướng tới.)
 
 Ờ, tôi cũng thế.
 
@@ -91,17 +91,17 @@ Dưới đây là một ví dụ cụ thể.
 
 **Cách Làm Cũ (Không hiểu rõ mình đang kinh doanh cái gì, phó mặc việc giữ chân khách hàng cho vận may)** 
 
-Thời gian EFT trung bình: 10 tháng | Giá: 167 USD | Đầu tư giữ chân: 0 USD | Tổng LTV: 1.670 USD 
+Thời gian EFT trung bình: 10 tháng | Giá: 167 USD | Đầu tư giữ chân: 0 USD | Tổng LTV: 1,670 USD 
 
 **Cách Làm Mới (Hiểu rõ bản chất kinh doanh, triển khai hệ thống chủ đích để giữ chân khách hàng)** 
 
-Thời gian EFT trung bình: 33 tháng | Giá: 167 USD | Đầu tư giữ chân: 330 USD (10 USD/tháng trong 33 tháng) | Tổng LTV: 5.511 USD 
+Thời gian EFT trung bình: 33 tháng | Giá: 167 USD | Đầu tư giữ chân: 330 USD (10 USD/tháng trong 33 tháng) | Tổng LTV: 5,511 USD 
 
 **Doanh thu bổ sung nhờ sử dụng hệ thống giữ chân khách hàng** 
 
 LTV Mới - LTV Cũ = Doanh thu bổ sung từ khoản đầu tư giữ chân 
 
-5.511 USD - 1.670 USD = **3.841 USD doanh thu tạo ra từ 330 USD chi phí giữ chân** (chưa tính các lượt giới thiệu (referral), các sản phẩm khác, chương trình khác, upsell và cross-sell) 
+5,511 USD - 1,670 USD = **3,841 USD doanh thu tạo ra từ 330 USD chi phí giữ chân** (chưa tính các lượt giới thiệu (referral), các sản phẩm khác, chương trình khác, upsell và cross-sell) 
 
 Mức hoàn vốn (ROI) tối thiểu 11:1 cho mỗi khách hàng bạn có nghe có vẻ là một khoản đầu tư hời không? Tôi nghĩ là có đấy. 
 

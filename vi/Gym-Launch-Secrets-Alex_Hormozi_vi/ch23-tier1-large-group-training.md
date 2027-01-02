@@ -5,17 +5,17 @@ summary: Chiến lược chuyển đổi khách hàng từ chương trình thử
 group: 'Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)'
 ---
 
-###### **Chương 23**
+#### **Chương 23**
 
-###### **Tầng 1:**
+#### **Tầng 1:**
 
-###### **Tập Luyện Nhóm Lớn (Large-Group Training)**
+#### **Tập Luyện Nhóm Lớn (Large-Group Training)**
 
 Tầng đế của chiếc bánh cưới đại diện cho các lớp tập luyện nhóm lớn của bạn. Ở một số cơ sở, con số này là hơn 40 người mỗi buổi; ở những nơi khác thì chỉ có 20. Dù thế nào đi nữa, đây vẫn là nhóm có quy mô lớn hơn trong hai nhóm hình thức tập luyện của bạn.
 
-###### **Kem Phủ Nhóm Lớn: Tiền Mặt Ban Đầu (Front-End Cash)**
+#### **Kem Phủ Nhóm Lớn: Tiền Mặt Ban Đầu (Front-End Cash)**
 
-Hãy nhớ rằng, lớp kem phủ chính là tiền mặt ban đầu, có nghĩa là bạn cần phải bán thứ gì đó ở đây với mức giá cao (high-ticket). Thành thật mà nói, tôi không cho mức giá \$400–$1.000 là cao (high-ticket), nhưng phần lớn các chủ phòng gym mà chúng tôi trò chuyện hồi đầu đều nghĩ thế.
+Hãy nhớ rằng, lớp kem phủ chính là tiền mặt ban đầu, có nghĩa là bạn cần phải bán thứ gì đó ở đây với mức giá cao (high-ticket). Thành thật mà nói, tôi không cho mức giá \$400–$1,000 là cao (high-ticket), nhưng phần lớn các chủ phòng gym mà chúng tôi trò chuyện hồi đầu đều nghĩ thế.
 
 Đây chính là chương trình phễu có thời hạn ở giai đoạn đầu mà bạn sẽ chào bán để thu hút khách hàng từ các chiến dịch marketing của mình. (Đó chính là lời đề nghị không thể chối từ - irresistible offer mà bạn đã học ở phần đầu cuốn sách). Nói cách khác, đó là thử thách 42 ngày, 6 tuần, hay 28 ngày, hoặc bất cứ thứ gì bạn tự tay thiết kế để dụ người ta bước chân đến phòng gym của bạn.
 
@@ -29,7 +29,7 @@ Nó cũng đóng vai trò là chương trình "tẩy não/nhập môn" (indoctri
 
 Các con số trông sẽ ra sao?
 
-Cơ sở trung bình mà chúng tôi đồng hành chốt được khoảng 30–40 khách hàng kiểu này mỗi tháng, tức là khoảng 7–10 người mỗi tuần. Đây có vẻ là một con số rất bền vững cho hầu hết mọi người, không làm quá tải đội ngũ nhân sự hay lượng khách hàng hiện tại của bạn. Nếu bạn đang nhẩm tính ở nhà, thì đó là khoảng \$15.000 đến \$20.000/tháng doanh thu ban đầu đấy, và chúng ta mới chỉ bắt đầu thôi nhé.
+Cơ sở trung bình mà chúng tôi đồng hành chốt được khoảng 30–40 khách hàng kiểu này mỗi tháng, tức là khoảng 7–10 người mỗi tuần. Đây có vẻ là một con số rất bền vững cho hầu hết mọi người, không làm quá tải đội ngũ nhân sự hay lượng khách hàng hiện tại của bạn. Nếu bạn đang nhẩm tính ở nhà, thì đó là khoảng \$15,000 đến \$20,000/tháng doanh thu ban đầu đấy, và chúng ta mới chỉ bắt đầu thôi nhé.
 
 Dưới đây là bản dịch tiếng Việt theo đúng chuẩn văn phong thực chiến, năng lượng và giữ nguyên các thuật ngữ chuyên ngành từ chương sách của Alex Hormozi:
 
@@ -37,7 +37,7 @@ Dưới đây là bản dịch tiếng Việt theo đúng chuẩn văn phong th�
 
 Đúng là một số chủ phòng gym kiểu "săn sale" của chúng tôi có thể chốt được 200 hội viên chỉ trong vỏn vẹn 3 tuần với giá 600 đô, rồi hào hứng khoe với tất cả mọi người. Nhưng phần lớn mọi người sẽ bị quá tải trước lượng khách khủng đó, ngay cả khi họ đã chốt sales thành công. Và những ai chạm được mốc đó thường cuối cùng lại phải thu hẹp quy mô cho đến khi họ tối ưu hóa được khâu vận hành dịch vụ (hệ thống kiểu "thủng lỗ chỗ"). Đã có vô số phòng gym thoát khỏi cảnh khốn đốn, tạo ra một nguồn tiền mặt khổng lồ chảy vào tài khoản, và kịp lấy lại hơi thở để hoàn thiện phần hệ thống còn lại nhờ áp dụng mô hình Front-end High-ticket (sản phẩm phễu giá trị cao) này.
 
-Trên thực tế, đây là bức ảnh mà Robyn Thrasher đã gửi cho tôi. Cô ấy đã trả được 28.000 đô tiền nhà nợ đọng chỉ trong vòng ba tuần nhờ áp dụng những phương pháp này.
+Trên thực tế, đây là bức ảnh mà Robyn Thrasher đã gửi cho tôi. Cô ấy đã trả được 28,000 đô tiền nhà nợ đọng chỉ trong vòng ba tuần nhờ áp dụng những phương pháp này.
 
 Tóm lại là như vậy. Rất đơn giản. Phần kem phủ chính là chương trình mà bạn đem đi quảng cáo. Tại thời điểm viết cuốn sách này, **Irresistible Offer** (Gói ưu đãi cốt lõi) có tỷ lệ chuyển đổi cao nhất của chúng tôi là Thử thách 6 tuần (6-Week Challenge). Tại sao ư? Ai mà biết được!
 
@@ -45,7 +45,7 @@ Lý thuyết của tôi là Thử thách 6 tuần (42 ngày) vừa đủ dài đ
 
 Nhưng giờ chúng ta đã có phần kem phủ ngon lành, thế còn phần cốt bánh bên trong thì sao?
 
-###### **Bản chất của nhóm khách hàng lớn: Gói EFT** 
+#### **Bản chất của nhóm khách hàng lớn: Gói EFT** 
 
 Nhà marketing đại tài Frank Kern từng nói: *"Số tiền bạn kiếm được tỷ lệ thuận với lượng thiện cảm (goodwill) mà bạn tích lũy được trên thị trường nhân với số lượng lời đề nghị (offer) mà bạn đưa ra."* Nhưng việc liên tục đưa ra **Offer** lại có xu hướng làm giảm đi lượng thiện cảm đó, đồng nghĩa với việc bạn thực sự phải LÀM THẬT TỐT khâu này. Suy cho cùng, đó mới là điều quan trọng nhất.
 
@@ -53,7 +53,7 @@ Vậy làm thế nào để "nướng" ra chiếc bánh ngon lành này? Làm th
 
 Hả… gì cơ? Chuẩn đấy, ba lần.
 
-###### **Lần chốt sales đầu tiên: Chiêu bài "Đòn bẩy" (Bribe)** 
+#### **Lần chốt sales đầu tiên: Chiêu bài "Đòn bẩy" (Bribe)** 
 
 Cách này nhắm thẳng vào nhóm khách hàng phản ứng cực kỳ nhanh nhạy. Một số người vừa bước chân vào phòng gym là mê mẩn ngay lập tức và nói chuyện cứ như thể họ sẽ cắm rễ ở đây cho đến cuối đời. Bạn có thể chốt họ ngay từ cơ hội đầu tiên này.
 
@@ -71,7 +71,7 @@ Bây giờ, nếu bạn đang cần thêm tiền mặt ngay lập tức vì đan
 
 ...và nhảy thẳng đến lần chốt sales EFT thứ 2. Đây là cách mà PHẦN LỚN các phòng gym mới bắt đầu của chúng tôi áp dụng, bởi vì họ cần dòng tiền bơm vào cho vô số lý do mà tôi đã nêu ra ở phần trước.
 
-###### **Lần chốt sales thứ hai: Chiêu bài "Buông bỏ hy vọng" (Abandon Hope Sale)** 
+#### **Lần chốt sales thứ hai: Chiêu bài "Buông bỏ hy vọng" (Abandon Hope Sale)** 
 
 Vậy nếu bạn là một trong số những người đang cần gấp tiền mặt (hoàn toàn hiểu được), bạn sẽ thu trước 500 hoặc 600 đô cho chương trình, và lần chốt sales này (Chiêu bài Buông bỏ hy vọng) sẽ là nỗ lực đầu tiên của bạn để chốt gói EFT định kỳ. Đây ĐÁNG LẼ phải là điểm chuyển đổi lớn nhất của bạn, nếu bạn đã chọn bỏ qua lần #1.
 
@@ -99,7 +99,7 @@ Cấu trúc cơ bản của buổi chốt sales này như sau:
 
 Dưới đây là một ví dụ:
 
-###### **Bài toán doanh số "Hết đường chối từ" (Abandon Hope Sales Math)**
+#### **Bài toán doanh số "Hết đường chối từ" (Abandon Hope Sales Math)**
 
 Thời điểm: Tuần thứ 3 / Chính giữa chặng đường của Thử thách 6 tuần (6-Week Challenge)
 
@@ -123,7 +123,7 @@ Khoảng 90% các gói EFT của chúng tôi được chốt dựa trên chiến
 
 Cảnh báo: Bạn không được phép đưa ra các mức giá khác nhau cho những khách hàng khác nhau đối với cùng một dịch vụ. Đó là hành vi phân biệt giá (price discrimination). Đây là điều tối kỵ, tuyệt đối không được làm. Đó là lý do tại sao mọi khách hàng đều phải trải qua chương trình front-end (phễu sản phẩm đầu phễu) đã được định sẵn. Bằng cách đó, mức giá áp dụng cho tất cả mọi người sẽ đồng nhất. Kể cả khách hàng giới thiệu (referrals). Ai cũng phải trải qua cùng một quy trình làm quen (indoctrination process) như nhau. Điều này giúp mọi thứ tự động hóa, nhất quán và giúp bạn không gặp rắc rối.
 
-###### **Lần chuyển đổi thứ ba: Cơ hội cuối cùng (Last Chance)**
+#### **Lần chuyển đổi thứ ba: Cơ hội cuối cùng (Last Chance)**
 
 Phần lớn khách hàng đều đã được chốt đơn ở các bước trước trong quy trình. Nhưng nếu vẫn còn sót lại những khách hàng chần chừ, chúng ta sẽ chốt họ ở giai đoạn back-end thông qua ưu đãi “cơ hội cuối cùng”.
 
@@ -131,7 +131,7 @@ Phần lớn khách hàng đều đã được chốt đơn ở các bước tr�
 
 Việc chốt đơn này mang tính linh hoạt cao hơn, vì mỗi khách hàng có một mức điểm thưởng và ngưỡng chi trả khác nhau. Bạn không được phép thay đổi giá dịch vụ—điều đó là vi phạm pháp luật và là hành vi phân biệt giá, một điều cấm kỵ lớn như tôi đã nói. NHƯNG bạn CÓ THỂ thay đổi các điều khoản—mà thực ra, điều đó quyết định tất cả. Bạn có thể trích dẫn câu nói này của tôi.
 
-###### **Bài toán doanh số "Cơ hội cuối cùng" (Last Chance Sales Math)**
+#### **Bài toán doanh số "Cơ hội cuối cùng" (Last Chance Sales Math)**
 
 Giả sử bạn hoặc đội ngũ sale của bạn không quá giỏi trong việc áp dụng Chiêu thức chốt đơn "Hết đường chối từ" (Abandon Hope Sale). Hoặc bạn quên mất. Hoặc vì bất kỳ lý do gì đó mà bạn không thể chốt được khách hàng. Lúc này, bạn chỉ còn DUY NHẤT MỘT CƠ HỘI.
 
@@ -139,7 +139,7 @@ Bất chấp cảm nhận của một số người về việc chốt sale ép 
 
 **Mẹo chuyên gia:** Sau khi làm việc này hàng tỷ lần, chúng tôi nhận thấy một điều khá thú vị—những khách hàng *chưa đạt được mục tiêu* lại CÓ KHẢ NĂNG đăng ký gói EFT cao hơn những người đã đạt mục tiêu nhưng vẫn chưa chịu chốt đơn tính đến thời điểm này. Thật kỳ lạ phải không? Nhưng tôi nghĩ điều này liên quan đến tâm lý học thành công. Họ đã thấy được sự tiến bộ nhưng chưa chạm tới đích. Thế nên họ gần như là những "con mồi chắc ăn" nếu bạn có thể kéo họ đến buổi cân đo cuối kỳ—vốn là thử thách thực sự. Làm cho họ cảm thấy tự hào về sự tiến bộ của bản thân, ngay cả khi họ chưa đạt hoàn toàn mục tiêu, chính là chìa khóa để kéo những người đã sát vạch đích bước chân vào cửa. Một khi đã lôi kéo được họ đến nơi, bạn gần như sẽ chốt được họ. Vì vậy, đừng bỏ qua các bước theo dõi (follow-ups) và nhắc nhở. Những buổi hẹn cân đo này quan trọng không kém gì (thậm chí còn hơn) các buổi cân đo ban đầu của bạn.
 
-###### **Không có ngoại lệ**
+#### **Không có ngoại lệ**
 
 Bây giờ, hãy thay đổi nhanh tư duy về Lần chốt đơn Cơ hội Cuối cùng (Last Chance Sale). Bạn cần phải tin vào những gì tôi sắp nói ngay sau đây về những lời viện cớ mà khách hàng thường đưa ra vào thời điểm này:
 
@@ -204,11 +204,11 @@ Tôi hy vọng qua ví dụ nhỏ này, bạn thấy mọi thứ linh hoạt đ�
 
 Giờ thì khép lại lớp này nhé. Nếu bạn chốt được 30 khách hàng mỗi tháng nhờ các chương trình khuyến mãi mặt tiền (ICING) này và giữ chân được 65% số họ,
 
-Điều đó có nghĩa là lượng EFT của bạn đang tăng trưởng khoảng 20 khách mỗi tháng (CAKE). Nếu tỷ lệ rời bỏ (attrition) của bạn ở mức trung bình ngành là 8%, bạn vẫn có thể đẩy lượng EFT lên tới 250 người (20 / 0.08 = 250). Đồng nghĩa với việc EFT của bạn có thể đạt khoảng 40.700 USD/tháng, cộng thêm 15.000 USD (30 x 500 USD) từ doanh thu mặt tiền.
+Điều đó có nghĩa là lượng EFT của bạn đang tăng trưởng khoảng 20 khách mỗi tháng (CAKE). Nếu tỷ lệ rời bỏ (attrition) của bạn ở mức trung bình ngành là 8%, bạn vẫn có thể đẩy lượng EFT lên tới 250 người (20 / 0.08 = 250). Đồng nghĩa với việc EFT của bạn có thể đạt khoảng 40,700 USD/tháng, cộng thêm 15,000 USD (30 x 500 USD) từ doanh thu mặt tiền.
 
 Tất nhiên, bạn hoàn toàn có thể thu 600 USD ở mặt tiền để bỏ túi thêm 3,000 USD nếu thích. Tôi dùng hai con số 500 USD và 600 USD thay thế cho nhau, nên đừng quá bận tâm về nó nhé.
 
-Khá ngọt ngào phải không nào? Khoảng tiền hậu kỳ (back-end) cộng với doanh thu tiền kỳ (front-end) này đưa chúng ta chạm mốc khoảng 55.000 USD/tháng cho đến lúc này.
+Khá ngọt ngào phải không nào? Khoảng tiền hậu kỳ (back-end) cộng với doanh thu tiền kỳ (front-end) này đưa chúng ta chạm mốc khoảng 55,000 USD/tháng cho đến lúc này.
 
 Những con số này hoàn toàn có thật và diễn ra mỗi ngày đối với các chủ phòng gym y như bạn ở đủ mọi loại thị trường. Thế nên, nếu nó cao hơn nhiều so với mức bạn quen thuộc, thì không sao cả. Đó là lý do người ta gọi là phá vỡ giới hạn niềm tin (breaking beliefs). Nhiệm vụ của tôi là cho bạn thấy những gì hoàn toàn khả thi.
 

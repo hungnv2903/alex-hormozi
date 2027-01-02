@@ -97,7 +97,7 @@ Tôi khuyến nghị thực hiện 15 lần tiếp cận (**outreach**) trong 3 
 
 Nếu bạn thấy có quá nhiều việc phải làm… bạn nói chuẩn rồi đấy. Nhưng cháy túi thì cũng tệ hại chẳng kém, nên bạn hoàn toàn có thể chọn: một là làm việc chăm chỉ, hai là phá sản. 
 
-Tin vui là bạn có thể tự động hóa toàn bộ quy trình này. Chuẩn luôn. Dĩ nhiên việc này nằm ngoài phạm vi của cuốn sách này, và các phần mềm công nghệ thì thay đổi từng giờ, nhưng toàn bộ quy trình tôi vừa phác thảo hoàn toàn có thể tự động hóa 100%. (Thực tế, chúng tôi vẫn đang hướng dẫn các chủ phòng tự làm việc này). Chỉ riêng quy trình này đã giúp các chủ phòng tập tiết kiệm trung bình 30.000 USD/năm tiền lương nhân sự, đồng thời bơm một lượng doanh thu khổng lồ vào kết quả kinh doanh nhờ tỷ lệ đến hẹn và tỷ lệ chốt sale tăng vọt. 
+Tin vui là bạn có thể tự động hóa toàn bộ quy trình này. Chuẩn luôn. Dĩ nhiên việc này nằm ngoài phạm vi của cuốn sách này, và các phần mềm công nghệ thì thay đổi từng giờ, nhưng toàn bộ quy trình tôi vừa phác thảo hoàn toàn có thể tự động hóa 100%. (Thực tế, chúng tôi vẫn đang hướng dẫn các chủ phòng tự làm việc này). Chỉ riêng quy trình này đã giúp các chủ phòng tập tiết kiệm trung bình 30,000 USD/năm tiền lương nhân sự, đồng thời bơm một lượng doanh thu khổng lồ vào kết quả kinh doanh nhờ tỷ lệ đến hẹn và tỷ lệ chốt sale tăng vọt. 
 
 Vẫn còn rất nhiều điều nữa—và tôi thực sự đau lòng khi phải cắt ngắn phần này—nhưng chúng ta phải tiến lên thôi. Tôi hy vọng phần trên đã cung cấp cho bạn những kiến thức vỡ lòng về các best practice (thực tiễn tốt nhất) để kéo mọi người đến phòng tập. Nhưng một khi họ đã đặt chân đến phòng tập, làm thế nào để bạn giúp đỡ họ? 
 

@@ -5,11 +5,7 @@ summary: Nhịp điệu họp giao ban ngày, họp tuần, 1-1 và đánh giá 
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-###### **Chương 18**
-
-###### **CON NGƯỜI:**
-
-###### **Chu Kỳ và Tần suất Giao tiếp (Communication Cycles And Cadences)**
+### **Chương 18: CON NGƯỜI — Chu Kỳ và Tần Suất Giao Tiếp (Communication Cycles And Cadences)**
 
 Nếu bạn đã từng tìm hiểu về thế giới của tôi, chắc chắn bạn biết rằng tôi thích ví kinh doanh như một khu vườn hơn là một cỗ máy. Nó có sinh, có diệt. Nó cần được tưới tắm và chăm sóc. Sẽ luôn có cỏ dại mọc lên bên trong tâm lý nhân viên và hội viên, và chúng phải bị nhổ bỏ, vứt đi. Đó chính là hành động tỉa cành, làm cỏ cho khu vườn. Đôi khi nó có thể gây ra những nỗi đau ngắn hạn, nhưng lại là điều kiện tối quan trọng cho sức khỏe của cả một thực thể.
 
@@ -33,7 +29,7 @@ Có ba thực hành giao tiếp cốt lõi mà bạn bắt buộc phải áp d�
 
 *Lưu ý:* Ban đầu, bạn sẽ là người chủ trì các cuộc họp này. Nhưng theo thời gian, Giám đốc Vận hành (Operations Manager) của bạn nên là người đứng mũi chịu sào, còn bạn chỉ ngồi ghế phụ (nói cách khác: hãy ngậm miệng lại và để họ điều hành). Bạn muốn mình trở thành một kẻ "không thể thiếu"? Vậy thì hãy biến mình thành một kẻ "không cần thiết" đi. 
 
-###### **Họp nhanh đầu ngày (Daily Huddles)** 
+#### **Họp nhanh đầu ngày (Daily Huddles)** 
 
 Họp nhanh đầu ngày chính là mạch máu nuôi sống doanh nghiệp. Đây là cách giúp bạn nắm bắt nhịp đập của toàn bộ hoạt động đang diễn ra. TỐT NHẤT là nên đưa cả các huấn luyện viên (trainers) vào buổi họp này. Nếu không thể, thì ít nhất hãy bao gồm toàn bộ nhân sự phi huấn luyện. 
 
@@ -41,7 +37,7 @@ Các buổi họp nhanh này không nên kéo dài quá 10 phút. Thậm chí, n
 
 Những buổi họp này giúp tất cả mọi người tập trung vào mục tiêu tối thượng—PHÁT TRIỂN DOANH NGHIỆP. Các buổi họp nhanh cực kỳ giá trị và đảm bảo mọi người đều nắm bắt được tình hình chung. Bạn cũng sẽ dễ dàng phát hiện ra bất kỳ dấu hiệu "bất thường" nào để xử lý ngay lập tức thay vì để nó bốc mùi trầm trọng hơn. 
 
-###### **Họp đội ngũ hằng tuần (Weekly Team Meetings)** 
+#### **Họp đội ngũ hằng tuần (Weekly Team Meetings)** 
 
 Cuộc họp này phải được lên kịch bản một cách cực kỳ chi tiết. Mỗi cá nhân sẽ có một khung thời gian cố định để phát biểu. Họ sẽ trình bày về các mục tiêu của tuần trước, mục tiêu của tuần này, và bất kỳ sự hỗ trợ nào họ cần từ phần còn lại của đội ngũ. 
 
@@ -57,7 +53,7 @@ Dưới đây là một mẫu chương trình nghị sự tham khảo:
 
 Nếu bạn đã nói xong trước thời gian được phân bổ, hãy kết thúc sớm. Chẳng có lý do gì phải cố nói tiếp chỉ vì bạn đang là người cầm mic. Điều đó sẽ làm tăng hiệu suất cuộc họp của bạn. Và tất cả mọi người đều thích những cuộc họp kết thúc sớm. Khi có thêm nhiều người gia nhập đội ngũ, thời gian phát biểu của mỗi cá nhân sẽ ngắn lại và tập trung hơn. Và vâng, bạn vẫn trả lương cho nhân viên khi họ tham gia cuộc họp này. 
 
-###### **Họp 1-1 hằng tuần (Weekly One-on-Ones)** 
+#### **Họp 1-1 hằng tuần (Weekly One-on-Ones)** 
 
 Nếu bạn hỏi tôi đâu là yếu tố duy nhất giúp doanh nghiệp của chúng tôi tăng trưởng nhanh đến vậy, câu trả lời của tôi sẽ là: mô hình tài trợ khách hàng mua hàng (client-financed acquisition). Nhưng nếu bạn đem câu hỏi đó ra hỏi vợ tôi, Leila (người THỰC SỰ vận hành và phát triển doanh nghiệp), cô ấy sẽ trả lời rằng: đó là những buổi họp 1-1 hằng tuần. 
 
@@ -71,7 +67,7 @@ Còn ai có thể mang lại cho bạn một khoản ROI (Tỷ suất sinh lợi
 
 *Tiếng trống dồn dập* … 
 
-###### ĐỘI NGŨ CỦA BẠN. 
+#### ĐỘI NGŨ CỦA BẠN. 
 
 Nếu bạn đang cố gắng tự nhân bản chính mình, xây dựng một nền văn hóa vững mạnh, và đảm bảo không có một HLV nào cuỗm sạch khách hàng của bạn cao chạy xa bay, bạn cần phải đầu tư thời gian và tâm huyết vào họ. Đúng vậy, bạn cần phải rót tài sản quý giá nhất của mình (ngoài sự chú ý) vào họ. 
 
@@ -97,7 +93,7 @@ Hãy dùng cuộc gọi điện thoại nếu cần thiết. Vẫn cực kỳ hi
 
 Đây chính là ba chu kỳ giao tiếp lớn mà bạn cần triển khai để giúp mô hình kinh doanh phòng gym của mình phát triển xanh tốt như một khu vườn được chăm bón kỹ lưỡng. Điều này sẽ củng cố toàn bộ các quy trình mà bạn đã học ở các chương trước. Đây là cách bạn đảm bảo mọi thứ thực sự được thi hành triệt để. 
 
-###### **Hành động ngay** 
+#### **Hành động ngay** 
 
 1. Tiến hành họp nhanh đầu ngày (Daily huddles). 
 2. Tiến hành họp đội ngũ hằng tuần (Weekly team meetings). 

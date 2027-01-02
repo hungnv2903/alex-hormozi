@@ -5,11 +5,11 @@ summary: Cách đóng gói, định giá, chốt sale và vận hành gói tập
 group: 'Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)'
 ---
 
-###### **Chương 24**
+#### **Chương 24**
 
-###### **Tầng 2:**
+#### **Tầng 2:**
 
-###### **Lớp Bán Cá Nhân / Nhóm Nhỏ (1 chọi 4 - Semi-Privates)**
+#### **Lớp Bán Cá Nhân / Nhóm Nhỏ (1 chọi 4 - Semi-Privates)**
 
 Đây có lẽ là phần tôi thích nhất trong toàn bộ mô hình kinh doanh này (dù hình như lúc nào tôi cũng nói thế với mọi phần). Tôi thực sự có tình yêu sâu sắc với ngành kinh doanh phòng gym. Có quá nhiều dấu ấn cá nhân mà một người chủ có thể thỏa sức thể hiện trong khuôn khổ cấu trúc này — thật tuyệt vời. Nó hiệu quả với mọi mô hình: từ hộp tập CrossFit (boxes), lớp bootcamps, studio tập nhóm nhỏ, võ thuật, kickboxing cho đến tất cả mọi hình thức khác.
 
@@ -29,7 +29,7 @@ Như bạn còn nhớ, mức giá cho các lớp bán cá nhân (semi-private) d
 
 Câu trả lời là có, dĩ nhiên rồi. Nhưng tốt nhất là bạn nên vận hành cả hai gói ưu đãi vào đúng thời điểm, và tôi sẽ giải thích điều đó ngay sau đây.
 
-###### **Tạo ra Nhu cầu (Creating Demand)**
+#### **Tạo ra Nhu cầu (Creating Demand)**
 
 Lý do bạn triển khai lớp bán cá nhân ở vị trí thứ hai là vì bạn cần lấp đầy các lớp nhóm lớn trước đã. Một khi lớp nhóm lớn đã kín chỗ, nó sẽ tự nhiên "tràn" sang cấp độ dịch vụ tiếp theo. Nhờ đó, bạn tạo ra nhu cầu cho một dịch vụ trước cả khi bạn thực sự cần đến nó (tương tự như câu nói *"đào giếng trước khi khát"*).
 
@@ -39,11 +39,11 @@ Thế nào là "đầy" đối với dịch vụ nhóm lớn ở phân khúc cơ
 
 Nếu bạn chỉ triển khai chương trình bán-riêng-tư (semi-private) sau khi các lớp nhóm lớn đã kín chỗ và bạn đang quản lý từ 200+ hội viên thanh toán định kỳ (**EFTs** - Electronic Fund Transfers), bạn sẽ dễ dàng thuyết phục được 10% (tương đương 20 người) nâng cấp gói tập chỉ thông qua một chiến dịch nội bộ nhỏ.
 
-Dù con số 20 nghe có vẻ không lớn, nhưng với mức giá \$600/tháng, đó là một cú hích tuyệt vời mang lại dòng tiền mới đều đặn thêm \$8.000/tháng. Khoản doanh thu gia tăng này là \$8.000 thay vì \$12.000, bởi vì bạn phải trừ đi số tiền mà những khách hàng này vốn đã trả cho bạn từ trước. Giả sử trước khi ra mắt chương trình semi-private, họ đang đóng \$200/tháng, thì ngay khi đăng ký gói mới, mức chi tiêu của họ sẽ nhảy vọt từ \$200 lên \$600/tháng. Như vậy, mức tăng ròng là \$400/tháng cho mỗi khách hàng (20 khách nâng cấp x \$400/tháng = doanh thu tăng thêm \$8.000).
+Dù con số 20 nghe có vẻ không lớn, nhưng với mức giá \$600/tháng, đó là một cú hích tuyệt vời mang lại dòng tiền mới đều đặn thêm \$8,000/tháng. Khoản doanh thu gia tăng này là \$8,000 thay vì \$12,000, bởi vì bạn phải trừ đi số tiền mà những khách hàng này vốn đã trả cho bạn từ trước. Giả sử trước khi ra mắt chương trình semi-private, họ đang đóng \$200/tháng, thì ngay khi đăng ký gói mới, mức chi tiêu của họ sẽ nhảy vọt từ \$200 lên \$600/tháng. Như vậy, mức tăng ròng là \$400/tháng cho mỗi khách hàng (20 khách nâng cấp x \$400/tháng = doanh thu tăng thêm \$8,000).
 
 Về mặt chi phí, bạn chỉ vận hành 15 buổi một tuần (mỗi thứ Hai - Tư - Sáu có 5 buổi). Với mỗi buổi như vậy, bạn bỏ túi \$186 ($139 chi phí hàng tuần / 3 buổi x 4 học viên mỗi buổi). Chi phí thực thi (fulfillment) vẫn giữ nguyên ($20 trả cho HLV, hoặc nếu bạn đã áp dụng chia sẻ lợi nhuận, thì 25% thuộc về họ).
 
-Để dễ bề tính toán, tôi sẽ giả định rằng bạn đang áp dụng mức chia sẻ lợi nhuận 25% cho các lớp semi-private như tôi từng đề cập ở phần "lủng đáy thùng". Vậy là bây giờ, bạn đang đút túi khoản lợi nhuận \$139 từ mỗi buổi tập x 15 buổi, tức là kiếm thêm \$2.0005/tuần từ những khách hàng tái tục. Quá hời cho 15 buổi tập phụ trội mỗi tuần và một đám huấn luyện viên cười toe toét.
+Để dễ bề tính toán, tôi sẽ giả định rằng bạn đang áp dụng mức chia sẻ lợi nhuận 25% cho các lớp semi-private như tôi từng đề cập ở phần "lủng đáy thùng". Vậy là bây giờ, bạn đang đút túi khoản lợi nhuận \$139 từ mỗi buổi tập x 15 buổi, tức là kiếm thêm \$2,085/tuần từ những khách hàng tái tục. Quá hời cho 15 buổi tập phụ trội mỗi tuần và một đám huấn luyện viên cười toe toét.
 
 Dành cho những ai đang chú ý kỹ: tôi hoàn toàn thoải mái nếu các lớp semi-private vận hành ở biên lợi nhuận (margin) 75%, thay vì 80% trở lên như các lớp nhóm lớn (**large-group**).
 
@@ -53,15 +53,15 @@ Tôi sẽ không đi sâu vào chi tiết cách thực thi ở đây, nhưng v�
 
 Bây giờ, chúng ta hãy cùng đi đến cách lấp đầy các buổi tập này.
 
-###### **Tầng 2: Semi-Privates (Lớp kem phủ bề mặt) - Dòng tiền Front-End**
+#### **Tầng 2: Semi-Privates (Lớp kem phủ bề mặt) - Dòng tiền Front-End**
 
-Chúng tôi bán HTP như một chương trình chuyển đổi ngoại hình **front-end** kéo dài 12 tuần với mức giá dao động từ \$2.000 đến \$3.000.
+Chúng tôi bán HTP như một chương trình chuyển đổi ngoại hình **front-end** kéo dài 12 tuần với mức giá dao động từ \$2,000 đến \$3,000.
 
 Có hai điểm khác biệt chính giữa chương trình **front-end** HTP và chương trình **front-end** nhóm lớn. Thứ nhất là khâu nhắm mục tiêu (**targeting**). Đối tượng mục tiêu thực tế và thông điệp ("body copy") bạn dùng trong quảng cáo phải nhắm thẳng vào những người khá giả. Thứ hai là quy trình bán hàng (**sales process**).
 
-Với quy trình bán hàng truyền thống mà tôi từng phác thảo, bạn chỉ cần kéo mọi người đến lịch hẹn mà không cần qua bất kỳ bước sàng lọc (**qualification**) thực sự nào. Với mức giá từ \$500 đến \$1.000, bạn hoàn toàn có thể làm vậy. Khách hàng sẵn sàng chi chừng đó cho chuyện tập tành ngay trong lần ghé thăm đầu tiên.
+Với quy trình bán hàng truyền thống mà tôi từng phác thảo, bạn chỉ cần kéo mọi người đến lịch hẹn mà không cần qua bất kỳ bước sàng lọc (**qualification**) thực sự nào. Với mức giá từ \$500 đến \$1,000, bạn hoàn toàn có thể làm vậy. Khách hàng sẵn sàng chi chừng đó cho chuyện tập tành ngay trong lần ghé thăm đầu tiên.
 
-Nhưng để khiến ai đó vung ra từ \$2.000 đến \$3.000 ngay trong lần đầu tiên bước chân tới, bạn cần phải "bán hàng" kỹ lưỡng hơn trước khi họ đặt chân qua cánh cửa phòng tập.
+Nhưng để khiến ai đó vung ra từ \$2,000 đến \$3,000 ngay trong lần đầu tiên bước chân tới, bạn cần phải "bán hàng" kỹ lưỡng hơn trước khi họ đặt chân qua cánh cửa phòng tập.
 
 Một câu châm ngôn cực hay mà bạn nên khắc cốt ghi tâm trong nghệ thuật bán hàng là: *"Đường băng càng dài, cú cất cánh càng hoành tráng."* Nói cách khác, bạn càng đầu tư nhiều thời gian và công sức để bán hàng cho một ai đó, thì phần thưởng tiềm năng thu về sẽ càng lớn.
 
@@ -147,7 +147,7 @@ Chờ họ nói đồng ý. Nếu họ có thắc mắc, hãy giải đáp.
 
 TUYỆT ĐỐI KHÔNG nói cho họ biết giá. Nếu họ không nói gì, hãy bồi thêm câu: “Tuyệt, vậy bước tiếp theo chúng ta nên bắt đầu từ đâu đây?” Hãy ép họ phải hỏi giá của bạn. Ngay khi họ hỏi, bạn có thể tiết lộ.
 
-Vậy thỏa thuận thế này nhé. Mục tiêu của bạn là giảm 20 pound, đúng chứ? Quá tuyệt vời, và chúng tôi hoàn toàn có thể giúp bạn đạt được điều đó, nhưng rõ ràng những gì bạn đang làm từ trước tới nay không mang lại hiệu quả, thế nên chúng ta sẽ cần phải đồng hành sát sao cùng nhau. Và chúng tôi cam kết 100% sẽ giúp bạn đạt được mục tiêu đó, một cột mốc sẽ thay đổi hoàn toàn cuộc đời bạn, đúng chứ? Vậy tôi cũng cần một sự cam kết 100% từ phía bạn. Thống nhất thế nhé? Vậy tổng khoản đầu tư là \$2.497, nhưng vì bạn đã có mặt trong cuộc gọi ngày hôm nay và tỏ ra cực kỳ phù hợp, tôi có thể hỗ trợ bạn mức giá ưu đãi là \$1.997.
+Vậy thỏa thuận thế này nhé. Mục tiêu của bạn là giảm 20 pound, đúng chứ? Quá tuyệt vời, và chúng tôi hoàn toàn có thể giúp bạn đạt được điều đó, nhưng rõ ràng những gì bạn đang làm từ trước tới nay không mang lại hiệu quả, thế nên chúng ta sẽ cần phải đồng hành sát sao cùng nhau. Và chúng tôi cam kết 100% sẽ giúp bạn đạt được mục tiêu đó, một cột mốc sẽ thay đổi hoàn toàn cuộc đời bạn, đúng chứ? Vậy tôi cũng cần một sự cam kết 100% từ phía bạn. Thống nhất thế nhé? Vậy tổng khoản đầu tư là \$2,497, nhưng vì bạn đã có mặt trong cuộc gọi ngày hôm nay và tỏ ra cực kỳ phù hợp, tôi có thể hỗ trợ bạn mức giá ưu đãi là \$1,997.
 
 Hãy để họ lên tiếng. Hoặc họ sẽ có thắc mắc về chương trình, hoặc họ sẽ thốt lên “QUÁ ĐÃ, CHƠI LUÔN!”, trong trường hợp đó bạn chỉ cần điềm tĩnh đáp: “Tuyệt vời. Bạn muốn thanh toán khoản đầu tư này theo hình thức nào?”
 
@@ -169,7 +169,7 @@ Tuyệt đối không xếp lịch cho họ trừ khi họ nói đồng ý với
 
 Nghe này, việc gặp phải những lời từ chối (objections) là chuyện hết sức bình thường. Chỉ cần nhắc lại cho họ nghe những gì họ từng chia sẻ rằng họ muốn gì, và nhắc họ nhớ rằng chính họ là người muốn bắt tay vào giải quyết vấn đề ngay lập tức.
 
-**Mẹo chuyên gia:** Thực ra chúng tôi dùng chung một kịch bản cho cả việc đặt lịch (setting) lẫn chốt sale (closing). Điểm khác biệt duy nhất là khi đến bước chốt, bạn sẽ biến tấu phần cuối thành: “Giá cuối cùng sẽ do Brad quyết định, nhưng để bạn có thể gặp trực tiếp anh ấy, chúng tôi thu một khoản tiền đặt cọc [_\$50–\$100_], vì lịch trình của anh ấy cực kỳ bận rộn.” Lúc đó, bạn chính thức khép lại buổi gặp mang tính thăm dò, và việc có muốn nhận họ làm khách hàng hay không sẽ hoàn toàn do Brad quyết định. Đến lúc này, bạn đã thiết lập được vị thế cao cấp (premium positioning) và hoàn toàn có thể "bơm" một gói trị giá \$3.000 ngay trong lần ghé thăm đầu tiên của họ.
+**Mẹo chuyên gia:** Thực ra chúng tôi dùng chung một kịch bản cho cả việc đặt lịch (setting) lẫn chốt sale (closing). Điểm khác biệt duy nhất là khi đến bước chốt, bạn sẽ biến tấu phần cuối thành: “Giá cuối cùng sẽ do Brad quyết định, nhưng để bạn có thể gặp trực tiếp anh ấy, chúng tôi thu một khoản tiền đặt cọc [_\$50–\$100_], vì lịch trình của anh ấy cực kỳ bận rộn.” Lúc đó, bạn chính thức khép lại buổi gặp mang tính thăm dò, và việc có muốn nhận họ làm khách hàng hay không sẽ hoàn toàn do Brad quyết định. Đến lúc này, bạn đã thiết lập được vị thế cao cấp (premium positioning) và hoàn toàn có thể "bơm" một gói trị giá \$3,000 ngay trong lần ghé thăm đầu tiên của họ.
 
 **Mẹo chuyên gia:** Setter phải luôn biết cách nâng tầm (edify) người chốt sale (closer) trong suốt toàn bộ quá trình. Họ cần hành xử giống như một người gác cổng quyền uy, miêu tả "Brad" tựa như một vị thần hạ thế. Tôi nói câu này nửa đùa nửa thật, nhưng bạn thực sự phải tỏa ra cái khí chất đó. Tuy nhiên, phần quan trọng nhất vẫn là chốt được phí tư vấn. Đó là tất cả vấn đề. Bạn có thể bật mí giá qua điện thoại nếu muốn, hoặc nói rằng mọi thứ tùy thuộc vào quyết định của Brad. Điều này tùy thuộc vào độ "cứng" của setter. Nhưng có một điều chúng tôi chắc chắn: Buổi đặt lịch (The set) chính là buổi chốt sale (the close).
 
@@ -181,13 +181,13 @@ Vậy nên bạn có thể thắc mắc, tại sao tụi anh ở Gym Launch lạ
 
 Nhưng giờ khi đã có trong tay kịch bản này, bài toán con số sẽ hoạt động ra sao?
 
-###### **Toán Tài Chính (Money Math)**
+#### **Toán Tài Chính (Money Math)**
 
 Thông thường, chi phí cho mỗi **lead** sẽ dao động trong khoảng từ 10 đến 50 đô-la. Tại sao khoảng giá lại rộng thế? Vì các thị trường khác nhau.
 
 Nhưng điều đó có quan trọng không? Không hề. Dù chỉ là một chút cũng không.
 
-Một trong những chủ phòng gym đầu tiên áp dụng chiến dịch HTP đúng y như công thức là Ryan Karas. Anh ấy chi khoảng 42 đô-la cho mỗi **lead**, chốt đơn thành công 50% số **lead** cho một gói tập trị giá 2.500 đô-la, và thu về 135.000 đô-la chỉ trong vòng ba tuần. Không có lỗi in ấn nào ở đây cả. Lần tiếp theo chạy chiến dịch đó, anh ấy gom về hơn 300.000 đô-la trong ba tuần.
+Một trong những chủ phòng gym đầu tiên áp dụng chiến dịch HTP đúng y như công thức là Ryan Karas. Anh ấy chi khoảng 42 đô-la cho mỗi **lead**, chốt đơn thành công 50% số **lead** cho một gói tập trị giá 2,500 đô-la, và thu về 135,000 đô-la chỉ trong vòng ba tuần. Không có lỗi in ấn nào ở đây cả. Lần tiếp theo chạy chiến dịch đó, anh ấy gom về hơn 300,000 đô-la trong ba tuần.
 
 Bạn nghĩ anh ấy có bận tâm đến khoản chi phí 40 đô-la cho một **lead** không? Ừ, tôi cũng nghĩ là không.
 
@@ -195,27 +195,27 @@ Bạn cũng sẽ nhận ra rằng với những **lead** kiểu này, bạn có 
 
 Nhưng nếu bạn muốn nhìn vào mấy con số toán học cực kỳ thú vị này…
 
-Bỏ ra 4.000 đô-la để đổi lấy 100 **lead**.
+Bỏ ra 4,000 đô-la để đổi lấy 100 **lead**.
 
 Bán được 55 suất với mức phí giữ chỗ 100 đô-la không-hoàn-lại (chi phí **Paid Ads** coi như đã được thu hồi).
 
-Sau đó, bán gói 2.500 đô-la cho 50/55 người đó, và bạn sẽ thu về con số chính xác đến từng xu mà Ryan đã đạt được.
+Sau đó, bán gói 2,500 đô-la cho 50/55 người đó, và bạn sẽ thu về con số chính xác đến từng xu mà Ryan đã đạt được.
 
 Quá gọn gàng đúng không nào?
 
 Nhưng nếu bạn muốn vận hành theo đúng những con số mà tôi đã hứa—một cơ sở vận hành thuê ngoài (outsourced facility) có quản lý sale hẳn hoi—thì phần kem phủ bề mặt (front-end icing) sẽ trông thế này:
 
-1 sale/tuần với giá 2.500 đô-la = 4 sale/tháng = 10.000 đô-la/tháng
+1 sale/tuần với giá 2,500 đô-la = 4 sale/tháng = 10,000 đô-la/tháng
 
-Trên thực tế, như tôi đã nói trước đó, dòng tiền sẽ đến theo đợt chứ không đều tăm tắp, nên bạn có thể chỉ cần chạy chiến dịch này vài lần một năm. Vì vậy, con số 10.000 đô-la tiền doanh thu front-end chỉ là mức trung bình. Thực tế có thể tháng này bạn kiếm thêm tận 30.000 đô-la khi chạy chiến dịch, rồi hai tháng sau thu về 0 đô-la, tính ra trung bình vẫn là 10.000 đô-la mỗi tháng ở front-end.
+Trên thực tế, như tôi đã nói trước đó, dòng tiền sẽ đến theo đợt chứ không đều tăm tắp, nên bạn có thể chỉ cần chạy chiến dịch này vài lần một năm. Vì vậy, con số 10,000 đô-la tiền doanh thu front-end chỉ là mức trung bình. Thực tế có thể tháng này bạn kiếm thêm tận 30,000 đô-la khi chạy chiến dịch, rồi hai tháng sau thu về 0 đô-la, tính ra trung bình vẫn là 10,000 đô-la mỗi tháng ở front-end.
 
 Lấy ví dụ, trong năm đầu tiên Ryan đồng hành cùng chúng tôi, anh ấy chỉ chạy chương trình khuyến mãi này có hai lần. Tại sao? Vì anh ấy chẳng cần chạy nhiều hơn, các lớp tập nhóm bán riêng tư (semis) đã kín chỗ ngay từ phát súng đầu tiên.
 
 Đó là toàn bộ bức tranh về phần KEM PHỦ (ICING).
 
-###### **Gói Bán Riêng Tư, Tầng 2: Phần Bánh Gato (Cake)**
+#### **Gói Bán Riêng Tư, Tầng 2: Phần Bánh Gato (Cake)**
 
-Giờ thì, nếu bạn nãy giờ vẫn bám sát các con số, chắc bạn đã nhận ra con số 2.500 đô-la thực ra tương đương khoảng 200 đô-la/tuần và 3.000 đô-la là 250 đô-la/tuần.
+Giờ thì, nếu bạn nãy giờ vẫn bám sát các con số, chắc bạn đã nhận ra con số 2,500 đô-la thực ra tương đương khoảng 200 đô-la/tuần và 3,000 đô-la là 250 đô-la/tuần.
 
 Tại sao chúng tôi lại thiết lập cấu trúc giá như vậy?
 
@@ -237,15 +237,15 @@ Hầu hết các nhân viên sale sẽ chốt được từ 15 đến 30 khách 
 
 Những chủ phòng gym có kinh nghiệm chỉ chạy các chiến dịch này mỗi quý một lần hoặc nửa năm một lần, bởi vì tỷ lệ giữ chân khách hàng (stick rate) quá cao. Thế nên, trớ trêu thay, những người dày dạn kinh nghiệm nhất mà tôi từng làm việc cùng có lẽ chỉ chạy nó tối đa ba hoặc bốn lần, và chính họ mới là những người chốt được 50% số **lead**, vì họ đã nắm vững quy trình này như một bộ môn khoa học chính xác.
 
-###### **Tổng Kết Về Dịch Vụ Bán Riêng Tư (Semi-Privates)**
+#### **Tổng Kết Về Dịch Vụ Bán Riêng Tư (Semi-Privates)**
 
-Kem Phủ (Icing): 12 x 2.500 đô-la = 30.000 đô-la (nhưng được rải đều qua nhiều tháng = khoảng 10.000 đô-la/tháng)
+Kem Phủ (Icing): 12 x 2,500 đô-la = 30,000 đô-la (nhưng được rải đều qua nhiều tháng = khoảng 10,000 đô-la/tháng)
 
-Phần Bánh Gato (Cake): Tăng trưởng lên khoảng 50 hội viên với mức 550 đô-la/tháng = 27.500 đô-la/tháng
+Phần Bánh Gato (Cake): Tăng trưởng lên khoảng 50 hội viên với mức 550 đô-la/tháng = 27,500 đô-la/tháng
 
-Tổng doanh thu tầng thứ hai = 37.500 đô-la/tháng khi chương trình HTP đạt công suất 40 người
+Tổng doanh thu tầng thứ hai = 37,500 đô-la/tháng khi chương trình HTP đạt công suất 40 người
 
-Chúng ta đã đút túi nhẹ nhàng 55.000 đô-la/tháng từ nhóm lớn (large group) và 37.500 đô-la từ nhóm nhỏ (small group). Đưa tổng doanh thu vọt lên mức khủng 92.500 đô-la/tháng từ bốn dòng doanh thu đầu tiên (tiền mặt từ front-end và back-end của tầng #1 và tầng #2).
+Chúng ta đã đút túi nhẹ nhàng 55,000 đô-la/tháng từ nhóm lớn (large group) và 37,500 đô-la từ nhóm nhỏ (small group). Đưa tổng doanh thu vọt lên mức khủng 92,500 đô-la/tháng từ bốn dòng doanh thu đầu tiên (tiền mặt từ front-end và back-end của tầng #1 và tầng #2).
 
 Bây giờ, chúng ta sẽ tiến đến tầng thứ ba của Mô Hình Bánh Cưới (Wedding Cake Model) nền tảng: Thực phẩm bổ sung (supplements).
 

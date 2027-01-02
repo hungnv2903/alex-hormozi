@@ -5,7 +5,7 @@ summary: Kịch bản thoại xử lý từ chối thực chiến cho lý do qu�
 group: Kết luận, Bonus Xử lý từ chối & Phụ lục
 ---
 
-###### **BONUS: Xử lý từ chối (Obstacle Overcomes)**
+#### **BONUS: Xử lý từ chối (Obstacle Overcomes)**
 
 Bạn muốn xem thêm nữa ư?? Ngon luôn. Tôi vẫn còn đây. Phần này ban đầu nằm trong mục bán hàng (sales), nhưng biên tập viên của tôi sợ mọi người sẽ bị ngợp. Thêm nữa, tôi rất thích ý tưởng có một phần bonus chuyên trị các rào cản từ chối. Thế nên nó đã xuất hiện ở đây.
 
@@ -42,13 +42,13 @@ Mọi người sợ ra quyết định bởi vì họ sợ mắc sai lầm. Do �
 
 Dưới đây là một số câu trả lời yêu thích của tôi để xử lý các tình huống ngập ngừng và trì hoãn.
 
-###### **Khách hàng từ chối: “Tôi để quên ví ở nhà mất rồi.”** 
+#### **Khách hàng từ chối: “Tôi để quên ví ở nhà mất rồi.”** 
 
 Không vấn đề gì. Anh/chị có mang theo điện thoại không? Tuyệt vời. Hãy mở ứng dụng ngân hàng lên, vào phần sao kê, số tài khoản sẽ hiển thị ở góc trên cùng bên phải. Tôi sẽ tra cứu số định danh ngân hàng (routing number) trong lúc anh/chị thao tác. 
 
 *(Nếu hiện tại bạn chưa áp dụng hình thức thanh toán tự động qua cổng thanh toán ACH [Automated Clearing House], thì bạn nên làm ngay. Bên cạnh chi phí thấp hơn, ít bị lỗi hết hạn hay đổi tài khoản, lại giảm thiểu rủi ro bị khiếu nại bồi hoàn [chargebacks], bạn luôn có thể chốt một khách hàng mới ngay cả khi họ quên mang ví. Chúng tôi từng cứu ván sale thành công vô số lần nhờ cách này. Cực kỳ hữu ích.)* 
 
-###### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ "Đồng ý" khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
+#### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ "Đồng ý" khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
 
 Hãy hỏi ngay: “Mối bận tâm lớn nhất của anh/chị lúc này là gì?” 
 
@@ -60,7 +60,7 @@ Nếu bây giờ anh/chị bước chân ra khỏi cửa/cúp máy ngay lúc nà
 
 Lựa chọn 1: Anh/chị quyết định không đồng hành cùng chúng tôi và tự nhủ rằng mình sẽ dùng cái thẻ tập của 24 Hour Fitness. Vấn đề là, cả tôi và anh/chị đều biết anh/chị sẽ chẳng đời nào làm thế, vì anh/chị vừa thú nhận với tôi là cả năm nay có bén mảng đến đó đâu. Và ngay cả khi có đi tập, anh/chị cũng chẳng thu lại kết quả gì, bởi vì anh/chị sợ bị thương, chẳng dám ép bản thân nặng đô hơn, và cũng chẳng biết thêm bài tập mới nào. 
 
-Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1.000 đô-la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô-la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
+Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1,000 đô-la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô-la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
 
 Lựa chọn 3: Anh/chị có thể theo đuổi một giải pháp hoàn toàn dựa vào ăn kiêng như Weight Watchers hay Nutrisystem. Nhưng vì những lý do tôi vừa nêu, anh/chị thừa biết Weight Watchers không thể hiệu quả về lâu dài, bởi vì anh/chị cần phải xây dựng cơ bắp để giữ cân, nhờ đó mới có thể ăn uống như một người bình thường mà KHÔNG bị béo lên. Và anh/chị cũng biết rằng với Nutrisystem hay bất kỳ chương trình làm sẵn nào, anh/chị sẽ chẳng bao giờ học được cách tự kiểm soát, để rồi cuối cùng lại tăng cân trở lại, thậm chí còn mập hơn trước. 
 
@@ -68,7 +68,7 @@ Lựa chọn Cuối cùng: Anh/chị có toàn bộ sự đồng hành và kèm 
 
 Hãy để chúng tôi giúp anh/chị chinh phục MỤC TIÊU TRONG MƠ mà anh/chị đã đặt chân đến đây để tìm kiếm. Và nếu vì lý do nào đó mà anh/chị không thích chúng tôi hoặc thấy chúng tôi làm ăn tệ hại, chúng tôi sẽ vui vẻ hoàn tiền 100%. Hơn nữa, anh/chị lại được gặp TÔI mỗi ngày, chỉ riêng điều đó thôi cũng đáng giá lắm rồi chứ bộ. Hãy để chúng tôi làm tốt nhất những gì chúng tôi giỏi và giúp đỡ anh/chị. Chiến thôi nào! 
 
-###### **Kỹ thuật chốt "Ghế bập bênh" (Rocking Chair Close)** 
+#### **Kỹ thuật chốt "Ghế bập bênh" (Rocking Chair Close)** 
 
 Và nói thật nhé, khi chúng ta nói câu “Để tôi về suy nghĩ thêm”, chúng ta có thực sự về nhà, ngồiệ chiếc ghế bập bênh rồi trân trân nhìn lên bức tường không? Ý tôi là, anh/chị sẽ không làm thế thật chứ? Chắc chắn là không rồi. Anh/chị rời khỏi đây, rồi đầu óc sẽ bị lấp đầy bởi chuyện đi siêu thị mua đồ ăn, nấu bữa tối, giặt giũ quần áo, đón con cái tan trường và hàng triệu thứ linh tinh khác bủa vây cuộc sống thường nhật. 
 
@@ -90,7 +90,7 @@ HOẶC
 
 Tôi hoàn toàn hiểu chứ, nhưng bạn đã "ngâm cứu" quyết định này suốt ba năm qua rồi, đó là lý do tại sao bạn từng thử qua X, Y, Z hết lần này đến lần khác. Bạn đã sớm hạ quyết tâm là mình muốn giảm cân—và tất cả những gì chúng ta đang làm lúc này chỉ là tìm ra phương pháp phù hợp để thực hiện nó mà thôi. Giờ thì chúng ta đã rõ lý do tại sao bạn thất bại trong quá khứ: đó là do thiếu các yếu tố về thể lực, dinh dưỡng, hoặc sự kèm cặp chịu trách nhiệm (accountability). Nhưng hiện tại, chúng ta đã giải quyết trọn vẹn cả ba vấn đề đó kèm theo một cơ hội tuyệt vời có một không hai dành cho bạn, và nó sắp biến mất rồi. Vậy nên, bắt đầu ngay thôi nào!
 
-###### **Lời từ chối của khách hàng tiềm năng: “Chắc là tôi bận lắm.”** 
+#### **Lời từ chối của khách hàng tiềm năng: “Chắc là tôi bận lắm.”** 
 
 Sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu. Bạn sẽ luôn bận rộn. Hết hôm nay là XYZ, tháng sau đến Lễ Hóa Trang (Halloween), rồi tiếp đến là Lễ Tạ ơn (Thanksgiving), Giáng Sinh, sinh nhật người này, sinh nhật bạn thân người kia, để rồi bạn chợt nhận ra mình đang nốc bánh donut chỉ vì đó là một ngày Thứ Ba bất kỳ. Sẽ luôn có lý do này hay lý do khác cản trở. Nhưng câu hỏi đặt ra là: việc sở hữu ngoại hình mơ ước có quan trọng hơn chiếc bánh ngọt đó không? Nếu bạn muốn đạt được vóc dáng mà bạn hằng ao ước, bạn buộc phải thừa nhận một thực tế rằng: cuộc đời này sẽ không bao giờ tạo ra điều kiện thuận lợi cho bạn đâu—đó chính là lý do tại sao rất ít người đạt được thứ họ muốn. Vấn đề nằm ở chỗ bạn có thực sự muốn giải quyết rắc rối mà bạn đã bước chân vào đây để nhờ giúp đỡ hay không. Vì tôi có thể nói thẳng với bạn rằng: nếu bạn muốn biến nó thành một phong cách sống (lifestyle), thì thời điểm TỐT NHẤT để thích nghi chính là lúc bạn đang bận rộn. Bởi vì nếu bạn đã xoay sở được khi bận rộn, thì khi cuộc sống trôi qua nhẹ nhàng hơn, mọi thứ sẽ dễ như ăn kẹo. Ngược lại, nếu bạn cứ mãi chờ đợi một cuộc sống thảnh thơi không bận rộn, thì ngay khoảnh khắc công việc bận rộn quay trở lại, bạn sẽ lại "đứt gánh giữa đường" ngay lập tức. Do đó, chúng ta phải xử lý chuyện này ngay bây giờ, để dứt điểm cái vắc-xin trị tận gốc vấn đề này luôn.
 
@@ -136,13 +136,13 @@ Lý do phương pháp này hiệu quả đến vậy là vì con người ta th�
 
 Bạn không định giữ nguyên tình trạng này mãi mãi phải không? Sớm muộn gì bạn cũng sẽ đăng ký để làm một cái gì đó với nó thôi, đúng chứ? Thế thì chi bằng làm sớm đi để bắt đầu tận hưởng thành quả ngay từ bây giờ, bởi vì sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu.
 
-###### HOẶC
+#### HOẶC
 
 Tôi hoàn toàn hiểu. Giả sử chương trình này hoàn hảo tuyệt đối và bạn biết chắc chắn rằng ngay khi đặt bút ký đăng ký, chỉ sau sáu tuần là bạn sẽ sở hữu ngay body trong mơ, liệu bạn có đăng ký tham gia không? Tuyệt vời. Vậy thì chương trình này đang thiếu điểm gì mà khiến bạn thấy nó chưa hoàn hảo? Do chương trình, do giá cả, do tôi, hay do phòng gym này? Rốt cuộc là do đâu?
 
 Việc thúc giục khách hàng tiềm năng tự gọi tên những lý do xác đáng thường là một nước đi cực kỳ thông minh, bởi vì phần lớn mọi người chẳng biết mình đang tìm kiếm điều gì, điều đó đồng nghĩa với việc họ thực chất chỉ đang sợ hãi việc phải đưa ra quyết định để cứu lấy chính mình mà thôi. Và một khi họ đã chỉ ra được một vấn đề cụ thể, bạn có thể ngay lập tức giải quyết chính xác chướng ngại vật đó.
 
-###### HOẶC
+#### HOẶC
 
 Hoàn toàn hiểu ý bạn. Vậy hãy cho tôi một ước tính, theo thang điểm từ 1 đến 10, nếu 1 nghĩa là “Còn lâu nhé, Alex. Anh quá tệ, phòng tập của anh cũng dở tệ và tôi ghét anh,” và 10 nghĩa là “Chắc chắn rồi, tôi tham gia 100%. Tôi xuống tiền và đăng ký ngay đây.” Bạn đang ở mức nào? (_Câu trả lời thế nào không quan trọng_). Tuyệt vời, vậy cần điều gì để đưa bạn từ mức 6 lên mức 10?
 
@@ -158,11 +158,11 @@ Và sau khi chứng kiến đủ nhiều người đòi “về suy nghĩ thêm�
 
 Những kẻ duy nhất thất bại trong chương trình là những kẻ phải suy nghĩ đắn đo, bởi vì ngay từ đầu họ đã không đủ quyết tâm để đưa ra lựa chọn.
 
-###### HOẶC 
+#### HOẶC 
 
 Hoàn toàn hiểu ý bạn. Thực ra chúng tôi không cho phép ai tham gia chương trình này chỉ sau một lần tìm hiểu. Trước đây chúng tôi từng làm vậy, nhưng sau khi tối ưu hóa việc theo dõi các chỉ số (metrics), chúng tôi nhận ra rằng 78% những ca thất bại là do họ không chắc chắn khi đặt bút ký. Kể từ khi áp dụng chính sách này, tỷ lệ thành công đã tăng vọt. Giờ đây, khi mọi người đăng ký, cả chúng tôi và họ đều biết chắc rằng họ đã sẵn sàng chiến và nắm chắc phần thắng trong tay. 
 
-###### HOẶC (Câu hỏi "Điều gì xảy ra nếu") 
+#### HOẶC (Câu hỏi "Điều gì xảy ra nếu") 
 
 Tôi hoàn toàn hiểu sự e ngại của bạn. Một điều khiến nhiều người sợ hãi là nếu họ đăng ký, họ sẽ thực sự giảm cân và làm tất cả những điều cần thiết cho sự thay đổi đó. Đôi khi, việc đối mặt với điều đó không hề dễ dàng.
 
@@ -170,7 +170,7 @@ Tất cả những gì tôi có thể nói với bạn là, sau khi thấy quả
 
 Nếu bạn bước ra khỏi đây bây giờ, có lẽ sẽ mất một thời gian rất dài nữa sức khỏe mới lại trở thành ưu tiên của bạn. Dù sao thì bạn cũng phải đưa ra quyết định — một ngã rẽ sẽ đẩy bạn ra xa mục tiêu, và ngã rẽ kia sẽ kéo bạn tiến lại gần nó. Tại sao không chọn con đường tạo ra sự khác biệt tích cực cho cuộc đời bạn? 
 
-###### HOẶC (Chốt Sale Kỳ Lân - Unicorn Close) 
+#### HOẶC (Chốt Sale Kỳ Lân - Unicorn Close) 
 
 Bạn cần phải suy nghĩ thêm. Tôi hoàn toàn hiểu. Vậy nếu bạn định tham gia một chương trình khác, nó sẽ có những gì mà chúng tôi đang thiếu? Kiểu như, bạn đang tìm kiếm một chương trình kỳ lân (unicorn) nào vậy? Bởi vì bạn sẽ cần tất cả những thứ sau: 
 
@@ -232,19 +232,19 @@ Hoàn toàn hợp lý. Chị nghĩ điều gì ở chương trình này khiến 
 
 Đến lúc đó, bạn chuyển hướng (pivot) để đè bẹp bất kỳ trở ngại mới nào mà họ lòi ra. 
 
-###### **Chuỗi phản ứng #2: Chồng chị có chấp nhận tình trạng hiện tại của chị không?** 
+#### **Chuỗi phản ứng #2: Chồng chị có chấp nhận tình trạng hiện tại của chị không?** 
 
 Chồng chị có thấy hài lòng với tình trạng hiện tại của chị không? Anh ấy nghĩ chị đang vui vẻ với cân nặng này à? Anh ấy có biết là chị đang khóc rấm rứt vì nó không? Ồ thế hóa ra nếu anh ấy biết chị KHÔNG HÀI LÒNG, thì tức là anh ấy KHÔNG CHẤP NHẬN tình trạng hiện tại của chị rồi còn gì. Vậy thì tại sao anh ấy lại phản đối việc chị cải thiện bản thân?
 
 Tôi nói thế này nhé. Cứ giữ chỗ cho bạn trước đã để khỏi bỏ lỡ, rồi bạn cứ về nhà nói với vợ/chồng mình rằng bạn vừa giải quyết một vấn đề mà họ vốn chẳng ưng gì, và họ sẽ bảo rằng: *"Không anh/em yêu, em muốn anh/em làm một tấm gương xấu cho con cái, sống thiếu động lực, thiếu năng lượng, thiếu tự tin vào bản thân và giảm thọ đi 10 năm cơ,"* thì lúc đó tôi sẵn sàng hoàn lại tiền cọc cho bạn.
 
-###### HOẶC
+#### HOẶC
 
 Một câu hỏi nhanh thế này nhé — đây có phải là việc thực sự bạn muốn làm không? Vì nếu không, điều tôi ngại nhất là đi thuyết phục bạn tập luyện để khỏe mạnh nếu bạn không thích điều đó. Ôi tuyệt, vậy là bạn CÓ muốn làm đúng không? Tuyệt vời. Tôi biết chắc chắn vợ tôi sẽ không bao giờ từ chối những gì tôi thực sự muốn, cũng như tôi sẽ không từ chối cô ấy, bởi vì tôi biết cô ấy xứng đáng nhận được điều đó. Cuối cùng, nếu tôi phải cắt giảm chi tiêu ở khoản khác, tôi sẽ làm. Nhưng rốt cuộc, chúng tôi luôn xoay sở được mọi thứ.
 
 Bạn cũng có thể bồi thêm câu này: *"Thà xin lỗi còn hơn xin phép. Đôi khi điều đó hợp lý hơn rất nhiều khi nó liên quan đến sức khỏe của chúng ta."*
 
-###### **Chốt Đơn Trì Hoãn Thanh Toán (Delayed Payment Close)**
+#### **Chốt Đơn Trì Hoãn Thanh Toán (Delayed Payment Close)**
 
 Okay, trường hợp xấu nhất, nếu tôi giữ chỗ cho bạn mà không cần bạn đặt cọc ngay bây giờ, bạn vẫn muốn tham gia chứ? Có. Tuyệt vời. Cho tôi xin căn cước của bạn nhé. Hay quá, để tôi đổi sang chiếc thẻ mà bạn thực sự muốn dùng. Tôi sẽ chỉ giữ chỗ và dời ngày thanh toán cọc sang đúng ngày chương trình bắt đầu. Bằng cách đó, nếu từ giờ đến lúc đó mà vợ/chồng bạn bảo họ muốn bạn cứ mãi ốm yếu và không cần nhận sự giúp đỡ này, tôi sẽ xé phéng cái thẻ này đi. Sau đó, tôi sẽ gọi điện cho nửa kia của bạn để góp ý về cách họ nên ủng hộ bạn nhiều hơn. (*Tôi nói đùa đấy nhé*).
 

@@ -5,15 +5,13 @@ summary: Thiết kế cơ chế thưởng tài chính và ghi nhận giúp HLV g
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-###### **CHƯƠNG 20** 
-
-###### **SẢN PHẨM: Cách Truyền Lực Cho Những HLV "Thiếu Động Lực"** 
+### **Chương 20: SẢN PHẨM — Cách Truyền Lửa Cho Những HLV "Thiếu Động Lực"** 
 
 Mắt xích cuối cùng trong hệ thống giữ chân khách hàng chính là sản phẩm. Nhìn nhận theo một cách nào đó, các HLV đứng ở vị trí độc lập. Về bản chất, họ chính là "sản phẩm cốt lõi" mà bạn – chủ phòng gym – đang đem đi bán. Thời gian và chuyên môn của họ. Thế nên, nếu muốn sở hữu một phòng gym đỉnh cao, bạn buộc phải có những buổi tập đỉnh cao, và hệ quả tất yếu là cần những HLV đỉnh cao. 
 
 Sản phẩm bao gồm hai yếu tố: huấn luyện viên và cấu trúc buổi tập. Trong chương này, tôi sẽ điểm qua một số phương pháp bổ sung để khơi gợi động lực cho HLV. Sang chương tiếp theo, tôi sẽ mổ xẻ cấu trúc hiệu quả nhất cho các buổi tập, kèm theo một vài tinh chỉnh nhỏ giúp nâng cấp trải nghiệm của khách hàng và bỏ túi thêm vài đồng lợi nhuận. 
 
-###### **Bài Toán Về HLV "Thiếu Động Lực"** 
+#### **Bài Toán Về HLV "Thiếu Động Lực"** 
 
 Nếu khách hàng đang rời bỏ phòng gym của bạn, nguyên nhân là vì sản phẩm hoặc dịch vụ của bạn đang kém chất lượng. 
 
@@ -25,7 +23,7 @@ Phần này cũng là một trong những phần khiến tôi hào hứng nhất
 
 Thật may mắn cho bạn là TÔI ĐÃ BIẾT những gì cần biết, và giờ thì bạn cũng vậy. Bạn sẽ có thể tận dụng những khung tư duy "vượt thời gian" này để kiếm tiền ngay từ bây giờ. Quá hời. 
 
-###### **Động Lực Của Huấn Luyện Viên** 
+#### **Động Lực Của Huấn Luyện Viên** 
 
 Có hai cách để thúc đẩy con người: ngoại tại (extrinsic) và nội tại (intrinsic). Động lực ngoại tại nghĩa là họ bị tác động bởi các yếu tố bên ngoài. Ví dụ kinh điển nhất chính là tiền bạc. Đây là cách tiếp cận đầu tiên trước khi họ thực sự đặt niềm tin vào bạn. 
 
@@ -33,7 +31,7 @@ Có hai cách để thúc đẩy con người: ngoại tại (extrinsic) và n�
 
 Giờ thì bắt đầu với những thứ dễ dàng trước nhé. 
 
-###### **Động Lực Ngoại Tại: Chế Độ Đãi Ngộ** 
+#### **Động Lực Ngoại Tại: Chế Độ Đãi Ngộ** 
 
 Như bạn đã thấy ở phần trước, các HLV phòng gym thường nhận mức lương cơ bản từ 15 đến 20 USD mỗi giờ. Điểm thú vị thực sự nằm ở phần chia sẻ doanh thu (rev share) và hoa hồng. 
 
@@ -61,10 +59,10 @@ Giả sử vị HLV này đang dạy 20 giờ mỗi tuần cho lớp nhóm lớn
 
 - Khách hàng hiện tại: 100 
 - Khách hàng mới đăng ký chương trình CFA: 30 
-- Lương cơ bản: 20 giờ x 15 USD/giờ = 300 USD/tuần = **15.600 USD/năm** 
-- Khách hàng bán cá nhân hóa (Semis): 150 USD x 0.25 x 9 = 337,50 USD/tuần = **17.550 USD/năm** 
+- Lương cơ bản: 20 giờ x 15 USD/giờ = 300 USD/tuần = **15,600 USD/năm** 
+- Khách hàng bán cá nhân hóa (Semis): 150 USD x 0.25 x 9 = 337,50 USD/tuần = **17,550 USD/năm** 
 
-Chỉ tính riêng số tiền kiếm thêm từ 9 khách hàng semi-private, thu nhập của HLV đã tăng gấp đôi so với trước đó. Cụ thể là một con số vững chắc 33.150 USD/năm. Tốt hơn rất nhiều so với mức 15.600 USD nghèo nàn. Với nhiều HLV, đây là tất cả những gì họ muốn và cần. 
+Chỉ tính riêng số tiền kiếm thêm từ 9 khách hàng semi-private, thu nhập của HLV đã tăng gấp đôi so với trước đó. Cụ thể là một con số vững chắc 33,150 USD/năm. Tốt hơn rất nhiều so với mức 15,600 USD nghèo nàn. Với nhiều HLV, đây là tất cả những gì họ muốn và cần. 
 
 (Đừng có bĩu môi cười chê nhé. Thu nhập ròng của một chủ phòng gym trung bình còn thấp hơn con số đó mỗi năm đấy.) 
 
@@ -75,25 +73,25 @@ Nếu mỗi tháng có 30 khách hàng mới đăng ký, đồng nghĩa với vi
 Giả sử họ tiếp cận được một nửa số khách hàng mới và chốt đơn thành công 80% trong số đó mua gói thực phẩm bổ sung – một tỷ lệ hoàn toàn khả thi. Mức hoa hồng trung bình khoảng 15 USD. 
 
 - 15 khách hàng tiềm năng nghĩa là có khoảng 12 người mua thực phẩm bổ sung (15 x 0,8) 
-- 12 người x 15 USD hoa hồng trung bình mỗi đơn = 180 USD/tháng = **2.160 USD/năm** 
+- 12 người x 15 USD hoa hồng trung bình mỗi đơn = 180 USD/tháng = **2,160 USD/năm** 
 
-Ok. Giờ thì thu nhập đã nhích lên mức 35.310 USD/năm. Mức lương này cao hơn khoảng 10.000 USD/năm so với một cảnh sát mới vào nghề hoặc giáo viên trường công. 
+Ok. Giờ thì thu nhập đã nhích lên mức 35,310 USD/năm. Mức lương này cao hơn khoảng 10,000 USD/năm so với một cảnh sát mới vào nghề hoặc giáo viên trường công. 
 
 Nhưng hãy đi nốt bước cuối cùng: bán các thử thách nội bộ cho các hội viên hiện tại. Giả sử HLV này chỉ làm ca tối. Khi đó, họ sẽ chỉ có cơ hội tiếp cận 65 trong tổng số 130 khách hàng đang hoạt động (100 người duy trì và 30 người vẫn đang trong chương trình phễu đầu vào).
 
 Giả sử họ chốt được 25% trong số 65 học viên đó tham gia vào một chương trình nội bộ (internal play) giá 150 USD, và họ kiếm thêm từ 25–50 USD cho mỗi giao dịch tùy thuộc vào chương trình đó. Họ có cơ hội kiếm thêm 600 USD mỗi tháng.
 
-Điều này có nghĩa là bỏ túi thêm 7.200 USD. Giờ đây, thu nhập hàng năm của họ đã chạm mốc 42.510 USD. Đó là một mức sống hoàn toàn ổn chỉ để mặc quần đùi áo thun đến phòng gym mỗi ngày và giao lưu với những người bạn thích.
+Điều này có nghĩa là bỏ túi thêm 7,200 USD. Giờ đây, thu nhập hàng năm của họ đã chạm mốc 42,510 USD. Đó là một mức sống hoàn toàn ổn chỉ để mặc quần đùi áo thun đến phòng gym mỗi ngày và giao lưu với những người bạn thích.
 
 Hy vọng điều này minh họa rõ ràng tiềm năng thu nhập và cách mà kết quả của bạn và của họ không hề mâu thuẫn với nhau. Trên thực tế, chúng gắn kết chặt chẽ.
 
-Và để làm một thử nghiệm tư duy vui vẻ: nếu bạn đơn giản là nhân đôi số lượng khách hàng tập luyện nhóm bán riêng tư (semi-private) do huấn luyện viên này quản lý từ 9 lên 18 người, thì họ sẽ đút túi hơn 60.000 USD mỗi năm.
+Và để làm một thử nghiệm tư duy vui vẻ: nếu bạn đơn giản là nhân đôi số lượng khách hàng tập luyện nhóm bán riêng tư (semi-private) do huấn luyện viên này quản lý từ 9 lên 18 người, thì họ sẽ đút túi hơn 60,000 USD mỗi năm.
 
 Cơ hội luôn rộng mở cho những ai không sợ khổ. Khi đưa ra một cấu trúc trả lương mới, như cái mà tôi vừa vạch ra, bạn phải bán được bức tranh tương lai của những gì có thể đạt được. Điều sẽ thực sự diễn ra là các huấn luyện viên sẽ TỰ NGUYỆN muốn đứng lớp nhóm đông để chốt đơn và upsell khách hàng vào chương trình semi-private giá trị cao (high-ticket). Một mũi tên trúng hai đích (Win-win).
 
 Giờ thì, hãy chuyển sang phần hấp dẫn hơn—động lực nội tại (intrinsic motivation).
 
-###### **Động lực nội tại (Intrinsic Motivation)**
+#### **Động lực nội tại (Intrinsic Motivation)**
 
 Trước hết, bạn không thể lãnh đạo điều mà chính bạn không sống cùng nó. Nếu bạn cảm thấy các huấn luyện viên không tôn trọng mình, thì bạn chẳng thể đổ lỗi cho ai ngoài chính bản thân. Văn hóa là do bạn. Hiệu suất làm việc của họ là do bạn. Niềm tin của họ lung lay cũng là do bạn. Vậy nên, đừng đổ lỗi cho ai nữa, được chứ? Vì nếu làm thế, bạn đang trao quyền kiểm soát doanh nghiệp của mình vào tay người khác, và đó không phải là thứ bạn muốn khi khởi nghiệp.
 
@@ -109,7 +107,7 @@ Sáu nhu cầu con người đó là…
 
 - Sự phát triển (Growth) & Sự cống hiến (Contribution)
 
-###### **Sự quan trọng & Sự kết nối**
+#### **Sự quan trọng & Sự kết nối**
 
 Về sự quan trọng, hãy luôn bắt đầu bằng việc khen ngợi huấn luyện viên và công khai công nhận họ.
 
@@ -117,7 +115,7 @@ Hãy khen ngợi trong các cuộc họp, và vinh danh công khai một huấn 
 
 Về sự kết nối, hãy đảm bảo họ tham gia vào các sự kiện và việc viết thiệp tay gửi khách hàng. Điều này giúp họ thấu cảm nhiều hơn với khách hàng. Mặc định là họ sẽ bắt đầu quý mến khách hàng nhiều hơn.
 
-###### **Sự đa dạng & Sự chắc chắn**
+#### **Sự đa dạng & Sự chắc chắn**
 
 Về tính đa dạng, hãy để họ tự lên các bài tập. Tôi nhớ rõ các huấn luyện viên của tôi ghét cỡ nào khi tôi tước quyền thiết kế giáo án (programming) khỏi tay họ. Đó là thứ họ rất háo hức được tự tay nhào nặn. Hãy để họ góp phần tạo nên sự phong phú cho giáo án.
 
@@ -127,7 +125,7 @@ Về sự chắc chắn, hãy trả lương cho họ đúng hạn, không ngoạ
 
 Và hãy thể hiện phong thái của một nhà lãnh đạo nhất quán. Không có những cơn dao động cảm xúc thất thường. Hãy đặt câu hỏi và giữ bình tĩnh. Hãy tìm cách thấu hiểu trước, và bạn sẽ ngạc nhiên khi phát hiện ra rằng phần lớn sai lầm xảy ra là do hiểu lầm trong giao tiếp, chứ không phải do phẩm chất kém.
 
-###### **Sự phát triển & Sự cống hiến**
+#### **Sự phát triển & Sự cống hiến**
 
 Huấn luyện viên là những người cực kỳ khao khát phát triển bản thân. Đây là điều tôi đúc rút được qua cả sự nghiệp quản lý họ và giúp người khác quản lý họ. Họ thích làm việc để phát triển cá nhân.
 

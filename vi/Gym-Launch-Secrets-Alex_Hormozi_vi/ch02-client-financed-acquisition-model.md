@@ -201,7 +201,7 @@ Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nê
 
 ![](../../assets/images/gym-launch/01-02-06.png)
 
-**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các chính sách bảo hành/cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ "mượn" dùng thoải mái nếu bạn thích.
+**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ "mượn" dùng thoải mái nếu bạn thích.
 
 > "Chúng tôi tự tin tuyệt đối vào năng lực mang lại cho bạn trải nghiệm vượt ngoài mong đợi với dịch vụ đẳng cấp thế giới, đến mức tôi sẵn sàng đưa ra một cam kết cá nhân về mức độ hài lòng của bạn. Nếu bạn đi đến cuối chương trình này mà cảm thấy bản thân không nhận được mức độ dịch vụ tương xứng hoặc vượt trội hơn số tiền đầu tư tài chính đã bỏ ra, tôi sẽ tự tay viết cho bạn một chiếc séc hoàn tiền. Kịch bản tốt nhất: tôi thay đổi cuộc đời bạn; kịch bản tồi tệ nhất: bạn được tập luyện hoàn toàn miễn phí. Bạn không hề chịu bất kỳ rủi ro nào."
 
@@ -215,7 +215,7 @@ Bạn không nhất thiết phải dùng y hệt bản cam kết của tôi. Tô
 
 ![](../../assets/images/gym-launch/01-02-07.png)
 
-> Nhận MIỄN PHÍ chương trình tập luyện trị giá \$2.000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
+> Nhận MIỄN PHÍ chương trình tập luyện trị giá \$2,000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
 
 **Món quà lót tay (Bribe):** Ai mà chẳng thích nhận đồ miễn phí. Ai lại không mê những món quà tặng kích thích (bonus incentive) cơ chứ? Do đó, bạn có thể câu dẫn khách hàng mạnh mẽ hơn trong quá trình chốt sale bằng cách tặng kèm những thứ mà bình thường bạn vẫn thu phí, coi như một món quà lót tay nếu họ chịu đăng ký làm hội viên ngay tại thời điểm đó.
 
@@ -223,7 +223,7 @@ Chiêu này được gọi là phương án "hoặc cái này/hoặc cái kia", 
 
 Chiến lược này cực kỳ phổ biến và thành công ở nhiều ngành công nghiệp, đồng thời nó hoạt động hiệu quả mỹ mãn đối với các phòng tập gym. Bạn có thể tặng một "Gói Thử Thách 6 Tuần" vốn có giá thông thường là \$600 như một món quà miễn phí, với điều kiện họ chịu ký hợp đồng hội viên ngay hôm nay. Quá tuyệt vời. Quá tinh tế. Quá bùng nổ.
 
-Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn \$16.000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá \$400/tháng của ông.
+Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn \$16,000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá \$400/tháng của ông.
 
 #### 8. Đối với doanh thu định kỳ (continuity), hãy bán phiên bản hạ cấp của gói Upsell (Downsell your upsell)...
 

@@ -21,9 +21,9 @@ Thế là chúng tôi tung ra một loạt thông báo gồm thư tay, tin nhắ
 
 Chúng tôi cũng giật đồng thời mọi đòn bẩy vĩ mô và vi mô có thể. (Tôi cực kỳ khuyến khích bạn nên làm theo cách này. Đã cắt giảm là cắt một lần cho sâu, cắt tận gốc).
 
-Chỉ trong một nốt nhạc, công việc kinh doanh của Kirk từ chỗ đang lỗ 2.000 USD/tháng đã chuyển sang LỢI NHUẬN RÒNG 4.000 USD. Và chúng tôi làm được điều đó chỉ trong một tuần.
+Chỉ trong một nốt nhạc, công việc kinh doanh của Kirk từ chỗ đang lỗ 2,000 USD/tháng đã chuyển sang LỢI NHUẬN RÒNG 4,000 USD. Và chúng tôi làm được điều đó chỉ trong một tuần.
 
-Những thứ này có thể thay đổi cuộc đời bạn. Và bạn không nhất thiết phải đang lâm vào cảnh khốn cùng mới cần làm. Rất có thể bạn đang chật vật xoay sở hoặc kiếm không được bao nhiêu như kỳ vọng. Nếu bạn đang ở hoàn cảnh đó, bạn hoàn toàn có thể lật ngược ván cờ, kéo lợi nhuận vọt từ 4.000 USD lên 10.000 USD/tháng chỉ nhờ những thay đổi tương tự. Hy vọng điều đó cũng khiến bạn sục sôi nhiệt huyết như tôi lúc này.
+Những thứ này có thể thay đổi cuộc đời bạn. Và bạn không nhất thiết phải đang lâm vào cảnh khốn cùng mới cần làm. Rất có thể bạn đang chật vật xoay sở hoặc kiếm không được bao nhiêu như kỳ vọng. Nếu bạn đang ở hoàn cảnh đó, bạn hoàn toàn có thể lật ngược ván cờ, kéo lợi nhuận vọt từ 4,000 USD lên 10,000 USD/tháng chỉ nhờ những thay đổi tương tự. Hy vọng điều đó cũng khiến bạn sục sôi nhiệt huyết như tôi lúc này.
 
 Nào, chúng ta cùng đi sâu vào chi tiết nhé.
 
@@ -35,7 +35,7 @@ Cách đây không lâu, tôi gặp một ông bố đơn thân nuôi hai cô co
 
 Cũng giống như Kirk, Josh Ponton đang định giá dịch vụ quá thấp. Khách hàng không hề tôn trọng thời gian hay chuyên môn của anh. Và tồi tệ nhất là, họ chẳng đạt được kết quả gì cả.
 
-Vì Josh đã lâm vào đường cùng và chẳng còn gì để mất, anh quyết định chơi canh bạc cuối cùng (**Hail Mary**) và đăng ký đồng hành cùng chúng tôi bằng 1.000 USD cuối cùng còn sót lại trong thẻ tín dụng.
+Vì Josh đã lâm vào đường cùng và chẳng còn gì để mất, anh quyết định chơi canh bạc cuối cùng (**Hail Mary**) và đăng ký đồng hành cùng chúng tôi bằng 1,000 USD cuối cùng còn sót lại trong thẻ tín dụng.
 
 Chúng tôi bảo Josh nâng giá gói sản phẩm phễu (**front-end offer**) của anh ấy từ 21 USD lên 600 USD. Và đột nhiên, tất cả những con người này bắt đầu xuất hiện đúng giờ, tuân thủ nghiêm ngặt thực đơn dinh dưỡng và đạt được những kết quả tuyệt vời không tưởng. Ban đầu, Josh tỏ ra lưỡng lự vì anh cảm thấy áy náy khi thu phí cao đến vậy. Rồi anh nhận ra một chân lý mà rất nhiều chủ phòng gym của chúng tôi đã ngộ ra: nếu bạn thực sự muốn giúp đỡ mọi người, bạn phải khiến họ coi đó là ưu tiên hàng đầu. Và không gì làm được việc đó tốt hơn tiền bạc.
 
@@ -129,7 +129,7 @@ Nếu bạn cần một số con số ví dụ để có thêm động lực, đ
 
 ***Lưu ý:** Trên thực tế chúng tôi không thu phí theo tháng—nhưng cách tính này hữu ích cho việc minh họa. Đó là một đòn bẩy khác, tôi sẽ đề cập đến ngay sau đây.
 
-Đây là mức giá bạn nên vọt lên ngay lập tức. Và trước khi bạn thốt lên rằng “Nhưng thị trường của tôi khác” hay “Khách hàng không chịu trả mức giá đó đâu” hoặc bất kỳ lý do vòng vo nào khác của bạn, hãy nhớ rằng các phòng gym tôi từng cố vấn đã áp dụng thành công mô hình này ở MỌI thị trường mà chúng tôi thử nghiệm—hơn 1.500 thị trường tính đến nay.
+Đây là mức giá bạn nên vọt lên ngay lập tức. Và trước khi bạn thốt lên rằng “Nhưng thị trường của tôi khác” hay “Khách hàng không chịu trả mức giá đó đâu” hoặc bất kỳ lý do vòng vo nào khác của bạn, hãy nhớ rằng các phòng gym tôi từng cố vấn đã áp dụng thành công mô hình này ở MỌI thị trường mà chúng tôi thử nghiệm—hơn 1,500 thị trường tính đến nay.
 
 Lý do những người khác rỗng túi đơn giản chỉ vì họ sợ hãi. Thế thôi.
 
@@ -143,7 +143,7 @@ Thu phí cao hơn để bạn có thể giúp đỡ nhiều người hơn.
 
 Nếu bạn thực sự muốn giúp đỡ người khác chứ không phải chỉ nói cho sang miệng, bạn cần phải thu phí cao hơn. Trước đây tôi từng nói: “Tôi muốn ai cũng có thể tiếp cận fitness với giá rẻ.” Nhưng ngặt một nỗi, nếu họ không đánh giá cao nó, họ sẽ không dùng nó. Và khách hàng dùng chính đồng tiền của họ để bỏ phiếu cho những thứ họ trân trọng. Mọi người sẽ không bao giờ dâng thời gian của họ cho bạn cho đến khi họ chịu chi tiền.
 
-Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá \$1.000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
+Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá \$1,000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
 
 Hãy để "_Vòng Lặp Tích Cực_" vận hành vì lợi ích của bạn, để bạn CÓ THỂ THỰC SỰ giúp đỡ mọi người, chứ không chỉ nói suông.
 
@@ -328,7 +328,7 @@ Trong số tất cả các đòn bẩy được đề cập trong cuốn sách, 
 
 - **Vấn đề #1: Sự lệch pha giữa dòng tiền vào và dòng tiền ra (Inflow vs. Outflow Inequality):** Hầu hết các phòng gym trả lương nhân viên 14 ngày một lần, nhưng lại thu phí hội viên theo tháng. Điều này có nghĩa là vào cuối năm, bạn phải thanh toán tới 13 kỳ lương (26 chu kỳ 2 tuần = 13 "tháng"), nhưng chỉ thu về 12 khoản tiền từ hệ thống tự động trừ tiền EFT (12 tháng). Tức là, bạn phải tự bỏ tiền túi ra để trả trọn vẹn một tháng lương. Chuẩn luôn. Hãy ngẫm lại điều này xem có đúng không.
 
-- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là \$250.000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là \$30.000 (0.12 x \$250.000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
+- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là \$250,000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là \$30,000 (0.12 x \$250,000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
 
 - **Vấn đề #3: "Quỷ quyệt" nằm ở những con số lẻ:** Hầu hết mọi người khi định giá đều quên mất một thực tế: một tháng có bốn tuần rưỡi (chính xác là 4 và 1/3 tuần). Con số 1/3 tuần đó cực kỳ quan trọng. Nó có nghĩa là, bất kể mức giá nào khách hàng đã gật đầu đồng ý về mặt cảm xúc, bạn hoàn toàn có thể đẩy giới hạn đó cao thêm khoảng 8% nữa chỉ đơn giản bằng cách thay đổi chu kỳ thanh toán.
 
@@ -348,7 +348,7 @@ Nếu không thu tiền theo tháng, thì còn những lựa chọn nào? Bạn 
 
 **Lựa chọn chu kỳ thanh toán mới của bạn: Cứ mỗi 7 ngày, 14 ngày, hoặc 28 ngày**
 
-**<u>Yếu tố #1: Khả năng bán hàng (Sellability)</u>**
+**Yếu tố #1: Khả năng bán hàng (Sellability)**
 
 Người chiến thắng: Chu kỳ 7 ngày
 
@@ -376,7 +376,7 @@ Không biết bạn thế nào, chứ tôi thà nói: *"Chúng tôi điều ch�
 
 Ngày xửa ngày xưa, tôi có một người cố vấn kinh doanh từng bảo tôi rằng: *"Cậu có thể cạo lông cừu suốt đời, nhưng chỉ được lột da nó có một lần thôi."* Ông ấy là fan cuồng của việc thu những khoản tiền nhỏ với tần suất dày hơn. Bằng cách đó, số tiền bị trừ trong tài khoản hội viên trông sẽ nhỏ đi. Họ sẽ không bao giờ cảm thấy bị "sốc" nặng ví vì tiền phí tập gym.
 
-**<u>Yếu tố #2: Khối lượng công việc hành chính và thời gian bảo lưu/nghỉ ốm</u>**
+**Yếu tố #2: Khối lượng công việc hành chính và thời gian bảo lưu/nghỉ ốm**
 
 &emsp;Người chiến thắng: Chu kỳ 28 ngày
 
@@ -390,9 +390,9 @@ Tại sao phải vượt qua bao nhiêu rào cản chỉ để đổi lấy chu 
 
 Giờ hãy nói về những con số tiền thật việc thật.
 
-Một phòng gym trung bình tạo ra \$12.000 doanh thu mỗi tháng, tức là \$144.000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng \$17.280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
+Một phòng gym trung bình tạo ra \$12,000 doanh thu mỗi tháng, tức là \$144,000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng \$17,280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
 
-Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ \$17.280 lên \$29.280. Và bạn KHÔNG PHẢI THAY ĐỔI MỌI THỨ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
+Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ \$17,280 lên \$29,280. Và bạn KHÔNG PHẢI THAY ĐỔI MỌI THỨ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
 
 Đó mới là lúc để bạn thấy hào hứng chứ.
 

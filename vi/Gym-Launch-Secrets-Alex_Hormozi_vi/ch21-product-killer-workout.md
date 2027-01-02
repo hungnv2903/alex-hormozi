@@ -5,11 +5,7 @@ summary: Quy chuẩn điều phối một buổi tập tràn đầy năng lượ
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-###### **chương 21**
-
-###### **SẢN PHẨM: Cách Điều Hành Một** 
-
-###### **Buổi Tập Tuyệt Vời Trong Mọi Hoàn Cảnh** 
+### **Chương 21: SẢN PHẨM — Cách Điều Hành Một Buổi Tập Tuyệt Vời Trong Mọi Hoàn Cảnh** 
 
 Trở thành một huấn luyện viên xuất sắc cần có thời gian và sự luyện tập. Nó vừa là nghệ thuật vừa là khoa học. Để tạm dừng những chiến thuật nặng đô, hãy để tôi kể cho bạn nghe một câu chuyện vui có thể sẽ chạm đến cảm xúc của bạn.
 
@@ -49,7 +45,7 @@ Dù sao đi nữa, tôi kể bạn nghe câu chuyện đó để nói rằng tô
 
 Nào, giờ thì đi thẳng vào vấn đề chính. Làm thế nào mà từ một kẻ bật nhạc gangsta rap inh ỏi ở một phòng gym toàn nữ tại Quận Cam – nơi khiến khách mới thi nhau nôn thốc nôn tháo ngay buổi tập đầu tiên – tôi lại có thể mở rộng quy mô kinh doanh, và giờ đây trở thành cố vấn giúp nhiều phòng gym vượt mốc doanh thu bảy con số hơn bất kỳ ai trong ngành?
 
-###### **Bài Tập Chiếc Hamburger** 
+#### **Bài Tập Chiếc Hamburger** 
 
 Cuối cùng, tôi nhận ra rằng mỗi buổi tập chính là sản phẩm của mình. Nó giống như một chiếc bánh hamburger vậy. Và cách các nguyên liệu được xếp lớp chồng lên nhau sẽ quyết định khả năng khách hàng có một trải nghiệm tập luyện tuyệt vời hay không.
 
@@ -99,7 +95,7 @@ Dưới đây là các nguyên liệu tạo nên một buổi tập đỉnh cao:
 
 Quy trình “chiếc hamburger” này có thể áp dụng cho bất kỳ hình thức tập luyện nào. Các nguyên lý cốt lõi vẫn sẽ luôn giữ nguyên. Ngay cả một PT kém cỏi nếu áp dụng và thực thi triệt để quy trình này cũng sẽ giúp khách hàng cảm thấy tốt hơn hẳn khi họ bước ra so với lúc bước vào.
 
-###### **Tóm Tắt Về Sản Phẩm** 
+#### **Tóm Tắt Về Sản Phẩm** 
 
 Danh mục sản phẩm của các chủ phòng gym là sự kết hợp giữa cấu trúc bài tập và những con người trực tiếp thực thi nó.
 
@@ -117,13 +113,13 @@ Hãy thiết lập cấu trúc và chu kỳ giao tiếp rõ ràng cho doanh nghi
 
 Làm tốt tất cả những điều này, tôi hứa với bạn rằng vấn đề “thùng thủng đáy” của phòng gym sẽ biến mất, và bạn sẽ phải đối mặt với một vấn đề hoàn hảo hơn: “Làm sao để chứa hết ngần này con người đây?”
 
-###### **Sống Trọn Với Những Gì Bạn Dẫn Dắt**
+#### **Sống Trọn Với Những Gì Bạn Dẫn Dắt**
 
 Như tôi đã nói từ đầu, bạn không thể dẫn dắt người khác nếu bản thân bạn không sống theo những gì mình giảng dạy. Là một chủ phòng gym, nếu bạn không phải là người sẵn sàng đỗ xe ở phía bên kia đường để nhường những vị trí đỗ xe thuận lợi nhất cho khách hàng, thì nhân viên của bạn cũng sẽ chẳng bao giờ làm thế. Doanh nghiệp luôn là tấm gương phản chiếu chính người chủ, và nếu bạn không thích những gì mình nhìn thấy trong đó, thì bạn chẳng thể đổ lỗi cho ai ngoài kẻ đang trừng trừng nhìn lại bạn trong gương.
 
 Vì vậy, hãy đối xử với nhân viên của bạn tốt như cách bạn đối xử với khách hàng. Cho đáng mặt lên, hãy đối xử với TẤT CẢ MỌI NGƯỜI như bậc đế vương. Rồi bạn sẽ sống một cuộc đời vương giả.
 
-###### **Tổng Kết Ba Vấn Đề Chính**
+#### **Tổng Kết Ba Vấn Đề Chính**
 
 ✔ Vấn đề 1: Hệ thống thu hút khách hàng gãy đổ → Mô hình Thu hút khách hàng được tài trợ bởi chính khách hàng (Client-Financed Acquisition)
 

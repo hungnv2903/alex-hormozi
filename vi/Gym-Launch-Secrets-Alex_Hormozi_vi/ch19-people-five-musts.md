@@ -5,9 +5,7 @@ summary: 5 tiêu chuẩn bắt buộc cho mọi vị trí trong phòng gym từ 
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-###### **Chương 19** 
-
-###### **CON NGƯỜI: Năm Yếu Tố Mọi Vai Trò Trong Gym Của Bạn Đều Cần** 
+### **Chương 19: CON NGƯỜI — Năm Yếu Tố Mọi Vai Trò Trong Gym Của Bạn Đều Cần** 
 
 Bạn có thể nhìn vào sơ đồ tổ chức (org chart) và hiểu được vai trò cơ bản của từng người. 
 
@@ -33,15 +31,15 @@ Application (Đơn ứng tuyển) → Applicant Nurture (Chăm sóc ứng viên)
 
 Thật thú vị khi thấy hai quy trình này là bản sao của nhau, đúng không? 
 
-###### **Application (Đơn ứng tuyển)** 
+#### **Application (Đơn ứng tuyển)** 
 
 Bạn luôn cần phải có nguồn hồ sơ đổ về (inflow) cho từng vị trí. Điều này giúp bạn không bao giờ bị biến thành "con tin" của bất kỳ nhân viên nào, đồng thời nắm đằng chuôi trong mọi tình huống. Không phải để thao túng hay đè đầu cưỡi cổ ai cả, nhưng ai cũng phải hiểu một thực tế: không có ai là không thể thay thế. 
 
 Chìa khóa ở đây là sở hữu một quy trình tạo KHTN (khách hàng tiềm năng/hồ sơ tiềm năng) đáng tin cậy. Đây là lúc các mẫu **ad copy** (nội dung quảng cáo) phát huy tác dụng. Dưới đây là ba mẫu quảng cáo hiệu quả nhất của chúng tôi mà bạn có thể dùng để tuyển dụng cho những vị trí chắc chắn sẽ cần đến. 
 
-###### **Tuyển Giám đốc Vận hành (Operations Manager)** 
+#### **Tuyển Giám đốc Vận hành (Operations Manager)** 
 
-###### **CẦN TUYỂN GẤP: GIÁM ĐỐC VẬN HÀNH** 
+#### **CẦN TUYỂN GẤP: GIÁM ĐỐC VẬN HÀNH** 
 
 Các sếp của chúng tôi đang NGẬP NGỤA trong đống việc quá tải, và tôi cần tuyển gấp một quản lý có tổ chức, cực kỳ cẩn thận và để ý đến từng chi tiết cho họ. 
 
@@ -73,9 +71,9 @@ Chúng tôi đang tìm kiếm một "chiến thần GSD" (get-sh*t-done – chuy
 
 Nếu nghe thấy giống bạn đấy chứ, HÃY ĐỌC TIẾP PHẦN CÒN LẠI của bản mô tả và nộp đơn ngay bên dưới nhé! 
 
-###### **Tuyển Nhân viên Kinh doanh (Salesperson)** 
+#### **Tuyển Nhân viên Kinh doanh (Salesperson)** 
 
-###### **CẦN TUYỂN GẤP CÁC NGÔI SAO SALES!** 
+#### **CẦN TUYỂN GẤP CÁC NGÔI SAO SALES!** 
 
 Nếu đến giờ mà bạn vẫn chưa biết về [ _TÊN PHÒNG GYM CỦA BẠN_ ] là ai, thì xin thưa: chúng tôi là một doanh nghiệp đang TĂNG TRƯỞNG TỐC ĐỘ ÁNH SÁNG và hiện đang ngập ngụa trong đống KHTN. Thật đấy, đội ngũ của chúng tôi MỖI NGƯỜI đang phải ôm hơn 10 cuộc gọi sales mỗi ngày vì chúng tôi đang cực kỳ khát nhân lực để cùng thay đổi cả cái ngành này! 
 
@@ -107,9 +105,9 @@ Hướng dẫn cực kỳ đơn giản, anh em ạ. Thành thật mà nói, nh�
 
 Thế nên nếu bạn đang chờ một điềm báo tâm linh nào đó để nộp đơn, tôi khuyên bạn NÃY LÀM LUÔN ĐI trước khi chúng tôi đủ chỉ tiêu. NỘP ĐƠN BẰNG ĐƯỜNG DẪN NÀY 
 
-###### **Tuyển Huấn luyện viên (Trainer)** 
+#### **Tuyển Huấn luyện viên (Trainer)** 
 
-###### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương \$30K–$60K/năm tùy thuộc vào năng suất lao động 
+#### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương \$30K–$60K/năm tùy thuộc vào năng suất lao động 
 
 Phòng gym tư nhân, chuyên áp dụng mô hình tập luyện nhóm (bootcamp/semi-private) đang quá tải khách và cần tuyển thêm HLV. Lượng khách mới muốn và cần được hướng dẫn đang ngập đầu, và chúng tôi đang CẦN BẠN. 
 
@@ -143,11 +141,11 @@ Bấm vào link và làm theo hướng dẫn nếu bạn thấy phong cách này
 
 Ba mẫu ad trên là sự khởi đầu hoàn hảo cho bạn. 
 
-###### **Applicant Nurture (Chăm sóc ứng viên)** 
+#### **Applicant Nurture (Chăm sóc ứng viên)** 
 
 Đừng để cái tôi lấn át lý trí. Hãy chăm sóc ứng viên y hệt cách bạn chăm sóc KHTN vậy. Đừng nghĩ kiểu: "Nếu họ đúng là người mình tìm, họ tự khắc tìm đến mình." Ấu trĩ thật đấy. Chẳng ai sống trên đời để phục vụ bạn cả. Bạn phải nhắc nhở họ và cho họ một lý do (tiền thôi là chưa đủ) để nhấc điện thoại lên nói chuyện với bạn. Nếu CV trông sáng giá, hãy bày tỏ sự quan tâm, bám sát thật nhanh và chốt cuộc gọi ngay. 
 
-###### **Interviewing (Phỏng vấn)** 
+#### **Interviewing (Phỏng vấn)** 
 
 Khi phỏng vấn HLV, tôi thường nắm bắt được năng lực của họ chỉ trong 30 phút đầu. Sau đó, nếu họ trông có vẻ tích cực và tràn đầy năng lượng, tôi sẽ đưa họ ra sàn tập để quan sát (**shadow**) một lớp học. Tiếp theo, chúng tôi để họ đứng lớp thử. Nếu mọi chuyện diễn ra tương đối ổn, chúng tôi sẽ góp ý về MỘT ĐIỂM DUY NHẤT mà họ cần cải thiện. Nếu họ khắc phục được điểm đó ở buổi dạy tiếp theo, tôi biết rằng đây là một nhân tố có thể đào tạo được (**coachable**). Còn nếu họ không sửa đổi, hoặc lớp học họ dạy tệ hại đến mức thảm họa, chúng tôi dừng phỏng vấn ngay tại đó. 
 
@@ -177,7 +175,7 @@ Khi phỏng vấn nhân viên sales, bạn cần săm soi 5 yếu tố sau:
 
 Tôi thường đánh giá các ứng viên vị trí Giám đốc Vận hành (Operations Manager) và Giám đốc Điều hành (General Manager) dựa trên năng lực ra quyết định và sự cẩn thận đến từng chi tiết. Họ phải đảm nhận được vai trò "Mẹ ngỗng" trong phòng gym và là một nhà quản lý đích thực từ trong máu. 
 
-###### **Onboarding/Training (Hội nhập & Đào tạo)** 
+#### **Onboarding/Training (Hội nhập & Đào tạo)** 
 
 Bạn cần thực hiện các bước sau với mọi nhân sự mới: 
 
@@ -197,7 +195,7 @@ Bạn cần thực hiện các bước sau với mọi nhân sự mới:
 
 8. Đảm bảo họ nắm rõ các chỉ số (targets/metrics) cần phải đạt được để thành công. 
 
-###### **Management/Ascension (Quản lý & Thăng tiến)** 
+#### **Management/Ascension (Quản lý & Thăng tiến)** 
 
 Chu kỳ giao tiếp chính là công cụ cốt lõi để bạn quản lý và đo lường mục tiêu. Hãy nhớ khắc cốt ghi tâm điều này: Bạn phải KHEN NGỢI nhân viên để giúp họ thành công. Hãy khắc sâu điều đó vào não. Đó là con đường duy nhất. 
 

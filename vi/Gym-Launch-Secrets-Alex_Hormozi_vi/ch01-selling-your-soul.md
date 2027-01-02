@@ -55,13 +55,13 @@ Thực tế là họ chẳng tăng thêm được EFT nào cả, bởi vì trong
 
 Điều này có nghĩa là 100 khách hàng ban đầu (theo mức trung bình ngành) đã tụt xuống chỉ còn 85 người trong suốt 6 tuần chạy chiến dịch đó, và 15 khách hàng mới toanh kia rốt cuộc chỉ vừa đủ để bù đắp vào số hội viên đã rứt áo ra đi.
 
-Tóm lại, họ lại quay về vạch xuất phát… ngoại trừ việc họ vừa đốt sạch 1.500 USD và hàng đống thời gian quý giá.
+Tóm lại, họ lại quay về vạch xuất phát… ngoại trừ việc họ vừa đốt sạch 1,500 USD và hàng đống thời gian quý giá.
 
 Dưới đây là hình ảnh tóm tắt lại toàn bộ mớ bòng bong này.
 
 ![](../../assets/images/gym-launch/01-01-00.png)
 
-**<u>VẤN ĐỀ #2: VẤN ĐỀ "BÁN LINH HỒN"</u>**
+**VẤN ĐỀ #2: VẤN ĐỀ "BÁN LINH HỒN"**
 
 **Sản phẩm mồi _(21 ngày với giá \$21)_**
 
@@ -85,18 +85,18 @@ Dưới đây là hình ảnh tóm tắt lại toàn bộ mớ bòng bong này.
 - **Tuần 0 – Tuần 1:** Chạy quảng cáo + Bán hàng qua điện thoại
 - **Tuần 2 – Tuần 4:** 21 ngày thực hiện dịch vụ / đào tạo
 - **Tuần 5:** Chuyển đổi sang hội viên trả phí định kỳ
-  - *Kết quả dự tính:* 15 người * \$150 = **+\$2.250 / tháng!** (giả sử gói thành viên là \$150/tháng)
+  - *Kết quả dự tính:* 15 người * \$150 = **+\$2,250 / tháng!** (giả sử gói thành viên là \$150/tháng)
 - **Quy mô:** 30 người xuyên suốt hành trình chiến dịch.
 
 **NHƯNG KHOAN ĐÃ...**
 
 Trong suốt 6 tuần đó, phòng gym của bạn cũng bị hao hụt khách theo mức trung bình của ngành là **10% mỗi tháng**. 
 
-Điều này có nghĩa là nếu ban đầu bạn có **100 hợp đồng EFT (hội viên trả định kỳ)**... thì bạn đã **mất 15 hội viên** trong vòng 1,5 tháng.
+Điều này có nghĩa là nếu ban đầu bạn có **100 hợp đồng EFT (hội viên trả định kỳ)**... thì bạn đã **mất 15 hội viên** trong vòng 1.5 tháng.
 
 Kết quả là: **MỨC TĂNG TRƯỞNG RÒNG VỀ BẰNG 0 (ZERO)**  
 
-VÀ BẠN PHẢI **TỐN CHI PHÍ \$1.199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
+VÀ BẠN PHẢI **TỐN CHI PHÍ \$1,199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
 
 Nghe nản không cơ chứ?
 

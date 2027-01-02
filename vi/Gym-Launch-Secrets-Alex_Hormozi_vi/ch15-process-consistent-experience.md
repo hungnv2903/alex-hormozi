@@ -27,7 +27,7 @@ Tại Gym Launch, chúng tôi đã xác định được bốn cột mốc khác
 
 Tôi sẽ tóm tắt nhanh từng bước ngay sau đây, và ở chương tiếp theo, tôi sẽ phác thảo 4 công cụ chúng ta sử dụng để dẫn dắt khách hàng đi suốt chu kỳ này nhằm tối đa hóa LTV (Lifetime Value - Giá trị vòng đời khách hàng).
 
-###### **Connect (Kết nối)**
+#### **Connect (Kết nối)**
 
 Mọi cột mốc đều quan trọng và nhìn chung chúng bổ trợ cho nhau. Hoàn toàn logic khi một người cảm thấy không có sự kết nối với doanh nghiệp của bạn thì họ sẽ chẳng đời nào để lại đánh giá (testimonial). Và một khi họ không có đủ thiện cảm để viết đánh giá, chắc chắn họ cũng chẳng buồn tốn vốn xã hội (relational capital) để giới thiệu bạn bè, cứ thế suy ra. Do đó, Kết nối chính là bước đầu tiên và quan trọng nhất để 3 bước tiếp theo phát huy tác dụng.
 
@@ -35,7 +35,7 @@ Mọi cột mốc đều quan trọng và nhìn chung chúng bổ trợ cho nhau
 
 Chúng ta muốn xây dựng mối quan hệ kết nối này càng nhanh càng tốt.
 
-###### **Refer/Testify (Giới thiệu/Đánh giá)**
+#### **Refer/Testify (Giới thiệu/Đánh giá)**
 
 Khi khách hàng cảm thấy gắn kết với bạn và doanh nghiệp, họ sẽ giới thiệu người khác đến với bạn. Nếu bạn đang làm điều gì đó thực sự xuất sắc, họ sẽ "nhắc nhở" (remark) về bạn với người khác. Ngược lại, nếu bạn chỉ đang làm việc ở mức tốt, trung bình hoặc nhỉnh hơn trung bình một chút, thì đừng hòng nhận được nhiều lời giới thiệu – ngoại trừ từ những thành phần kiểu "influencer" (người có ảnh hưởng) thích thể hiện.
 
@@ -51,7 +51,7 @@ có nghĩa là toàn bộ tiền bạc trong một ngách thị trường sẽ t
 
 Vậy làm thế nào để khách hàng giới thiệu điên cuồng, ngoài việc bạn phải siêu đỉnh và áp dụng sự thấu cảm cấp độ quân sự (weapons-grade compassion) vào doanh nghiệp của mình?
 
-###### **Testify/Refer (Đánh giá/Giới thiệu)**
+#### **Testify/Refer (Đánh giá/Giới thiệu)**
 
 Nhờ có công nghệ trong tầm tay, hầu hết những ai đang tìm kiếm một sản phẩm hoặc dịch vụ mới đều sẽ tra cứu review để xem người khác nói gì. Chẳng ai muốn mạo hiểm đưa ra một quyết định tồi chỉ vì lười tìm hiểu. Một cách tuyệt vời để tạo cảm giác cộng đồng là sở hữu vô số đánh giá (testimonial) cho thấy mọi người đang bàn tán xôn xao về doanh nghiệp của bạn như thế nào. Chúng thậm chí không cần phải tích cực 100%. Chìa khóa ở đây là khách hàng phải đủ quan tâm để bỏ công sức bàn về bạn. Dưới đây là một vài cách để thúc đẩy khách hàng viết những chiếc review "đỉnh của chóp".
 
@@ -77,7 +77,7 @@ Lưu ý: bạn không thể ép buộc mọi người phải để lại đánh 
 
 Định kỳ tặng quà lưu niệm miễn phí cho những ai đã review bạn trên Yelp, Google và Facebook. Chỉ cần bảo họ chụp màn hình cả 3 đánh giá đó và đưa cho lễ tân xem khi họ đến phòng tập. Xong phim. Một chiếc áo thun trị giá 5 đô la có thể mang lại cho bạn hàng ngàn đô la từ doanh thu giới thiệu và review tích cực.
 
-###### **Ascend (Thăng hạng/Upsell sâu hơn)**
+#### **Ascend (Thăng hạng/Upsell sâu hơn)**
 
 Nói một cách hoa mỹ thì đây chính là "thứ bạn bán cho khách hàng sau khi đã bán được cho họ một món đầu tiên".
 

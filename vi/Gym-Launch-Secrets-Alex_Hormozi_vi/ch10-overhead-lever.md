@@ -60,11 +60,11 @@ Phòng bootcamp này có bảy buổi tập mỗi ngày từ Thứ Hai đến Th
 
 Số lượng hội viên đóng phí tự động (EFT - recurring members) = 100 người x \$118 (mức trung bình của ngành)
 
-Bây giờ, chúng ta lấy số lượng hội viên EFT nhân với mức đóng trung bình hàng tháng để ra tổng doanh thu hàng tháng. 100 x \$118 = \$11.800/tháng (giả sử không có thẻ nào bị từ lỗi thanh toán).
+Bây giờ, chúng ta lấy số lượng hội viên EFT nhân với mức đóng trung bình hàng tháng để ra tổng doanh thu hàng tháng. 100 x \$118 = \$11,800/tháng (giả sử không có thẻ nào bị từ lỗi thanh toán).
 
 Tiếp theo, ta chia tổng doanh thu hàng tháng cho tổng số buổi tập. Con số này cho ra doanh thu trên mỗi buổi tập (revenue per session). Nói cách khác, đó là số tiền thực tế mà doanh nghiệp thu về cho mỗi giờ huấn luyện.
 
-$11.800 tổng doanh thu / 163 buổi = **$72 doanh thu/buổi**
+$11,800 tổng doanh thu / 163 buổi = **$72 doanh thu/buổi**
 
 **#3 Chi Phí Vận Hành Mỗi Buổi Tập (Cost to Fulfill Each Session)**
 
@@ -74,7 +74,7 @@ Chi Phí Mỗi Buổi: \$20/giờ (nhân với 1,22 cho các khoản thuế phí
 
 Sau đó, chúng ta lấy số buổi tập nhân với chi phí mỗi buổi để ra **tổng quỹ lương huấn luyện**. (Đừng nhầm lẫn với tổng quỹ lương nếu bạn có nhân viên hành chính hay sales, v.v.).
 
-163 buổi x \$24,40/buổi = \$3.977/tháng tiền lương huấn luyện
+163 buổi x \$24,40/buổi = \$3,977/tháng tiền lương huấn luyện
 
 **#4 Tính Biên Lợi Nhuận (Margin Calculation)**
 
@@ -128,11 +128,11 @@ Bây giờ, nhân con số đó với 4,3 để tính ra số buổi mỗi thán
 
 Điều này sẽ làm giảm số buổi tập của chúng ta từ 163 buổi/tháng xuống còn 99 buổi/tháng, tương đương mức giảm 61%.
 
-Vậy nên, nếu quỹ lương huấn luyện trước đó của phòng tập này là 163 x \$24,40 = \$3.977, thì giờ đây nó sẽ trở thành…
+Vậy nên, nếu quỹ lương huấn luyện trước đó của phòng tập này là 163 x \$24,40 = \$3,977, thì giờ đây nó sẽ trở thành…
 
-99 buổi/tháng x \$24,40 chi phí/buổi = \$2.415/tháng
+99 buổi/tháng x \$24,40 chi phí/buổi = \$2,415/tháng
 
-Chúng ta vừa tăng thu nhập cho chủ phòng tập thêm \$1.561/tháng và \$18.732/năm.
+Chúng ta vừa tăng thu nhập cho chủ phòng tập thêm \$1,561/tháng và \$18,732/năm.
 
 Bạn có thể nghĩ từng đó không nhiều. nhưng tích tiểu thành đại. Và bí quyết là: bạn cần phải trở nên TỐT HƠN trước khi trở nên LỚN HƠN.
 
@@ -146,9 +146,9 @@ Vì vậy, tôi gọi đây là "hiệu chuẩn" (calibration), hiểu theo ngh�
 
 Giả sử thù lao cho HLV trong các buổi tập nhóm lớn là \$15/giờ. Tính cả thuế phí nhân sự, con số này đội lên \$18,30/giờ.
 
-Nếu chúng ta áp dụng mức này vào bài toán vừa rồi, nó sẽ tiếp tục kéo chi phí vận hành hàng tháng giảm từ \$2.415 xuống còn \$1.812, tạo ra khoản tiết kiệm ròng \$603/tháng.
+Nếu chúng ta áp dụng mức này vào bài toán vừa rồi, nó sẽ tiếp tục kéo chi phí vận hành hàng tháng giảm từ \$2,415 xuống còn \$1,812, tạo ra khoản tiết kiệm ròng \$603/tháng.
 
-Điều này sẽ giúp lợi nhuận ròng của doanh nghiệp tăng thêm \$7.200/năm, và kết hợp với con số \$18.732/năm mà chúng ta vừa tạo ra ở trên, tổng mức tăng sẽ đạt \$25.932 mỗi năm.
+Điều này sẽ giúp lợi nhuận ròng của doanh nghiệp tăng thêm \$7,200/năm, và kết hợp với con số \$18,732/năm mà chúng ta vừa tạo ra ở trên, tổng mức tăng sẽ đạt \$25,932 mỗi năm.
 
 Xét việc hầu hết các chủ phòng tập hiện nay chỉ đút túi mức lợi nhuận ròng xấp xỉ con số đó, riêng giải pháp đơn giản này có thể nhân đôi thu nhập thực lĩnh của họ.
 
@@ -158,16 +158,16 @@ Như tôi đã nói, tôi KHÔNG THÍCH làm điều này, nhưng nếu lựa ch
 
 Hãy nhớ lại phép tính chúng ta từng làm để ra được biên lợi nhuận 66% chứ? Nào, hãy cùng nhìn lại nó một lần nữa.
 
-Chúng ta vẫn đang kiếm được \$11.800 mỗi tháng từ doanh thu gộp, giả sử chúng ta chưa làm thêm bất kỳ động thái nào khác.
+Chúng ta vẫn đang kiếm được \$11,800 mỗi tháng từ doanh thu gộp, giả sử chúng ta chưa làm thêm bất kỳ động thái nào khác.
 
 Hãy xem lại biên lợi nhuận gộp và thực hiện lại các bước tương tự.
 
 - BƯỚC 1: Tính tổng doanh thu.
   - *(Không đổi, giả sử chúng ta không tăng giá hay làm gì khác).*
-  - Tổng doanh thu = 100 EFTs x \$118/tháng = \$11.800/tháng
+  - Tổng doanh thu = 100 EFTs x \$118/tháng = \$11,800/tháng
 
 - BƯỚC 2: Tính doanh thu trên mỗi buổi tập.
-  - Doanh thu mỗi buổi chia cho TỔNG SỐ BUỔI TẬP ĐÃ CẮT GIẢM MỚI = \$11.800 / 99 buổi.
+  - Doanh thu mỗi buổi chia cho TỔNG SỐ BUỔI TẬP ĐÃ CẮT GIẢM MỚI = \$11,800 / 99 buổi.
   - Điều này có nghĩa là doanh thu mới trên mỗi buổi tập của chúng ta là \$119. Bạn còn nhớ con số \$72 trước đó chứ? Một sự cải thiện ngoạn mục.
 
 - BƯỚC 3: Tính chi phí vận hành mỗi buổi tập.

@@ -5,7 +5,7 @@ summary: 'Phương trình chiếc bánh (Pie Equation) tính trần EFT tối đ
 group: 'Phần III: Giữ chân khách hàng (Retention)'
 ---
 
-### **chương 14: Cách Tỷ Lệ Giữ Chân Khách Hàng (Retention) Làm Tăng Doanh Thu**
+### **Chương 14: Cách Tỷ Lệ Giữ Chân Khách Hàng (Retention) Làm Tăng Doanh Thu**
 
 Việc lôi kéo những vị khách đầu tiên đến phòng gym tương đối đơn giản. Bạn có thể dùng truyền miệng (word of mouth), các mối quan hệ mạng lưới (networks), hay phương thức truyền thống là bắt tay và chào hỏi. Và cách đó hiệu quả… trong một thời gian.
 

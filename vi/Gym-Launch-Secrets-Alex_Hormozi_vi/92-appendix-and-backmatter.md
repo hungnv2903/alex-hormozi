@@ -5,31 +5,29 @@ summary: Phụ lục tổng hợp các sơ đồ minh họa, Lời cảm ơn và
 group: Kết luận, Bonus Xử lý từ chối & Phụ lục
 ---
 
-###### **Phụ lục** 
+## **Phụ Lục** 
 
-###### Vấn đề 2: Vấn đề "bán rẻ linh hồn" 
-
-
-
-<!-- Start of picture text -->
-199 tiền thu vào vs tiền chi ra<br>1000<br>100<br>10 lead<br>30<br>30<br>21<br>630<br>21 X 30 630<br>1199<br>low barrier offer (ưu đãi rào cản thấp)<br>21 ngày với giá 21<br>phần mềm<br>quảng cáo facebook<br>leads<br>chi phí trên mỗi lead (CPL)<br>số lượng lead chốt được<br>Số lượng gói LBO 21 ngày bán ra<br>giá<br>doanh thu<br>hoa hồng ???<br>lợi nhuận ròng<br><!-- End of picture text -->
-
-###### tiến độ chiến dịch 
+#### Vấn đề 2: Vấn đề "bán rẻ linh hồn" 
 
 
 
-<!-- Start of picture text -->
-chạy quảng cáo chuyển đổi<br>21 ngày thực hiện đến<br>chốt sale qua điện thoại chuyển khoản (EFT)<br>30 người<br>tuần 0 tuần 1 tuần 2 tuần 3 tuần 4 tuần 5 tuần 6 tuần 7<br><!-- End of picture text -->
+![Vấn đề #2: Bán rẻ linh hồn (bảng chi phí)](../../assets/images/gym-launch/01-01-00.png)
 
-- nhưng khoan đã... trong suốt 6 tuần đó, bạn cũng mất đi tỷ lệ rời bỏ trung bình của ngành là 10% mỗi tháng, đồng nghĩa với việc nếu bạn khởi đầu với 100 gói EFT... bạn đã mất 15 khách hàng trong 1,5 tháng, đưa mức tăng trưởng ròng về con số không và tốn mất 1.199 đô la chỉ để đứng giậm chân tại chỗ. 
+#### tiến độ chiến dịch 
 
-###### 3 cách duy nhất để phát triển doanh nghiệp của bạn 
 
-<!-- Start of picture text -->
-thu hút (acquire)<br>nâng cấp (ascend)<br>bán lại (resell)<br>
-<!-- End of picture text -->
 
-###### Danh sách kiểm tra Offer không thể chối từ (Irresistible Offer Checklist)
+*(Xem sơ đồ dòng thời gian chiến dịch ở hình trên.)*
+
+- nhưng khoan đã... trong suốt 6 tuần đó, bạn cũng mất đi tỷ lệ rời bỏ trung bình của ngành là 10% mỗi tháng, đồng nghĩa với việc nếu bạn khởi đầu với 100 gói EFT... bạn đã mất 15 khách hàng trong 1.5 tháng, đưa mức tăng trưởng ròng về con số không và tốn mất 1,199 đô la chỉ để đứng giậm chân tại chỗ. 
+
+#### 3 cách duy nhất để phát triển doanh nghiệp của bạn 
+
+- **Thu hút (`Acquire`)**
+- **Nâng cấp (`Ascend`)**
+- **Bán lại (`Resell`)**
+
+#### Danh sách kiểm tra Offer không thể chối từ (Irresistible Offer Checklist)
 * **Pre-frame:** Xây dựng uy tín (Authority)
 * **Social Proof:** Bằng chứng xã hội
 * Dịch vụ tương đương nhưng giá rẻ hơn nhưng cam kết dài hạn hơn
@@ -46,7 +44,7 @@ thu hút (acquire)<br>nâng cấp (ascend)<br>bán lại (resell)<br>
 * Đối với mô hình **Continuity (Thu phí định kỳ)**: Tặng kèm sản phẩm/dịch vụ giá trị cao như một món "hối lộ" miễn phí.
 * Đối với mô hình **Continuity**: Hãy downsell (bán gói thấp hơn) sản phẩm upsell của bạn.
 
-###### Client-Financed Acquisition (Khách hàng tự tài trợ chi phí chiêu mộ)
+#### Client-Financed Acquisition (Khách hàng tự tài trợ chi phí chiêu mộ)
 Tạo ra sản phẩm phễu giá trị cao (High-ticket front-end product) để kiếm được nhiều tiền hơn từ doanh số ban đầu so với chi phí quảng cáo (Lead cost/Ads), giúp bạn KHÔNG BAO GIỜ cần đến ngân sách Marketing nữa.
 
 **Ví dụ:**
@@ -62,7 +60,7 @@ Tạo ra sản phẩm phễu giá trị cao (High-ticket front-end product) đ�
 
 *Lưu ý:* Tôi cho thấy có độ trễ vì hầu hết các cổng thanh toán mất 72 giờ để giải ngân dòng tiền. Điều này giúp bạn thấy được dòng tiền thực tế (Cash flow).
 
-###### Máy trộn nội dung Lead Gen (Lead Gen Scrambler) - Không bao giờ phải chật vật nghĩ quảng cáo mới nữa!
+#### Máy trộn nội dung Lead Gen (Lead Gen Scrambler) - Không bao giờ phải chật vật nghĩ quảng cáo mới nữa!
 
 * **Tiêu đề (Headline):** 
   - Thời lượng (-duration) 
@@ -118,11 +116,9 @@ Tạo ra sản phẩm phễu giá trị cao (High-ticket front-end product) đ�
   - Bài tập nhóm đồng đều (-group exercise in unison) 
   - Khiến khách hàng ca ngợi bạn tuyệt vời thế nào
 
-<!-- Start of picture text -->
-Trang cần phải đầy ắp | Tiêu đề cần mặc định khách đã chốt đơn | Có nhiều bảng điểm danh đã dùng qua | Bên dưới là chồng hợp đồng đã ký | Có nhiều ghế ngồi | Không bao giờ ngồi đối diện qua bàn | Hãy cố gắng ngồi lệch góc/kế bên | Chào hỏi bằng tên trong vòng 10 giây | Điền bảng câu hỏi tiền bán hàng (pre-sell questionnaire) | Chi tiết: Bằng chứng xã hội ngập tràn | Chuyên gia bước ra từ phòng làm việc để dẫn vào trong... | Khu vực phòng chờ Testimonial | Chi tiết: Thiết lập phòng bán hàng | Đội ngũ tiềm năng | Điểm danh | Tôi cần giúp đỡ | Tôi sẽ thử | Tôi rất nghiêm túc | Đăng ký thử thách thể hình (Fitness challenge) | Khách hàng tiềm năng bước vào | Bạn
-<!-- End of picture text -->
+![Thiết lập phòng bán hàng](../../assets/images/gym-launch/01-05-01.png)
 
-###### Công thức The Closer Formula 
+#### Công thức The Closer Formula 
 
 * **C**larify why they took action & showed up (Làm rõ lý do họ hành động và xuất hiện)
 * **L**abel them with the problem you plan to solve (Gắn nhãn vấn đề của họ bằng vấn đề bạn định giải quyết)
@@ -131,19 +127,17 @@ Trang cần phải đầy ắp | Tiêu đề cần mặc định khách đã ch�
 * **E**xplain away their concerns (Giải tỏa mọi mối bận tâm của họ)
 * **R**einforce their decision (Củng cố quyết định của họ)
 
-###### VÒNG LẶP NỖI ĐAU VÀ VẤN ĐỀ: TỔNG QUAN VỀ CÁC TRẢI NGHIỆM QUÁ KHỨ 
+#### VÒNG LẶP NỖI ĐAU VÀ VẤN ĐỀ: TỔNG QUAN VỀ CÁC TRẢI NGHIỆM QUÁ KHỨ 
 
 Bạn đã làm những gì? Bạn làm trong bao lâu? Cách đây bao lâu rồi? Nó hiệu quả với bạn ra sao? 
 
 Phân loại: Gắn kết bản thân với những điểm tích cực, tách biệt bản thân khỏi những điểm tiêu cực và các khoảng trống (gaps).
 
-<!-- Start of picture text -->
-Phòng gym lớn (Big box gym) | Personal Trainer (PT cá nhân) | Weight Watchers | Jenny Craig | Hệ thống dựa trên thực phẩm | Chỉ dùng thuốc, shakes, thực phẩm bổ sung | Tập luyện tại nhà | Thể hình - Dinh dưỡng - Sự cam kết chịu trách nhiệm (Fitness nutrition accountability)
-<!-- End of picture text -->
+![Vòng lặp nỗi đau và trải nghiệm quá khứ](../../assets/images/gym-launch/01-06-00.png)
 
-###### Bạn đã làm gì khác nữa chưa?
+#### Bạn đã làm gì khác nữa chưa?
 
-###### Công thức phá vỡ niềm tin (Belief-breaking formula)
+#### Công thức phá vỡ niềm tin (Belief-breaking formula)
 
 * **Ví dụ:** Công thức
 * **Nói lên niềm tin của họ:** Vậy bạn tin rằng các offer phễu giá rẻ sẽ mang lại hiệu quả?
@@ -154,50 +148,42 @@ Phòng gym lớn (Big box gym) | Personal Trainer (PT cá nhân) | Weight Watche
 
 idonthatemoney.com
 
-<!-- Start of picture text -->
-Trung bình ngành: $118/tháng | Buổi tập không giới hạn | Công suất tối đa | Điểm hòa vốn không thể đạt được | Doanh thu | Thành viên
-<!-- End of picture text -->
+![Mô hình phòng gym thông thường — trung bình ngành $118/tháng](../../assets/images/gym-launch/02-07-00.png)
 
-**Ví dụ:** Một cơ sở huấn luyện nhóm lớn có giới hạn tối đa 16 người/buổi, EFT (Phí thu định kỳ) trung bình \$120/tháng, số thành viên hiện tại 100, buổi tập hàng ngày: 7, công suất tối đa: 114 (giả sử 100% đến mỗi ngày), công suất tối đa: 134 (giả sử 85% - mức trung bình ngành tham gia), doanh thu tối đa: \$16.000/tháng (134 x \$120). 
-Tiền thuê nhà: \$4.250 | Lương: \$4.000 (163 buổi x \$25) | Quản lý/Marketing: \$2.750 | Tiện ích/Phần mềm/Vệ sinh: \$1.000 | Khác: \$1.750 | Lương chủ gym: \$750 | Lợi nhuận: 0
+**Ví dụ:** Một cơ sở huấn luyện nhóm lớn có giới hạn tối đa 16 người/buổi, EFT (Phí thu định kỳ) trung bình \$120/tháng, số thành viên hiện tại 100, buổi tập hàng ngày: 7, công suất tối đa: 114 (giả sử 100% đến mỗi ngày), công suất tối đa: 134 (giả sử 85% - mức trung bình ngành tham gia), doanh thu tối đa: \$16,000/tháng (134 x \$120). 
+Tiền thuê nhà: \$4,250 | Lương: \$4,000 (163 buổi x \$25) | Quản lý/Marketing: \$2,750 | Tiện ích/Phần mềm/Vệ sinh: \$1,000 | Khác: \$1,750 | Lương chủ gym: \$750 | Lợi nhuận: 0
 
-###### Vòng lặp nhân quả vs. Vòng lặp luẩn quẩn của giá cả
+#### Vòng lặp nhân quả vs. Vòng lặp luẩn quẩn của giá cả
 
-###### Giá (Price)
+#### Giá (Price)
 Giảm -> Giảm -> Giảm -> Tăng -> Giảm
 
-###### Khách hàng của bạn (Your clients)
+#### Khách hàng của bạn (Your clients)
 Đầu tư cảm xúc | Giá trị cảm nhận | Kết quả | Tính đòi hỏi khắt khe | Doanh thu tối ưu hóa dịch vụ trên mỗi khách hàng
 
-###### Giá (Price)
+#### Giá (Price)
 Tăng -> Tăng -> Tăng -> Giảm -> Tăng
 
-###### Giá (Price)
+#### Giá (Price)
 Giảm -> Giảm -> Giảm -> Giảm -> Giảm
 
-###### Doanh nghiệp của bạn (Your business)
+#### Doanh nghiệp của bạn (Your business)
 Lợi nhuận | Giá trị cảm nhận của bản thân | NHẬN THỨC về Tác động & Kết quả | Mức độ dịch vụ | Sự xác tín của ĐỘI NGŨ BÁN HÀNG (Sales team)
 
-###### Giá (Price)
+#### Giá (Price)
 Tăng -> Tăng -> Tăng -> Tăng -> Tăng
 
-###### <u>ĐƯỜNG CONG MUA HÀNG THEO GIÁ TRỊ THÀNH VIÊN</u>
+#### ĐƯỜNG CONG MUA HÀNG THEO GIÁ TRỊ THÀNH VIÊN
 
-<!-- Start of picture text -->
-\$25 - \$100 - \$167 | \$499/tháng - \$199/tháng | \$499/tháng - \$199/tháng | \$20 | Cao - Thấp | Cao | Nhóm lớn | 1 kèm 4 | Bán riêng tư (Semi-private) | NỖI ĐAU & NHU CẦU | THU NHẬP Thấp | 10 | 5 | \$225 - \$500 - \$700 | Nhu cầu (Demand)
-<!-- End of picture text -->
+![Đường cong mua hàng theo giá trị thành viên](../../assets/images/gym-launch/02-08-03.png)
 
-<!-- Start of picture text -->
-EFT | EFT | Đỉnh núi | Mục tiêu | Tỷ lệ rời bỏ (Attrition)
-<!-- End of picture text -->
+![Tỷ lệ rời bỏ (Attrition) và mục tiêu EFT](../../assets/images/gym-launch/03-13-00.png)
 
-###### Phương trình "Chiếc bánh" (The pie equation)
+#### Phương trình "Chiếc bánh" (The pie equation)
 
-<!-- Start of picture text -->
-Doanh thu phòng gym giả định | Tối đa | Ví dụ: 3 khách giới thiệu (referral), 15 EFTs, EFTs từ traffic lạnh (cold traffic): 18 | 180 EFTs tối đa | 10 khách rời bỏ (churn)
-<!-- End of picture text -->
+![Phương trình Chiếc bánh (The Pie Equation)](../../assets/images/gym-launch/03-14-00.png)
 
-###### Sự suy giảm chất lượng dịch vụ (Deteriorating Service Delivery)
+#### Sự suy giảm chất lượng dịch vụ (Deteriorating Service Delivery)
 
 | Mức độ dịch vụ | Giai đoạn đầu (Beginning) | Giai đoạn trưởng thành (Broken-in) |
 |---|---|---|
@@ -206,11 +192,9 @@ Doanh thu phòng gym giả định | Tối đa | Ví dụ: 3 khách giới thi�
 | **Cộng đồng** | Cởi mở, chào đón | Bè phái, hội nhóm độc quyền |
 | **Loại Traffic** | Khách giới thiệu (Referrals) | LBOs, Traffic lạnh (Cold traffic) |
 
-<!-- Start of picture text -->
-Lớp kem phủ (Icing) & Cốt bánh (Cake) | Tiền mặt front-end & Tiền mặt định kỳ | 3, 6, 12 tháng tự động trừ tiền (autoship): \$500 - \$700/tháng | 1 kèm 4 bán riêng tư EFT: \$500 - \$5.000 | EFT định kỳ: \$167 - \$225/tháng | Gói High-ticket 12 tuần: \$1.500 - \$3.000 | Gói tập (Packages): \$200 - \$400/tháng | Thử thách & Chương trình giới hạn thời gian: \$400 - \$1.000 | Các chiến thuật nội bộ (Internal plays) | Tầng 3: Thực phẩm bổ sung (Supps) | Tầng 2: Bán riêng tư (Semis) | Tầng 1: Nhóm lớn (Large group)
-<!-- End of picture text -->
+![Tổng quan Mô hình Bánh Cưới (Wedding Cake Overview)](../../assets/images/gym-launch/04-22-00.png)
 
-###### **Lời cảm ơn (Acknowledgements)**
+#### **Lời cảm ơn (Acknowledgements)**
 
 Rất nhiều người đã dìu dắt tôi có được ngày hôm nay để cuốn sách này ra đời. Kể tên tất cả bọn họ chắc phải viết thành một cuốn sách riêng. Nhưng để súc tích nhất _…_
 
@@ -236,7 +220,7 @@ Tôi muốn cảm ơn Sam Bakhtiar vì đã phản hồi email của tôi và m�
 
 Và xin cảm ơn Julie Eason cùng đội ngũ của cô đã hiện thực hóa cuốn sách này.
 
-###### **Về Tác Giả** 
+#### **Về Tác Giả** 
 
-Khi Alex mở phòng gym đầu tiên và nhận ra tiền thuê mặt bằng còn nhiều hơn số dư trong tài khoản ngân hàng, anh nhanh chóng nhận ra mình phải tìm ra cách chuyển đổi khách hàng tiềm năng (KHTN) thành khách hàng đến trực tiếp (**walk-ins**), rồi chốt sales thành công. Và anh đã làm được. Kể từ đó, anh đã tự tay chốt hơn 4.000 giao dịch 1-1 và huấn luyện một đội ngũ sales gồm 10 người đạt được kết quả tương tự. Hiện tại, anh đang điều hành công ty Gym Launch — chuyên cung cấp các giải pháp tạo phễu khách hàng tiềm năng giá trị cao (**high-ticket lead generation**) và kỹ năng bán hàng cùng đội ngũ sales tinh nhuệ dành cho các mô hình bootcamp, crosscut và studio tập luyện nhóm nhỏ. Anh giúp các phòng gym chuyển mình từ con số không đến mức lấp đầy công suất chỉ trong 30 ngày hoặc ít hơn.
+Khi Alex mở phòng gym đầu tiên và nhận ra tiền thuê mặt bằng còn nhiều hơn số dư trong tài khoản ngân hàng, anh nhanh chóng nhận ra mình phải tìm ra cách chuyển đổi khách hàng tiềm năng (KHTN) thành khách hàng đến trực tiếp (**walk-ins**), rồi chốt sales thành công. Và anh đã làm được. Kể từ đó, anh đã tự tay chốt hơn 4,000 giao dịch 1-1 và huấn luyện một đội ngũ sales gồm 10 người đạt được kết quả tương tự. Hiện tại, anh đang điều hành công ty Gym Launch — chuyên cung cấp các giải pháp tạo phễu khách hàng tiềm năng giá trị cao (**high-ticket lead generation**) và kỹ năng bán hàng cùng đội ngũ sales tinh nhuệ dành cho các mô hình bootcamp, crosscut và studio tập luyện nhóm nhỏ. Anh giúp các phòng gym chuyển mình từ con số không đến mức lấp đầy công suất chỉ trong 30 ngày hoặc ít hơn.
 
