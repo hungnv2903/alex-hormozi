@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Hormozi Books — Markdown Reader</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">📚 Hormozi Reader</div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng menu">✕</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="vi">VI</button>
+        <button class="tab" data-tab="en">EN</button>
+        <button class="tab" data-tab="notes">Notes</button>
+        <button class="tab" data-tab="bookmarks">🔖 (<span id="bookmarkCount">0</span>)</button>
+      </div>
+
+      <div id="sidebarContent" class="sidebar-content">
+        <div class="loading">Đang tải danh sách sách...</div>
+      </div>
+
+      <div class="sidebar-footer">
+        <span id="syncBadge" class="sync-badge">Sync: ...</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn" aria-label="Mở menu">☰</button>
+          <span id="currentTitle" class="current-title">Chọn một cuốn sách để bắt đầu đọc</span>
+        </div>
+        <div class="topbar-actions">
+          <button id="switchLangBtn" class="btn hidden" title="Chuyển giữa bản Tiếng Việt và Tiếng Anh">EN ↔ VI</button>
+          <button id="bookmarkBtn" class="btn hidden" title="Đánh dấu chương/vị trí đang đọc">🔖 Đánh dấu</button>
+          <button id="fontDownBtn" class="icon-btn" title="Giảm cỡ chữ">A-</button>
+          <button id="fontUpBtn" class="icon-btn" title="Tăng cỡ chữ">A+</button>
+          <button id="themeBtn" class="icon-btn" title="Đổi giao diện Sáng/Tối">🌓</button>
+        </div>
+      </header>
+
+      <div id="resumeBanner" class="resume-banner hidden">
+        <div>
+          <strong>Đọc tiếp:</strong> <span id="resumeTitle"></span>
+        </div>
+        <button id="resumeBtn" class="btn btn-primary">Mở ngay</button>
+      </div>
+
+      <article id="readerContainer" class="reader-container">
+        <div class="empty-state">
+          <h2>Chào mừng đến với Alex Hormozi Books Reader</h2>
+          <p>Chọn một cuốn sách hoặc ghi chú ở thanh bên trái để bắt đầu đọc. Mọi vị trí đánh dấu và lịch sử đọc sẽ được đồng bộ qua <code>bookmarks.json</code>.</p>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
