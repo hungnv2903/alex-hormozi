@@ -17,11 +17,11 @@ Chủ doanh nghiệp đầu tiên lên tiếng: *“Tôi cứ có cảm giác m�
 
 *“Doanh thu của anh đang là bao nhiêu?”* — tôi hỏi.
 
-*“\$2,000,000 một năm.”*
+*“$2,000,000 một năm.”*
 
 *“Và anh chi bao nhiêu cho quảng cáo?”*
 
-*“Khoảng \$30,000 một tháng trên Facebook.”*
+*“Khoảng $30,000 một tháng trên Facebook.”*
 
 *“Tỷ lệ chuyển đổi từ lúc nhấp chuột tới khi chốt đơn là bao nhiêu?”*
 
@@ -43,9 +43,9 @@ Chủ doanh nghiệp đầu tiên lên tiếng: *“Tôi cứ có cảm giác m�
 
 *“Không.”*
 
-*“Vậy \$30,000 anh chi trên **một** nền tảng duy nhất, cho một doanh nghiệp \$2,000,000, đã đủ làm bão hòa cả ngành chỉnh xương trị giá \$15.1 tỷ rồi sao? Nghe có hợp lý không?”*
+*“Vậy $30,000 anh chi trên **một** nền tảng duy nhất, cho một doanh nghiệp $2,000,000, đã đủ làm bão hòa cả ngành chỉnh xương trị giá $15.1 tỷ rồi sao? Nghe có hợp lý không?”*
 
-Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã chen vào: *“Nếu điều này giúp ích cho anh — tôi cũng làm trong ngách bác sĩ chỉnh xương đây, và tuần trước tôi vừa chi \$30,000 tiền quảng cáo trên tận **bốn** nền tảng…”*
+Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã chen vào: *“Nếu điều này giúp ích cho anh — tôi cũng làm trong ngách bác sĩ chỉnh xương đây, và tuần trước tôi vừa chi $30,000 tiền quảng cáo trên tận **bốn** nền tảng…”*
 
 *“Anh còn thấy ngách của mình bão hòa nữa không?”* — tôi hỏi.
 
@@ -53,7 +53,7 @@ Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã ch
 
 #### **Anh Ta Đã Ngộ Ra.**
 
-Tôi có những cuộc trò chuyện y hệt thế này mỗi ngày với các doanh nhân muốn bứt phá. Thông thường, họ đã tìm được cách kiếm đủ khách hàng từ **một nền tảng** để chạm mốc doanh thu **\$1,000,000 – \$3,000,000 mỗi năm**. Doanh thu vẫn chưa hoàn toàn ổn định, lúc lên lúc xuống. Nhưng họ đã nắm được “đại ý” việc cần làm và nếm chút thành công ban đầu. Chính tại thời điểm đó, họ đâm vào bức tường và đinh ninh mình chẳng thể kiếm thêm tiền được nữa. Họ mặc định mình đã “vắt cạn” thị trường. Tôi không đùa đâu. Tôi từng nói chuyện với một doanh nhân khác kiếm khoảng \$3,000,000/năm trong ngành giảm cân. Anh ta lo nếu tăng ngân sách vượt quá \$40,000/tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung: nền tảng ấy có hơn **1 tỷ người dùng hoạt động mỗi ngày**. Và anh ta đang bán sản phẩm giảm cân… tại Mỹ… một thị trường trị giá **\$60 tỷ**. Thật ngớ ngẩn.
+Tôi có những cuộc trò chuyện y hệt thế này mỗi ngày với các doanh nhân muốn bứt phá. Thông thường, họ đã tìm được cách kiếm đủ khách hàng từ **một nền tảng** để chạm mốc doanh thu **$1,000,000 – $3,000,000 mỗi năm**. Doanh thu vẫn chưa hoàn toàn ổn định, lúc lên lúc xuống. Nhưng họ đã nắm được “đại ý” việc cần làm và nếm chút thành công ban đầu. Chính tại thời điểm đó, họ đâm vào bức tường và đinh ninh mình chẳng thể kiếm thêm tiền được nữa. Họ mặc định mình đã “vắt cạn” thị trường. Tôi không đùa đâu. Tôi từng nói chuyện với một doanh nhân khác kiếm khoảng $3,000,000/năm trong ngành giảm cân. Anh ta lo nếu tăng ngân sách vượt quá $40,000/tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung: nền tảng ấy có hơn **1 tỷ người dùng hoạt động mỗi ngày**. Và anh ta đang bán sản phẩm giảm cân… tại Mỹ… một thị trường trị giá **$60 tỷ**. Thật ngớ ngẩn.
 
 Ngoài kia còn nhiều `Leads` hơn bất cứ điều gì bạn có thể tưởng tượng. Tôi đã dùng đi dùng lại một khung tư duy để mở khóa những nguồn `Leads` đó — và giờ đến lượt bạn.
 
@@ -127,13 +127,13 @@ Làm *tốt hơn* giúp bạn thu về nhiều `Leads` hơn với cùng một l�
 
 Mọi hành động một `Lead` thực hiện trước khi trở thành khách hàng đều là một điểm “rơi rụng” tiềm năng (`drop-off point`). Vì thế, **tôi dồn lực thử nghiệm nhiều nhất ở bước nào có nhiều `Leads` rơi rụng nhất.** Tôi gọi đó là **“nút thắt cổ chai” (`constraints`)**. Đây là nơi một cải tiến nhỏ nhất mang lại cú nhảy vọt kết quả lớn nhất — nơi chúng ta tối ưu đồng tiền hiệu quả nhất. Ví dụ, nếu phễu của bạn có 3 bước:
 
-- `30%` Đăng ký để lại thông tin (`Optin`)
+- `30%` Đăng ký để lại thông tin (`Opt-in`)
 - `5%` Nộp đơn đăng ký tư vấn (`Apply`) ← ***Đây là nút thắt cổ chai** vì có tỷ lệ rơi rụng lớn nhất.*
 - `50%` Đặt lịch hẹn (`Schedule`)
 
 Giờ tạm quên nút thắt đi một lát, hãy tưởng tượng chúng ta cải thiện riêng lẻ từng bước thêm `+5%`:
 
-- `30% → 35%` (`Optin`) = tăng **`16%`** lượng `Leads` (`1.16x`)
+- `30% → 35%` (`Opt-in`) = tăng **`16%`** lượng `Leads` (`1.16x`)
 - `5% → 10%` (`Apply`) = tăng **`100%`** lượng `Leads` (`2x`)
 - `50% → 55%` (`Schedule`) = tăng **`10%`** lượng `Leads` (`1.1x`)
 
@@ -162,7 +162,7 @@ Bạn tiếp tục đầu tư nỗ lực để làm mọi thứ tốt hơn. Như
 
 > **Mẹo chuyên gia (`Pro Tip`): *Tốt Hơn, Nhiều Hơn, Mới Hơn* (`Better, More, New`)**
 >
-> Khi tư vấn cho các doanh nghiệp có **lợi nhuận dưới \$1,000,000/năm**, tôi thường khuyên họ làm **`More`** trước — vì họ chưa có đủ sản lượng đầu vào để sự thay đổi vài phần trăm tạo ra khác biệt lớn. Nhưng một khi bạn đã vượt mốc **\$1,000,000 lợi nhuận mỗi năm**, việc tối ưu cho **`Better`** lại trở thành nước đi chi phí thấp nhất, lợi nhuận cao nhất. Vì thế, khi doanh nghiệp đã đủ lớn, tôi đảo ngược thứ tự từ *“Nhiều hơn, Tốt hơn, Mới hơn”* sang ***“Tốt hơn, Nhiều hơn, Mới hơn.”***
+> Khi tư vấn cho các doanh nghiệp có **lợi nhuận dưới $1,000,000/năm**, tôi thường khuyên họ làm **`More`** trước — vì họ chưa có đủ sản lượng đầu vào để sự thay đổi vài phần trăm tạo ra khác biệt lớn. Nhưng một khi bạn đã vượt mốc **$1,000,000 lợi nhuận mỗi năm**, việc tối ưu cho **`Better`** lại trở thành nước đi chi phí thấp nhất, lợi nhuận cao nhất. Vì thế, khi doanh nghiệp đã đủ lớn, tôi đảo ngược thứ tự từ *“Nhiều hơn, Tốt hơn, Mới hơn”* sang ***“Tốt hơn, Nhiều hơn, Mới hơn.”***
 
 ---
 

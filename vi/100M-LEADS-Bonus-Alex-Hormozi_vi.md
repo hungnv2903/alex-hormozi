@@ -292,7 +292,7 @@ Bây giờ, hãy cùng phân tích ưu và nhược điểm của `Offer` miễn
 
 Danh sách này còn dài nữa.”
 
-**Tôi:** “Okay — vậy chốt lại là, học cách sinh lời từ các gói miễn phí sẽ giúp hạ `CAC` và tạo `ROI` cực cao cho doanh nghiệp. Hiểu rồi. Thế nhược điểm của nó là gì??”
+**Tôi:** “Được rồi — vậy chốt lại là, học cách sinh lời từ các gói miễn phí sẽ giúp hạ `CAC` và tạo `ROI` cực cao cho doanh nghiệp. Hiểu rồi. Thế nhược điểm của nó là gì??”
 
 ### **Nhược Điểm Của Free Offers**
 

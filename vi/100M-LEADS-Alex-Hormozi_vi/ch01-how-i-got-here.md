@@ -125,7 +125,7 @@ Vài tiếng sau, Leila thức dậy. Đều đặn như một chiếc đồng h
 
 “Mảng đó đang mang về bao nhiêu tiền một tháng em nhỉ?”
 
-“Tháng trước được `$3,600`.”
+“Tháng trước được $3,600.”
 
 “Em thu phí mỗi người bao nhiêu?”
 
@@ -229,11 +229,11 @@ Tôi nôn nóng muốn chạy đi khoe ngay với Leila, nhưng cô ấy vẫn �
 
 “Ừm… thôi được, anh cứ thử xem.” Cô ấy đáp.
 
-Cuộc gọi kế tiếp diễn ra theo đúng kịch bản y hệt — chỉ khác là khi vị chủ phòng gym hỏi *“Giá bao nhiêu?”*, tôi nâng lên: “$8,000.” Anh ta gật đầu cái rụp.
+Cuộc gọi kế tiếp diễn ra theo đúng kịch bản đó — chỉ khác là khi vị chủ phòng gym hỏi *“Giá bao nhiêu?”*, tôi nâng lên: “$8,000.” Anh ta gật đầu cái rụp.
 
 Cuộc gọi thứ ba, vẫn y chang, chỉ khác là tôi báo giá: “$10,000.” Người bên kia đầu dây lại đồng ý ngay.
 
-Cả tám phòng gym nằm trong danh sách chờ triển khai của chúng tôi đều đồng loạt gật đầu chuyển sang mua quyền sử dụng bộ tài liệu và quy trình khai thác khách hàng. *Chỉ trong vỏn vẹn một ngày, tôi thu về `$60,000` tiền mặt từ việc bán một sản phẩm có chi phí cung ứng bằng không.* Chỉ trong một ngày duy nhất, tôi đã bước thoát được một phần ba quãng đường khỏi nhà tù nợ nần `$150,000`. Năm năm ròng rã mày mò hoàn thiện hệ thống quảng cáo ấy cuối cùng đã đơm hoa kết trái. Chính quyết định làm điều từng khiến tôi e sợ nhất — *đem bí quyết cốt lõi của mình ra chuyển giao* — lại mở cánh cửa dẫn tới bước ngoặt vĩ đại nhất cuộc đời tôi.
+Cả tám phòng gym nằm trong danh sách chờ triển khai của chúng tôi đều đồng loạt gật đầu chuyển sang mua quyền sử dụng bộ tài liệu và quy trình khai thác khách hàng. *Chỉ trong vỏn vẹn một ngày, tôi thu về `$60,000` tiền mặt từ việc bán một sản phẩm có chi phí cung ứng bằng không.* Chỉ trong một ngày duy nhất, tôi đã bước thoát được một phần ba quãng đường khỏi “nhà tù” hoàn tiền `$150,000`. Năm năm ròng rã mày mò hoàn thiện hệ thống quảng cáo ấy cuối cùng đã đơm hoa kết trái. Chính quyết định làm điều từng khiến tôi e sợ nhất — *đem bí quyết cốt lõi của mình ra chuyển giao* — lại mở cánh cửa dẫn tới bước ngoặt vĩ đại nhất cuộc đời tôi.
 
 “Anh vẫn không thể tin nổi,” tôi nói với Leila. “Anh nghĩ chúng ta thực sự thoát khỏi vũng lầy này được rồi.”
 
@@ -257,7 +257,7 @@ Tôi vẫn còn giữ lại bản sao kê cổng thanh toán năm `2017` — ghi
 
 ![Bảng sao kê doanh thu cổng thanh toán của Gym Launch năm 2017](../../assets/images/100m-leads/01-01-01.png)
 
-Chúng tôi khép lại năm đầu tiên với `$6,820,000` doanh thu. Bước sang năm dương lịch tiếp theo, chúng tôi cán mốc `$25,900,000` doanh thu và `$17,000,000` lợi nhuận ròng. Vâng, *hàng chục triệu đô la*. Điên rồ ngoài sức tưởng tượng. Công ty ấy vẫn tiếp tục phát triển bền bỉ cho tới tận hôm nay với hơn `4,500+` cơ sở phòng gym từng hợp tác và con số vẫn chưa dừng lại. Người kinh ngạc nhất trước thành quả ấy không ai khác ngoài chính tôi. Sau bao phen trầy trật, cuối cùng một thứ do tay tôi tạo ra đã thực sự cất cánh… *cuối cùng cũng thành công*.
+Chúng tôi khép lại năm đầu tiên với `$6,820,000` doanh thu. Bước sang năm dương lịch tiếp theo, chúng tôi cán mốc `$25,900,000` doanh thu và `$17,000,000` lợi nhuận ròng. Vâng, *hàng chục triệu đô la*. Điên rồ ngoài sức tưởng tượng. Công ty ấy vẫn tiếp tục phát triển bền bỉ cho tới tận hôm nay với hơn `4,500` cơ sở phòng gym đang hoạt động và con số vẫn chưa dừng lại. Người kinh ngạc nhất trước thành quả ấy không ai khác ngoài chính tôi. Sau bao phen trầy trật, cuối cùng một thứ do tay tôi tạo ra đã thực sự cất cánh… *cuối cùng cũng thành công*.
 
 Năm `2018`, chúng tôi sáng lập `Prestige Labs` để phân phối thực phẩm bổ sung thông qua mạng lưới các phòng gym khách hàng. Chúng tôi kết nối `Prestige Labs` và hệ thống phòng gym thành một mạng lưới đối tác liên kết (`Affiliate`) chéo nhằm tạo nguồn `Leads` giảm cân cho nhau. Năm `2019`, chúng tôi tiếp tục ra mắt `ALAN` — một công ty phần mềm thế hệ mới chuyên tự động hóa khâu chăm sóc và chuyển đổi `Leads` cho các doanh nghiệp dịch vụ địa phương. Năm `2020`, chúng tôi thành lập công ty đầu tư `Acquisition.com` để quản lý toàn bộ danh mục tài sản kinh doanh của mình. Đến năm `2021`, chúng tôi chuyển nhượng `75%` cổ phần của `ALAN` cho một tập đoàn lớn hơn — theo thỏa thuận bảo mật tôi không được tiết lộ giá trị thương vụ, nhưng bạn cứ hình dung `ALAN` đã đạt doanh thu `$12,000,000` trong `12 tháng` liền kề trước đó. Cùng năm ấy, chúng tôi bán tiếp `66%` cổ phần mảng thực phẩm bổ sung và chuyển giao mô hình phòng gym cho quỹ `American Pacific Group` ở mức định giá `$46,200,000` — và đó là sau khi vợ chồng tôi đã rút về `$42,000,000` thu nhập chủ sở hữu trong suốt `4 năm` đầu vận hành.
 

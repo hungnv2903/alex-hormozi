@@ -167,13 +167,13 @@ Bài toán lớn nhất thứ nhất là kéo họ tham gia; thứ hai là **gi�
 - **Bậc 2 (`50% CAC = $20`):** Khi họ **kích hoạt (`activate`)** — hoàn thành chứng nhận, đăng đủ bài, làm xong chiến dịch ra mắt…
 - **Bậc 3 (`100% CAC = $40`):** Khi họ **duy trì hiệu suất** — ví dụ giữ đều 5 khách hàng đăng ký gói tháng.
 
-Cách này tạo hiệu ứng phụ siêu lời: **mức chi trả trung bình luôn thấp hơn `CAC` tối đa.** Giả sử `20%` doanh số từ Bậc 1, `20%` từ Bậc 2 và `60%` từ Bậc 3 → mức chi trả bình quân chỉ **`$30`** thay vì `$40`, kéo **`LTGP:CAC` từ `3:1` nhảy lên `4:1`!** Cắt `33%` chi phí tiếp thị thường biến thẳng thành thêm **`10%–20%` lợi nhuận ròng** cuối năm. Phần dư ra bạn dùng làm giải thưởng cuộc thi, quảng cáo tuyển thêm `Affiliate` — hoặc bỏ túi luôn.
+Cách này tạo hiệu ứng phụ siêu lời: **mức chi trả trung bình luôn thấp hơn `CAC` tối đa.** Giả sử `20%` doanh số từ Bậc 1, `20%` từ Bậc 2 và `60%` từ Bậc 3 → mức chi trả bình quân chỉ **`$30`** thay vì `$40`, kéo **`LTGP:CAC` từ `3:1` nhảy lên `4:1`!** Cắt `25%` chi phí tiếp thị *(sách gốc ghi `33%`)* thường biến thẳng thành thêm **`10%–20%` lợi nhuận ròng** cuối năm. Phần dư ra bạn dùng làm giải thưởng cuộc thi, quảng cáo tuyển thêm `Affiliate` — hoặc bỏ túi luôn.
 
-> **Mẹo chuyên gia (`Pro Tip`): Trả Thưởng Bằng Sản Phẩm Nếu Có Thể — *“Bán 3 Tặng 1”***
+> **Mẹo chuyên gia (`Pro Tip`): Trả Thưởng Bằng Sản Phẩm Nếu Có Thể — *“Bán 3 Được Miễn Phí”***
 >
 > Ai cũng thích đồ miễn phí — thậm chí còn coi trọng nó *hơn* số tiền vốn bỏ ra để mua nó. Trả thưởng bằng sản phẩm là cách rẻ mà cực hiệu quả: họ định giá theo **giá bán lẻ**, còn bạn chỉ tốn **giá vốn**! Một pha chênh lệch giá trị tuyệt đẹp.
 >
-> Ở bậc thấp, bạn thậm chí có thể thưởng hoàn toàn bằng sản phẩm (ví dụ làm spa: tặng suất massage miễn phí thường hấp dẫn hơn viết séc `$30` giá vốn — chỉ khi họ gửi số lượng rất lớn mới đổi sang tiền mặt). Tại **`Prestige Labs`**, ai bán trên 3 gói/tháng sẽ được tặng miễn phí một combo trị giá `$200` tự chọn — biến mọi `Affiliate` thành “vận động viên được tài trợ” trọn đời! Tôi gọi đó là ***“Bán 3 được miễn phí.”***
+> Ở bậc thấp, bạn thậm chí có thể thưởng hoàn toàn bằng sản phẩm (ví dụ làm spa: tặng suất massage miễn phí thường hấp dẫn hơn viết séc `$30` giá vốn — chỉ khi họ gửi số lượng rất lớn mới đổi sang tiền mặt). Tại **`Prestige Labs`**, ai bán từ `3` gói/tháng trở lên sẽ được tặng miễn phí một combo trị giá `$200` tự chọn — biến mọi `Affiliate` thành “vận động viên được tài trợ” trọn đời! Tôi gọi đó là ***“Bán 3 được miễn phí.”***
 
 > **Bước hành động (`Action Step`):** Xác định rõ trả tiền cho hành động nào để lên kế hoạch chi trả bao nhiêu, bằng gì và tần suất ra sao.
 
@@ -211,7 +211,10 @@ Chiến lược để *bắt đầu* khác với chiến lược để *duy trì
 
 ![Tích hợp #1: Đối tác tặng miễn phí Lead Magnet của bạn kèm Core Offer của họ, sau đó bạn Upsell Core Offer](../../assets/images/100m-leads/04-16-12.png)
 
-- **1) `Affiliate` tặng miễn phí `Lead Magnet` của bạn khi khách mua hàng của họ.** Giúp `Offer` của đối tác giá trị hơn mà chẳng tốn thêm xu nào (mẫu thử/dùng thử miễn phí, buổi đánh giá lộ vấn đề, hoặc tặng miễn phí bước 1 trong quy trình nhiều bước).
+- **1) `Affiliate` tặng miễn phí `Lead Magnet` của bạn khi khách mua hàng của họ.** Giúp `Offer` của đối tác giá trị hơn mà chẳng tốn thêm xu nào. Những `Lead Magnet` hiệu quả nhất thường thuộc ba dạng:
+  - *Mẫu thử / dùng thử (`Samples & Trials`):* Giả sử bạn bán dịch vụ massage và hợp tác với phòng tập cá nhân (`personal training studio`) ngay bên cạnh. Mọi khách mua gói tập cá nhân ở đó sẽ được tặng miễn phí một buổi massage của bạn. Phòng tập có `Offer` mạnh hơn để bán giá cao hơn, còn bạn có thêm `Leads` massage — cả hai cùng thắng!
+  - *Lộ rõ vấn đề (`Reveal a Problem`):* Thay vì tặng massage miễn phí, bạn tặng buổi đánh giá tư thế miễn phí hoặc giảm giá kèm mỗi gói tập họ bán ra. Sau khi đánh giá xong, bạn đưa ra `Offer` để giải quyết vấn đề vừa phát hiện.
+  - *Một bước trong quy trình nhiều bước (`One Step in a Multi-Step Process`):* Giả sử bạn có liệu trình 3 bước gồm massage, giãn cơ và chỉnh khớp. Đối tác tặng miễn phí bước 1; khách nhận đủ giá trị sẽ ngại bỏ lỡ các bước còn lại và dễ mua tiếp từ bạn.
   - *Tôi từng làm:* Các phòng gym đối tác tặng miễn phí một buổi tư vấn dinh dưỡng cho mỗi hội viên mới; trong buổi đó chúng tôi `Upsell` sản phẩm của mình. Cả hai cùng thắng!
 
 > **Mẹo chuyên gia (`Pro Tip`): `Lead Magnet` Dán Nhãn Trắng (`White Label Lead Magnets`)**
@@ -221,11 +224,13 @@ Chiến lược để *bắt đầu* khác với chiến lược để *duy trì
 ![Tích hợp #2: Đối tác bán Core Offer của họ rồi Upsell Lead Magnet của bạn, sau đó bạn Upsell Core Offer của mình](../../assets/images/100m-leads/04-16-13.png)
 
 - **2) `Affiliate` trực tiếp bán `Lead Magnet` của bạn** *(sách, sự kiện, buổi tư vấn, dùng thử…).* Nếu bạn để họ giữ **`100%` tiền bán `Lead Magnet`** do bạn đứng ra thực hiện, đó là lợi nhuận ròng không tốn công với họ — họ sẽ gửi `Leads` cho bạn tới tấp! Bạn kiếm tiền nhờ `Upsell` `Offer` chính và khỏi phải chia phần đó.
+  - *Ví dụ:* Đối tác bán lại đúng những thứ bạn tặng miễn phí ở bước trên: bán buổi massage với giá ưu đãi, bán buổi đánh giá (làm 1-1 hoặc theo nhóm như workshop), hoặc bán bước 1 trong liệu trình nhiều bước của bạn.
   - *Tôi từng làm:* Các phòng gym bán buổi tư vấn dinh dưỡng của chúng tôi giá `$99–$199` và giữ trọn số tiền; sau đó chúng tôi `Upsell` thực phẩm bổ sung trong buổi tư vấn.
 
 ![Tích hợp #3: Đối tác bán thẳng Core Offer của bạn như một phần trong Core Offer của họ rồi chia doanh thu, bạn Upsell thêm các sản phẩm sau](../../assets/images/100m-leads/04-16-14.png)
 
 - **3) `Affiliate` bán trực tiếp `Core Offer` của bạn** và chia tiền *(chia khoản đầu, chia trong một thời hạn, hoặc **chia trọn đời** — tôi thích chia trọn đời và không bao giờ áp trần để họ luôn giữ động lực chăm khách)*. Họ nhận tỷ lệ `LTGP` cao hơn nhưng bạn chỉ việc cung ứng dịch vụ.
+  - *Ví dụ:* Họ bán trọn gói liệu trình massage, bán toàn bộ chương trình/dịch vụ của bạn, hoặc gộp dịch vụ của họ với dịch vụ trả phí của bạn để bán mức giá cao hơn nữa.
   - *Tôi từng làm:* Dạy phòng gym tư vấn dinh dưỡng với sản phẩm dán nhãn trắng rồi `Upsell` thực phẩm bổ sung thẳng cho hội viên, chia đôi doanh thu.
 
 Sau khi thử nghiệm, chúng tôi duy trì Chiến lược 1 (mỗi năm 2 lần làm sự kiện lớn) và Chiến lược 3 chạy liên tục — trong khi nhiều công ty trong danh mục dùng Chiến lược 2.

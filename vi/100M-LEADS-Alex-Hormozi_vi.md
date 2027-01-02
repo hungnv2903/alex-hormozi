@@ -40,15 +40,15 @@ Dù Lady Gaga đã hát câu này trước, điều đó chẳng làm nó bớt 
 
 # **Mục Lục**
 
-### **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
+## **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
 1. Tôi Đã Đến Đây Bằng Cách Nào?
 2. Vấn Đề Mà Cuốn Sách Này Giải Quyết
 
-### **Phần II: Thấu Hiểu Nền Tảng (`Get Understanding`)**
+## **Phần II: Thấu Hiểu Nền Tảng (`Get Understanding`)**
 3. Chỉ Có `Leads` Thôi Là Chưa Đủ
-4. Thu Hút `Leads` Tương Tác: `Offer` và `Lead Magnet`
+4. Thu Hút `Leads` Tương Tác — `Offer` và `Lead Magnet`
 
-### **Phần III: Thu Hút `Leads` (`Get Leads`)**
+## **Phần III: Thu Hút `Leads` (`Get Leads`)**
 5. `#1` Tiếp Cận Ấm (`Warm Outreach`)
 6. `#2` Đăng Nội Dung Miễn Phí — Phần I
 7. `#2` Đăng Nội Dung Miễn Phí — Phần II
@@ -58,23 +58,23 @@ Dù Lady Gaga đã hát câu này trước, điều đó chẳng làm nó bớt 
 11. `#4` Quảng Cáo Trả Phí (`Paid Ads`) — Phần II: Bài Toán Tài Chính
 12. Nhân Bội Sức Mạnh Bộ Tứ Cốt Lõi (`Core Four On Steroids`): Nhiều Hơn, Tốt Hơn, Mới Hơn
 
-### **Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn (`Get Lead Getters`)**
+## **Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn (`Get Lead Getters`)**
 13. `#1` Khách Hàng Giới Thiệu — Truyền Miệng (`Word of Mouth`)
 14. `#2` Nhân Sự (`Employees`)
 15. `#3` Đơn Vị Dịch Vụ Quảng Cáo (`Agencies`)
 16. `#4` Đối Tác Liên Kết (`Affiliates`) và Đối Tác Hợp Tác (`Partners`)
 - Tổng Kết Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn
 
-### **Phần V: Bắt Tay Hành Động (`Get Started`)**
+## **Phần V: Bắt Tay Hành Động (`Get Started`)**
 17. Quảng Cáo Trong Thực Tế: Làm Đến Khi Đạt Mục Tiêu (`Open To Goal`)
 18. Lộ Trình — Kết Nối Mọi Mảnh Ghép
 19. Một Thập Kỷ Thu Gọn Trong Một Trang Giấy
 
-### **Quà Tặng Miễn Phí: Lời Kêu Gọi Hành Động (`Calls To Action`)**
+## **Quà Tặng Miễn Phí: Lời Kêu Gọi Hành Động (`Calls To Action`)**
 
 ---
 
-## **Phần I: Bắt Đầu Từ Đây**
+## **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
 
 > *“Thật khó để nghèo khi `Leads` cứ đập cửa đòi vào ào ào.”* — Câu vè truyền thống nhà Hormozi
 
@@ -96,7 +96,7 @@ Và cuốn sách này, *$100M Leads*, sẽ chỉ cho bạn *chính xác* từng 
 
 *$100M Leads* được đặt ngay trên nền móng của cuốn sách đầu tiên, *$100M Offers*. Cuốn sách này mặc định rằng bạn đã có sẵn một `Grand Slam Offer` (gói giải pháp không thể chối từ) trong tay — tức là phần sản phẩm đã xong. Ngay khi có thứ đáng giá để bán, bài toán kế tiếp lập tức xuất hiện: *Tôi sẽ bán nó cho ai đây?* Cuốn sách này chính là lời giải của tôi cho câu hỏi đó. `Leads`. Thật nhiều `Leads`.
 
-Trước khi bạn biết cách thu hút `Leads`, cuộc sống thực sự *ngột ngạt đến phát điên*. Bạn không biết khách hàng tiếp theo sẽ đến từ đâu. Bạn chật vật xoay xở tiền thuê mặt bằng, tiền thanh toán hóa đơn. Bạn trằn trọc lo cảnh cắt giảm nhân sự, lo miếng cơm manh áo cho gia đình và… *nỗi sợ phá sản*. Bạn vắt kiệt sức lực để vươn lên, trong khi người ngoài lại cười cợt nỗ lực của bạn. Cảm giác ấy chẳng khác nào chết mòn từng ngày. Tôi từng ở dưới đáy hố đó nên tôi thấu hiểu tận xương tủy. Cuốn sách này sẽ đưa bạn sang một vị thế hoàn toàn khác — nơi bạn có nhiều `Leads` hơn sức mình xuể và nhiều tiền hơn mức mình tiêu hết.
+Trước khi bạn biết cách thu hút `Leads`, cuộc sống thực sự *ngột ngạt đến phát điên*. Bạn không biết khách hàng tiếp theo sẽ đến từ đâu. Bạn chật vật xoay xở tiền thuê mặt bằng, tiền thanh toán hóa đơn. Bạn trằn trọc lo cảnh cắt giảm nhân sự, lo miếng cơm manh áo cho gia đình và… *nỗi sợ phá sản*. Bạn vắt kiệt sức lực để vươn lên, trong khi người ngoài lại cười cợt nỗ lực của bạn. Cảm giác ấy chẳng khác nào chết mòn từng ngày. Tôi từng ở dưới đáy hố đó nên tôi thấu hiểu tận xương tủy. Cuốn sách này sẽ đưa bạn sang một vị thế hoàn toàn khác — nơi bạn có nhiều `Leads` hơn sức mình xử lý xuể và nhiều tiền hơn mức mình tiêu hết.
 
 Dưới đây là lộ trình thực hiện:
 
@@ -262,7 +262,7 @@ Vài tiếng sau, Leila thức dậy. Đều đặn như một chiếc đồng h
 
 “Mảng đó đang mang về bao nhiêu tiền một tháng em nhỉ?”
 
-“Tháng trước được `$3,600`.”
+“Tháng trước được $3,600.”
 
 “Em thu phí mỗi người bao nhiêu?”
 
@@ -366,11 +366,11 @@ Tôi nôn nóng muốn chạy đi khoe ngay với Leila, nhưng cô ấy vẫn �
 
 “Ừm… thôi được, anh cứ thử xem.” Cô ấy đáp.
 
-Cuộc gọi kế tiếp diễn ra theo đúng kịch bản y hệt — chỉ khác là khi vị chủ phòng gym hỏi *“Giá bao nhiêu?”*, tôi nâng lên: “$8,000.” Anh ta gật đầu cái rụp.
+Cuộc gọi kế tiếp diễn ra theo đúng kịch bản đó — chỉ khác là khi vị chủ phòng gym hỏi *“Giá bao nhiêu?”*, tôi nâng lên: “$8,000.” Anh ta gật đầu cái rụp.
 
 Cuộc gọi thứ ba, vẫn y chang, chỉ khác là tôi báo giá: “$10,000.” Người bên kia đầu dây lại đồng ý ngay.
 
-Cả tám phòng gym nằm trong danh sách chờ triển khai của chúng tôi đều đồng loạt gật đầu chuyển sang mua quyền sử dụng bộ tài liệu và quy trình khai thác khách hàng. *Chỉ trong vỏn vẹn một ngày, tôi thu về `$60,000` tiền mặt từ việc bán một sản phẩm có chi phí cung ứng bằng không.* Chỉ trong một ngày duy nhất, tôi đã bước thoát được một phần ba quãng đường khỏi nhà tù nợ nần `$150,000`. Năm năm ròng rã mày mò hoàn thiện hệ thống quảng cáo ấy cuối cùng đã đơm hoa kết trái. Chính quyết định làm điều từng khiến tôi e sợ nhất — *đem bí quyết cốt lõi của mình ra chuyển giao* — lại mở cánh cửa dẫn tới bước ngoặt vĩ đại nhất cuộc đời tôi.
+Cả tám phòng gym nằm trong danh sách chờ triển khai của chúng tôi đều đồng loạt gật đầu chuyển sang mua quyền sử dụng bộ tài liệu và quy trình khai thác khách hàng. *Chỉ trong vỏn vẹn một ngày, tôi thu về `$60,000` tiền mặt từ việc bán một sản phẩm có chi phí cung ứng bằng không.* Chỉ trong một ngày duy nhất, tôi đã bước thoát được một phần ba quãng đường khỏi “nhà tù” hoàn tiền `$150,000`. Năm năm ròng rã mày mò hoàn thiện hệ thống quảng cáo ấy cuối cùng đã đơm hoa kết trái. Chính quyết định làm điều từng khiến tôi e sợ nhất — *đem bí quyết cốt lõi của mình ra chuyển giao* — lại mở cánh cửa dẫn tới bước ngoặt vĩ đại nhất cuộc đời tôi.
 
 “Anh vẫn không thể tin nổi,” tôi nói với Leila. “Anh nghĩ chúng ta thực sự thoát khỏi vũng lầy này được rồi.”
 
@@ -394,7 +394,7 @@ Tôi vẫn còn giữ lại bản sao kê cổng thanh toán năm `2017` — ghi
 
 ![Bảng sao kê doanh thu cổng thanh toán của Gym Launch năm 2017](../assets/images/100m-leads/01-01-01.png)
 
-Chúng tôi khép lại năm đầu tiên với `$6,820,000` doanh thu. Bước sang năm dương lịch tiếp theo, chúng tôi cán mốc `$25,900,000` doanh thu và `$17,000,000` lợi nhuận ròng. Vâng, *hàng chục triệu đô la*. Điên rồ ngoài sức tưởng tượng. Công ty ấy vẫn tiếp tục phát triển bền bỉ cho tới tận hôm nay với hơn `4,500+` cơ sở phòng gym từng hợp tác và con số vẫn chưa dừng lại. Người kinh ngạc nhất trước thành quả ấy không ai khác ngoài chính tôi. Sau bao phen trầy trật, cuối cùng một thứ do tay tôi tạo ra đã thực sự cất cánh… *cuối cùng cũng thành công*.
+Chúng tôi khép lại năm đầu tiên với `$6,820,000` doanh thu. Bước sang năm dương lịch tiếp theo, chúng tôi cán mốc `$25,900,000` doanh thu và `$17,000,000` lợi nhuận ròng. Vâng, *hàng chục triệu đô la*. Điên rồ ngoài sức tưởng tượng. Công ty ấy vẫn tiếp tục phát triển bền bỉ cho tới tận hôm nay với hơn `4,500` cơ sở phòng gym đang hoạt động và con số vẫn chưa dừng lại. Người kinh ngạc nhất trước thành quả ấy không ai khác ngoài chính tôi. Sau bao phen trầy trật, cuối cùng một thứ do tay tôi tạo ra đã thực sự cất cánh… *cuối cùng cũng thành công*.
 
 Năm `2018`, chúng tôi sáng lập `Prestige Labs` để phân phối thực phẩm bổ sung thông qua mạng lưới các phòng gym khách hàng. Chúng tôi kết nối `Prestige Labs` và hệ thống phòng gym thành một mạng lưới đối tác liên kết (`Affiliate`) chéo nhằm tạo nguồn `Leads` giảm cân cho nhau. Năm `2019`, chúng tôi tiếp tục ra mắt `ALAN` — một công ty phần mềm thế hệ mới chuyên tự động hóa khâu chăm sóc và chuyển đổi `Leads` cho các doanh nghiệp dịch vụ địa phương. Năm `2020`, chúng tôi thành lập công ty đầu tư `Acquisition.com` để quản lý toàn bộ danh mục tài sản kinh doanh của mình. Đến năm `2021`, chúng tôi chuyển nhượng `75%` cổ phần của `ALAN` cho một tập đoàn lớn hơn — theo thỏa thuận bảo mật tôi không được tiết lộ giá trị thương vụ, nhưng bạn cứ hình dung `ALAN` đã đạt doanh thu `$12,000,000` trong `12 tháng` liền kề trước đó. Cùng năm ấy, chúng tôi bán tiếp `66%` cổ phần mảng thực phẩm bổ sung và chuyển giao mô hình phòng gym cho quỹ `American Pacific Group` ở mức định giá `$46,200,000` — và đó là sau khi vợ chồng tôi đã rút về `$42,000,000` thu nhập chủ sở hữu trong suốt `4 năm` đầu vận hành.
 
@@ -809,28 +809,28 @@ Ba yếu tố bạn cần lần lượt thử nghiệm theo đúng thứ tự ư
 
 ![Khảo sát Tiêu đề phụ Vòng I: 45% vs 55%](../assets/images/100m-leads/02-04-11.png)
 
-  - *“How to get more people to want to buy your stuff”* (`45%`)
-  - *“How to get strangers to want to buy your stuff”* (`55%`) ✔
+  - *“How to get more people to want to buy your stuff”* (*Làm thế nào để khiến nhiều người hơn muốn mua hàng của bạn*) (`45%`)
+  - *“How to get strangers to want to buy your stuff”* (*Làm thế nào để khiến người lạ muốn mua hàng của bạn*) (`55%`) ✔
 
 - **Vòng II:**
 
 ![Khảo sát Tiêu đề phụ Vòng II: 29% vs 71%](../assets/images/100m-leads/02-04-12.png)
 
-  - *“How to get more strangers to want to buy your stuff”* (`29%`)
+  - *“How to get more strangers to want to buy your stuff”* (*Làm thế nào để khiến nhiều người lạ hơn muốn mua hàng của bạn*) (`29%`)
   - *“How to get strangers to want to buy your stuff”* (`71%`) ✔
 
 - **Vòng III:**
 
 ![Khảo sát Tiêu đề phụ Vòng III: 33% vs 67%](../assets/images/100m-leads/02-04-13.png)
 
-  - *“How to get as many leads as you darn well please”* (`33%`)
+  - *“How to get as many leads as you darn well please”* (*Làm thế nào để có nhiều `Leads` tùy thích*) (`33%`)
   - *“How to get strangers to want to buy your stuff”* (`67%`) ✔
 
 - **Vòng IV:**
 
 ![Khảo sát Tiêu đề phụ Vòng IV: 30% vs 70%](../assets/images/100m-leads/02-04-14.png)
 
-  - *“Get strangers to want to buy your stuff”* (`30%`)
+  - *“Get strangers to want to buy your stuff”* (*Khiến người lạ muốn mua hàng của bạn*) (`30%`)
   - *“How to get strangers to want to buy your stuff”* (`70%`) ✔
 
 Hãy để ý hai bài học cực đắt rút ra từ bốn vòng thử nghiệm tiêu đề phụ trên:
@@ -1293,7 +1293,7 @@ Khi tín hiệu vàng ấy xuất hiện, hãy thay cụm từ *“…hoàn toà
 >
 > **Chỉ áp dụng chính sách Cam kết kết quả cho những khách hàng thanh toán trọn gói một lần ngay từ đầu (`pay up front`).** Lý giải hoàn toàn hợp tình hợp lý với khách hàng như sau: *“Thực tế cho thấy những khách hàng đầu tư trọn gói ngay từ đầu luôn có mức độ cam kết hành động nghiêm túc hơn hẳn. Nhờ sự cam kết đó, chúng tôi mới đủ cơ sở đảm bảo chắc chắn đầu ra cho họ. Vì vậy, nếu bạn muốn đi kèm gói Cam kết bảo vệ kết quả của chúng tôi, bạn có thể chọn phương án thanh toán trọn gói ngay hôm nay.”*
 >
-> Một cách diễn đạt tuyệt hay khác mà tôi học được từ người bạn thân — Tiến sĩ Trevor Kashey: ngay sau khi khách hàng đã đồng ý mua, hãy hỏi họ câu chốt hạ này: ***“Bạn muốn hôm nay trả ít tiền hơn, hay muốn được bảo lãnh hoàn lại toàn bộ `100%` số tiền của mình?”*** Trong đó, “hôm nay trả ít tiền hơn” là phương án trả góp từng đợt (số tiền đóng ban đầu thấp nhưng không kèm cam kết hoàn tiền); còn “được hoàn lại toàn bộ tiền” là phương án thanh toán trả trước `100%` đi kèm đặc quyền Cam kết đảm bảo đạt đúng kết quả mong muốn.
+> Một cách diễn đạt tuyệt hay khác mà tôi học được từ người bạn thân — Tiến sĩ Trevor Kashey: ngay sau khi khách hàng đã đồng ý mua, hãy hỏi họ câu chốt hạ này: ***“Bạn muốn hôm nay trả ít tiền hơn, hay muốn được cam kết hoàn lại toàn bộ `100%` số tiền của mình?”*** Trong đó, “hôm nay trả ít tiền hơn” là phương án trả góp từng đợt (số tiền đóng ban đầu thấp nhưng không kèm cam kết hoàn tiền); còn “được hoàn lại toàn bộ tiền” là phương án thanh toán trả trước `100%` đi kèm đặc quyền Cam kết đảm bảo đạt đúng kết quả mong muốn.
 >
 > - *Ví dụ:* Phương án **“Trả ít hôm nay”** = `$2,000`/tháng trong `3 tháng` = tổng `$6,000` *(không kèm Cam kết)*.
 > - Hoặc phương án **“Bảo lãnh hoàn tiền `100%`”** = thanh toán trọn gói `$6,000` trả trước một lần *đi kèm đầy đủ Cam kết*.
@@ -1527,7 +1527,7 @@ Giờ hãy mổ xẻ sâu từng mắt xích trong ba thành phần này để b
 
 Chúng ta đẩy cao tỷ lệ khán giả chọn xem nội dung của mình thông qua ba đòn bẩy: chọn **Chủ đề (`Topics`)** họ thấy hứng thú, viết **Tiêu đề (`Headlines`)** trao cho họ lý do phải xem ngay, và trình bày theo **Định dạng (`Format`)** khớp với những nội dung họ vốn yêu thích sẵn. Cùng đi chi tiết vào từng yếu tố:
 
-##### **Chủ Đề (`Topics`)**
+**Chủ Đề (`Topics`)**
 
 Chủ đề là chất liệu cốt lõi mà bài nội dung của bạn xoay quanh. Cá nhân tôi luôn ưu tiên khai thác chất liệu từ **trải nghiệm thực tế của chính mình**. Lý do cực kỳ đơn giản: trên thế giới này chỉ có duy nhất một bản thể là bạn. Con đường dễ nhất để tạo ra sự khác biệt độc bản là nói những điều không một ai khác có thể nói — mà ngoài bạn ra thì làm gì có ai từng sống cuộc đời của bạn đâu! Tôi chia kho chủ đề thành năm nhóm mỏ quặng: **Quá khứ xa (`Far Past`), Quá khứ gần (`Recent Past`), Hiện tại (`Present`), Xu hướng (`Trending`), và Trải nghiệm tự dàn dựng (`Manufactured`)**.
 
@@ -1562,7 +1562,7 @@ Chủ đề là chất liệu cốt lõi mà bài nội dung của bạn xoay qu
 
 **Bước hành động:** Cuộc sống và công việc vẫn diễn ra từng giờ — hãy biến chính hành trình sống của bạn thành lợi nhuận bằng cách chia sẻ nó ra cho thị trường.
 
-##### **Tiêu Đề (`Headlines`)**
+**Tiêu Đề (`Headlines`)**
 
 Tiêu đề là một cụm từ hoặc một câu văn ngắn gọn làm nhiệm vụ chộp lấy sự chú ý của người xem ngay lập tức và truyền tải rõ **lý do vì sao họ nên bỏ thời gian tiêu thụ nội dung đó**. Trong tích tắc lướt qua, não bộ khán giả dùng chính dòng tiêu đề để cân đong xác suất nhận được phần thưởng giá trị từ bài của bạn so với hàng trăm bài khác bên cạnh.
 
@@ -1589,7 +1589,7 @@ Một công trình phân tích tổng hợp quy mô lớn trong ngành truyền 
 
 **Bước hành động:** Hãy lồng ghép một hoặc nhiều thành tố trên vào dòng mở đầu để tạo ra những tiêu đề sắc lẹm, dày sức nặng và thu hút sự chú ý tức thì.
 
-##### **Định Dạng Trình Bày (`Format`)**
+**Định Dạng Trình Bày (`Format`)**
 
 Sau khi đã chọn trúng chủ đề hấp dẫn và gói gọn vào một tiêu đề sắc bén, mắt xích thứ ba để hoàn thiện `Hook` là **đồng bộ định dạng trình bày khớp với những nội dung đang thắng lớn trên nền tảng đó**. Theo thói quen phản xạ, con người luôn ưu tiên tiêu thụ những nội dung có hình thức gợi nhắc tới những bài đăng tuyệt hay mà họ từng thích trong quá khứ. Việc trình bày đúng “ngôn ngữ thị giác” thịnh hành của nền tảng sẽ giúp tối đa hóa lượng người dừng lại tương tác.
 
@@ -1599,7 +1599,7 @@ Sau khi đã chọn trúng chủ đề hấp dẫn và gói gọn vào một ti�
 
 Tấm ảnh chế (`meme`) bốn ô phía trên truyền tải thông điệp này đắt hơn vạn lời giải thích. Cả bốn khung hình đều chỉ là… ảnh chụp của tôi. Thế nhưng sắc thái, bối cảnh và cảm giác toát ra ở từng ô lại khác nhau một trời một vực — bởi cách định dạng luôn phụ thuộc đồng thời vào **nhóm khán giả bạn muốn thu hút** *và* **bản sắc văn hóa của nền tảng họ đang đứng**.
 
-**Điểm cốt tử:** **Bạn buộc phải làm cho nội dung của mình mang diện mạo giống với *thứ mà khán giả kỳ vọng sẽ trao phần thưởng cho họ*.** Bằng không, dù thông điệp bên trong của bạn có uyên thâm xuất chúng tới đâu, những nội dung có vẻ ngoài bắt mắt đúng gu nền tảng hơn vẫn sẽ hớt tay trên sự chú ý của khán giả trước khi bài của bạn kịp có cơ hội cất lời.
+**Điểm cốt tử:** Bạn buộc phải làm cho nội dung của mình mang diện mạo giống với *thứ mà khán giả kỳ vọng sẽ trao phần thưởng cho họ*. Bằng không, dù thông điệp bên trong của bạn có uyên thâm xuất chúng tới đâu, những nội dung có vẻ ngoài bắt mắt đúng gu nền tảng hơn vẫn sẽ hớt tay trên sự chú ý của khán giả trước khi bài của bạn kịp có cơ hội cất lời.
 
 **Bước hành động:** Hãy định dạng nội dung chuẩn theo đặc thù của từng nền tảng trước tiên, rồi tinh chỉnh chi tiết để hút đúng tệp khách hàng lý tưởng trong ngách của bạn. Hãy lấy chính những bài nội dung đang có hiệu suất cao nhất trong thị trường của bạn trên nền tảng đó làm chuẩn quy chiếu.
 
@@ -1764,7 +1764,7 @@ Và đúng nguyên lý xuyên suốt từ Phần II: mỗi khi cất lời kêu 
 
 - **Ví dụ kêu gọi nhận `Lead Magnet`:** Giả sử tôi vừa chia sẻ một bài viết / video / `podcast` bàn về chủ đề thu hút khách hàng tiềm năng, tôi sẽ cài lời kêu gọi tự nhiên như sau: *“Tôi còn một danh sách `11` mẹo thực chiến khác đã giúp tôi nhân rộng hệ thống này. Hãy ghé trang web của tôi để tải bản đồ họa tổng hợp trực quan hoàn toàn miễn phí nhé.”* Chỉ cần tệp khán giả đang theo dõi tôi thực sự quan tâm tới bài toán kiếm `Leads`, chắc chắn một bộ phận sẽ lập tức truy cập đăng ký nhận tài liệu. Ngay tại trang “Cảm ơn” (`thank you page`) hiện ra sau khi họ điền thông tin nhận `Lead Magnet`, tôi đặt sẵn một video ngắn giới thiệu gói `Core Offer` trả phí và hướng dẫn bước đăng ký tiếp theo. *(Điểm cộng nhân đôi hiệu quả nếu `Lead Magnet` bạn tặng khớp trực tiếp với chủ đề bài nội dung vừa chia sẻ).*
 
-- **Ví dụ kêu gọi thẳng `Core Offer`:** Bạn cũng có thể “đánh trực diện” chào bán thẳng gói sản phẩm/dịch vụ cốt lõi — con đường ngắn nhất dẫn tới tiền mặt — bằng cách biến tấu mẫu kịch bản Phương trình Giá trị từ chương trước:
+- **Ví dụ kêu gọi thẳng `Core Offer`:** Bạn cũng có thể “đánh trực diện” chào bán thẳng gói sản phẩm/dịch vụ cốt lõi — con đường ngắn nhất dẫn tới tiền mặt — bằng cách biến tấu mẫu kịch bản Phương trình Giá trị từ Chương 5:
 
   *“Đợt này tôi đang trực tiếp tuyển chọn `5` [chân dung khách hàng cụ thể — `Avatar`] để đồng hành giúp đạt được [Kết quả mơ ước] trong vòng [Độ trễ thời gian]. Điều tuyệt vời nhất là bạn hoàn toàn không phải chịu cảnh [Nỗ lực và Sự đánh đổi]. Và trong trường hợp bạn không cán đích [Kết quả mơ ước], tôi cam kết thực hiện hai việc [gia tăng tối đa khả năng đạt kết quả theo cảm nhận]: 1) Hoàn trả lại `100%` số tiền bạn đã đóng, và 2) Tiếp tục làm việc sát cánh cùng bạn miễn phí cho tới khi nào đạt kết quả mới thôi. Tôi đưa ra cam kết này vì muốn mọi khách hàng đều có trải nghiệm xuất sắc nhất khi hợp tác cùng chúng tôi, và vì tôi hoàn toàn tự tin vào năng lực thực thi lời hứa của mình. Nếu thấy sòng phẳng và phù hợp, hãy nhắn tin riêng (`DM`) cho tôi / đặt lịch gọi tư vấn / bình luận bên dưới / phản hồi lại email này…”*
 
@@ -1866,7 +1866,7 @@ Hóa ra bấy lâu nay tôi lại rơi vào cái bẫy ngộ nhận cũ: vơ h�
 
 4. **Nội dung miễn phí chế tạo sẵn kho vũ khí sắc bén cho đội ngũ Bán hàng (`Sales`):** Trong quá trình xuất bản, sẽ có những bài nội dung đạt hiệu suất chuyển đổi đột biến và khiến người xem khao khát tìm hiểu sản phẩm của bạn. Những bài nội dung ấy chính là **trợ thủ đắc lực cho đội ngũ tư vấn chốt đơn**. Hãy lập một danh mục tổng hợp những “bản *hit* xuất sắc nhất” của bạn, gắn nhãn rõ ràng từng bài giải quyết khúc mắc hay lời từ chối cụ thể nào của khách hàng. Đội ngũ `Sales` chỉ việc gửi đúng video/bài viết tương ứng cho khách hàng tiềm năng xem *trước* hoặc *sau* cuộc gọi tư vấn để tháo gỡ mọi băn khoăn và đẩy tỷ lệ chốt đơn tăng vọt.
 
-5. **Nội dung miễn phí giúp giữ chân khách hàng trả phí ở lại lâu hơn (`Retention`):** Khách hàng nhận thêm giá trị từ bạn qua kênh miễn phí hay kênh thu phí không quan trọng bằng việc *tổng giá trị họ nhận được từ thương hiệu của bạn dày đến đâu*. Hãy hình dung một người đã bỏ tiền mua gói dịch vụ của bạn, sau đó hàng ngày lướt mạng vẫn tiếp tục xem được những bài nội dung miễn phí cực chất từ bạn: thiện cảm họ dành cho bạn càng sâu đậm và thời gian họ gắn bó trung thành (`LTV`) càng kéo dài. Ngược lại, nếu mua hàng xong mà thấy nội dung miễn phí bạn đăng lên nhạt nhẽo cẩu thả, ấn tượng của họ về gói sản phẩm trả phí cũng tụt dốc theo! Và đây là một sự thật thú vị ít người để ý: **những người đã bỏ tiền mua hàng của bạn chính là nhóm người chăm chỉ xem nội dung miễn phí của bạn nhất!** Khi nhẩm tính tỷ suất lợi ích (`ROI`) thu về từ khoản tiền đã trả cho bạn, trong vô thức khách hàng sẽ cộng gộp cả giá trị họ học được từ kho nội dung miễn phí của bạn vào đó.
+5. **Nội dung miễn phí giúp giữ chân khách hàng trả phí ở lại lâu hơn (`Retention`):** Khách hàng nhận thêm giá trị từ bạn qua kênh miễn phí hay kênh thu phí không quan trọng bằng việc *tổng giá trị họ nhận được từ thương hiệu của bạn dày đến đâu*. Hãy hình dung một người đã bỏ tiền mua gói dịch vụ của bạn, sau đó hàng ngày lướt mạng vẫn tiếp tục xem được những bài nội dung miễn phí cực chất từ bạn: thiện cảm họ dành cho bạn càng sâu đậm và giá trị vòng đời khách hàng (`LTV`) càng cao. Ngược lại, nếu mua hàng xong mà thấy nội dung miễn phí bạn đăng lên nhạt nhẽo cẩu thả, ấn tượng của họ về gói sản phẩm trả phí cũng tụt dốc theo! Và đây là một sự thật thú vị ít người để ý: **những người đã bỏ tiền mua hàng của bạn chính là nhóm người chăm chỉ xem nội dung miễn phí của bạn nhất!** Khi nhẩm tính tỷ suất lợi ích (`ROI`) thu về từ khoản tiền đã trả cho bạn, trong vô thức khách hàng sẽ cộng gộp cả giá trị họ học được từ kho nội dung miễn phí của bạn vào đó.
 
 6. **Khán giả thời nay không hề có “khả năng tập trung ngắn đi” — mà họ có *tiêu chuẩn chất lượng cao hơn*:** Xin nhắc lại lần nữa để khắc sâu: *không bao giờ có nội dung quá dài, chỉ có nội dung quá chán.* Sự bùng nổ của các nền tảng phim trực tuyến đã chứng minh đanh thép rằng con người sẵn sàng ngồi dán mắt hàng giờ liền xem nội dung dài *miễn là nó đủ cuốn hút*. Cấu trúc sinh học não bộ loài người đâu có đột biến gì sau vài năm — thứ thay đổi là môi trường xung quanh họ giờ đây có quá nhiều lựa chọn giải trí và tri thức xuất sắc hơn để chọn. Vì vậy, hãy tập trung nâng tầm chất lượng nội dung cho thật hấp dẫn để gặt hái phần thưởng, thay vì ngồi than vãn đổ lỗi cho “khả năng tập trung ngắn ngủi” của khán giả.
 
@@ -2631,7 +2631,7 @@ Như lời dạy bất hủ của David Ogilvy: *“Khách hàng không phải k
 
 Hãy đi chi tiết vào từng trục của khung `What – Who – When`:
 
-##### **Trục `1`: `The What` (Cái Gì) — Tám Khía Cạnh Giá Trị (Cà Rốt & Cây Gậy)**
+**Trục `1`: `The What` (Cái Gì) — Tám Khía Cạnh Giá Trị (Cà Rốt & Cây Gậy)**
 
 1. **Kết quả mơ ước (`Dream Outcome` — Cà rốt):** Mô tả và trình diễn sống động lợi ích đỉnh cao nhất mà khách hàng chạm tới sau khi sử dụng giải pháp của bạn.
    - **Mặt đối lập — Cơn ác mộng (`Nightmare` — Cây gậy):** Phơi bày rõ những phiền toái, bế tắc và nỗi đau tồi tệ nhất họ sẽ phải tiếp tục chịu đựng nếu *không* có giải pháp của bạn.
@@ -2642,7 +2642,7 @@ Hãy đi chi tiết vào từng trục của khung `What – Who – When`:
 4. **Nỗ lực và Sự đánh đổi (`Effort & Sacrifice` — Cây gậy):** Lột trần khối lượng công sức nặng nhọc và kỹ năng phức tạp mà họ sẽ phải nai lưng gánh chịu nếu tự xoay xở *không có* giải pháp của bạn — cảnh tiếp tục phải cắn răng từ bỏ những thú vui yêu thích và chịu đựng những việc chán ghét; hoặc cay đắng hơn cả là hiện tại họ đang cày cuốc hy sinh quần quật mỗi ngày mà kết quả vẫn… *dậm chân tại con số không* (tốn nhiều thời gian và tiền bạc hơn gấp bội so với việc mua ngay giải pháp của bạn!).
    - **Mặt đối lập — Sự nhẹ nhàng dễ dàng (`Ease` — Cà rốt):** Đập tan định kiến mặc định rằng *“Muốn có kết quả tốt thì buộc phải khổ sở làm điều mình ghét và nhịn hết thứ mình yêu”*. Hãy chỉ rõ bằng hình ảnh và lời nói cách giải pháp của bạn giúp họ **tránh sạch những việc chán ghét, giữ nguyên những điều yêu thích, chẳng cần vắt kiệt sức hay đòi hỏi kỹ năng cao siêu mà *vẫn* cán đích kết quả mơ ước**!
 
-##### **Trục `2`: `The Who` (Ai) — Góc Nhìn Địa Vị Xã Hội Từ Những Người Xung Quanh**
+**Trục `2`: `The Who` (Ai) — Góc Nhìn Địa Vị Xã Hội Từ Những Người Xung Quanh**
 
 ![Trục thứ hai của khung viết quảng cáo: WHO — Những ai trực tiếp trải nghiệm và chứng kiến sự thay đổi địa vị](../assets/images/100m-leads/03-10-05.png)
 
@@ -2656,7 +2656,7 @@ Hay chuyển sang ví dụ dịch vụ doanh nghiệp (`B2B`): thay vì chỉ n�
 
 Khi nhân chéo từng nhân vật trong trục **`Who`** với từng biến số trong `8` khía cạnh của trục **`What`**, bạn đã nắm trong tay hàng chục câu chuyện và góc tiếp cận sắc lẹm khác nhau. Giờ hãy nhân tiếp với trục thứ ba — **`The When` (Khi nào)**.
 
-##### **Trục `3`: `The When` (Khi Nào) — Dòng Thời Gian Quá Khứ, Hiện Tại Và Tương Lai**
+**Trục `3`: `The When` (Khi Nào) — Dòng Thời Gian Quá Khứ, Hiện Tại Và Tương Lai**
 
 ![Trục thứ ba của khung viết quảng cáo: WHEN — Dòng thời gian Quá khứ, Hiện tại và Tương lai](../assets/images/100m-leads/03-10-06.png)
 
@@ -2668,7 +2668,7 @@ Rồi đảo sang *góc nhìn của đứa con*: cảnh ngày trước con đi h
 
 **Ghép trọn bộ `What × Who × When` lại với nhau, chúng ta có câu trả lời không thể chối từ cho câu hỏi *TẠI SAO HỌ PHẢI QUAN TÂM NGAY LẬP TỨC*:**
 
-- *“Người bạn đời của bạn (`WHO`) sẽ phải ngỡ ngàng nhìn tốc độ thần tốc (`WHAT`) mà bạn mặc vừa vặn trở lại bộ vest kỷ niệm vợ cực thích chỉ sau vài tuần tới (`WHEN`).”*
+- *“Người bạn đời của bạn (`WHO`) sẽ phải ngỡ ngàng nhìn tốc độ thần tốc (`WHAT`) mà bạn mặc vừa vặn trở lại bộ vest kỷ niệm mà người ấy cực thích chỉ sau vài tuần tới (`WHEN`).”*
 - *“Con cái của bạn (`WHO`) qua từng tháng ngày (`WHEN`) tự nhiên hào hứng ăn uống lành mạnh và đòi theo bố mẹ đi tập thể thao mỗi chiều (`WHAT`).”*
 - *“Chính bạn (`WHO`) vài tháng tới dạo bước ngang qua tấm kính lớn trong trung tâm thương mại (`WHEN`), bất chợt nhìn bóng mình phản chiếu và mỉm cười nhận ra: ‘Mọi bộ đồ đẹp nhất trong cửa hàng này giờ mình đều mặc vừa in!’ (`WHAT`).”*
 
@@ -2768,29 +2768,29 @@ Theo kinh nghiệm của tôi, việc rót tiền vào quảng cáo luôn đi qu
 
 Hãy cùng mổ xẻ từng giai đoạn một.
 
-##### **Giai Đoạn Một: *Theo Dõi Tiền (`Track Money`)* **
+##### **Giai Đoạn Một:** *Theo Dõi Tiền (`Track Money`)*
 
 Trước khi chi dù chỉ một đô la cho quảng cáo, hãy thiết lập sẵn hệ thống đo lường để theo dõi chính xác khoản tiền bạn thu về. Nếu không có đo lường (`tracking`), sớm muộn gì bạn cũng bị vặt sạch túi. Làm vậy chẳng khác nào bước vào sòng bạc và chơi trò mình thích bao lâu tùy hứng, thay vì chơi trong phạm vi túi tiền cho phép. Ngược lại, một khi đã có `tracking`, bạn sẽ biết đường dồn lực vào những thứ đẻ ra tiền và cắt phăng những thứ đốt tiền. Nó giống như bạn tự “bẻ luật” để nghiêng cán cân về phía mình vậy. Hãy thuê chuyên gia tư vấn, cày video hướng dẫn, kiểu gì cũng phải cài đặt xong xuôi trước khi chạy. Chấm hết. Có `tracking` trong tay rồi, bạn mới sẵn sàng bước sang giai đoạn… mất tiền như một dân chuyên nghiệp *(nháy mắt)*.
 
-##### **Giai Đoạn Hai: *Mất Tiền (`Lose Money` — nói đùa một nửa thôi)* **
+##### **Giai Đoạn Hai:** *Mất Tiền (`Lose Money` — nói đùa một nửa thôi)*
 
 Tôi thích gọi giai đoạn này là *“đầu tư vào một cỗ máy in tiền”* hơn. Dù sao đi nữa, với `Paid Ads`, bạn phải trả tiền trước. Thế nên tài khoản ngân hàng của bạn bắt buộc phải vơi đi trước khi đầy lên.
 
 Tôi nhấn mạnh điều này để chuẩn bị sẵn tâm lý cho bạn: **bạn sẽ mất tiền.** Thực tế là *số lần* tôi lỗ khi chạy `Paid Ads` còn nhiều hơn *số lần* tôi lời. Nhưng bù lại, mỗi lần thắng, tôi kéo về toàn bộ số tiền đã mất *rồi cộng thêm cả một đống to tướng.* Số lần thua của tôi cao nhưng khoản lỗ mỗi lần rất nhỏ vì tôi biết lúc nào phải cắt lỗ. Số lần thắng của tôi ít nhưng khoản thu về cực khủng vì tôi biết lúc nào phải đạp lút ga. Hãy hình dung thế này:
 
-Giả sử tôi chi \$100 cho 10 mẫu quảng cáo — tổng cộng \$1,000. Chín mẫu lỗ sạch \$100. Đến mẫu thứ 10, nó mang về \$500 cho \$100 bỏ ra. Cộng đi trừ lại tôi vẫn đang âm \$500. Rất nhiều người sẽ dừng ngay tại đây vì họ chỉ nhìn thấy khoản lỗ \$500. Nhưng chúng ta thì không. Chúng ta nhìn thấy một **mẫu quảng cáo chiến thắng**. Thế là chúng ta thắt dây an toàn và cược gấp 100 lần. Ta bơm \$10,000 vào mẫu thắng đó và thu về \$50,000.
+Giả sử tôi chi $100 cho 10 mẫu quảng cáo — tổng cộng $1,000. Chín mẫu lỗ sạch $100. Đến mẫu thứ 10, nó mang về $500 cho $100 bỏ ra. Cộng đi trừ lại tôi vẫn đang âm $500. Rất nhiều người sẽ dừng ngay tại đây vì họ chỉ nhìn thấy khoản lỗ $500. Nhưng chúng ta thì không. Chúng ta nhìn thấy một **mẫu quảng cáo chiến thắng**. Thế là chúng ta thắt dây an toàn và cược gấp 100 lần. Chúng ta bơm $10,000 vào mẫu thắng đó và thu về $50,000.
 
 Lưu ý nhé: tôi vẫn thua *chín lần*, nhưng chỉ *một lần* thắng đó thôi là thắng cực lớn. Điều này rất quan trọng, vì có thể bạn sẽ thua chín lần, thậm chí chín mươi chín lần liên tiếp trước khi trúng lớn. Muốn thắng lớn, bạn phải nhận diện được mẫu quảng cáo chiến thắng rồi **nhân đôi, nhân ba, nhân bốn, nhân mười lần ngân sách vào nó**. Đó là lý do quảng cáo trả phí rất giống sòng bạc. Ban đầu bạn thường thua để học luật chơi. Nhưng một khi đã đủ kỹ năng, rốt cuộc chính bạn sẽ trở thành *“nhà cái”*. Dù vậy, ngay trong giai đoạn “mất tiền” này, bạn vẫn hoàn toàn có thể chơi thông minh. Đây là cách tôi làm:
 
-**Khi thử nghiệm quảng cáo mới, tôi đặt ngân sách bằng 2 lần số tiền mặt thu về từ một khách hàng trong 30 ngày đầu tiên (chứ không tính theo `LTGP`).** Tôi từng ném cả đống tiền qua cửa sổ vì để quảng cáo chạy quá lâu trước khi nhận ra nó quá tệ. Nhưng ngược lại, tôi còn mất *nhiều tiền hơn* vì vội vàng tắt quảng cáo trước khi kịp cho nó cơ hội thể hiện. Cuối cùng, tôi tìm ra điểm cân bằng hoàn hảo: ngân sách thử nghiệm cho mỗi mẫu quảng cáo mới bằng **gấp đôi số tiền mặt thu từ một khách hàng mới trong 30 ngày đầu**. Ví dụ, nếu tôi bỏ túi \$100 lợi nhuận từ một khách hàng trong 30 ngày đầu, tôi sẽ để mẫu quảng cáo tiêu tối đa \$200 trước khi tắt (miễn là nó vẫn đang mang về `Leads`). Còn nếu quảng cáo không ra nổi một `Lead` nào, tôi tắt thẳng tay ngay trước khi chạm mốc 1x tiền mặt 30 ngày (tức \$100 trong ví dụ này).
+**Khi thử nghiệm quảng cáo mới, tôi đặt ngân sách bằng 2 lần số tiền mặt thu về từ một khách hàng trong 30 ngày đầu tiên (chứ không tính theo `LTGP`).** Tôi từng ném cả đống tiền qua cửa sổ vì để quảng cáo chạy quá lâu trước khi nhận ra nó quá tệ. Nhưng ngược lại, tôi còn mất *nhiều tiền hơn* vì vội vàng tắt quảng cáo trước khi kịp cho nó cơ hội thể hiện. Cuối cùng, tôi tìm ra điểm cân bằng hoàn hảo: ngân sách thử nghiệm cho mỗi mẫu quảng cáo mới bằng **gấp đôi số tiền mặt thu từ một khách hàng mới trong 30 ngày đầu**. Ví dụ, nếu tôi bỏ túi $100 lợi nhuận từ một khách hàng trong 30 ngày đầu, tôi sẽ để mẫu quảng cáo tiêu tối đa $200 trước khi tắt (miễn là nó vẫn đang mang về `Leads`). Còn nếu quảng cáo không ra nổi một `Lead` nào, tôi tắt thẳng tay ngay trước khi chạm mốc 1x tiền mặt 30 ngày (tức $100 trong ví dụ này).
 
 **Xây dựng một cỗ máy quảng cáo chắc chắn tốn tiền.** Tôi từng đồng hành cùng một doanh nghiệp mất nguyên một năm trời mới chạy `Paid Ads` có lãi. Quá trình đó vô cùng chật vật. Nhưng các đối thủ cùng ngành vẫn chạy được quảng cáo sinh lời, nghĩa là *chúng tôi cũng làm được*. Và ngay khi có lãi, họ thu lại toàn bộ số tiền “lãng phí” suốt cả năm chỉ trong… *một tháng tiếp theo*. Xây cỗ máy quảng cáo luôn đòi hỏi chi phí đầu tư, và chuyện đó hoàn toàn *bình thường*. Hãy đo lường hiệu quả trên một tầm nhìn dài hạn chứ đừng nhìn chăm chăm vào kết quả tuần tới. Thử nghĩ xem: có thứ gì giá trị hơn một cỗ máy tự động in tiền không? Nếu thứ như thế mà rẻ (hoặc dễ làm) thì mới là vô lý. Ngay khi bạn bắt đầu thu về nhiều tiền hơn chi phí bỏ ra, chúc mừng bạn đã chính thức bước sang giai đoạn ba.
 
-##### **Giai Đoạn Ba: *In Tiền (`Print Money`)* **
+##### **Giai Đoạn Ba:** *In Tiền (`Print Money`)*
 
-Nếu quảng cáo đang mang về nhiều tiền hơn số bạn chi, câu trả lời quá đơn giản: **hãy chi nhiều nhất có thể.** Thử hỏi, nếu có một cỗ máy thần kỳ cứ nhét vào \$1 lại nhả ra \$10, bạn sẽ đặt ngân sách bao nhiêu? Đúng rồi. *Tất cả số tiền bạn có.* Nhưng ngoài đời thực, doanh nghiệp của bạn hẳn sẽ vướng một vài nút thắt khác khiến bạn không thể tiếp nhận lượng khách hàng vô hạn cùng lúc. Vì thế, đây là cách tôi `Scale` ngân sách:
+Nếu quảng cáo đang mang về nhiều tiền hơn số bạn chi, câu trả lời quá đơn giản: **hãy chi nhiều nhất có thể.** Thử hỏi, nếu có một cỗ máy thần kỳ cứ nhét vào $1 lại nhả ra $10, bạn sẽ đặt ngân sách bao nhiêu? Đúng rồi. *Tất cả số tiền bạn có.* Nhưng ngoài đời thực, doanh nghiệp của bạn hẳn sẽ vướng một vài nút thắt khác khiến bạn không thể tiếp nhận lượng khách hàng vô hạn cùng lúc. Vì thế, đây là cách tôi `Scale` ngân sách:
 
-Thay vì hỏi *“Mình nên chi bao nhiêu tiền quảng cáo?”*, tôi hỏi: *“Mình muốn bao nhiêu khách hàng?”* hoặc *“Mình có thể phục vụ tối đa bao nhiêu khách hàng?”*. Một khi quảng cáo đã hòa vốn hoặc có lãi, tôi **tính ngược ngân sách từ mục tiêu doanh số**. Nếu tháng tới tôi chỉ nhận nổi 100 khách hàng mới và chi phí thu hút mỗi khách là \$100, tôi cần chi \$10,000 (`100 × $100`). Nhưng vì quảng cáo thường kém hiệu quả đi đôi chút khi `Scale` lớn, tôi hay cộng thêm 20% vùng đệm an toàn. Như vậy ngân sách là \$12,000 trong 30 ngày, tương đương \$400/ngày. Tôi tính ngược ngân sách quảng cáo hàng ngày từ mục tiêu tìm kiếm khách hàng. Rồi sau đó, **tôi cam kết chạy đúng con số đó.** Nếu con số ấy khiến bạn run tay, nghĩa là bạn đang làm đúng. Hãy tin vào dữ liệu. Đó là cách người ta `Scale`. Và đó cũng là lý do đa số mọi người chẳng bao giờ dám làm.
+Thay vì hỏi *“Mình nên chi bao nhiêu tiền quảng cáo?”*, tôi hỏi: *“Mình muốn bao nhiêu khách hàng?”* hoặc *“Mình có thể phục vụ tối đa bao nhiêu khách hàng?”*. Một khi quảng cáo đã hòa vốn hoặc có lãi, tôi **tính ngược ngân sách từ mục tiêu doanh số**. Nếu tháng tới tôi chỉ nhận nổi 100 khách hàng mới và chi phí thu hút mỗi khách là $100, tôi cần chi $10,000 (`100 × $100`). Nhưng vì quảng cáo thường kém hiệu quả đi đôi chút khi `Scale` lớn, tôi hay cộng thêm 20% vùng đệm an toàn. Như vậy ngân sách là $12,000 trong 30 ngày, tương đương $400/ngày. Tôi tính ngược ngân sách quảng cáo hàng ngày từ mục tiêu tìm kiếm khách hàng. Rồi sau đó, **tôi cam kết chạy đúng con số đó.** Nếu con số ấy khiến bạn run tay, nghĩa là bạn đang làm đúng. Hãy tin vào dữ liệu. Đó là cách người ta `Scale`. Và đó cũng là lý do đa số mọi người chẳng bao giờ dám làm.
 
 ---
 
@@ -2800,7 +2800,7 @@ Quảng cáo trả phí hiệu quả là quảng cáo kiếm được nhiều ti
 
 ##### **Tôi Đo Lường `LTGP` Thay Vì “Giá Trị Trọn Đời” (`LTV`)**
 
-**Lợi nhuận gộp trọn đời (`Lifetime Gross Profit` — `LTGP`)** là toàn bộ số tiền một khách hàng chi trả cho sản phẩm/dịch vụ của bạn trong suốt vòng đời gắn bó, trừ đi toàn bộ chi phí trực tiếp để cung ứng sản phẩm/dịch vụ đó. Ví dụ: khách mua một món giá \$15 và bạn tốn \$5 để cung ứng, lợi nhuận gộp là \$10. Nếu cả vòng đời họ mua 10 lần, tổng doanh thu là \$150 nhưng chi phí cung ứng là \$50. Vậy `LTGP` thực tế là **\$100**.
+**Lợi nhuận gộp trọn đời (`Lifetime Gross Profit` — `LTGP`)** là toàn bộ số tiền một khách hàng chi trả cho sản phẩm/dịch vụ của bạn trong suốt vòng đời gắn bó, trừ đi toàn bộ chi phí trực tiếp để cung ứng sản phẩm/dịch vụ đó. Ví dụ: khách mua một món giá $15 và bạn tốn $5 để cung ứng, lợi nhuận gộp là $10. Nếu cả vòng đời họ mua 10 lần, tổng doanh thu là $150 nhưng chi phí cung ứng là $50. Vậy `LTGP` thực tế là **$100**.
 
 **Lợi nhuận gộp (`Gross Profit`)** đặc biệt quan trọng vì đó mới là *tiền thật* bạn dùng để mua khách hàng mới, trả tiền thuê mặt bằng, trả lương nhân sự và… mọi chi phí vận hành khác của doanh nghiệp.
 
@@ -2814,8 +2814,8 @@ Thế nên, hễ nghe tôi nói *“tôi đang đạt tỷ lệ 3 ăn 1”*, t�
 
 Bạn có đúng hai đòn bẩy lớn để cải thiện tỷ lệ `LTGP:CAC`:
 
-- **Giảm `CAC`:** Thu hút khách hàng rẻ hơn. Ta làm điều này bằng cách tối ưu hiệu suất quảng cáo theo đúng các bước vừa trình bày.
-- **Tăng `LTGP`:** Kiếm nhiều tiền hơn từ mỗi khách hàng. Ta làm điều này bằng một mô hình kinh doanh tốt hơn.
+- **Giảm `CAC`:** Thu hút khách hàng rẻ hơn. Chúng ta làm điều này bằng cách tối ưu hiệu suất quảng cáo theo đúng các bước vừa trình bày.
+- **Tăng `LTGP`:** Kiếm nhiều tiền hơn từ mỗi khách hàng. Chúng ta làm điều này bằng một mô hình kinh doanh tốt hơn.
 
 Để tối đa hóa tiền thu về… *tôi thích làm cả hai.*
 
@@ -2828,7 +2828,7 @@ Vậy làm sao biết vấn đề nằm ở quảng cáo hay ở mô hình kinh 
 - Nếu `CAC` của bạn **thấp hơn 3 lần** mức trung bình ngành (tốt) → hãy **tập trung nâng cấp mô hình kinh doanh** (tăng `LTGP`).
 - Nếu `CAC` của bạn **cao hơn 3 lần** mức trung bình ngành (xấu) → hãy **tập trung tối ưu quảng cáo** (giảm `CAC`).
 
-Chi phí chỉ có thể ép xuống đến một mức nhất định thôi. Đến một lúc nào đó, bạn buộc phải kiếm nhiều hơn. Cứ thử nghĩ xem: kéo chi phí thu hút một khách hàng giảm đi \$100 về sau sẽ tốn công gấp bội so với việc kiếm thêm \$100 từ chính khách hàng ấy. Vì vậy, khi chi phí đã đủ thấp, hãy dồn lực vào mô hình kinh doanh. Chi phí tối đa chỉ giảm về được gần số `0`, còn số tiền bạn kiếm được thì có thể tăng tới vô cực. Cố vắt kiệt hiệu suất quảng cáo vượt quá giới hạn cũng giống hệt như cố *“tiết kiệm để thành tỷ phú”*. Bạn cứ ngỡ mình đang tiến bộ, nhưng thực chất sẽ chẳng bao giờ tới đích.
+Chi phí chỉ có thể ép xuống đến một mức nhất định thôi. Đến một lúc nào đó, bạn buộc phải kiếm nhiều hơn. Cứ thử nghĩ xem: kéo chi phí thu hút một khách hàng giảm đi $100 về sau sẽ tốn công gấp bội so với việc kiếm thêm $100 từ chính khách hàng ấy. Vì vậy, khi chi phí đã đủ thấp, hãy dồn lực vào mô hình kinh doanh. Chi phí tối đa chỉ giảm về được gần số `0`, còn số tiền bạn kiếm được thì có thể tăng tới vô cực. Cố vắt kiệt hiệu suất quảng cáo vượt quá giới hạn cũng giống hệt như cố *“tiết kiệm để thành tỷ phú”*. Bạn cứ ngỡ mình đang tiến bộ, nhưng thực chất sẽ chẳng bao giờ tới đích.
 
 ---
 
@@ -2838,37 +2838,37 @@ Chi phí chỉ có thể ép xuống đến một mức nhất định thôi. Đ
 
 Nhưng… nếu khách hàng chi trả nhiều hơn tổng chi phí bạn bỏ ra để thu hút **và** cung ứng dịch vụ cho họ — **ngay trong 30 ngày đầu tiên** — thì bạn có sẵn nguồn tiền để `Scale` *ngay bây giờ* và *mãi mãi*. Tôi gọi mô hình này là **`Client-Financed Acquisition`** *(Khách hàng tự tài trợ chi phí thu hút)*.
 
-Tôi chọn mốc 30 ngày vì bất kỳ doanh nghiệp nào cũng có thể sử dụng nguồn tiền không lãi suất trong 30 ngày bằng thẻ tín dụng. Nếu trong 30 ngày đầu chúng ta thu về nhiều hơn chi phí thu hút cộng chi phí cung ứng, ta trả sạch số dư thẻ tín dụng. Giờ đây ta không nợ một đồng nào mà vẫn lời ra một khách hàng mới tiếp tục sinh lãi về sau. Rồi ta cứ lặp lại vòng lặp đó. Tiền bạc không còn là nút thắt cổ chai nữa. Đây chính là chìa khóa mở khóa tăng trưởng không giới hạn. *Tôi lặp lại hình minh họa phía trên để bạn tiện đối chiếu.*
+Tôi chọn mốc 30 ngày vì bất kỳ doanh nghiệp nào cũng có thể sử dụng nguồn tiền không lãi suất trong 30 ngày bằng thẻ tín dụng. Nếu trong 30 ngày đầu chúng ta thu về nhiều hơn chi phí thu hút cộng chi phí cung ứng, chúng ta trả sạch số dư thẻ tín dụng. Giờ đây chúng ta không nợ một đồng nào mà vẫn lời ra một khách hàng mới tiếp tục sinh lãi về sau. Rồi chúng ta cứ lặp lại vòng lặp đó. Tiền bạc không còn là nút thắt cổ chai nữa. Đây chính là chìa khóa mở khóa tăng trưởng không giới hạn. *Tôi lặp lại hình minh họa phía trên để bạn tiện đối chiếu.*
 
 ![Biểu đồ minh họa lại cách tính LTGP để đối chiếu dòng tiền: $15 giá bán, $5 chi phí, $10 lợi nhuận gộp/tháng × 10 tháng = $100 LTGP](../assets/images/100m-leads/03-11-00.png)
 
 Hãy xem `Client-Financed Acquisition` vận hành thực tế như thế nào:
 
-- Giả sử ta có gói thành viên **\$15/tháng** với chi phí cung ứng **\$5**. Ta còn **\$10** lợi nhuận gộp mỗi tháng.
+- Giả sử chúng ta có gói thành viên **$15/tháng** với chi phí cung ứng **$5**. Chúng ta còn **$10** lợi nhuận gộp mỗi tháng.
   - `($15 gói thành viên) − ($5 chi phí) = $10 lợi nhuận gộp/tháng`
-- Giả sử hội viên trung bình ở lại **10 tháng**. Vậy `LTGP` là **\$100**.
+- Giả sử hội viên trung bình ở lại **10 tháng**. Vậy `LTGP` là **$100**.
   - `($10 lợi nhuận gộp/tháng) × (10 tháng) = $100 LTGP`
-- Nếu chi phí thu hút một khách là **\$30** (`CAC = $30`), ta có tỷ lệ `LTGP:CAC` là **`3.3:1`**.
+- Nếu chi phí thu hút một khách là **$30** (`CAC = $30`), chúng ta có tỷ lệ `LTGP:CAC` là **`3.3:1`**.
   - `($100 LTGP) / ($30 CAC) = 3.3 LTGP / 1 CAC → 3.3:1` → Quảng cáo có lãi. Hoan hô!
 
 ![Cách cũ (OLD WAY): Chi $30 quảng cáo, mỗi tháng chỉ thu $10 lợi nhuận gộp nên bị âm dòng tiền suốt 2 tháng trước khi hòa vốn](../assets/images/100m-leads/03-11-02.png)
 
-Khoan đã… vẫn có một rắc rối. Bạn chi \$30 tiền quảng cáo nhưng mới thu lại được có \$10. Từng tờ \$10 cứ nhỏ giọt từng tháng một, mãi *hai tháng sau* mới hòa vốn. Thật chật vật! Đừng hiểu lầm, bạn vẫn chắc chắn 100% nên làm thương vụ này. Có điều ngay lúc này ta đang dính một bài toán **dòng tiền**.
+Khoan đã… vẫn có một rắc rối. Bạn chi $30 tiền quảng cáo nhưng mới thu lại được có $10. Từng tờ $10 cứ nhỏ giọt từng tháng một, mãi *hai tháng sau* mới hòa vốn. Thật chật vật! Đừng hiểu lầm, bạn vẫn chắc chắn 100% nên làm thương vụ này. Có điều ngay lúc này chúng ta đang dính một bài toán **dòng tiền**.
 
-Đây là cách tôi xử lý nó — *tôi lập tức bán thêm cho họ ngay lập tức.*
+Đây là cách tôi xử lý nó — *tôi bán thêm ngay cho họ một món khác.*
 
 ![Cách mới (NEW WAY): Bán kèm Upsell mang về trung bình +$20 ngay tháng 0, hòa vốn lập tức ($30 thu - $30 chi = $0) và dương dòng tiền từ tháng 1](../assets/images/100m-leads/03-11-03.png)
 
-- Nếu tôi chào một gói **`Upsell` trị giá \$100** (biên lợi nhuận gộp 100%) và cứ 5 khách hàng mới thì có 1 người mua, điều đó cộng thêm **\$20 lợi nhuận gộp trung bình trên mỗi khách hàng**.
+- Nếu tôi chào một gói **`Upsell` trị giá $100** (biên lợi nhuận gộp 100%) và cứ 5 khách hàng mới thì có 1 người mua, điều đó cộng thêm **$20 lợi nhuận gộp trung bình trên mỗi khách hàng**.
   - `($100 Upsell) / (5 khách hàng) = $20 doanh thu Upsell trung bình mỗi khách`
-- Con số thu về trong 30 ngày đầu tiên (cửa sổ hòa vốn) lập tức nhảy từ **\$10 lên \$30**. Lần mua đầu mang lại \$10, còn *khoản `Upsell` trung bình cộng thêm \$20*.
+- Con số thu về trong 30 ngày đầu tiên (cửa sổ hòa vốn) lập tức nhảy từ **$10 lên $30**. Lần mua đầu mang lại $10, còn *khoản `Upsell` trung bình cộng thêm $20*.
   - `$10 + $20 = $30 lợi nhuận gộp mỗi khách trong chưa đầy 30 ngày`
-- Và vì chi phí thu hút một khách là \$30, ta **hòa vốn ngay lập tức**. Tuyệt vời!
+- Và vì chi phí thu hút một khách là $30, chúng ta **hòa vốn ngay lập tức**. Tuyệt vời!
   - `$30 CAC − $30 tiền mặt thu về trong 30 ngày = Khách hàng miễn phí!`
 
-Mọi khoản \$10/tháng chảy vào từ tháng tiếp theo trở đi hoàn toàn là “lãi ngọt”. Giờ đây, tôi có thể ung dung đi kéo khách hàng tiếp theo trong khi vẫn đều đặn thu \$10 mỗi tháng suốt chín tháng kế tiếp từ khách cũ. Đây mới là cách bạn **in tiền**. Những món bạn có thể bán kèm (`Cross-sell`) hoặc nâng cấp (`Upsell`) là vô tận.
+Mọi khoản $10/tháng chảy vào từ tháng tiếp theo trở đi hoàn toàn là “lãi ngọt”. Giờ đây, tôi có thể ung dung đi kéo khách hàng tiếp theo trong khi vẫn đều đặn thu $10 mỗi tháng suốt chín tháng kế tiếp từ khách cũ. Đây mới là cách bạn **in tiền**. Những món bạn có thể bán kèm (`Cross-sell`) hoặc nâng cấp (`Upsell`) là vô tận.
 
-Chỉ cần trang trải đủ chi phí thu hút và cung ứng khách hàng trong 30 ngày đầu, tôi thanh toán sạch dư nợ thẻ rồi lặp lại quy trình. Đó chính là bí quyết giúp tôi `Scale` mọi công ty mình sáng lập trong suốt 7 năm qua **vượt mốc \$1,000,000/tháng ngay trong 12 tháng đầu tiên mà không cần gọi một đồng vốn bên ngoài nào.** Khi bài toán hiệu suất đã được giải xong, trí sáng tạo của bạn là giới hạn duy nhất.
+Chỉ cần trang trải đủ chi phí thu hút và cung ứng khách hàng trong 30 ngày đầu, tôi thanh toán sạch dư nợ thẻ rồi lặp lại quy trình. Đó chính là bí quyết giúp tôi `Scale` mọi công ty mình sáng lập trong suốt 7 năm qua **vượt mốc $1,000,000/tháng ngay trong 12 tháng đầu tiên mà không cần gọi một đồng vốn bên ngoài nào.** Khi bài toán hiệu suất đã được giải xong, trí sáng tạo của bạn là giới hạn duy nhất.
 
 > **Điểm mấu chốt:** Hãy tìm cách để khách hàng hoàn lại vốn cho bạn ngay trong **30 ngày đầu tiên**, để bạn có thể xoay vòng tiền liên tục và thu hút thêm nhiều khách hàng mới nữa.
 
@@ -2876,7 +2876,7 @@ Chỉ cần trang trải đủ chi phí thu hút và cung ứng khách hàng tro
 
 #### **Những Bài Học Xương Máu Của Tôi Từ `Paid Ads`**
 
-1. **Đừng nhầm lẫn giữa vấn đề bán hàng (`Sales`) và vấn đề quảng cáo.** Chi phí thu hút khách hàng không chỉ đến từ quảng cáo (dù phần lớn là thế). Ví dụ: một công ty tôi đầu tư đã chi \$150,000 trong 12 tuần để chạy `Paid Ads`. Họ kéo được đúng tệp `Leads` chất lượng nhấc máy nghe gọi, nhưng khách không chốt mua. Chủ doanh nghiệp phán xanh rờn rằng quảng cáo không hiệu quả. Thực tế thì quảng cáo chạy quá ổn — thậm chí là tuyệt vời — *chỉ có khâu bán hàng của họ là dở tệ.* Ông chủ đó buông xuôi bỏ cuộc… ngay khi chỉ còn cách mỏ vàng đúng sáu tấc. Nghĩ mà ức! Sự nhầm lẫn tai hại giữa lỗi quảng cáo và lỗi bán hàng đã khiến họ đánh rơi khoảng **\$30,000,000 giá trị doanh nghiệp**. Nếu `Engaged Leads` của bạn thực sự gặp đúng vấn đề bạn giải quyết và có đủ tiền chi trả nhưng vẫn không mua, quảng cáo của bạn đang chạy ngon đấy — bạn đang có vấn đề về `Sales`.
+1. **Đừng nhầm lẫn giữa vấn đề bán hàng (`Sales`) và vấn đề quảng cáo.** Chi phí thu hút khách hàng không chỉ đến từ quảng cáo (dù phần lớn là thế). Ví dụ: một công ty tôi đầu tư đã chi $150,000 trong 12 tuần để chạy `Paid Ads`. Họ kéo được đúng tệp `Leads` chất lượng nhấc máy nghe gọi, nhưng khách không chốt mua. Chủ doanh nghiệp phán xanh rờn rằng quảng cáo không hiệu quả. Thực tế thì quảng cáo chạy quá ổn — thậm chí là tuyệt vời — *chỉ có khâu bán hàng của họ là dở tệ.* Ông chủ đó buông xuôi bỏ cuộc… ngay khi chỉ còn cách mỏ vàng đúng sáu inch (~15 cm). Nghĩ mà ức! Sự nhầm lẫn tai hại giữa lỗi quảng cáo và lỗi bán hàng đã khiến họ đánh rơi khoảng **$30,000,000 giá trị doanh nghiệp**. Nếu `Engaged Leads` của bạn thực sự gặp đúng vấn đề bạn giải quyết và có đủ tiền chi trả nhưng vẫn không mua, quảng cáo của bạn đang chạy ngon đấy — bạn đang có vấn đề về `Sales`.
 
 2. **Nội dung miễn phí hiệu quả nhất thường tạo ra mẫu `Paid Ads` đỉnh nhất.** Nhiều chiến dịch `Paid Ads` thắng đậm nhất tôi từng chạy đều xuất phát từ nội dung miễn phí. Nếu bạn đăng một nội dung miễn phí tạo ra doanh số hoặc đạt hiệu suất vượt trội, thì **chín lần trên mười** khi chạy thành quảng cáo trả phí nó cũng sẽ thắng lớn.
    - **Nội dung do người dùng tạo (`UGC` — User Generated Content):** Nếu bạn khuyến khích được khách hàng quay video đánh giá (`Testimonial`) hoặc chia sẻ trải nghiệm thật khi dùng sản phẩm, hãy đăng chúng lên. Những bài đăng miễn phí hoạt động tốt thường cũng trở thành các mẫu quảng cáo sát thủ. Thiết lập một hệ thống khuyến khích khách hàng tự đăng bài công khai là cách tôi yêu thích nhất để có nguồn ý tưởng quảng cáo đều đặn — và phần hay nhất là *bạn chẳng tốn thêm chút công sức nào*.
@@ -2887,9 +2887,9 @@ Chỉ cần trang trải đủ chi phí thu hút và cung ứng khách hàng tro
 
 #### **Đến Lượt Bạn**
 
-*Tôi có thể dạy bạn cách lên một mẫu quảng cáo trong 20 phút. Giá \$100.* Đáng tiền không? Tôi hy vọng là có. Đây là kỹ năng cực kỳ quan trọng. Mẫu quảng cáo đó có thể chưa giúp bạn kiếm ra tiền ngay, nhưng bạn sẽ học được một bài học đáng giá gấp bội \$100: **chạy quảng cáo dễ hơn bạn tưởng.** Thực tế, các nền tảng quảng cáo chi hàng tỷ đô la chỉ để làm mọi thứ đơn giản nhất có thể (vì như vậy họ mới thu được nhiều tiền từ bạn). Tất cả những gì bạn cần làm là:
+*Tôi có thể dạy bạn cách lên một mẫu quảng cáo trong 20 phút. Giá $100.* Đáng tiền không? Tôi hy vọng là có. Đây là kỹ năng cực kỳ quan trọng. Mẫu quảng cáo đó có thể chưa giúp bạn kiếm ra tiền ngay, nhưng bạn sẽ học được một bài học đáng giá gấp bội $100: **chạy quảng cáo dễ hơn bạn tưởng.** Thực tế, các nền tảng quảng cáo chi hàng tỷ đô la chỉ để làm mọi thứ đơn giản nhất có thể (vì như vậy họ mới thu được nhiều tiền từ bạn). Tất cả những gì bạn cần làm là:
 
-Gõ tìm kiếm: *“CÁCH ĐẶT QUẢNG CÁO TRÊN [TÊN NỀN TẢNG]”*. Rồi tự chạy một mẫu quảng cáo với ngân sách \$100. Đừng đi tới bước cuối rồi lại chùn chân. Cứ chi cái số tiền đó đi. Giật phăng miếng băng cá nhân ra. Ngay khoảnh khắc ấy, bạn không còn là khán giả đứng ngoài lề nữa — bạn đã chính thức bước vào cuộc chơi.
+Gõ tìm kiếm: *“CÁCH ĐẶT QUẢNG CÁO TRÊN [TÊN NỀN TẢNG]”*. Rồi tự chạy một mẫu quảng cáo với ngân sách $100. Đừng đi tới bước cuối rồi lại chùn chân. Cứ chi cái số tiền đó đi. Giật phăng miếng băng cá nhân ra. Ngay khoảnh khắc ấy, bạn không còn là khán giả đứng ngoài lề nữa — bạn đã chính thức bước vào cuộc chơi.
 
 Khi đã ghép đủ tất cả những mảnh ghép này, hãy bấm nút triển khai. Bắt đầu với số tiền bạn sẵn sàng chấp nhận mất mỗi tháng. Hãy chuẩn bị sẵn tâm lý là sẽ mất khoản tiền đó. Lúc đầu bạn chưa *kiếm tiền*, bạn đang *học bài*.
 
@@ -2920,7 +2920,7 @@ Quảng cáo trả phí là con đường nhanh nhất để mở rộng quy mô
 
 Tôi khuyên bạn nên làm `Paid Ads` **ở bước cuối cùng** vì hai lý do: thứ nhất, mọi kỹ năng từ ba phương pháp kia đều chuyển hóa trực tiếp sang đây; thứ hai, `Paid Ads` tốn tiền — số tiền mà bạn sẽ tích lũy được nếu bắt đầu bằng ba phương pháp đầu tiên trước. Hãy rèn kỹ năng và kiếm tiền từ ba phương pháp đó trước để đường cong học tập khi bước sang `Paid Ads` là ngắn nhất.
 
-Và một khi mọi thứ đã vào guồng, chúng ta sẽ **`Scale`**. Hãy xác định tinh thần sẽ thua nhiều lần hơn thắng. Nhưng hễ vớ được mẫu chiến thắng, ta sẽ `Scale` nó tới bến. Đó chính là cách chúng ta chơi cuộc chơi này.
+Và một khi mọi thứ đã vào guồng, chúng ta sẽ **`Scale`**. Hãy xác định tinh thần sẽ thua nhiều lần hơn thắng. Nhưng hễ vớ được mẫu chiến thắng, chúng ta sẽ `Scale` nó tới bến. Đó chính là cách chúng ta chơi cuộc chơi này.
 
 `Paid Ads` là phương pháp cuối cùng trong **Bộ tứ cốt lõi (`Core Four`)** giúp một cá nhân tự mình lan tỏa sản phẩm tới thị trường. Nhưng trước khi bước sang nửa sau cuốn sách, tôi muốn chỉ cho bạn cách đẩy cả bốn chiến lược này lên trạng thái *“tăng lực cực đại”* (*on steroids*).
 
@@ -2944,11 +2944,11 @@ Chủ doanh nghiệp đầu tiên lên tiếng: *“Tôi cứ có cảm giác m�
 
 *“Doanh thu của anh đang là bao nhiêu?”* — tôi hỏi.
 
-*“\$2,000,000 một năm.”*
+*“$2,000,000 một năm.”*
 
 *“Và anh chi bao nhiêu cho quảng cáo?”*
 
-*“Khoảng \$30,000 một tháng trên Facebook.”*
+*“Khoảng $30,000 một tháng trên Facebook.”*
 
 *“Tỷ lệ chuyển đổi từ lúc nhấp chuột tới khi chốt đơn là bao nhiêu?”*
 
@@ -2970,9 +2970,9 @@ Chủ doanh nghiệp đầu tiên lên tiếng: *“Tôi cứ có cảm giác m�
 
 *“Không.”*
 
-*“Vậy \$30,000 anh chi trên **một** nền tảng duy nhất, cho một doanh nghiệp \$2,000,000, đã đủ làm bão hòa cả ngành chỉnh xương trị giá \$15.1 tỷ rồi sao? Nghe có hợp lý không?”*
+*“Vậy $30,000 anh chi trên **một** nền tảng duy nhất, cho một doanh nghiệp $2,000,000, đã đủ làm bão hòa cả ngành chỉnh xương trị giá $15.1 tỷ rồi sao? Nghe có hợp lý không?”*
 
-Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã chen vào: *“Nếu điều này giúp ích cho anh — tôi cũng làm trong ngách bác sĩ chỉnh xương đây, và tuần trước tôi vừa chi \$30,000 tiền quảng cáo trên tận **bốn** nền tảng…”*
+Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã chen vào: *“Nếu điều này giúp ích cho anh — tôi cũng làm trong ngách bác sĩ chỉnh xương đây, và tuần trước tôi vừa chi $30,000 tiền quảng cáo trên tận **bốn** nền tảng…”*
 
 *“Anh còn thấy ngách của mình bão hòa nữa không?”* — tôi hỏi.
 
@@ -2980,7 +2980,7 @@ Anh ta chưa kịp trả lời thì một chủ doanh nghiệp thứ hai đã ch
 
 #### **Anh Ta Đã Ngộ Ra.**
 
-Tôi có những cuộc trò chuyện y hệt thế này mỗi ngày với các doanh nhân muốn bứt phá. Thông thường, họ đã tìm được cách kiếm đủ khách hàng từ **một nền tảng** để chạm mốc doanh thu **\$1,000,000 – \$3,000,000 mỗi năm**. Doanh thu vẫn chưa hoàn toàn ổn định, lúc lên lúc xuống. Nhưng họ đã nắm được “đại ý” việc cần làm và nếm chút thành công ban đầu. Chính tại thời điểm đó, họ đâm vào bức tường và đinh ninh mình chẳng thể kiếm thêm tiền được nữa. Họ mặc định mình đã “vắt cạn” thị trường. Tôi không đùa đâu. Tôi từng nói chuyện với một doanh nhân khác kiếm khoảng \$3,000,000/năm trong ngành giảm cân. Anh ta lo nếu tăng ngân sách vượt quá \$40,000/tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung: nền tảng ấy có hơn **1 tỷ người dùng hoạt động mỗi ngày**. Và anh ta đang bán sản phẩm giảm cân… tại Mỹ… một thị trường trị giá **\$60 tỷ**. Thật ngớ ngẩn.
+Tôi có những cuộc trò chuyện y hệt thế này mỗi ngày với các doanh nhân muốn bứt phá. Thông thường, họ đã tìm được cách kiếm đủ khách hàng từ **một nền tảng** để chạm mốc doanh thu **$1,000,000 – $3,000,000 mỗi năm**. Doanh thu vẫn chưa hoàn toàn ổn định, lúc lên lúc xuống. Nhưng họ đã nắm được “đại ý” việc cần làm và nếm chút thành công ban đầu. Chính tại thời điểm đó, họ đâm vào bức tường và đinh ninh mình chẳng thể kiếm thêm tiền được nữa. Họ mặc định mình đã “vắt cạn” thị trường. Tôi không đùa đâu. Tôi từng nói chuyện với một doanh nhân khác kiếm khoảng $3,000,000/năm trong ngành giảm cân. Anh ta lo nếu tăng ngân sách vượt quá $40,000/tháng sẽ làm bão hòa nền tảng quảng cáo đó. Để bạn dễ hình dung: nền tảng ấy có hơn **1 tỷ người dùng hoạt động mỗi ngày**. Và anh ta đang bán sản phẩm giảm cân… tại Mỹ… một thị trường trị giá **$60 tỷ**. Thật ngớ ngẩn.
 
 Ngoài kia còn nhiều `Leads` hơn bất cứ điều gì bạn có thể tưởng tượng. Tôi đã dùng đi dùng lại một khung tư duy để mở khóa những nguồn `Leads` đó — và giờ đến lượt bạn.
 
@@ -3054,13 +3054,13 @@ Làm *tốt hơn* giúp bạn thu về nhiều `Leads` hơn với cùng một l�
 
 Mọi hành động một `Lead` thực hiện trước khi trở thành khách hàng đều là một điểm “rơi rụng” tiềm năng (`drop-off point`). Vì thế, **tôi dồn lực thử nghiệm nhiều nhất ở bước nào có nhiều `Leads` rơi rụng nhất.** Tôi gọi đó là **“nút thắt cổ chai” (`constraints`)**. Đây là nơi một cải tiến nhỏ nhất mang lại cú nhảy vọt kết quả lớn nhất — nơi chúng ta tối ưu đồng tiền hiệu quả nhất. Ví dụ, nếu phễu của bạn có 3 bước:
 
-- `30%` Đăng ký để lại thông tin (`Optin`)
+- `30%` Đăng ký để lại thông tin (`Opt-in`)
 - `5%` Nộp đơn đăng ký tư vấn (`Apply`) ← ***Đây là nút thắt cổ chai** vì có tỷ lệ rơi rụng lớn nhất.*
 - `50%` Đặt lịch hẹn (`Schedule`)
 
 Giờ tạm quên nút thắt đi một lát, hãy tưởng tượng chúng ta cải thiện riêng lẻ từng bước thêm `+5%`:
 
-- `30% → 35%` (`Optin`) = tăng **`16%`** lượng `Leads` (`1.16x`)
+- `30% → 35%` (`Opt-in`) = tăng **`16%`** lượng `Leads` (`1.16x`)
 - `5% → 10%` (`Apply`) = tăng **`100%`** lượng `Leads` (`2x`)
 - `50% → 55%` (`Schedule`) = tăng **`10%`** lượng `Leads` (`1.1x`)
 
@@ -3089,7 +3089,7 @@ Bạn tiếp tục đầu tư nỗ lực để làm mọi thứ tốt hơn. Như
 
 > **Mẹo chuyên gia (`Pro Tip`): *Tốt Hơn, Nhiều Hơn, Mới Hơn* (`Better, More, New`)**
 >
-> Khi tư vấn cho các doanh nghiệp có **lợi nhuận dưới \$1,000,000/năm**, tôi thường khuyên họ làm **`More`** trước — vì họ chưa có đủ sản lượng đầu vào để sự thay đổi vài phần trăm tạo ra khác biệt lớn. Nhưng một khi bạn đã vượt mốc **\$1,000,000 lợi nhuận mỗi năm**, việc tối ưu cho **`Better`** lại trở thành nước đi chi phí thấp nhất, lợi nhuận cao nhất. Vì thế, khi doanh nghiệp đã đủ lớn, tôi đảo ngược thứ tự từ *“Nhiều hơn, Tốt hơn, Mới hơn”* sang ***“Tốt hơn, Nhiều hơn, Mới hơn.”***
+> Khi tư vấn cho các doanh nghiệp có **lợi nhuận dưới $1,000,000/năm**, tôi thường khuyên họ làm **`More`** trước — vì họ chưa có đủ sản lượng đầu vào để sự thay đổi vài phần trăm tạo ra khác biệt lớn. Nhưng một khi bạn đã vượt mốc **$1,000,000 lợi nhuận mỗi năm**, việc tối ưu cho **`Better`** lại trở thành nước đi chi phí thấp nhất, lợi nhuận cao nhất. Vì thế, khi doanh nghiệp đã đủ lớn, tôi đảo ngược thứ tự từ *“Nhiều hơn, Tốt hơn, Mới hơn”* sang ***“Tốt hơn, Nhiều hơn, Mới hơn.”***
 
 ---
 
@@ -3298,7 +3298,7 @@ Tôi nheo mắt nhìn kỹ hơn. Một chi tiết còn đáng giật mình hơn 
 
 *“Ơ… ừm… sao anh?”*
 
-*“Tin buồn là quảng cáo bị tắt từ hai tuần trước rồi, nên doanh số mới tụt. Còn tin vui là sản phẩm của mình tốt tới mức **chỉ riêng truyền miệng (`word of mouth`) thôi mà mỗi tuần mình vẫn thu về \$500,000!**”*
+*“Tin buồn là quảng cáo bị tắt từ hai tuần trước rồi, nên doanh số mới tụt. Còn tin vui là sản phẩm của mình tốt tới mức **chỉ riêng truyền miệng (`word of mouth`) thôi mà mỗi tuần mình vẫn thu về $500,000!**”*
 
 *“Anh bỏ quên quảng cáo suốt hai tuần liền á!?”* — Mặt cô ấy hiện nguyên dòng chữ *anh đúng là hết thuốc chữa.*
 
@@ -3312,7 +3312,7 @@ Hai năm đó thật điên rồ. Số tiền chúng tôi kiếm được lớn 
 
 ![Hình ảnh hơn 700 chủ phòng gym mặc áo thun đen Gym Lord và dán râu giả chụp cùng Alex và Leila Hormozi](../assets/images/100m-leads/04-13-01.png)
 
-Tôi đứng trên sân khấu nhìn xuống hơn 700 chủ phòng gym. Ai nấy đều đã trả \$42,000 để có mặt ở đây. Tất cả mặc áo thun đen *“Gym Lord”* và dán bộ râu giả. Điên. Rồ. Thật. Sự.
+Tôi đứng trên sân khấu nhìn xuống hơn 700 chủ phòng gym. Ai nấy đều đã trả $42,000 để có mặt ở đây. Tất cả mặc áo thun đen *“Gym Lord”* và dán bộ râu giả. Điên. Rồ. Thật. Sự.
 
 Đang giữa bài thuyết trình về cách dịch vụ xuất sắc tạo ra `Leads` qua truyền miệng, trong đầu tôi vẫn cứ lăn tăn không biết đống tiền kiếm được suốt hai tuần tắt quảng cáo kia có phải ăn may không. Tự tin lấy lại nhịp, tôi dừng slide. *Kiểm chứng ngay thôi:*
 
@@ -3326,7 +3326,7 @@ Rồi… vài chủ phòng gym giơ tay. *Không đẹp lắm, nhưng vẫn đ�
 
 ---
 
-Tôi biết bạn không ngồi cạnh khi Leila và tôi nhận ra mình kiếm \$500,000+/tuần chỉ nhờ truyền miệng. Bạn cũng không đứng đó chứng kiến doanh số \$30,000,000 đến từ lời giới thiệu. Lần đầu tiên tôi nhận ra sức mạnh của `Referrals` — *nó xảy ra hoàn toàn tình cờ.* Thấy nguồn lợi khổng lồ ấy, tôi mổ xẻ xem mình đã làm đúng những gì để **chủ động tái tạo lại nó có chủ đích**. Muốn truyền lại năng lực đó cho bạn, tôi phải truyền luôn niềm tin đã tạo nên nó. Chính những trải nghiệm ấy đã nhào nặn nên niềm tin của tôi. *Đó là lý do tôi kể cho bạn nghe.*
+Tôi biết bạn không ngồi cạnh khi Leila và tôi nhận ra mình kiếm $500,000+/tuần chỉ nhờ truyền miệng. Bạn cũng không đứng đó chứng kiến doanh số $30,000,000 đến từ lời giới thiệu. Lần đầu tiên tôi nhận ra sức mạnh của `Referrals` — *nó xảy ra hoàn toàn tình cờ.* Thấy nguồn lợi khổng lồ ấy, tôi mổ xẻ xem mình đã làm đúng những gì để **chủ động tái tạo lại nó có chủ đích**. Muốn truyền lại năng lực đó cho bạn, tôi phải truyền luôn niềm tin đã tạo nên nó. Chính những trải nghiệm ấy đã nhào nặn nên niềm tin của tôi. *Đó là lý do tôi kể cho bạn nghe.*
 
 Người ta sao chép `Offer`, quảng cáo, `Lead Magnet` của chúng tôi. Họ chép y nguyên trang đích, email, kịch bản chốt sale. Họ chép sạch mọi thứ — nhưng kết quả chẳng tới đâu. Họ tưởng tất cả nằm ở “quảng cáo”, cũng đúng thôi. Nhưng **hình thức quảng cáo đỉnh nhất chính là một khách hàng hạnh phúc.** Một sản phẩm tuyệt vời sẽ biến mọi khách hàng thành một `Lead Getter`.
 
@@ -3351,7 +3351,7 @@ Một lượt `Referral` diễn ra khi ai đó (người giới thiệu) gửi m
 
 ![Biểu đồ Referrals = Tăng trưởng theo hàm mũ: 1 → 3 → 9 → 27 → ∞](../assets/images/100m-leads/04-13-03.png)
 
-Số lượng `Engaged Leads` bạn kiếm được từ Bộ tứ cốt lõi phụ thuộc vào *khối lượng* bạn làm — quan hệ tuyến tính khá rõ. Bạn làm 100 lượt tiếp cận thì ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Chi \$100 quảng cáo ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Nhưng với truyền miệng, ta còn làm tốt hơn nữa: một khách kéo hai. Hai kéo bốn. Bốn kéo tám. Cứ thế nhân lên. Nó không đi theo đường thẳng, nó **bùng nổ theo hàm mũ**.
+Số lượng `Engaged Leads` bạn kiếm được từ Bộ tứ cốt lõi phụ thuộc vào *khối lượng* bạn làm — quan hệ tuyến tính khá rõ. Bạn làm 100 lượt tiếp cận thì ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Chi $100 quảng cáo ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Nhưng với truyền miệng, ta còn làm tốt hơn nữa: một khách kéo hai. Hai kéo bốn. Bốn kéo tám. Cứ thế nhân lên. Nó không đi theo đường thẳng, nó **bùng nổ theo hàm mũ**.
 
 *Không có gì `Scale` khủng bằng truyền miệng.* Muốn biết tại sao ít người làm được không? Vì họ **mất khách nhanh hơn tốc độ có khách mới**. Nhìn vào phương trình tăng trưởng `Referral`:
 
@@ -3526,17 +3526,17 @@ Tôi đã thử *rất nhiều* chiến lược `Referral`. Đa số thất bạ
 
 ![Giao diện chương trình giới thiệu viral của Dropbox: Tặng thêm dung lượng miễn phí lên tới 16 GB cho cả người mời lẫn người được mời](../assets/images/100m-leads/04-13-14.png)
 
-- **`Case Study #2` — PayPal:** Tặng \$10 tiền tín dụng cho cả khách hàng *lẫn* bạn bè họ mời. Trong 2 năm họ chạm mốc `1,000,000` người dùng; 6 năm sau đạt `100,000,000` người dùng — và tới giờ vẫn còn dùng.
+- **`Case Study #2` — PayPal:** Tặng $10 tiền tín dụng cho cả khách hàng *lẫn* bạn bè họ mời. Trong 2 năm họ chạm mốc `1,000,000` người dùng; 6 năm sau đạt `100,000,000` người dùng — và tới giờ vẫn còn dùng.
 
 #### **Bảy Cách *Xin* Lời Giới Thiệu (`Seven Ways To Ask For Referrals`)**
 
 Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đãi*, *phần thưởng là gì*, và *cách mở lời*. Dưới đây là bảy tổ hợp hiệu quả nhất với tôi:
 
 1. **Ưu đãi một chiều (`One-Sided Referral Benefit`):** Tôi thà trả tiền cho khách hàng còn hơn nộp cho nền tảng quảng cáo. Trả đúng mức `CAC` trung bình cho người giới thiệu *hoặc* người bạn.
-   - *Ví dụ:* Giả sử `CAC = $200`. Nhờ khách hiện tại giới thiệu nhóm ba bên trực tiếp (cuộc gọi, SMS hoặc email) — không chỉ đưa tên và số điện thoại. Làm ngay lúc mới mua. Khi bạn họ đăng ký, viết séc `\$200` cho người giới thiệu **HOẶC** giảm ngay `\$200` cho người bạn. Cách này cực hợp với các cặp vợ chồng (luôn hỏi tới vợ/chồng và tặng chiết khấu hộ gia đình).
+   - *Ví dụ:* Giả sử `CAC = $200`. Nhờ khách hiện tại giới thiệu nhóm ba bên trực tiếp (cuộc gọi, SMS hoặc email) — không chỉ đưa tên và số điện thoại. Làm ngay lúc mới mua. Khi bạn họ đăng ký, viết séc `$200` cho người giới thiệu **HOẶC** giảm ngay `$200` cho người bạn. Cách này cực hợp với các cặp vợ chồng (luôn hỏi tới vợ/chồng và tặng chiết khấu hộ gia đình).
 
 2. **Ưu đãi hai chiều (`Two-Sided Referral Benefits`):** Chính là cách Dropbox và PayPal dùng. Chia `CAC` cho cả hai bên: một nửa cho người giới thiệu (tiền mặt hoặc tín dụng), một nửa cho người bạn (giảm giá). Cả hai cùng hưởng lợi!
-   - *Ví dụ:* Bán gói `\$500`, `CAC = $200`. Mỗi người bạn được mời, khách nhận `\$100` tiền mặt và người bạn được giảm `\$100` khi đăng ký (tối đa 3 người bạn). Cực kỳ hiệu quả với doanh nghiệp địa phương của tôi.
+   - *Ví dụ:* Bán gói `$500`, `CAC = $200`. Mỗi người bạn được mời, khách nhận `$100` tiền mặt và người bạn được giảm `$100` khi đăng ký (tối đa 3 người bạn). Cực kỳ hiệu quả với doanh nghiệp địa phương của tôi.
 
 > **Mẹo chuyên gia (`Pro Tip`): Chạy Quảng Cáo Trả Phí Hoàn Toàn Miễn Phí (`Run Your Paid Ads For Free`)**
 >
@@ -3548,11 +3548,11 @@ Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đã
 
 > **Mẹo chuyên gia (`Pro Tip`): Đừng Hỏi “Có Không”, Hãy Hỏi “Là Ai” (`Not “If” But “Who”`)**
 >
-> Một khi người đó đã là khách hàng, hãy mở lời trực tiếp hơn. **Đừng hỏi *LIỆU* họ có quen ai không — hãy hỏi *HỌ* quen ai.**
+> Một khi người đó đã là khách hàng, hãy mở lời trực tiếp hơn. **Đừng hỏi *LIỆU* họ có quen ai không — hãy hỏi họ quen *AI*.**
 
-4. **Dùng lời giới thiệu làm con bài đàm phán (`Negotiation Chip`):** Nếu khách muốn trả `\$400` thay vì giá niêm yết `\$500`, hãy giảm giá **đổi lại** một tin nhắn giới thiệu ba bên tới 3 người bạn. Bạn hoàn toàn hợp đạo đức khi tính giá khác vì đã thay đổi điều khoản giao dịch.
-   - *Ví dụ:* *“Tôi không giảm dưới \$500 được, nhưng nếu bây giờ bạn nhắn nhóm giới thiệu tôi với vài người bạn, tôi sẵn sàng xóa ngay khoản phí khởi tạo đó.”*
-   - *Nếu khách trả đủ giá phát hiện ra:* *“Đúng rồi — Stacy được giảm \$100 vì chị ấy giới thiệu 3 người bạn. Tôi rất vui lòng tặng bạn \$100 nếu bạn giới thiệu 3 người. Bạn đang nghĩ tới ai nào?”* (Đôi bên cùng có lợi!)
+4. **Dùng lời giới thiệu làm con bài đàm phán (`Negotiation Chip`):** Nếu khách muốn trả `$400` thay vì giá niêm yết `$500`, hãy giảm giá **đổi lại** một tin nhắn giới thiệu ba bên tới 3 người bạn. Bạn hoàn toàn hợp đạo đức khi tính giá khác vì đã thay đổi điều khoản giao dịch.
+   - *Ví dụ:* *“Tôi không giảm dưới $500 được, nhưng nếu bây giờ bạn nhắn nhóm giới thiệu tôi với vài người bạn, tôi sẵn sàng xóa ngay khoản phí khởi tạo đó.”*
+   - *Nếu khách trả đủ giá phát hiện ra:* *“Đúng rồi — Stacy được giảm $100 vì chị ấy giới thiệu 3 người bạn. Tôi rất vui lòng tặng bạn $100 nếu bạn giới thiệu 3 người. Bạn đang nghĩ tới ai nào?”* (Đôi bên cùng có lợi!)
 
 5. **Sự kiện giới thiệu (`Referral Events`):** Kéo dài 1–4 tuần, trao điểm, tiền mặt, tín dụng hoặc đơn giản là sự vinh danh cho người rủ thêm bạn. Hãy dùng số liệu chứng minh lợi ích thiết thực khi làm cùng người khác. Các tên chương trình tôi hay dùng:
    - *“Dắt-bạn-cùng-tham-gia” (`Bring-a-friend`)*
@@ -3568,7 +3568,7 @@ Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đã
 
 Đây là cách kết hợp các chiến thuật trên thành một chương trình giới thiệu sát thủ:
 
-Tặng mỗi khách hàng một **thẻ quà tặng trị giá bằng `1/3` giá chương trình**, ghi hạn dùng trong **7–14 ngày** để ép họ hành động ngay. Thay vì nói *“tham gia đi được giảm \$2,000”*, họ sẽ nói: *“Tôi có thẻ quà tặng \$2,000 này, bạn lấy không? Để không thì phí lắm.”* Vị thế của người giới thiệu tăng vọt, và món quà trông lớn hơn hẳn! Bạn vẫn kết hợp nhắn nhóm ba bên kèm ảnh chụp thẻ quà tặng *có viết sẵn tên người bạn* để tăng tính cá nhân hóa *(nháy mắt)*.
+Tặng mỗi khách hàng một **thẻ quà tặng trị giá bằng `1/3` giá chương trình**, ghi hạn dùng trong **7–14 ngày** để ép họ hành động ngay. Thay vì nói *“tham gia đi được giảm $2,000”*, họ sẽ nói: *“Tôi có thẻ quà tặng $2,000 này, bạn lấy không? Để không thì phí lắm.”* Vị thế của người giới thiệu tăng vọt, và món quà trông lớn hơn hẳn! Bạn vẫn kết hợp nhắn nhóm ba bên kèm ảnh chụp thẻ quà tặng *có viết sẵn tên người bạn* để tăng tính cá nhân hóa *(nháy mắt)*.
 
 *Tái bút:* Bạn thậm chí có thể **bán thẻ quà tặng đó với giá giảm `90%`** làm quà mua tặng (chỉ dành cho bạn bè của khách hàng). Người giới thiệu trông như vừa tặng món quà cực đắt, còn bạn thì được trả tiền để có khách hàng mới!
 
@@ -4135,13 +4135,13 @@ Bài toán lớn nhất thứ nhất là kéo họ tham gia; thứ hai là **gi�
 - **Bậc 2 (`50% CAC = $20`):** Khi họ **kích hoạt (`activate`)** — hoàn thành chứng nhận, đăng đủ bài, làm xong chiến dịch ra mắt…
 - **Bậc 3 (`100% CAC = $40`):** Khi họ **duy trì hiệu suất** — ví dụ giữ đều 5 khách hàng đăng ký gói tháng.
 
-Cách này tạo hiệu ứng phụ siêu lời: **mức chi trả trung bình luôn thấp hơn `CAC` tối đa.** Giả sử `20%` doanh số từ Bậc 1, `20%` từ Bậc 2 và `60%` từ Bậc 3 → mức chi trả bình quân chỉ **`$30`** thay vì `$40`, kéo **`LTGP:CAC` từ `3:1` nhảy lên `4:1`!** Cắt `33%` chi phí tiếp thị thường biến thẳng thành thêm **`10%–20%` lợi nhuận ròng** cuối năm. Phần dư ra bạn dùng làm giải thưởng cuộc thi, quảng cáo tuyển thêm `Affiliate` — hoặc bỏ túi luôn.
+Cách này tạo hiệu ứng phụ siêu lời: **mức chi trả trung bình luôn thấp hơn `CAC` tối đa.** Giả sử `20%` doanh số từ Bậc 1, `20%` từ Bậc 2 và `60%` từ Bậc 3 → mức chi trả bình quân chỉ **`$30`** thay vì `$40`, kéo **`LTGP:CAC` từ `3:1` nhảy lên `4:1`!** Cắt `25%` chi phí tiếp thị *(sách gốc ghi `33%`)* thường biến thẳng thành thêm **`10%–20%` lợi nhuận ròng** cuối năm. Phần dư ra bạn dùng làm giải thưởng cuộc thi, quảng cáo tuyển thêm `Affiliate` — hoặc bỏ túi luôn.
 
-> **Mẹo chuyên gia (`Pro Tip`): Trả Thưởng Bằng Sản Phẩm Nếu Có Thể — *“Bán 3 Tặng 1”***
+> **Mẹo chuyên gia (`Pro Tip`): Trả Thưởng Bằng Sản Phẩm Nếu Có Thể — *“Bán 3 Được Miễn Phí”***
 >
 > Ai cũng thích đồ miễn phí — thậm chí còn coi trọng nó *hơn* số tiền vốn bỏ ra để mua nó. Trả thưởng bằng sản phẩm là cách rẻ mà cực hiệu quả: họ định giá theo **giá bán lẻ**, còn bạn chỉ tốn **giá vốn**! Một pha chênh lệch giá trị tuyệt đẹp.
 >
-> Ở bậc thấp, bạn thậm chí có thể thưởng hoàn toàn bằng sản phẩm (ví dụ làm spa: tặng suất massage miễn phí thường hấp dẫn hơn viết séc `$30` giá vốn — chỉ khi họ gửi số lượng rất lớn mới đổi sang tiền mặt). Tại **`Prestige Labs`**, ai bán trên 3 gói/tháng sẽ được tặng miễn phí một combo trị giá `$200` tự chọn — biến mọi `Affiliate` thành “vận động viên được tài trợ” trọn đời! Tôi gọi đó là ***“Bán 3 được miễn phí.”***
+> Ở bậc thấp, bạn thậm chí có thể thưởng hoàn toàn bằng sản phẩm (ví dụ làm spa: tặng suất massage miễn phí thường hấp dẫn hơn viết séc `$30` giá vốn — chỉ khi họ gửi số lượng rất lớn mới đổi sang tiền mặt). Tại **`Prestige Labs`**, ai bán từ `3` gói/tháng trở lên sẽ được tặng miễn phí một combo trị giá `$200` tự chọn — biến mọi `Affiliate` thành “vận động viên được tài trợ” trọn đời! Tôi gọi đó là ***“Bán 3 được miễn phí.”***
 
 > **Bước hành động (`Action Step`):** Xác định rõ trả tiền cho hành động nào để lên kế hoạch chi trả bao nhiêu, bằng gì và tần suất ra sao.
 
@@ -4179,7 +4179,10 @@ Chiến lược để *bắt đầu* khác với chiến lược để *duy trì
 
 ![Tích hợp #1: Đối tác tặng miễn phí Lead Magnet của bạn kèm Core Offer của họ, sau đó bạn Upsell Core Offer](../assets/images/100m-leads/04-16-12.png)
 
-- **1) `Affiliate` tặng miễn phí `Lead Magnet` của bạn khi khách mua hàng của họ.** Giúp `Offer` của đối tác giá trị hơn mà chẳng tốn thêm xu nào (mẫu thử/dùng thử miễn phí, buổi đánh giá lộ vấn đề, hoặc tặng miễn phí bước 1 trong quy trình nhiều bước).
+- **1) `Affiliate` tặng miễn phí `Lead Magnet` của bạn khi khách mua hàng của họ.** Giúp `Offer` của đối tác giá trị hơn mà chẳng tốn thêm xu nào. Những `Lead Magnet` hiệu quả nhất thường thuộc ba dạng:
+  - *Mẫu thử / dùng thử (`Samples & Trials`):* Giả sử bạn bán dịch vụ massage và hợp tác với phòng tập cá nhân (`personal training studio`) ngay bên cạnh. Mọi khách mua gói tập cá nhân ở đó sẽ được tặng miễn phí một buổi massage của bạn. Phòng tập có `Offer` mạnh hơn để bán giá cao hơn, còn bạn có thêm `Leads` massage — cả hai cùng thắng!
+  - *Lộ rõ vấn đề (`Reveal a Problem`):* Thay vì tặng massage miễn phí, bạn tặng buổi đánh giá tư thế miễn phí hoặc giảm giá kèm mỗi gói tập họ bán ra. Sau khi đánh giá xong, bạn đưa ra `Offer` để giải quyết vấn đề vừa phát hiện.
+  - *Một bước trong quy trình nhiều bước (`One Step in a Multi-Step Process`):* Giả sử bạn có liệu trình 3 bước gồm massage, giãn cơ và chỉnh khớp. Đối tác tặng miễn phí bước 1; khách nhận đủ giá trị sẽ ngại bỏ lỡ các bước còn lại và dễ mua tiếp từ bạn.
   - *Tôi từng làm:* Các phòng gym đối tác tặng miễn phí một buổi tư vấn dinh dưỡng cho mỗi hội viên mới; trong buổi đó chúng tôi `Upsell` sản phẩm của mình. Cả hai cùng thắng!
 
 > **Mẹo chuyên gia (`Pro Tip`): `Lead Magnet` Dán Nhãn Trắng (`White Label Lead Magnets`)**
@@ -4189,11 +4192,13 @@ Chiến lược để *bắt đầu* khác với chiến lược để *duy trì
 ![Tích hợp #2: Đối tác bán Core Offer của họ rồi Upsell Lead Magnet của bạn, sau đó bạn Upsell Core Offer của mình](../assets/images/100m-leads/04-16-13.png)
 
 - **2) `Affiliate` trực tiếp bán `Lead Magnet` của bạn** *(sách, sự kiện, buổi tư vấn, dùng thử…).* Nếu bạn để họ giữ **`100%` tiền bán `Lead Magnet`** do bạn đứng ra thực hiện, đó là lợi nhuận ròng không tốn công với họ — họ sẽ gửi `Leads` cho bạn tới tấp! Bạn kiếm tiền nhờ `Upsell` `Offer` chính và khỏi phải chia phần đó.
+  - *Ví dụ:* Đối tác bán lại đúng những thứ bạn tặng miễn phí ở bước trên: bán buổi massage với giá ưu đãi, bán buổi đánh giá (làm 1-1 hoặc theo nhóm như workshop), hoặc bán bước 1 trong liệu trình nhiều bước của bạn.
   - *Tôi từng làm:* Các phòng gym bán buổi tư vấn dinh dưỡng của chúng tôi giá `$99–$199` và giữ trọn số tiền; sau đó chúng tôi `Upsell` thực phẩm bổ sung trong buổi tư vấn.
 
 ![Tích hợp #3: Đối tác bán thẳng Core Offer của bạn như một phần trong Core Offer của họ rồi chia doanh thu, bạn Upsell thêm các sản phẩm sau](../assets/images/100m-leads/04-16-14.png)
 
 - **3) `Affiliate` bán trực tiếp `Core Offer` của bạn** và chia tiền *(chia khoản đầu, chia trong một thời hạn, hoặc **chia trọn đời** — tôi thích chia trọn đời và không bao giờ áp trần để họ luôn giữ động lực chăm khách)*. Họ nhận tỷ lệ `LTGP` cao hơn nhưng bạn chỉ việc cung ứng dịch vụ.
+  - *Ví dụ:* Họ bán trọn gói liệu trình massage, bán toàn bộ chương trình/dịch vụ của bạn, hoặc gộp dịch vụ của họ với dịch vụ trả phí của bạn để bán mức giá cao hơn nữa.
   - *Tôi từng làm:* Dạy phòng gym tư vấn dinh dưỡng với sản phẩm dán nhãn trắng rồi `Upsell` thực phẩm bổ sung thẳng cho hội viên, chia đôi doanh thu.
 
 Sau khi thử nghiệm, chúng tôi duy trì Chiến lược 1 (mỗi năm 2 lần làm sự kiện lớn) và Chiến lược 3 chạy liên tục — trong khi nhiều công ty trong danh mục dùng Chiến lược 2.
@@ -4317,7 +4322,7 @@ Email phản hồi tới ngay sau đó:
 
 *“Không, đây là khoản phí riêng. Sự kiện hai ngày, giới hạn 10 người tại một khu nghỉ dưỡng biệt lập.”*
 
-*“Không có bao gồm rồi,”* tôi bảo.
+*“Không bao gồm đâu,”* tôi đáp.
 
 *“Hừm. Mình kham nổi tiền đi không?”* *Đau thật.*
 
@@ -4325,7 +4330,7 @@ Email phản hồi tới ngay sau đó:
 
 *10 ngày, một chuyến bay dài và một chặng lái xe ngắn sau đó…*
 
-Chúng tôi đã có mặt. Buổi họp mặt của “những đứa trẻ ngầu lòi”. Tôi chỉ mang đúng một mục tiêu: trao đi nhiều giá trị nhất có thể cho mọi người trong phòng. Nhưng ngay giây phút bước qua cửa, tôi biết mình lệch hẳn đẳng cấp. Tôi nhận ra gần như tất cả họ — toàn những cái tên nổi đình nổi đám trong giới quảng cáo.
+Chúng tôi đã có mặt. Buổi họp mặt của “hội dân chơi đỉnh cao”. Tôi chỉ mang đúng một mục tiêu: trao đi nhiều giá trị nhất có thể cho mọi người trong phòng. Nhưng ngay giây phút bước qua cửa, tôi biết mình lệch hẳn đẳng cấp. Tôi nhận ra gần như tất cả họ — toàn những cái tên nổi đình nổi đám trong giới quảng cáo.
 
 Họ diễn thuyết trên những sân khấu lớn, ký tặng người hâm mộ, kiếm hàng triệu đô. Còn tôi? Tôi chưa phải doanh nhân tám con số. Tôi chỉ là thằng nhóc đến từ Baltimore bỏ tiền ra hít chung bầu không khí với họ thôi.
 
@@ -4452,9 +4457,9 @@ Nếu phải chọn ba thói quen sinh lời nhất đời mình:
 2. **Bắt tay vào việc ngay lập tức** — Không nghi lễ, không rườm rà. Uống cà phê rồi làm luôn.
 3. **Không họp trước buổi trưa** — Không bị cắt ngang. Hoàn toàn tập trung tuyệt đối.
 
-Chẳng có phép màu nào ở việc *dậy sớm* cả — phép màu nằm ở **một mạch làm việc dài không bị gián đoạn ngay sau một giấc ngủ dài ngon giấc.** Đều đặn mỗi. ngày. một. Làm sao mà thua nổi? Chỉ sau khi xong khối việc trọng tâm đó tôi mới đi dập lửa, họp hành và xử lý sự vụ hàng ngày.
+Chẳng có phép màu nào ở việc *dậy sớm* cả — phép màu nằm ở **một mạch làm việc dài không bị gián đoạn ngay sau một giấc ngủ dài ngon giấc.** Đều đặn. Ngày. nào. cũng. vậy. Làm sao mà thua nổi? Chỉ sau khi xong khối việc trọng tâm đó tôi mới đi dập lửa, họp hành và xử lý sự vụ hàng ngày.
 
-Dậy sớm, làm ngay và cày thẳng **8 tiếng liên tục** là chuỗi thói quen (`habit stack`) có `ROI` cao nhất đời tôi. Nếu thấy quá tải lúc mới thử, cứ giảm bớt vài tiếng rồi tăng dần. Những ngày khó khăn, tôi hay tự nhắc:
+Dậy sớm, làm ngay và cày thẳng **8 tiếng liên tục** là chuỗi thói quen (`habit stack`) có `ROI` cao nhất đời tôi. Và nếu bạn đang nghĩ *“Khoan đã! Thế là hơn 12 tiếng làm việc mỗi ngày à!”* — Đúng rồi đấy. Tôi chơi để thắng. Nhưng nếu thấy quá tải lúc mới thử, cứ giảm bớt vài tiếng rồi tăng dần. Những ngày khó khăn, tôi hay tự nhắc:
 
 *“Làm nhiều hơn họ làm, bạn sẽ có nhiều hơn họ có.”*
 
@@ -4492,6 +4497,14 @@ Cuốn sách này cũng được viết **hoàn toàn** trong khung giờ `open-
 #### **Kết Luận Chương 17**
 
 Quá nhiều trang giấy, quá nhiều ý tưởng — nhưng bạn vẫn chưa có thêm `Lead` nào. Vì sao? **Đọc sách không tạo ra `Leads`… *quảng cáo* mới tạo ra.** Chấm hết.
+
+Nếu bạn không nói với ai về thứ mình bán, thì bạn chẳng thể khiến ai quan tâm tới thứ mình bán. Chấm hết.
+
+Chương này đã vạch ra kế hoạch quảng cáo theo cách đơn giản nhất tôi có thể nghĩ tới:
+
+- Làm việc theo kiểu **“làm đến khi đạt mục tiêu” (`open to goal`)**.
+- Sắp xếp một ngày của bạn để biến `open to goal` thành điều khả thi.
+- Thiết lập *và* cam kết theo đuổi mục tiêu đó bằng bảng kiểm quảng cáo trên một trang giấy (`One Page Advertising Checklist`).
 
 Đa số hoặc bỏ qua việc lập kế hoạch, hoặc tệ hơn là viết bản kế hoạch dài 100 trang chẳng bao giờ mở ra. Hãy gom toàn bộ kế hoạch hành động vào **đúng một trang giấy**. Nó không chừa chỗ cho bao biện, xao nhãng hay ảo tưởng. Bạn chỉ mất khoảng 5 phút điền xong — và khi sự thật trần trụi nằm ngay trước mắt, việc duy nhất còn lại là ***làm đi.***
 
@@ -4634,7 +4647,11 @@ Vậy rốt cuộc ai cầm viên 20 mặt, ai cầm viên 200 mặt? Nếu hi�
 - Viên nhiều mặt có thể ra xanh muộn hơn.
 - Nhưng viên xúc xắc nào có mặt xanh thì *luôn có cơ hội ra xanh*… **miễn là bạn chịu tung nó.**
 
+Viên xúc xắc nào cũng sẽ chạm chuỗi mặt xanh khi bạn tung đủ số lần.
+
 Ai trong chúng ta cũng được phát một viên xúc xắc nhiều mặt. Nhìn sang người khác, bạn chẳng hề biết đó là lần tung thứ **`100`** hay lần thứ **`100,000`** của họ. Bạn không biết lúc mới bắt đầu họ tệ cỡ nào — bạn chỉ thấy họ giỏi thế nào *ở hiện tại*. Nhưng nếu hiểu luật chơi, bạn cũng biết điều đó chẳng quan trọng.
+
+Một số người bắt đầu chơi sớm. Những người khác bắt đầu muộn hơn nhiều. Phần còn lại ngồi bên lề than phiền rằng người đang chơi thật may mắn. Có lẽ đúng vậy — nhưng họ may mắn hơn vì họ chịu chơi. Và khi tung trúng đỏ (chắc chắn họ cũng gặp), họ không bỏ cuộc. Họ tung tiếp.
 
 Học quảng cáo y hệt trò tung xúc xắc nhiều mặt này. Bạn không thể biết hiệu quả hay không trước khi thử. Ban đầu khả năng cao là toàn tung ra đỏ. Nhưng đủ số lần thử, **chắc chắn bạn sẽ tung trúng xanh.** Càng làm nhiều càng dễ hơn. Bất kể có bao nhiêu đối thủ hay xúc xắc bao nhiêu mặt, chỉ có **hai điều chắc chắn tuyệt đối**:
 

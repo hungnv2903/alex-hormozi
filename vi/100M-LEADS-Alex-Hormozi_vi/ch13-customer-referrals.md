@@ -144,7 +144,7 @@ Tôi nheo mắt nhìn kỹ hơn. Một chi tiết còn đáng giật mình hơn 
 
 *“Ơ… ừm… sao anh?”*
 
-*“Tin buồn là quảng cáo bị tắt từ hai tuần trước rồi, nên doanh số mới tụt. Còn tin vui là sản phẩm của mình tốt tới mức **chỉ riêng truyền miệng (`word of mouth`) thôi mà mỗi tuần mình vẫn thu về \$500,000!**”*
+*“Tin buồn là quảng cáo bị tắt từ hai tuần trước rồi, nên doanh số mới tụt. Còn tin vui là sản phẩm của mình tốt tới mức **chỉ riêng truyền miệng (`word of mouth`) thôi mà mỗi tuần mình vẫn thu về $500,000!**”*
 
 *“Anh bỏ quên quảng cáo suốt hai tuần liền á!?”* — Mặt cô ấy hiện nguyên dòng chữ *anh đúng là hết thuốc chữa.*
 
@@ -158,7 +158,7 @@ Hai năm đó thật điên rồ. Số tiền chúng tôi kiếm được lớn 
 
 ![Hình ảnh hơn 700 chủ phòng gym mặc áo thun đen Gym Lord và dán râu giả chụp cùng Alex và Leila Hormozi](../../assets/images/100m-leads/04-13-01.png)
 
-Tôi đứng trên sân khấu nhìn xuống hơn 700 chủ phòng gym. Ai nấy đều đã trả \$42,000 để có mặt ở đây. Tất cả mặc áo thun đen *“Gym Lord”* và dán bộ râu giả. Điên. Rồ. Thật. Sự.
+Tôi đứng trên sân khấu nhìn xuống hơn 700 chủ phòng gym. Ai nấy đều đã trả $42,000 để có mặt ở đây. Tất cả mặc áo thun đen *“Gym Lord”* và dán bộ râu giả. Điên. Rồ. Thật. Sự.
 
 Đang giữa bài thuyết trình về cách dịch vụ xuất sắc tạo ra `Leads` qua truyền miệng, trong đầu tôi vẫn cứ lăn tăn không biết đống tiền kiếm được suốt hai tuần tắt quảng cáo kia có phải ăn may không. Tự tin lấy lại nhịp, tôi dừng slide. *Kiểm chứng ngay thôi:*
 
@@ -172,7 +172,7 @@ Rồi… vài chủ phòng gym giơ tay. *Không đẹp lắm, nhưng vẫn đ�
 
 ---
 
-Tôi biết bạn không ngồi cạnh khi Leila và tôi nhận ra mình kiếm \$500,000+/tuần chỉ nhờ truyền miệng. Bạn cũng không đứng đó chứng kiến doanh số \$30,000,000 đến từ lời giới thiệu. Lần đầu tiên tôi nhận ra sức mạnh của `Referrals` — *nó xảy ra hoàn toàn tình cờ.* Thấy nguồn lợi khổng lồ ấy, tôi mổ xẻ xem mình đã làm đúng những gì để **chủ động tái tạo lại nó có chủ đích**. Muốn truyền lại năng lực đó cho bạn, tôi phải truyền luôn niềm tin đã tạo nên nó. Chính những trải nghiệm ấy đã nhào nặn nên niềm tin của tôi. *Đó là lý do tôi kể cho bạn nghe.*
+Tôi biết bạn không ngồi cạnh khi Leila và tôi nhận ra mình kiếm $500,000+/tuần chỉ nhờ truyền miệng. Bạn cũng không đứng đó chứng kiến doanh số $30,000,000 đến từ lời giới thiệu. Lần đầu tiên tôi nhận ra sức mạnh của `Referrals` — *nó xảy ra hoàn toàn tình cờ.* Thấy nguồn lợi khổng lồ ấy, tôi mổ xẻ xem mình đã làm đúng những gì để **chủ động tái tạo lại nó có chủ đích**. Muốn truyền lại năng lực đó cho bạn, tôi phải truyền luôn niềm tin đã tạo nên nó. Chính những trải nghiệm ấy đã nhào nặn nên niềm tin của tôi. *Đó là lý do tôi kể cho bạn nghe.*
 
 Người ta sao chép `Offer`, quảng cáo, `Lead Magnet` của chúng tôi. Họ chép y nguyên trang đích, email, kịch bản chốt sale. Họ chép sạch mọi thứ — nhưng kết quả chẳng tới đâu. Họ tưởng tất cả nằm ở “quảng cáo”, cũng đúng thôi. Nhưng **hình thức quảng cáo đỉnh nhất chính là một khách hàng hạnh phúc.** Một sản phẩm tuyệt vời sẽ biến mọi khách hàng thành một `Lead Getter`.
 
@@ -197,7 +197,7 @@ Một lượt `Referral` diễn ra khi ai đó (người giới thiệu) gửi m
 
 ![Biểu đồ Referrals = Tăng trưởng theo hàm mũ: 1 → 3 → 9 → 27 → ∞](../../assets/images/100m-leads/04-13-03.png)
 
-Số lượng `Engaged Leads` bạn kiếm được từ Bộ tứ cốt lõi phụ thuộc vào *khối lượng* bạn làm — quan hệ tuyến tính khá rõ. Bạn làm 100 lượt tiếp cận thì ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Chi \$100 quảng cáo ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Nhưng với truyền miệng, ta còn làm tốt hơn nữa: một khách kéo hai. Hai kéo bốn. Bốn kéo tám. Cứ thế nhân lên. Nó không đi theo đường thẳng, nó **bùng nổ theo hàm mũ**.
+Số lượng `Engaged Leads` bạn kiếm được từ Bộ tứ cốt lõi phụ thuộc vào *khối lượng* bạn làm — quan hệ tuyến tính khá rõ. Bạn làm 100 lượt tiếp cận thì ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Chi $100 quảng cáo ra chừng ấy `Leads`; gấp đôi thì xấp xỉ gấp đôi. Nhưng với truyền miệng, ta còn làm tốt hơn nữa: một khách kéo hai. Hai kéo bốn. Bốn kéo tám. Cứ thế nhân lên. Nó không đi theo đường thẳng, nó **bùng nổ theo hàm mũ**.
 
 *Không có gì `Scale` khủng bằng truyền miệng.* Muốn biết tại sao ít người làm được không? Vì họ **mất khách nhanh hơn tốc độ có khách mới**. Nhìn vào phương trình tăng trưởng `Referral`:
 
@@ -372,17 +372,17 @@ Tôi đã thử *rất nhiều* chiến lược `Referral`. Đa số thất bạ
 
 ![Giao diện chương trình giới thiệu viral của Dropbox: Tặng thêm dung lượng miễn phí lên tới 16 GB cho cả người mời lẫn người được mời](../../assets/images/100m-leads/04-13-14.png)
 
-- **`Case Study #2` — PayPal:** Tặng \$10 tiền tín dụng cho cả khách hàng *lẫn* bạn bè họ mời. Trong 2 năm họ chạm mốc `1,000,000` người dùng; 6 năm sau đạt `100,000,000` người dùng — và tới giờ vẫn còn dùng.
+- **`Case Study #2` — PayPal:** Tặng $10 tiền tín dụng cho cả khách hàng *lẫn* bạn bè họ mời. Trong 2 năm họ chạm mốc `1,000,000` người dùng; 6 năm sau đạt `100,000,000` người dùng — và tới giờ vẫn còn dùng.
 
 #### **Bảy Cách *Xin* Lời Giới Thiệu (`Seven Ways To Ask For Referrals`)**
 
 Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đãi*, *phần thưởng là gì*, và *cách mở lời*. Dưới đây là bảy tổ hợp hiệu quả nhất với tôi:
 
 1. **Ưu đãi một chiều (`One-Sided Referral Benefit`):** Tôi thà trả tiền cho khách hàng còn hơn nộp cho nền tảng quảng cáo. Trả đúng mức `CAC` trung bình cho người giới thiệu *hoặc* người bạn.
-   - *Ví dụ:* Giả sử `CAC = $200`. Nhờ khách hiện tại giới thiệu nhóm ba bên trực tiếp (cuộc gọi, SMS hoặc email) — không chỉ đưa tên và số điện thoại. Làm ngay lúc mới mua. Khi bạn họ đăng ký, viết séc `\$200` cho người giới thiệu **HOẶC** giảm ngay `\$200` cho người bạn. Cách này cực hợp với các cặp vợ chồng (luôn hỏi tới vợ/chồng và tặng chiết khấu hộ gia đình).
+   - *Ví dụ:* Giả sử `CAC = $200`. Nhờ khách hiện tại giới thiệu nhóm ba bên trực tiếp (cuộc gọi, SMS hoặc email) — không chỉ đưa tên và số điện thoại. Làm ngay lúc mới mua. Khi bạn họ đăng ký, viết séc `$200` cho người giới thiệu **HOẶC** giảm ngay `$200` cho người bạn. Cách này cực hợp với các cặp vợ chồng (luôn hỏi tới vợ/chồng và tặng chiết khấu hộ gia đình).
 
 2. **Ưu đãi hai chiều (`Two-Sided Referral Benefits`):** Chính là cách Dropbox và PayPal dùng. Chia `CAC` cho cả hai bên: một nửa cho người giới thiệu (tiền mặt hoặc tín dụng), một nửa cho người bạn (giảm giá). Cả hai cùng hưởng lợi!
-   - *Ví dụ:* Bán gói `\$500`, `CAC = $200`. Mỗi người bạn được mời, khách nhận `\$100` tiền mặt và người bạn được giảm `\$100` khi đăng ký (tối đa 3 người bạn). Cực kỳ hiệu quả với doanh nghiệp địa phương của tôi.
+   - *Ví dụ:* Bán gói `$500`, `CAC = $200`. Mỗi người bạn được mời, khách nhận `$100` tiền mặt và người bạn được giảm `$100` khi đăng ký (tối đa 3 người bạn). Cực kỳ hiệu quả với doanh nghiệp địa phương của tôi.
 
 > **Mẹo chuyên gia (`Pro Tip`): Chạy Quảng Cáo Trả Phí Hoàn Toàn Miễn Phí (`Run Your Paid Ads For Free`)**
 >
@@ -394,11 +394,11 @@ Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đã
 
 > **Mẹo chuyên gia (`Pro Tip`): Đừng Hỏi “Có Không”, Hãy Hỏi “Là Ai” (`Not “If” But “Who”`)**
 >
-> Một khi người đó đã là khách hàng, hãy mở lời trực tiếp hơn. **Đừng hỏi *LIỆU* họ có quen ai không — hãy hỏi *HỌ* quen ai.**
+> Một khi người đó đã là khách hàng, hãy mở lời trực tiếp hơn. **Đừng hỏi *LIỆU* họ có quen ai không — hãy hỏi họ quen *AI*.**
 
-4. **Dùng lời giới thiệu làm con bài đàm phán (`Negotiation Chip`):** Nếu khách muốn trả `\$400` thay vì giá niêm yết `\$500`, hãy giảm giá **đổi lại** một tin nhắn giới thiệu ba bên tới 3 người bạn. Bạn hoàn toàn hợp đạo đức khi tính giá khác vì đã thay đổi điều khoản giao dịch.
-   - *Ví dụ:* *“Tôi không giảm dưới \$500 được, nhưng nếu bây giờ bạn nhắn nhóm giới thiệu tôi với vài người bạn, tôi sẵn sàng xóa ngay khoản phí khởi tạo đó.”*
-   - *Nếu khách trả đủ giá phát hiện ra:* *“Đúng rồi — Stacy được giảm \$100 vì chị ấy giới thiệu 3 người bạn. Tôi rất vui lòng tặng bạn \$100 nếu bạn giới thiệu 3 người. Bạn đang nghĩ tới ai nào?”* (Đôi bên cùng có lợi!)
+4. **Dùng lời giới thiệu làm con bài đàm phán (`Negotiation Chip`):** Nếu khách muốn trả `$400` thay vì giá niêm yết `$500`, hãy giảm giá **đổi lại** một tin nhắn giới thiệu ba bên tới 3 người bạn. Bạn hoàn toàn hợp đạo đức khi tính giá khác vì đã thay đổi điều khoản giao dịch.
+   - *Ví dụ:* *“Tôi không giảm dưới $500 được, nhưng nếu bây giờ bạn nhắn nhóm giới thiệu tôi với vài người bạn, tôi sẵn sàng xóa ngay khoản phí khởi tạo đó.”*
+   - *Nếu khách trả đủ giá phát hiện ra:* *“Đúng rồi — Stacy được giảm $100 vì chị ấy giới thiệu 3 người bạn. Tôi rất vui lòng tặng bạn $100 nếu bạn giới thiệu 3 người. Bạn đang nghĩ tới ai nào?”* (Đôi bên cùng có lợi!)
 
 5. **Sự kiện giới thiệu (`Referral Events`):** Kéo dài 1–4 tuần, trao điểm, tiền mặt, tín dụng hoặc đơn giản là sự vinh danh cho người rủ thêm bạn. Hãy dùng số liệu chứng minh lợi ích thiết thực khi làm cùng người khác. Các tên chương trình tôi hay dùng:
    - *“Dắt-bạn-cùng-tham-gia” (`Bring-a-friend`)*
@@ -414,7 +414,7 @@ Một chương trình giới thiệu gồm ba mảnh ghép: *cách trao ưu đã
 
 Đây là cách kết hợp các chiến thuật trên thành một chương trình giới thiệu sát thủ:
 
-Tặng mỗi khách hàng một **thẻ quà tặng trị giá bằng `1/3` giá chương trình**, ghi hạn dùng trong **7–14 ngày** để ép họ hành động ngay. Thay vì nói *“tham gia đi được giảm \$2,000”*, họ sẽ nói: *“Tôi có thẻ quà tặng \$2,000 này, bạn lấy không? Để không thì phí lắm.”* Vị thế của người giới thiệu tăng vọt, và món quà trông lớn hơn hẳn! Bạn vẫn kết hợp nhắn nhóm ba bên kèm ảnh chụp thẻ quà tặng *có viết sẵn tên người bạn* để tăng tính cá nhân hóa *(nháy mắt)*.
+Tặng mỗi khách hàng một **thẻ quà tặng trị giá bằng `1/3` giá chương trình**, ghi hạn dùng trong **7–14 ngày** để ép họ hành động ngay. Thay vì nói *“tham gia đi được giảm $2,000”*, họ sẽ nói: *“Tôi có thẻ quà tặng $2,000 này, bạn lấy không? Để không thì phí lắm.”* Vị thế của người giới thiệu tăng vọt, và món quà trông lớn hơn hẳn! Bạn vẫn kết hợp nhắn nhóm ba bên kèm ảnh chụp thẻ quà tặng *có viết sẵn tên người bạn* để tăng tính cá nhân hóa *(nháy mắt)*.
 
 *Tái bút:* Bạn thậm chí có thể **bán thẻ quà tặng đó với giá giảm `90%`** làm quà mua tặng (chỉ dành cho bạn bè của khách hàng). Người giới thiệu trông như vừa tặng món quà cực đắt, còn bạn thì được trả tiền để có khách hàng mới!
 

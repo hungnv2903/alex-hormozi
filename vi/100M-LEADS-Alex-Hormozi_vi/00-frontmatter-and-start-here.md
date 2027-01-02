@@ -47,15 +47,15 @@ Dù Lady Gaga đã hát câu này trước, điều đó chẳng làm nó bớt 
 
 # **Mục Lục**
 
-### **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
+## **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
 1. Tôi Đã Đến Đây Bằng Cách Nào?
 2. Vấn Đề Mà Cuốn Sách Này Giải Quyết
 
-### **Phần II: Thấu Hiểu Nền Tảng (`Get Understanding`)**
+## **Phần II: Thấu Hiểu Nền Tảng (`Get Understanding`)**
 3. Chỉ Có `Leads` Thôi Là Chưa Đủ
-4. Thu Hút `Leads` Tương Tác: `Offer` và `Lead Magnet`
+4. Thu Hút `Leads` Tương Tác — `Offer` và `Lead Magnet`
 
-### **Phần III: Thu Hút `Leads` (`Get Leads`)**
+## **Phần III: Thu Hút `Leads` (`Get Leads`)**
 5. `#1` Tiếp Cận Ấm (`Warm Outreach`)
 6. `#2` Đăng Nội Dung Miễn Phí — Phần I
 7. `#2` Đăng Nội Dung Miễn Phí — Phần II
@@ -65,23 +65,23 @@ Dù Lady Gaga đã hát câu này trước, điều đó chẳng làm nó bớt 
 11. `#4` Quảng Cáo Trả Phí (`Paid Ads`) — Phần II: Bài Toán Tài Chính
 12. Nhân Bội Sức Mạnh Bộ Tứ Cốt Lõi (`Core Four On Steroids`): Nhiều Hơn, Tốt Hơn, Mới Hơn
 
-### **Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn (`Get Lead Getters`)**
+## **Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn (`Get Lead Getters`)**
 13. `#1` Khách Hàng Giới Thiệu — Truyền Miệng (`Word of Mouth`)
 14. `#2` Nhân Sự (`Employees`)
 15. `#3` Đơn Vị Dịch Vụ Quảng Cáo (`Agencies`)
 16. `#4` Đối Tác Liên Kết (`Affiliates`) và Đối Tác Hợp Tác (`Partners`)
 - Tổng Kết Phần IV: Xây Dựng Đội Ngũ Mang `Leads` Về Cho Bạn
 
-### **Phần V: Bắt Tay Hành Động (`Get Started`)**
+## **Phần V: Bắt Tay Hành Động (`Get Started`)**
 17. Quảng Cáo Trong Thực Tế: Làm Đến Khi Đạt Mục Tiêu (`Open To Goal`)
 18. Lộ Trình — Kết Nối Mọi Mảnh Ghép
 19. Một Thập Kỷ Thu Gọn Trong Một Trang Giấy
 
-### **Quà Tặng Miễn Phí: Lời Kêu Gọi Hành Động (`Calls To Action`)**
+## **Quà Tặng Miễn Phí: Lời Kêu Gọi Hành Động (`Calls To Action`)**
 
 ---
 
-## **Phần I: Bắt Đầu Từ Đây**
+## **Phần I: Bắt Đầu Từ Đây (`Start Here`)**
 
 > *“Thật khó để nghèo khi `Leads` cứ đập cửa đòi vào ào ào.”* — Câu vè truyền thống nhà Hormozi
 
@@ -103,7 +103,7 @@ Và cuốn sách này, *$100M Leads*, sẽ chỉ cho bạn *chính xác* từng 
 
 *$100M Leads* được đặt ngay trên nền móng của cuốn sách đầu tiên, *$100M Offers*. Cuốn sách này mặc định rằng bạn đã có sẵn một `Grand Slam Offer` (gói giải pháp không thể chối từ) trong tay — tức là phần sản phẩm đã xong. Ngay khi có thứ đáng giá để bán, bài toán kế tiếp lập tức xuất hiện: *Tôi sẽ bán nó cho ai đây?* Cuốn sách này chính là lời giải của tôi cho câu hỏi đó. `Leads`. Thật nhiều `Leads`.
 
-Trước khi bạn biết cách thu hút `Leads`, cuộc sống thực sự *ngột ngạt đến phát điên*. Bạn không biết khách hàng tiếp theo sẽ đến từ đâu. Bạn chật vật xoay xở tiền thuê mặt bằng, tiền thanh toán hóa đơn. Bạn trằn trọc lo cảnh cắt giảm nhân sự, lo miếng cơm manh áo cho gia đình và… *nỗi sợ phá sản*. Bạn vắt kiệt sức lực để vươn lên, trong khi người ngoài lại cười cợt nỗ lực của bạn. Cảm giác ấy chẳng khác nào chết mòn từng ngày. Tôi từng ở dưới đáy hố đó nên tôi thấu hiểu tận xương tủy. Cuốn sách này sẽ đưa bạn sang một vị thế hoàn toàn khác — nơi bạn có nhiều `Leads` hơn sức mình xuể và nhiều tiền hơn mức mình tiêu hết.
+Trước khi bạn biết cách thu hút `Leads`, cuộc sống thực sự *ngột ngạt đến phát điên*. Bạn không biết khách hàng tiếp theo sẽ đến từ đâu. Bạn chật vật xoay xở tiền thuê mặt bằng, tiền thanh toán hóa đơn. Bạn trằn trọc lo cảnh cắt giảm nhân sự, lo miếng cơm manh áo cho gia đình và… *nỗi sợ phá sản*. Bạn vắt kiệt sức lực để vươn lên, trong khi người ngoài lại cười cợt nỗ lực của bạn. Cảm giác ấy chẳng khác nào chết mòn từng ngày. Tôi từng ở dưới đáy hố đó nên tôi thấu hiểu tận xương tủy. Cuốn sách này sẽ đưa bạn sang một vị thế hoàn toàn khác — nơi bạn có nhiều `Leads` hơn sức mình xử lý xuể và nhiều tiền hơn mức mình tiêu hết.
 
 Dưới đây là lộ trình thực hiện:
 

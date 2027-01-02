@@ -199,7 +199,7 @@ Như lời dạy bất hủ của David Ogilvy: *“Khách hàng không phải k
 
 Hãy đi chi tiết vào từng trục của khung `What – Who – When`:
 
-##### **Trục `1`: `The What` (Cái Gì) — Tám Khía Cạnh Giá Trị (Cà Rốt & Cây Gậy)**
+**Trục `1`: `The What` (Cái Gì) — Tám Khía Cạnh Giá Trị (Cà Rốt & Cây Gậy)**
 
 1. **Kết quả mơ ước (`Dream Outcome` — Cà rốt):** Mô tả và trình diễn sống động lợi ích đỉnh cao nhất mà khách hàng chạm tới sau khi sử dụng giải pháp của bạn.
    - **Mặt đối lập — Cơn ác mộng (`Nightmare` — Cây gậy):** Phơi bày rõ những phiền toái, bế tắc và nỗi đau tồi tệ nhất họ sẽ phải tiếp tục chịu đựng nếu *không* có giải pháp của bạn.
@@ -210,7 +210,7 @@ Hãy đi chi tiết vào từng trục của khung `What – Who – When`:
 4. **Nỗ lực và Sự đánh đổi (`Effort & Sacrifice` — Cây gậy):** Lột trần khối lượng công sức nặng nhọc và kỹ năng phức tạp mà họ sẽ phải nai lưng gánh chịu nếu tự xoay xở *không có* giải pháp của bạn — cảnh tiếp tục phải cắn răng từ bỏ những thú vui yêu thích và chịu đựng những việc chán ghét; hoặc cay đắng hơn cả là hiện tại họ đang cày cuốc hy sinh quần quật mỗi ngày mà kết quả vẫn… *dậm chân tại con số không* (tốn nhiều thời gian và tiền bạc hơn gấp bội so với việc mua ngay giải pháp của bạn!).
    - **Mặt đối lập — Sự nhẹ nhàng dễ dàng (`Ease` — Cà rốt):** Đập tan định kiến mặc định rằng *“Muốn có kết quả tốt thì buộc phải khổ sở làm điều mình ghét và nhịn hết thứ mình yêu”*. Hãy chỉ rõ bằng hình ảnh và lời nói cách giải pháp của bạn giúp họ **tránh sạch những việc chán ghét, giữ nguyên những điều yêu thích, chẳng cần vắt kiệt sức hay đòi hỏi kỹ năng cao siêu mà *vẫn* cán đích kết quả mơ ước**!
 
-##### **Trục `2`: `The Who` (Ai) — Góc Nhìn Địa Vị Xã Hội Từ Những Người Xung Quanh**
+**Trục `2`: `The Who` (Ai) — Góc Nhìn Địa Vị Xã Hội Từ Những Người Xung Quanh**
 
 ![Trục thứ hai của khung viết quảng cáo: WHO — Những ai trực tiếp trải nghiệm và chứng kiến sự thay đổi địa vị](../../assets/images/100m-leads/03-10-05.png)
 
@@ -224,7 +224,7 @@ Hay chuyển sang ví dụ dịch vụ doanh nghiệp (`B2B`): thay vì chỉ n�
 
 Khi nhân chéo từng nhân vật trong trục **`Who`** với từng biến số trong `8` khía cạnh của trục **`What`**, bạn đã nắm trong tay hàng chục câu chuyện và góc tiếp cận sắc lẹm khác nhau. Giờ hãy nhân tiếp với trục thứ ba — **`The When` (Khi nào)**.
 
-##### **Trục `3`: `The When` (Khi Nào) — Dòng Thời Gian Quá Khứ, Hiện Tại Và Tương Lai**
+**Trục `3`: `The When` (Khi Nào) — Dòng Thời Gian Quá Khứ, Hiện Tại Và Tương Lai**
 
 ![Trục thứ ba của khung viết quảng cáo: WHEN — Dòng thời gian Quá khứ, Hiện tại và Tương lai](../../assets/images/100m-leads/03-10-06.png)
 
@@ -236,7 +236,7 @@ Rồi đảo sang *góc nhìn của đứa con*: cảnh ngày trước con đi h
 
 **Ghép trọn bộ `What × Who × When` lại với nhau, chúng ta có câu trả lời không thể chối từ cho câu hỏi *TẠI SAO HỌ PHẢI QUAN TÂM NGAY LẬP TỨC*:**
 
-- *“Người bạn đời của bạn (`WHO`) sẽ phải ngỡ ngàng nhìn tốc độ thần tốc (`WHAT`) mà bạn mặc vừa vặn trở lại bộ vest kỷ niệm vợ cực thích chỉ sau vài tuần tới (`WHEN`).”*
+- *“Người bạn đời của bạn (`WHO`) sẽ phải ngỡ ngàng nhìn tốc độ thần tốc (`WHAT`) mà bạn mặc vừa vặn trở lại bộ vest kỷ niệm mà người ấy cực thích chỉ sau vài tuần tới (`WHEN`).”*
 - *“Con cái của bạn (`WHO`) qua từng tháng ngày (`WHEN`) tự nhiên hào hứng ăn uống lành mạnh và đòi theo bố mẹ đi tập thể thao mỗi chiều (`WHAT`).”*
 - *“Chính bạn (`WHO`) vài tháng tới dạo bước ngang qua tấm kính lớn trong trung tâm thương mại (`WHEN`), bất chợt nhìn bóng mình phản chiếu và mỉm cười nhận ra: ‘Mọi bộ đồ đẹp nhất trong cửa hàng này giờ mình đều mặc vừa in!’ (`WHAT`).”*
 

@@ -145,7 +145,7 @@ Giờ hãy mổ xẻ sâu từng mắt xích trong ba thành phần này để b
 
 Chúng ta đẩy cao tỷ lệ khán giả chọn xem nội dung của mình thông qua ba đòn bẩy: chọn **Chủ đề (`Topics`)** họ thấy hứng thú, viết **Tiêu đề (`Headlines`)** trao cho họ lý do phải xem ngay, và trình bày theo **Định dạng (`Format`)** khớp với những nội dung họ vốn yêu thích sẵn. Cùng đi chi tiết vào từng yếu tố:
 
-##### **Chủ Đề (`Topics`)**
+**Chủ Đề (`Topics`)**
 
 Chủ đề là chất liệu cốt lõi mà bài nội dung của bạn xoay quanh. Cá nhân tôi luôn ưu tiên khai thác chất liệu từ **trải nghiệm thực tế của chính mình**. Lý do cực kỳ đơn giản: trên thế giới này chỉ có duy nhất một bản thể là bạn. Con đường dễ nhất để tạo ra sự khác biệt độc bản là nói những điều không một ai khác có thể nói — mà ngoài bạn ra thì làm gì có ai từng sống cuộc đời của bạn đâu! Tôi chia kho chủ đề thành năm nhóm mỏ quặng: **Quá khứ xa (`Far Past`), Quá khứ gần (`Recent Past`), Hiện tại (`Present`), Xu hướng (`Trending`), và Trải nghiệm tự dàn dựng (`Manufactured`)**.
 
@@ -180,7 +180,7 @@ Chủ đề là chất liệu cốt lõi mà bài nội dung của bạn xoay qu
 
 **Bước hành động:** Cuộc sống và công việc vẫn diễn ra từng giờ — hãy biến chính hành trình sống của bạn thành lợi nhuận bằng cách chia sẻ nó ra cho thị trường.
 
-##### **Tiêu Đề (`Headlines`)**
+**Tiêu Đề (`Headlines`)**
 
 Tiêu đề là một cụm từ hoặc một câu văn ngắn gọn làm nhiệm vụ chộp lấy sự chú ý của người xem ngay lập tức và truyền tải rõ **lý do vì sao họ nên bỏ thời gian tiêu thụ nội dung đó**. Trong tích tắc lướt qua, não bộ khán giả dùng chính dòng tiêu đề để cân đong xác suất nhận được phần thưởng giá trị từ bài của bạn so với hàng trăm bài khác bên cạnh.
 
@@ -207,7 +207,7 @@ Một công trình phân tích tổng hợp quy mô lớn trong ngành truyền 
 
 **Bước hành động:** Hãy lồng ghép một hoặc nhiều thành tố trên vào dòng mở đầu để tạo ra những tiêu đề sắc lẹm, dày sức nặng và thu hút sự chú ý tức thì.
 
-##### **Định Dạng Trình Bày (`Format`)**
+**Định Dạng Trình Bày (`Format`)**
 
 Sau khi đã chọn trúng chủ đề hấp dẫn và gói gọn vào một tiêu đề sắc bén, mắt xích thứ ba để hoàn thiện `Hook` là **đồng bộ định dạng trình bày khớp với những nội dung đang thắng lớn trên nền tảng đó**. Theo thói quen phản xạ, con người luôn ưu tiên tiêu thụ những nội dung có hình thức gợi nhắc tới những bài đăng tuyệt hay mà họ từng thích trong quá khứ. Việc trình bày đúng “ngôn ngữ thị giác” thịnh hành của nền tảng sẽ giúp tối đa hóa lượng người dừng lại tương tác.
 
@@ -217,7 +217,7 @@ Sau khi đã chọn trúng chủ đề hấp dẫn và gói gọn vào một ti�
 
 Tấm ảnh chế (`meme`) bốn ô phía trên truyền tải thông điệp này đắt hơn vạn lời giải thích. Cả bốn khung hình đều chỉ là… ảnh chụp của tôi. Thế nhưng sắc thái, bối cảnh và cảm giác toát ra ở từng ô lại khác nhau một trời một vực — bởi cách định dạng luôn phụ thuộc đồng thời vào **nhóm khán giả bạn muốn thu hút** *và* **bản sắc văn hóa của nền tảng họ đang đứng**.
 
-**Điểm cốt tử:** **Bạn buộc phải làm cho nội dung của mình mang diện mạo giống với *thứ mà khán giả kỳ vọng sẽ trao phần thưởng cho họ*.** Bằng không, dù thông điệp bên trong của bạn có uyên thâm xuất chúng tới đâu, những nội dung có vẻ ngoài bắt mắt đúng gu nền tảng hơn vẫn sẽ hớt tay trên sự chú ý của khán giả trước khi bài của bạn kịp có cơ hội cất lời.
+**Điểm cốt tử:** Bạn buộc phải làm cho nội dung của mình mang diện mạo giống với *thứ mà khán giả kỳ vọng sẽ trao phần thưởng cho họ*. Bằng không, dù thông điệp bên trong của bạn có uyên thâm xuất chúng tới đâu, những nội dung có vẻ ngoài bắt mắt đúng gu nền tảng hơn vẫn sẽ hớt tay trên sự chú ý của khán giả trước khi bài của bạn kịp có cơ hội cất lời.
 
 **Bước hành động:** Hãy định dạng nội dung chuẩn theo đặc thù của từng nền tảng trước tiên, rồi tinh chỉnh chi tiết để hút đúng tệp khách hàng lý tưởng trong ngách của bạn. Hãy lấy chính những bài nội dung đang có hiệu suất cao nhất trong thị trường của bạn trên nền tảng đó làm chuẩn quy chiếu.
 

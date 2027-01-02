@@ -68,7 +68,11 @@ Vậy rốt cuộc ai cầm viên 20 mặt, ai cầm viên 200 mặt? Nếu hi�
 - Viên nhiều mặt có thể ra xanh muộn hơn.
 - Nhưng viên xúc xắc nào có mặt xanh thì *luôn có cơ hội ra xanh*… **miễn là bạn chịu tung nó.**
 
+Viên xúc xắc nào cũng sẽ chạm chuỗi mặt xanh khi bạn tung đủ số lần.
+
 Ai trong chúng ta cũng được phát một viên xúc xắc nhiều mặt. Nhìn sang người khác, bạn chẳng hề biết đó là lần tung thứ **`100`** hay lần thứ **`100,000`** của họ. Bạn không biết lúc mới bắt đầu họ tệ cỡ nào — bạn chỉ thấy họ giỏi thế nào *ở hiện tại*. Nhưng nếu hiểu luật chơi, bạn cũng biết điều đó chẳng quan trọng.
+
+Một số người bắt đầu chơi sớm. Những người khác bắt đầu muộn hơn nhiều. Phần còn lại ngồi bên lề than phiền rằng người đang chơi thật may mắn. Có lẽ đúng vậy — nhưng họ may mắn hơn vì họ chịu chơi. Và khi tung trúng đỏ (chắc chắn họ cũng gặp), họ không bỏ cuộc. Họ tung tiếp.
 
 Học quảng cáo y hệt trò tung xúc xắc nhiều mặt này. Bạn không thể biết hiệu quả hay không trước khi thử. Ban đầu khả năng cao là toàn tung ra đỏ. Nhưng đủ số lần thử, **chắc chắn bạn sẽ tung trúng xanh.** Càng làm nhiều càng dễ hơn. Bất kể có bao nhiêu đối thủ hay xúc xắc bao nhiêu mặt, chỉ có **hai điều chắc chắn tuyệt đối**:
 

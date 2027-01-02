@@ -33,7 +33,7 @@ Email phản hồi tới ngay sau đó:
 
 *“Không, đây là khoản phí riêng. Sự kiện hai ngày, giới hạn 10 người tại một khu nghỉ dưỡng biệt lập.”*
 
-*“Không có bao gồm rồi,”* tôi bảo.
+*“Không bao gồm đâu,”* tôi đáp.
 
 *“Hừm. Mình kham nổi tiền đi không?”* *Đau thật.*
 
@@ -41,7 +41,7 @@ Email phản hồi tới ngay sau đó:
 
 *10 ngày, một chuyến bay dài và một chặng lái xe ngắn sau đó…*
 
-Chúng tôi đã có mặt. Buổi họp mặt của “những đứa trẻ ngầu lòi”. Tôi chỉ mang đúng một mục tiêu: trao đi nhiều giá trị nhất có thể cho mọi người trong phòng. Nhưng ngay giây phút bước qua cửa, tôi biết mình lệch hẳn đẳng cấp. Tôi nhận ra gần như tất cả họ — toàn những cái tên nổi đình nổi đám trong giới quảng cáo.
+Chúng tôi đã có mặt. Buổi họp mặt của “hội dân chơi đỉnh cao”. Tôi chỉ mang đúng một mục tiêu: trao đi nhiều giá trị nhất có thể cho mọi người trong phòng. Nhưng ngay giây phút bước qua cửa, tôi biết mình lệch hẳn đẳng cấp. Tôi nhận ra gần như tất cả họ — toàn những cái tên nổi đình nổi đám trong giới quảng cáo.
 
 Họ diễn thuyết trên những sân khấu lớn, ký tặng người hâm mộ, kiếm hàng triệu đô. Còn tôi? Tôi chưa phải doanh nhân tám con số. Tôi chỉ là thằng nhóc đến từ Baltimore bỏ tiền ra hít chung bầu không khí với họ thôi.
 
@@ -168,9 +168,9 @@ Nếu phải chọn ba thói quen sinh lời nhất đời mình:
 2. **Bắt tay vào việc ngay lập tức** — Không nghi lễ, không rườm rà. Uống cà phê rồi làm luôn.
 3. **Không họp trước buổi trưa** — Không bị cắt ngang. Hoàn toàn tập trung tuyệt đối.
 
-Chẳng có phép màu nào ở việc *dậy sớm* cả — phép màu nằm ở **một mạch làm việc dài không bị gián đoạn ngay sau một giấc ngủ dài ngon giấc.** Đều đặn mỗi. ngày. một. Làm sao mà thua nổi? Chỉ sau khi xong khối việc trọng tâm đó tôi mới đi dập lửa, họp hành và xử lý sự vụ hàng ngày.
+Chẳng có phép màu nào ở việc *dậy sớm* cả — phép màu nằm ở **một mạch làm việc dài không bị gián đoạn ngay sau một giấc ngủ dài ngon giấc.** Đều đặn. Ngày. nào. cũng. vậy. Làm sao mà thua nổi? Chỉ sau khi xong khối việc trọng tâm đó tôi mới đi dập lửa, họp hành và xử lý sự vụ hàng ngày.
 
-Dậy sớm, làm ngay và cày thẳng **8 tiếng liên tục** là chuỗi thói quen (`habit stack`) có `ROI` cao nhất đời tôi. Nếu thấy quá tải lúc mới thử, cứ giảm bớt vài tiếng rồi tăng dần. Những ngày khó khăn, tôi hay tự nhắc:
+Dậy sớm, làm ngay và cày thẳng **8 tiếng liên tục** là chuỗi thói quen (`habit stack`) có `ROI` cao nhất đời tôi. Và nếu bạn đang nghĩ *“Khoan đã! Thế là hơn 12 tiếng làm việc mỗi ngày à!”* — Đúng rồi đấy. Tôi chơi để thắng. Nhưng nếu thấy quá tải lúc mới thử, cứ giảm bớt vài tiếng rồi tăng dần. Những ngày khó khăn, tôi hay tự nhắc:
 
 *“Làm nhiều hơn họ làm, bạn sẽ có nhiều hơn họ có.”*
 
@@ -208,6 +208,14 @@ Cuốn sách này cũng được viết **hoàn toàn** trong khung giờ `open-
 #### **Kết Luận Chương 17**
 
 Quá nhiều trang giấy, quá nhiều ý tưởng — nhưng bạn vẫn chưa có thêm `Lead` nào. Vì sao? **Đọc sách không tạo ra `Leads`… *quảng cáo* mới tạo ra.** Chấm hết.
+
+Nếu bạn không nói với ai về thứ mình bán, thì bạn chẳng thể khiến ai quan tâm tới thứ mình bán. Chấm hết.
+
+Chương này đã vạch ra kế hoạch quảng cáo theo cách đơn giản nhất tôi có thể nghĩ tới:
+
+- Làm việc theo kiểu **“làm đến khi đạt mục tiêu” (`open to goal`)**.
+- Sắp xếp một ngày của bạn để biến `open to goal` thành điều khả thi.
+- Thiết lập *và* cam kết theo đuổi mục tiêu đó bằng bảng kiểm quảng cáo trên một trang giấy (`One Page Advertising Checklist`).
 
 Đa số hoặc bỏ qua việc lập kế hoạch, hoặc tệ hơn là viết bản kế hoạch dài 100 trang chẳng bao giờ mở ra. Hãy gom toàn bộ kế hoạch hành động vào **đúng một trang giấy**. Nó không chừa chỗ cho bao biện, xao nhãng hay ảo tưởng. Bạn chỉ mất khoảng 5 phút điền xong — và khi sự thật trần trụi nằm ngay trước mắt, việc duy nhất còn lại là ***làm đi.***
 

@@ -247,28 +247,28 @@ Ba yếu tố bạn cần lần lượt thử nghiệm theo đúng thứ tự ư
 
 ![Khảo sát Tiêu đề phụ Vòng I: 45% vs 55%](../../assets/images/100m-leads/02-04-11.png)
 
-  - *“How to get more people to want to buy your stuff”* (`45%`)
-  - *“How to get strangers to want to buy your stuff”* (`55%`) ✔
+  - *“How to get more people to want to buy your stuff”* (*Làm thế nào để khiến nhiều người hơn muốn mua hàng của bạn*) (`45%`)
+  - *“How to get strangers to want to buy your stuff”* (*Làm thế nào để khiến người lạ muốn mua hàng của bạn*) (`55%`) ✔
 
 - **Vòng II:**
 
 ![Khảo sát Tiêu đề phụ Vòng II: 29% vs 71%](../../assets/images/100m-leads/02-04-12.png)
 
-  - *“How to get more strangers to want to buy your stuff”* (`29%`)
+  - *“How to get more strangers to want to buy your stuff”* (*Làm thế nào để khiến nhiều người lạ hơn muốn mua hàng của bạn*) (`29%`)
   - *“How to get strangers to want to buy your stuff”* (`71%`) ✔
 
 - **Vòng III:**
 
 ![Khảo sát Tiêu đề phụ Vòng III: 33% vs 67%](../../assets/images/100m-leads/02-04-13.png)
 
-  - *“How to get as many leads as you darn well please”* (`33%`)
+  - *“How to get as many leads as you darn well please”* (*Làm thế nào để có nhiều `Leads` tùy thích*) (`33%`)
   - *“How to get strangers to want to buy your stuff”* (`67%`) ✔
 
 - **Vòng IV:**
 
 ![Khảo sát Tiêu đề phụ Vòng IV: 30% vs 70%](../../assets/images/100m-leads/02-04-14.png)
 
-  - *“Get strangers to want to buy your stuff”* (`30%`)
+  - *“Get strangers to want to buy your stuff”* (*Khiến người lạ muốn mua hàng của bạn*) (`30%`)
   - *“How to get strangers to want to buy your stuff”* (`70%`) ✔
 
 Hãy để ý hai bài học cực đắt rút ra từ bốn vòng thử nghiệm tiêu đề phụ trên:
