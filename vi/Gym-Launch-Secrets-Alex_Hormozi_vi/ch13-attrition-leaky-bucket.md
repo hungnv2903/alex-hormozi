@@ -7,11 +7,13 @@ group: 'Phần III: Giữ chân khách hàng (Retention)'
 
 ## **Phần III: Giữ chân khách hàng (Retention) - Thôi Thúc Họ Mua Nhiều Hơn**
 
+### **Chương 13: Sự Thất Thoát Hội Viên (Attrition) — Vấn Đề Cái Thùng Thủng Đáy**
+
 Bạn đã vượt qua phần mang nặng tính toán học này (thở phào nhẹ nhõm chưa). Vậy là bạn đã biết cách đưa họ bước qua cửa bằng chiến lược mua khách hàng tự tài trợ từ Phần I. Bạn đã biết mình phải làm gì để kiếm lợi nhuận từ việc họ có mặt tại phòng tập thông qua các đòn bẩy lợi nhuận ở Phần II. Vậy bây giờ chúng ta sẽ bàn về điều gì? Kẻ sát nhân thầm lặng của mọi phòng tập—sự thất thoát khách hàng (attrition). Hay như tôi từng gọi trước đây: cái lỗ thủng trên chiếc xô.
 
 Tôi chỉ muốn với tay ra khỏi cuốn sách này và tát cho bạn tỉnh người để bạn hiểu thấu đáo mấy đoạn tiếp theo.
 
-Nếu Equinox, Life Time và những cơ sở cao cấp trị giá hàng triệu đô-la khác có thể cung cấp các huấn luyện viên trình độ cao, trang thiết bị tối tân, tiện ích sang chảnh, khung giờ linh hoạt hơn, chỗ đậu xe rộng rãi hơn với mức giá rẻ hơn, thì bạn lấy gì để cạnh tranh?
+Nếu Equinox, Life Time và những cơ sở cao cấp trị giá hàng triệu đô la khác có thể cung cấp các huấn luyện viên trình độ cao, trang thiết bị tối tân, tiện ích sang chảnh, khung giờ linh hoạt hơn, chỗ đậu xe rộng rãi hơn với mức giá rẻ hơn, thì bạn lấy gì để cạnh tranh?
 
 Và nếu xu hướng này tiếp tục đẩy giá xuống thấp hơn nữa do tính hàng hóa hóa (commoditization), thì làm sao chúng ta có thể thắng?
 
@@ -71,7 +73,7 @@ Sao tôi biết á? Bởi vì bạn đã đọc qua hai phần đầu của cu�
 
 Tin tốt đây…
 
-Mặc dù đây là phần "chữa lỗi" cuối cùng của cuốn sách, nhưng rất có thể đây lại là phần quan trọng nhất. Nó sẽ định hình toàn bộ **chiến lược** (*strategy*) cho doanh nghiệp của bạn. MỤC TIÊU là quy trách nhiệm cho mọi người và chủ động xây dựng một cộng đồng nhằm nuôi dưỡng, tạo dựng các mối quan hệ xã hội mới. Con người thời nay rất cô đơn. Họ KHAO KHÁT sự chú ý. Họ sẵn sàng trả cho các chuyên gia tâm lý hàng trăm đô la mỗi giờ chỉ để LẮNG NGHE. Nếu làm được điều này, bạn sẽ không bao giờ phải đau đầu vì mất khách hàng nữa, hay phải chật vật duy trì mức giá hội viên cao hơn hẳn mặt bằng chung của thị trường.
+Mặc dù đây là phần “chữa lỗi” cuối cùng của cuốn sách, nhưng rất có thể đây lại là phần quan trọng nhất. Nó sẽ định hình toàn bộ **chiến lược** (*strategy*) cho doanh nghiệp của bạn. MỤC TIÊU là quy trách nhiệm cho mọi người và chủ động xây dựng một cộng đồng nhằm nuôi dưỡng, tạo dựng các mối quan hệ xã hội mới. Con người thời nay rất cô đơn. Họ KHAO KHÁT sự chú ý. Họ sẵn sàng trả cho các chuyên gia tâm lý hàng trăm đô la mỗi giờ chỉ để LẮNG NGHE. Nếu làm được điều này, bạn sẽ không bao giờ phải đau đầu vì mất khách hàng nữa, hay phải chật vật duy trì mức giá hội viên cao hơn hẳn mặt bằng chung của thị trường.
 
 Nhưng tại sao việc giữ chân khách hàng lại dễ dàng đến vậy ở giai đoạn đầu?
 
@@ -161,7 +163,7 @@ Lý do chính khiến bạn có thể phát triển ở giai đoạn đầu, th�
 
 Họ cũng kể cho bạn bè nghe về “cái phòng tập mới mở với một ông chủ cực kỳ tâm huyết, quan tâm đến từng chi tiết và đang có các gói ưu đãi thành viên cực hời”, nhờ đó bạn nhanh chóng bù đắp được những khoản sụt giảm doanh thu ban đầu.
 
-Ở giai đoạn đầu, bạn cũng là kẻ lót đường. Vì quy mô còn nhỏ, bạn nhớ mặt từng người, học viên nhận được sự quan tâm sát sao cá nhân hóa, và bạn bán dịch vụ với giá siêu rẻ chỉ \$5/buổi.
+Ở giai đoạn đầu, bạn cũng là kẻ lót đường. Vì quy mô còn nhỏ, bạn nhớ mặt từng người, học viên nhận được sự quan tâm sát sao cá nhân hóa, và bạn bán dịch vụ với giá siêu rẻ chỉ $5/buổi.
 
 **Tại sao thành viên mới không ở lại lâu như nhóm thành viên cốt cán (OGs)?** 
 
@@ -243,19 +245,19 @@ Bản thân *bạn* đã bao giờ hành xử như vậy chưa?
 
 Hãy tưởng tượng bạn lại đang nói chuyện với một học viên mãi vẫn không thấy tiến bộ chút nào trong hành trình giảm cân của họ. “Em làm đúng y chang thực đơn hướng dẫn rồi mà,” họ thanh minh. Rồi năm phút sau, khi bạn gặng hỏi chính xác họ đã ăn những gì trong ngày, họ hồn nhiên đáp: “Ớ, trong thực đơn không có phô mai à? Ôi, em không biết.”
 
-Thật dễ dàng làm sao khi đảo mắt ngán ngẩm và thốt lên với nhân viên của mình rằng: "Mấy người này ĐẦN thật đấy."
+Thật dễ dàng làm sao khi đảo mắt ngán ngẩm và thốt lên với nhân viên của mình rằng: “Mấy người này ĐẦN thật đấy.”
 
 Bạn hiểu ý tôi chứ.
 
 Bởi vì khi bạn nhận 100% trách nhiệm về mình, quyền kiểm soát sẽ nằm trong tay bạn. Đó là lúc bạn phải ra tay, vì khi có gì đó trục trặc trong việc kinh doanh, lỗi hoàn toàn thuộc về bạn. Là những doanh nhân, chúng ta BẮT BUỘC phải vận hành từ góc nhìn chịu trách nhiệm tuyệt đối, bởi vì người duy nhất chúng ta có thể kiểm soát chính là bản thân mình.
 
-Hãy cứ cho đi ngay cả khi bạn cảm thấy mình chẳng còn gì trong tay. Khoảnh khắc cho đi lần đầu tiên ấy sẽ mở khóa phần sức mạnh nội tâm lớn nhất và giúp chúng ta trưởng thành hơn bất cứ điều gì. Khi bạn hoạt động với tư duy này, bạn sẽ chẳng bao giờ nghĩ rằng: "Mình cho họ quá đủ rồi." Vì đó chỉ là cái tôi của bạn đang lên tiếng. Và chừng nào khách hàng của bạn vẫn là con người, chừng nào bạn vẫn muốn giúp đỡ họ, thì việc bạn cho đi nhiều hơn số tiền họ trả có quan trọng gì chứ? (Miễn là bạn vẫn đảm bảo biên lợi nhuận – profit margin).
+Hãy cứ cho đi ngay cả khi bạn cảm thấy mình chẳng còn gì trong tay. Khoảnh khắc cho đi lần đầu tiên ấy sẽ mở khóa phần sức mạnh nội tâm lớn nhất và giúp chúng ta trưởng thành hơn bất cứ điều gì. Khi bạn hoạt động với tư duy này, bạn sẽ chẳng bao giờ nghĩ rằng: “Mình cho họ quá đủ rồi.” Vì đó chỉ là cái tôi của bạn đang lên tiếng. Và chừng nào khách hàng của bạn vẫn là con người, chừng nào bạn vẫn muốn giúp đỡ họ, thì việc bạn cho đi nhiều hơn số tiền họ trả có quan trọng gì chứ? (Miễn là bạn vẫn đảm bảo biên lợi nhuận – profit margin).
 
 Sẽ chẳng có ai ghi nhận công sức của bạn nhiều như bạn nghĩ đâu. Không bao giờ có chuyện đó đâu. Thế nên hãy chấp nhận sự thật đi. Hãy thừa nhận rằng cuộc đời này không công bằng, và chọn sống trong một thế giới nơi bạn tự đặt ra luật chơi, bởi vì BẠN là người kiểm soát mức độ cho đi của chính mình.
 
 #### **Lòng trắc ẩn trong thực chiến**
 
-Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ "vũ khí hạng nặng" này tạo ra tác động cực kỳ mạnh mẽ đến lợi nhuận ròng (bottom line) của chúng ta.
+Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ “vũ khí hạng nặng” này tạo ra tác động cực kỳ mạnh mẽ đến lợi nhuận ròng (bottom line) của chúng ta.
 
 Đối với chúng tôi, mức độ yêu thương/tận tụy/ám ảnh này thể hiện qua hai yếu tố có thể đo lường được:
 
@@ -263,15 +265,15 @@ Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ "vũ khí
 
 2. Định giá cao cấp - Premium pricing (các gói dịch vụ giá trị cao - high-ticket offers)
 
-Tất cả quy về việc không bao giờ thỏa mãn với hiện tại và luôn mang lại giá trị. Chìa khóa ở đây nằm ở việc hoặc là bạn thực sự yêu quý khách hàng của mình, hoặc là bạn yêu công việc kinh doanh đến mức gián tiếp yêu luôn cả khách hàng (dành cho những ai đã "chán ngấy" việc giảm cân và thể hình).
+Tất cả quy về việc không bao giờ thỏa mãn với hiện tại và luôn mang lại giá trị. Chìa khóa ở đây nằm ở việc hoặc là bạn thực sự yêu quý khách hàng của mình, hoặc là bạn yêu công việc kinh doanh đến mức gián tiếp yêu luôn cả khách hàng (dành cho những ai đã “chán ngấy” việc giảm cân và thể hình).
 
-Bởi vì thực tế là tôi rất yêu quý các chủ phòng gym—các bạn là "cạ cứng" của tôi—nên tôi chẳng cần phải tự ép mình phải giải quyết mọi vấn đề liên quan đến việc vận hành một phòng gym. Mọi thứ diễn ra với tôi một cách rất tự nhiên. Thêm vào đó, tôi cảm thấy như mình đang sống gián tiếp qua trải nghiệm của từng chủ phòng gym. Và với những thành công đã đạt được, tôi nhận ra rằng khách hàng ở bất kỳ lĩnh vực nào cũng có thể cảm nhận được sự tận tâm đó đối với sự phát triển và khát khao giải quyết vấn đề của họ.
+Bởi vì thực tế là tôi rất yêu quý các chủ phòng gym—các bạn là “cạ cứng” của tôi—nên tôi chẳng cần phải tự ép mình phải giải quyết mọi vấn đề liên quan đến việc vận hành một phòng gym. Mọi thứ diễn ra với tôi một cách rất tự nhiên. Thêm vào đó, tôi cảm thấy như mình đang sống gián tiếp qua trải nghiệm của từng chủ phòng gym. Và với những thành công đã đạt được, tôi nhận ra rằng khách hàng ở bất kỳ lĩnh vực nào cũng có thể cảm nhận được sự tận tâm đó đối với sự phát triển và khát khao giải quyết vấn đề của họ.
 
 Và khi một khách hàng thực sự tin rằng bạn muốn họ có mặt ở đó và muốn giải quyết vấn đề cho họ, họ sẽ ở lại.
 
-Khi sự tận tâm đó không còn, mọi người sẽ rời đi, bởi vì họ cảm thấy mình đã "nhận được tất cả mọi thứ" và nghĩ rằng họ sẽ chẳng thể phát triển thêm được nữa.
+Khi sự tận tâm đó không còn, mọi người sẽ rời đi, bởi vì họ cảm thấy mình đã “nhận được tất cả mọi thứ” và nghĩ rằng họ sẽ chẳng thể phát triển thêm được nữa.
 
-Và nếu bạn cảm thấy mình đã cho họ "đủ" rồi, thì họ hoàn toàn có lý. Họ đã nhận được mọi thứ bạn có thể cung cấp. Và họ sẽ ra đi.
+Và nếu bạn cảm thấy mình đã cho họ “đủ” rồi, thì họ hoàn toàn có lý. Họ đã nhận được mọi thứ bạn có thể cung cấp. Và họ sẽ ra đi.
 
 Tôi tin rằng lý do cho sự thành công của chúng tôi là vì chúng tôi thực sự quan tâm đến khách hàng. Và chúng tôi thực sự muốn mọi người cùng phát triển, kiếm được nhiều tiền hơn một cách dễ dàng hơn.
 
@@ -281,7 +283,7 @@ Các phòng gym cũng vậy. Sự tận tâm với khách hàng và một môi t
 
 Quá đơn giản phải không?
 
-Tôi sẽ để bạn suy ngẫm về những câu hỏi này trước khi chúng ta đi sâu vào các giải pháp chiến thuật (tactical solutions) cho vấn đề "thùng thủng đáy" (hole-in-the-bucket problem):
+Tôi sẽ để bạn suy ngẫm về những câu hỏi này trước khi chúng ta đi sâu vào các giải pháp chiến thuật (tactical solutions) cho vấn đề “thùng thủng đáy” (hole-in-the-bucket problem):
 
 - Bạn có thể phục vụ tốt hơn đến mức nào nữa?
 

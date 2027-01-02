@@ -21,7 +21,7 @@ Ba đòn bẩy vĩ mô bao gồm:
 
 - **Đòn bẩy vĩ mô #2: Đòn bẩy về Sức chứa (Capacity Levers)**
 
-   - Đây là đòn bẩy "nặng đô" và dày dặn nhất. Phần này sẽ mổ xẻ toàn bộ các phương thức khác nhau nhằm tối đa hóa sức chứa của cơ sở phòng gym. Yếu tố này mang tính sống còn, vì nó cho phép bạn kiếm được nhiều tiền hơn gấp bội ngay trên mặt bằng phòng gym hiện có mà không cần mở rộng diện tích.
+   - Đây là đòn bẩy “nặng đô” và dày dặn nhất. Phần này sẽ mổ xẻ toàn bộ các phương thức khác nhau nhằm tối đa hóa sức chứa của cơ sở phòng gym. Yếu tố này mang tính sống còn, vì nó cho phép bạn kiếm được nhiều tiền hơn gấp bội ngay trên mặt bằng phòng gym hiện có mà không cần mở rộng diện tích.
 
 - **Đòn bẩy vĩ mô #3: Đòn bẩy về Chi phí vận hành (Overhead Levers)**
 
@@ -50,7 +50,7 @@ Bạn đã sẵn sàng để nắm bắt phần cốt lõi này trong bài toán
 
 #### **Câu chuyện của tôi, và có lẽ cũng là của bạn** 
 
-Nếu bạn giống tôi hồi mới bắt đầu, hẳn bạn cũng từng tự tay tính toán và nghĩ rằng: *"Chỉ cần có 200 khách hàng trả 200 USD/tháng, mình sẽ đút túi 40,000 USD/tháng và thành đại gia."* Thế là bạn hào hứng ký hợp đồng thuê mặt bằng với tư duy ngây thơ kiểu "mình cứ xây lên đi, khách khắc tự đến và rủ thêm cả họ hàng bạn bè", y như phần lớn chúng ta vẫn thường làm.
+Nếu bạn giống tôi hồi mới bắt đầu, hẳn bạn cũng từng tự tay tính toán và nghĩ rằng: *“Chỉ cần có 200 khách hàng trả 200 USD/tháng, mình sẽ đút túi 40,000 USD/tháng và thành đại gia.”* Thế là bạn hào hứng ký hợp đồng thuê mặt bằng với tư duy ngây thơ kiểu “mình cứ xây lên đi, khách khắc tự đến và rủ thêm cả họ hàng bạn bè”, y như phần lớn chúng ta vẫn thường làm.
 
 Rồi thực tế vả thẳng vào mặt: tiền thuê nhà, lương nhân viên, chi phí hành chính, tiền mua phần mềm, tiền thuê dọn dẹp, việc hành chính, thiết bị hỏng hóc, chi phí sản xuất tài liệu marketing và vật phẩm (áo thun, sự kiện, biển hiệu, áp phích), chi phí quảng cáo, và... tôi đã nhắc đến việc hành chính chưa nhỉ? Thú thực, tôi chưa bao giờ nghĩ xa hơn được khoản tiền thuê mặt bằng. Tôi hoàn toàn mù tịt về việc vận hành một doanh nghiệp lại ngốn nhiều tiền đến thế. 
 
@@ -64,11 +64,11 @@ Và hàng loạt rắc rối khác bắt đầu xuất hiện:
 
 - Một số chi phí tăng lên tương ứng với số lượng hội viên (chi phí nhân sự hành chính tăng, dọn dẹp nhiều hơn, thiết bị hỏng hóc/phải mua mới nhiều hơn, nâng cấp các gói phần mềm cao hơn, số giờ huấn luyện viên tăng lên). 
 
-- Khi tôi chạy các chiến dịch marketing, phần lớn khách hàng chẳng ở lại quá vài tháng. Và các hội viên cốt lõi trong phòng tập của tôi vẫn chỉ là nhóm 70–80 "cạ cứng" (OGs - original gangsters) đã đồng hành từ những ngày đầu. 
+- Khi tôi chạy các chiến dịch marketing, phần lớn khách hàng chẳng ở lại quá vài tháng. Và các hội viên cốt lõi trong phòng tập của tôi vẫn chỉ là nhóm 70–80 “cạ cứng” (OGs - original gangsters) đã đồng hành từ những ngày đầu. 
 
 - Ngay cả khi các khung giờ vàng đã kín chỗ, **tôi vẫn chật vật lắm mới đủ tiền trang trải qua ngày.** 
 
-Tôi đã cố vận hành doanh nghiệp dựa trên "_mô hình tạo lợi nhuận bị lỗi_" từ trong trứng nước. Giấc mơ hào hùng về một phòng tập sinh lời, về việc giúp mọi người đạt được mục tiêu thể hình, đang lụi tàn nhanh chóng khi tôi ngày càng kiệt sức. Nhìn vào gương và nghe khách hàng nhận xét trông mình chẳng khác nào một ông già cáu kỉnh, tôi quyết định dừng lại để nhìn nhận thật nghiêm túc về mớ hỗn độn mà mình đang vướng vào, cũng như tìm cách thoát ra bằng được. 
+Tôi đã cố vận hành doanh nghiệp dựa trên “_mô hình tạo lợi nhuận bị lỗi_“ từ trong trứng nước. Giấc mơ hào hùng về một phòng tập sinh lời, về việc giúp mọi người đạt được mục tiêu thể hình, đang lụi tàn nhanh chóng khi tôi ngày càng kiệt sức. Nhìn vào gương và nghe khách hàng nhận xét trông mình chẳng khác nào một ông già cáu kỉnh, tôi quyết định dừng lại để nhìn nhận thật nghiêm túc về mớ hỗn độn mà mình đang vướng vào, cũng như tìm cách thoát ra bằng được. 
 
 Nếu bạn thấy mình trong những vấn đề này, rất có thể bạn cũng đang dẫm lên vết xe đổ của cái mô hình què quặt đó. Tin vui là chúng ta chuẩn bị sửa lại cho đúng. Nhưng trước khi làm điều đó, hãy nhìn thẳng vào các con số của bạn. Không gì kích thích tinh thần giải quyết vấn đề bằng việc nhìn thấy rõ ràng trắng đen trên giấy. 
 
@@ -92,27 +92,29 @@ Hình minh họa ở trang tiếp theo chỉ ra vấn đề cốt lõi của ng�
 
 ![](../../assets/images/gym-launch/02-07-02-1.png)
 
+![](../../assets/images/gym-launch/02-07-02-2.png)
+
 | Thông số vận hành | Giá trị |
 | :--- | :--- |
 | **Mô hình** | Huấn luyện nhóm lớn *(Large Group Training)* |
 | **Sức chứa mỗi ca** | Tối đa 16 người / buổi *(16 people / session)* |
-| **Phí hội viên bình quân (EFT)** | \$120 / tháng |
+| **Phí hội viên bình quân (EFT)** | $120 / tháng |
 | **Số hội viên hiện tại** | 100 người |
 | **Số ca tập mỗi ngày** | 7 ca / ngày |
 | **Sức chứa tối đa 1 (Max Cap₁)** | **114 hội viên** *(giả định 100% người đi tập mỗi ngày)* |
 | **Sức chứa tối đa 2 (Max Cap₂)** | **134 hội viên** *(giả định tỷ lệ điểm danh trung bình ngành đạt 85%)* |
-| **Doanh thu tối đa (Max Rev)** | **\$16,000 / tháng** *(134 hội viên × \$120)* |
+| **Doanh thu tối đa (Max Rev)** | **$16,000 / tháng** *(134 hội viên × $120)* |
 
-| Khoản mục chi phí<br/>(Tổng chi phí (1~6): \$14,500) | Số tiền |
+| Khoản mục chi phí<br/>(Tổng chi phí (1~6): $14,500) | Số tiền |
 | :--- | :--- |
-| **1. Tiền thuê mặt bằng (Rent)** | \$4,250 |
-| **2. Lương huấn luyện viên (Payroll)** | \$4,000 *(163 ca × \$25)* |
-| **3. Lương quản lý / hành chính (Admin)** | \$2,750 |
-| **4. Chi phí Marketing (Mktg)** | \$1,000 |
-| **5. Điện nước / Phần mềm / Vệ sinh (Utilities/Software/Cleaning)** | \$1,750 |
-| **6. Chi phí khác (Misc)** | \$750 |
-| **7. Thu nhập chủ phòng tập (Owner Pay)** | **\$1,500** |
-| **8. Lợi nhuận ròng (Profit)** | **\$0** |
+| **1. Tiền thuê mặt bằng (Rent)** | $4,250 |
+| **2. Lương huấn luyện viên (Payroll)** | $4,000 *(163 ca × $25)* |
+| **3. Lương quản lý / hành chính (Admin)** | $2,750 |
+| **4. Chi phí Marketing (Mktg)** | $1,000 |
+| **5. Điện nước / Phần mềm / Vệ sinh (Utilities/Software/Cleaning)** | $1,750 |
+| **6. Chi phí khác (Misc)** | $750 |
+| **7. Thu nhập chủ phòng tập (Owner Pay)** | **$1,500** |
+| **8. Lợi nhuận ròng (Profit)** | **$0** |
 
 > Người dịch: Lợi nhuận ròng có thể hiểu là phần mà doanh nghiệp còn giữ lại được để làm nguồn lực (hoặc dự phòng) cho doanh nghiệp mà không cần phải tăng vốn.
 
@@ -202,7 +204,7 @@ Nhưng ngay cả với 131 hội viên — tại một cơ sở hoạt động t
 
 Tóm lại, lợi nhuận của bạn chỉ vỏn vẹn 2,920 USD/tháng (15,720 USD doanh thu trừ đi 12,800 USD các chi phí kể trên). Đó là tính cho một cơ sở đã tối đa hóa 100% công suất trong một thế giới hoàn hảo, với 0 USD trả cho nhân viên hành chính hay lễ tân, 0 USD tiền hoa hồng bán hàng, và 0 USD chi cho việc đào tạo nâng cao năng lực nhân sự. Danh sách những thứ LẼ RA bạn phải chi tiền để biến đây thành một cỗ máy kinh doanh tự vận hành còn dài nữa. Điều này có nghĩa là ngay cả khi bạn trả ai đó 1,000 USD/tháng để làm việc vặt hành chính, số tiền mang về nhà của bạn chỉ còn 1,920 USD/tháng — mức tiền hầu như chỉ đủ để các phòng gym thoi thóp sống qua ngày. Đây là thực trạng của phần lớn các chủ phòng gym… để rồi cuối cùng họ kiệt sức.
 
-Tôi không rõ bạn thế nào, nhưng với việc cày cuốc hơn 80 tiếng/tuần — mức trung bình của hầu hết chủ phòng gym — thì mức thù lao thực tế trên mỗi giờ làm việc của bạn chỉ là 9,13 USD (2,920 USD thu nhập hàng tháng chia cho 320 giờ làm việc mỗi tháng).
+Tôi không rõ bạn thế nào, nhưng với việc cày cuốc hơn 80 tiếng/tuần — mức trung bình của hầu hết chủ phòng gym — thì mức thù lao thực tế trên mỗi giờ làm việc của bạn chỉ là 9.13 USD (2,920 USD thu nhập hàng tháng chia cho 320 giờ làm việc mỗi tháng).
 
 Tôi không biết có nói hộ được lòng bạn không, nhưng tôi dám cá là mức thu nhập mang về nhà kiểu này không phải thứ mà bất kỳ ai trong chúng ta từng mơ ước khi đặt bút ký hợp đồng thuê mặt bằng 5 năm và nướng cả tiền tiết kiệm cả đời để mở phòng gym.
 

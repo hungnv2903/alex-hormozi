@@ -31,7 +31,7 @@ Chúng tôi đã vực dậy những phòng gym đang có tỷ lệ rời bỏ h
 
 Và hãy nhớ rằng, việc giảm tỷ lệ rời bỏ từ 9% xuống 3% tính theo tháng không chỉ là tăng trưởng kinh doanh 6%, mà là gia tăng giá trị trọn đời (**LTV**) đến 300%. Quỷ dữ nằm ở chi tiết. Tôi chưa từng thấy một phòng gym nào có tỷ lệ rời bỏ dưới 3% mà lại không kiếm được lợi nhuận tốt. Bạn phải làm chủ được tỷ lệ rời bỏ, nếu không nó sẽ quay lại làm chủ bạn.
 
-Bây giờ, hãy cùng mổ xẻ kỹ hơn từng "kỵ sĩ" này.
+Bây giờ, hãy cùng mổ xẻ kỹ hơn từng “kỵ sĩ” này.
 
 #### **Công cụ giữ chân #1: Chủ động liên hệ (Reach-Outs)**
 
@@ -39,13 +39,13 @@ Tôi có thể cố làm cho nó nghe có vẻ cao siêu, nhưng tất cả nh�
 
 Mục tiêu là để tán dương, khen ngợi tiến bộ của khách hàng, sau đó giải quyết bất kỳ rắc rối nhỏ nào họ đang gặp phải. Kênh giao tiếp này chính là nền móng của mối quan hệ. Chúng ta phải giữ cho nó luôn thông suốt để duy trì mối quan hệ đó.
 
-Bạn nên ghi chú lại mọi sự kiện quan trọng trong đời hoặc những "chiến thắng" nhỏ của khách hàng được nhắc đến trong các buổi họp nhóm chớp nhoáng hàng ngày (team huddles). (Tôi sẽ giải thích kỹ hơn về các buổi họp nhóm này sau). Bằng cách này, mọi người có thể chia sẻ ghi chú cho nhau, và khi đến lịch bạn phải liên hệ, bạn có thể lồng ghép yếu tố cá nhân hóa vào đó. Đừng bao giờ đánh giá thấp sức mạnh của sự quan tâm cá nhân. Con người luôn khao khát được chú ý. Hãy cho họ điều đó.
+Bạn nên ghi chú lại mọi sự kiện quan trọng trong đời hoặc những “chiến thắng” nhỏ của khách hàng được nhắc đến trong các buổi họp nhóm chớp nhoáng hàng ngày (team huddles). (Tôi sẽ giải thích kỹ hơn về các buổi họp nhóm này sau). Bằng cách này, mọi người có thể chia sẻ ghi chú cho nhau, và khi đến lịch bạn phải liên hệ, bạn có thể lồng ghép yếu tố cá nhân hóa vào đó. Đừng bao giờ đánh giá thấp sức mạnh của sự quan tâm cá nhân. Con người luôn khao khát được chú ý. Hãy cho họ điều đó.
 
 Nếu ai đó mất rất nhiều thời gian (hơn 24 giờ) để phản hồi tin nhắn của bạn hoặc phớt lờ hoàn toàn, rất có thể họ đang trên con đường chuẩn bị hủy gói tập. Đây là thứ mà bạn có thể gọi là “chỉ báo dẫn dắt” (**leading indicator**). Bạn nên đẩy những khách hàng này lên mức ưu tiên cao, liên hệ nhiều lần, hoặc ghi chú vào phần mềm quản lý quan hệ khách hàng (**CRM**) để lập tức kéo họ ra trò chuyện riêng ngay khi họ bước chân tới phòng gym.
 
 Miễn là mọi người đều được “chạm” đến tối thiểu mỗi 14 ngày một lần, bạn có thể hoàn toàn yên tâm rằng mình đã thực hiện biện pháp phòng ngừa cốt lõi để giữ chân khách hàng.
 
-Về cơ bản, bạn có thể chia toàn bộ khách hàng thành các nhóm và phân công mỗi huấn luyện viên phụ trách một nhóm. Điều này phụ thuộc vào quy mô và cơ sở hạ tầng phòng gym của bạn. Việc liên hệ với 200 khách hàng đóng phí tự động hàng tháng (**EFT**) rất khác so với việc liên hệ 600 người trở lên. (Tôi sẽ không bàn sâu về hệ thống dành cho quy mô từ 400+ EFT với mức giá \$200/tháng, vì hầu hết những ai đang đọc sách này chưa vươn tới mức đó).
+Về cơ bản, bạn có thể chia toàn bộ khách hàng thành các nhóm và phân công mỗi huấn luyện viên phụ trách một nhóm. Điều này phụ thuộc vào quy mô và cơ sở hạ tầng phòng gym của bạn. Việc liên hệ với 200 khách hàng đóng phí tự động hàng tháng (**EFT**) rất khác so với việc liên hệ 600 người trở lên. (Tôi sẽ không bàn sâu về hệ thống dành cho quy mô từ 400+ EFT với mức giá $200/tháng, vì hầu hết những ai đang đọc sách này chưa vươn tới mức đó).
 
 #### **Giao tiếp chân thành thu hút sự chú ý**
 
@@ -91,7 +91,7 @@ Hãy ghi nhớ: Sự thấu cảm và kết nối chính là lý do khiến khá
 
 Nhiều chủ phòng tập thường đợi đến cuối tháng mới làm báo cáo điểm danh. Như vậy là quá muộn. Bạn đang bỏ lỡ rất nhiều khách hàng tiềm năng. Làm báo cáo hàng tuần là một ý hay, nhưng lý tưởng nhất là bạn phải nắm được ai đã vắng mặt tính đến hết thứ Tư hàng tuần.
 
-Triển khai ngay quy trình tiếp cận này cho nhóm khách hàng "báo động đỏ" (red-flag customers), bạn sẽ chặn đứng tình trạng khách rời bỏ dịch vụ (churn) ngay lập tức.
+Triển khai ngay quy trình tiếp cận này cho nhóm khách hàng “báo động đỏ” (red-flag customers), bạn sẽ chặn đứng tình trạng khách rời bỏ dịch vụ (churn) ngay lập tức.
 
 Làm ngay đi. Nói thật đấy.
 
@@ -117,7 +117,7 @@ Lần đầu tiên là ngay sau khi họ đăng ký. Hãy gửi một tấm thi�
 
 Tôi khuyên bạn nên giữ mọi thứ thật đơn giản. Theo kinh nghiệm của tôi, những hệ thống phức tạp thường không mang lại hiệu quả.
 
-Lần thứ hai thiệp viết tay phát huy tác dụng là khi bạn muốn xin lời giới thiệu (referral). Hãy áp dụng quy trình dưới đây, và mỗi huấn luyện viên (PT) sẽ có trong tay 10 KHTN "nóng" mỗi tuần.
+Lần thứ hai thiệp viết tay phát huy tác dụng là khi bạn muốn xin lời giới thiệu (referral). Hãy áp dụng quy trình dưới đây, và mỗi huấn luyện viên (PT) sẽ có trong tay 10 KHTN “nóng” mỗi tuần.
 
 Bước 1: Chia khách hàng thành 4 nhóm—A, B, C, D.
 
@@ -127,19 +127,19 @@ Bước 3: Giao mỗi cột cho một HLV.
 
 Bước 4: Tiếp tục chia danh sách của từng HLV thành 4 nhóm nhỏ hơn (tương ứng với 4 tuần trong tháng).
 
-Bước 5: HLV viết thiệp gửi cho từng người trong danh sách của tuần đó, với phần tái bút (P.S.) như sau: *"Hãy chụp lại tấm thiệp này và nhắn tin cho một người bạn tuyệt vời của bạn—người mà bạn ước gì đang ở đây cùng bạn và nhà ở gần phòng tập, tháng đầu tiên tập luyện của họ sẽ do chúng tôi tài trợ."*
+Bước 5: HLV viết thiệp gửi cho từng người trong danh sách của tuần đó, với phần tái bút (P.S.) như sau: *“Hãy chụp lại tấm thiệp này và nhắn tin cho một người bạn tuyệt vời của bạn—người mà bạn ước gì đang ở đây cùng bạn và nhà ở gần phòng tập, tháng đầu tiên tập luyện của họ sẽ do chúng tôi tài trợ.”*
 
-Bước 6: Chính HLV đó sẽ chủ động hỏi lại khách hàng khi họ đến phòng tập trong tuần: *"Sandy, bạn đã gửi tấm thiệp của mình cho ai thế?"* (Chắc là họ quên bén và chưa gửi cho ai cả).
+Bước 6: Chính HLV đó sẽ chủ động hỏi lại khách hàng khi họ đến phòng tập trong tuần: *“Sandy, bạn đã gửi tấm thiệp của mình cho ai thế?”* (Chắc là họ quên bén và chưa gửi cho ai cả).
 
-Bước 7: Ngay lúc đó, hãy nói: *"Đừng lo, tôi không buồn đâu. Nhưng nếu có thể, bạn *sẽ* gửi nó cho ai? Được thôi, tuyệt vời—lấy điện thoại ra ngay nào."*
+Bước 7: Ngay lúc đó, hãy nói: *“Đừng lo, tôi không buồn đâu. Nhưng nếu có thể, bạn *sẽ* gửi nó cho ai? Được thôi, tuyệt vời—lấy điện thoại ra ngay nào.”*
 
-Bước 8: HLV cầm điện thoại của khách, quay một video ngắn 20 giây cùng với họ. Nói đại loại như: *"Này, Sandy vừa nhắc đến bạn đấy. Nếu bạn cũng tuyệt vời như cô ấy, tôi rất muốn làm quen. Hãy ghé qua và chơi nhé."*
+Bước 8: HLV cầm điện thoại của khách, quay một video ngắn 20 giây cùng với họ. Nói đại loại như: *“Này, Sandy vừa nhắc đến bạn đấy. Nếu bạn cũng tuyệt vời như cô ấy, tôi rất muốn làm quen. Hãy ghé qua và chơi nhé.”*
 
 Bước 9: Gửi đoạn video đó qua tin nhắn nhóm cho khách hàng tiềm năng (prospect) kèm theo số điện thoại cá nhân của HLV.
 
 Bước 10: Sau đó, HLV sẽ chủ động liên hệ từ số điện thoại của mình, lưu thông tin họ như một **Lead** và lên lịch hẹn đến tham quan phòng tập.
 
-Bí quyết không nằm ở tấm thiệp, mà nằm ở những gì bạn làm **SAU KHI** gửi thiệp. Tấm thiệp tạo cho bạn một "vốn liếng quan hệ" (relational capital) đủ để khiến họ cảm thấy hơi áy náy vì đã không tặng suất tập miễn phí cho một người bạn. Đó là lý do phương pháp này hiệu quả.
+Bí quyết không nằm ở tấm thiệp, mà nằm ở những gì bạn làm **SAU KHI** gửi thiệp. Tấm thiệp tạo cho bạn một “vốn liếng quan hệ” (relational capital) đủ để khiến họ cảm thấy hơi áy náy vì đã không tặng suất tập miễn phí cho một người bạn. Đó là lý do phương pháp này hiệu quả.
 
 Cách thứ ba để sử dụng thiệp là dùng chúng như một điểm chạm kết nối thuần túy. Hãy gửi thiệp vào các cột mốc—sau ba, sáu và mười hai tháng đồng hành cùng phòng tập—chỉ để nói lời cảm ơn. Bạn càng gửi nhiều thiệp mà KHÔNGnhằm mục đích vụ lợi, bạn càng nhận được sự hưởng ứng mạnh mẽ hơn khi thực sự cất lời nhờ vả.
 
@@ -151,7 +151,7 @@ Trụ cột tiếp theo là tổ chức các buổi giao lưu định kỳ cho k
 
 Hãy tổ chức sự kiện theo lịch cố định. Đừng thông báo trước khoảng thời gian giữa các sự kiện, cứ đến lịch là tổ chức. Tần suất 21 ngày một lần là một gợi ý tuyệt vời.
 
-Dưới đây là "bí quyết gia truyền" của tôi để các sự kiện khách hàng luôn thành công rực rỡ:
+Dưới đây là “bí quyết gia truyền” của tôi để các sự kiện khách hàng luôn thành công rực rỡ:
 
 1. Chúng ta sẽ trả tiền thuê người trông trẻ—thành viên chỉ việc dẫn con theo.
 
@@ -161,11 +161,11 @@ Dưới đây là "bí quyết gia truyền" của tôi để các sự kiện k
 
 4. Chúng ta gửi thiệp mời viết tay, đặc biệt ưu tiên khách hàng mới.
 
-Tại sao phương pháp này lại hiệu quả đến vậy? Vì nó tạo cho mọi người một cái cớ để giao du. Phần lớn mọi người chẳng có kế hoạch gì sất. Phần lớn mọi người đều tẻ nhạt. Và giờ đây, phòng tập của bạn đang "vượt kỳ vọng" (overdeliver) bằng cách mang lại giá trị vượt ra ngoài khuôn khổ tập luyện fitness.
+Tại sao phương pháp này lại hiệu quả đến vậy? Vì nó tạo cho mọi người một cái cớ để giao du. Phần lớn mọi người chẳng có kế hoạch gì sất. Phần lớn mọi người đều tẻ nhạt. Và giờ đây, phòng tập của bạn đang “vượt kỳ vọng” (overdeliver) bằng cách mang lại giá trị vượt ra ngoài khuôn khổ tập luyện fitness.
 
-Sự kiện mang lại tiền cho bạn theo nhiều cách. Bạn giảm được tỷ lệ rời bỏ dịch vụ nhờ việc bồi đắp mối quan hệ sâu sắc hơn với khách hàng. Cả những thành viên "cạo cội" (OGs) lẫn lính mới đều đang mở rộng quan hệ. Bạn có cơ hội tiếp cận và bán hàng cho bạn bè của họ thông qua chính sách đi kèm bạn bè. Lấy ví dụ, khi tổ chức đi chơi golf mini, bạn đã lo trọn tiền thuê người trông trẻ, nên họ đã rất vui vẻ rồi. Nhưng nếu họ chọn dẫn thêm một người bạn, bạn cũng sẽ đài thọ luôn vé chơi golf cho cả hai. Điều này đẩy nguyên lý **có qua có lại** (reciprocity) về phía bạn. Nếu bạn gặp gỡ bạn bè của khách hàng tại một sự kiện do phòng tập tài trợ, xác suất rất cao là họ sẽ ghé qua tham quan cơ sở của bạn vào một thời điểm nào đó.
+Sự kiện mang lại tiền cho bạn theo nhiều cách. Bạn giảm được tỷ lệ rời bỏ dịch vụ nhờ việc bồi đắp mối quan hệ sâu sắc hơn với khách hàng. Cả những thành viên “cạo cội” (OGs) lẫn lính mới đều đang mở rộng quan hệ. Bạn có cơ hội tiếp cận và bán hàng cho bạn bè của họ thông qua chính sách đi kèm bạn bè. Lấy ví dụ, khi tổ chức đi chơi golf mini, bạn đã lo trọn tiền thuê người trông trẻ, nên họ đã rất vui vẻ rồi. Nhưng nếu họ chọn dẫn thêm một người bạn, bạn cũng sẽ đài thọ luôn vé chơi golf cho cả hai. Điều này đẩy nguyên lý **có qua có lại** (reciprocity) về phía bạn. Nếu bạn gặp gỡ bạn bè của khách hàng tại một sự kiện do phòng tập tài trợ, xác suất rất cao là họ sẽ ghé qua tham quan cơ sở của bạn vào một thời điểm nào đó.
 
-**Mẹo chuyên gia:** Nếu bạn quyết định tổ chức sự kiện tại một địa điểm kinh doanh bên ngoài (thậm chí là một chuỗi cửa hàng), bạn thường có thể thương lượng mức giá ưu đãi hoặc thậm chí được miễn phí hoàn toàn địa điểm cho buổi tối hôm đó, đơn giản vì bạn đang mang lại nguồn khách hàng mới cho họ. Đây chính là cách bạn tạo dựng tầm ảnh hưởng như một "thị trưởng" trong khu phố của mình. Ai mà chẳng yêu quý một kẻ mang lại khách hàng cho họ, đúng không? Làm điều này đủ nhiều lần, họ sẽ tự khắc giới thiệu khách về lại cho bạn, kẹp thẻ giảm giá/miễn phí dịch vụ của bạn vào tờ rơi của họ, hoặc trả ơn bạn bằng một hình thức nào đó.
+**Mẹo chuyên gia:** Nếu bạn quyết định tổ chức sự kiện tại một địa điểm kinh doanh bên ngoài (thậm chí là một chuỗi cửa hàng), bạn thường có thể thương lượng mức giá ưu đãi hoặc thậm chí được miễn phí hoàn toàn địa điểm cho buổi tối hôm đó, đơn giản vì bạn đang mang lại nguồn khách hàng mới cho họ. Đây chính là cách bạn tạo dựng tầm ảnh hưởng như một “thị trưởng” trong khu phố của mình. Ai mà chẳng yêu quý một kẻ mang lại khách hàng cho họ, đúng không? Làm điều này đủ nhiều lần, họ sẽ tự khắc giới thiệu khách về lại cho bạn, kẹp thẻ giảm giá/miễn phí dịch vụ của bạn vào tờ rơi của họ, hoặc trả ơn bạn bằng một hình thức nào đó.
 
 Tiếp nối thành công đó bằng thái độ niềm nở, thân thiện, đồng thời kết nối người bạn kia với một HLV (hoặc chính bạn), để bạn có thể vừa chơi golf vừa trò chuyện, tìm hiểu về họ. Nếu hôm sau bạn mời họ đến phòng tập thử sức một buổi, liệu họ có nỡ từ chối không? Xác suất từ chối cực kỳ thấp.
 
@@ -183,7 +183,7 @@ Bạn thấy đấy, mọi thứ đang dần khớp với nhau phải không?
 
 - Rửa xe gây quỹ từ thiện 
 
-- Đêm "xõa" ẩm thực (Cheat Meal Night) 
+- Đêm “xõa” ẩm thực (Cheat Meal Night) 
 
 - Tiệc buffet tự nấu: Món tráng miệng/Món ăn lành mạnh 
 
@@ -213,7 +213,7 @@ Bạn thấy đấy, mọi thứ đang dần khớp với nhau phải không?
 
 #### **Công cụ giữ chân khách hàng #5: Phỏng vấn khi rời đi (Exit Interviews)** 
 
-Mảnh ghép cuối cùng trong "bộ tứ kỵ sĩ" giữ chân khách hàng cực kỳ đơn giản: phỏng vấn khi khách muốn hủy dịch vụ (exit interviews). 
+Mảnh ghép cuối cùng trong “bộ tứ kỵ sĩ” giữ chân khách hàng cực kỳ đơn giản: phỏng vấn khi khách muốn hủy dịch vụ (exit interviews). 
 
 Nếu làm đúng cách, bạn có thể cứu vãn một nửa — vâng, là MỘT NỬA — số lượng khách hàng định hủy gói tập. Hãy tưởng tượng bạn có thể cắt giảm một nửa tỷ lệ khách rời bỏ (churn rate) (hoặc thực tế hơn là khoảng 25%, vì một nửa số khách hủy thực ra chỉ đơn giản là những người lười gọi điện cập nhật thông tin thanh toán mới — phải, tôi hiểu điều đó vì tôi từng trải qua rồi). Dù sao đi nữa, với nửa còn lại thực sự muốn hủy dịch vụ, bạn vẫn có thể giữ lại được một nửa trong số đó. Nghe có vẻ không nhiều, nhưng những phản hồi từ các buổi phỏng vấn này có giá trị vô giá giúp bạn cải thiện dịch vụ. Và việc cứu vãn được 25% số khách hủy đồng nghĩa với việc gia tăng 33% chỉ số **LTV** (Giá trị vòng đời khách hàng) — một con số không hề nhỏ chút nào. 
 
@@ -229,7 +229,7 @@ Và rất nhiều lần, qua những cuộc trò chuyện này, chúng tôi phá
 
 Một kịch bản giao tiếp như vậy ngay từ đầu sẽ mang lại hiệu quả kỳ diệu. Và đó là sự thật: nếu bạn giúp ai đó giải quyết được vấn đề, bạn sẽ giúp họ kiên trì đến cùng. Phỏng vấn khi rời đi cho khách hàng thấy rằng bạn thực sự quan tâm và THỰC SỰ MUỐN họ bám sát mục tiêu mà họ từng đặt ra ban đầu (điều mà bạn nên làm). 
 
-Bản chất của kịch bản này là một đợt "bán lại" (re-sell). Hãy áp dụng khung tư duy **C-L-O-S-E-R**: 
+Bản chất của kịch bản này là một đợt “bán lại” (re-sell). Hãy áp dụng khung tư duy **C-L-O-S-E-R**: 
 
 - **C (Customer's Original Goal - Mục tiêu ban đầu):** “Điều gì đã đưa bạn đến với chúng tôi khi bạn quyết định đăng ký ban đầu?” 
 

@@ -19,7 +19,7 @@ Hãy học nó. Hãy dùng nó. Kiếm tiền từ nó. Sau đó truyền lại 
 
 3. **O**VERVIEW (Tổng quan) những nỗi đau và trải nghiệm trong quá khứ của họ.
 
-4. **S**ELL (Bán) cho họ "chuyến nghỉ dưỡng" trong mơ.
+4. **S**ELL (Bán) cho họ “chuyến nghỉ dưỡng” trong mơ.
 
 5. **E**XPLAIN (Giải thích và triệt tiêu) mọi lo lắng của họ.
 
@@ -99,7 +99,7 @@ Sơ đồ nhỏ này sẽ kiếm cho bạn nhiều tiền hơn bạn tưởng t�
 
 Khi đi du lịch nghỉ dưỡng, chẳng ai muốn nghe về hàng chờ kiểm tra an ninh TSA, khu nhận hành lý, các chuyến bay bị hoãn, thời gian quá cảnh hay việc đổi múi giờ cả. Họ chỉ muốn nghe về Hawaii. Thế nên, đừng nói với khách hàng tiềm năng về hệ thống bài tập, cách chọn bài, các nguyên tắc đằng sau thực đơn dinh dưỡng hay những thứ đại loại thế. 
 
-Họ. Không. Quan. Tâm. Họ chỉ muốn "Hawaii" mà thôi. 
+Họ. Không. Quan. Tâm. Họ chỉ muốn “Hawaii” mà thôi. 
 
 Hãy bán cho họ những thứ hào hứng trước, rồi sau đó mới dạy họ phần còn lại một khi họ thực sự chịu lắng nghe bạn (nói cách khác là sau khi họ móc ví đưa tiền cho bạn rồi). 
 
@@ -138,19 +138,21 @@ Quá trình bạn vừa áp dụng với từng trường hợp trên chính là
 **CÔNG THỨC BẺ GÃY NIỀM TIN CŨ**
 (_Belief-Breaking Formula_)
 
+![](../../assets/images/gym-launch/01-06-01.png)
+
 | # | Công thức | Ví dụ thực chiến |
 | :---: | :--- | :--- |
-| **1** | **Nói ra điều họ đang TIN**<br/>*(Say what they believe)* | *"Anh vẫn tin là tung ra các ưu đãi phễu đầu vào giá rẻ (cheap front-end offers) thì hiệu quả sao?"* |
-| **2** | **Chỉ ra tại sao điều đó SAI**<br/>*(Say why it is wrong)* | *"Làm thế làm sao tạo đủ dòng tiền (cash flow) để tái đầu tư vào marketing hay chi trả chi phí thu hút khách hàng mới?"* |
-| **3** | **Đưa ra giải pháp ĐÚNG**<br/>*(Say what is right)* | *"Hãy dùng chiến lược thu hút đầu vào giá cao (high-ticket front-end acquisition)."* |
-| **4** | **Giải thích tại sao nó ĐÚNG**<br/>*(Say WHY it is right)* | *"Nó cho phép anh thoải mái chi bạo tay bao nhiêu cũng được để kéo khách về mà vẫn nắm chắc phần sinh lời."* |
-| **5** | **Đưa ra BẰNG CHỨNG**<br/>*(Show proof - 3rd party stats + testimonials)* | *"Nếu không tin tôi hay các con số toán học này? ... Hãy nhìn vào hơn 1,000 phòng gym khác đã làm được."* |
+| **1** | **Nói ra điều họ đang TIN**<br/>*(Say what they believe)* | *“Anh vẫn tin là tung ra các ưu đãi phễu đầu vào giá rẻ (cheap front-end offers) thì hiệu quả sao?”* |
+| **2** | **Chỉ ra tại sao điều đó SAI**<br/>*(Say why it is wrong)* | *“Làm thế làm sao tạo đủ dòng tiền (cash flow) để tái đầu tư vào marketing hay chi trả chi phí thu hút khách hàng mới?”* |
+| **3** | **Đưa ra giải pháp ĐÚNG**<br/>*(Say what is right)* | *“Hãy dùng chiến lược thu hút đầu vào giá cao (high-ticket front-end acquisition).”* |
+| **4** | **Giải thích tại sao nó ĐÚNG**<br/>*(Say WHY it is right)* | *“Nó cho phép anh thoải mái chi bạo tay bao nhiêu cũng được để kéo khách về mà vẫn nắm chắc phần sinh lời.”* |
+| **5** | **Đưa ra BẰNG CHỨNG**<br/>*(Show proof - 3rd party stats + testimonials)* | *“Nếu không tin tôi hay các con số toán học này? ... Hãy nhìn vào hơn 1,000 phòng gym khác đã làm được.”* |
 
 Hy vọng là đến đây bạn đã nắm được mấu chốt. Bạn cần làm nổi bật cả mặt tốt lẫn mặt xấu dựa trên ba trụ cột cốt lõi: tập luyện (fitness), dinh dưỡng (nutrition) và đồng hành cam kết (accountability).
 
 Giờ thì, sau khi đã đập tan mọi niềm tin sai lầm của khách hàng về lý do tại sao họ thất bại trong quá khứ, đã đến lúc xây dựng lại sự tự tin cho họ. Họ đã biết vì sao trước đây họ thất bại. Giờ là lúc chúng ta chuẩn bị cho họ thành công.
 
-“Tôi nghĩ chị sẽ cực kỳ thích chương trình này đấy. Để có thể đăng ký cho bạn một trong các suất cuối cùng của chương trình, tôi cần biết liệu bạn có thể cam kết tuân thủ cả ba trụ cột mà tôi vừa nhắc đến không—gồm tập luyện, dinh dưỡng và đồng hành cam kết. Hãy bắt đầu với việc tập luyện nhé.”
+“Tôi nghĩ chị sẽ cực kỳ thích chương trình này đấy. Để có thể đăng ký cho chị một trong các suất cuối cùng của chương trình, tôi cần biết liệu chị có thể cam kết tuân thủ cả ba trụ cột mà tôi vừa nhắc đến không—gồm tập luyện, dinh dưỡng và đồng hành cam kết. Hãy bắt đầu với việc tập luyện nhé.”
 
 TẬP LUYỆN: “Chị có thể đến đây tập cùng huấn luyện viên 3 ngày một tuần trong [ _khoảng thời gian_ ] tới chứ? Tuyệt vời. Quá dễ phải không nào.”
 
@@ -223,11 +225,11 @@ Xét về các **rào cản đặc thù trong ngành thể hình (fitness-specif
 
 Thực ra đây không phải là rào cản thật sự, thế nên đừng có hoang mang khi khách hàng tiềm năng phun ra mấy câu kỳ cục đó. Thực ra họ vẫn muốn mua hàng đấy chứ. 
 
-Nắm được cách vượt qua những rào cản này, bạn sẽ chốt được nhiều sale hơn và giúp nhiều người khỏe mạnh hơn. (Để biết thêm chi tiết, hãy xem phần BONUS "Xử Lý Rào Cản" ở cuối sách. Nhưng đừng lật qua đó vội, bạn sẽ bị phân tâm đấy. Phần đó chỉ chứa các câu xử lý từ chối mà chúng tôi thực sự dùng để chốt sale, loại bỏ hoàn toàn những thứ sáo rỗng mà chẳng ai thèm đồng ý.) 
+Nắm được cách vượt qua những rào cản này, bạn sẽ chốt được nhiều sale hơn và giúp nhiều người khỏe mạnh hơn. (Để biết thêm chi tiết, hãy xem phần BONUS “Xử Lý Rào Cản” ở cuối sách. Nhưng đừng lật qua đó vội, bạn sẽ bị phân tâm đấy. Phần đó chỉ chứa các câu xử lý từ chối mà chúng tôi thực sự dùng để chốt sale, loại bỏ hoàn toàn những thứ sáo rỗng mà chẳng ai thèm đồng ý.) 
 
 Lưu ý: Nếu bạn bán hàng tốt, bạn sẽ chẳng cần đến chúng. Nếu bạn cảm thấy mình lúc nào cũng phải chật vật tranh cãi với khách để chốt sale, có khả năng đã có gì đó sai sót ở các bước đầu trong quy trình này. (Thường là do bạn chưa dành đủ thời gian để đào sâu khoảng trống (GAP), khoét sâu nhu cầu và xoáy vào vòng lặp nỗi đau của họ). Nhưng nếu bạn đã làm tốt tất cả các bước trước đó, và bạn tràn đầy năng lượng (thật sự) cùng một nụ cười rạng rỡ (thật sự), thì những chiến thuật này sẽ giúp bạn hỗ trợ khách hàng đưa ra quyết định mà cả hai đều biết họ nên làm. 
 
-Và bạn càng luyện tập nhiều, mọi thứ sẽ càng mượt mà, và bạn có thể lôi chúng ra sử dụng bất cứ lúc nào bạn muốn. Nghệ sĩ Eminem từng đọc cả cuốn từ điển để trang bị mọi "vũ khí" trong kho tàng của mình—anh ấy nắm rõ từng từ ngữ. Đối với một người bán hàng (sales person), danh sách các đòn chốt sale này chính là vũ khí của bạn. Hãy chắc chắn rằng bạn luôn ra sân với phong độ đỉnh cao nhất. 
+Và bạn càng luyện tập nhiều, mọi thứ sẽ càng mượt mà, và bạn có thể lôi chúng ra sử dụng bất cứ lúc nào bạn muốn. Nghệ sĩ Eminem từng đọc cả cuốn từ điển để trang bị mọi “vũ khí” trong kho tàng của mình—anh ấy nắm rõ từng từ ngữ. Đối với một người bán hàng (sales person), danh sách các đòn chốt sale này chính là vũ khí của bạn. Hãy chắc chắn rằng bạn luôn ra sân với phong độ đỉnh cao nhất. 
 
 #### REINFORCE (Củng cố) quyết định của họ
 
@@ -247,7 +249,7 @@ Ba bước chúng tôi thực hiện để củng cố quyết định gia nhậ
 
 Ngày nay, phần lớn những việc này có thể tự động hóa bằng hệ thống và công nghệ. Nhưng bạn vẫn nên xây dựng một trải nghiệm được chuẩn bị kỹ lưỡng cho khách hàng mới, giúp họ cảm thấy mình đặc biệt và tự tin rằng họ đã đưa ra quyết định đúng đắn. 
 
-Bạn biết thừa rằng họ đã có một quyết định sáng suốt khi đăng ký tập luyện cùng bạn. Để biến điều đó thành sự thật, bạn chỉ cần cho họ thấy sự quan tâm chân thành bằng những hành động mang dấu ấn cá nhân. Hãy dùng một hoặc tất cả những "_vũ khí_" trên để chính thức chốt hạ và chào mừng khách hàng mới vào đại gia đình của bạn. Điều này đóng vai trò vô cùng lớn trong việc giữ chân khách hàng về lâu dài. Thêm nữa, đó cũng là một cách hành xử cực kỳ đẳng cấp. 
+Bạn biết thừa rằng họ đã có một quyết định sáng suốt khi đăng ký tập luyện cùng bạn. Để biến điều đó thành sự thật, bạn chỉ cần cho họ thấy sự quan tâm chân thành bằng những hành động mang dấu ấn cá nhân. Hãy dùng một hoặc tất cả những “_vũ khí_“ trên để chính thức chốt hạ và chào mừng khách hàng mới vào đại gia đình của bạn. Điều này đóng vai trò vô cùng lớn trong việc giữ chân khách hàng về lâu dài. Thêm nữa, đó cũng là một cách hành xử cực kỳ đẳng cấp. 
 
 #### **Cùng Ôn Lại Nào** 
 

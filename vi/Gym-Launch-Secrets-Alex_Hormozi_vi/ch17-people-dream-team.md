@@ -33,17 +33,17 @@ Giờ thì hãy cùng nhau giải quyết vấn đề số #1 nhé. Tôi nghĩ d
 ||Chủ doanh nghiệp (Owner)|1||1||1||1||1|||
 |Số lượng Khách hàng|**0–100**||**100–175**||**175–250**||**250–325**||**400+**|||
 
-Tôi muốn gửi lời tán dương đến Joey Huber, một trong những "Gym Lord" thuộc hệ thống của chúng tôi. Phòng tập của cậu ấy đã vượt xa thành công của tôi nhờ áp dụng triệt để các hệ thống mà chúng tôi đã xây dựng.
+Tôi muốn gửi lời tán dương đến Joey Huber, một trong những “Gym Lord” thuộc hệ thống của chúng tôi. Phòng tập của cậu ấy đã vượt xa thành công của tôi nhờ áp dụng triệt để các hệ thống mà chúng tôi đã xây dựng.
 
 Cậu ấy đã thành công nâng số lượng thành viên đóng phí định kỳ hàng tháng (EFT) từ 250 người lên tới hơn 800 người. Tất cả chỉ diễn ra tại một cơ sở duy nhất, với mức giá cao cấp từ 200 USD/tháng trở lên. Đây cũng chính là lý do tại sao tôi luôn kịch liệt ủng hộ việc sở hữu một phòng tập siêu lợi nhuận thay vì dàn trải thành nhiều cơ sở chỉ đủ hòa vốn (vốn là chuyện rất phổ biến trong ngành này).
 
-Joey đã chinh phục được "thành tích chạy 1 dặm dưới 4 phút" (phá vỡ giới hạn). Đây là mô hình cấu trúc tổ chức lai tạo giữa cấu trúc của cậu ấy và của tôi.
+Joey đã chinh phục được “thành tích chạy 1 dặm dưới 4 phút” (phá vỡ giới hạn). Đây là mô hình cấu trúc tổ chức lai tạo giữa cấu trúc của cậu ấy và của tôi.
 
 Hãy cùng phân tích chi tiết mô hình này.
 
 Mỗi cấp độ sẽ cho bạn thấy lượng công việc cần thiết tương ứng với các mốc tăng trưởng 75 khách hàng. Khi khối lượng công việc còn nhỏ, một người có thể đảm nhận nhiều vai trò. Nhưng khi quy mô phình to, họ cần phải tập trung toàn lực để làm tốt duy nhất một việc. Đó là lý do vì sao các tập đoàn lớn luôn phải tiếp tục phân nhỏ và chuyên môn hóa, bởi vì khối lượng kinh doanh của họ quá lớn.
 
-**Mẹo chuyên gia (Pro Tip):** Hãy tuyển dụng TRƯỚC KHI bạn thực sự cần vị trí đó. Việc này sẽ cho bạn thời gian để tìm được người phù hợp, tuyển dụng, đào tạo họ và thử thách xem họ có trụ lại được không. Quá trình này có thể cần vài lần thử nghiệm. Bạn chắc chắn không muốn rơi vào cảnh vội vàng tuyển người chỉ vì đang cần gấp. Hãy đưa ra những lựa chọn khôn ngoan. Khi bạn làm được điều này, doanh nghiệp sẽ tiếp tục tăng trưởng theo một quỹ đạo vững chắc trong thời gian dài mà không hề vấp phải những giai đoạn chững lại (plateau). Sự chững lại chỉ xảy ra khi doanh nghiệp thiếu hụt nhân sự hoặc thiếu quy trình, gây ra sự "rò rỉ" nguồn lực.
+**Mẹo chuyên gia (Pro Tip):** Hãy tuyển dụng TRƯỚC KHI bạn thực sự cần vị trí đó. Việc này sẽ cho bạn thời gian để tìm được người phù hợp, tuyển dụng, đào tạo họ và thử thách xem họ có trụ lại được không. Quá trình này có thể cần vài lần thử nghiệm. Bạn chắc chắn không muốn rơi vào cảnh vội vàng tuyển người chỉ vì đang cần gấp. Hãy đưa ra những lựa chọn khôn ngoan. Khi bạn làm được điều này, doanh nghiệp sẽ tiếp tục tăng trưởng theo một quỹ đạo vững chắc trong thời gian dài mà không hề vấp phải những giai đoạn chững lại (plateau). Sự chững lại chỉ xảy ra khi doanh nghiệp thiếu hụt nhân sự hoặc thiếu quy trình, gây ra sự “rò rỉ” nguồn lực.
 
 #### **Tại sao lại cần nhiều nhân sự đến vậy?**
 
@@ -51,7 +51,7 @@ Khi chúng tôi mới bắt đầu Gym Launch, chúng tôi chỉ có duy nhất 
 
 Ban đầu, mỗi nhân viên đều được đào tạo chéo để họ nắm rõ toàn bộ bức tranh tổng thể và cách mọi thứ vận hành ăn khớp với nhau. Sau giai đoạn đào tạo nền tảng đó, họ sẽ được phân công vào các vai trò hẹp hơn và chuyên môn hóa hơn như chạy quảng cáo (Paid Ads), thiết lập tự động hóa (automation) và xây dựng phễu bán hàng (Funnel).
 
-Song song với đó, chúng tôi lồng ghép hệ thống hỗ trợ chiến lược từ các huấn luyện viên là chuyên gia đầu ngành (SME - Subject Matter Expert), hay những "Gym Lord" đã chứng minh được năng lực siêu việt hoặc sự thông thạo tuyệt đối trong một ngách cụ thể. Ví dụ, chúng tôi có các SME chuyên trách về vận hành, SME bán hàng qua điện thoại (phone sales), SME bán hàng giá trị cao (high-ticket sales), SME giữ chân khách hàng (retention) và SME tự động hóa.
+Song song với đó, chúng tôi lồng ghép hệ thống hỗ trợ chiến lược từ các huấn luyện viên là chuyên gia đầu ngành (SME - Subject Matter Expert), hay những “Gym Lord” đã chứng minh được năng lực siêu việt hoặc sự thông thạo tuyệt đối trong một ngách cụ thể. Ví dụ, chúng tôi có các SME chuyên trách về vận hành, SME bán hàng qua điện thoại (phone sales), SME bán hàng giá trị cao (high-ticket sales), SME giữ chân khách hàng (retention) và SME tự động hóa.
 
 Bằng cách này, chúng tôi kiểm soát tốt cả hai mặt trận: con người lẫn công nghệ, đồng thời có chuyên gia cao cấp cho từng lĩnh vực.
 
@@ -63,13 +63,13 @@ Tôi tạm loại chủ doanh nghiệp ra khỏi bảng này, nhưng người đ
 
 Bạn cũng sẽ thấy rằng các quản lý kinh doanh (sales manager) xuất hiện ở tận bước cuối cùng. Tại sao vậy? Bởi vì đây là một trong những vị trí đắt đỏ nhất để tuyển dụng, không phải xét về mặt TIỀN LƯƠNG, mà xét về mặt chi phí cơ hội bị bỏ lỡ. Hiếm có ai bán hàng giỏi bằng chính chủ doanh nghiệp/nhà sáng lập. Thế nên, doanh nghiệp sẽ phải gánh lỗ từ những cơ hội bị bỏ lỡ đó.
 
-Điều này làm tăng chi phí có được khách hàng (CAC) và làm sụt giảm doanh thu. Tuy nhiên, đến một thời điểm nhất định, chủ doanh nghiệp đơn giản là sẽ không còn đủ sức và thời gian để tiếp tục bán hàng nữa. Đây là một trong những vị trí cuối cùng tôi khuyên bạn nên thay thế, chủ yếu là vì quá trình đào tạo một người mới đòi hỏi rất nhiều thời gian và công sức — và đôi khi bạn phải trả giá bằng vài "sai lầm" — trước khi tìm được đúng chàng trai hay cô gái phù hợp cho công việc.
+Điều này làm tăng chi phí có được khách hàng (CAC) và làm sụt giảm doanh thu. Tuy nhiên, đến một thời điểm nhất định, chủ doanh nghiệp đơn giản là sẽ không còn đủ sức và thời gian để tiếp tục bán hàng nữa. Đây là một trong những vị trí cuối cùng tôi khuyên bạn nên thay thế, chủ yếu là vì quá trình đào tạo một người mới đòi hỏi rất nhiều thời gian và công sức — và đôi khi bạn phải trả giá bằng vài “sai lầm” — trước khi tìm được đúng chàng trai hay cô gái phù hợp cho công việc.
 
 Trong suốt khoảng thời gian đó, bạn liên tục bị thất thoát doanh thu và cơ hội. Đó là lý do vì sao chúng tôi khuyên bạn nên để việc này đến cuối cùng, chỉ khi bạn đã có biên lợi nhuận lành mạnh và một khoản tiền kha khá trong ngân hàng.
 
 Nhưng đó cũng là một phần của kinh doanh. Doanh nghiệp là một thực thể hữu cơ bao gồm con người. Và con người không phải là máy móc — họ cần được tưới tắm và chăm sóc hệt như một khu vườn.
 
-Một câu chuyện cảnh tỉnh: Tôi chứng kiến cảnh này hoài. Chúng tôi vực dậy một phòng tập từ bờ vực phá sản cho đến kín chỗ chỉ trong vòng vài tháng. Ngay lập tức, chủ phòng tập sẽ liên hệ và tuyên bố: "Tôi chuẩn bị mở cơ sở thứ hai đây." Nhưng họ lại quên bén mất một trong những mục tiêu cốt lõi của kinh doanh — KIẾM TIỀN. Họ thấy công việc kinh doanh cuối cùng cũng chịu chạy, nhưng thực tế họ còn chưa thực sự bỏ túi được đồng lợi nhuận thực sự nào từ đó. Trên thực tế, những chủ phòng tập ôm đồm nhiều cơ sở thường kiếm được ÍT TIỀN HƠN, bởi vì họ đang nhân bản những vấn đề rắc rối chứ không phải nhân bản quy trình.
+Một câu chuyện cảnh tỉnh: Tôi chứng kiến cảnh này hoài. Chúng tôi vực dậy một phòng tập từ bờ vực phá sản cho đến kín chỗ chỉ trong vòng vài tháng. Ngay lập tức, chủ phòng tập sẽ liên hệ và tuyên bố: “Tôi chuẩn bị mở cơ sở thứ hai đây.” Nhưng họ lại quên bén mất một trong những mục tiêu cốt lõi của kinh doanh — KIẾM TIỀN. Họ thấy công việc kinh doanh cuối cùng cũng chịu chạy, nhưng thực tế họ còn chưa thực sự bỏ túi được đồng lợi nhuận thực sự nào từ đó. Trên thực tế, những chủ phòng tập ôm đồm nhiều cơ sở thường kiếm được ÍT TIỀN HƠN, bởi vì họ đang nhân bản những vấn đề rắc rối chứ không phải nhân bản quy trình.
 
 Sẽ có thời điểm thích hợp để mở cơ sở thứ hai, nhưng thời điểm đó thường đến muộn hơn rất nhiều so với sự chuẩn bị tâm lý của hầu hết các nhà sáng lập.
 
@@ -89,5 +89,5 @@ và biến nó thành một cỗ máy siêu lợi nhuận bằng các hệ thố
 
 Thực tế phũ phàng: Đa phần các chủ doanh nghiệp sau khi nghe lời khuyên này, bắt đầu đạt mức lợi nhuận 20,000 USD/tháng thì chợt nhận ra họ còn có thể làm thêm vô số thứ tại cơ sở hiện tại để vét thêm lợi nhuận. Và thế là họ làm theo, hệt như cách mà Joey đã làm. Hầu hết những ai lao đầu đi mở cơ sở thứ hai hay thứ ba đều vì họ không biết cách tối đa hóa doanh thu từ phòng tập hiện tại của mình. Họ ngây thơ tin rằng cơ hội tăng trưởng duy nhất nằm ở chữ NHIỀU HƠN thay vì TỐT HƠN.
 
-Hãy áp dụng cấu trúc tổ chức này. Trả lương theo đúng khung này. Đừng bỏ qua bước nào hay nôn nóng "cầm đèn chạy trước ô tô". Và đừng bao giờ tơ tưởng đến cơ sở thứ hai cho đến khi bạn đã thiết lập hoàn chỉnh tất cả những điều này.
+Hãy áp dụng cấu trúc tổ chức này. Trả lương theo đúng khung này. Đừng bỏ qua bước nào hay nôn nóng “cầm đèn chạy trước ô tô”. Và đừng bao giờ tơ tưởng đến cơ sở thứ hai cho đến khi bạn đã thiết lập hoàn chỉnh tất cả những điều này.
 

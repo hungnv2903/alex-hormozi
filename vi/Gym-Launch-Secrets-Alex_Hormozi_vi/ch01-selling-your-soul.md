@@ -33,7 +33,7 @@ Họ nướng “ngân sách marketing” (lát nữa tôi sẽ giải thích v�
 > 
 > **Low barrier-to-entry offer** (tạm dịch: _Chào hàng rào cản gia nhập thấp_ hay _Sản phẩm mồi_) là một sản phẩm hoặc dịch vụ có mức giá rất rẻ (hoặc miễn phí), rủi ro gần như bằng không, được thiết kế để khách hàng tiềm năng dễ dàng ra quyết định mua thử lần đầu tiên mà không cần đắn đo quá nhiều.
 > 
-> Mục tiêu của nó không phải là tạo ra lợi nhuận trực tiếp, mà là biến một "người lạ" thành "khách hàng trả tiền", mở đường cho việc bán các sản phẩm có giá trị cao hơn ở phía sau.
+> Mục tiêu của nó không phải là tạo ra lợi nhuận trực tiếp, mà là biến một “người lạ” thành “khách hàng trả tiền”, mở đường cho việc bán các sản phẩm có giá trị cao hơn ở phía sau.
 
 Sau đó, họ có được một lượng KHTN (khách hàng tiềm năng)—giả sử là 100 Leads cho ví dụ này—và gọi điện cho từng người (hoặc thuê người làm, nhưng điều đó đồng nghĩa với việc gánh thêm chi phí nhân sự).
 
@@ -61,31 +61,31 @@ Dưới đây là hình ảnh tóm tắt lại toàn bộ mớ bòng bong này.
 
 ![](../../assets/images/gym-launch/01-01-00.png)
 
-**VẤN ĐỀ #2: VẤN ĐỀ "BÁN LINH HỒN"**
+**VẤN ĐỀ #2: VẤN ĐỀ “BÁN LINH HỒN”**
 
-**Sản phẩm mồi _(21 ngày với giá \$21)_**
+**Sản phẩm mồi _(21 ngày với giá $21)_**
 
 > **Quy ước:** DÒNG TIỀN VÀO `(+)` vs DÒNG TIỀN RA `(-)`
 
 | Hạng mục | Số liệu / Chi phí |
 | :--- | :--- |
-| **Phần mềm (Software)** | -\$199 |
-| **Quảng cáo Facebook** | -\$1000 |
+| **Phần mềm (Software)** | -$199 |
+| **Quảng cáo Facebook** | -$1,000 |
 | **Số lượng khách hàng tiềm năng** | 100 |
-| **Chi phí trên mỗi Lead** | \$10 / Lead |
+| **Chi phí trên mỗi Lead** | $10 / Lead |
 | **Tỷ lệ chốt Lead** | 30% |
 | **Số lượng bán gói LBO 21 ngày** | 30 |
-| **Giá bán** | \$21 |
-| **Doanh thu** | +\$630 |
-| **Hoa hồng bán hàng ???** | \$21 x 30 = -\$630 |
-| **LỢI NHUẬN RÒNG (NET)** | **-\$1199** |
+| **Giá bán** | $21 |
+| **Doanh thu** | +$630 |
+| **Hoa hồng bán hàng ???** | $21 x 30 = -$630 |
+| **LỢI NHUẬN RÒNG (NET)** | **-$1,199** |
 
 **DÒNG THỜI GIAN CHIẾN DỊCH**
 
 - **Tuần 0 – Tuần 1:** Chạy quảng cáo + Bán hàng qua điện thoại
 - **Tuần 2 – Tuần 4:** 21 ngày thực hiện dịch vụ / đào tạo
 - **Tuần 5:** Chuyển đổi sang hội viên trả phí định kỳ
-  - *Kết quả dự tính:* 15 người * \$150 = **+\$2,250 / tháng!** (giả sử gói thành viên là \$150/tháng)
+  - *Kết quả dự tính:* 15 người * $150 = **+$2,250 / tháng!** (giả sử gói thành viên là $150/tháng)
 - **Quy mô:** 30 người xuyên suốt hành trình chiến dịch.
 
 **NHƯNG KHOAN ĐÃ...**
@@ -96,7 +96,7 @@ Trong suốt 6 tuần đó, phòng gym của bạn cũng bị hao hụt khách t
 
 Kết quả là: **MỨC TĂNG TRƯỞNG RÒNG VỀ BẰNG 0 (ZERO)**  
 
-VÀ BẠN PHẢI **TỐN CHI PHÍ \$1,199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
+VÀ BẠN PHẢI **TỐN CHI PHÍ $1,199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
 
 Nghe nản không cơ chứ?
 

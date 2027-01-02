@@ -9,7 +9,7 @@ group: 'Phần III: Giữ chân khách hàng (Retention)'
 
 Nếu bạn đã từng tìm hiểu về thế giới của tôi, chắc chắn bạn biết rằng tôi thích ví kinh doanh như một khu vườn hơn là một cỗ máy. Nó có sinh, có diệt. Nó cần được tưới tắm và chăm sóc. Sẽ luôn có cỏ dại mọc lên bên trong tâm lý nhân viên và hội viên, và chúng phải bị nhổ bỏ, vứt đi. Đó chính là hành động tỉa cành, làm cỏ cho khu vườn. Đôi khi nó có thể gây ra những nỗi đau ngắn hạn, nhưng lại là điều kiện tối quan trọng cho sức khỏe của cả một thực thể.
 
-"Nguồn nước" nuôi sống doanh nghiệp chính là chu kỳ giao tiếp của bạn. Đó là hệ thống tưới tiêu của bạn. Đó là cách bạn giữ cho đội ngũ của mình luôn bám sát mục tiêu, không ngừng phát triển, và qua đó, kéo theo sự tăng trưởng của toàn bộ doanh nghiệp.
+“Nguồn nước” nuôi sống doanh nghiệp chính là chu kỳ giao tiếp của bạn. Đó là hệ thống tưới tiêu của bạn. Đó là cách bạn giữ cho đội ngũ của mình luôn bám sát mục tiêu, không ngừng phát triển, và qua đó, kéo theo sự tăng trưởng của toàn bộ doanh nghiệp.
 
 Nếu bạn không thiết lập một chu kỳ giao tiếp rõ ràng, tức là bạn đang phó mặc sự tăng trưởng của doanh nghiệp cho sự may rủi. 
 
@@ -27,15 +27,15 @@ Có ba thực hành giao tiếp cốt lõi mà bạn bắt buộc phải áp d�
 
 Đủ đơn giản phải không? Vậy thì hãy gia nhập nhóm 5% doanh nghiệp hàng đầu thực sự làm những việc này đi. 
 
-*Lưu ý:* Ban đầu, bạn sẽ là người chủ trì các cuộc họp này. Nhưng theo thời gian, Giám đốc Vận hành (Operations Manager) của bạn nên là người đứng mũi chịu sào, còn bạn chỉ ngồi ghế phụ (nói cách khác: hãy ngậm miệng lại và để họ điều hành). Bạn muốn mình trở thành một kẻ "không thể thiếu"? Vậy thì hãy biến mình thành một kẻ "không cần thiết" đi. 
+*Lưu ý:* Ban đầu, bạn sẽ là người chủ trì các cuộc họp này. Nhưng theo thời gian, Giám đốc Vận hành (Operations Manager) của bạn nên là người đứng mũi chịu sào, còn bạn chỉ ngồi ghế phụ (nói cách khác: hãy ngậm miệng lại và để họ điều hành). Bạn muốn mình trở thành một kẻ “không thể thiếu”? Vậy thì hãy biến mình thành một kẻ “không cần thiết” đi. 
 
 #### **Họp nhanh đầu ngày (Daily Huddles)** 
 
 Họp nhanh đầu ngày chính là mạch máu nuôi sống doanh nghiệp. Đây là cách giúp bạn nắm bắt nhịp đập của toàn bộ hoạt động đang diễn ra. TỐT NHẤT là nên đưa cả các huấn luyện viên (trainers) vào buổi họp này. Nếu không thể, thì ít nhất hãy bao gồm toàn bộ nhân sự phi huấn luyện. 
 
-Các buổi họp nhanh này không nên kéo dài quá 10 phút. Thậm chí, nhiều khi chúng ta có thể làm xong trong thời gian ngắn hơn thế. Bạn chỉ cần điểm qua các con số của ngày hôm trước, ví dụ như số lượng đơn hàng (sales), số lượng hủy gói tập. Bạn cũng có thể trao đổi về các hội viên bỏ tập và tỉ lệ điểm danh hiện tại. Sau đó, thảo luận nhanh về những điểm được hoặc chưa được trong ngày của khách hàng, rồi đưa ra vài thông báo nhanh gọn. Kết thúc bằng một chút động lực "cay cay" đầy khích lệ cùng lời cảm ơn, thế là xong việc! 
+Các buổi họp nhanh này không nên kéo dài quá 10 phút. Thậm chí, nhiều khi chúng ta có thể làm xong trong thời gian ngắn hơn thế. Bạn chỉ cần điểm qua các con số của ngày hôm trước, ví dụ như số lượng đơn hàng (sales), số lượng hủy gói tập. Bạn cũng có thể trao đổi về các hội viên bỏ tập và tỉ lệ điểm danh hiện tại. Sau đó, thảo luận nhanh về những điểm được hoặc chưa được trong ngày của khách hàng, rồi đưa ra vài thông báo nhanh gọn. Kết thúc bằng một chút động lực “cay cay” đầy khích lệ cùng lời cảm ơn, thế là xong việc! 
 
-Những buổi họp này giúp tất cả mọi người tập trung vào mục tiêu tối thượng—PHÁT TRIỂN DOANH NGHIỆP. Các buổi họp nhanh cực kỳ giá trị và đảm bảo mọi người đều nắm bắt được tình hình chung. Bạn cũng sẽ dễ dàng phát hiện ra bất kỳ dấu hiệu "bất thường" nào để xử lý ngay lập tức thay vì để nó bốc mùi trầm trọng hơn. 
+Những buổi họp này giúp tất cả mọi người tập trung vào mục tiêu tối thượng—PHÁT TRIỂN DOANH NGHIỆP. Các buổi họp nhanh cực kỳ giá trị và đảm bảo mọi người đều nắm bắt được tình hình chung. Bạn cũng sẽ dễ dàng phát hiện ra bất kỳ dấu hiệu “bất thường” nào để xử lý ngay lập tức thay vì để nó bốc mùi trầm trọng hơn. 
 
 #### **Họp đội ngũ hằng tuần (Weekly Team Meetings)** 
 
@@ -43,7 +43,7 @@ Cuộc họp này phải được lên kịch bản một cách cực kỳ chi t
 
 Dưới đây là một mẫu chương trình nghị sự tham khảo: 
 
-**9:00–9:12 sáng** > Các Huấn luyện viên thảo luận về bầu không khí của cộng đồng (vibe), những thành tích của hội viên và bất kỳ vấn đề phát sinh nào cần giải quyết. Những ai vắng mặt hoặc nằm trong danh sách "cờ đỏ" (xem các chương về QUY TRÌNH - PROCESS). Các vấn đề liên quan đến bài tập, âm nhạc, v.v. 
+**9:00–9:12 sáng** > Các Huấn luyện viên thảo luận về bầu không khí của cộng đồng (vibe), những thành tích của hội viên và bất kỳ vấn đề phát sinh nào cần giải quyết. Những ai vắng mặt hoặc nằm trong danh sách “cờ đỏ” (xem các chương về QUY TRÌNH - PROCESS). Các vấn đề liên quan đến bài tập, âm nhạc, v.v. 
 
 **9:12–9:28 sáng** > Quản lý chương trình Thử thách (Challenge Manager) điểm qua tiến độ của tất cả người tham gia thử thách, cũng như những ai đang gặp rắc rối và kế hoạch giải quyết của họ. 
 

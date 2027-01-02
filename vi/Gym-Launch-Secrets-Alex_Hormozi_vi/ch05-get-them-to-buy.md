@@ -11,9 +11,9 @@ group: 'Phần I: Thu hút khách hàng (Acquisition)'
 
 #### **Khiến Họ Móc Túi Trao Tiền Cho Bạn (Get Them To Give You Money)** 
 
-Ban đầu tôi đặt một cái tên rất kêu cho phần này: *"Cách Móc Tiền Từ Những Kẻ Lạ Hoắc Chưa Từng Gặp Mặt… Và Khiến Họ Thích Điều Đó"*, nhưng cuối cùng tôi quyết định chọn một cái tên nhẹ nhàng hơn. 
+Ban đầu tôi đặt một cái tên rất kêu cho phần này: *“Cách Móc Tiền Từ Những Kẻ Lạ Hoắc Chưa Từng Gặp Mặt… Và Khiến Họ Thích Điều Đó”*, nhưng cuối cùng tôi quyết định chọn một cái tên nhẹ nhàng hơn. 
 
-Tuy nhiên, đừng có ảo tưởng, ở giai đoạn đầu, bạn buộc phải lấy tiền từ những người lạ hoắc chẳng biết bạn là ai. Lại một lần nữa, điều này khiến việc bán hàng có vẻ vô cảm. Nhưng xin hãy thay đổi tư duy về vấn đề này, bởi nếu không, chẳng ai thèm đưa tiền cho bạn đâu. Bạn phải thuyết phục họ (đó là lý do có từ "móc/lấy"), và tôi cũng tin rằng mọi người thường chú ý nhiều hơn đến những tiêu đề mạnh mẽ, thế nên là vậy đấy. 
+Tuy nhiên, đừng có ảo tưởng, ở giai đoạn đầu, bạn buộc phải lấy tiền từ những người lạ hoắc chẳng biết bạn là ai. Lại một lần nữa, điều này khiến việc bán hàng có vẻ vô cảm. Nhưng xin hãy thay đổi tư duy về vấn đề này, bởi nếu không, chẳng ai thèm đưa tiền cho bạn đâu. Bạn phải thuyết phục họ (đó là lý do có từ “móc/lấy”), và tôi cũng tin rằng mọi người thường chú ý nhiều hơn đến những tiêu đề mạnh mẽ, thế nên là vậy đấy. 
 
 Cuối cùng thì, bán hàng chính là phục vụ. Và bạn phải thực sự tin vào điều đó. 
 
@@ -27,17 +27,17 @@ Về bản chất, bán hàng chỉ xoay quanh ba sự chuyển dịch (transfer
 
 3. Sự chuyển dịch sự xác tín rằng khách hàng có thể vượt qua mọi nghịch cảnh (tất cả những lý do mà họ tự bịa ra để ngăn bản thân đưa ra quyết định thay đổi) 
 
-Nếu không truyền tải được ba yếu tố này, bạn sẽ chẳng thể giúp được ai cả. Dưới đây là một số cách để đập tan sự kháng cự thay đổi của khách hàng. Đây không phải là lý thuyết suông. Chúng được đúc kết từ hơn 4.000 ca chốt sale **1-on-1**. Vâng… đúng vậy, 4.000 ca. Tôi đã tự mình gánh vác khâu bán hàng cho tất cả các cơ sở trong một khoảng thời gian dài, đơn giản vì tôi là một kẻ cứng đầu và tôi thích bán hàng. Và tôi thích bán hàng vì tôi làm giỏi việc đó. Tôi làm giỏi vì tôi đã làm nó tới 4.000 lần. 
+Nếu không truyền tải được ba yếu tố này, bạn sẽ chẳng thể giúp được ai cả. Dưới đây là một số cách để đập tan sự kháng cự thay đổi của khách hàng. Đây không phải là lý thuyết suông. Chúng được đúc kết từ hơn 4,000 ca chốt sale **1-on-1**. Vâng… đúng vậy, 4,000 ca. Tôi đã tự mình gánh vác khâu bán hàng cho tất cả các cơ sở trong một khoảng thời gian dài, đơn giản vì tôi là một kẻ cứng đầu và tôi thích bán hàng. Và tôi thích bán hàng vì tôi làm giỏi việc đó. Tôi làm giỏi vì tôi đã làm nó tới 4,000 lần. 
 
-#### **Vấn Đề: "Thẻ Hội Viên Giá Bao Nhiêu?"** 
+#### **Vấn Đề: “Thẻ Hội Viên Giá Bao Nhiêu?”** 
 
 Kể nhanh cho bạn nghe một câu chuyện… 
 
-Bạn tôi, Josh Price, là một trong những khách hàng đầu tiên của tôi. (Tôi hay trêu cậu ấy vì cậu ấy là một trong những người tốt tính và khiêm tốn nhất quả đất, và cậu ấy không bao giờ để bụng khi tôi bông đùa vài câu). Vài năm trước, tôi có sang hỗ trợ Josh làm sales cho phòng tập của cậu ấy. Hôm đó, tôi đang tư vấn cho một khách tiềm năng—người đã phản hồi lại các chiến dịch quảng cáo mà chúng tôi đang chạy—và tôi đã đi được nửa chặng đường của buổi tư vấn. Tôi đang hừng hực khí thế—ở vào thời điểm không thể bỏ dở hay nhường cho người khác—thì đột nhiên có một vị khách bước cửa bước vào. 
+Bạn tôi, Josh Price, là một trong những khách hàng đầu tiên của tôi. (Tôi hay trêu cậu ấy vì cậu ấy là một trong những người tốt tính và khiêm tốn nhất quả đất, và cậu ấy không bao giờ để bụng khi tôi bông đùa vài câu). Vài năm trước, tôi có sang hỗ trợ Josh làm sales cho phòng tập của cậu ấy. Hôm đó, tôi đang tư vấn cho một khách tiềm năng—người đã phản hồi lại các chiến dịch quảng cáo mà chúng tôi đang chạy—và tôi đã đi được nửa chặng đường của buổi tư vấn. Tôi đang hừng hực khí thế—ở vào thời điểm không thể bỏ dở hay nhường cho người khác—thì đột nhiên có một vị khách mở cửa bước vào. 
 
 Nghe điên rồ đúng không? Một khách vãng lai (**walk-in**). Hiếm như động vật quý hiếm. 
 
-Josh lập tức dừng việc đang làm lại và chào đón "kỳ lân" này. 
+Josh lập tức dừng việc đang làm lại và chào đón “kỳ lân” này. 
 
 Khách vãng lai: Tôi mới chuyển đến khu vực này, tôi muốn tìm hiểu về các gói hội viên và bảng giá bên mình. 
 
@@ -51,21 +51,21 @@ Anh chàng kia nhìn lướt qua tấm kẹp giấy rồi đảo mắt ngắm ng
 
 _RẦM_ 
 
-Đây là một ví dụ cực đoan, nhưng nó vẫn diễn ra cơm bữa mỗi ngày. Nhiều chủ phòng tập thường than thở: *"Tôi ghét bán hàng"* hoặc *"Tôi không muốn gây áp lực cho người khác"* hay đại loại thế. Nhưng thực tế là, chúng ta ai cũng ghét những thứ mình làm dở, bởi chẳng ai thích cảm giác thất bại cả. Thế nhưng thất bại, đặc biệt trong bán hàng, là một phần của cuộc chơi. 
+Đây là một ví dụ cực đoan, nhưng nó vẫn diễn ra cơm bữa mỗi ngày. Nhiều chủ phòng tập thường than thở: *“Tôi ghét bán hàng”* hoặc *“Tôi không muốn gây áp lực cho người khác”* hay đại loại thế. Nhưng thực tế là, chúng ta ai cũng ghét những thứ mình làm dở, bởi chẳng ai thích cảm giác thất bại cả. Thế nhưng thất bại, đặc biệt trong bán hàng, là một phần của cuộc chơi. 
 
 Bạn bắt buộc phải học cách bán hàng để có thể giúp đỡ mọi người. Và bạn phải chấp nhận làm gà mờ trước khi trở thành chuyên gia. 
 
 Tôi chẳng thể kể tên nổi một ai cực kỳ xuất sắc trong lĩnh vực sales mà lại đi ghét nó cả. 
 
-Tất cả những gì bạn cần làm là mài giũa kỹ năng "cận chiến" trong bán hàng của mình và sẵn sàng ăn hành vài cú đấm trong những hiệp đầu tiên. Không sao cả. Bạn cứng cỏi mà. Bạn chịu được hết. 
+Tất cả những gì bạn cần làm là mài giũa kỹ năng “cận chiến” trong bán hàng của mình và sẵn sàng ăn hành vài cú đấm trong những hiệp đầu tiên. Không sao cả. Bạn cứng cỏi mà. Bạn chịu được hết. 
 
 Giống như bao kỹ năng khác, việc bạn thấy khó chỉ là do thiếu luyện tập chứ không phải do không có năng khiếu. Một khi đã nắm vững kỹ năng này, rất có thể bạn sẽ bắt đầu thấy thích thú và làm ngày càng tốt hơn. 
 
 Và một bộ khung sales vững chắc sẽ giúp bạn tiến bộ thần tốc.
 
-> **Mẹo chuyên gia (Pro Tip):** Lý do bạn luôn cảm thấy ai cũng chê quá đắt đỏ hoặc ai cũng than "cháy túi" là vì khi họ hỏi về **GIÁ**, bạn trả lời ngay bằng một con số cụ thể.
+> **Mẹo chuyên gia (Pro Tip):** Lý do bạn luôn cảm thấy ai cũng chê quá đắt đỏ hoặc ai cũng than “cháy túi” là vì khi họ hỏi về **GIÁ**, bạn trả lời ngay bằng một con số cụ thể.
 >
-> Câu trả lời thực sự cho câu hỏi: *"Tham gia phòng tập của anh/chị tốn bao nhiêu tiền?"* phải là: *"Còn tùy thuộc vào mục tiêu của anh/chị."* Cách này giúp định hình bối cảnh giá trị, để bạn có thể thực sự bán hàng ở một phân khúc cao cấp (premium-priced). Đó cũng chính là mục tiêu của một **Irresistible Offer** (Sản phẩm cốt lõi) không thể chối từ, phải không nào?
+> Câu trả lời thực sự cho câu hỏi: *“Tham gia phòng tập của anh/chị tốn bao nhiêu tiền?”* phải là: *“Còn tùy thuộc vào mục tiêu của anh/chị.”* Cách này giúp định hình bối cảnh giá trị, để bạn có thể thực sự bán hàng ở một phân khúc cao cấp (premium-priced). Đó cũng chính là mục tiêu của một **Irresistible Offer** (Sản phẩm cốt lõi) không thể chối từ, phải không nào?
 > 
 > Khách hàng chỉ hỏi giá tiền vì họ chẳng biết phải hỏi gì thêm. Phần lớn mọi người nghĩ Planet Fitness và Weight Watchers đều giống nhau. Nhiệm vụ của nhân viên bán hàng là giáo dục, thiết lập bối cảnh và đập tan những hoài nghi của khách hàng, giúp họ đưa ra quyết định thông minh và thấu đáo. Cách dễ nhất để làm điều đó là tiêu chuẩn hóa mọi cuộc trò chuyện để luôn thu về một kết quả nhất định.
 
@@ -94,16 +94,16 @@ Tôi sẽ cố gắng diễn đạt điều này thật ngắn gọn và súc t�
 > ### QUY TRÌNH TIẾP ĐÓN & THIẾT LẬP VĂN PHÒNG CHỐT SALE
 >
 > 1. **Khách bước vào:** Đội ngũ chào đón khách tiềm năng **bằng tên trong vòng 10 giây**.
-> 2. **Ký danh xác nhận:** Cho khách ký xác nhận vào bảng danh sách đăng ký tham dự của bạn. (Ví dụ: "FITNESS CHALLENGE SIGN UPS")
+> 2. **Ký danh xác nhận:** Cho khách ký xác nhận vào bảng danh sách đăng ký tham dự của bạn. (Ví dụ: “FITNESS CHALLENGE SIGN UPS”)
 >    - **A.** Trang đăng ký nên được lấp đầy khoảng 3/4 danh sách (thể hiện những người đăng ký trước đó).
 >    - **B.** Tiêu đề bảng phải mặc định tâm lý họ đã sẵn sàng chốt đơn.
 >    - **C.** Kẹp nhiều tờ danh sách đã điền kín phía bên dưới để tạo hiệu ứng.
 > 3. **Phòng/khu vực chờ tràn ngập câu chuyện thành công:**
->    - **A.** Rất nhiều bằng chứng xã hội (tường dán kín ảnh trước/sau khiến khách phải thốt lên *"WOW!"*).
+>    - **A.** Rất nhiều bằng chứng xã hội (tường dán kín ảnh trước/sau khiến khách phải thốt lên *“WOW!”*).
 > 4. **Điền phiếu khảo sát trước bán hàng:** Khách tự tay cam kết các câu hỏi then chốt. Ví dụ:
->    - *"Tôi cần giúp đỡ ✔"*
->    - *"Tôi sẽ cố gắng ✔"*
->    - *"Tôi thực sự nghiêm túc ✔"*
+>    - *“Tôi cần giúp đỡ ✔”*
+>    - *“Tôi sẽ cố gắng ✔”*
+>    - *“Tôi thực sự nghiêm túc ✔”*
 > 5. **Chuyên gia bước ra khỏi phòng dẫn khách vào...**
 > 6. **Thiết lập không gian văn phòng bán hàng:**
 >    - **A.** Chồng hợp đồng đã ký xếp sẵn trên bàn.
@@ -119,7 +119,7 @@ Hãy cùng phân tích sơ đồ này từng bước một nhé.
 
 2. Đảm bảo họ phải ký tên vào phiếu điểm danh (**sign-in sheet**). Bạn nên chuẩn bị sẵn một xấp phiếu điểm danh dày cộp. Cứ tự bịa tên nếu cần, hoặc nhờ các hội viên hiện tại viết tên họ vào đó.
 
-3. Biến khu vực chờ thành một bức tường hoặc căn phòng tràn ngập những câu chuyện thành công (**testimonial**) khiến ai nhìn vào cũng phải kinh ngạc. Đó là những bức ảnh "trước và sau" của những người đã tập luyện cùng bạn. Dưới đây là ví dụ từ hai **Gym Lord** (Chúa tể phòng gym) của chúng tôi:
+3. Biến khu vực chờ thành một bức tường hoặc căn phòng tràn ngập những câu chuyện thành công (**testimonial**) khiến ai nhìn vào cũng phải kinh ngạc. Đó là những bức ảnh “trước và sau” của những người đã tập luyện cùng bạn. Dưới đây là ví dụ từ hai **Gym Lord** (Chúa tể phòng gym) của chúng tôi:
 
 ![](../../assets/images/gym-launch/01-05-01.png)
 

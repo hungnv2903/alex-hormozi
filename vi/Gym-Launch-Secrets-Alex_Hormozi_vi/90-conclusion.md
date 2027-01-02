@@ -5,13 +5,13 @@ summary: Lời kết và thông điệp hành động thực thi trọn bộ h�
 group: Kết luận, Bonus Xử lý từ chối & Phụ lục
 ---
 
-#### **Lời Kết**
+## **Lời Kết**
 
 Phù... bạn đã về đích.
 
-Tôi chắc rằng lúc này bạn đang cảm thấy ngợp trước một rừng thông tin, nhưng đừng lo. Phải mất tới 6 năm tôi mới đúc kết được các tư duy trong cuốn sách này, nhưng chúng đã được thực chiến và chứng minh thành công trong chính doanh nghiệp của tôi, tại các phòng gym của người khác và trên hàng trăm thị trường khác nhau. Để đổi lấy những kiến thức này, tôi đã phải chi hơn 500,000 USD cho việc cố vấn (coaching & mentoring), cùng hàng triệu đô-la trả giá qua sai lầm (mà phần lớn là sai lầm). Biết được điều đó, bạn hoàn toàn có thể tự tin bước tiếp vì những chiến thuật này chắc chắn sẽ hiệu quả.
+Tôi chắc rằng lúc này bạn đang cảm thấy ngợp trước một rừng thông tin, nhưng đừng lo. Phải mất tới 6 năm tôi mới đúc kết được các tư duy trong cuốn sách này, nhưng chúng đã được thực chiến và chứng minh thành công trong chính doanh nghiệp của tôi, tại các phòng gym của người khác và trên hàng trăm thị trường khác nhau. Để đổi lấy những kiến thức này, tôi đã phải chi hơn 500,000 USD cho việc cố vấn (coaching & mentoring), cùng hàng triệu đô la trả giá qua sai lầm (mà phần lớn là sai lầm). Biết được điều đó, bạn hoàn toàn có thể tự tin bước tiếp vì những chiến thuật này chắc chắn sẽ hiệu quả.
 
-Tôi kỳ vọng bạn sẽ xem cuốn sách này như một "lối tắt" khổng lồ giúp bạn sở hữu phòng gym hằng ao ước — và miễn là bạn có tâm sáng muốn giúp đỡ người khác — đó chính là thành quả xứng đáng dành cho bạn. Tôi ước gì mình đã có được những tài liệu này ngay từ những ngày đầu khởi nghiệp. Nó sẽ giúp tôi tiết kiệm khối thời gian và tiền bạc, và tôi hy vọng nó cũng làm được điều tương tự cho bạn. Một cách ích kỷ, tôi thực sự rất thích thú khi viết cuốn sách này, bởi tôi cảm thấy mình đang tiếp nối ngọn lửa, truyền lại giá trị cho một ngành công nghiệp đã đối xử với tôi quá đỗi tuyệt vời.
+Tôi kỳ vọng bạn sẽ xem cuốn sách này như một “lối tắt” khổng lồ giúp bạn sở hữu phòng gym hằng ao ước — và miễn là bạn có tâm sáng muốn giúp đỡ người khác — đó chính là thành quả xứng đáng dành cho bạn. Tôi ước gì mình đã có được những tài liệu này ngay từ những ngày đầu khởi nghiệp. Nó sẽ giúp tôi tiết kiệm khối thời gian và tiền bạc, và tôi hy vọng nó cũng làm được điều tương tự cho bạn. Một cách ích kỷ, tôi thực sự rất thích thú khi viết cuốn sách này, bởi tôi cảm thấy mình đang tiếp nối ngọn lửa, truyền lại giá trị cho một ngành công nghiệp đã đối xử với tôi quá đỗi tuyệt vời.
 
 Các sơ đồ trực quan (infographics) trong mỗi chương cũng sẽ giúp bạn nhanh chóng ghi nhớ kiến thức khi bắt tay vào triển khai từng bước được vạch ra trong sách.
 
@@ -39,7 +39,7 @@ Dưới đây là điểm nhanh những gì bạn đã học được:
 
    - Truyền thông sự thay đổi (Communicating the Change)
 
-- Vấn đề "thủng đáy thùng" (The Hole-In-The-Bucket Problem)
+- Vấn đề “thủng đáy thùng” (The Hole-In-The-Bucket Problem)
 
    - Quy trình (Process)
 
@@ -77,7 +77,7 @@ Dưới đây là 8 cách MIỄN PHÍ khác mà tôi có thể giúp bạn kiế
 
 - NẾU BẠN THÍCH XEM VIDEO ĐẸP MẮT HƠN…
 
-   - Bạn có thể ghé thăm kênh YouTube của chúng tôi, nơi có rất nhiều video đào tạo chiều sâu để bạn có thể "cày" xuyên màn đêm tại: AlexsYouTube.com.
+   - Bạn có thể ghé thăm kênh YouTube của chúng tôi, nơi có rất nhiều video đào tạo chiều sâu để bạn có thể “cày” xuyên màn đêm tại: AlexsYouTube.com.
 
 - NẾU BẠN THÍCH NGHE PODCAST… Hãy truy cập AlexsPodcast.com.
 
@@ -93,7 +93,7 @@ Hãy ghé thăm GymLaunch.com để thấy đội ngũ của chúng tôi đang l
 
 Tôi hy vọng bạn đã tận hưởng cuốn sách này nhiều như cách tôi dồntâm huyết để chắp bút vì bạn. Đây thực sự là một tác phẩm được viết ra từ tất cả sự đam mê và tình yêu thương. 
 
-Và dù chúng ta chưa từng quen biết, nhưng nếu bạn là một chủ phòng gym, bạn chính là "đồng đội" của tôi, và tôi hy vọng nội dung trong những trang sách này sẽ phục vụ bạn thật tốt.
+Và dù chúng ta chưa từng quen biết, nhưng nếu bạn là một chủ phòng gym, bạn chính là “đồng đội” của tôi, và tôi hy vọng nội dung trong những trang sách này sẽ phục vụ bạn thật tốt.
 
 Cảm ơn bạn đã dành thời gian đồng hành cùng tôi. Hẹn gặp lại bạn sớm nhé.
 

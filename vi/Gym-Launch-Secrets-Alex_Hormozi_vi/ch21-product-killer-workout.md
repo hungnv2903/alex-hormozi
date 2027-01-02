@@ -23,7 +23,7 @@ Brian cuồng nhạc gangster rap. Cậu ấy mở nhạc ở phòng gym to đ�
 
 Cậu ấy thuộc tuýp người tiếp thu cái mới rất chậm, nhưng một khi đã hiểu, cậu ấy sẽ giữ nguyên phong độ đó trong mọọọọtl thời gian dài. Điều đó khiến cậu ấy cực kỳ ổn định. Quá ổn định luôn.
 
-Trước khi tôi có các hệ thống để thu thập phản hồi từ khách hàng, một người phụ nữ đã đến gặp tôi sau lớp học một ngày và hỏi: "Anh có một phút chứ?" Tôi gật đầu và cô ấy ngồi xuống bàn làm việc của tôi.
+Trước khi tôi có các hệ thống để thu thập phản hồi từ khách hàng, một người phụ nữ đã đến gặp tôi sau lớp học một ngày và hỏi: “Anh có một phút chứ?” Tôi gật đầu và cô ấy ngồi xuống bàn làm việc của tôi.
 
 “Tôi rất ngại phàn nàn vì tôi yêu phòng gym và tôi cũng quý Brian… nhưng tụi mình đã đẩy xe trượt (sleds) suốt 38 ngày liên tiếp rồi. Tôi biết chắc vì tôi đã đếm.”
 
@@ -105,7 +105,7 @@ Dù vậy, tội gì mà không xây dựng một cấu trúc tuyệt vời, d�
 
 Chắc là bạn đã áp dụng được phần lớn danh sách trên rồi, nhưng có thể vẫn còn thiếu vài mảnh ghép. Hoặc có thể các bước chưa được thực thi một cách nhất quán. Việc thiết lập sẵn cấu trúc này sẽ giúp nâng cấp các PT tầm thường trở nên tốt hơn, và cuối cùng là giúp bạn cung cấp một trải nghiệm đồng bộ, ổn định hơn cho khách hàng.
 
-Hãy ghi nhớ các yếu tố quy trình/con người/sản phẩm trong việc giữ chân khách hàng (retention), bao gồm "Năm Kỵ Sĩ" (five horsemen): tương tác chủ động (reach-outs), tỷ lệ chuyên cần (attendance), thiệp viết tay (handwritten cards), sự kiện (events), và phỏng vấn khi khách rời đi (exit interviews). Hãy bắt đầu triển khai các quy trình đó NGAY HÔM NAY và chứng kiến tỷ lệ khách rời bỏ (attrition) tụt dốc không phanh trong khi giá trị trọn đời khách hàng (LTV) bứt phá.
+Hãy ghi nhớ các yếu tố quy trình/con người/sản phẩm trong việc giữ chân khách hàng (retention), bao gồm “Năm Kỵ Sĩ” (five horsemen): tương tác chủ động (reach-outs), tỷ lệ chuyên cần (attendance), thiệp viết tay (handwritten cards), sự kiện (events), và phỏng vấn khi khách rời đi (exit interviews). Hãy bắt đầu triển khai các quy trình đó NGAY HÔM NAY và chứng kiến tỷ lệ khách rời bỏ (attrition) tụt dốc không phanh trong khi giá trị trọn đời khách hàng (LTV) bứt phá.
 
 Hãy thiết lập cấu trúc và chu kỳ giao tiếp rõ ràng cho doanh nghiệp của bạn. Điều này sẽ giúp bạn nắm bắt được “nhịp đập” của phòng gym, đảm bảo mọi thứ được thực thi trơn tru trong lúc bạn đang đào tạo và phát triển đội ngũ nhân sự. Hãy cho họ thấy tương lai của doanh nghiệp và những vị trí tiếp theo mà bạn sẽ cần tuyển dụng. Điều này sẽ kéo họ vào chung một chí hướng với sự phát triển của phòng gym.
 
@@ -129,7 +129,7 @@ Vì vậy, hãy đối xử với nhân viên của bạn tốt như cách bạn
 
 Bạn đã làm được. Bạn đã nắm được cách giải quyết ba vấn đề cốt lõi mà các chủ phòng gym đang phải đối mặt. Giờ thì có thể thở phào nhẹ nhõm được rồi.
 
-Lúc này, trong đầu bạn đã rõ mình cần phải làm gì để vực lại phòng gym hiện tại. Điều đó đã đưa bạn bắt nhịp với hiện tại. Nhưng bây giờ, tôi muốn đưa bạn phóng tầm mắt đến tương lai, cho bạn thấy những "Gym Lord" (Bố già phòng gym) hàng đầu của chúng tôi đang làm gì, và hé lộ mô hình đang tạo ra các cơ sở triệu đô ($1M+) nhanh hơn bất cứ mô hình nào khác ngoài kia.
+Lúc này, trong đầu bạn đã rõ mình cần phải làm gì để vực lại phòng gym hiện tại. Điều đó đã đưa bạn bắt nhịp với hiện tại. Nhưng bây giờ, tôi muốn đưa bạn phóng tầm mắt đến tương lai, cho bạn thấy những “Gym Lord” (Bố già phòng gym) hàng đầu của chúng tôi đang làm gì, và hé lộ mô hình đang tạo ra các cơ sở triệu đô ($1M+) nhanh hơn bất cứ mô hình nào khác ngoài kia.
 
 Sẽ rất khó để biết bạn sẽ mất bao lâu nếu bạn không xác định rõ mình đang ở đâu và muốn đi đến đâu. Giờ thì bạn đã biết vị trí hiện tại của mình, phần tiếp theo sẽ chỉ cho bạn biết bạn nên tiến về đâu.
 

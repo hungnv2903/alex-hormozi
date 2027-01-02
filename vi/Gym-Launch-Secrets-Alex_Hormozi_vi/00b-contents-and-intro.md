@@ -49,6 +49,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
 
 ## **Mục Lục** 
 
+- **Lời khen dành cho _Gym Launch Secrets_**
 - **Mở đầu**
 - **Phần I: Thu hút (Acquisition): Có Thêm Nhiều Khách Hàng**
    - _1. Vấn đề nhức nhối mang tên “Bán rẻ linh hồn” để kiếm khách_
@@ -57,15 +58,15 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
    - _4. Kéo họ đến phòng tập_
    - _5. Thuyết phục họ mua hàng_
    - _6. Công thức C-L-O-S-E-R_
-- **Phần II: Tối ưu hóa (Ascension): Gia Tăng Lợi Nhuận**
-   - _7. Mô hình lợi nhuận lỗ hổng_
+- **Phần II: Nâng cấp (Ascension): Gia Tăng Lợi Nhuận**
+   - _7. Công thức kinh doanh càng làm càng lỗ_
    - _8. Các đòn bẩy Giá - Lợi nhuận_
    - _9. Các đòn bẩy Công suất - Lợi nhuận_
    - _10. Đòn bẩy Chi phí vận hành (Overhead)_
    - _11. Phòng gym mới của bạn trên giấy tờ_
    - _12. Thực hiện cú chuyển mình_
 - **Phần III: Giữ chân (Retention): Khiến Họ Mua Nhiều Hơn**
-   - _13. Tỷ lệ rời bỏ (Attrition): Vấn đề cái thùng thủng đáy_
+   - _13. Sự thất thoát hội viên (Attrition): Vấn đề cái thùng thủng đáy_
    - _14. Sức mạnh nhân bản doanh thu từ việc giữ chân khách hàng_
    - _15. QUY TRÌNH (PROCESS): Cách Mang Lại Trải Nghiệm Khách Hàng Tuyệt Vời Nhất Quán_
    - _16. QUY TRÌNH (PROCESS): Ngũ Kỵ Sĩ Giữ Chân Khách Hàng_
@@ -82,7 +83,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
    - _26. Lớp phủ trang trí (Sprinkles): Các chiến thuật nội bộ_
 - **Kết luận**
 - **PHỤ LỤC (BONUS): Vượt qua mọi rào cản**
-- **Tài liệu tham khảo**
+- **Phụ lục**
 - **Lời cảm ơn**
 - **Về tác giả**
 

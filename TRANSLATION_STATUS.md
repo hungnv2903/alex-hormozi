@@ -23,9 +23,7 @@
 
 ## Việc Kế Tiếp Ưu Tiên (Next Up)
 
-1. **[Hoàn tất 100% cả 6 cuốn sách — `0 audit errors`!] Bước tùy chọn tiếp theo:**
-   - Chạy kiểm duyệt độc lập (`bmad-review`) để nâng từng cuốn từ `done` → `reviewed`.
-   - Đúc kết ghi chú kiến thức (`notes/GYM-LAUNCH-SECRETS.md`) bằng skill `bmad-distill`.
+1. **[Hoàn tất 100% & Đã kiểm duyệt độc lập (`reviewed`) cả 6 cuốn sách — `0 audit errors` — và hoàn tất đủ 4 bộ ghi chú cốt lõi `notes/*.md`!]**
 
 ---
 
@@ -38,7 +36,7 @@
 | **2a** | **$100M Leads** | [`en/100M-LEADS-Alex-Hormozi_en/`](en/100M-LEADS-Alex-Hormozi_en/100M-LEADS-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Alex-Hormozi_vi/`](vi/100M-LEADS-Alex-Hormozi_vi/100M-LEADS-Alex-Hormozi_vi.md) & [`vi/100M-LEADS-Alex-Hormozi_vi.md`](vi/100M-LEADS-Alex-Hormozi_vi.md) | Sharded (20 phần) + File gộp | **20/20 `reviewed` (100%)** | Đã vượt qua kiểm duyệt độc lập `bmad-review`, áp dụng toàn bộ bản sửa (`00`..`90`), xuất lại file gộp `552,192` ký tự (`0 audit errors`, `0 warnings`, `172` ảnh PNG) & hoàn tất [`notes/100M-LEADS.md`](notes/100M-LEADS.md) |
 | **2b** | **$100M Leads: Bonus** | [`en/100M-LEADS-Bonus-Alex-Hormozi_en.md`](en/100M-LEADS-Bonus-Alex-Hormozi_en.md) | [`vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md`](vi/100M-LEADS-Bonus-Alex-Hormozi_vi.md) | File đơn (nhỏ) | **`reviewed` (100%)** | Đã vượt qua kiểm duyệt độc lập `bmad-review` (`0 audit errors`, chỉnh `"Okay"`→`"Được rồi"`), trích `2` ảnh PNG (`00-00-01.png`, `01-00-01.png`), khôi phục `4` khung ảnh `Pro Tip`/`Author Note` |
 | **3** | **$100M Money Models** | [`en/100M-MONEY-MODELS-Alex-Hormozi_en/`](en/100M-MONEY-MODELS-Alex-Hormozi_en/100M-MONEY-MODELS-Alex-Hormozi_en.md) | [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi/`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) & [`vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md`](vi/100M-MONEY-MODELS-Alex-Hormozi_vi.md) | Sharded (20 phần) + File gộp | **20/20 `reviewed` (100%)** | Đã vượt qua kiểm duyệt độc lập `bmad-review` (`adversarial`, `structure`, `prose`), xác minh QR `05-02-qr-160.png` & ảnh `02-04-04.png` trùng PDF gốc, chuẩn hóa heading/TOC/ngoặc kép cong `“...”`/em-dash ` — `/tiền tệ `đô-la`/thuật ngữ `Mô Hình Kiếm Tiền`, xuất lại file gộp `298,726` ký tự (`0 audit errors`, `0 warnings`, `shard_tool` ok) & hoàn tất [`notes/100M-MONEY-MODELS.md`](notes/100M-MONEY-MODELS.md) |
-| **4** | **Gym Launch Secrets** | [`en/Gym-Launch-Secrets-Alex_Hormozi_en/`](en/Gym-Launch-Secrets-Alex_Hormozi_en/Gym-Launch-Secrets-Alex_Hormozi_en.md) | [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi/`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) & [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) | Sharded (32 phần) + File gộp | **32/32 `done` (100%)** | Đã hoàn tất toàn bộ **Mở đầu, Phần I–IV, Kết luận, Bonus & Phụ lục (`00a` → `92`)** (`0 audit errors` cả 32 shard & file gộp `639,164` ký tự, `2` cảnh báo benign về *"chương trình"* tập luyện) |
+| **4** | **Gym Launch Secrets** | [`en/Gym-Launch-Secrets-Alex_Hormozi_en/`](en/Gym-Launch-Secrets-Alex_Hormozi_en/Gym-Launch-Secrets-Alex_Hormozi_en.md) | [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi/`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) & [`vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md`](vi/Gym-Launch-Secrets-Alex_Hormozi_vi.md) | Sharded (32 phần) + File gộp | **32/32 `reviewed` (100%)** | Đã vượt qua kiểm duyệt độc lập `bmad-review` (`adversarial`, `structure`, `prose`), xóa `2` câu dẫn LLM (`ch23`, `92`), sửa Cyrillic `рядок` (`ch20`), Glossary `bảo hành`→`cam kết` (`92`), chuẩn hóa heading (`ch13`, `ch22`–`ch26`, `90`, `91a`), đồng bộ Mục lục (`00b`), chèn đủ `4` ảnh PNG còn thiếu (`ch03`, `ch06`, `ch07`), sửa bảng P&L phụ lục `92`, chuẩn hóa `\$`→`$`, `đô-la`→`đô la`, ngoặc cong `“...”`, số `#,###` (`0 audit errors`, `shard_tool` ok) & hoàn tất [`notes/GYM-LAUNCH-SECRETS.md`](notes/GYM-LAUNCH-SECRETS.md) |
 
 ---
 
@@ -137,35 +135,35 @@
 
 | Shard File | Nội dung | Trạng thái | Ảnh đã chèn | Ghi chú tồn đọng cần lưu ý |
 |---|---|---|---|---|
-| `00a-praise.md` | Lời khen dành cho *Gym Launch Secrets* | `done` | 0 | Đã chuẩn hóa `74` số `#,###`, sửa `2` ký tự CJK lỗi OCR (`truyền授`, `hoàn전히`) & các lỗi gõ (`0 audit errors`) |
-| `00b-contents-and-intro.md` | Trang tên sách, Mục lục & Mở đầu | `done` | 0 | Đã xóa `<u>` ở Mục lục, sửa lỗi gõ (`Thuyết phục họ mua hàng`, `những khớp`, `mọe gì ráo cả`), chuẩn hóa số `#,###` (`$100,000`, `1,200`, `1,500`, `4,000`) & gỡ `\$` thừa (`0 audit errors`) |
-| `ch01-selling-your-soul.md` | Phần I & Chương 1: Vấn đề "Bán Linh Hồn" | `done` | 1 | Đã xóa `<u>`, chuẩn hóa số `#,###` (`1,500 USD`, `$2,250`, `$1,199`) & số thập phân `1.5 tháng` (`0 audit errors`) |
-| `ch02-client-financed-acquisition-model.md` | Chương 2: Mô Hình Kiếm Khách Thực Chiến | `done` | 9 | Đã chuẩn hóa số `#,###` (`$2,000`, `$16,000`), đổi `"bảo hành/cam kết"`→`"cam kết"`; cảnh báo `"cuối chương trình này"` là benign (nói về fitness program) (`0 audit errors`) |
-| `ch03-get-paid-to-get-clients.md` | Chương 3: Được Trả Tiền Để Thu Hút Khách Hàng | `done` | 0 | Đã chuẩn hóa toàn bộ `16` số `#,###` (`$1,200`..`100,000 USD`, `1,000 người`) (`0 audit errors`) |
-| `ch04-get-them-to-show.md` | Chương 4: Khiến Họ Xuất Hiện | `done` | 0 | Đã chuẩn hóa `30,000 USD` (`0 audit errors`) |
-| `ch05-get-them-to-buy.md` | Chương 5: Chốt Sale (Get Them To Buy) | `done` | 3 | `0 audit errors` |
-| `ch06-closer-formula.md` | Chương 6: Công thức C-L-O-S-E-R | `done` | 2 | Đã chuẩn hóa số `#,###` (`1,500`, `1,000`) & dọn `4` thẻ `<u>` (`0 audit errors`) |
-| `ch07-lose-money-business-formula.md` | Phần II & Chương 7: Công Thức Kinh Doanh Càng Làm Càng Lỗ | `done` | 3 | Đã chuẩn hóa `22` số `#,###` & dọn `3` thẻ `<u>` (`0 audit errors`) |
-| `ch08-price-profit-levers.md` | Chương 8: Đòn bẩy Giá cả & Lợi nhuận | `done` | 3 | Đã chuẩn hóa `14` số `#,###` & dọn `2` thẻ `<u>` (`0 audit errors`) |
-| `ch09-capacity-profit-levers.md` | Chương 9: Đòn Bẩy Công Suất & Lợi Nhuận | `done` | 0 | Đã chuẩn hóa `5` số `#,###`, dọn `5` thẻ `<u>` & nâng cấp `8` tiêu đề `######`→`#####` (`0 audit errors`) |
-| `ch10-overhead-lever.md` | Chương 10: Đòn Bẩy Chi Phí Chung (Overhead) | `done` | 0 | Đã chuẩn hóa `15` số `#,###` (`0 audit errors`) |
-| `ch11-new-gym-on-paper.md` | Chương 11: Mô Hình Phòng Gym Mới Trên Giấy | `done` | 0 | Đã chuẩn hóa `10` số `#,###` & nâng cấp `2` tiêu đề `######`→`#####` (`0 audit errors`) |
-| `ch12-making-the-shift.md` | Chương 12: Tạo Sự Chuyển Dịch | `done` | 0 | Đã chuẩn hóa `4` số `#,###` (`0 audit errors`) |
-| `ch13-attrition-leaky-bucket.md` | Phần III & Chương 13: Sự thất thoát hội viên (Attrition) | `done` | 2 | Đã chuẩn hóa `8` số `#,###` (`0 audit errors`) |
-| `ch14-how-retention-multiplies-revenue.md` | Chương 14: Cách Tỷ Lệ Giữ Chân Làm Tăng Doanh Thu | `done` | 2 | Đã viết hoa tiêu đề `Chương 14` (`0 audit errors`) |
-| `ch15-process-consistent-experience.md` | Chương 15: QUY TRÌNH — Trải Nghiệm Khách Hàng Nhất Quán | `done` | 0 | Đã nâng cấp `4` tiêu đề `######`→`####` (`0 audit errors`) |
-| `ch16-process-five-horsemen-of-retention.md` | Chương 16: QUY TRÌNH — Ngũ Kỵ Sĩ Giữ Chân Khách Hàng | `done` | 0 | Đã gộp tiêu đề `### Chương 16`, nâng cấp `######`→`####` & chuẩn hóa `1,000 khách` (`0 audit errors`) |
-| `ch17-people-dream-team.md` | Chương 17: CON NGƯỜI — Xây Dựng Đội Ngũ Trong Mơ | `done` | 0 | Đã gộp tiêu đề `### Chương 17`, nâng cấp `######`→`####` & chuẩn hóa `14` số `#,###` (`0 audit errors`) |
-| `ch18-people-communication-cycles.md` | Chương 18: CON NGƯỜI — Chu Kỳ & Nhịp Điệu Giao Tiếp | `done` | 0 | Đã gộp tiêu đề `### Chương 18` & nâng cấp `######`→`####` (`0 audit errors`) |
-| `ch19-people-five-musts.md` | Chương 19: CON NGƯỜI — 5 Yêu Cầu Cốt Lõi Cho Mọi Vị Trí | `done` | 0 | Đã gộp tiêu đề `### Chương 19` & nâng cấp `######`→`####` (`0 audit errors`) |
-| `ch20-product-unmotivated-trainers.md` | Chương 20: SẢN PHẨM — Truyền Lửa Cho HLV | `done` | 0 | Đã gộp tiêu đề `### Chương 20` (sửa `Truyền Lực`→`Truyền Lửa`), nâng cấp `######`→`####` & chuẩn hóa `10` số `#,###` (`0 audit errors`) |
-| `ch21-product-killer-workout.md` | Chương 21: SẢN PHẨM — Vận Hành Buổi Tập Đỉnh Cao | `done` | 0 | Đã gộp tiêu đề `### Chương 21` & nâng cấp `######`→`####`, hoàn tất **Phần III** (`0 audit errors`) |
-| `ch22-wedding-cake-gym-profit-model.md` | Phần IV & Chương 22: Mô Hình Lợi Nhuận Bánh Cưới | `done` | 1 | Đã trích & chèn `04-22-00.png` (sơ đồ Bánh Cưới từ PDF p314), gộp `## Phần IV` / `### Chương 22`, xóa số trang `241`, `<u>`, nâng `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`) |
-| `ch23-tier1-large-group-training.md` | Chương 23: Tầng 1 — Đào Tạo Nhóm Lớn | `done` | 0 | Đã nâng cấp `11` `######`→`####` & chuẩn hóa `7` số `#,###` (`0 audit errors`) |
-| `ch24-tier2-semi-privates.md` | Chương 24: Tầng 2 — Tập Luyện Bán Riêng Tư (1 kèm 4) | `done` | 0 | Đã nâng cấp `8` `######`→`####`, chuẩn hóa `33` số `#,###` & sửa lỗi số `\$2.0005`→`\$2,085` (`0 audit errors`) |
-| `ch25-tier3-supplement-sales.md` | Chương 25: Tầng 3 — Bán Thực Phẩm Bổ Sung | `done` | 0 | Đã nâng cấp `11` `######`→`####`, chuẩn hóa `9` số `#,###` & thay khối text `34 x .85 = 29` (`0 audit errors`) |
-| `ch26-sprinkles-internal-plays.md` | Chương 26: Lớp Phủ Trang Trí (Sprinkles) — Chiến Thuật Nội Bộ | `done` | 0 | Đã nâng cấp `10` `######`→`####` & chuẩn hóa `9` số `#,###` (`0 audit errors`) |
-| `90-conclusion.md` | Lời Kết (Conclusion) | `done` | 0 | Đã nâng cấp `2` `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`) |
-| `91a-bonus-obstacle-overcomes-time-and-spouse.md` | BONUS (Phần 1): Xử lý từ chối — Ví, Do dự, Thời gian & Vợ/Chồng | `done` | 0 | Đã nâng cấp `13` `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`, `1` warn benign) |
-| `91b-bonus-obstacle-overcomes-money-and-program.md` | BONUS (Phần 2): Xử lý từ chối — Tiền bạc, Tập luyện, Lịch & Sức khỏe | `done` | 0 | Đã nâng cấp `39` `######`→`####` & chuẩn hóa `3` số `#,###` (`0 audit errors`) |
-| `92-appendix-and-backmatter.md` | Phụ lục sơ đồ, Lời cảm ơn & Về tác giả | `done` | 8 | Đã thay `10` khối `Start of picture text` bằng sơ đồ PNG (`01-01-00`, `01-05-01`, `01-06-00`, `02-07-00`, `02-08-03`, `03-13-00`, `03-14-00`, `04-22-00`), gộp `## Phụ Lục`, nâng `######`→`####`, dọn `<u>` & chuẩn hóa `11` số `#,###` + `1.5 tháng` (`0 audit errors`) |
+| `00a-praise.md` | Lời khen dành cho *Gym Launch Secrets* | `reviewed` | 0 | Đã chuẩn hóa `74` số `#,###`, sửa `2` ký tự CJK lỗi OCR (`truyền授`, `hoàn전히`) & các lỗi gõ (`0 audit errors`) |
+| `00b-contents-and-intro.md` | Trang tên sách, Mục lục & Mở đầu | `reviewed` | 0 | Đã xóa `<u>` ở Mục lục, sửa lỗi gõ (`Thuyết phục họ mua hàng`, `những khớp`, `mọe gì ráo cả`), chuẩn hóa số `#,###` (`$100,000`, `1,200`, `1,500`, `4,000`) & gỡ `\$` thừa (`0 audit errors`) |
+| `ch01-selling-your-soul.md` | Phần I & Chương 1: Vấn đề "Bán Linh Hồn" | `reviewed` | 1 | Đã xóa `<u>`, chuẩn hóa số `#,###` (`1,500 USD`, `$2,250`, `$1,199`) & số thập phân `1.5 tháng` (`0 audit errors`) |
+| `ch02-client-financed-acquisition-model.md` | Chương 2: Mô Hình Kiếm Khách Thực Chiến | `reviewed` | 9 | Đã chuẩn hóa số `#,###` (`$2,000`, `$16,000`), đổi `"bảo hành/cam kết"`→`"cam kết"`; cảnh báo `"cuối chương trình này"` là benign (nói về fitness program) (`0 audit errors`) |
+| `ch03-get-paid-to-get-clients.md` | Chương 3: Được Trả Tiền Để Thu Hút Khách Hàng | `reviewed` | 0 | Đã chuẩn hóa toàn bộ `16` số `#,###` (`$1,200`..`100,000 USD`, `1,000 người`) (`0 audit errors`) |
+| `ch04-get-them-to-show.md` | Chương 4: Khiến Họ Xuất Hiện | `reviewed` | 0 | Đã chuẩn hóa `30,000 USD` (`0 audit errors`) |
+| `ch05-get-them-to-buy.md` | Chương 5: Chốt Sale (Get Them To Buy) | `reviewed` | 3 | `0 audit errors` |
+| `ch06-closer-formula.md` | Chương 6: Công thức C-L-O-S-E-R | `reviewed` | 2 | Đã chuẩn hóa số `#,###` (`1,500`, `1,000`) & dọn `4` thẻ `<u>` (`0 audit errors`) |
+| `ch07-lose-money-business-formula.md` | Phần II & Chương 7: Công Thức Kinh Doanh Càng Làm Càng Lỗ | `reviewed` | 3 | Đã chuẩn hóa `22` số `#,###` & dọn `3` thẻ `<u>` (`0 audit errors`) |
+| `ch08-price-profit-levers.md` | Chương 8: Đòn bẩy Giá cả & Lợi nhuận | `reviewed` | 3 | Đã chuẩn hóa `14` số `#,###` & dọn `2` thẻ `<u>` (`0 audit errors`) |
+| `ch09-capacity-profit-levers.md` | Chương 9: Đòn Bẩy Công Suất & Lợi Nhuận | `reviewed` | 0 | Đã chuẩn hóa `5` số `#,###`, dọn `5` thẻ `<u>` & nâng cấp `8` tiêu đề `######`→`#####` (`0 audit errors`) |
+| `ch10-overhead-lever.md` | Chương 10: Đòn Bẩy Chi Phí Chung (Overhead) | `reviewed` | 0 | Đã chuẩn hóa `15` số `#,###` (`0 audit errors`) |
+| `ch11-new-gym-on-paper.md` | Chương 11: Mô Hình Phòng Gym Mới Trên Giấy | `reviewed` | 0 | Đã chuẩn hóa `10` số `#,###` & nâng cấp `2` tiêu đề `######`→`#####` (`0 audit errors`) |
+| `ch12-making-the-shift.md` | Chương 12: Tạo Sự Chuyển Dịch | `reviewed` | 0 | Đã chuẩn hóa `4` số `#,###` (`0 audit errors`) |
+| `ch13-attrition-leaky-bucket.md` | Phần III & Chương 13: Sự thất thoát hội viên (Attrition) | `reviewed` | 2 | Đã chuẩn hóa `8` số `#,###` (`0 audit errors`) |
+| `ch14-how-retention-multiplies-revenue.md` | Chương 14: Cách Tỷ Lệ Giữ Chân Làm Tăng Doanh Thu | `reviewed` | 2 | Đã viết hoa tiêu đề `Chương 14` (`0 audit errors`) |
+| `ch15-process-consistent-experience.md` | Chương 15: QUY TRÌNH — Trải Nghiệm Khách Hàng Nhất Quán | `reviewed` | 0 | Đã nâng cấp `4` tiêu đề `######`→`####` (`0 audit errors`) |
+| `ch16-process-five-horsemen-of-retention.md` | Chương 16: QUY TRÌNH — Ngũ Kỵ Sĩ Giữ Chân Khách Hàng | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 16`, nâng cấp `######`→`####` & chuẩn hóa `1,000 khách` (`0 audit errors`) |
+| `ch17-people-dream-team.md` | Chương 17: CON NGƯỜI — Xây Dựng Đội Ngũ Trong Mơ | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 17`, nâng cấp `######`→`####` & chuẩn hóa `14` số `#,###` (`0 audit errors`) |
+| `ch18-people-communication-cycles.md` | Chương 18: CON NGƯỜI — Chu Kỳ & Nhịp Điệu Giao Tiếp | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 18` & nâng cấp `######`→`####` (`0 audit errors`) |
+| `ch19-people-five-musts.md` | Chương 19: CON NGƯỜI — 5 Yêu Cầu Cốt Lõi Cho Mọi Vị Trí | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 19` & nâng cấp `######`→`####` (`0 audit errors`) |
+| `ch20-product-unmotivated-trainers.md` | Chương 20: SẢN PHẨM — Truyền Lửa Cho HLV | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 20` (sửa `Truyền Lực`→`Truyền Lửa`), nâng cấp `######`→`####` & chuẩn hóa `10` số `#,###` (`0 audit errors`) |
+| `ch21-product-killer-workout.md` | Chương 21: SẢN PHẨM — Vận Hành Buổi Tập Đỉnh Cao | `reviewed` | 0 | Đã gộp tiêu đề `### Chương 21` & nâng cấp `######`→`####`, hoàn tất **Phần III** (`0 audit errors`) |
+| `ch22-wedding-cake-gym-profit-model.md` | Phần IV & Chương 22: Mô Hình Lợi Nhuận Bánh Cưới | `reviewed` | 1 | Đã trích & chèn `04-22-00.png` (sơ đồ Bánh Cưới từ PDF p314), gộp `## Phần IV` / `### Chương 22`, xóa số trang `241`, `<u>`, nâng `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `ch23-tier1-large-group-training.md` | Chương 23: Tầng 1 — Đào Tạo Nhóm Lớn | `reviewed` | 0 | Đã nâng cấp `11` `######`→`####` & chuẩn hóa `7` số `#,###` (`0 audit errors`) |
+| `ch24-tier2-semi-privates.md` | Chương 24: Tầng 2 — Tập Luyện Bán Riêng Tư (1 kèm 4) | `reviewed` | 0 | Đã nâng cấp `8` `######`→`####`, chuẩn hóa `33` số `#,###` & sửa lỗi số `\$2.0005`→`\$2,085` (`0 audit errors`) |
+| `ch25-tier3-supplement-sales.md` | Chương 25: Tầng 3 — Bán Thực Phẩm Bổ Sung | `reviewed` | 0 | Đã nâng cấp `11` `######`→`####`, chuẩn hóa `9` số `#,###` & thay khối text `34 x .85 = 29` (`0 audit errors`) |
+| `ch26-sprinkles-internal-plays.md` | Chương 26: Lớp Phủ Trang Trí (Sprinkles) — Chiến Thuật Nội Bộ | `reviewed` | 0 | Đã nâng cấp `10` `######`→`####` & chuẩn hóa `9` số `#,###` (`0 audit errors`) |
+| `90-conclusion.md` | Lời Kết (Conclusion) | `reviewed` | 0 | Đã nâng cấp `2` `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`) |
+| `91a-bonus-obstacle-overcomes-time-and-spouse.md` | BONUS (Phần 1): Xử lý từ chối — Ví, Do dự, Thời gian & Vợ/Chồng | `reviewed` | 0 | Đã nâng cấp `13` `######`→`####` & chuẩn hóa số `#,###` (`0 audit errors`, `1` warn benign) |
+| `91b-bonus-obstacle-overcomes-money-and-program.md` | BONUS (Phần 2): Xử lý từ chối — Tiền bạc, Tập luyện, Lịch & Sức khỏe | `reviewed` | 0 | Đã nâng cấp `39` `######`→`####` & chuẩn hóa `3` số `#,###` (`0 audit errors`) |
+| `92-appendix-and-backmatter.md` | Phụ lục sơ đồ, Lời cảm ơn & Về tác giả | `reviewed` | 8 | Đã thay `10` khối `Start of picture text` bằng sơ đồ PNG (`01-01-00`, `01-05-01`, `01-06-00`, `02-07-00`, `02-08-03`, `03-13-00`, `03-14-00`, `04-22-00`), gộp `## Phụ Lục`, nâng `######`→`####`, dọn `<u>` & chuẩn hóa `11` số `#,###` + `1.5 tháng` (`0 audit errors`) |

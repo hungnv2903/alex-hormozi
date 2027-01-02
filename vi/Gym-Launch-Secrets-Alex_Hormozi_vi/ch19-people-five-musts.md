@@ -33,7 +33,7 @@ Thật thú vị khi thấy hai quy trình này là bản sao của nhau, đúng
 
 #### **Application (Đơn ứng tuyển)** 
 
-Bạn luôn cần phải có nguồn hồ sơ đổ về (inflow) cho từng vị trí. Điều này giúp bạn không bao giờ bị biến thành "con tin" của bất kỳ nhân viên nào, đồng thời nắm đằng chuôi trong mọi tình huống. Không phải để thao túng hay đè đầu cưỡi cổ ai cả, nhưng ai cũng phải hiểu một thực tế: không có ai là không thể thay thế. 
+Bạn luôn cần phải có nguồn hồ sơ đổ về (inflow) cho từng vị trí. Điều này giúp bạn không bao giờ bị biến thành “con tin” của bất kỳ nhân viên nào, đồng thời nắm đằng chuôi trong mọi tình huống. Không phải để thao túng hay đè đầu cưỡi cổ ai cả, nhưng ai cũng phải hiểu một thực tế: không có ai là không thể thay thế. 
 
 Chìa khóa ở đây là sở hữu một quy trình tạo KHTN (khách hàng tiềm năng/hồ sơ tiềm năng) đáng tin cậy. Đây là lúc các mẫu **ad copy** (nội dung quảng cáo) phát huy tác dụng. Dưới đây là ba mẫu quảng cáo hiệu quả nhất của chúng tôi mà bạn có thể dùng để tuyển dụng cho những vị trí chắc chắn sẽ cần đến. 
 
@@ -45,13 +45,13 @@ Các sếp của chúng tôi đang NGẬP NGỤA trong đống việc quá tải
 
 Họ đang làm chủ một phòng gym phát triển “thần tốc” tại [ _địa điểm_ ], và tôi không thể cứ trơ mắt nhìn cả hai người họ tiếp tục làm việc đến tận khuya khoắt. 
 
-Vì tốc độ tăng trưởng quá chóng mặt, họ đang bị chìm nghỉm trong công tác vận hành hằng ngày: từ hóa đơn, lịch trình cho đến tương tác với khách hàng. Nhưng ÔI TRỜI—những việc này ngốn của họ quá nhiều thời gian. Tôi cần họ dồn "siêu năng lực" của mình vào những việc tầm vóc hơn. 
+Vì tốc độ tăng trưởng quá chóng mặt, họ đang bị chìm nghỉm trong công tác vận hành hằng ngày: từ hóa đơn, lịch trình cho đến tương tác với khách hàng. Nhưng ÔI TRỜI—những việc này ngốn của họ quá nhiều thời gian. Tôi cần họ dồn “siêu năng lực” của mình vào những việc tầm vóc hơn. 
 
 **:P** 
 
 Bạn có thể giúp tôi… giúp họ được chứ? 
 
-Chúng tôi đang tìm kiếm một "chiến thần GSD" (get-sh*t-done – chuyên gia hành động để ra kết quả), người luôn đặt khách hàng làm trọng tâm nhưng cũng biết cách hoàn thành mục tiêu và lãnh đạo toàn bộ đội ngũ. 
+Chúng tôi đang tìm kiếm một “chiến thần GSD” (get-sh*t-done – chuyên gia hành động để ra kết quả), người luôn đặt khách hàng làm trọng tâm nhưng cũng biết cách hoàn thành mục tiêu và lãnh đạo toàn bộ đội ngũ. 
 
 - Cực kỳ cỏi trong việc xử lý chi tiết và quản lý con người 
 
@@ -107,13 +107,13 @@ Thế nên nếu bạn đang chờ một điềm báo tâm linh nào đó để 
 
 #### **Tuyển Huấn luyện viên (Trainer)** 
 
-#### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương \$30K–$60K/năm tùy thuộc vào năng suất lao động 
+#### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương $30K–$60K/năm tùy thuộc vào năng suất lao động 
 
 Phòng gym tư nhân, chuyên áp dụng mô hình tập luyện nhóm (bootcamp/semi-private) đang quá tải khách và cần tuyển thêm HLV. Lượng khách mới muốn và cần được hướng dẫn đang ngập đầu, và chúng tôi đang CẦN BẠN. 
 
-Bản chất phải là một hoạt náo viên nhiệt huyết nhưng phong cách huấn luyện thì chuẩn "trung sĩ thép". Phải yêu thương con người. 
+Bản chất phải là một hoạt náo viên nhiệt huyết nhưng phong cách huấn luyện thì chuẩn “trung sĩ thép”. Phải yêu thương con người. 
 
-Phải cuồng nhạc hay và tự tin mix ra những playlist cực sung. Thoải mái đập tay "high five" đẫm mồ hôi với khách. 
+Phải cuồng nhạc hay và tự tin mix ra những playlist cực sung. Thoải mái đập tay “high five” đẫm mồ hôi với khách. 
 
 Thoải mái check-in selfie đẫm mồ hôi sau buổi tập. 
 
@@ -127,13 +127,13 @@ Bạn chỉ biết nghĩ cho bản thân mình.
 
 Bạn quá nghiêm túc và thiếu muối. 
 
-Bạn thấy mình quá ngầu để tham gia "Thứ Tư Tất Chân Kỳ Quặc" hay các sự kiện theo chủ đề. Cái tôi to hơn cả vòng ba của Kim Kardashian. 
+Bạn thấy mình quá ngầu để tham gia “Thứ Tư Tất Chân Kỳ Quặc” hay các sự kiện theo chủ đề. Cái tôi to hơn cả vòng ba của Kim Kardashian. 
 
 Hơn một nửa ảnh Instagram của bạn là ảnh selfie cởi trần trong nhà vệ sinh. 
 
 Nếu bạn đã đọc đến đây, đích thị bọn tôi đang tìm bạn rồi đấy. 
 
-Chúng tôi cần lấp đầy từ 6 đến 16 suất huấn luyện mỗi tuần. Nếu bạn "cân" tốt, cơ hội kiếm tiền từ đây là vô biên. 
+Chúng tôi cần lấp đầy từ 6 đến 16 suất huấn luyện mỗi tuần. Nếu bạn “cân” tốt, cơ hội kiếm tiền từ đây là vô biên. 
 
 Chúng tôi đang lớn mạnh từng ngày, và có vô vàn cơ hội thăng tiến nội bộ. 
 
@@ -143,7 +143,7 @@ Ba mẫu ad trên là sự khởi đầu hoàn hảo cho bạn.
 
 #### **Applicant Nurture (Chăm sóc ứng viên)** 
 
-Đừng để cái tôi lấn át lý trí. Hãy chăm sóc ứng viên y hệt cách bạn chăm sóc KHTN vậy. Đừng nghĩ kiểu: "Nếu họ đúng là người mình tìm, họ tự khắc tìm đến mình." Ấu trĩ thật đấy. Chẳng ai sống trên đời để phục vụ bạn cả. Bạn phải nhắc nhở họ và cho họ một lý do (tiền thôi là chưa đủ) để nhấc điện thoại lên nói chuyện với bạn. Nếu CV trông sáng giá, hãy bày tỏ sự quan tâm, bám sát thật nhanh và chốt cuộc gọi ngay. 
+Đừng để cái tôi lấn át lý trí. Hãy chăm sóc ứng viên y hệt cách bạn chăm sóc KHTN vậy. Đừng nghĩ kiểu: “Nếu họ đúng là người mình tìm, họ tự khắc tìm đến mình.” Ấu trĩ thật đấy. Chẳng ai sống trên đời để phục vụ bạn cả. Bạn phải nhắc nhở họ và cho họ một lý do (tiền thôi là chưa đủ) để nhấc điện thoại lên nói chuyện với bạn. Nếu CV trông sáng giá, hãy bày tỏ sự quan tâm, bám sát thật nhanh và chốt cuộc gọi ngay. 
 
 #### **Interviewing (Phỏng vấn)** 
 
@@ -173,7 +173,7 @@ Khi phỏng vấn nhân viên sales, bạn cần săm soi 5 yếu tố sau:
 
    - Họ có tích cực và vui vẻ không? (Yếu tố này phụ thuộc vào trực giác—bạn phải có thiện cảm với họ cái đã.) 
 
-Tôi thường đánh giá các ứng viên vị trí Giám đốc Vận hành (Operations Manager) và Giám đốc Điều hành (General Manager) dựa trên năng lực ra quyết định và sự cẩn thận đến từng chi tiết. Họ phải đảm nhận được vai trò "Mẹ ngỗng" trong phòng gym và là một nhà quản lý đích thực từ trong máu. 
+Tôi thường đánh giá các ứng viên vị trí Giám đốc Vận hành (Operations Manager) và Giám đốc Điều hành (General Manager) dựa trên năng lực ra quyết định và sự cẩn thận đến từng chi tiết. Họ phải đảm nhận được vai trò “Mẹ ngỗng” trong phòng gym và là một nhà quản lý đích thực từ trong máu. 
 
 #### **Onboarding/Training (Hội nhập & Đào tạo)** 
 
@@ -199,7 +199,7 @@ Bạn cần thực hiện các bước sau với mọi nhân sự mới:
 
 Chu kỳ giao tiếp chính là công cụ cốt lõi để bạn quản lý và đo lường mục tiêu. Hãy nhớ khắc cốt ghi tâm điều này: Bạn phải KHEN NGỢI nhân viên để giúp họ thành công. Hãy khắc sâu điều đó vào não. Đó là con đường duy nhất. 
 
-Khái niệm "Ascension" (thăng tiến) áp dụng cho nhân sự chính là việc thăng chức cho họ. Đó là lý do bạn cần tìm những con người thấu hiểu và hoàn toàn tin tưởng vào tầm nhìn của doanh nghiệp. Những "ngôi sao sáng" (rock star) sẽ nhanh chóng lộ diện. Khi điều đó xảy ra, bạn phải vẽ ra cho họ một lộ trình phát triển rõ ràng – cả về cá nhân lẫn sự nghiệp. Với các huấn luyện viên (PT), hãy cho họ thấy cách phát triển tập khách hàng semi-private (bán cá nhân hóa) của riêng họ. Với đội ngũ hành chính và vận hành, hãy mở ra cơ hội chia sẻ doanh thu khi dòng tiền EFT (thu phí tự động hàng tháng) tăng trưởng. Với đội ngũ sale (bán hàng), hãy giúp họ hình dung ra số lượng hợp đồng họ có thể chốt và điều đó mang lại gì cho sự phát triển kỹ năng cũng như thu nhập của họ.
+Khái niệm “Ascension” (thăng tiến) áp dụng cho nhân sự chính là việc thăng chức cho họ. Đó là lý do bạn cần tìm những con người thấu hiểu và hoàn toàn tin tưởng vào tầm nhìn của doanh nghiệp. Những “ngôi sao sáng” (rock star) sẽ nhanh chóng lộ diện. Khi điều đó xảy ra, bạn phải vẽ ra cho họ một lộ trình phát triển rõ ràng – cả về cá nhân lẫn sự nghiệp. Với các huấn luyện viên (PT), hãy cho họ thấy cách phát triển tập khách hàng semi-private (bán cá nhân hóa) của riêng họ. Với đội ngũ hành chính và vận hành, hãy mở ra cơ hội chia sẻ doanh thu khi dòng tiền EFT (thu phí tự động hàng tháng) tăng trưởng. Với đội ngũ sale (bán hàng), hãy giúp họ hình dung ra số lượng hợp đồng họ có thể chốt và điều đó mang lại gì cho sự phát triển kỹ năng cũng như thu nhập của họ.
 
 Uầy, đoạn vừa rồi dài thật đấy!
 

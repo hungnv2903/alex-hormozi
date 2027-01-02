@@ -31,15 +31,15 @@ Nếu bạn đã phát chán cảnh sống qua ngày bằng mấy mẩu vụn b�
 
 Như tôi đã giải thích ở chương trước, khi bạn mới mở phòng gym, nó phát triển ở giai đoạn đầu nhưng rồi chững lại vì số lượng người rời đi bằng đúng số lượng người bước vào. Tại sao? Bởi vì doanh nghiệp của bạn đang dần trưởng thành. Dù bạn có cảm giác mình đang làm mọi thứ y hệt như trước, thời gian luôn có cách thay đổi mọi thứ.
 
-- Đã từng có lúc, bạn là kẻ dưới cơ (underdog), là lính mới tò te, và mọi người rất hào hứng cho bạn một cơ hội để chứng minh bản thân. Giờ đây, bạn chỉ là một doanh nghiệp bình thường như bao doanh nghiệp khác, và có thể lại có một "kẻ dưới cơ" mới xuất hiện trong khu vực rồi.
+- Đã từng có lúc, bạn là kẻ dưới cơ (underdog), là lính mới tò te, và mọi người rất hào hứng cho bạn một cơ hội để chứng minh bản thân. Giờ đây, bạn chỉ là một doanh nghiệp bình thường như bao doanh nghiệp khác, và có thể lại có một “kẻ dưới cơ” mới xuất hiện trong khu vực rồi.
 
-- Dịch vụ của bạn từ chỗ mới mẻ, hào hứng nay biến thành câu nói "Nó không còn được như trước nữa…" – thời điểm mà chính bạn trực tiếp đứng lớp mọi buổi tập.
+- Dịch vụ của bạn từ chỗ mới mẻ, hào hứng nay biến thành câu nói “Nó không còn được như trước nữa…” – thời điểm mà chính bạn trực tiếp đứng lớp mọi buổi tập.
 
-- Thành viên của bạn từ suy nghĩ "Sẽ chẳng ai rời đi đâu – chúng ta là một gia đình mà" chuyển thành "Mình chẳng còn quen hết mọi người nữa – mọi thứ không còn đặc biệt như xưa." Mọi người dần chìm nghỉm giữa đám đông, và con quái vật mang tên "khách hàng rời bỏ trong im lặng" (silent churn) bắt đầu gặm nhấm doanh nghiệp của bạn.
+- Thành viên của bạn từ suy nghĩ “Sẽ chẳng ai rời đi đâu – chúng ta là một gia đình mà” chuyển thành “Mình chẳng còn quen hết mọi người nữa – mọi thứ không còn đặc biệt như xưa.” Mọi người dần chìm nghỉm giữa đám đông, và con quái vật mang tên “khách hàng rời bỏ trong im lặng” (silent churn) bắt đầu gặm nhấm doanh nghiệp của bạn.
 
 - Cộng đồng của bạn từ một tập thể toàn người mới, cùng nhau học hỏi nay phân hóa thành nhóm thành viên đời đầu (OGs) và phần còn lại. Các hội nhóm khép kín (cliques) hình thành, khiến những người mới rất khó để chen chân vào.
 
-- Dòng khách hàng của bạn từ những người bạn thân thiết và các lượt giới thiệu (referrals) kiểu "Hãy đến thử phòng gym mới mở này xem" biến thành traffic tự nhiên (cold traffic) và những người hoàn toàn xa lạ kiểu "Ồ, lại có đứa đang chạy quảng cáo khuyến mãi nữa kìa."
+- Dòng khách hàng của bạn từ những người bạn thân thiết và các lượt giới thiệu (referrals) kiểu “Hãy đến thử phòng gym mới mở này xem” biến thành traffic tự nhiên (cold traffic) và những người hoàn toàn xa lạ kiểu “Ồ, lại có đứa đang chạy quảng cáo khuyến mãi nữa kìa.”
 
 ![](../../assets/images/gym-launch/03-14-00.png)
 

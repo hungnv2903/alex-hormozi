@@ -44,7 +44,7 @@ Chúng ta sẽ đi qua từng bước một trong những chương tiếp theo.
 
 #### **Tạo Ra Gói Ưu Đãi Giai Đoạn Đầu (Front-End Offer) Cao Cấp / Giá Trị Cao**
 
-Lý do khiến bạn không thể có lãi ở giai đoạn thu hút khách hàng vì bạn đang cạnh tranh ở một mức giá quá bèo bọt. Bạn đang bán một thứ hàng hóa đại trà, một thứ mà người tiêu dùng có thể nhìn vào rồi so sánh với chỗ khác và bảo rằng: *"Ừ, hai chỗ này giống nhau đến mức tao cứ chọn chỗ nào rẻ hơn mà vào."*
+Lý do khiến bạn không thể có lãi ở giai đoạn thu hút khách hàng vì bạn đang cạnh tranh ở một mức giá quá bèo bọt. Bạn đang bán một thứ hàng hóa đại trà, một thứ mà người tiêu dùng có thể nhìn vào rồi so sánh với chỗ khác và bảo rằng: *“Ừ, hai chỗ này giống nhau đến mức tao cứ chọn chỗ nào rẻ hơn mà vào.”*
 
 Đó là những gì xảy ra khi các ngành nghề, và những người chơi (chủ doanh nghiệp) trong đó, lao vào một cuộc đua xuống đáy (race to the bottom). Không có người thắng cuộc nào trong cuộc đua này cả, chỉ có những kẻ chán nản, cháy túi, ăn mì gói qua ngày và ngủ trên sàn nhà. Tôi từng là một kẻ như vậy—và có lẽ bạn cũng thế. 
 
@@ -52,7 +52,7 @@ Cách duy nhất để thoát khỏi vũng lầy đó chính là thoát ly khỏ
 
 Cách dễ nhất để làm được điều này là tạo ra một _**lời đề nghị không thể chối từ**_ (irresistible offer). (Xin lưu ý, tôi không phát minh ra khái niệm này—tôi chỉ nghiên cứu rất nhiều và tự lắp ráp các mảnh ghép lại cho chính mình và các chủ phòng gym mà chúng tôi đang hỗ trợ). 
 
-Dưới đây là danh sách kiểm tra của tôi về cách tạo và bán một **irresistible offer**. Món khoái khẩu của tôi là "thử thách miễn phí sáu tuần". Đây chính xác là _Offer_ mà phần lớn các khách hàng của Gym Launch đang áp dụng rất thành công, nên cứ thoải mái "copy & paste" nó vào doanh nghiệp của chính bạn. 
+Dưới đây là danh sách kiểm tra của tôi về cách tạo và bán một **irresistible offer**. Món khoái khẩu của tôi là “thử thách miễn phí sáu tuần”. Đây chính xác là _Offer_ mà phần lớn các khách hàng của Gym Launch đang áp dụng rất thành công, nên cứ thoải mái “copy & paste” nó vào doanh nghiệp của chính bạn. 
 
 Giờ thì, chỉ có **irresistible offer** thôi là chưa đủ—bạn còn phải bán được nó. Có 8 bước để thiết lập **offer** sao cho chuyển đổi từ **prospects** (khách hàng tiềm năng) thành **buyers** (người mua hàng): 
 
@@ -67,7 +67,7 @@ Giờ thì, chỉ có **irresistible offer** thôi là chưa đủ—bạn còn 
 
 Tuyệt vời. Giờ hãy đi sâu vào từng bước và xem cách chúng giúp **offer** của bạn trở nên đỉnh hơn nữa nhé. 
 
-Đầu tiên, tôi muốn nói rằng chúng tôi tính phí từ \$500 đến \$600 cho chương trình MIỄN PHÍ sáu tuần này. 
+Đầu tiên, tôi muốn nói rằng chúng tôi tính phí từ $500 đến $600 cho chương trình MIỄN PHÍ sáu tuần này. 
 
 Hả? 
 
@@ -75,7 +75,7 @@ Hả?
 
 Hãy để tôi giải thích. 
 
-Cách thức hoạt động là chúng tôi đưa ra cho họ cơ hội thử thách giảm X cân hoặc Y% mỡ thừa trong vòng sáu tuần. Nếu họ thành công, chúng tôi sẽ hoàn lại tiền mặt hoặc quy đổi thành tín dụng để họ tiếp tục tập luyện tại cơ sở của chúng tôi. Đây là một offer cực kỳ "_cool_", mọi người rất hào hứng, đạt kết quả tuyệt vời và nó hoàn toàn khác biệt. Nhưng hãy xem cách bạn làm cho nó trở nên không thể cưỡng lại được nữa. 
+Cách thức hoạt động là chúng tôi đưa ra cho họ cơ hội thử thách giảm X cân hoặc Y% mỡ thừa trong vòng sáu tuần. Nếu họ thành công, chúng tôi sẽ hoàn lại tiền mặt hoặc quy đổi thành tín dụng để họ tiếp tục tập luyện tại cơ sở của chúng tôi. Đây là một offer cực kỳ “_cool_“, mọi người rất hào hứng, đạt kết quả tuyệt vời và nó hoàn toàn khác biệt. Nhưng hãy xem cách bạn làm cho nó trở nên không thể cưỡng lại được nữa. 
 
 #### 1. PRE-FRAME (định khung trước): 
 
@@ -89,15 +89,15 @@ Việc **pre-frame** diễn ra ngay trên điện thoại. Bạn đặt câu h�
 
 > **Mẹo chuyên gia:** Việc chốt đơn đã bắt đầu từ trước khi họ nhấc điện thoại gọi cho bạn. Hãy luôn ghi nhớ điều này. 
 
-> Người dịch: Cụm từ "định vị" ám chỉ việc khiến cho khách hàng hình dụng (hoặc có ý niệm) về hình ảnh về doanh nghiệp của bạn. Trước cả khi họ thực sự gặp bạn (hoặc sử dụng dịch vụ bạn cung cấp)
+> Người dịch: Cụm từ “định vị” ám chỉ việc khiến cho khách hàng hình dung (hoặc có ý niệm) về hình ảnh doanh nghiệp của bạn. Trước cả khi họ thực sự gặp bạn (hoặc sử dụng dịch vụ bạn cung cấp)
 
 Bạn cũng cần pre-frame lý do thực sự khiến họ gọi cho bạn từ ban đầu. Mọi người tìm đến chuyên gia thể hình vì họ đang gặp một nỗi đau nào đó liên quan đến cơ thể. Không nhất thiết phải là nỗi đau thể xác, nó có thể là tinh thần. Họ tăng cân vù vù, ghét vẻ ngoài hiện tại của mình, cảm thấy uể oải, nhão nhoét và muốn lấy lại sự tự tin về vóc dáng. Hoặc có thể họ từng là vận động viên và ghét cảm giác hiện tại sau nhiều năm lười vận động. Họ muốn sống thọ hơn, khỏe mạnh hơn để ở bên gia đình, và họ sợ cái chết vì sợ bỏ lại con cái bơ vơ. Dù lý do là gì đi nữa, những NỖI ĐAU đó sẽ giúp bạn kéo họ vào chương trình của mình. 
 
-Hãy luôn yêu cầu khách hàng tiềm năng điền vào bảng câu hỏi thông tin ban đầu (intake questionnaire) trước khi bạn bắt đầu giới thiệu chương trình của mình. Điều này giúp bạn hiểu về khách hàng và mục tiêu của họ, nhưng quan trọng không kém, nó giúp bạn nắm bắt nỗi đâu của họ—lý do thực sự khiến họ liên hệ và muốn thay đổi. Và nó giữ cho nỗi đau đó luôn hiện hữu rõ mồn một trong tâm trí họ. Nó cũng giúp bạn **pre-sell** (bán trước) chương trình bằng cách khiến họ khao khát được làm việc với bạn… và chỉ bạn mà thôi. 
+Hãy luôn yêu cầu khách hàng tiềm năng điền vào bảng câu hỏi thông tin ban đầu (intake questionnaire) trước khi bạn bắt đầu giới thiệu chương trình của mình. Điều này giúp bạn hiểu về khách hàng và mục tiêu của họ, nhưng quan trọng không kém, nó giúp bạn nắm bắt nỗi đau của họ—lý do thực sự khiến họ liên hệ và muốn thay đổi. Và nó giữ cho nỗi đau đó luôn hiện hữu rõ mồn một trong tâm trí họ. Nó cũng giúp bạn **pre-sell** (bán trước) chương trình bằng cách khiến họ khao khát được làm việc với bạn… và chỉ bạn mà thôi. 
 
 Bạn có thể yêu cầu họ điền vào biểu mẫu ngay khi đăng ký trực tuyến bằng hệ thống trả lời tự động, gửi email cho họ ngay sau khi họ liên hệ, hoặc đưa tận tay khi họ bước vào cơ sở của bạn. Nếu đưa trực tiếp, hãy để họ hoàn thành trước, và dành vài phút xem qua trước khi bạn bắt đầu nói chuyện về các dịch vụ. Thao tác này giúp bạn định hình bản thân là một người thực sự quan tâm đến những thử thách của họ (điều mà dĩ nhiên là bạn có thật). 
 
-Dưới đây là một số gợi ý về câu hỏi và các câu trả lời mẫu từ khách hàng. Tôi đúc kết điều này chủ yếu từ Dustin Napier và Dallas Wicker, nhưng rất nhiều chủ phòng gym xuất sắc khác cũng đóng góp câu hỏi và góc nhìn giúp hoàn thiện danh sách này. Đây là những người chốt được 85% **COLD TRAFFIC** (lượng khách hàng lạnh) - những người bước chân vào cửa muốn trải nghiệm miễn phí, nhưng rồi ra về với túi tiền nhẹ đi \$600 và niềm tin mãnh liệt rằng cuộc đời họ chuẩn bị sang trang. 
+Dưới đây là một số gợi ý về câu hỏi và các câu trả lời mẫu từ khách hàng. Tôi đúc kết điều này chủ yếu từ Dustin Napier và Dallas Wicker, nhưng rất nhiều chủ phòng gym xuất sắc khác cũng đóng góp câu hỏi và góc nhìn giúp hoàn thiện danh sách này. Đây là những người chốt được 85% **COLD TRAFFIC** (lượng khách hàng lạnh) - những người bước chân vào cửa muốn trải nghiệm miễn phí, nhưng rồi ra về với túi tiền nhẹ đi $600 và niềm tin mãnh liệt rằng cuộc đời họ chuẩn bị sang trang. 
 
 Điều quan trọng là phải tuyên bố rõ các tiêu chí tham gia chương trình ngay từ đầu. Hãy đảm bảo họ đáp ứng các điều kiện tối thiểu đó trước khi tiến xa hơn. Một số tiêu chí có thể là… 
 
@@ -162,7 +162,7 @@ Tôi sẽ không đi sâu vào nghệ thuật giáp lá cà trong chốt sale t�
 > b. Dịch vụ (services) 
 > c. Nhu cầu hợp lý tiếp theo (next logical need)
 
-Chiến lược **chia nhỏ gói sản phẩm** (Splinter stack) cho phép bạn tính phí cao (charge a premium) cho các dịch vụ mà thực ra bạn đang làm sẵn như một phần của một gói dịch vụ trọn gói (bundle). Bạn có thể hiểu đây là hành động "rã gói" nếu thích. Đây là lúc bạn lấy tất cả những việc mình vẫn thường làm, tách chúng ra thành từng món riêng lẻ để chào bán như những phần quà tặng (bonuses) hoặc hạng mục đặc biệt.
+Chiến lược **chia nhỏ gói sản phẩm** (Splinter stack) cho phép bạn tính phí cao (charge a premium) cho các dịch vụ mà thực ra bạn đang làm sẵn như một phần của một gói dịch vụ trọn gói (bundle). Bạn có thể hiểu đây là hành động “rã gói” nếu thích. Đây là lúc bạn lấy tất cả những việc mình vẫn thường làm, tách chúng ra thành từng món riêng lẻ để chào bán như những phần quà tặng (bonuses) hoặc hạng mục đặc biệt.
 
 Phương án nào nghe hấp dẫn hơn: một gói tập bootcamp hay một thử thách 6 tuần đi kèm với các đặc quyền sau?
 
@@ -179,7 +179,7 @@ Phương án nào nghe hấp dẫn hơn: một gói tập bootcamp hay một th�
 - Thực đơn bữa trưa ngon khó cưỡng
 - Thực đơn bữa tối tuyệt hảo
 
-Thành thật mà nói, bạn hoàn toàn có thể đưa chính xác những hạng mục y hệt vào cả hai chương trình. Nhưng khi bạn "rã gói" và liệt kê từng dịch vụ riêng lẻ trong thử thách, khách hàng sẽ có cảm giác họ nhận được nhiều hơn thế rất nhiều. Chỉ đơn giản là vì danh sách dài hơn, nên về mặt tâm lý, nó hấp dẫn hơn hẳn.
+Thành thật mà nói, bạn hoàn toàn có thể đưa chính xác những hạng mục y hệt vào cả hai chương trình. Nhưng khi bạn “rã gói” và liệt kê từng dịch vụ riêng lẻ trong thử thách, khách hàng sẽ có cảm giác họ nhận được nhiều hơn thế rất nhiều. Chỉ đơn giản là vì danh sách dài hơn, nên về mặt tâm lý, nó hấp dẫn hơn hẳn.
 
 Nếu bạn chưa có sẵn những thứ đó, chẳng hạn như danh sách đi chợ hay thực đơn, hãy tự tạo ra chúng. Việc đó không hề khó. Tôi nghĩ mình đã làm tất cả số tài liệu đó chỉ trong khoảng một tuần (trong khi đang nốc rất nhiều chất kích thích). Nhưng một khi đã hoàn thành, _Offer_ của tôi trở nên độc nhất, đặc biệt và không thể so sánh với bất kỳ phòng tập nào khác trên thị trường, điều đó cho phép tôi tự tin định mức giá cao (premium prices). Bạn cũng có thể dùng một nửa số đó làm quà tặng trong ngày (same-day bonuses) nếu họ chốt đơn ngay lập tức, thúc đẩy khách hàng tiềm năng hành động chớp nhoáng.
 
@@ -187,25 +187,25 @@ Nếu bạn chưa có sẵn những thứ đó, chẳng hạn như danh sách đ
 
 ![](../../assets/images/gym-launch/01-02-04.png)
 
-**Sự khan hiếm** (Scarcity) có nghĩa là nguồn cung bị giới hạn. Giống như câu nói: "Chúng tôi chỉ còn lại X sản phẩm/Y chỗ trống." Rất nhiều người sẽ tranh giành những khung giờ tập phổ biến nhất của bạn. Vì vậy, nếu bạn nắm được khung giờ mà khách hàng muốn đến, hãy dùng nó làm chiêu thức khan hiếm để ép họ ra quyết định ngay trong ngày. Họ sẽ sợ cảm giác bị bỏ lỡ (FOMO) khung giờ đẹp đó. Bạn thực sự đang có sự khan hiếm trong tay, vậy nên hãy tận dụng tối đa lợi thế đó trong cuộc chốt sale. Chỉ cần nói đại loại như: "Anh/chị nên chốt chỗ ngay hôm nay đi, để em tranh thủ điền tên anh/chị vào trước khi lớp đầy chỗ."
+**Sự khan hiếm** (Scarcity) có nghĩa là nguồn cung bị giới hạn. Giống như câu nói: “Chúng tôi chỉ còn lại X sản phẩm/Y chỗ trống.” Rất nhiều người sẽ tranh giành những khung giờ tập phổ biến nhất của bạn. Vì vậy, nếu bạn nắm được khung giờ mà khách hàng muốn đến, hãy dùng nó làm chiêu thức khan hiếm để ép họ ra quyết định ngay trong ngày. Họ sẽ sợ cảm giác bị bỏ lỡ (FOMO) khung giờ đẹp đó. Bạn thực sự đang có sự khan hiếm trong tay, vậy nên hãy tận dụng tối đa lợi thế đó trong cuộc chốt sale. Chỉ cần nói đại loại như: “Anh/chị nên chốt chỗ ngay hôm nay đi, để em tranh thủ điền tên anh/chị vào trước khi lớp đầy chỗ.”
 
 #### 5. Tính cấp bách (Urgency)
 
 ![](../../assets/images/gym-launch/01-02-05.png)
 
-**Tính cấp bách** (Urgency) có nghĩa là thời gian sắp cạn kiệt. Họ cần phải hành động ngay lập tức và không được phép trì hoãn quyết định dù chỉ một tiếng đồng hồ. Rất nhiều nhà làm marketing gom chung sự khan hiếm và tính cấp bách làm một, nhưng chúng là hai mãnh thú hoàn toàn khác nhau. Cả hai đều cần thiết, nhưng chúng khác biệt. Tính cấp bách là một thành tố thuộc về **THỜI GIAN** (TIME). Ví dụ, bạn có thể nói: "Chương trình này bắt đầu vào ngày mai, thế nên anh/chị buộc phải quyết định ngay bây giờ nếu muốn tham gia, và em cũng không biết khi nào bọn em mới chạy lại chương trình ưu đãi này nữa."
+**Tính cấp bách** (Urgency) có nghĩa là thời gian sắp cạn kiệt. Họ cần phải hành động ngay lập tức và không được phép trì hoãn quyết định dù chỉ một tiếng đồng hồ. Rất nhiều nhà làm marketing gom chung sự khan hiếm và tính cấp bách làm một, nhưng chúng là hai mãnh thú hoàn toàn khác nhau. Cả hai đều cần thiết, nhưng chúng khác biệt. Tính cấp bách là một thành tố thuộc về **THỜI GIAN** (TIME). Ví dụ, bạn có thể nói: “Chương trình này bắt đầu vào ngày mai, thế nên anh/chị buộc phải quyết định ngay bây giờ nếu muốn tham gia, và em cũng không biết khi nào bọn em mới chạy lại chương trình ưu đãi này nữa.”
 
-Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nên chúng tôi luôn có cái cớ để nói rằng: "Chương trình này khởi tranh vào ngày mai, thế nên anh/chị phải đăng ký ngay bây giờ mới kịp vào nhóm này." Đó chỉ là một cú hích nhẹ, nhưng nó cực kỳ hiệu quả.
+Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nên chúng tôi luôn có cái cớ để nói rằng: “Chương trình này khởi tranh vào ngày mai, thế nên anh/chị phải đăng ký ngay bây giờ mới kịp vào nhóm này.” Đó chỉ là một cú hích nhẹ, nhưng nó cực kỳ hiệu quả.
 
 #### 6. Cam kết điên rồ (Crazy Guarantee)
 
 ![](../../assets/images/gym-launch/01-02-06.png)
 
-**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ "mượn" dùng thoải mái nếu bạn thích.
+**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ “mượn” dùng thoải mái nếu bạn thích.
 
-> "Chúng tôi tự tin tuyệt đối vào năng lực mang lại cho bạn trải nghiệm vượt ngoài mong đợi với dịch vụ đẳng cấp thế giới, đến mức tôi sẵn sàng đưa ra một cam kết cá nhân về mức độ hài lòng của bạn. Nếu bạn đi đến cuối chương trình này mà cảm thấy bản thân không nhận được mức độ dịch vụ tương xứng hoặc vượt trội hơn số tiền đầu tư tài chính đã bỏ ra, tôi sẽ tự tay viết cho bạn một chiếc séc hoàn tiền. Kịch bản tốt nhất: tôi thay đổi cuộc đời bạn; kịch bản tồi tệ nhất: bạn được tập luyện hoàn toàn miễn phí. Bạn không hề chịu bất kỳ rủi ro nào."
+> “Chúng tôi tự tin tuyệt đối vào năng lực mang lại cho bạn trải nghiệm vượt ngoài mong đợi với dịch vụ đẳng cấp thế giới, đến mức tôi sẵn sàng đưa ra một cam kết cá nhân về mức độ hài lòng của bạn. Nếu bạn đi đến cuối chương trình này mà cảm thấy bản thân không nhận được mức độ dịch vụ tương xứng hoặc vượt trội hơn số tiền đầu tư tài chính đã bỏ ra, tôi sẽ tự tay viết cho bạn một chiếc séc hoàn tiền. Kịch bản tốt nhất: tôi thay đổi cuộc đời bạn; kịch bản tồi tệ nhất: bạn được tập luyện hoàn toàn miễn phí. Bạn không hề chịu bất kỳ rủi ro nào.”
 
-Tôi đã dùng chính sách cam kết này để kiếm hàng trăm ngàn đô-la. Nhưng bạn có đoán được số lần có người bắt đền tiền hoàn lại không? Chỉ vỏn vẹn hai lần.
+Tôi đã dùng chính sách cam kết này để kiếm hàng trăm ngàn đô la. Nhưng bạn có đoán được số lần có người bắt đền tiền hoàn lại không? Chỉ vỏn vẹn hai lần.
 
 Nó có đáng không? Tôi nghĩ là có.
 
@@ -215,23 +215,23 @@ Bạn không nhất thiết phải dùng y hệt bản cam kết của tôi. Tô
 
 ![](../../assets/images/gym-launch/01-02-07.png)
 
-> Nhận MIỄN PHÍ chương trình tập luyện trị giá \$2,000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
+> Nhận MIỄN PHÍ chương trình tập luyện trị giá $2,000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
 
 **Món quà lót tay (Bribe):** Ai mà chẳng thích nhận đồ miễn phí. Ai lại không mê những món quà tặng kích thích (bonus incentive) cơ chứ? Do đó, bạn có thể câu dẫn khách hàng mạnh mẽ hơn trong quá trình chốt sale bằng cách tặng kèm những thứ mà bình thường bạn vẫn thu phí, coi như một món quà lót tay nếu họ chịu đăng ký làm hội viên ngay tại thời điểm đó.
 
-Chiêu này được gọi là phương án "hoặc cái này/hoặc cái kia", hay còn gọi là "chốt sale ngầm" (assumed close). Bạn đưa cho khách hàng lựa chọn cuối cùng gồm hai phương án, và cả hai phương án đều dẫn đến việc họ mua hàng từ bạn. Một lựa chọn High-ticket (giá trị cao) và một lựa chọn Low-ticket (giá trị thấp) đi kèm dòng doanh thu định kỳ (continuity) hoặc cam kết gắn bó hàng tháng. Đừng bao giờ coi thường sức mạnh của khái niệm này.
+Chiêu này được gọi là phương án “hoặc cái này/hoặc cái kia”, hay còn gọi là “chốt sale ngầm” (assumed close). Bạn đưa cho khách hàng lựa chọn cuối cùng gồm hai phương án, và cả hai phương án đều dẫn đến việc họ mua hàng từ bạn. Một lựa chọn High-ticket (giá trị cao) và một lựa chọn Low-ticket (giá trị thấp) đi kèm dòng doanh thu định kỳ (continuity) hoặc cam kết gắn bó hàng tháng. Đừng bao giờ coi thường sức mạnh của khái niệm này.
 
-Chiến lược này cực kỳ phổ biến và thành công ở nhiều ngành công nghiệp, đồng thời nó hoạt động hiệu quả mỹ mãn đối với các phòng tập gym. Bạn có thể tặng một "Gói Thử Thách 6 Tuần" vốn có giá thông thường là \$600 như một món quà miễn phí, với điều kiện họ chịu ký hợp đồng hội viên ngay hôm nay. Quá tuyệt vời. Quá tinh tế. Quá bùng nổ.
+Chiến lược này cực kỳ phổ biến và thành công ở nhiều ngành công nghiệp, đồng thời nó hoạt động hiệu quả mỹ mãn đối với các phòng tập gym. Bạn có thể tặng một “Gói Thử Thách 6 Tuần” vốn có giá thông thường là $600 như một món quà miễn phí, với điều kiện họ chịu ký hợp đồng hội viên ngay hôm nay. Quá tuyệt vời. Quá tinh tế. Quá bùng nổ.
 
-Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn \$16,000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá \$400/tháng của ông.
+Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn $16,000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá $400/tháng của ông.
 
 #### 8. Đối với doanh thu định kỳ (continuity), hãy bán phiên bản hạ cấp của gói Upsell (Downsell your upsell)...
 
 ![](../../assets/images/gym-launch/01-02-08.png)
 
-**Downsell gói Upsell của bạn (Downsell Your Upsell):** Rất nhiều người ghi nhận tôi là người tạo ra khái niệm này và nhắc tên tôi như "cha đẻ" của nó. Thú thật là tôi không hề phát minh ra nó. Tuy nhiên, tôi đã kiếm được một số tiền khổng lồ nhờ vào nó, và tôi đặc biệt khuyên bạn nên ứng dụng nó vào quy trình bán hàng và định giá của mình. Mặc dù vậy, chiến lược này chỉ thực sự phát huy tác dụng khi đi kèm với một **Front-end Offer** (sản phẩm phễu/chào sàn) giá trị cao (high-ticket). Nếu đến giờ phút này mà bạn vẫn chưa bán được, thì đây chính là thứ đòn bẩy cuối cùng đánh gục mọi sự chần chừ.
+**Downsell gói Upsell của bạn (Downsell Your Upsell):** Rất nhiều người ghi nhận tôi là người tạo ra khái niệm này và nhắc tên tôi như “cha đẻ” của nó. Thú thật là tôi không hề phát minh ra nó. Tuy nhiên, tôi đã kiếm được một số tiền khổng lồ nhờ vào nó, và tôi đặc biệt khuyên bạn nên ứng dụng nó vào quy trình bán hàng và định giá của mình. Mặc dù vậy, chiến lược này chỉ thực sự phát huy tác dụng khi đi kèm với một **Front-end Offer** (sản phẩm phễu/chào sàn) giá trị cao (high-ticket). Nếu đến giờ phút này mà bạn vẫn chưa bán được, thì đây chính là thứ đòn bẩy cuối cùng đánh gục mọi sự chần chừ.
 
-Hạ giá gói nâng cấp (downselling your upsell) liên quan đến phần phụ trợ (back-end) của gói ưu đãi, nhằm chuyển đổi khách hàng sang hình thức thành viên hàng tháng (hoặc thành viên dài hạn - continuity), phần này tôi sẽ đào sâu hơn khi bàn về bài toán khách hàng rời bỏ (attrition). Nhưng điểm mấu chốt tôi muốn đúc kết cho bạn ngay lúc này là: chẳng ai thèm mua một cái "thẻ thành viên" cả. Họ chỉ muốn kết quả và một mốc thời gian cụ thể. Vậy thì hãy cho họ thứ họ muốn. Bạn có thể dùng một món quà kèm theo (bribe) như đã nói ở trên, nhưng phần lớn thời gian, bạn cần bán cho họ một chương trình có thời hạn xác định (Defined-End Program - DEP), kéo dài trong X ngày hoặc Y tuần. Tại sao ư? Tôi chịu, chẳng biết tại sao nữa. Chỉ biết là nó hiệu quả thôi!
+Hạ giá gói nâng cấp (downselling your upsell) liên quan đến phần phụ trợ (back-end) của gói ưu đãi, nhằm chuyển đổi khách hàng sang hình thức thành viên hàng tháng (hoặc thành viên dài hạn - continuity), phần này tôi sẽ đào sâu hơn khi bàn về bài toán khách hàng rời bỏ (attrition). Nhưng điểm mấu chốt tôi muốn đúc kết cho bạn ngay lúc này là: chẳng ai thèm mua một cái “thẻ thành viên” cả. Họ chỉ muốn kết quả và một mốc thời gian cụ thể. Vậy thì hãy cho họ thứ họ muốn. Bạn có thể dùng một món quà kèm theo (bribe) như đã nói ở trên, nhưng phần lớn thời gian, bạn cần bán cho họ một chương trình có thời hạn xác định (Defined-End Program - DEP), kéo dài trong X ngày hoặc Y tuần. Tại sao ư? Tôi chịu, chẳng biết tại sao nữa. Chỉ biết là nó hiệu quả thôi!
 
 Khách hàng sẵn sàng trả mức giá đắt gấp 2 đến 4 lần cho một sản phẩm NẾU nó KHÔNG phải là hình thức thành viên dài hạn. Thế thì tại sao lại không thu phí cao nhất ngay lúc họ hào hứng nhất và nỗi đau của họ lớn nhất cơ chứ? Hợp lý hơn nhiều so với việc dâng cho họ mọi thứ miễn phí cho đến khi sự phấn khích nguội lạnh, rồi lúc đó mới hì hục bán gói nâng cấp (upsell), đúng không? Thế nhưng ngặt một nỗi, từ trước đến nay chúng ta toàn được dạy theo hướng ngược đời.
 

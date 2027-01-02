@@ -7,7 +7,7 @@ group: 'Phần II: Nâng cấp & Tối ưu lợi nhuận (Ascension)'
 
 ### **Chương 8: Đòn bẩy Giá cả & Lợi nhuận (Price-Profit Levers)**
 
-Để tôi kể cho bạn nghe về Kirk Huggins. Kirk là một trong những con người tử tế nhất hành tinh này. Nếu bạn nghĩ mình quen ai đó còn tử tế hơn, tôi cá là bạn chưa gặp Kirk đâu. Anh ấy thực sự là một "người tốt hiếm có". Kirk muốn tất cả mọi người đều có thể đi tập và có huấn luyện viên riêng với mức giá vừa túi tiền. Thế nên tại phòng gym của anh ấy ở Bắc Carolina, có những gói hội viên giá thấp đến mức khó tin: chỉ 49 USD/tháng.
+Để tôi kể cho bạn nghe về Kirk Huggins. Kirk là một trong những con người tử tế nhất hành tinh này. Nếu bạn nghĩ mình quen ai đó còn tử tế hơn, tôi cá là bạn chưa gặp Kirk đâu. Anh ấy thực sự là một “người tốt hiếm có”. Kirk muốn tất cả mọi người đều có thể đi tập và có huấn luyện viên riêng với mức giá vừa túi tiền. Thế nên tại phòng gym của anh ấy ở Bắc Carolina, có những gói hội viên giá thấp đến mức khó tin: chỉ 49 USD/tháng.
 
 Và điều điên rồ là, những khách hàng trả mức giá bèo bọt đó thường lại là những kẻ gây phiền toái nhất (_Nguyên văn: PIAs - pains in the ass_).
 
@@ -59,7 +59,7 @@ Nhiều người gặp khó khăn với khái niệm này, bởi nó bắt ngu�
 
 Đó là lý do tại sao người giàu ngày càng giàu hơn và khoảng cách kinh tế ngày càng nới rộng. Và cách duy nhất để bạn vượt qua rào cản đó là hiểu rằng: Định giá cao (premium pricing) chính là người bạn tốt nhất của bạn. Nó cho phép bạn vượt mức kỳ vọng, chăm sóc và phục vụ khách hàng theo cách chưa từng có tiền lệ.
 
-Dưới đây là bảng biểu đồ chúng tôi dùng để minh họa khái niệm "vòng lặp giá tích cực và tiêu cực". Bạn có thể chọn mô hình phù hợp cho doanh nghiệp của mình.
+Dưới đây là bảng biểu đồ chúng tôi dùng để minh họa khái niệm “vòng lặp giá tích cực và tiêu cực”. Bạn có thể chọn mô hình phù hợp cho doanh nghiệp của mình.
 
 ![](../../assets/images/gym-launch/02-08-00.png)
 
@@ -121,11 +121,11 @@ Nếu bạn chỉ làm một điều duy nhất sau khi đọc cuốn sách này
 
 Nếu bạn cần một số con số ví dụ để có thêm động lực, đây chính là những gì tôi đang đề cập với mô hình hội viên mà chúng tôi khuyên dùng.
 
-&emsp;**Nhóm Lớn (Large Group)**: 16+ học viên: \$167 – \$225/tháng*
+&emsp;**Nhóm Lớn (Large Group)**: 16+ học viên: $167 – $225/tháng*
 
 &emsp;**Nhóm Trung bình/Vùng đất không người (Medium Group/No-Man’s Land)**: 5–15 học viên:<br/>&emsp;(Theo quan điểm của tôi, đây KHÔNG PHẢI là những lựa chọn phân bổ lớp học hiệu quả, tôi sẽ giải thích điều này sau.)
 
-&emsp;**Nhóm Nhỏ (Small Group)**: Tỷ lệ 1 kèm 4: \$500 – \$700/tháng
+&emsp;**Nhóm Nhỏ (Small Group)**: Tỷ lệ 1 kèm 4: $500 – $700/tháng
 
 ***Lưu ý:** Trên thực tế chúng tôi không thu phí theo tháng—nhưng cách tính này hữu ích cho việc minh họa. Đó là một đòn bẩy khác, tôi sẽ đề cập đến ngay sau đây.
 
@@ -143,9 +143,9 @@ Thu phí cao hơn để bạn có thể giúp đỡ nhiều người hơn.
 
 Nếu bạn thực sự muốn giúp đỡ người khác chứ không phải chỉ nói cho sang miệng, bạn cần phải thu phí cao hơn. Trước đây tôi từng nói: “Tôi muốn ai cũng có thể tiếp cận fitness với giá rẻ.” Nhưng ngặt một nỗi, nếu họ không đánh giá cao nó, họ sẽ không dùng nó. Và khách hàng dùng chính đồng tiền của họ để bỏ phiếu cho những thứ họ trân trọng. Mọi người sẽ không bao giờ dâng thời gian của họ cho bạn cho đến khi họ chịu chi tiền.
 
-Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá \$1,000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
+Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá $1,000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
 
-Hãy để "_Vòng Lặp Tích Cực_" vận hành vì lợi ích của bạn, để bạn CÓ THỂ THỰC SỰ giúp đỡ mọi người, chứ không chỉ nói suông.
+Hãy để “_Vòng Lặp Tích Cực_“ vận hành vì lợi ích của bạn, để bạn CÓ THỂ THỰC SỰ giúp đỡ mọi người, chứ không chỉ nói suông.
 
 Như tôi vẫn thường nói với các chủ phòng gym, đằng nào bạn cũng phải đối mặt với những cuộc trò chuyện khó khăn—hoặc là với vợ/chồng và chủ nhà về việc bạn không thể nuôi nổi gia đình và trả tiền thuê mặt bằng, hoặc là với khách hàng về mức giá mới. Nhưng chỉ có một lựa chọn trong số đó giúp bạn kiếm được nhiều tiền hơn.
 
@@ -163,9 +163,9 @@ Hãy nâng toàn bộ giá EFT (hội viên thanh toán định kỳ) mới củ
 
 Tôi có một khách hàng khá khá giả đã đồng hành cùng tôi được vài tháng. Cô ấy có vẻ rất hài lòng. Cô ấy tham gia gói hội viên (subscription) và tiền được trừ tự động mỗi tháng. Mọi chuyện tưởng chừng chẳng có vấn đề gì. Thế nhưng bỗng một ngày đẹp trời, cô ấy hủy dịch vụ. 
 
-Tôi liền hỏi: *"Chúng tôi có thể làm gì tốt hơn? Làm thế nào để đáp ứng nhu cầu của chị tốt hơn nữa?"* 
+Tôi liền hỏi: *“Chúng tôi có thể làm gì tốt hơn? Làm thế nào để đáp ứng nhu cầu của chị tốt hơn nữa?”* 
 
-Cô ấy đáp: *"Ồ, tôi vừa đăng ký tập với một huấn luyện viên cá nhân rồi. Tôi chỉ muốn được kèm cặp sát sao hơn thôi."* 
+Cô ấy đáp: *“Ồ, tôi vừa đăng ký tập với một huấn luyện viên cá nhân rồi. Tôi chỉ muốn được kèm cặp sát sao hơn thôi.”* 
 
 Tôi thực sự chết lặng. Nhưng giờ đây tôi mới nhận ra rằng suốt quãng thời gian làm việc với cô ấy và những khách hàng khác, tôi đã quá sợ việc tăng giá. Vì thu phí quá thấp, tôi buộc phải săn đón thật nhiều khách hàng và cày cuốc liên tục. Tôi đã không thể dành cho cô ấy sự quan tâm mà cô ấy muốn, bởi vì tôi quá bận rộn loay hoay xoay sở để duy trì việc kinh doanh. Cuối cùng, tôi đã mất đi một khách hàng giá trị vào tay người có đủ thời gian và năng lực để cung cấp mức dịch vụ cao hơn. Giá như tôi thu phí gấp bốn lần và dành nhiều thời gian hơn cho cô ấy, tôi đã có thể giữ chân được vị khách đó. 
 
@@ -211,7 +211,7 @@ Bạn KHÔNG HỀ muốn dấn thân vào phân khúc này chút nào. Sự cạ
 
 **Nhóm Lớn (Large Group)** 
 
-Bạn nên đặt mức giá ở 199 USD/tháng tại đây. Trên thực tế, khoảng từ 167 đến 225 USD là biên độ chúng tôi khuyên dùng, bởi vì chúng tôi đã kiểm chứng nó mang lại hiệu quả. Bất kỳ mức nào thấp hơn bạn sẽ gặp vấn đề về công suất và bài toán lợi nhuận. Hãy tránh xa vùng giá từ 99 đến 167 USD. Đây là mức giá mà hầu hết các phòng tập đang áp dụng, nhưng nó không đủ nguồn lực tài chính để cung cấp chất lượng dịch vụ cần thiết. Và **hầu hết mọi người sẵn sàng trả nhiều hơn nếu họ nhận được giá trị tương xứng** tiến tới phân khúc cao cấp này… hãy tin tôi đi. Khoảng từ 167 đến 225 USD/tháng chính là "thiên đường" bạn cần sống trong thế giới tập nhóm lớn. 
+Bạn nên đặt mức giá ở 199 USD/tháng tại đây. Trên thực tế, khoảng từ 167 đến 225 USD là biên độ chúng tôi khuyên dùng, bởi vì chúng tôi đã kiểm chứng nó mang lại hiệu quả. Bất kỳ mức nào thấp hơn bạn sẽ gặp vấn đề về công suất và bài toán lợi nhuận. Hãy tránh xa vùng giá từ 99 đến 167 USD. Đây là mức giá mà hầu hết các phòng tập đang áp dụng, nhưng nó không đủ nguồn lực tài chính để cung cấp chất lượng dịch vụ cần thiết. Và **hầu hết mọi người sẵn sàng trả nhiều hơn nếu họ nhận được giá trị tương xứng** tiến tới phân khúc cao cấp này… hãy tin tôi đi. Khoảng từ 167 đến 225 USD/tháng chính là “thiên đường” bạn cần sống trong thế giới tập nhóm lớn. 
 
 **Nhóm Trung Bình (Medium Group)** 
 
@@ -221,19 +221,19 @@ Mặc dù bạn hoàn toàn có thể vận hành dịch vụ ở cấp độ n�
 
 Phân khúc này được định giá hoàn toàn tương đương với hình thức huấn luyện 1 kèm 1 (personal training). Nhưng theo kinh nghiệm của tôi, khách hàng thích bầu không khí tập nhóm nhỏ nhiều hơn hoặc ít nhất là ngang bằng—họ vẫn có được sự gắn kết từ những gương mặt quen thuộc và tinh thần cộng đồng, đồng thời vẫn nhận được sự quan tâm cá nhân hóa. Bất kỳ ai từng làm việc 1 kèm 1 đều biết rằng thường có rất nhiều thời gian lãng phí trong một buổi tập. Do đó, mô hình 1 kèm 4 chính là sự kết hợp hoàn hảo giữa chất lượng thực thi đỉnh cao và mức giá tối ưu. Như vậy, bạn chỉ cần nhân 4 doanh thu trên cùng một khung giờ. Bạn cần phải sống trong khoảng giá từ 500 đến 700 USD/tháng tại đây. 
 
-Tóm lại, bạn có thể coi tất cả mọi người ở Vùng X (X Zone) là những khách hàng có ngưỡng mua hàng hoặc bị vắt kiệt quá mức, hoặc chưa được khai thác hết tiềm năng so với lượng giá trị dịch vụ mà họ nhận được. Các Vùng \$ mới là những vùng an toàn. Đây là nơi mà giá cả, hành vi mua sắm của người tiêu dùng và chất lượng dịch vụ hòa quyện vào nhau một cách hoàn hảo.
+Tóm lại, bạn có thể coi tất cả mọi người ở Vùng X (X Zone) là những khách hàng có ngưỡng mua hàng hoặc bị vắt kiệt quá mức, hoặc chưa được khai thác hết tiềm năng so với lượng giá trị dịch vụ mà họ nhận được. Các Vùng $ mới là những vùng an toàn. Đây là nơi mà giá cả, hành vi mua sắm của người tiêu dùng và chất lượng dịch vụ hòa quyện vào nhau một cách hoàn hảo.
 
 ##### **Vậy ai sẽ rơi vào nhóm nào?** 
 
-Pain points (Điểm đau) là la bàn cực kỳ hữu ích khi bạn quyết định thiết lập các gói hội viên (membership levels). Sơ đồ bốn góc (quadrant) dưới đây thể hiện mối quan hệ giữa những nỗi đau, nhu cầu và mức giá. Một NỖI ĐAU thấp đồng nghĩa khách hàng chưa gặp quá nhiều phiền toái, trong khi NỖI ĐAU cao khiến họ thực sự "đau khổ". Những người có NỖI ĐAU cao cực kỳ khao khát thay đổi và chắc chắn sẽ sẵn sàng chi nhiều tiền hơn để giải quyết vấn đề của mình. 
+Pain points (Điểm đau) là la bàn cực kỳ hữu ích khi bạn quyết định thiết lập các gói hội viên (membership levels). Sơ đồ bốn góc (quadrant) dưới đây thể hiện mối quan hệ giữa những nỗi đau, nhu cầu và mức giá. Một NỖI ĐAU thấp đồng nghĩa khách hàng chưa gặp quá nhiều phiền toái, trong khi NỖI ĐAU cao khiến họ thực sự “đau khổ”. Những người có NỖI ĐAU cao cực kỳ khao khát thay đổi và chắc chắn sẽ sẵn sàng chi nhiều tiền hơn để giải quyết vấn đề của mình. 
 
-Chúng ta sẽ dùng hai mức giá làm ví dụ cho trường hợp này: \$199/tháng và \$499+/tháng. 
+Chúng ta sẽ dùng hai mức giá làm ví dụ cho trường hợp này: $199/tháng và $499+/tháng. 
 
 Vậy nhóm khách hàng nào sẽ chi trả cho các mức giá này? 
 
-- **Phân khúc \$199/tháng:** Đây là nhóm người giàu nhưng có NỖI ĐAU thấp, hoặc những người có thu nhập trung bình nhưng có NỖI ĐAU ở mức trung bình. 
+- **Phân khúc $199/tháng:** Đây là nhóm người giàu nhưng có NỖI ĐAU thấp, hoặc những người có thu nhập trung bình nhưng có NỖI ĐAU ở mức trung bình. 
 
-- **Phân khúc \$499+/tháng:** Đây là nhóm người giàu có NỖI ĐAU từ bình thường đến cao, và những người có thu nhập trung bình nhưng có NỖI ĐAU cao. 
+- **Phân khúc $499+/tháng:** Đây là nhóm người giàu có NỖI ĐAU từ bình thường đến cao, và những người có thu nhập trung bình nhưng có NỖI ĐAU cao. 
 
 ![](../../assets/images/gym-launch/02-08-02.png)
 
@@ -241,7 +241,7 @@ Dĩ nhiên, định nghĩa thế nào là “người giàu” và “thu nhập
 
 Dựa vào thông tin này, bạn có thể xây dựng các cấp độ hội viên của mình. (Lại nhấn mạnh, chúng ta không tính phí theo tháng — đây chỉ là các ví dụ minh họa.) 
 
-**Cấp độ hội viên thấp hơn:** \$167–\$225/tháng 
+**Cấp độ hội viên thấp hơn:** $167–$225/tháng 
 
 1. Người bình thường với NỖI ĐAU bình thường. 
 
@@ -249,7 +249,7 @@ Dựa vào thông tin này, bạn có thể xây dựng các cấp độ hội v
 
 &emsp;Dịch vụ cung cấp: Tập 3 buổi/tuần theo nhóm lớn (16+ người). 
 
-**Cấp độ hội viên cao hơn:** \$500–\$700/tháng 
+**Cấp độ hội viên cao hơn:** $500–$700/tháng 
 
 1. Người bình thường có NỖI ĐAU CAO hoặc NHU CẦU CAO đối với dịch vụ của bạn. 
 
@@ -273,7 +273,7 @@ Như tôi đã đề cập, tôi gọi đây là Vùng Đất Câm Lặng (No Ma
 
 Mô hình này trông như thế này: 
 
-&emsp;Mức giá: \$250–\$399/tháng  
+&emsp;Mức giá: $250–$399/tháng  
 &emsp;Cấp độ dịch vụ: 5–15 người/buổi 
 
 Tại sao tôi khuyên bạn nên tránh? Bởi vì nếu bạn đặt một mức giá nằm ở ngưỡng với (a stretch) đối với nhóm khách hàng thu nhập thấp, bạn sẽ gặp nhiều khó khăn hơn trong việc thu tiền. Điều đó đồng nghĩa với việc các vấn đề thanh toán diễn ra liên tục và khách hàng cứ ra vào thất thường. Thêm vào đó, mức giá này cũng chưa đủ cao để bạn cung cấp dịch vụ đỉnh cao cho họ. Dù ở góc độ nào đi nữa, khách hàng cũng sẽ cảm thấy bất mãn khi phải trật vật trả tiền cho một dịch vụ làng nhàng. 
@@ -284,7 +284,7 @@ Khi các phòng gym tôi cố vấn áp dụng mô hình hai cấp độ này, l
 
 Đường cong mua hàng  cũng giống như việc thích ứng với đường cong sức mạnh trong thể hình. Bạn muốn tối ưu hóa lực cản sao cho phù hợp với khả năng sinh công của cơ bắp. Bạn mạnh nhất ở điểm cao nhất của bài gánh tạ (squat), nên bạn có thể thêm dây kháng lực hoặc xích để tăng độ khó; và bạn yếu nhất ở điểm thấp nhất, nơi tạ nhẹ hơn. Lý thuyết thể hình là bạn ép cơ bắp hoạt động ở cường độ trung bình cao hơn để từ đó trở nên mạnh mẽ hơn. 
 
-Hãy suy nghĩ về cách định giá của bạn theo cách tương tự. Chỉ có điều, "sức mạnh" ở đây chính là khả năng chi tiền của khách hàng tiềm năng (prospects). Bạn muốn chiến lược định giá và quá trình thực thi dịch vụ (fulfillment) khớp hoàn hảo với khả năng chi trả của họ. 
+Hãy suy nghĩ về cách định giá của bạn theo cách tương tự. Chỉ có điều, “sức mạnh” ở đây chính là khả năng chi tiền của khách hàng tiềm năng (prospects). Bạn muốn chiến lược định giá và quá trình thực thi dịch vụ (fulfillment) khớp hoàn hảo với khả năng chi trả của họ. 
 
 ##### **Hãy Giữ Mọi Thứ Thật Đơn Giản** 
 
@@ -298,11 +298,11 @@ Bạn có bao giờ để ý rằng Apple chỉ cung cấp một vài tùy chọ
 
 **3. Các cấp độ hội viên nên được phân chia dựa trên tệp người mua, chứ không phải loại hình dịch vụ.** Hãy đọc lại câu đó một lần nữa. Rất nhiều lần, tôi thấy các phòng gym tung ra các gói hội viên thế này: 
 
-&emsp;$119/tháng cho 3 buổi/tuần VÀ \$139/tháng tập không giới hạn 
+&emsp;$119/tháng cho 3 buổi/tuần VÀ $139/tháng tập không giới hạn 
 
 &emsp;HOẶC 
 
-&emsp;$129/tháng tập không giới hạn VÀ \$149/tháng tập không giới hạn kèm dinh dưỡng 
+&emsp;$129/tháng tập không giới hạn VÀ $149/tháng tập không giới hạn kèm dinh dưỡng 
 
 Có hàng triệu biến thể cho những gói này tùy thuộc vào việc khách muốn đến tập bao nhiêu buổi một tuần. Cuối cùng, ai nấy đều vướng vào một kế hoạch tùy chỉnh kỳ quặc mà chỉ có nhân viên tư vấn mới nhớ nổi. Và phần lớn khách hàng đang trả mức phí THẤP HƠN so với những gì họ đáng lẽ phải chi trả. 
 
@@ -310,9 +310,9 @@ Có hàng triệu biến thể cho những gói này tùy thuộc vào việc kh
 
 1. Gộp các tùy chọn hội viên của bạn thành hai cấp độ để phản ánh đúng hai nhóm người mua trong biểu đồ bốn góc. 
 
-2. Cung cấp gói nhóm lớn với giá \$199/tháng cho quy mô từ 16+ người/buổi. 
+2. Cung cấp gói nhóm lớn với giá $199/tháng cho quy mô từ 16+ người/buổi. 
 
-3. Cung cấp gói bán riêng tư (semi-private) với giá \$599/tháng cho tỷ lệ 1 huấn luyện viên kèm 4 học viên. 
+3. Cung cấp gói bán riêng tư (semi-private) với giá $599/tháng cho tỷ lệ 1 huấn luyện viên kèm 4 học viên. 
 
 4. Xóa bỏ ngay lập tức mọi mức giá đang nằm lơ lửng ở Vùng Đất Câm Lặng (No Man’s Land). 
 
@@ -326,11 +326,11 @@ Trong số tất cả các đòn bẩy được đề cập trong cuốn sách, 
 
 Đầu tiên, hãy cùng nhìn vào các vấn đề của chu kỳ thanh toán theo tháng truyền thống.
 
-- **Vấn đề #1: Sự lệch pha giữa dòng tiền vào và dòng tiền ra (Inflow vs. Outflow Inequality):** Hầu hết các phòng gym trả lương nhân viên 14 ngày một lần, nhưng lại thu phí hội viên theo tháng. Điều này có nghĩa là vào cuối năm, bạn phải thanh toán tới 13 kỳ lương (26 chu kỳ 2 tuần = 13 "tháng"), nhưng chỉ thu về 12 khoản tiền từ hệ thống tự động trừ tiền EFT (12 tháng). Tức là, bạn phải tự bỏ tiền túi ra để trả trọn vẹn một tháng lương. Chuẩn luôn. Hãy ngẫm lại điều này xem có đúng không.
+- **Vấn đề #1: Sự lệch pha giữa dòng tiền vào và dòng tiền ra (Inflow vs. Outflow Inequality):** Hầu hết các phòng gym trả lương nhân viên 14 ngày một lần, nhưng lại thu phí hội viên theo tháng. Điều này có nghĩa là vào cuối năm, bạn phải thanh toán tới 13 kỳ lương (26 chu kỳ 2 tuần = 13 “tháng”), nhưng chỉ thu về 12 khoản tiền từ hệ thống tự động trừ tiền EFT (12 tháng). Tức là, bạn phải tự bỏ tiền túi ra để trả trọn vẹn một tháng lương. Chuẩn luôn. Hãy ngẫm lại điều này xem có đúng không.
 
-- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là \$250,000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là \$30,000 (0.12 x \$250,000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
+- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là $250,000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là $30,000 (0.12 x $250,000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
 
-- **Vấn đề #3: "Quỷ quyệt" nằm ở những con số lẻ:** Hầu hết mọi người khi định giá đều quên mất một thực tế: một tháng có bốn tuần rưỡi (chính xác là 4 và 1/3 tuần). Con số 1/3 tuần đó cực kỳ quan trọng. Nó có nghĩa là, bất kể mức giá nào khách hàng đã gật đầu đồng ý về mặt cảm xúc, bạn hoàn toàn có thể đẩy giới hạn đó cao thêm khoảng 8% nữa chỉ đơn giản bằng cách thay đổi chu kỳ thanh toán.
+- **Vấn đề #3: “Quỷ quyệt” nằm ở những con số lẻ:** Hầu hết mọi người khi định giá đều quên mất một thực tế: một tháng có bốn tuần rưỡi (chính xác là 4 và 1/3 tuần). Con số 1/3 tuần đó cực kỳ quan trọng. Nó có nghĩa là, bất kể mức giá nào khách hàng đã gật đầu đồng ý về mặt cảm xúc, bạn hoàn toàn có thể đẩy giới hạn đó cao thêm khoảng 8% nữa chỉ đơn giản bằng cách thay đổi chu kỳ thanh toán.
 
 Bài học đắt giá nhất từ phần này là: **Bạn BẮT BUỘC phải BỎ CHU KỲ THÀNH TOÁN THEO THÁNG đi nếu muốn gia tăng lợi nhuận** mà không tốn thêm một xu chi phí nào.
 
@@ -354,27 +354,27 @@ Người chiến thắng: Chu kỳ 7 ngày
 
 Kẻ thua cuộc: Chu kỳ 28 ngày
 
-Tôi biết từ *sellability* không phải là một từ chuẩn mực trong từ điển, nhưng đó là cách dễ hiểu nhất để diễn giải một thực tế: chu kỳ 7 ngày dễ chốt sales hơn chu kỳ 28 ngày. Thời gian càng ngắn, con số nghe càng rẻ. Chắc hẳn bạn đã từng thấy quảng cáo bảo hiểm kiểu như: *"Chỉ tốn chưa tới \$3,31 mỗi ngày để bảo vệ gia đình bạn."* Họ nói vậy vì \$3,31 nghe rất rẻ. Nếu tính theo ngày thì còn rẻ nữa, nhưng làm vậy thì cực kỳ rắc rối khâu thiết lập thanh toán và tốn thêm phí giao dịch. Dù sao thì chắc bạn cũng hiểu ý tôi.
+Tôi biết từ *sellability* không phải là một từ chuẩn mực trong từ điển, nhưng đó là cách dễ hiểu nhất để diễn giải một thực tế: chu kỳ 7 ngày dễ chốt sales hơn chu kỳ 28 ngày. Thời gian càng ngắn, con số nghe càng rẻ. Chắc hẳn bạn đã từng thấy quảng cáo bảo hiểm kiểu như: *“Chỉ tốn chưa tới $3.31 mỗi ngày để bảo vệ gia đình bạn.”* Họ nói vậy vì $3.31 nghe rất rẻ. Nếu tính theo ngày thì còn rẻ nữa, nhưng làm vậy thì cực kỳ rắc rối khâu thiết lập thanh toán và tốn thêm phí giao dịch. Dù sao thì chắc bạn cũng hiểu ý tôi.
 
 Đã đến lúc xắn tay áo vào thực chiến với một vài ví dụ cụ thể.
 
-**Ví dụ #1:** \$200/tháng so với \$49/tuần
+**Ví dụ #1:** $200/tháng so với $49/tuần
 
-Mức giá theo tuần nghe có vẻ nhỏ hơn, nhưng thực tế \$49/tuần sẽ thành \$211/tháng ($49 x 4.3 = \$210,70). Tuy nhiên, vì con số hiển thị có vẻ nhỏ hơn nên nó dễ bán hơn rất nhiều.
+Mức giá theo tuần nghe có vẻ nhỏ hơn, nhưng thực tế $49/tuần sẽ thành $211/tháng ($49 x 4.3 = $210.70). Tuy nhiên, vì con số hiển thị có vẻ nhỏ hơn nên nó dễ bán hơn rất nhiều.
 
-**Ví dụ #2:** Bạn muốn tăng giá từ \$34/tuần lên \$39/tuần.
+**Ví dụ #2:** Bạn muốn tăng giá từ $34/tuần lên $39/tuần.
 
 Nghe có vẻ không đáng kể phải không? Bạn có thể nghĩ rằng sẽ chẳng có hội viên hiện tại nào bỏ đi vì chuyện đó, nhưng thực tế đây là một cú tăng giá khá lớn đấy.
 
-&emsp;$34 x 4.3 = \$146,20/tháng
+&emsp;$34 x 4.3 = $146.20/tháng
 
-&emsp;$39 x 4.3 = \$167,70/tháng
+&emsp;$39 x 4.3 = $167.70/tháng
 
 Đó là một mức tăng khá ấn tượng (15%), mặc dù khi quy ra con số theo tuần thì bạn hầu như chẳng thấy gì khác biệt.
 
-Không biết bạn thế nào, chứ tôi thà nói: *"Chúng tôi điều chỉnh giá từ \$34/tuần lên \$39/tuần"* còn hơn là nói *"Chúng tôi tăng phí từ \$146/tháng lên \$167/tháng"*. Đó chính là sức mạnh của khả năng bán hàng (sellability).
+Không biết bạn thế nào, chứ tôi thà nói: *“Chúng tôi điều chỉnh giá từ $34/tuần lên $39/tuần”* còn hơn là nói *“Chúng tôi tăng phí từ $146/tháng lên $167/tháng”*. Đó chính là sức mạnh của khả năng bán hàng (sellability).
 
-Ngày xửa ngày xưa, tôi có một người cố vấn kinh doanh từng bảo tôi rằng: *"Cậu có thể cạo lông cừu suốt đời, nhưng chỉ được lột da nó có một lần thôi."* Ông ấy là fan cuồng của việc thu những khoản tiền nhỏ với tần suất dày hơn. Bằng cách đó, số tiền bị trừ trong tài khoản hội viên trông sẽ nhỏ đi. Họ sẽ không bao giờ cảm thấy bị "sốc" nặng ví vì tiền phí tập gym.
+Ngày xửa ngày xưa, tôi có một người cố vấn kinh doanh từng bảo tôi rằng: *“Cậu có thể cạo lông cừu suốt đời, nhưng chỉ được lột da nó có một lần thôi.”* Ông ấy là fan cuồng của việc thu những khoản tiền nhỏ với tần suất dày hơn. Bằng cách đó, số tiền bị trừ trong tài khoản hội viên trông sẽ nhỏ đi. Họ sẽ không bao giờ cảm thấy bị “sốc” nặng ví vì tiền phí tập gym.
 
 **Yếu tố #2: Khối lượng công việc hành chính và thời gian bảo lưu/nghỉ ốm**
 
@@ -386,17 +386,17 @@ Mặt trái của việc tăng chu kỳ thanh toán là giao dịch càng nhiề
 
 > Chúng tôi không chấp nhận bảo lưu (freeze) thẻ trong bất kỳ khoảng thời gian nào dài hơn hoặc ngắn hơn một tháng. Cụ thể, việc bị ốm vài ngày, đi nghỉ mát một tuần hay một kỳ nghỉ cuối tuần kéo dài, hay đi công tác xa đều không đủ điều kiện để được bảo lưu hoặc hoàn tiền dưới mọi hình thức. Nếu 123 Fitness muốn, họ có thể—với điều kiện khách hàng có lịch sử thanh toán đúng hạn và tư cách tốt—cộng dồn số buổi tương ứng để phân bổ trong thời gian do 123 Fitness quyết định. Việc này nhằm giảm bớt công việc hành chính không cần thiết và bắt buộc mọi người phải có trách nhiệm đến lớp tập luyện.
 
-Tại sao phải vượt qua bao nhiêu rào cản chỉ để đổi lấy chu kỳ thanh toán mang lại “lợi nhuận nhiều hơn khoảng 8%”? Bởi vì kinh doanh là một trò chơi toán học, và những xu lẻ cũng tích tiểu thành đại… luôn luôn là vậy. Nếu một phòng gym trung bình hoạt động với biên lợi nhuận 12% một năm, và họ chuyển chu kỳ thanh toán từ hàng tháng sang mỗi 28 ngày, họ sẽ gia tăng lợi nhuận thêm 7,7%. Nhưng trong bối cảnh này, **từ mức 12% nhảy vọt lên 19,7% lợi nhuận giữ lại tương đương với mức tăng trưởng 64% về lợi nhuận ròng.**
+Tại sao phải vượt qua bao nhiêu rào cản chỉ để đổi lấy chu kỳ thanh toán mang lại “lợi nhuận nhiều hơn khoảng 8%”? Bởi vì kinh doanh là một trò chơi toán học, và những xu lẻ cũng tích tiểu thành đại… luôn luôn là vậy. Nếu một phòng gym trung bình hoạt động với biên lợi nhuận 12% một năm, và họ chuyển chu kỳ thanh toán từ hàng tháng sang mỗi 28 ngày, họ sẽ gia tăng lợi nhuận thêm 7.7%. Nhưng trong bối cảnh này, **từ mức 12% nhảy vọt lên 19.7% lợi nhuận giữ lại tương đương với mức tăng trưởng 64% về lợi nhuận ròng.**
 
 Giờ hãy nói về những con số tiền thật việc thật.
 
-Một phòng gym trung bình tạo ra \$12,000 doanh thu mỗi tháng, tức là \$144,000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng \$17,280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
+Một phòng gym trung bình tạo ra $12,000 doanh thu mỗi tháng, tức là $144,000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng $17,280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
 
-Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ \$17,280 lên \$29,280. Và bạn KHÔNG PHẢI THAY ĐỔI MỌI THỨ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
+Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ $17,280 lên $29,280. Và bạn KHÔNG PHẢI THAY ĐỔI BẤT CỨ THỨ GÌ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
 
 Đó mới là lúc để bạn thấy hào hứng chứ.
 
-Vừa muốn ăn bánh lại vừa muốn còn bánh ư? Hoàn toàn được. Khi bán hàng, hãy tư vấn mức giá theo tuần cho khách, nhưng cấu hình hệ thống thanh toán thực tế theo chu kỳ 28 ngày để giảm tải công việc hành chính. Đây là phương án trọn vẹn đôi đường. Nhược điểm duy nhất là bạn sẽ mất đi hiệu ứng "cạo lông cừu" (giúp khách hàng không bị sốc vì khoản trừ tiền lớn). Nhưng bù lại, sự kết hợp này mang lại cho bạn toàn bộ những lợi ích sau:
+Vừa muốn ăn bánh lại vừa muốn còn bánh ư? Hoàn toàn được. Khi bán hàng, hãy tư vấn mức giá theo tuần cho khách, nhưng cấu hình hệ thống thanh toán thực tế theo chu kỳ 28 ngày để giảm tải công việc hành chính. Đây là phương án trọn vẹn đôi đường. Nhược điểm duy nhất là bạn sẽ mất đi hiệu ứng “cạo lông cừu” (giúp khách hàng không bị sốc vì khoản trừ tiền lớn). Nhưng bù lại, sự kết hợp này mang lại cho bạn toàn bộ những lợi ích sau:
 
 - Dòng tiền vào và dòng tiền ra hoàn toàn khớp nhau.
 
@@ -410,7 +410,7 @@ Tóm lại là...
 
 #### **Tóm tắt (Summary)**
 
-Hãy quảng cáo mức giá là \$49/tuần cho tất cả khách hàng mới và cài đặt hệ thống thanh toán tự động theo chu kỳ 28 ngày. Chúng tôi đang áp dụng cách này cho doanh nghiệp của mình và rất hài lòng với nó. Dù chọn phương án nào đi nữa, bạn cũng sẽ thấy lợi nhuận tăng trưởng MẠNH MẼ. Và nếu bạn kết hợp việc thay đổi chu kỳ thanh toán với một đợt tăng giá, bạn sẽ chứng kiến mức lợi nhuận bùng nổ gấp 3–5 lần giống như rất nhiều chủ phòng gym khác đang đạt được.
+Hãy quảng cáo mức giá là $49/tuần cho tất cả khách hàng mới và cài đặt hệ thống thanh toán tự động theo chu kỳ 28 ngày. Chúng tôi đang áp dụng cách này cho doanh nghiệp của mình và rất hài lòng với nó. Dù chọn phương án nào đi nữa, bạn cũng sẽ thấy lợi nhuận tăng trưởng MẠNH MẼ. Và nếu bạn kết hợp việc thay đổi chu kỳ thanh toán với một đợt tăng giá, bạn sẽ chứng kiến mức lợi nhuận bùng nổ gấp 3–5 lần giống như rất nhiều chủ phòng gym khác đang đạt được.
 
 Bạn làm được mà.
 
@@ -422,7 +422,7 @@ Phần tiếp theo, chúng ta sẽ khám phá sự kỳ diệu mà bạn có th�
 
 1. Cung cấp hai cấp độ dịch vụ: nhóm lớn (large group) và nhóm nhỏ (nhóm 1 kèm 4).
 
-2. Gói nhóm lớn nên có giá từ \$39–$49/tuần hoặc \$167–$225 tính theo chu kỳ 28 ngày.
+2. Gói nhóm lớn nên có giá từ $39–$49/tuần hoặc $167–$225 tính theo chu kỳ 28 ngày.
 
 3. Hãy tin vào bản thân. Hãy nhớ rằng việc thu phí cao hơn sẽ mang lại kết quả tốt hơn cho khách hàng, và việc bạn duy trì được việc kinh doanh sẽ giúp ích cho họ nhiều hơn bất cứ điều gì khác.
 

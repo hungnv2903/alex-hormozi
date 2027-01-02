@@ -52,7 +52,7 @@ Những trang sách này chứa đựng câu chuyện của tôi và vô số ng
 
 **— Anthony Ronchi | Crossfit Paradigm Performance | Rochester, New York**
 
-Alex Hormozi đã dạy tôi cách đập tan những giới hạn trong suy nghĩ về việc một phòng gym quy mô nhỏ (microgym) có thể đạt được mức độ thành công đến đâu và tốc độ phát triển nhanh thế nào nếu áp dụng đúng hệ thống. Những hệ thống đó—như cơ chế thu hút khách hàng tự tài trợ chi phí (client-financed acquisition), đào tạo sales đỉnh cao và các chiến lược retention siêu vững chắc—chính là vũ khí bí mật giúp tôi bứt phá quy mô thần tốc, đưa phòng gym của mình tăng trưởng từ 626,000 USD lên 1,3 triệu USD (nhân đôi quy mô) chỉ trong vỏn vẹn 12 tháng. Cảm ơn anh, Alex.
+Alex Hormozi đã dạy tôi cách đập tan những giới hạn trong suy nghĩ về việc một phòng gym quy mô nhỏ (microgym) có thể đạt được mức độ thành công đến đâu và tốc độ phát triển nhanh thế nào nếu áp dụng đúng hệ thống. Những hệ thống đó—như cơ chế thu hút khách hàng tự tài trợ chi phí (client-financed acquisition), đào tạo sales đỉnh cao và các chiến lược retention siêu vững chắc—chính là vũ khí bí mật giúp tôi bứt phá quy mô thần tốc, đưa phòng gym của mình tăng trưởng từ 626,000 USD lên 1.3 triệu USD (nhân đôi quy mô) chỉ trong vỏn vẹn 12 tháng. Cảm ơn anh, Alex.
 
 **— Joey Huber | Body By Design | Waukesha, Wisconsin**
 
@@ -174,7 +174,7 @@ Thay đổi cuộc đời! Tôi từng phải ôm đồm một công việc toà
 
 **— Josh Lynch | Ignite Training Facility | Salem, Virginia**
 
-Tôi đã có hơn 10 năm huấn luyện học viên và thực chất là một "gánh xiết một người" (one-man show). MỌI khía cạnh trong doanh nghiệp của tôi (từ viết giáo án, huấn luyện học viên cho đến cọ nhà vệ sinh và đổ rác) đều phụ thuộc vào sự hiện diện của tôi. Chỉ trong vòng một năm gia nhập Gym Launch, chúng tôi đã mở rộng được đội ngũ lên tới 6 huấn luyện viên và coach, ĐỒNG THỜI tăng gấp 5 lần lượng khách hàng (book of business) của phòng tập. CHỈ TRONG MỘT NĂM NGẮN NỦI. Những hệ thống này không chỉ lột xác hoàn toàn doanh nghiệp mà còn nâng tầm chất lượng cuộc sống của chúng tôi. Chúng tôi sẽ biết ơn mãi mãi. Cảm ơn Alex!
+Tôi đã có hơn 10 năm huấn luyện học viên và thực chất là một “gánh xiết một người” (one-man show). MỌI khía cạnh trong doanh nghiệp của tôi (từ viết giáo án, huấn luyện học viên cho đến cọ nhà vệ sinh và đổ rác) đều phụ thuộc vào sự hiện diện của tôi. Chỉ trong vòng một năm gia nhập Gym Launch, chúng tôi đã mở rộng được đội ngũ lên tới 6 huấn luyện viên và coach, ĐỒNG THỜI tăng gấp 5 lần lượng khách hàng (book of business) của phòng tập. CHỈ TRONG MỘT NĂM NGẮN NỦI. Những hệ thống này không chỉ lột xác hoàn toàn doanh nghiệp mà còn nâng tầm chất lượng cuộc sống của chúng tôi. Chúng tôi sẽ biết ơn mãi mãi. Cảm ơn Alex!
 
 **— Shawn Carlson | BodyFit Personal Training & Nutrition | Boise, Idaho**
 
@@ -186,7 +186,7 @@ Alex và Gym Launch Secrets đã giúp tôi chuẩn hóa hệ thống tạo **Le
 
 **— James Tosoff | Kickboxing Victoria | Victoria, British Columbia, Canada**
 
-Chúng tôi đã làm khá tốt trước khi đến với Gym Launch, mở rộng được tới 5 trung tâm và đạt doanh thu triệu đô cho một cơ sở. Tuy nhiên, tốc độ tăng trưởng nóng lại đẩy chúng tôi vào cảnh cạn kiệt tiền mặt (cash poor), quy trình vận hành kém hiệu quả và chất lượng bắt đầu sụt giảm. Chúng tôi đã kiệt quệ hoàn toàn trong việc duy trì dòng KHTN (lead flow) để giữ cho tất cả các cơ sở đều hoạt động trơn tru. Và rồi Gym Launch xuất hiện. Thực ra, chúng tôi từng làm việc với khá nhiều cố vấn kinh doanh và cũng gặt hái một số thành công nhất định, nhưng không gì có thể sánh được với các giải pháp thực chiến, lắp-là-chạy (plug-and-play) mà Alex và Leila mang lại. Đây là một đẳng cấp hoàn toàn khác biệt và vượt trội hơn bất kỳ chương trình "mastermind" nào. Gym Launch đã trao cho chúng tôi kim chỉ nam: luôn đặt khách hàng lên hàng đầu và tạo ra một lượng lớn khách hàng thực sự khao khát được đồng hành cùng chúng tôi. Giờ đây, chúng tôi đã có 6 trung tâm, tất cả đều đang tăng trưởng với tốc độ mà trước đây tôi chưa từng dám tin là có thật. Chúng tôi chỉ thấy tiếc hùi hụi vì đã không đăng ký tham gia sớm hơn 9 tháng, ngay từ cuộc gọi đầu tiên.
+Chúng tôi đã làm khá tốt trước khi đến với Gym Launch, mở rộng được tới 5 trung tâm và đạt doanh thu triệu đô cho một cơ sở. Tuy nhiên, tốc độ tăng trưởng nóng lại đẩy chúng tôi vào cảnh cạn kiệt tiền mặt (cash poor), quy trình vận hành kém hiệu quả và chất lượng bắt đầu sụt giảm. Chúng tôi đã kiệt quệ hoàn toàn trong việc duy trì dòng KHTN (lead flow) để giữ cho tất cả các cơ sở đều hoạt động trơn tru. Và rồi Gym Launch xuất hiện. Thực ra, chúng tôi từng làm việc với khá nhiều cố vấn kinh doanh và cũng gặt hái một số thành công nhất định, nhưng không gì có thể sánh được với các giải pháp thực chiến, lắp-là-chạy (plug-and-play) mà Alex và Leila mang lại. Đây là một đẳng cấp hoàn toàn khác biệt và vượt trội hơn bất kỳ chương trình “mastermind” nào. Gym Launch đã trao cho chúng tôi kim chỉ nam: luôn đặt khách hàng lên hàng đầu và tạo ra một lượng lớn khách hàng thực sự khao khát được đồng hành cùng chúng tôi. Giờ đây, chúng tôi đã có 6 trung tâm, tất cả đều đang tăng trưởng với tốc độ mà trước đây tôi chưa từng dám tin là có thật. Chúng tôi chỉ thấy tiếc hùi hụi vì đã không đăng ký tham gia sớm hơn 9 tháng, ngay từ cuộc gọi đầu tiên.
 
 **— James Buchanan | The Body Consultants | East Perth, Australia**
 
@@ -194,7 +194,7 @@ Hơn 30 năm gắn bó với ngành thể hình, tôi có thể thành tâm kh�
 
 **— Barbara Vinciguerra | Fit House New York | Ardsley, New York**
 
-Sau gần 30 năm trong ngành thể hình, tôi đã suýt buông xuôi vì mọi thứ đi vào ngõ cụt—dù tôi đã thuê qua tất cả những "guru" xuất sắc nhất. Thế nhưng, chỉ sau 12 tháng đồng hành cùng Alex, GL và Legacy, mọi thứ đã đảo chiều hoàn toàn! Giờ đây, tôi sở hữu một doanh nghiệp tự động hóa từ khâu tạo **Leads (lead gen)**, chăm sóc (**nurture**), chốt sale, thực thi dịch vụ (**fulfillment**), giữ chân khách hàng (**retention**) cho đến vươn xa hơn thế! #highlyrecommend
+Sau gần 30 năm trong ngành thể hình, tôi đã suýt buông xuôi vì mọi thứ đi vào ngõ cụt—dù tôi đã thuê qua tất cả những “guru” xuất sắc nhất. Thế nhưng, chỉ sau 12 tháng đồng hành cùng Alex, GL và Legacy, mọi thứ đã đảo chiều hoàn toàn! Giờ đây, tôi sở hữu một doanh nghiệp tự động hóa từ khâu tạo **Leads (lead gen)**, chăm sóc (**nurture**), chốt sale, thực thi dịch vụ (**fulfillment**), giữ chân khách hàng (**retention**) cho đến vươn xa hơn thế! #highlyrecommend
 
 **— Spencer Cuckney | Fit Body Bournemouth | Bournemouth, England**
 
@@ -206,11 +206,11 @@ Tôi nhớ lại cảnh mình đứng trong phòng tập vài năm trước. C�
 
 **— Matthew Boccaccio | Republic of Fitness | Westport, Ireland**
 
-Tôi từng cày cuốc một "công việc chân chính" hơn 50 tiếng mỗi tuần, đứng lớp 11 buổi và tự tay ôm trọn mọi KHTN mỗi tháng. Alex và Leila đã giúp chúng tôi phất lên từ 20 hội viên thành hơn 250 hội viên chỉ trong 8 tháng. Và giờ đây, tôi đã có thể tự trả lương cho chính mình.
+Tôi từng cày cuốc một “công việc chân chính” hơn 50 tiếng mỗi tuần, đứng lớp 11 buổi và tự tay ôm trọn mọi KHTN mỗi tháng. Alex và Leila đã giúp chúng tôi phất lên từ 20 hội viên thành hơn 250 hội viên chỉ trong 8 tháng. Và giờ đây, tôi đã có thể tự trả lương cho chính mình.
 
 **— Daniel Romigh | Redemption Fitness Mason | Mason, Michigan**
 
-Tôi cứ nghĩ mình đang sở hữu một studio thành công… hoặc ít ra là tôi từng nghĩ vậy. Lượng hội viên của tôi chưa bao giờ vượt qua mốc 150 người suốt bao nhiêu năm qua. Alex đã giúp tôi hiểu lý do tại sao, đồng thời chỉ ra rằng cấu trúc mô hình kinh doanh của tôi đang có vấn đề trầm trọng. Mọi thứ vẫn chưa hoàn hảo, nhưng tôi đang từng bước củng cố sự ổn định và vận hành cỗ máy đó để sẵn sàng bước sang năm mới với một hệ thống vững chắc. Trước đây, tôi từng tham gia một nhóm kinh doanh và bị họ "luộc" sạch tiền. Alex có đắt không? Có chứ. Nhưng khi bạn chọn nha sĩ hay bác sĩ cho mình, bạn luôn muốn tìm người giỏi nhất và sẵn sàng chi tiền—không cần phải thắc mắc. Ngoài kia có rất nhiều kẻ bất tài đang sao chép Alex và nhận vơ đó là ý tưởng gốc của họ. Đừng sa bẫy nhé. Thú thật, ban đầu tôi cũng không tin tưởng 100% vì đã quá nhiều lần bị lừa đau đớn. Facebook từng khóa tài khoản của tôi vài tháng trước. Tôi đã ném vào đó hàng ngàn đô la nhưng họ chẳng màng quan tâm. Tôi mất một khoản tiền khổng lồ. Hầu hết các coach khác sẽ phớt lờ chuyện này. [Nhưng] Alex đã trực tiếp liên hệ để giúp tôi gỡ rối vấn đề. Không phải trợ lý nào cả, chính là Alex. Tôi dự định sẽ đồng hành cùng GL lâu nhất có thể.
+Tôi cứ nghĩ mình đang sở hữu một studio thành công… hoặc ít ra là tôi từng nghĩ vậy. Lượng hội viên của tôi chưa bao giờ vượt qua mốc 150 người suốt bao nhiêu năm qua. Alex đã giúp tôi hiểu lý do tại sao, đồng thời chỉ ra rằng cấu trúc mô hình kinh doanh của tôi đang có vấn đề trầm trọng. Mọi thứ vẫn chưa hoàn hảo, nhưng tôi đang từng bước củng cố sự ổn định và vận hành cỗ máy đó để sẵn sàng bước sang năm mới với một hệ thống vững chắc. Trước đây, tôi từng tham gia một nhóm kinh doanh và bị họ “luộc” sạch tiền. Alex có đắt không? Có chứ. Nhưng khi bạn chọn nha sĩ hay bác sĩ cho mình, bạn luôn muốn tìm người giỏi nhất và sẵn sàng chi tiền—không cần phải thắc mắc. Ngoài kia có rất nhiều kẻ bất tài đang sao chép Alex và nhận vơ đó là ý tưởng gốc của họ. Đừng sa bẫy nhé. Thú thật, ban đầu tôi cũng không tin tưởng 100% vì đã quá nhiều lần bị lừa đau đớn. Facebook từng khóa tài khoản của tôi vài tháng trước. Tôi đã ném vào đó hàng ngàn đô la nhưng họ chẳng màng quan tâm. Tôi mất một khoản tiền khổng lồ. Hầu hết các coach khác sẽ phớt lờ chuyện này. [Nhưng] Alex đã trực tiếp liên hệ để giúp tôi gỡ rối vấn đề. Không phải trợ lý nào cả, chính là Alex. Tôi dự định sẽ đồng hành cùng GL lâu nhất có thể.
 
 **— Bill Bennett | Bill Bennett Boot Camps | Orlando, Florida**
 
@@ -230,7 +230,7 @@ Dù tôi đã trả hơn 50,000 USD cho Alex và Gym Launch, nhưng khoản ti�
 
 **— Manzanares Logan Lee | Big Sky Barbell | Big Sky, Montana** 
 
-Gym Launch đã cho tôi sự tự do và dũng khí để rũ bỏ sự nghiệp đã đeo b đuổi hơn 15 năm! Lần đầu tiên trong đời, tôi thực sự cảm thấy mình đang sống đúng với sứ mệnh. Doanh thu của tôi đã vọt từ 25,000 USD lên 45,000 USD mỗi tháng chỉ trong chưa đầy một năm. Thú thật, tôi lại thấy mừng vì mình đã từng thuê một coach khác trước khi gặp Alex Hormozi. Tôi trân trọng Alex gấp 100 lần bởi vì tôi là người trong cuộc và hiểu rõ rằng chương trình này mang lại nhiều giá trị hơn bất kỳ ai khác trong ngành! 
+Gym Launch đã cho tôi sự tự do và dũng khí để rũ bỏ sự nghiệp đã đeo đuổi hơn 15 năm! Lần đầu tiên trong đời, tôi thực sự cảm thấy mình đang sống đúng với sứ mệnh. Doanh thu của tôi đã vọt từ 25,000 USD lên 45,000 USD mỗi tháng chỉ trong chưa đầy một năm. Thú thật, tôi lại thấy mừng vì mình đã từng thuê một coach khác trước khi gặp Alex Hormozi. Tôi trân trọng Alex gấp 100 lần bởi vì tôi là người trong cuộc và hiểu rõ rằng chương trình này mang lại nhiều giá trị hơn bất kỳ ai khác trong ngành! 
 
 **— Joe Green | Sweat Heroes Boot Camp | Vacaville, California** 
 
@@ -238,7 +238,7 @@ Nếu bạn muốn nhân 3 quy mô công ty, nhân 5 bộ kỹ năng của bản
 
 **— Ally Johnson | Ninja Fitness Academy | Albuquerque, New Mexico** 
 
-Tôi từng không có phòng tập và trong tay là con số không tròn trĩnh khi biết đến Alex và Leila Hormozi. Thực tế, lúc đó tôi đang làm việc cho một phòng tập lớn, chuyên đi bán các gói cá nhân vì vị “fintess guru” (chuyên gia thể hình) trước đó đã đẩy tôi đến bờ vực phá sản (khi tôi đang làm huấn luyện viên online). Tôi đã nướng sạch toàn bộ tiền tiết kiệm và đầu tư của gia đình—TẤT CẢ MỌI THỨ. Vợ chồng tôi quyết định chơi canh bạc liều lĩnh, và chỉ trong 13 ngày đầu tiên làm việc với Alex, chúng tôi đã chốt được 70 khách hàng cho ngày khai trương với doanh thu hơn 34,000 USD. Thú thật là chúng tôi đã bị “ngợp”, và mất toi 6 tháng đầu với tỷ lệ chốt đơn (close rate) thảm hại chỉ 25%. Nhưng sau khi cày ải qua 800 cuộc hẹn sales trực tiếp bằng các quy trình và hệ thống đã được kiểm chứng của Alex, cuối cùng chúng tôi cũng nâng cấp được kỹ năng và đạt tỷ lệ chốt đơn trên 50%—và duy trì con số đó cho đến tận bây giờ. Chỉ trong 9 tháng đầu khai trương, doanh thu tổng của chúng tôi đã vượt mốc 200,000 USD. Nhưng quan trọng hơn hết, chúng tôi vừa trải qua tháng lợi nhuận cao nhất từ trước đến nay (13,000 USD TRONG MỘT THÁNG, ngay cả sau khi đã tự trả lương cho bản thân 4,000 USD). Một điểm nhỏ bên lề: trước khi gặp Alex và Leila, tôi từng có ý định từ bỏ việc làm chủ phòng tập, bởi vì nhìn xung quanh, tôi thấy hầu hết (à không, là tất cả) chủ phòng tập đều khánh kiệt, kiệt sức và tự vắt kiệt sinh lực của mình. Alex đã thắp lại trong vợ chồng tôi ngọn lửa đam mê giúp đỡ mọi người và xây dựng một văn hóa trắc ẩn mang tính sát thương cao (weapons-grade compassion). Xin bạn đừng chỉ đọc cuốn sách này. Hãy chấm dứt cái khuôn mẫu lỗi thời về những người chủ phòng tập làm việc quắt quay nhưng thu nhập bèo bọt, và hãy cùng chúng tôi tham gia vào chiến dịch vực dậy cả ngành công nghiệp này từ vũng bùn! 
+Tôi từng không có phòng tập và trong tay là con số không tròn trĩnh khi biết đến Alex và Leila Hormozi. Thực tế, lúc đó tôi đang làm việc cho một phòng tập lớn, chuyên đi bán các gói cá nhân vì vị “fitness guru” (chuyên gia thể hình) trước đó đã đẩy tôi đến bờ vực phá sản (khi tôi đang làm huấn luyện viên online). Tôi đã nướng sạch toàn bộ tiền tiết kiệm và đầu tư của gia đình—TẤT CẢ MỌI THỨ. Vợ chồng tôi quyết định chơi canh bạc liều lĩnh, và chỉ trong 13 ngày đầu tiên làm việc với Alex, chúng tôi đã chốt được 70 khách hàng cho ngày khai trương với doanh thu hơn 34,000 USD. Thú thật là chúng tôi đã bị “ngợp”, và mất toi 6 tháng đầu với tỷ lệ chốt đơn (close rate) thảm hại chỉ 25%. Nhưng sau khi cày ải qua 800 cuộc hẹn sales trực tiếp bằng các quy trình và hệ thống đã được kiểm chứng của Alex, cuối cùng chúng tôi cũng nâng cấp được kỹ năng và đạt tỷ lệ chốt đơn trên 50%—và duy trì con số đó cho đến tận bây giờ. Chỉ trong 9 tháng đầu khai trương, doanh thu tổng của chúng tôi đã vượt mốc 200,000 USD. Nhưng quan trọng hơn hết, chúng tôi vừa trải qua tháng lợi nhuận cao nhất từ trước đến nay (13,000 USD TRONG MỘT THÁNG, ngay cả sau khi đã tự trả lương cho bản thân 4,000 USD). Một điểm nhỏ bên lề: trước khi gặp Alex và Leila, tôi từng có ý định từ bỏ việc làm chủ phòng tập, bởi vì nhìn xung quanh, tôi thấy hầu hết (à không, là tất cả) chủ phòng tập đều khánh kiệt, kiệt sức và tự vắt kiệt sinh lực của mình. Alex đã thắp lại trong vợ chồng tôi ngọn lửa đam mê giúp đỡ mọi người và xây dựng một văn hóa trắc ẩn mang tính sát thương cao (weapons-grade compassion). Xin bạn đừng chỉ đọc cuốn sách này. Hãy chấm dứt cái khuôn mẫu lỗi thời về những người chủ phòng tập làm việc quắt quay nhưng thu nhập bèo bọt, và hãy cùng chúng tôi tham gia vào chiến dịch vực dậy cả ngành công nghiệp này từ vũng bùn! 
 
 **— Cody Weber | Elevation Performance | Wichita, Kansas** 
 
@@ -250,9 +250,9 @@ Gym Launch đã đưa doanh thu của chúng tôi từ 27,000 USD vào năm 2016
 
 **— Dean Trinklein | Muscle Monkey Functional Fitness | Pueblo, Colorado** 
 
-Lần đầu tiên tôi biết đến Alex Hormozi là khi một khách hàng nói với tôi rằng: “Này, có một cậu nhóc nào đó đang mở phòng tập ở ngay cuối con phố kìa.” Lúc đó tôi đang ở Huntington Beach, CA—thị trường cạnh tranh khốc liệt nhất nước Mỹ. Tôi chẳng mảy quan tâm lắm vì phòng tập mọc lên như nấm ở cái đất này. Chỉ trong vòng một đến hai năm, cậu ta đã sở hữu tận 5 phòng tập (và có lẽ đã "hốt" luôn vài khách hàng cũ của tôi). Nhanh chóng tua nhanh 4 hay 5 năm sau. Tôi có
+Lần đầu tiên tôi biết đến Alex Hormozi là khi một khách hàng nói với tôi rằng: “Này, có một cậu nhóc nào đó đang mở phòng tập ở ngay cuối con phố kìa.” Lúc đó tôi đang ở Huntington Beach, CA—thị trường cạnh tranh khốc liệt nhất nước Mỹ. Tôi chẳng mảy quan tâm lắm vì phòng tập mọc lên như nấm ở cái đất này. Chỉ trong vòng một đến hai năm, cậu ta đã sở hữu tận 5 phòng tập (và có lẽ đã “hốt” luôn vài khách hàng cũ của tôi). Nhanh chóng tua nhanh 4 hay 5 năm sau. Tôi có
 
-tôi đã thuê và làm việc với đủ mọi "guru" (chuyên gia) và coach trong ngành, ai cũng hứa hẹn sẽ lấp đầy phòng tập của tôi. Tôi đã ném hàng chục nghìn đô la vào những lời khuyên nghe có vẻ rất kêu nhưng thực tế chẳng đi đến đâu. Khi một người bạn gợi ý về Gym Launch, tôi không giấu gì: cái tôi của tôi nổi lên ngay. *"Ơ, cái thằng nhóc từng nẫng tay trên khách hàng của mình đây mà, đời nào tao trả tiền cho nó."* Nhưng rồi quá nhiều người quen bắt đầu phất lên nhờ Gym Launch, cuối cùng tôi cũng quyết định liều một phen. Tháng 9 năm 2017, chúng tôi chỉ có vỏn vẹn khoảng 60 hội viên đóng phí theo hình thức EFT (thanh toán tự động), doanh thu 16,000 đô la một tháng, chật vật lắm mới trả nổi lương cho chính mình, tự tay làm từ lao công đến HLV, và hoàn toàn bế tắc. Từ tháng 1 đến tháng 9 năm đó, tổng doanh thu của chúng tôi đạt 148,000 đô la nhưng chẳng đọng lại gì ngoài những đống hóa đơn thẻ tín dụng. Nhanh chóng chuyển đến cùng kỳ năm sau, chúng tôi đã đạt 368,000 đô la, có hẳn một đội ngũ hoàn chỉnh, và vợ chồng tôi cuối cùng cũng được ở nhà quây quần bên 3 đứa con (5 tuổi, 3 tuổi và 2 tuổi). Công việc vẫn vất vả đấy, nhưng ngay tháng Mười vừa rồi, chúng tôi đã nghỉ trọn vẹn cả tháng để lái xe xuyên quốc gia cùng gia đình, trong khi đội ngũ ở nhà vẫn vận hành (và phát triển) phòng tập suôn sẻ. Tháng đó, chúng tôi lập kỷ lục doanh thu gộp lên tới 55,000 đô la. À quên, diện tích phòng tập của chúng tôi cũng chỉ có gần 150 mét vuông thôi đấy. Khi mới biết đến Gym Launch, tôi đã nghe về Alex, biết tuốt về mô hình 6 tuần của cậu ấy, nhưng khi bước chân vào bên trong và nhận ra mọi thứ xoay quanh kinh doanh, hệ thống, quy trình đào tạo — tất cả đều từ một người thực chiến — cục diện hoàn toàn thay đổi. Tôi đã nói với Alex rằng tôi rất bực mình khi cậu ấy xuất bản cuốn sách này, bởi vì những kiến thức mà tôi phải tốn hàng chục nghìn đô la mua gói coaching trong suốt 18 tháng mới chắt lọc được từ cậu ấy, giờ đây ai cũng có thể sở hữu với mức giá gần như cho không. Hãy nhìn vào những con số của tôi mà xem — theo tôi, những trang sách này chứa đựng lượng thông tin trị giá hơn 300,000 đô la, miễn là bạn thực thi nó.
+tôi đã thuê và làm việc với đủ mọi “guru” (chuyên gia) và coach trong ngành, ai cũng hứa hẹn sẽ lấp đầy phòng tập của tôi. Tôi đã ném hàng chục nghìn đô la vào những lời khuyên nghe có vẻ rất kêu nhưng thực tế chẳng đi đến đâu. Khi một người bạn gợi ý về Gym Launch, tôi không giấu gì: cái tôi của tôi nổi lên ngay. *“Ơ, cái thằng nhóc từng nẫng tay trên khách hàng của mình đây mà, đời nào tao trả tiền cho nó.”* Nhưng rồi quá nhiều người quen bắt đầu phất lên nhờ Gym Launch, cuối cùng tôi cũng quyết định liều một phen. Tháng 9 năm 2017, chúng tôi chỉ có vỏn vẹn khoảng 60 hội viên đóng phí theo hình thức EFT (thanh toán tự động), doanh thu 16,000 đô la một tháng, chật vật lắm mới trả nổi lương cho chính mình, tự tay làm từ lao công đến HLV, và hoàn toàn bế tắc. Từ tháng 1 đến tháng 9 năm đó, tổng doanh thu của chúng tôi đạt 148,000 đô la nhưng chẳng đọng lại gì ngoài những đống hóa đơn thẻ tín dụng. Nhanh chóng chuyển đến cùng kỳ năm sau, chúng tôi đã đạt 368,000 đô la, có hẳn một đội ngũ hoàn chỉnh, và vợ chồng tôi cuối cùng cũng được ở nhà quây quần bên 3 đứa con (5 tuổi, 3 tuổi và 2 tuổi). Công việc vẫn vất vả đấy, nhưng ngay tháng Mười vừa rồi, chúng tôi đã nghỉ trọn vẹn cả tháng để lái xe xuyên quốc gia cùng gia đình, trong khi đội ngũ ở nhà vẫn vận hành (và phát triển) phòng tập suôn sẻ. Tháng đó, chúng tôi lập kỷ lục doanh thu gộp lên tới 55,000 đô la. À quên, diện tích phòng tập của chúng tôi cũng chỉ có gần 150 mét vuông thôi đấy. Khi mới biết đến Gym Launch, tôi đã nghe về Alex, biết tuốt về mô hình 6 tuần của cậu ấy, nhưng khi bước chân vào bên trong và nhận ra mọi thứ xoay quanh kinh doanh, hệ thống, quy trình đào tạo — tất cả đều từ một người thực chiến — cục diện hoàn toàn thay đổi. Tôi đã nói với Alex rằng tôi rất bực mình khi cậu ấy xuất bản cuốn sách này, bởi vì những kiến thức mà tôi phải tốn hàng chục nghìn đô la mua gói coaching trong suốt 18 tháng mới chắt lọc được từ cậu ấy, giờ đây ai cũng có thể sở hữu với mức giá gần như cho không. Hãy nhìn vào những con số của tôi mà xem — theo tôi, những trang sách này chứa đựng lượng thông tin trị giá hơn 300,000 đô la, miễn là bạn thực thi nó.
 
 **— Justin Lesh | Training For Warriors Estrella | Goodyear, Arizona** 
 
@@ -284,7 +284,7 @@ Vào tháng 1 năm 2018, tôi hoàn toàn mù mịt không biết lấy đâu ra
 
 **— Resendez | Beast Mode CrossFit | Friendswood, Texas** 
 
-Tháng trước buổi gọi điện đầu tiên với Alex, phòng tập của chúng tôi chỉ còn cách bờ vực phá sản và dẹp tiệm tầm một hay hai tháng nữa. Lúc đó hình như chúng tôi chưa nổi 20 học viên. Nhưng rồi tôi tìm thấy Alex và biết đến Gym Launch. Tôi đặt trọn niềm tin vào những gì cậu ấy cam kết có thể giúp chúng tôi. Đó hoàn toàn là quyết định tuyệt vời nhất cuộc đời! 72 HỌC VIÊN MỚI đã bước qua cánh cửa và ký hợp đồng ngay trong 3 tuần đầu tiên chúng tôi đồng hành cùng Gym Launch. Những gì Gym Launch làm cho doanh nghiệp đã giúp tôi chính thức nghỉ hưu sớm khỏi ngành cứu hỏa. Mọi thứ bắt đầu từ đó và vẫn đang tiếp tục bùng nổ vượt ngoài mọi sức tưởng tượng điên rồ nhất của tôi. Thật quá đỉnh! Tôi đã "all-in" trọn đời với họ rồi. 
+Tháng trước buổi gọi điện đầu tiên với Alex, phòng tập của chúng tôi chỉ còn cách bờ vực phá sản và dẹp tiệm tầm một hay hai tháng nữa. Lúc đó hình như chúng tôi chưa nổi 20 học viên. Nhưng rồi tôi tìm thấy Alex và biết đến Gym Launch. Tôi đặt trọn niềm tin vào những gì cậu ấy cam kết có thể giúp chúng tôi. Đó hoàn toàn là quyết định tuyệt vời nhất cuộc đời! 72 HỌC VIÊN MỚI đã bước qua cánh cửa và ký hợp đồng ngay trong 3 tuần đầu tiên chúng tôi đồng hành cùng Gym Launch. Những gì Gym Launch làm cho doanh nghiệp đã giúp tôi chính thức nghỉ hưu sớm khỏi ngành cứu hỏa. Mọi thứ bắt đầu từ đó và vẫn đang tiếp tục bùng nổ vượt ngoài mọi sức tưởng tượng điên rồ nhất của tôi. Thật quá đỉnh! Tôi đã “all-in” trọn đời với họ rồi. 
 
 **— Matt Carter | Training For Warriors Firehouse Fit OKC | Del City, Oklahoma** 
 
@@ -292,7 +292,7 @@ Alex đã vạch ra cho tôi một lộ trình từng bước rõ mồn một, c
 
 **— Austin Michael Hair | 9 Round Williamsburg | Orlando, Florida**
 
-Năm 2011, tôi bắt đầu làm việc tại phòng gym của chính mình, cày cuốc những ca làm việc kéo dài đằng đẵng và ôm đồm mọi công việc vận hành hằng ngày. Tôi gắn bó với phòng gym suốt 6 năm liền cho đến tận 2017. Trong một lần tham gia hội thảo của "guru" (chuyên gia) nọ, tôi thấy một người bạn ngồi thảnh thơi tận hưởng trọn vẹn cuối tuần, trong khi tôi đang cố viết kín 3 cuốn sổ—mà chắc là cả đời tôi chẳng bao giờ thèm mở ra xem lại. Khi tôi hỏi sao cậu ấy lại thư thả thế, cậu ấy chỉ đáp gọn lỏn: *"Gym Launch Secrets" (Bí quyết vận hành phòng gym).* Đương nhiên, tôi về tìm hiểu ngay và đăng ký tham gia chỉ 5 ngày sau đó. Kể từ khoảnh khắc đó, tôi không còn là một nhân viên làm thuê trong chính phòng gym của mình nữa—tôi đã thực sự làm chủ nó. *Gym Launch Secrets* sẽ trao cho bạn một bản thiết kế thành công (blueprint) trọn vẹn, việc của bạn đơn giản là XẮN TAY VÀO LÀM. 
+Năm 2011, tôi bắt đầu làm việc tại phòng gym của chính mình, cày cuốc những ca làm việc kéo dài đằng đẵng và ôm đồm mọi công việc vận hành hằng ngày. Tôi gắn bó với phòng gym suốt 6 năm liền cho đến tận 2017. Trong một lần tham gia hội thảo của “guru” (chuyên gia) nọ, tôi thấy một người bạn ngồi thảnh thơi tận hưởng trọn vẹn cuối tuần, trong khi tôi đang cố viết kín 3 cuốn sổ—mà chắc là cả đời tôi chẳng bao giờ thèm mở ra xem lại. Khi tôi hỏi sao cậu ấy lại thư thả thế, cậu ấy chỉ đáp gọn lỏn: *“Gym Launch Secrets” (Bí quyết vận hành phòng gym).* Đương nhiên, tôi về tìm hiểu ngay và đăng ký tham gia chỉ 5 ngày sau đó. Kể từ khoảnh khắc đó, tôi không còn là một nhân viên làm thuê trong chính phòng gym của mình nữa—tôi đã thực sự làm chủ nó. *Gym Launch Secrets* sẽ trao cho bạn một bản thiết kế thành công (blueprint) trọn vẹn, việc của bạn đơn giản là XẮN TAY VÀO LÀM. 
 
 **— Joshua D Rupprecht | Training For Warriors DuPage | Villa Park, Illinois** 
 
@@ -334,7 +334,7 @@ Vào năm 2017, tất cả những cách thức kéo KHTN cũ kỹ của tôi đ
 
 **— Stephanie Flynn | Bixby & Owasso Fit Body Boot Camp | Oklahoma City, Oklahoma** 
 
-*Gym Launch Secrets* là "thủ phạm" trực tiếp giúp doanh thu phòng gym của tôi tăng gấp 5 lần trong vòng 10 tháng. Đang rất háo hức áp dụng triệt để những gì họ dạy để nhân 5 lần tiếp theo đây! 
+*Gym Launch Secrets* là “thủ phạm” trực tiếp giúp doanh thu phòng gym của tôi tăng gấp 5 lần trong vòng 10 tháng. Đang rất háo hức áp dụng triệt để những gì họ dạy để nhân 5 lần tiếp theo đây! 
 
 **— Patrick Reid | Grounded CrossFit | Hanover, Maryland** 
 
@@ -362,7 +362,7 @@ GLS đã hoàn toàn bẻ lái quỹ đạo cuộc đời tôi. Khi viết nhữ
 
 **— Joshuah Ackiss | Washington, DC** 
 
-Nhờ áp dụng các hệ thống và lời khuyên của Alex, chỉ trong vòng một năm rưỡi, tỷ lệ **churn rate** (tỷ lệ khách hàng rời bỏ) của chúng tôi đã lao dốc từ mức 12% - 20% xuống còn 4.5% - 9%. Giá trị trung bình mỗi khách hàng chi trả hằng tháng đã tăng từ \$80 lên \$150. Và quỹ lương hằng tuần của chúng tôi đã giảm từ \$4,500 - \$5,500 xuống chỉ còn \$1,900 - \$2,200/tuần. Alex cùng đội ngũ Gym Launch/Legacy đã cứu sống phòng gym của tôi và thắp lại ngọn lửa đam mê để tôi xây dựng cơ sở tuyệt vời nhất có thể. CỰC KỲ RECOMMEND (KHUYÊN DÙNG) 
+Nhờ áp dụng các hệ thống và lời khuyên của Alex, chỉ trong vòng một năm rưỡi, tỷ lệ **churn rate** (tỷ lệ khách hàng rời bỏ) của chúng tôi đã lao dốc từ mức 12% - 20% xuống còn 4.5% - 9%. Giá trị trung bình mỗi khách hàng chi trả hằng tháng đã tăng từ $80 lên $150. Và quỹ lương hằng tuần của chúng tôi đã giảm từ $4,500 - $5,500 xuống chỉ còn $1,900 - $2,200/tuần. Alex cùng đội ngũ Gym Launch/Legacy đã cứu sống phòng gym của tôi và thắp lại ngọn lửa đam mê để tôi xây dựng cơ sở tuyệt vời nhất có thể. CỰC KỲ RECOMMEND (KHUYÊN DÙNG) 
 
 **— Kirk Huggins Rogers | Heroic Fitness | Charlotte, North Carolina** 
 
@@ -374,11 +374,11 @@ Tôi đã “nhảy cóc” gia nhập Gym Launch từ trước cả khi khai tr
 
 **— Luke Elrod | Champion Karate Winter Park | Winter Park, Florida** 
 
-Chỉ trong 8 tháng, chương trình của Alex đã đưa doanh thu phòng gym của chúng tôi phóng vùn vụt từ \$10,000/tháng lên \$65,000/tháng, và con số vẫn đang tiếp tục tăng! 
+Chỉ trong 8 tháng, chương trình của Alex đã đưa doanh thu phòng gym của chúng tôi phóng vùn vụt từ $10,000/tháng lên $65,000/tháng, và con số vẫn đang tiếp tục tăng! 
 
 **— Sam Grantham | Whole Health Club | Littleton, Colorado** 
 
-Mỗi chương trong cuốn sách này đều là "must-read" (cuốn sách bắt buộc phải đọc). Nhờ các hệ thống và sự hỗ trợ của Alex, doanh thu của chúng tôi đã tăng vọt hơn 300% chỉ trong 18 tháng với tỷ lệ **retention rate** (tỷ lệ giữ chân khách hàng) vượt mốc 96%. Kế hoạch là thế này: cuốn sách này có thể đưa doanh nghiệp và cuộc đời bạn tiến xa tùy thích, đi đúng hướng bạn muốn. À quên, điểm ngọt ngào nhất là Alex thực sự CÓ TÂM. 
+Mỗi chương trong cuốn sách này đều là “must-read” (cuốn sách bắt buộc phải đọc). Nhờ các hệ thống và sự hỗ trợ của Alex, doanh thu của chúng tôi đã tăng vọt hơn 300% chỉ trong 18 tháng với tỷ lệ **retention rate** (tỷ lệ giữ chân khách hàng) vượt mốc 96%. Kế hoạch là thế này: cuốn sách này có thể đưa doanh nghiệp và cuộc đời bạn tiến xa tùy thích, đi đúng hướng bạn muốn. À quên, điểm ngọt ngào nhất là Alex thực sự CÓ TÂM. 
 
 **— Dave Regula | TrAk Athletics | Akron, Ohio** 
 
@@ -386,7 +386,7 @@ Khoảng thời gian từ ngày 20 đến 31 tháng 8, thế giới của tôi �
 
 **— Cyrus Osena | Spartan Krav Maga | Burlington, Ontario, Canada** 
 
-Alex Hormozi đã giúp tôi đưa doanh nghiệp lên một tầm cao mới. Chỉ riêng một trong số hàng tá mẹo và thủ thuật anh ấy chia sẻ đã bỏ túi cho tôi hàng chục ngàn đô-la. Tổng kết lại, anh ấy đã giúp tôi kiếm được hàng trăm ngàn đô-la và MỘT CÁCH NHƯ BÃO. Không đùa đâu. Và anh ấy đã gói gọn tất cả những bài học đó vào cuốn sách này, giúp bạn tiếp cận trực tiếp những gì các "cá mập" thống trị thị trường đang làm trong doanh nghiệp của họ ngay lúc này. Thậm chí chỉ một mẹo duy nhất từ cuốn sách này cũng đủ đút túi cho bạn hàng ngàn đô. Đây chắc chắn là khoản đầu tư hời nhất từ trước đến nay cho doanh nghiệp fitness của bạn. Tôi chỉ ước gì mình biết đến cuốn sách này sớm hơn. 
+Alex Hormozi đã giúp tôi đưa doanh nghiệp lên một tầm cao mới. Chỉ riêng một trong số hàng tá mẹo và thủ thuật anh ấy chia sẻ đã bỏ túi cho tôi hàng chục ngàn đô la. Tổng kết lại, anh ấy đã giúp tôi kiếm được hàng trăm ngàn đô la và MỘT CÁCH NHƯ BÃO. Không đùa đâu. Và anh ấy đã gói gọn tất cả những bài học đó vào cuốn sách này, giúp bạn tiếp cận trực tiếp những gì các “cá mập” thống trị thị trường đang làm trong doanh nghiệp của họ ngay lúc này. Thậm chí chỉ một mẹo duy nhất từ cuốn sách này cũng đủ đút túi cho bạn hàng ngàn đô. Đây chắc chắn là khoản đầu tư hời nhất từ trước đến nay cho doanh nghiệp fitness của bạn. Tôi chỉ ước gì mình biết đến cuốn sách này sớm hơn. 
 
 **— Ben Krymis | Strong Together Byram | Stanhope, New Jersey** 
 
@@ -402,15 +402,15 @@ Khi ký hợp đồng với Alex, tôi vừa trắng tay… lại vừa kiệt q
 
 **— Daythan Nottke | Body Burn Women’s Fitness Center | Kankakee, Illinois** 
 
-*Gym Launch Secrets* không chỉ giúp chúng tôi nhân đôi doanh thu (từ \$250K lên hơn \$500K) chỉ trong 12 tháng ngắn ngủi, mà còn giải cứu tôi khỏi cảnh cắm đầu tập luyện 8 tiếng mỗi ngày để về con số KHÔNG tròn trĩnh. Nó dạy tôi cách vận hành một doanh nghiệp có lãi thay vì để doanh nghiệp "bóp nghẹt" mình. Biết ơn đội ngũ GLS đến cuối đời. 
+*Gym Launch Secrets* không chỉ giúp chúng tôi nhân đôi doanh thu (từ $250K lên hơn $500K) chỉ trong 12 tháng ngắn ngủi, mà còn giải cứu tôi khỏi cảnh cắm đầu tập luyện 8 tiếng mỗi ngày để về con số KHÔNG tròn trĩnh. Nó dạy tôi cách vận hành một doanh nghiệp có lãi thay vì để doanh nghiệp “bóp nghẹt” mình. Biết ơn đội ngũ GLS đến cuối đời. 
 
 **— John Madsen | Athletic And Fit | Salt Lake City, Utah** 
 
-Tôi cứ nghĩ mình đã nắm thóp được chiến lược **client-financed acquisition** (thu hút khách hàng tự tài trợ chi phí) và giữ chân khách hàng cho đến khi gặp Alex. Anh ấy đã mở ra cho tôi một đẳng cấp hoàn toàn mới. Culprit Athletics, đội ngũ nhân sự, khách hàng của tôi và bản thân tôi phải gửi lời cảm ơn anh ấy vì đã giúp dòng tiền **EFT** hằng tháng tăng thêm \$20K. Chúng tôi có nhiều thời gian hơn, nhiều tự do hơn và sự ổn định vững chắc hơn trong cuộc sống. EFT 12 tháng trước khi gặp Alex: \$186K. EFT 12 tháng sau khi gặp Alex: \$450K. Cảm ơn Alex Hormozi lần nữa nhé! 
+Tôi cứ nghĩ mình đã nắm thóp được chiến lược **client-financed acquisition** (thu hút khách hàng tự tài trợ chi phí) và giữ chân khách hàng cho đến khi gặp Alex. Anh ấy đã mở ra cho tôi một đẳng cấp hoàn toàn mới. Culprit Athletics, đội ngũ nhân sự, khách hàng của tôi và bản thân tôi phải gửi lời cảm ơn anh ấy vì đã giúp dòng tiền **EFT** hằng tháng tăng thêm $20K. Chúng tôi có nhiều thời gian hơn, nhiều tự do hơn và sự ổn định vững chắc hơn trong cuộc sống. EFT 12 tháng trước khi gặp Alex: $186K. EFT 12 tháng sau khi gặp Alex: $450K. Cảm ơn Alex Hormozi lần nữa nhé! 
 
 **— Austin Culp | Culprit Athletics | Dalton, Georgia**
 
-Gym Launch chính là chiếc phao cứu sinh giúp phòng gym vốn chỉ tự lực cánh sinh của chúng tôi đủ sức cạnh tranh với các tập đoàn lớn. Họ đóng vai trò y hệt như một phòng Nghiên cứu & Phát triển (R&D) của chúng tôi vậy. Trước đây, chúng tôi thường ném qua cửa sổ hàng ngàn đô-la để test các chiến dịch **Paid Ads** (quảng cáo trả phí) trên quy mô nhỏ, nhưng giờ đây, mọi **ad copy** (nội dung quảng cáo) đều được họ viết sẵn và thử nghiệm trên quy mô cực lớn. Điều này đảm bảo chúng tôi luôn nhận được giá trị tối đa trên từng đồng chi phí quảng cáo bỏ ra!
+Gym Launch chính là chiếc phao cứu sinh giúp phòng gym vốn chỉ tự lực cánh sinh của chúng tôi đủ sức cạnh tranh với các tập đoàn lớn. Họ đóng vai trò y hệt như một phòng Nghiên cứu & Phát triển (R&D) của chúng tôi vậy. Trước đây, chúng tôi thường ném qua cửa sổ hàng ngàn đô la để test các chiến dịch **Paid Ads** (quảng cáo trả phí) trên quy mô nhỏ, nhưng giờ đây, mọi **ad copy** (nội dung quảng cáo) đều được họ viết sẵn và thử nghiệm trên quy mô cực lớn. Điều này đảm bảo chúng tôi luôn nhận được giá trị tối đa trên từng đồng chi phí quảng cáo bỏ ra!
 
 **— Evan Daiber | 2 Tone Boxing Club | Beachwood, Ohio** 
 
@@ -418,7 +418,7 @@ Chúng tôi gia nhập Gym Launch như một nỗ lực vớt vát cuối cùng 
 
 **— Larry Ramey | Power Performance Strength & Conditioning | Loveland, Ohio** 
 
-Khi mới bắt đầu làm việc với Alex, tôi kiếm được con số thảm hại là 25,000 USD một năm và ngập chìm trong nợ nần sau 6 năm lăn lộn kinh doanh. Chỉ một năm sau khi thuê Alex, doanh thu của chúng tôi đã vượt mốc 120,000 USD và vẫn đang tiếp tục tăng. Quan trọng nhất là chúng tôi đã có một **TEAM** (đội ngũ) từ GL luôn hậu thuẫn "phong cách thể fitness đặc thù" của mình, giúp chúng tôi không ngừng phát triển trong khi bản thân trông vẫn cực kỳ tài giỏi! 
+Khi mới bắt đầu làm việc với Alex, tôi kiếm được con số thảm hại là 25,000 USD một năm và ngập chìm trong nợ nần sau 6 năm lăn lộn kinh doanh. Chỉ một năm sau khi thuê Alex, doanh thu của chúng tôi đã vượt mốc 120,000 USD và vẫn đang tiếp tục tăng. Quan trọng nhất là chúng tôi đã có một **TEAM** (đội ngũ) từ GL luôn hậu thuẫn “phong cách thể fitness đặc thù” của mình, giúp chúng tôi không ngừng phát triển trong khi bản thân trông vẫn cực kỳ tài giỏi! 
 
 **— Drew Reddish | Zoo Fit | Fayetteville, Georgia** 
 
@@ -450,7 +450,7 @@ Gym Launch đã cứu rỗi công việc kinh doanh của tôi. Legacy chính l�
 
 **— Yano Anaya | Crew Core Fitness | Woodstock, Georgia** 
 
-Nếu bạn đang tìm cách đưa doanh nghiệp của mình lên tầm v đẳng cấp (elite), Gym Legacy sinh ra là dành cho bạn. Tôi đã lăn lộn trong ngành thể hình hơn 38 năm. Tôi đã chứng kiến RẤT NHIỀU thứ. Tư duy của tôi từ trước đến nay luôn là: “Muốn trở thành người giỏi nhất, bạn phải ở cạnh những người giỏi nhất.” Alex đã quy tụ được những bộ óc XUẤT SẮC NHẤT trong ngành thể hình để mang đến mọi thứ mà một chủ phòng gym cần có nhằm vươn lên tầm đẳng cấp. Tôi thực sự kinh ngạc trước nguồn năng lượng không ngừng nghỉ của Alex trong việc liên tục cung cấp các chiến lược và cải tiến mới, đảm bảo phòng gym của tôi luôn giữ vững vị trí số #1. Anh ấy không bỏ sót bất kỳ khía cạnh nào. Từ việc **thu hút khách hàng mới** (acquisition) cho đến xử lý các vấn đề nhân sự, GL luôn sẵn sàng "bật chế độ bảo kê" cho bạn. Ước gì tôi được tiếp cận với một chương trình thế này từ những ngày đầu mới khởi nghiệp! 
+Nếu bạn đang tìm cách đưa doanh nghiệp của mình lên tầm v đẳng cấp (elite), Gym Legacy sinh ra là dành cho bạn. Tôi đã lăn lộn trong ngành thể hình hơn 38 năm. Tôi đã chứng kiến RẤT NHIỀU thứ. Tư duy của tôi từ trước đến nay luôn là: “Muốn trở thành người giỏi nhất, bạn phải ở cạnh những người giỏi nhất.” Alex đã quy tụ được những bộ óc XUẤT SẮC NHẤT trong ngành thể hình để mang đến mọi thứ mà một chủ phòng gym cần có nhằm vươn lên tầm đẳng cấp. Tôi thực sự kinh ngạc trước nguồn năng lượng không ngừng nghỉ của Alex trong việc liên tục cung cấp các chiến lược và cải tiến mới, đảm bảo phòng gym của tôi luôn giữ vững vị trí số #1. Anh ấy không bỏ sót bất kỳ khía cạnh nào. Từ việc **thu hút khách hàng mới** (acquisition) cho đến xử lý các vấn đề nhân sự, GL luôn sẵn sàng “bật chế độ bảo kê” cho bạn. Ước gì tôi được tiếp cận với một chương trình thế này từ những ngày đầu mới khởi nghiệp! 
 
 **— Steve Baum, nhà sáng lập athlete success | Iron Tribe Fitness | Brentwood, Missouri** 
 
@@ -460,7 +460,7 @@ Trước khi đến với GL, tôi chưa bao giờ coi mình là một người 
 
 Tôi sẽ không bao giờ quên ngày mình gia nhập Gym Launch. Lúc đó tôi đang ngồi trong nhà hàng Chipotle cùng vợ vào tối muộn để chờ cuộc gọi từ Alex. Phòng gym của chúng tôi khi ấy có rất ít hội viên, nhưng lại vô cùng lộn xộn và suýt không có lợi nhuận. Thời điểm đó, chúng tôi phải ôm đồm mọi vị trí trong doanh nghiệp và sống chui rúc trong một cái kho nhỏ xíu mà tôi tự dựng lên trong studio. Chúng tôi cực kỳ hoài nghi vì từng có quá nhiều trải nghiệm tồi tệ với những “guru thể hình” khác trong quá khứ. Chúng tôi cảm thấy bất lực và cô độc, nhưng biết rằng mình buộc phải thử một điều gì đó khác biệt. Chúng tôi quyết định dốc toàn bộ số tiền tiết kiệm cả đời lúc bấy giờ để đầu tư vào chương trình. Chỉ trong vòng 30 ngày, chúng tôi đã kiếm đủ tiền để dọn ra một căn hộ riêng, trả dứt điểm 15,000 USD tiền nợ cá nhân, và tuyển dụng một đội ngũ nhân sự nhỏ.
 
-Kể từ đó, chúng tôi đã nhân đôi quy mô doanh nghiệp và giờ đây đã có một đội ngũ nhỏ giúp phục vụ các hội viên tốt hơn bao giờ hết. Chúng tôi hiện sở hữu hệ thống, nguồn lực, cộng đồng và tư duy rõ ràng để xây dựng phòng gym hằng mơ ước, đồng thời tạo ra sức ảnh hưởng cho cộng đồng như tôi luôn hằng mong muốn. Vẫn còn rất nhiều điều phải học hỏi và nhiều hướng để phát triển, nhưng với những gì Alex và Leila tạo ra, chúng tôi biết rằng việc chạm đến cái đích đó chỉ là vấn đề thời gian. Nhìn vào những gì Gym Launch đang làm và đã làm, chúng tôi thực sự cảm thấy mình là một phần của lịch sử đang được viết nên và thật may mắn khi được đồng hành. Chúng tôi biết ơn các bạn mãi mãi. Các nhà sáng lập ngành fitness (thể hình) ơi, đây chính là "cạ cứng" của các bạn — những người luôn đặt doanh nghiệp và thành công của bạn lên hàng đầu. Tham gia ngay lập tức hoặc bị bỏ lại phía sau và nghiền nát! 
+Kể từ đó, chúng tôi đã nhân đôi quy mô doanh nghiệp và giờ đây đã có một đội ngũ nhỏ giúp phục vụ các hội viên tốt hơn bao giờ hết. Chúng tôi hiện sở hữu hệ thống, nguồn lực, cộng đồng và tư duy rõ ràng để xây dựng phòng gym hằng mơ ước, đồng thời tạo ra sức ảnh hưởng cho cộng đồng như tôi luôn hằng mong muốn. Vẫn còn rất nhiều điều phải học hỏi và nhiều hướng để phát triển, nhưng với những gì Alex và Leila tạo ra, chúng tôi biết rằng việc chạm đến cái đích đó chỉ là vấn đề thời gian. Nhìn vào những gì Gym Launch đang làm và đã làm, chúng tôi thực sự cảm thấy mình là một phần của lịch sử đang được viết nên và thật may mắn khi được đồng hành. Chúng tôi biết ơn các bạn mãi mãi. Các nhà sáng lập ngành fitness (thể hình) ơi, đây chính là “cạ cứng” của các bạn — những người luôn đặt doanh nghiệp và thành công của bạn lên hàng đầu. Tham gia ngay lập tức hoặc bị bỏ lại phía sau và nghiền nát! 
 
 **— Ryan McCarthy | True Strength Fitness | Scottsdale, Arizona** 
 
@@ -484,7 +484,7 @@ Alex là một người rất đặc biệt với tôi. Tôi chưa từng là tu
 
 **— Thor Christerson | Pro-TF Fitness | La Mesa, California** 
 
-Gym Launch mang lại cho doanh nghiệp của tôi tính dự báo cao hơn bất kỳ giải pháp nào khác ngoài kia. Nó cho tôi sự tự tin rằng mình đã được "bảo hộ", và nhờ đó, toàn bộ góc nhìn của tôi về việc kinh doanh đã thay đổi tốt đẹp vĩnh viễn. Tôi đã chuyển từ một hệ thống tạo khách hàng tiềm năng (lead gen system) chập chờn lúc được lúc mất, đem lại vài trăm đô mỗi tháng, thành một cỗ máy tự động bơm thêm từ 8,000 USD doanh thu trở lên mỗi tháng theo nhu cầu (on demand). Cảm ơn Gym Launch. 
+Gym Launch mang lại cho doanh nghiệp của tôi tính dự báo cao hơn bất kỳ giải pháp nào khác ngoài kia. Nó cho tôi sự tự tin rằng mình đã được “bảo hộ”, và nhờ đó, toàn bộ góc nhìn của tôi về việc kinh doanh đã thay đổi tốt đẹp vĩnh viễn. Tôi đã chuyển từ một hệ thống tạo khách hàng tiềm năng (lead gen system) chập chờn lúc được lúc mất, đem lại vài trăm đô mỗi tháng, thành một cỗ máy tự động bơm thêm từ 8,000 USD doanh thu trở lên mỗi tháng theo nhu cầu (on demand). Cảm ơn Gym Launch. 
 
 **— Adrian Shier | Kalamazoo Fit Body Boot Camp | Kalamazoo, Michigan** 
 
@@ -536,6 +536,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
 
 ## **Mục Lục** 
 
+- **Lời khen dành cho _Gym Launch Secrets_**
 - **Mở đầu**
 - **Phần I: Thu hút (Acquisition): Có Thêm Nhiều Khách Hàng**
    - _1. Vấn đề nhức nhối mang tên “Bán rẻ linh hồn” để kiếm khách_
@@ -544,15 +545,15 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
    - _4. Kéo họ đến phòng tập_
    - _5. Thuyết phục họ mua hàng_
    - _6. Công thức C-L-O-S-E-R_
-- **Phần II: Tối ưu hóa (Ascension): Gia Tăng Lợi Nhuận**
-   - _7. Mô hình lợi nhuận lỗ hổng_
+- **Phần II: Nâng cấp (Ascension): Gia Tăng Lợi Nhuận**
+   - _7. Công thức kinh doanh càng làm càng lỗ_
    - _8. Các đòn bẩy Giá - Lợi nhuận_
    - _9. Các đòn bẩy Công suất - Lợi nhuận_
    - _10. Đòn bẩy Chi phí vận hành (Overhead)_
    - _11. Phòng gym mới của bạn trên giấy tờ_
    - _12. Thực hiện cú chuyển mình_
 - **Phần III: Giữ chân (Retention): Khiến Họ Mua Nhiều Hơn**
-   - _13. Tỷ lệ rời bỏ (Attrition): Vấn đề cái thùng thủng đáy_
+   - _13. Sự thất thoát hội viên (Attrition): Vấn đề cái thùng thủng đáy_
    - _14. Sức mạnh nhân bản doanh thu từ việc giữ chân khách hàng_
    - _15. QUY TRÌNH (PROCESS): Cách Mang Lại Trải Nghiệm Khách Hàng Tuyệt Vời Nhất Quán_
    - _16. QUY TRÌNH (PROCESS): Ngũ Kỵ Sĩ Giữ Chân Khách Hàng_
@@ -569,7 +570,7 @@ Nâng ly cho một cuộc đời ngập tràn những điều không tưởng!
    - _26. Lớp phủ trang trí (Sprinkles): Các chiến thuật nội bộ_
 - **Kết luận**
 - **PHỤ LỤC (BONUS): Vượt qua mọi rào cản**
-- **Tài liệu tham khảo**
+- **Phụ lục**
 - **Lời cảm ơn**
 - **Về tác giả**
 
@@ -731,7 +732,7 @@ Họ nướng “ngân sách marketing” (lát nữa tôi sẽ giải thích v�
 > 
 > **Low barrier-to-entry offer** (tạm dịch: _Chào hàng rào cản gia nhập thấp_ hay _Sản phẩm mồi_) là một sản phẩm hoặc dịch vụ có mức giá rất rẻ (hoặc miễn phí), rủi ro gần như bằng không, được thiết kế để khách hàng tiềm năng dễ dàng ra quyết định mua thử lần đầu tiên mà không cần đắn đo quá nhiều.
 > 
-> Mục tiêu của nó không phải là tạo ra lợi nhuận trực tiếp, mà là biến một "người lạ" thành "khách hàng trả tiền", mở đường cho việc bán các sản phẩm có giá trị cao hơn ở phía sau.
+> Mục tiêu của nó không phải là tạo ra lợi nhuận trực tiếp, mà là biến một “người lạ” thành “khách hàng trả tiền”, mở đường cho việc bán các sản phẩm có giá trị cao hơn ở phía sau.
 
 Sau đó, họ có được một lượng KHTN (khách hàng tiềm năng)—giả sử là 100 Leads cho ví dụ này—và gọi điện cho từng người (hoặc thuê người làm, nhưng điều đó đồng nghĩa với việc gánh thêm chi phí nhân sự).
 
@@ -759,31 +760,31 @@ Dưới đây là hình ảnh tóm tắt lại toàn bộ mớ bòng bong này.
 
 ![](../assets/images/gym-launch/01-01-00.png)
 
-**VẤN ĐỀ #2: VẤN ĐỀ "BÁN LINH HỒN"**
+**VẤN ĐỀ #2: VẤN ĐỀ “BÁN LINH HỒN”**
 
-**Sản phẩm mồi _(21 ngày với giá \$21)_**
+**Sản phẩm mồi _(21 ngày với giá $21)_**
 
 > **Quy ước:** DÒNG TIỀN VÀO `(+)` vs DÒNG TIỀN RA `(-)`
 
 | Hạng mục | Số liệu / Chi phí |
 | :--- | :--- |
-| **Phần mềm (Software)** | -\$199 |
-| **Quảng cáo Facebook** | -\$1000 |
+| **Phần mềm (Software)** | -$199 |
+| **Quảng cáo Facebook** | -$1,000 |
 | **Số lượng khách hàng tiềm năng** | 100 |
-| **Chi phí trên mỗi Lead** | \$10 / Lead |
+| **Chi phí trên mỗi Lead** | $10 / Lead |
 | **Tỷ lệ chốt Lead** | 30% |
 | **Số lượng bán gói LBO 21 ngày** | 30 |
-| **Giá bán** | \$21 |
-| **Doanh thu** | +\$630 |
-| **Hoa hồng bán hàng ???** | \$21 x 30 = -\$630 |
-| **LỢI NHUẬN RÒNG (NET)** | **-\$1199** |
+| **Giá bán** | $21 |
+| **Doanh thu** | +$630 |
+| **Hoa hồng bán hàng ???** | $21 x 30 = -$630 |
+| **LỢI NHUẬN RÒNG (NET)** | **-$1,199** |
 
 **DÒNG THỜI GIAN CHIẾN DỊCH**
 
 - **Tuần 0 – Tuần 1:** Chạy quảng cáo + Bán hàng qua điện thoại
 - **Tuần 2 – Tuần 4:** 21 ngày thực hiện dịch vụ / đào tạo
 - **Tuần 5:** Chuyển đổi sang hội viên trả phí định kỳ
-  - *Kết quả dự tính:* 15 người * \$150 = **+\$2,250 / tháng!** (giả sử gói thành viên là \$150/tháng)
+  - *Kết quả dự tính:* 15 người * $150 = **+$2,250 / tháng!** (giả sử gói thành viên là $150/tháng)
 - **Quy mô:** 30 người xuyên suốt hành trình chiến dịch.
 
 **NHƯNG KHOAN ĐÃ...**
@@ -794,7 +795,7 @@ Trong suốt 6 tuần đó, phòng gym của bạn cũng bị hao hụt khách t
 
 Kết quả là: **MỨC TĂNG TRƯỞNG RÒNG VỀ BẰNG 0 (ZERO)**  
 
-VÀ BẠN PHẢI **TỐN CHI PHÍ \$1,199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
+VÀ BẠN PHẢI **TỐN CHI PHÍ $1,199** CHỈ ĐỂ ĐỨNG YÊN TẠI CHỖ.
 
 Nghe nản không cơ chứ?
 
@@ -855,7 +856,7 @@ Chúng ta sẽ đi qua từng bước một trong những chương tiếp theo.
 
 #### **Tạo Ra Gói Ưu Đãi Giai Đoạn Đầu (Front-End Offer) Cao Cấp / Giá Trị Cao**
 
-Lý do khiến bạn không thể có lãi ở giai đoạn thu hút khách hàng vì bạn đang cạnh tranh ở một mức giá quá bèo bọt. Bạn đang bán một thứ hàng hóa đại trà, một thứ mà người tiêu dùng có thể nhìn vào rồi so sánh với chỗ khác và bảo rằng: *"Ừ, hai chỗ này giống nhau đến mức tao cứ chọn chỗ nào rẻ hơn mà vào."*
+Lý do khiến bạn không thể có lãi ở giai đoạn thu hút khách hàng vì bạn đang cạnh tranh ở một mức giá quá bèo bọt. Bạn đang bán một thứ hàng hóa đại trà, một thứ mà người tiêu dùng có thể nhìn vào rồi so sánh với chỗ khác và bảo rằng: *“Ừ, hai chỗ này giống nhau đến mức tao cứ chọn chỗ nào rẻ hơn mà vào.”*
 
 Đó là những gì xảy ra khi các ngành nghề, và những người chơi (chủ doanh nghiệp) trong đó, lao vào một cuộc đua xuống đáy (race to the bottom). Không có người thắng cuộc nào trong cuộc đua này cả, chỉ có những kẻ chán nản, cháy túi, ăn mì gói qua ngày và ngủ trên sàn nhà. Tôi từng là một kẻ như vậy—và có lẽ bạn cũng thế. 
 
@@ -863,7 +864,7 @@ Cách duy nhất để thoát khỏi vũng lầy đó chính là thoát ly khỏ
 
 Cách dễ nhất để làm được điều này là tạo ra một _**lời đề nghị không thể chối từ**_ (irresistible offer). (Xin lưu ý, tôi không phát minh ra khái niệm này—tôi chỉ nghiên cứu rất nhiều và tự lắp ráp các mảnh ghép lại cho chính mình và các chủ phòng gym mà chúng tôi đang hỗ trợ). 
 
-Dưới đây là danh sách kiểm tra của tôi về cách tạo và bán một **irresistible offer**. Món khoái khẩu của tôi là "thử thách miễn phí sáu tuần". Đây chính xác là _Offer_ mà phần lớn các khách hàng của Gym Launch đang áp dụng rất thành công, nên cứ thoải mái "copy & paste" nó vào doanh nghiệp của chính bạn. 
+Dưới đây là danh sách kiểm tra của tôi về cách tạo và bán một **irresistible offer**. Món khoái khẩu của tôi là “thử thách miễn phí sáu tuần”. Đây chính xác là _Offer_ mà phần lớn các khách hàng của Gym Launch đang áp dụng rất thành công, nên cứ thoải mái “copy & paste” nó vào doanh nghiệp của chính bạn. 
 
 Giờ thì, chỉ có **irresistible offer** thôi là chưa đủ—bạn còn phải bán được nó. Có 8 bước để thiết lập **offer** sao cho chuyển đổi từ **prospects** (khách hàng tiềm năng) thành **buyers** (người mua hàng): 
 
@@ -878,7 +879,7 @@ Giờ thì, chỉ có **irresistible offer** thôi là chưa đủ—bạn còn 
 
 Tuyệt vời. Giờ hãy đi sâu vào từng bước và xem cách chúng giúp **offer** của bạn trở nên đỉnh hơn nữa nhé. 
 
-Đầu tiên, tôi muốn nói rằng chúng tôi tính phí từ \$500 đến \$600 cho chương trình MIỄN PHÍ sáu tuần này. 
+Đầu tiên, tôi muốn nói rằng chúng tôi tính phí từ $500 đến $600 cho chương trình MIỄN PHÍ sáu tuần này. 
 
 Hả? 
 
@@ -886,7 +887,7 @@ Hả?
 
 Hãy để tôi giải thích. 
 
-Cách thức hoạt động là chúng tôi đưa ra cho họ cơ hội thử thách giảm X cân hoặc Y% mỡ thừa trong vòng sáu tuần. Nếu họ thành công, chúng tôi sẽ hoàn lại tiền mặt hoặc quy đổi thành tín dụng để họ tiếp tục tập luyện tại cơ sở của chúng tôi. Đây là một offer cực kỳ "_cool_", mọi người rất hào hứng, đạt kết quả tuyệt vời và nó hoàn toàn khác biệt. Nhưng hãy xem cách bạn làm cho nó trở nên không thể cưỡng lại được nữa. 
+Cách thức hoạt động là chúng tôi đưa ra cho họ cơ hội thử thách giảm X cân hoặc Y% mỡ thừa trong vòng sáu tuần. Nếu họ thành công, chúng tôi sẽ hoàn lại tiền mặt hoặc quy đổi thành tín dụng để họ tiếp tục tập luyện tại cơ sở của chúng tôi. Đây là một offer cực kỳ “_cool_“, mọi người rất hào hứng, đạt kết quả tuyệt vời và nó hoàn toàn khác biệt. Nhưng hãy xem cách bạn làm cho nó trở nên không thể cưỡng lại được nữa. 
 
 #### 1. PRE-FRAME (định khung trước): 
 
@@ -900,15 +901,15 @@ Việc **pre-frame** diễn ra ngay trên điện thoại. Bạn đặt câu h�
 
 > **Mẹo chuyên gia:** Việc chốt đơn đã bắt đầu từ trước khi họ nhấc điện thoại gọi cho bạn. Hãy luôn ghi nhớ điều này. 
 
-> Người dịch: Cụm từ "định vị" ám chỉ việc khiến cho khách hàng hình dụng (hoặc có ý niệm) về hình ảnh về doanh nghiệp của bạn. Trước cả khi họ thực sự gặp bạn (hoặc sử dụng dịch vụ bạn cung cấp)
+> Người dịch: Cụm từ “định vị” ám chỉ việc khiến cho khách hàng hình dung (hoặc có ý niệm) về hình ảnh doanh nghiệp của bạn. Trước cả khi họ thực sự gặp bạn (hoặc sử dụng dịch vụ bạn cung cấp)
 
 Bạn cũng cần pre-frame lý do thực sự khiến họ gọi cho bạn từ ban đầu. Mọi người tìm đến chuyên gia thể hình vì họ đang gặp một nỗi đau nào đó liên quan đến cơ thể. Không nhất thiết phải là nỗi đau thể xác, nó có thể là tinh thần. Họ tăng cân vù vù, ghét vẻ ngoài hiện tại của mình, cảm thấy uể oải, nhão nhoét và muốn lấy lại sự tự tin về vóc dáng. Hoặc có thể họ từng là vận động viên và ghét cảm giác hiện tại sau nhiều năm lười vận động. Họ muốn sống thọ hơn, khỏe mạnh hơn để ở bên gia đình, và họ sợ cái chết vì sợ bỏ lại con cái bơ vơ. Dù lý do là gì đi nữa, những NỖI ĐAU đó sẽ giúp bạn kéo họ vào chương trình của mình. 
 
-Hãy luôn yêu cầu khách hàng tiềm năng điền vào bảng câu hỏi thông tin ban đầu (intake questionnaire) trước khi bạn bắt đầu giới thiệu chương trình của mình. Điều này giúp bạn hiểu về khách hàng và mục tiêu của họ, nhưng quan trọng không kém, nó giúp bạn nắm bắt nỗi đâu của họ—lý do thực sự khiến họ liên hệ và muốn thay đổi. Và nó giữ cho nỗi đau đó luôn hiện hữu rõ mồn một trong tâm trí họ. Nó cũng giúp bạn **pre-sell** (bán trước) chương trình bằng cách khiến họ khao khát được làm việc với bạn… và chỉ bạn mà thôi. 
+Hãy luôn yêu cầu khách hàng tiềm năng điền vào bảng câu hỏi thông tin ban đầu (intake questionnaire) trước khi bạn bắt đầu giới thiệu chương trình của mình. Điều này giúp bạn hiểu về khách hàng và mục tiêu của họ, nhưng quan trọng không kém, nó giúp bạn nắm bắt nỗi đau của họ—lý do thực sự khiến họ liên hệ và muốn thay đổi. Và nó giữ cho nỗi đau đó luôn hiện hữu rõ mồn một trong tâm trí họ. Nó cũng giúp bạn **pre-sell** (bán trước) chương trình bằng cách khiến họ khao khát được làm việc với bạn… và chỉ bạn mà thôi. 
 
 Bạn có thể yêu cầu họ điền vào biểu mẫu ngay khi đăng ký trực tuyến bằng hệ thống trả lời tự động, gửi email cho họ ngay sau khi họ liên hệ, hoặc đưa tận tay khi họ bước vào cơ sở của bạn. Nếu đưa trực tiếp, hãy để họ hoàn thành trước, và dành vài phút xem qua trước khi bạn bắt đầu nói chuyện về các dịch vụ. Thao tác này giúp bạn định hình bản thân là một người thực sự quan tâm đến những thử thách của họ (điều mà dĩ nhiên là bạn có thật). 
 
-Dưới đây là một số gợi ý về câu hỏi và các câu trả lời mẫu từ khách hàng. Tôi đúc kết điều này chủ yếu từ Dustin Napier và Dallas Wicker, nhưng rất nhiều chủ phòng gym xuất sắc khác cũng đóng góp câu hỏi và góc nhìn giúp hoàn thiện danh sách này. Đây là những người chốt được 85% **COLD TRAFFIC** (lượng khách hàng lạnh) - những người bước chân vào cửa muốn trải nghiệm miễn phí, nhưng rồi ra về với túi tiền nhẹ đi \$600 và niềm tin mãnh liệt rằng cuộc đời họ chuẩn bị sang trang. 
+Dưới đây là một số gợi ý về câu hỏi và các câu trả lời mẫu từ khách hàng. Tôi đúc kết điều này chủ yếu từ Dustin Napier và Dallas Wicker, nhưng rất nhiều chủ phòng gym xuất sắc khác cũng đóng góp câu hỏi và góc nhìn giúp hoàn thiện danh sách này. Đây là những người chốt được 85% **COLD TRAFFIC** (lượng khách hàng lạnh) - những người bước chân vào cửa muốn trải nghiệm miễn phí, nhưng rồi ra về với túi tiền nhẹ đi $600 và niềm tin mãnh liệt rằng cuộc đời họ chuẩn bị sang trang. 
 
 Điều quan trọng là phải tuyên bố rõ các tiêu chí tham gia chương trình ngay từ đầu. Hãy đảm bảo họ đáp ứng các điều kiện tối thiểu đó trước khi tiến xa hơn. Một số tiêu chí có thể là… 
 
@@ -973,7 +974,7 @@ Tôi sẽ không đi sâu vào nghệ thuật giáp lá cà trong chốt sale t�
 > b. Dịch vụ (services) 
 > c. Nhu cầu hợp lý tiếp theo (next logical need)
 
-Chiến lược **chia nhỏ gói sản phẩm** (Splinter stack) cho phép bạn tính phí cao (charge a premium) cho các dịch vụ mà thực ra bạn đang làm sẵn như một phần của một gói dịch vụ trọn gói (bundle). Bạn có thể hiểu đây là hành động "rã gói" nếu thích. Đây là lúc bạn lấy tất cả những việc mình vẫn thường làm, tách chúng ra thành từng món riêng lẻ để chào bán như những phần quà tặng (bonuses) hoặc hạng mục đặc biệt.
+Chiến lược **chia nhỏ gói sản phẩm** (Splinter stack) cho phép bạn tính phí cao (charge a premium) cho các dịch vụ mà thực ra bạn đang làm sẵn như một phần của một gói dịch vụ trọn gói (bundle). Bạn có thể hiểu đây là hành động “rã gói” nếu thích. Đây là lúc bạn lấy tất cả những việc mình vẫn thường làm, tách chúng ra thành từng món riêng lẻ để chào bán như những phần quà tặng (bonuses) hoặc hạng mục đặc biệt.
 
 Phương án nào nghe hấp dẫn hơn: một gói tập bootcamp hay một thử thách 6 tuần đi kèm với các đặc quyền sau?
 
@@ -990,7 +991,7 @@ Phương án nào nghe hấp dẫn hơn: một gói tập bootcamp hay một th�
 - Thực đơn bữa trưa ngon khó cưỡng
 - Thực đơn bữa tối tuyệt hảo
 
-Thành thật mà nói, bạn hoàn toàn có thể đưa chính xác những hạng mục y hệt vào cả hai chương trình. Nhưng khi bạn "rã gói" và liệt kê từng dịch vụ riêng lẻ trong thử thách, khách hàng sẽ có cảm giác họ nhận được nhiều hơn thế rất nhiều. Chỉ đơn giản là vì danh sách dài hơn, nên về mặt tâm lý, nó hấp dẫn hơn hẳn.
+Thành thật mà nói, bạn hoàn toàn có thể đưa chính xác những hạng mục y hệt vào cả hai chương trình. Nhưng khi bạn “rã gói” và liệt kê từng dịch vụ riêng lẻ trong thử thách, khách hàng sẽ có cảm giác họ nhận được nhiều hơn thế rất nhiều. Chỉ đơn giản là vì danh sách dài hơn, nên về mặt tâm lý, nó hấp dẫn hơn hẳn.
 
 Nếu bạn chưa có sẵn những thứ đó, chẳng hạn như danh sách đi chợ hay thực đơn, hãy tự tạo ra chúng. Việc đó không hề khó. Tôi nghĩ mình đã làm tất cả số tài liệu đó chỉ trong khoảng một tuần (trong khi đang nốc rất nhiều chất kích thích). Nhưng một khi đã hoàn thành, _Offer_ của tôi trở nên độc nhất, đặc biệt và không thể so sánh với bất kỳ phòng tập nào khác trên thị trường, điều đó cho phép tôi tự tin định mức giá cao (premium prices). Bạn cũng có thể dùng một nửa số đó làm quà tặng trong ngày (same-day bonuses) nếu họ chốt đơn ngay lập tức, thúc đẩy khách hàng tiềm năng hành động chớp nhoáng.
 
@@ -998,25 +999,25 @@ Nếu bạn chưa có sẵn những thứ đó, chẳng hạn như danh sách đ
 
 ![](../assets/images/gym-launch/01-02-04.png)
 
-**Sự khan hiếm** (Scarcity) có nghĩa là nguồn cung bị giới hạn. Giống như câu nói: "Chúng tôi chỉ còn lại X sản phẩm/Y chỗ trống." Rất nhiều người sẽ tranh giành những khung giờ tập phổ biến nhất của bạn. Vì vậy, nếu bạn nắm được khung giờ mà khách hàng muốn đến, hãy dùng nó làm chiêu thức khan hiếm để ép họ ra quyết định ngay trong ngày. Họ sẽ sợ cảm giác bị bỏ lỡ (FOMO) khung giờ đẹp đó. Bạn thực sự đang có sự khan hiếm trong tay, vậy nên hãy tận dụng tối đa lợi thế đó trong cuộc chốt sale. Chỉ cần nói đại loại như: "Anh/chị nên chốt chỗ ngay hôm nay đi, để em tranh thủ điền tên anh/chị vào trước khi lớp đầy chỗ."
+**Sự khan hiếm** (Scarcity) có nghĩa là nguồn cung bị giới hạn. Giống như câu nói: “Chúng tôi chỉ còn lại X sản phẩm/Y chỗ trống.” Rất nhiều người sẽ tranh giành những khung giờ tập phổ biến nhất của bạn. Vì vậy, nếu bạn nắm được khung giờ mà khách hàng muốn đến, hãy dùng nó làm chiêu thức khan hiếm để ép họ ra quyết định ngay trong ngày. Họ sẽ sợ cảm giác bị bỏ lỡ (FOMO) khung giờ đẹp đó. Bạn thực sự đang có sự khan hiếm trong tay, vậy nên hãy tận dụng tối đa lợi thế đó trong cuộc chốt sale. Chỉ cần nói đại loại như: “Anh/chị nên chốt chỗ ngay hôm nay đi, để em tranh thủ điền tên anh/chị vào trước khi lớp đầy chỗ.”
 
 #### 5. Tính cấp bách (Urgency)
 
 ![](../assets/images/gym-launch/01-02-05.png)
 
-**Tính cấp bách** (Urgency) có nghĩa là thời gian sắp cạn kiệt. Họ cần phải hành động ngay lập tức và không được phép trì hoãn quyết định dù chỉ một tiếng đồng hồ. Rất nhiều nhà làm marketing gom chung sự khan hiếm và tính cấp bách làm một, nhưng chúng là hai mãnh thú hoàn toàn khác nhau. Cả hai đều cần thiết, nhưng chúng khác biệt. Tính cấp bách là một thành tố thuộc về **THỜI GIAN** (TIME). Ví dụ, bạn có thể nói: "Chương trình này bắt đầu vào ngày mai, thế nên anh/chị buộc phải quyết định ngay bây giờ nếu muốn tham gia, và em cũng không biết khi nào bọn em mới chạy lại chương trình ưu đãi này nữa."
+**Tính cấp bách** (Urgency) có nghĩa là thời gian sắp cạn kiệt. Họ cần phải hành động ngay lập tức và không được phép trì hoãn quyết định dù chỉ một tiếng đồng hồ. Rất nhiều nhà làm marketing gom chung sự khan hiếm và tính cấp bách làm một, nhưng chúng là hai mãnh thú hoàn toàn khác nhau. Cả hai đều cần thiết, nhưng chúng khác biệt. Tính cấp bách là một thành tố thuộc về **THỜI GIAN** (TIME). Ví dụ, bạn có thể nói: “Chương trình này bắt đầu vào ngày mai, thế nên anh/chị buộc phải quyết định ngay bây giờ nếu muốn tham gia, và em cũng không biết khi nào bọn em mới chạy lại chương trình ưu đãi này nữa.”
 
-Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nên chúng tôi luôn có cái cớ để nói rằng: "Chương trình này khởi tranh vào ngày mai, thế nên anh/chị phải đăng ký ngay bây giờ mới kịp vào nhóm này." Đó chỉ là một cú hích nhẹ, nhưng nó cực kỳ hiệu quả.
+Chúng tôi khởi động một thử thách mới vào mỗi tuần, vậy nên chúng tôi luôn có cái cớ để nói rằng: “Chương trình này khởi tranh vào ngày mai, thế nên anh/chị phải đăng ký ngay bây giờ mới kịp vào nhóm này.” Đó chỉ là một cú hích nhẹ, nhưng nó cực kỳ hiệu quả.
 
 #### 6. Cam kết điên rồ (Crazy Guarantee)
 
 ![](../assets/images/gym-launch/01-02-06.png)
 
-**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ "mượn" dùng thoải mái nếu bạn thích.
+**Cam kết điên rồ** (Crazy guarantee): Nhiều người cảm thấy các cam kết chứa đựng đầy rủi ro, nhưng thực tế không phải vậy nếu bạn thực sự giỏi trong việc mình làm. Đa số khách hàng xét cho cùng đều có bản tính thiện lương (theo quan điểm của tôi). Thế nên họ sẽ chẳng bao giờ tìm cách chơi xỏ bạn, trừ khi chính bạn chơi xỏ họ trước. Đây là bản cam kết của tôi — hãy cứ “mượn” dùng thoải mái nếu bạn thích.
 
-> "Chúng tôi tự tin tuyệt đối vào năng lực mang lại cho bạn trải nghiệm vượt ngoài mong đợi với dịch vụ đẳng cấp thế giới, đến mức tôi sẵn sàng đưa ra một cam kết cá nhân về mức độ hài lòng của bạn. Nếu bạn đi đến cuối chương trình này mà cảm thấy bản thân không nhận được mức độ dịch vụ tương xứng hoặc vượt trội hơn số tiền đầu tư tài chính đã bỏ ra, tôi sẽ tự tay viết cho bạn một chiếc séc hoàn tiền. Kịch bản tốt nhất: tôi thay đổi cuộc đời bạn; kịch bản tồi tệ nhất: bạn được tập luyện hoàn toàn miễn phí. Bạn không hề chịu bất kỳ rủi ro nào."
+> “Chúng tôi tự tin tuyệt đối vào năng lực mang lại cho bạn trải nghiệm vượt ngoài mong đợi với dịch vụ đẳng cấp thế giới, đến mức tôi sẵn sàng đưa ra một cam kết cá nhân về mức độ hài lòng của bạn. Nếu bạn đi đến cuối chương trình này mà cảm thấy bản thân không nhận được mức độ dịch vụ tương xứng hoặc vượt trội hơn số tiền đầu tư tài chính đã bỏ ra, tôi sẽ tự tay viết cho bạn một chiếc séc hoàn tiền. Kịch bản tốt nhất: tôi thay đổi cuộc đời bạn; kịch bản tồi tệ nhất: bạn được tập luyện hoàn toàn miễn phí. Bạn không hề chịu bất kỳ rủi ro nào.”
 
-Tôi đã dùng chính sách cam kết này để kiếm hàng trăm ngàn đô-la. Nhưng bạn có đoán được số lần có người bắt đền tiền hoàn lại không? Chỉ vỏn vẹn hai lần.
+Tôi đã dùng chính sách cam kết này để kiếm hàng trăm ngàn đô la. Nhưng bạn có đoán được số lần có người bắt đền tiền hoàn lại không? Chỉ vỏn vẹn hai lần.
 
 Nó có đáng không? Tôi nghĩ là có.
 
@@ -1026,23 +1027,23 @@ Bạn không nhất thiết phải dùng y hệt bản cam kết của tôi. Tô
 
 ![](../assets/images/gym-launch/01-02-07.png)
 
-> Nhận MIỄN PHÍ chương trình tập luyện trị giá \$2,000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
+> Nhận MIỄN PHÍ chương trình tập luyện trị giá $2,000 ngay hôm nay khi bạn đăng ký trở thành hội viên.
 
 **Món quà lót tay (Bribe):** Ai mà chẳng thích nhận đồ miễn phí. Ai lại không mê những món quà tặng kích thích (bonus incentive) cơ chứ? Do đó, bạn có thể câu dẫn khách hàng mạnh mẽ hơn trong quá trình chốt sale bằng cách tặng kèm những thứ mà bình thường bạn vẫn thu phí, coi như một món quà lót tay nếu họ chịu đăng ký làm hội viên ngay tại thời điểm đó.
 
-Chiêu này được gọi là phương án "hoặc cái này/hoặc cái kia", hay còn gọi là "chốt sale ngầm" (assumed close). Bạn đưa cho khách hàng lựa chọn cuối cùng gồm hai phương án, và cả hai phương án đều dẫn đến việc họ mua hàng từ bạn. Một lựa chọn High-ticket (giá trị cao) và một lựa chọn Low-ticket (giá trị thấp) đi kèm dòng doanh thu định kỳ (continuity) hoặc cam kết gắn bó hàng tháng. Đừng bao giờ coi thường sức mạnh của khái niệm này.
+Chiêu này được gọi là phương án “hoặc cái này/hoặc cái kia”, hay còn gọi là “chốt sale ngầm” (assumed close). Bạn đưa cho khách hàng lựa chọn cuối cùng gồm hai phương án, và cả hai phương án đều dẫn đến việc họ mua hàng từ bạn. Một lựa chọn High-ticket (giá trị cao) và một lựa chọn Low-ticket (giá trị thấp) đi kèm dòng doanh thu định kỳ (continuity) hoặc cam kết gắn bó hàng tháng. Đừng bao giờ coi thường sức mạnh của khái niệm này.
 
-Chiến lược này cực kỳ phổ biến và thành công ở nhiều ngành công nghiệp, đồng thời nó hoạt động hiệu quả mỹ mãn đối với các phòng tập gym. Bạn có thể tặng một "Gói Thử Thách 6 Tuần" vốn có giá thông thường là \$600 như một món quà miễn phí, với điều kiện họ chịu ký hợp đồng hội viên ngay hôm nay. Quá tuyệt vời. Quá tinh tế. Quá bùng nổ.
+Chiến lược này cực kỳ phổ biến và thành công ở nhiều ngành công nghiệp, đồng thời nó hoạt động hiệu quả mỹ mãn đối với các phòng tập gym. Bạn có thể tặng một “Gói Thử Thách 6 Tuần” vốn có giá thông thường là $600 như một món quà miễn phí, với điều kiện họ chịu ký hợp đồng hội viên ngay hôm nay. Quá tuyệt vời. Quá tinh tế. Quá bùng nổ.
 
-Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn \$16,000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá \$400/tháng của ông.
+Nhà làm marketing đình đám Frank Kern từng sử dụng chiêu này để xây dựng bản tin (newsletter) trị giá 8 con số của ông ấy, bằng cách tặng toàn bộ các sản phẩm kỹ thuật số ông từng tạo ra (trị giá hơn $16,000) như một món quà lót tay để đổi lấy việc mọi người đăng ký mua bản tin trị giá $400/tháng của ông.
 
 #### 8. Đối với doanh thu định kỳ (continuity), hãy bán phiên bản hạ cấp của gói Upsell (Downsell your upsell)...
 
 ![](../assets/images/gym-launch/01-02-08.png)
 
-**Downsell gói Upsell của bạn (Downsell Your Upsell):** Rất nhiều người ghi nhận tôi là người tạo ra khái niệm này và nhắc tên tôi như "cha đẻ" của nó. Thú thật là tôi không hề phát minh ra nó. Tuy nhiên, tôi đã kiếm được một số tiền khổng lồ nhờ vào nó, và tôi đặc biệt khuyên bạn nên ứng dụng nó vào quy trình bán hàng và định giá của mình. Mặc dù vậy, chiến lược này chỉ thực sự phát huy tác dụng khi đi kèm với một **Front-end Offer** (sản phẩm phễu/chào sàn) giá trị cao (high-ticket). Nếu đến giờ phút này mà bạn vẫn chưa bán được, thì đây chính là thứ đòn bẩy cuối cùng đánh gục mọi sự chần chừ.
+**Downsell gói Upsell của bạn (Downsell Your Upsell):** Rất nhiều người ghi nhận tôi là người tạo ra khái niệm này và nhắc tên tôi như “cha đẻ” của nó. Thú thật là tôi không hề phát minh ra nó. Tuy nhiên, tôi đã kiếm được một số tiền khổng lồ nhờ vào nó, và tôi đặc biệt khuyên bạn nên ứng dụng nó vào quy trình bán hàng và định giá của mình. Mặc dù vậy, chiến lược này chỉ thực sự phát huy tác dụng khi đi kèm với một **Front-end Offer** (sản phẩm phễu/chào sàn) giá trị cao (high-ticket). Nếu đến giờ phút này mà bạn vẫn chưa bán được, thì đây chính là thứ đòn bẩy cuối cùng đánh gục mọi sự chần chừ.
 
-Hạ giá gói nâng cấp (downselling your upsell) liên quan đến phần phụ trợ (back-end) của gói ưu đãi, nhằm chuyển đổi khách hàng sang hình thức thành viên hàng tháng (hoặc thành viên dài hạn - continuity), phần này tôi sẽ đào sâu hơn khi bàn về bài toán khách hàng rời bỏ (attrition). Nhưng điểm mấu chốt tôi muốn đúc kết cho bạn ngay lúc này là: chẳng ai thèm mua một cái "thẻ thành viên" cả. Họ chỉ muốn kết quả và một mốc thời gian cụ thể. Vậy thì hãy cho họ thứ họ muốn. Bạn có thể dùng một món quà kèm theo (bribe) như đã nói ở trên, nhưng phần lớn thời gian, bạn cần bán cho họ một chương trình có thời hạn xác định (Defined-End Program - DEP), kéo dài trong X ngày hoặc Y tuần. Tại sao ư? Tôi chịu, chẳng biết tại sao nữa. Chỉ biết là nó hiệu quả thôi!
+Hạ giá gói nâng cấp (downselling your upsell) liên quan đến phần phụ trợ (back-end) của gói ưu đãi, nhằm chuyển đổi khách hàng sang hình thức thành viên hàng tháng (hoặc thành viên dài hạn - continuity), phần này tôi sẽ đào sâu hơn khi bàn về bài toán khách hàng rời bỏ (attrition). Nhưng điểm mấu chốt tôi muốn đúc kết cho bạn ngay lúc này là: chẳng ai thèm mua một cái “thẻ thành viên” cả. Họ chỉ muốn kết quả và một mốc thời gian cụ thể. Vậy thì hãy cho họ thứ họ muốn. Bạn có thể dùng một món quà kèm theo (bribe) như đã nói ở trên, nhưng phần lớn thời gian, bạn cần bán cho họ một chương trình có thời hạn xác định (Defined-End Program - DEP), kéo dài trong X ngày hoặc Y tuần. Tại sao ư? Tôi chịu, chẳng biết tại sao nữa. Chỉ biết là nó hiệu quả thôi!
 
 Khách hàng sẵn sàng trả mức giá đắt gấp 2 đến 4 lần cho một sản phẩm NẾU nó KHÔNG phải là hình thức thành viên dài hạn. Thế thì tại sao lại không thu phí cao nhất ngay lúc họ hào hứng nhất và nỗi đau của họ lớn nhất cơ chứ? Hợp lý hơn nhiều so với việc dâng cho họ mọi thứ miễn phí cho đến khi sự phấn khích nguội lạnh, rồi lúc đó mới hì hục bán gói nâng cấp (upsell), đúng không? Thế nhưng ngặt một nỗi, từ trước đến nay chúng ta toàn được dạy theo hướng ngược đời.
 
@@ -1073,6 +1074,9 @@ Như tôi đã giải thích trước đó, lý do những chuỗi phòng gym l�
 Bắn phá thôi nào! Dưới đây là bức tranh trực quan mô tả concept này.
 
 **Thu hút khách hàng được tài trợ bởi khách hàng**
+
+![](../assets/images/gym-launch/01-03-00.png)
+
 1. Tạo sản phẩm phễu đầu vào high-ticket 
 2. Kiếm được nhiều tiền từ doanh thu đầu vào hơn chi phí lead (lead cost) ads 
 3. Không bao giờ cần ngân sách marketing thêm lần nào nữa
@@ -1081,14 +1085,14 @@ Bắn phá thôi nào! Dưới đây là bức tranh trực quan mô tả concep
 
 | Chỉ số / Ngày | Ngày 1 | Ngày 2 | Ngày 3 | Ngày 4 *(100% Lợi nhuận)* | Ngày 5 *(100% Lợi nhuận)* |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Quảng cáo** | \$100 | \$100 | \$100 | \$100 | \$100 |
+| **Quảng cáo** | $100 | $100 | $100 | $100 | $100 |
 | **Khách hàng tiềm năng** | 10 | 10 | 10 | 10 | 10 |
 | **Tỷ lệ chuyển đổi / Chốt đơn** | 20% | 20% | 20% | 20% | 20% |
 | **Số đơn hàng chốt được** | 2 | 2 | 2 | 2 | 2 |
-| **Giá bán** | \$600 | \$600 | \$600 | \$600 | \$600 |
-| **Doanh thu** | \$1,200 | \$1,200 | \$1,200 | \$1,200 | \$1,200 |
-| **Tiền về tài khoản** | \$0 | \$0 | \$0 | **+\$2,400** | **+\$3,600** |
-| **Số dư tài khoản ngân hàng** | **-\$100** | **-\$200** | **-\$300** | **+\$2,000** | **+\$3,100** |
+| **Giá bán** | $600 | $600 | $600 | $600 | $600 |
+| **Doanh thu** | $1,200 | $1,200 | $1,200 | $1,200 | $1,200 |
+| **Tiền về tài khoản** | $0 | $0 | $0 | **+$2,400** | **+$3,600** |
+| **Số dư tài khoản ngân hàng** | **-$100** | **-$200** | **-$300** | **+$2,000** | **+$3,100** |
 
 > **Lưu ý:** Tôi tính toán có độ trễ vì phần lớn các cổng thanh toán/xử lý thẻ (payment processors) mất khoảng 72 giờ để giải ngân tiền về tài khoản ngân hàng của bạn. Do đó, bảng này sẽ phản ánh chính xác các con số dòng tiền thực tế.
 
@@ -1162,16 +1166,19 @@ Giờ thì chúng ta hãy cùng xử lý thử thách tiếp theo—xây dựng 
 
 Bí quyết cốt lõi để làm ra những mẫu quảng cáo triệu view đơn giản chỉ là thử nghiệm thật nhiều ý tưởng khác nhau. Bạn không cần phải quá sáng tạo thiên tài. Bạn cũng chẳng cần phải thuê một **agency** đắt cắt cổ nào cả. Tất cả chỉ là thử và sai (trial and error), đồng thời theo dõi sát sao các chỉ số (data) để mẫu quảng cáo tiếp theo chạy mượt hơn, hiệu quả hơn.
 
-Tôi hy vọng điều đó sẽ giúp bạn đỡ đau đầu hơn. Không có vị thần ma thuật nào tạo ra quảng cáo cả. Cũng chẳng có viên đạn bạc nào ở đây đâu. Đơn giản là liên tục thử nghiệm các mẫu quảng cáo, chọn ra những mẫu hiệu quả nhất, rồi lại tiếp tục thử nghiệm thêm. Khi chúng tôi chạy các chiến dịch thử nghiệm cho các phòng gym của mình, chúng tôi thường thử nghiệm hơn 150 mẫu quảng cáo để tìm ra 5 cú "home run" (những mẫu thắng đậm ở mọi thị trường) và khoảng 15 cú "triple" (những mẫu chiến thắng ở 2/3 thị trường). Tôi đã tự bỏ tiền túi khoảng 100,000 USD cho các quảng cáo tại hơn 100 thị trường để kiểm chứng xem cái gì đang thực sự hiệu quả. Chỉ khi đó, tôi mới trao những quảng cáo chiến thắng này cho các chủ phòng gym cấp cao nhất của chúng tôi (những người mà chúng tôi gọi là Gym Lords - Các Chúa tể Phòng gym).
+Tôi hy vọng điều đó sẽ giúp bạn đỡ đau đầu hơn. Không có vị thần ma thuật nào tạo ra quảng cáo cả. Cũng chẳng có viên đạn bạc nào ở đây đâu. Đơn giản là liên tục thử nghiệm các mẫu quảng cáo, chọn ra những mẫu hiệu quả nhất, rồi lại tiếp tục thử nghiệm thêm. Khi chúng tôi chạy các chiến dịch thử nghiệm cho các phòng gym của mình, chúng tôi thường thử nghiệm hơn 150 mẫu quảng cáo để tìm ra 5 cú “home run” (những mẫu thắng đậm ở mọi thị trường) và khoảng 15 cú “triple” (những mẫu chiến thắng ở 2/3 thị trường). Tôi đã tự bỏ tiền túi khoảng 100,000 USD cho các quảng cáo tại hơn 100 thị trường để kiểm chứng xem cái gì đang thực sự hiệu quả. Chỉ khi đó, tôi mới trao những quảng cáo chiến thắng này cho các chủ phòng gym cấp cao nhất của chúng tôi (những người mà chúng tôi gọi là Gym Lords - Các Chúa tể Phòng gym).
 
-Nhờ vậy, họ luôn đánh trúng những cú "home run". Họ in ra tiền. Họ trả tiền cho chúng tôi để không phải tự mò mẫm thử nghiệm nữa. Một mối quan hệ đôi bên cùng có lợi (Win-win).
+Nhờ vậy, họ luôn đánh trúng những cú “home run”. Họ in ra tiền. Họ trả tiền cho chúng tôi để không phải tự mò mẫm thử nghiệm nữa. Một mối quan hệ đôi bên cùng có lợi (Win-win).
 
-Nếu bạn đã từng cạn kiệt ý tưởng không biết nên sáng tạo nội dung gì cho các quảng cáo của mình để "hái ra tiền", thì bạn không cô đơn đâu. Tôi cũng phải mất một thời gian mới nắm bắt được nó đấy. Vậy nên, để tôi giúp bạn một tay.
+Nếu bạn đã từng cạn kiệt ý tưởng không biết nên sáng tạo nội dung gì cho các quảng cáo của mình để “hái ra tiền”, thì bạn không cô đơn đâu. Tôi cũng phải mất một thời gian mới nắm bắt được nó đấy. Vậy nên, để tôi giúp bạn một tay.
 
-Đây là thứ mà tôi gọi là **Bộ trộn tạo Lead (Lead-Gen Scrambler)**. Về cơ bản, bạn sẽ dành chút thời gian để nghĩ ra càng nhiều **headlines** (tiêu đề), hình ảnh, và "body copy" (nội dung chi tiết) càng tốt. Sau đó, bạn xáo trộn chúng lên để tạo ra những quảng cáo hoàn toàn mới mẻ.
+Đây là thứ mà tôi gọi là **Bộ trộn tạo Lead (Lead-Gen Scrambler)**. Về cơ bản, bạn sẽ dành chút thời gian để nghĩ ra càng nhiều **headlines** (tiêu đề), hình ảnh, và “body copy” (nội dung chi tiết) càng tốt. Sau đó, bạn xáo trộn chúng lên để tạo ra những quảng cáo hoàn toàn mới mẻ.
 
 **BỘ PHỐI TRỘN TẠO LEAD (LEAD GEN SCRAMBLER)**
-> *Không bao giờ phải lo cạn ý tưởng làm mới quảng cáo (Never struggle to make "fresh" ads again)*
+
+![](../assets/images/gym-launch/01-03-01.png)
+
+> *Không bao giờ phải lo cạn ý tưởng làm mới quảng cáo (Never struggle to make “fresh” ads again)*
 
 1. **TIÊU ĐỀ (HEADLINE)**
 - Thời lượng (Duration)
@@ -1187,7 +1194,7 @@ Nếu bạn đã từng cạn kiệt ý tưởng không biết nên sáng tạo 
 - **Lý do vì sao (Reason Why)**
 - **Lợi ích (Benefits)**
 - **Địa vị xã hội (Status)**
-- **"Để bạn có thể..." (So that you can...)**
+- **“Để bạn có thể...” (So that you can...)**
 - **Mô tả hành động, đừng chỉ kể suông (Describe, don't tell)**
 - **Sự khan hiếm (Scarcity)**
 - **Tính cấp bách (Urgency)**
@@ -1241,15 +1248,15 @@ Nếu bạn đã từng cạn kiệt ý tưởng không biết nên sáng tạo 
 └──────────────────────────────────────────────┘
 ```
 
-Hãy lấy "Tiêu đề 1" kết hợp với "Hình ảnh 8" và "Video 16" rồi đem đi thử nghiệm. Trộn lại lần nữa với "Tiêu đề 3", "Body Copy 2" và "Image 12". Càng có nhiều mảnh ghép, bạn càng có nhiều trò vui để xáo trộn chúng với nhau.
+Hãy lấy “Tiêu đề 1” kết hợp với “Hình ảnh 8” và “Video 16” rồi đem đi thử nghiệm. Trộn lại lần nữa với “Tiêu đề 3”, “Body Copy 2” và “Image 12”. Càng có nhiều mảnh ghép, bạn càng có nhiều trò vui để xáo trộn chúng với nhau.
 
-(Làm ơn đừng thấy quá tải ở đây nhé. Bạn có thể bắt đầu với số lượng ít và chỉ vài đoạn "body copy" khác nhau. Theo thời gian, bạn sẽ thu thập ngày càng nhiều mảnh ghép hiệu quả.)
+(Làm ơn đừng thấy quá tải ở đây nhé. Bạn có thể bắt đầu với số lượng ít và chỉ vài đoạn “body copy” khác nhau. Theo thời gian, bạn sẽ thu thập ngày càng nhiều mảnh ghép hiệu quả.)
 
-Sau đó, tôi chuyển tất cả những thứ này cho đội ngũ marketing của mình để làm ra các quảng cáo mới. Kỹ thuật này mang lại cho bạn gần như vô số biến thể. Thế nên, ngay cả trong bán kính địa lý nhỏ bé bảy dặm của bạn, bạn vẫn luôn có thể tạo ra những chiếc quảng cáo mới toanh có khả năng chuyển đổi cao. (Đó là bán kính mà chúng tôi nhận thấy là "điểm ngọt" tối ưu cho một phòng gym địa phương. Không có chi nhé.)
+Sau đó, tôi chuyển tất cả những thứ này cho đội ngũ marketing của mình để làm ra các quảng cáo mới. Kỹ thuật này mang lại cho bạn gần như vô số biến thể. Thế nên, ngay cả trong bán kính địa lý nhỏ bé bảy dặm của bạn, bạn vẫn luôn có thể tạo ra những chiếc quảng cáo mới toanh có khả năng chuyển đổi cao. (Đó là bán kính mà chúng tôi nhận thấy là “điểm ngọt” tối ưu cho một phòng gym địa phương. Không có chi nhé.)
 
-Đã có cả những cuốn sách được viết ra chỉ để bàn về từng thành phần của một quảng cáo. Những gì bạn thấy ở trên chính là các biến số. Mỗi gạch đầu dòng là một trong những "viên kim cương" có tỷ lệ chuyển đổi tốt nhất mà tôi đúc kết được cho từng hạng mục. Đây là tấm vé gian lận (cheat sheet) chắc thắng của tôi. Bất cứ khi nào bị kẹt ý tưởng hoặc cần một ý tưởng mới cho hình ảnh, video hay "body copy", tôi lại nhìn vào đây để nhắc nhở bản thân về những nguyên tắc cốt lõi.
+Đã có cả những cuốn sách được viết ra chỉ để bàn về từng thành phần của một quảng cáo. Những gì bạn thấy ở trên chính là các biến số. Mỗi gạch đầu dòng là một trong những “viên kim cương” có tỷ lệ chuyển đổi tốt nhất mà tôi đúc kết được cho từng hạng mục. Đây là tấm vé gian lận (cheat sheet) chắc thắng của tôi. Bất cứ khi nào bị kẹt ý tưởng hoặc cần một ý tưởng mới cho hình ảnh, video hay “body copy”, tôi lại nhìn vào đây để nhắc nhở bản thân về những nguyên tắc cốt lõi.
 
-Vì "body copy" có thể là một trong những phần khó nhằn nhất để làm cho đúng, hãy để tôi đào sâu hơn về chủ đề này. Dưới đây là mười hai điều răn về "body copy" mà tôi dùng để kiểm tra từng mẫu quảng cáo mà chúng tôi viết. Đây cũng là danh sách kiểm tra (checklist) mà tôi giao cho đội ngũ nội bộ của mình. Tôi không giấu giếm bất cứ điều gì ở đây cả.
+Vì “body copy” có thể là một trong những phần khó nhằn nhất để làm cho đúng, hãy để tôi đào sâu hơn về chủ đề này. Dưới đây là mười hai điều răn về “body copy” mà tôi dùng để kiểm tra từng mẫu quảng cáo mà chúng tôi viết. Đây cũng là danh sách kiểm tra (checklist) mà tôi giao cho đội ngũ nội bộ của mình. Tôi không giấu giếm bất cứ điều gì ở đây cả.
 
 **1. Headline phải đứng đầu.** Đây là phần được đọc nhiều nhất của một quảng cáo và nó phải thuyết phục được khách hàng tiềm năng cho phép bạn có thêm một phần nghìn giây chú ý nữa. Sự tò mò là vua. Khác biệt là lý tưởng. Và sự hấp dẫn (sexy) luôn phát huy tác dụng. Đừng bao giờ chạy một quảng cáo nào mà không có tiêu đề.
 
@@ -1257,13 +1264,13 @@ Vì "body copy" có thể là một trong những phần khó nhằn nhất đ�
 
 **3. Luôn gọi tên đối tượng bạn đang tìm kiếm** (và cả đối tượng bạn KHÔNG tìm kiếm—điều này thậm chí còn có sức mạnh lớn hơn việc gọi tên khách hàng mục tiêu).
 
-**4. Lý do tại sao (Reason why).** Luôn nói cho khách hàng tiềm năng biết TẠI SAO bạn đang chạy chương trình khuyến mãi. Từ "bởi vì" (because) là một trong những từ có sức ảnh hưởng mạnh mẽ nhất trong tiếng Anh. Hãy dùng nó. *Bởi vì nó mang lại hiệu quả.*
+**4. Lý do tại sao (Reason why).** Luôn nói cho khách hàng tiềm năng biết TẠI SAO bạn đang chạy chương trình khuyến mãi. Từ “bởi vì” (because) là một trong những từ có sức ảnh hưởng mạnh mẽ nhất trong tiếng Anh. Hãy dùng nó. *Bởi vì nó mang lại hiệu quả.*
 
 **5. Thừa nhận điểm yếu (Damaging admission).** Hãy luôn nhận lấy các khiếm khuyết của mình. Eminem đã nhận ra rằng nếu anh ta tự phơi bày mọi điểm xấu của bản thân, sẽ chẳng ai có thể bắt bẻ được anh ta nữa. Một cú đấm uy lực khác của chiến thuật này là nó khiến những tuyên bố theo sau trở nên đáng tin cậy hơn, vì bạn đang bắt đầu bằng sự thật. Nó cũng làm cho bạn trở nên *chân thực (authentic)*. Nếu bạn có thể làm điều này với một chút sự hài hước, bạn sẽ được cộng điểm thưởng.
 
-**6. Thể hiện, đừng kể (Show, don’t tell).** Thay vì nói "tạo ra nhiều doanh số hơn", tôi sẽ nói thế này: "Bạn sẽ ngạc nhiên đến ngỡ ngàng khi nghe khách hàng đọc số thẻ tín dụng của họ cho bạn qua điện thoại chỉ sau khi đọc xong hai câu thần chú. Cảm giác đó giống như đi nhận đơn đặt hàng vậy." Hãy chú ý đến phần mô tả và cảm xúc trong đó.
+**6. Thể hiện, đừng kể (Show, don’t tell).** Thay vì nói “tạo ra nhiều doanh số hơn”, tôi sẽ nói thế này: “Bạn sẽ ngạc nhiên đến ngỡ ngàng khi nghe khách hàng đọc số thẻ tín dụng của họ cho bạn qua điện thoại chỉ sau khi đọc xong hai câu thần chú. Cảm giác đó giống như đi nhận đơn đặt hàng vậy.” Hãy chú ý đến phần mô tả và cảm xúc trong đó.
 
-**7. Gắn lợi ích với địa vị (status) bất cứ khi nào có thể.** Rất nhiều người nói về việc "tập trung vào lợi ích thay vì tính năng", điều đó hoàn toàn đúng. Nhưng tôi thích đẩy nó tiến thêm một bước nữa. "Một cuốn sách dạy nấu ăn nhanh và dễ đến mức tất cả bạn bè của bạn sẽ phải trầm trồ tự hỏi làm sao mà bạn vừa giữ được vóc dáng cân đối VÀ vừa có thời gian nấu ăn cho gia đình mỗi tối."
+**7. Gắn lợi ích với địa vị (status) bất cứ khi nào có thể.** Rất nhiều người nói về việc “tập trung vào lợi ích thay vì tính năng”, điều đó hoàn toàn đúng. Nhưng tôi thích đẩy nó tiến thêm một bước nữa. “Một cuốn sách dạy nấu ăn nhanh và dễ đến mức tất cả bạn bè của bạn sẽ phải trầm trồ tự hỏi làm sao mà bạn vừa giữ được vóc dáng cân đối VÀ vừa có thời gian nấu ăn cho gia đình mỗi tối.”
 
 **8. Sử dụng sự khẩn cấp (urgency) và sự khan hiếm (scarcity) bất cứ khi nào có thể.** Và hãy làm cho nó mang tính xác thực. Nó thực sự sẽ mang lại cho bạn nhiều tiền hơn.
 
@@ -1271,11 +1278,11 @@ Vì "body copy" có thể là một trong những phần khó nhằn nhất đ�
 
 **10. P.S. = Câu quyền lực (power sentence).** **Headline** và phần P.S. là những phần được đọc nhiều nhất trong bất kỳ quảng cáo nào. Luôn phải có chúng. Và luôn đảm bảo rằng chúng phải thật mạnh mẽ.
 
-**11. Các bước tiếp theo rõ ràng.** Hãy làm cho nó. Đơn giản. Một. cách. ngu. ngốc. "Nếu bạn muốn X, hãy bấm vào nút này. Ở trang tiếp theo, hãy điền thông tin của bạn. Sau đó chọn một khung giờ thuận tiện để bạn đến mà chắc chắn bạn sẽ không bỏ lỡ." Bước 1. Bước 2. Bước 3. Họ sẽ không phải đoán mò. Khi viết ra, nghe có vẻ hơi ngớ ngẩn đấy. Nhưng nó SẼ giúp bạn kiếm được nhiều tiền hơn.
+**11. Các bước tiếp theo rõ ràng.** Hãy làm cho nó. Đơn giản. Một. cách. ngu. ngốc. “Nếu bạn muốn X, hãy bấm vào nút này. Ở trang tiếp theo, hãy điền thông tin của bạn. Sau đó chọn một khung giờ thuận tiện để bạn đến mà chắc chắn bạn sẽ không bỏ lỡ.” Bước 1. Bước 2. Bước 3. Họ sẽ không phải đoán mò. Khi viết ra, nghe có vẻ hơi ngớ ngẩn đấy. Nhưng nó SẼ giúp bạn kiếm được nhiều tiền hơn.
 
-**12. Trình độ lớp ba.** Phần lớn "body copy" không chuyển đổi được là vì người ta phải khựng lại để suy nghĩ mới hiểu được. Các câu văn quá phức tạp hoặc dùng từ ngữ quá hoa mỹ. Bạn không đang viết luận văn đại học. Bạn đang viết một quảng cáo chỉ có vài phần nghìn giây để thu hút sự chú ý của ai đó. Hãy làm cho quá trình đó ít ma sát nhất có thể. `Hoa mỹ = ma sát`. `Đơn giản = chốt đơn`. Tôi đưa mọi quảng cáo của mình qua một công cụ đo cấp độ đọc miễn phí và liên tục biên tập lại phần "body copy" cho đến khi nó đạt mức đọc hiểu từ lớp ba trở xuống.
+**12. Trình độ lớp ba.** Phần lớn “body copy” không chuyển đổi được là vì người ta phải khựng lại để suy nghĩ mới hiểu được. Các câu văn quá phức tạp hoặc dùng từ ngữ quá hoa mỹ. Bạn không đang viết luận văn đại học. Bạn đang viết một quảng cáo chỉ có vài phần nghìn giây để thu hút sự chú ý của ai đó. Hãy làm cho quá trình đó ít ma sát nhất có thể. `Hoa mỹ = ma sát`. `Đơn giản = chốt đơn`. Tôi đưa mọi quảng cáo của mình qua một công cụ đo cấp độ đọc miễn phí và liên tục biên tập lại phần “body copy” cho đến khi nó đạt mức đọc hiểu từ lớp ba trở xuống.
 
-Hy vọng tôi vừa giúp bạn tiết kiệm hàng ngàn đô la cho các khóa học **copywriting** (_viết quảng cáo_). Đó là mười hai "viên kim cương" đắt giá nhất để viết nên những mẫu "body copy" tuyệt đỉnh.
+Hy vọng tôi vừa giúp bạn tiết kiệm hàng ngàn đô la cho các khóa học **copywriting** (_viết quảng cáo_). Đó là mười hai “viên kim cương” đắt giá nhất để viết nên những mẫu “body copy” tuyệt đỉnh.
 
 Swipe (Sao chép/Tham khảo). Deploy (Triển khai). Enjoy (Tận hưởng thành quả).
 
@@ -1289,14 +1296,14 @@ Có hai thử thách lớn ở bước này: _Khiến KHTN đặt lịch hẹn v
 
 Cách dễ nhất để khách hàng đặt lịch hẹn là tích hợp ngay một ứng dụng lịch biểu tự động (calendar app) vào trang cảm ơn (thank-you page) của bạn. (Nghe thì đỉnh chóp thật đấy, nhưng thú thực là tôi đã không làm điều này trong suốt 5 năm đầu khởi nghiệp. Thật là quê độ).
 
-Khoảng 70% những người truy cập trang cảm ơn của bạn sẽ tiến hành đặt lịch nếu được trao sẵn lựa chọn này—một con số khá ấn tượng. Tuy nhiên, bạn vẫn phải làm nhiều hơn thế để đảm bảo họ thực sự xuất hiện. Hãy nhớ rằng, những khách hàng này có thể đã click vào ứng dụng đặt lịch hoặc nút *"Vâng, tôi muốn tham gia"* trong một phút bốc đồng. Ngay khoảnh khắc đó, họ cảm thấy bản thân đã sẵn sàng để tạo ra một bước ngoặt lớn trong đời. Nhưng chỉ một phút sau, rất có thể họ đã quên sạch sành sanh mọi chuyện. Chìa khóa ở đây là phải kéo họ đến cơ sở của bạn thật nhanh, trước khi họ kịp chùn bước hay tụt hứng.
+Khoảng 70% những người truy cập trang cảm ơn của bạn sẽ tiến hành đặt lịch nếu được trao sẵn lựa chọn này—một con số khá ấn tượng. Tuy nhiên, bạn vẫn phải làm nhiều hơn thế để đảm bảo họ thực sự xuất hiện. Hãy nhớ rằng, những khách hàng này có thể đã click vào ứng dụng đặt lịch hoặc nút *“Vâng, tôi muốn tham gia”* trong một phút bốc đồng. Ngay khoảnh khắc đó, họ cảm thấy bản thân đã sẵn sàng để tạo ra một bước ngoặt lớn trong đời. Nhưng chỉ một phút sau, rất có thể họ đã quên sạch sành sanh mọi chuyện. Chìa khóa ở đây là phải kéo họ đến cơ sở của bạn thật nhanh, trước khi họ kịp chùn bước hay tụt hứng.
 
 ##### **Các Phương Thức Đặt Lịch Tối Ưu**
 
-**Chỉ cho phép đặt lịch trong ngày hoặc ngày hôm sau.** Tôi có thể huyên thuyên mãi về vấn đề này, nhưng việc không chốt lịch ngay trong ngày hoặc ngày mai là một canh bạc vô cùng rủi ro. Khách hàng chỉ nên được phép đặt lịch cách đó từ 3 ngày trở lên trong những trường hợp cực kỳ bất đắc dĩ. Tại sao ư? Bởi vì tỷ lệ có mặt sẽ sụt giảm thê thảm sau khoảng thời gian đó. Và một khi khách đã "bỏ bom", bạn sẽ phải vượt qua ba vòng địa ngục sau mới mong biến họ thành khách hàng thực sự:
+**Chỉ cho phép đặt lịch trong ngày hoặc ngày hôm sau.** Tôi có thể huyên thuyên mãi về vấn đề này, nhưng việc không chốt lịch ngay trong ngày hoặc ngày mai là một canh bạc vô cùng rủi ro. Khách hàng chỉ nên được phép đặt lịch cách đó từ 3 ngày trở lên trong những trường hợp cực kỳ bất đắc dĩ. Tại sao ư? Bởi vì tỷ lệ có mặt sẽ sụt giảm thê thảm sau khoảng thời gian đó. Và một khi khách đã “bỏ bom”, bạn sẽ phải vượt qua ba vòng địa ngục sau mới mong biến họ thành khách hàng thực sự:
 
 1. Họ phải chủ động đặt lịch hẹn lại.
-2. Họ phải xuất hiện sau cú "bùng kèo" đầu tiên.
+2. Họ phải xuất hiện sau cú “bùng kèo” đầu tiên.
 3. Họ phải móc ví mua hàng.
 
 Đó là một tá chướng ngại vật mà bạn phải dắt mũi họ vượt qua. Thế nên, hãy cố gắng tối đa hóa ngay ở lần đặt lịch đầu tiên để kéo càng nhiều người đến và chốt sale càng tốt. Hãy vẽ một đường thẳng đến nút thanh toán.
@@ -1305,19 +1312,19 @@ Nếu ai đó đôi co với bạn về chuyện này, hãy nhắc họ nhớ r�
 
 Dưới đây là một kịch bản mẫu:
 
-&emsp;Bạn: *"Khi nào thì anh/chị dự định bắt đầu tập luyện?"*  
-&emsp;Tracy: *"Sau giờ làm."*  
+&emsp;Bạn: *“Khi nào thì anh/chị dự định bắt đầu tập luyện?”*  
+&emsp;Tracy: *“Sau giờ làm.”*  
 
-&emsp;Bạn: *"Ngày mai mấy giờ chị tan làm?"*  
-&emsp;Tracy: *"Năm giờ."*  
+&emsp;Bạn: *“Ngày mai mấy giờ chị tan làm?”*  
+&emsp;Tracy: *“Năm giờ.”*  
 
-&emsp;Bạn: *"Tuyệt vời. Lịch của tôi và cả Mark đều kín mít trong hai tuần tới, nhưng xui rủi thế nào anh ấy lại vừa có một slot trống phút chót vào ngày mai (mà ngàn năm mới có một lần đấy nhé). Chị có muốn chớp lấy suất 5 giờ rưỡi ngay sau giờ làm vào ngày mai luôn không?"*  
-&emsp;Tracy: *"Ừ, được đấy."*  
+&emsp;Bạn: *“Tuyệt vời. Lịch của tôi và cả Mark đều kín mít trong hai tuần tới, nhưng xui rủi thế nào anh ấy lại vừa có một slot trống phút chót vào ngày mai (mà ngàn năm mới có một lần đấy nhé). Chị có muốn chớp lấy suất 5 giờ rưỡi ngay sau giờ làm vào ngày mai luôn không?”*  
+&emsp;Tracy: *“Ừ, được đấy.”*  
 
-&emsp;Bạn: *"Ok, đây có phải là số di động của chị không?"*  
-&emsp;Tracy: *"Đúng rồi."*  
+&emsp;Bạn: *“Ok, đây có phải là số di động của chị không?”*  
+&emsp;Tracy: *“Đúng rồi.”*  
 
-&emsp;Bạn: *"Xịn. Tôi sẽ bắn ngay cho chị một tin nhắn kèm địa chỉ và mọi thông tin chi tiết. Gặp chị sớm nhé, Tracy."* *Cạch*.  
+&emsp;Bạn: *“Xịn. Tôi sẽ bắn ngay cho chị một tin nhắn kèm địa chỉ và mọi thông tin chi tiết. Gặp chị sớm nhé, Tracy.”* *Cạch*.  
 
 Sau đó, hãy gửi tin nhắn đi. Kịch bản này cũng chính là bí quyết giúp bạn cúp điện thoại nhanh gọn để chuyển sang KHTN tiếp theo.
 
@@ -1329,41 +1336,41 @@ Nhiều tuần trăng trước, chúng tôi từng duy trì một đội ngũ sa
 
 Những nhân viên sale lúc này đã thấm nhuần sự cấp bách—họ muốn một tấm séc hoa hồng béo bở hơn cho chu kỳ đó. Thế nên TÔNG GIỌNG của họ đã thay đổi. Họ nói chuyện với khách hàng với một sắc thái khác. Họ chốt sale nhanh hơn. Tính khan hiếm và tính cấp bách lúc này đã trở thành SỰ THẬT HIỆN HỮU. Và kết quả là… TỶ LỆ XUẤT HIỆN CỦA KHÁCH HÀNG TĂNG GẤP ĐÔI.
 
-Thế nào cũng sẽ có một chủ phòng gym nhảy vào nói với tôi rằng: *"Anh đang áp dụng tính khan hiếm đây chứ, anh bảo với họ là số chỗ còn lại đếm trên đầu ngón tay cơ mà, nhưng sao chẳng ăn thua gì cả?"* Vấn đề nằm ở chỗ này: bộ não con người tinh ranh lắm, nó rất thính nhạy để phát hiện ra đâu là văn vở nhảm nhí (BS). Do đó, chính bản thân bạn cũng phải *thực sự tin* rằng tính cấp bách và sự khan hiếm đó là thật.
+Thế nào cũng sẽ có một chủ phòng gym nhảy vào nói với tôi rằng: *“Anh đang áp dụng tính khan hiếm đây chứ, anh bảo với họ là số chỗ còn lại đếm trên đầu ngón tay cơ mà, nhưng sao chẳng ăn thua gì cả?”* Vấn đề nằm ở chỗ này: bộ não con người tinh ranh lắm, nó rất thính nhạy để phát hiện ra đâu là văn vở nhảm nhí (BS). Do đó, chính bản thân bạn cũng phải *thực sự tin* rằng tính cấp bách và sự khan hiếm đó là thật.
 
 Đây là lý do tại sao tôi tin điều đó: nếu khách hàng không bước chân được đến phòng gym, chúng tôi gần như bó tay trong việc giúp đỡ họ. Thế nên, thực tế phũ phàng là nếu người đó bỏ lỡ buổi hẹn, thì đó rất có thể là cơ hội cuối cùng để họ giữ được suất tập. Bởi vì xác suất họ chịu đặt lịch lại, xuất hiện và chốt mua hàng chỉ vỏn vẹn tầm 10%. Đó là lý do chúng tôi huy động mọi thứ có trong tay để lùa họ đến đúng hẹn ngay trong lần đặt lịch đầu tiên.
 
-Cách tốt nhất để triệt tiêu tư tưởng phá lịch hẹn của khách hàng chính là áp dụng một chính sách cứng rắn: **Tuyệt đối không đổi lịch.** Đa số các chủ phòng gym đều thấy ngượng miệng khi làm thế này, nhưng nó đơn giản chỉ là nói thế này: *"Chúng tôi không nhận đổi lịch vì lịch hẹn đã kín mít từ trên xuống dưới rồi. Và chúng tôi chỉ làm việc với những người thực sự nghiêm túc và giữ chữ tín."*
+Cách tốt nhất để triệt tiêu tư tưởng phá lịch hẹn của khách hàng chính là áp dụng một chính sách cứng rắn: **Tuyệt đối không đổi lịch.** Đa số các chủ phòng gym đều thấy ngượng miệng khi làm thế này, nhưng nó đơn giản chỉ là nói thế này: *“Chúng tôi không nhận đổi lịch vì lịch hẹn đã kín mít từ trên xuống dưới rồi. Và chúng tôi chỉ làm việc với những người thực sự nghiêm túc và giữ chữ tín.”*
 
 Điều này dẫn tôi đến một kỹ thuật nhỏ tiếp theo: **Đòn bẩy cam kết danh dự (Integrity Tie-Down)**.
 
 Kịch bản diễn ra như sau:
 
-*"Anh/chị có tự nhận mình là một người có lòng tự trọng và sống có nguyên tắc không?"*  
-*"Đương nhiên rồi."*  
+*“Anh/chị có tự nhận mình là một người có lòng tự trọng và sống có nguyên tắc không?”*  
+*“Đương nhiên rồi.”*  
 
-*"Tuyệt vời. Bởi vì chúng tôi chỉ làm ăn với những ai có cùng hệ giá trị với mình; một khi chúng tôi đã hứa có mặt ở đâu, nghĩa là chúng tôi sẽ làm tới cùng. Vậy anh/chị có phải là tuýp người luôn giữ đúng mọi cam kết của bản thân không?"*  
-*"Có chứ."*  
+*“Tuyệt vời. Bởi vì chúng tôi chỉ làm ăn với những ai có cùng hệ giá trị với mình; một khi chúng tôi đã hứa có mặt ở đâu, nghĩa là chúng tôi sẽ làm tới cùng. Vậy anh/chị có phải là tuýp người luôn giữ đúng mọi cam kết của bản thân không?”*  
+*“Có chứ.”*  
 
-*"Quá chuẩn. Chúng tôi sẽ gửi cho anh/chị đúng ba tin nhắn nhắc nhở từ giờ cho đến lúc đó, như một phần trách nhiệm để giúp anh/chị hoàn thành trọn vẹn cam kết của mình. Rất mong được gặp anh/chị. Đây có phải là số di động của anh/chị không?"*  
+*“Quá chuẩn. Chúng tôi sẽ gửi cho anh/chị đúng ba tin nhắn nhắc nhở từ giờ cho đến lúc đó, như một phần trách nhiệm để giúp anh/chị hoàn thành trọn vẹn cam kết của mình. Rất mong được gặp anh/chị. Đây có phải là số di động của anh/chị không?”*  
 
 Và phần còn lại thì bạn đã biết rồi đấy.
 
-Chẳng ai thích làm những việc đi ngược lại với hình ảnh tích cực mà họ gán cho bản thân cả. Đây là một kỹ thuật tâm lý học được gọi là "gắn nhãn" (labeling). Bản chất của nó là bạn gán cho ai đó một phẩm chất tốt đẹp, khiến họ phải gật đầu thừa nhận nó, sau đó dẫn dắt họ thực hiện hành động mong muốn vốn đồng điệu với phẩm chất đó. Khi bạn làm vậy, phần lớn mọi người sẽ thực hiện hành động đó để củng cố lại niềm tin của họ về chính mình. Nhờ vậy, khi đến phòng gym, họ sẽ thể hiện cái phẩm chất tốt đẹp là "một người giữ chữ tín" thay vì đến chỉ vì họ trót đặt một cái lịch hẹn bâng quơ.
+Chẳng ai thích làm những việc đi ngược lại với hình ảnh tích cực mà họ gán cho bản thân cả. Đây là một kỹ thuật tâm lý học được gọi là “gắn nhãn” (labeling). Bản chất của nó là bạn gán cho ai đó một phẩm chất tốt đẹp, khiến họ phải gật đầu thừa nhận nó, sau đó dẫn dắt họ thực hiện hành động mong muốn vốn đồng điệu với phẩm chất đó. Khi bạn làm vậy, phần lớn mọi người sẽ thực hiện hành động đó để củng cố lại niềm tin của họ về chính mình. Nhờ vậy, khi đến phòng gym, họ sẽ thể hiện cái phẩm chất tốt đẹp là “một người giữ chữ tín” thay vì đến chỉ vì họ trót đặt một cái lịch hẹn bâng quơ.
 
 **Số Lần Tương Tác (Number Of Outreach Attempts):** Số lần bạn liên hệ với khách hàng tiềm năng có mối tương quan trực tiếp với số lượng người thực sự bước chân qua cánh cửa phòng gym của bạn.
 
 Nghe thì có vẻ đơn giản, nhưng đây là một định luật bất biến trong giới sale. Bạn càng cố gắng liên hệ với một khách hàng, thì khách hàng càng có xu hướng chốt lịch, tin rằng việc này quan trọng và sẽ xách mông đến buổi hẹn.
 
-Nhiều chủ phòng gym hay ngại ngùng, sợ làm phiền người khác hoặc cứ ôm khư khư quan điểm: *"Tôi chỉ muốn phục vụ những người không cần phải nhắc nhở, vì việc tập luyện vốn dĩ là quan trọng với họ rồi."* Nghe ngây thơ hết sức. Bởi vì chẳng ai biết ai đang gọi cho đến khi họ nhấc máy lên và trò chuyện với bạn, lúc đó bạn hoàn toàn có thể bồi thêm câu thế này: *"Tôi hiểu mà. Ngay từ TRƯỚC khi là khách hàng mà tôi đã bám riết anh/chị thế này rồi, thì cứ tưởng tượng xem tôi sẽ cuồng nhiệt cỡ nào để đảm bảo anh/chị sẽ có mặt ở phòng tập nhé."* Và chừng đó là quá đủ để chốt hạ vấn đề.
+Nhiều chủ phòng gym hay ngại ngùng, sợ làm phiền người khác hoặc cứ ôm khư khư quan điểm: *“Tôi chỉ muốn phục vụ những người không cần phải nhắc nhở, vì việc tập luyện vốn dĩ là quan trọng với họ rồi.”* Nghe ngây thơ hết sức. Bởi vì chẳng ai biết ai đang gọi cho đến khi họ nhấc máy lên và trò chuyện với bạn, lúc đó bạn hoàn toàn có thể bồi thêm câu thế này: *“Tôi hiểu mà. Ngay từ TRƯỚC khi là khách hàng mà tôi đã bám riết anh/chị thế này rồi, thì cứ tưởng tượng xem tôi sẽ cuồng nhiệt cỡ nào để đảm bảo anh/chị sẽ có mặt ở phòng tập nhé.”* Và chừng đó là quá đủ để chốt hạ vấn đề.
 
 Hãy ngẫm mà xem: nếu đến con cái mà đôi khi bố mẹ còn bỏ quên ở nhà trẻ, thì việc họ quên béng mất lịch hẹn với bạn là chuyện quá đỗi bình thường. Đừng có mà tự ái hay chảnh chọe mà không dám gửi nhiều tin nhắn nhắc nhở.
 
 Tôi khuyến nghị thực hiện 15 lần tiếp cận (**outreach**) trong 3 ngày đầu tiên (kết hợp nhắn tin, gọi điện và email) để liên lạc với khách hàng. Ngay khi họ đặt lịch hẹn, hãy gửi ít nhất một lời nhắc mỗi ngày cho đến tận ngày hẹn. 
 
-Điều này sẽ tạo ấn tượng mạnh với họ: *"Phòng tập của Joe chắc phải huấn luyện đỉnh lắm—nhìn cách họ chăm sóc khách hàng kìa."* 
+Điều này sẽ tạo ấn tượng mạnh với họ: *“Phòng tập của Joe chắc phải huấn luyện đỉnh lắm—nhìn cách họ chăm sóc khách hàng kìa.”* 
 
-**Vào Ngày Hẹn:** Bạn nên gửi hai tin nhắn. Tin nhắn đầu tiên là một đoạn video cá nhân hóa vào buổi sáng (tôi sẽ hướng dẫn chi tiết bên dưới). Tin nhắn thứ hai là một bức ảnh bạn đang làm mặt ngộ nghĩnh, tay chỉ vào mặt tiền phòng tập kèm theo một cột mốc dễ nhận diện như *"Đối diện cửa hàng 7-Eleven trên đường số 8"* nhằm củng cố hình ảnh rằng bạn là những con người thân thiện và thực tế. 
+**Vào Ngày Hẹn:** Bạn nên gửi hai tin nhắn. Tin nhắn đầu tiên là một đoạn video cá nhân hóa vào buổi sáng (tôi sẽ hướng dẫn chi tiết bên dưới). Tin nhắn thứ hai là một bức ảnh bạn đang làm mặt ngộ nghĩnh, tay chỉ vào mặt tiền phòng tập kèm theo một cột mốc dễ nhận diện như *“Đối diện cửa hàng 7-Eleven trên đường số 8”* nhằm củng cố hình ảnh rằng bạn là những con người thân thiện và thực tế. 
 
 **Tin Nhắn Dạng Video (Video Texts):** Tôi học chiến lược này từ Grant Cardone. Một nhân viên sales của ông ấy từng gửi cho tôi một đoạn video ngắn trong đó CẬY ẤY GỌI ĐÚNG TÊN TÔI. Tôi thấy chiêu này quá đỉnh nên đã áp dụng ngay lập tức và chứng kiến tỷ lệ khách đến phòng (show rate) tăng vọt. Một video đơn giản dài 15–20 giây gửi cho khách tiềm năng vào sáng ngày hẹn sẽ tạo ra những kỳ tích. 
 
@@ -1381,9 +1388,9 @@ Vẫn còn rất nhiều điều nữa—và tôi thực sự đau lòng khi ph�
 
 #### **Khiến Họ Móc Túi Trao Tiền Cho Bạn (Get Them To Give You Money)** 
 
-Ban đầu tôi đặt một cái tên rất kêu cho phần này: *"Cách Móc Tiền Từ Những Kẻ Lạ Hoắc Chưa Từng Gặp Mặt… Và Khiến Họ Thích Điều Đó"*, nhưng cuối cùng tôi quyết định chọn một cái tên nhẹ nhàng hơn. 
+Ban đầu tôi đặt một cái tên rất kêu cho phần này: *“Cách Móc Tiền Từ Những Kẻ Lạ Hoắc Chưa Từng Gặp Mặt… Và Khiến Họ Thích Điều Đó”*, nhưng cuối cùng tôi quyết định chọn một cái tên nhẹ nhàng hơn. 
 
-Tuy nhiên, đừng có ảo tưởng, ở giai đoạn đầu, bạn buộc phải lấy tiền từ những người lạ hoắc chẳng biết bạn là ai. Lại một lần nữa, điều này khiến việc bán hàng có vẻ vô cảm. Nhưng xin hãy thay đổi tư duy về vấn đề này, bởi nếu không, chẳng ai thèm đưa tiền cho bạn đâu. Bạn phải thuyết phục họ (đó là lý do có từ "móc/lấy"), và tôi cũng tin rằng mọi người thường chú ý nhiều hơn đến những tiêu đề mạnh mẽ, thế nên là vậy đấy. 
+Tuy nhiên, đừng có ảo tưởng, ở giai đoạn đầu, bạn buộc phải lấy tiền từ những người lạ hoắc chẳng biết bạn là ai. Lại một lần nữa, điều này khiến việc bán hàng có vẻ vô cảm. Nhưng xin hãy thay đổi tư duy về vấn đề này, bởi nếu không, chẳng ai thèm đưa tiền cho bạn đâu. Bạn phải thuyết phục họ (đó là lý do có từ “móc/lấy”), và tôi cũng tin rằng mọi người thường chú ý nhiều hơn đến những tiêu đề mạnh mẽ, thế nên là vậy đấy. 
 
 Cuối cùng thì, bán hàng chính là phục vụ. Và bạn phải thực sự tin vào điều đó. 
 
@@ -1397,17 +1404,17 @@ Về bản chất, bán hàng chỉ xoay quanh ba sự chuyển dịch (transfer
 
 3. Sự chuyển dịch sự xác tín rằng khách hàng có thể vượt qua mọi nghịch cảnh (tất cả những lý do mà họ tự bịa ra để ngăn bản thân đưa ra quyết định thay đổi) 
 
-Nếu không truyền tải được ba yếu tố này, bạn sẽ chẳng thể giúp được ai cả. Dưới đây là một số cách để đập tan sự kháng cự thay đổi của khách hàng. Đây không phải là lý thuyết suông. Chúng được đúc kết từ hơn 4.000 ca chốt sale **1-on-1**. Vâng… đúng vậy, 4.000 ca. Tôi đã tự mình gánh vác khâu bán hàng cho tất cả các cơ sở trong một khoảng thời gian dài, đơn giản vì tôi là một kẻ cứng đầu và tôi thích bán hàng. Và tôi thích bán hàng vì tôi làm giỏi việc đó. Tôi làm giỏi vì tôi đã làm nó tới 4.000 lần. 
+Nếu không truyền tải được ba yếu tố này, bạn sẽ chẳng thể giúp được ai cả. Dưới đây là một số cách để đập tan sự kháng cự thay đổi của khách hàng. Đây không phải là lý thuyết suông. Chúng được đúc kết từ hơn 4,000 ca chốt sale **1-on-1**. Vâng… đúng vậy, 4,000 ca. Tôi đã tự mình gánh vác khâu bán hàng cho tất cả các cơ sở trong một khoảng thời gian dài, đơn giản vì tôi là một kẻ cứng đầu và tôi thích bán hàng. Và tôi thích bán hàng vì tôi làm giỏi việc đó. Tôi làm giỏi vì tôi đã làm nó tới 4,000 lần. 
 
-#### **Vấn Đề: "Thẻ Hội Viên Giá Bao Nhiêu?"** 
+#### **Vấn Đề: “Thẻ Hội Viên Giá Bao Nhiêu?”** 
 
 Kể nhanh cho bạn nghe một câu chuyện… 
 
-Bạn tôi, Josh Price, là một trong những khách hàng đầu tiên của tôi. (Tôi hay trêu cậu ấy vì cậu ấy là một trong những người tốt tính và khiêm tốn nhất quả đất, và cậu ấy không bao giờ để bụng khi tôi bông đùa vài câu). Vài năm trước, tôi có sang hỗ trợ Josh làm sales cho phòng tập của cậu ấy. Hôm đó, tôi đang tư vấn cho một khách tiềm năng—người đã phản hồi lại các chiến dịch quảng cáo mà chúng tôi đang chạy—và tôi đã đi được nửa chặng đường của buổi tư vấn. Tôi đang hừng hực khí thế—ở vào thời điểm không thể bỏ dở hay nhường cho người khác—thì đột nhiên có một vị khách bước cửa bước vào. 
+Bạn tôi, Josh Price, là một trong những khách hàng đầu tiên của tôi. (Tôi hay trêu cậu ấy vì cậu ấy là một trong những người tốt tính và khiêm tốn nhất quả đất, và cậu ấy không bao giờ để bụng khi tôi bông đùa vài câu). Vài năm trước, tôi có sang hỗ trợ Josh làm sales cho phòng tập của cậu ấy. Hôm đó, tôi đang tư vấn cho một khách tiềm năng—người đã phản hồi lại các chiến dịch quảng cáo mà chúng tôi đang chạy—và tôi đã đi được nửa chặng đường của buổi tư vấn. Tôi đang hừng hực khí thế—ở vào thời điểm không thể bỏ dở hay nhường cho người khác—thì đột nhiên có một vị khách mở cửa bước vào. 
 
 Nghe điên rồ đúng không? Một khách vãng lai (**walk-in**). Hiếm như động vật quý hiếm. 
 
-Josh lập tức dừng việc đang làm lại và chào đón "kỳ lân" này. 
+Josh lập tức dừng việc đang làm lại và chào đón “kỳ lân” này. 
 
 Khách vãng lai: Tôi mới chuyển đến khu vực này, tôi muốn tìm hiểu về các gói hội viên và bảng giá bên mình. 
 
@@ -1421,21 +1428,21 @@ Anh chàng kia nhìn lướt qua tấm kẹp giấy rồi đảo mắt ngắm ng
 
 _RẦM_ 
 
-Đây là một ví dụ cực đoan, nhưng nó vẫn diễn ra cơm bữa mỗi ngày. Nhiều chủ phòng tập thường than thở: *"Tôi ghét bán hàng"* hoặc *"Tôi không muốn gây áp lực cho người khác"* hay đại loại thế. Nhưng thực tế là, chúng ta ai cũng ghét những thứ mình làm dở, bởi chẳng ai thích cảm giác thất bại cả. Thế nhưng thất bại, đặc biệt trong bán hàng, là một phần của cuộc chơi. 
+Đây là một ví dụ cực đoan, nhưng nó vẫn diễn ra cơm bữa mỗi ngày. Nhiều chủ phòng tập thường than thở: *“Tôi ghét bán hàng”* hoặc *“Tôi không muốn gây áp lực cho người khác”* hay đại loại thế. Nhưng thực tế là, chúng ta ai cũng ghét những thứ mình làm dở, bởi chẳng ai thích cảm giác thất bại cả. Thế nhưng thất bại, đặc biệt trong bán hàng, là một phần của cuộc chơi. 
 
 Bạn bắt buộc phải học cách bán hàng để có thể giúp đỡ mọi người. Và bạn phải chấp nhận làm gà mờ trước khi trở thành chuyên gia. 
 
 Tôi chẳng thể kể tên nổi một ai cực kỳ xuất sắc trong lĩnh vực sales mà lại đi ghét nó cả. 
 
-Tất cả những gì bạn cần làm là mài giũa kỹ năng "cận chiến" trong bán hàng của mình và sẵn sàng ăn hành vài cú đấm trong những hiệp đầu tiên. Không sao cả. Bạn cứng cỏi mà. Bạn chịu được hết. 
+Tất cả những gì bạn cần làm là mài giũa kỹ năng “cận chiến” trong bán hàng của mình và sẵn sàng ăn hành vài cú đấm trong những hiệp đầu tiên. Không sao cả. Bạn cứng cỏi mà. Bạn chịu được hết. 
 
 Giống như bao kỹ năng khác, việc bạn thấy khó chỉ là do thiếu luyện tập chứ không phải do không có năng khiếu. Một khi đã nắm vững kỹ năng này, rất có thể bạn sẽ bắt đầu thấy thích thú và làm ngày càng tốt hơn. 
 
 Và một bộ khung sales vững chắc sẽ giúp bạn tiến bộ thần tốc.
 
-> **Mẹo chuyên gia (Pro Tip):** Lý do bạn luôn cảm thấy ai cũng chê quá đắt đỏ hoặc ai cũng than "cháy túi" là vì khi họ hỏi về **GIÁ**, bạn trả lời ngay bằng một con số cụ thể.
+> **Mẹo chuyên gia (Pro Tip):** Lý do bạn luôn cảm thấy ai cũng chê quá đắt đỏ hoặc ai cũng than “cháy túi” là vì khi họ hỏi về **GIÁ**, bạn trả lời ngay bằng một con số cụ thể.
 >
-> Câu trả lời thực sự cho câu hỏi: *"Tham gia phòng tập của anh/chị tốn bao nhiêu tiền?"* phải là: *"Còn tùy thuộc vào mục tiêu của anh/chị."* Cách này giúp định hình bối cảnh giá trị, để bạn có thể thực sự bán hàng ở một phân khúc cao cấp (premium-priced). Đó cũng chính là mục tiêu của một **Irresistible Offer** (Sản phẩm cốt lõi) không thể chối từ, phải không nào?
+> Câu trả lời thực sự cho câu hỏi: *“Tham gia phòng tập của anh/chị tốn bao nhiêu tiền?”* phải là: *“Còn tùy thuộc vào mục tiêu của anh/chị.”* Cách này giúp định hình bối cảnh giá trị, để bạn có thể thực sự bán hàng ở một phân khúc cao cấp (premium-priced). Đó cũng chính là mục tiêu của một **Irresistible Offer** (Sản phẩm cốt lõi) không thể chối từ, phải không nào?
 > 
 > Khách hàng chỉ hỏi giá tiền vì họ chẳng biết phải hỏi gì thêm. Phần lớn mọi người nghĩ Planet Fitness và Weight Watchers đều giống nhau. Nhiệm vụ của nhân viên bán hàng là giáo dục, thiết lập bối cảnh và đập tan những hoài nghi của khách hàng, giúp họ đưa ra quyết định thông minh và thấu đáo. Cách dễ nhất để làm điều đó là tiêu chuẩn hóa mọi cuộc trò chuyện để luôn thu về một kết quả nhất định.
 
@@ -1464,16 +1471,16 @@ Tôi sẽ cố gắng diễn đạt điều này thật ngắn gọn và súc t�
 > ### QUY TRÌNH TIẾP ĐÓN & THIẾT LẬP VĂN PHÒNG CHỐT SALE
 >
 > 1. **Khách bước vào:** Đội ngũ chào đón khách tiềm năng **bằng tên trong vòng 10 giây**.
-> 2. **Ký danh xác nhận:** Cho khách ký xác nhận vào bảng danh sách đăng ký tham dự của bạn. (Ví dụ: "FITNESS CHALLENGE SIGN UPS")
+> 2. **Ký danh xác nhận:** Cho khách ký xác nhận vào bảng danh sách đăng ký tham dự của bạn. (Ví dụ: “FITNESS CHALLENGE SIGN UPS”)
 >    - **A.** Trang đăng ký nên được lấp đầy khoảng 3/4 danh sách (thể hiện những người đăng ký trước đó).
 >    - **B.** Tiêu đề bảng phải mặc định tâm lý họ đã sẵn sàng chốt đơn.
 >    - **C.** Kẹp nhiều tờ danh sách đã điền kín phía bên dưới để tạo hiệu ứng.
 > 3. **Phòng/khu vực chờ tràn ngập câu chuyện thành công:**
->    - **A.** Rất nhiều bằng chứng xã hội (tường dán kín ảnh trước/sau khiến khách phải thốt lên *"WOW!"*).
+>    - **A.** Rất nhiều bằng chứng xã hội (tường dán kín ảnh trước/sau khiến khách phải thốt lên *“WOW!”*).
 > 4. **Điền phiếu khảo sát trước bán hàng:** Khách tự tay cam kết các câu hỏi then chốt. Ví dụ:
->    - *"Tôi cần giúp đỡ ✔"*
->    - *"Tôi sẽ cố gắng ✔"*
->    - *"Tôi thực sự nghiêm túc ✔"*
+>    - *“Tôi cần giúp đỡ ✔”*
+>    - *“Tôi sẽ cố gắng ✔”*
+>    - *“Tôi thực sự nghiêm túc ✔”*
 > 5. **Chuyên gia bước ra khỏi phòng dẫn khách vào...**
 > 6. **Thiết lập không gian văn phòng bán hàng:**
 >    - **A.** Chồng hợp đồng đã ký xếp sẵn trên bàn.
@@ -1489,7 +1496,7 @@ Hãy cùng phân tích sơ đồ này từng bước một nhé.
 
 2. Đảm bảo họ phải ký tên vào phiếu điểm danh (**sign-in sheet**). Bạn nên chuẩn bị sẵn một xấp phiếu điểm danh dày cộp. Cứ tự bịa tên nếu cần, hoặc nhờ các hội viên hiện tại viết tên họ vào đó.
 
-3. Biến khu vực chờ thành một bức tường hoặc căn phòng tràn ngập những câu chuyện thành công (**testimonial**) khiến ai nhìn vào cũng phải kinh ngạc. Đó là những bức ảnh "trước và sau" của những người đã tập luyện cùng bạn. Dưới đây là ví dụ từ hai **Gym Lord** (Chúa tể phòng gym) của chúng tôi:
+3. Biến khu vực chờ thành một bức tường hoặc căn phòng tràn ngập những câu chuyện thành công (**testimonial**) khiến ai nhìn vào cũng phải kinh ngạc. Đó là những bức ảnh “trước và sau” của những người đã tập luyện cùng bạn. Dưới đây là ví dụ từ hai **Gym Lord** (Chúa tể phòng gym) của chúng tôi:
 
 ![](../assets/images/gym-launch/01-05-01.png)
 
@@ -1531,7 +1538,7 @@ Hãy học nó. Hãy dùng nó. Kiếm tiền từ nó. Sau đó truyền lại 
 
 3. **O**VERVIEW (Tổng quan) những nỗi đau và trải nghiệm trong quá khứ của họ.
 
-4. **S**ELL (Bán) cho họ "chuyến nghỉ dưỡng" trong mơ.
+4. **S**ELL (Bán) cho họ “chuyến nghỉ dưỡng” trong mơ.
 
 5. **E**XPLAIN (Giải thích và triệt tiêu) mọi lo lắng của họ.
 
@@ -1611,7 +1618,7 @@ Sơ đồ nhỏ này sẽ kiếm cho bạn nhiều tiền hơn bạn tưởng t�
 
 Khi đi du lịch nghỉ dưỡng, chẳng ai muốn nghe về hàng chờ kiểm tra an ninh TSA, khu nhận hành lý, các chuyến bay bị hoãn, thời gian quá cảnh hay việc đổi múi giờ cả. Họ chỉ muốn nghe về Hawaii. Thế nên, đừng nói với khách hàng tiềm năng về hệ thống bài tập, cách chọn bài, các nguyên tắc đằng sau thực đơn dinh dưỡng hay những thứ đại loại thế. 
 
-Họ. Không. Quan. Tâm. Họ chỉ muốn "Hawaii" mà thôi. 
+Họ. Không. Quan. Tâm. Họ chỉ muốn “Hawaii” mà thôi. 
 
 Hãy bán cho họ những thứ hào hứng trước, rồi sau đó mới dạy họ phần còn lại một khi họ thực sự chịu lắng nghe bạn (nói cách khác là sau khi họ móc ví đưa tiền cho bạn rồi). 
 
@@ -1650,19 +1657,21 @@ Quá trình bạn vừa áp dụng với từng trường hợp trên chính là
 **CÔNG THỨC BẺ GÃY NIỀM TIN CŨ**
 (_Belief-Breaking Formula_)
 
+![](../assets/images/gym-launch/01-06-01.png)
+
 | # | Công thức | Ví dụ thực chiến |
 | :---: | :--- | :--- |
-| **1** | **Nói ra điều họ đang TIN**<br/>*(Say what they believe)* | *"Anh vẫn tin là tung ra các ưu đãi phễu đầu vào giá rẻ (cheap front-end offers) thì hiệu quả sao?"* |
-| **2** | **Chỉ ra tại sao điều đó SAI**<br/>*(Say why it is wrong)* | *"Làm thế làm sao tạo đủ dòng tiền (cash flow) để tái đầu tư vào marketing hay chi trả chi phí thu hút khách hàng mới?"* |
-| **3** | **Đưa ra giải pháp ĐÚNG**<br/>*(Say what is right)* | *"Hãy dùng chiến lược thu hút đầu vào giá cao (high-ticket front-end acquisition)."* |
-| **4** | **Giải thích tại sao nó ĐÚNG**<br/>*(Say WHY it is right)* | *"Nó cho phép anh thoải mái chi bạo tay bao nhiêu cũng được để kéo khách về mà vẫn nắm chắc phần sinh lời."* |
-| **5** | **Đưa ra BẰNG CHỨNG**<br/>*(Show proof - 3rd party stats + testimonials)* | *"Nếu không tin tôi hay các con số toán học này? ... Hãy nhìn vào hơn 1,000 phòng gym khác đã làm được."* |
+| **1** | **Nói ra điều họ đang TIN**<br/>*(Say what they believe)* | *“Anh vẫn tin là tung ra các ưu đãi phễu đầu vào giá rẻ (cheap front-end offers) thì hiệu quả sao?”* |
+| **2** | **Chỉ ra tại sao điều đó SAI**<br/>*(Say why it is wrong)* | *“Làm thế làm sao tạo đủ dòng tiền (cash flow) để tái đầu tư vào marketing hay chi trả chi phí thu hút khách hàng mới?”* |
+| **3** | **Đưa ra giải pháp ĐÚNG**<br/>*(Say what is right)* | *“Hãy dùng chiến lược thu hút đầu vào giá cao (high-ticket front-end acquisition).”* |
+| **4** | **Giải thích tại sao nó ĐÚNG**<br/>*(Say WHY it is right)* | *“Nó cho phép anh thoải mái chi bạo tay bao nhiêu cũng được để kéo khách về mà vẫn nắm chắc phần sinh lời.”* |
+| **5** | **Đưa ra BẰNG CHỨNG**<br/>*(Show proof - 3rd party stats + testimonials)* | *“Nếu không tin tôi hay các con số toán học này? ... Hãy nhìn vào hơn 1,000 phòng gym khác đã làm được.”* |
 
 Hy vọng là đến đây bạn đã nắm được mấu chốt. Bạn cần làm nổi bật cả mặt tốt lẫn mặt xấu dựa trên ba trụ cột cốt lõi: tập luyện (fitness), dinh dưỡng (nutrition) và đồng hành cam kết (accountability).
 
 Giờ thì, sau khi đã đập tan mọi niềm tin sai lầm của khách hàng về lý do tại sao họ thất bại trong quá khứ, đã đến lúc xây dựng lại sự tự tin cho họ. Họ đã biết vì sao trước đây họ thất bại. Giờ là lúc chúng ta chuẩn bị cho họ thành công.
 
-“Tôi nghĩ chị sẽ cực kỳ thích chương trình này đấy. Để có thể đăng ký cho bạn một trong các suất cuối cùng của chương trình, tôi cần biết liệu bạn có thể cam kết tuân thủ cả ba trụ cột mà tôi vừa nhắc đến không—gồm tập luyện, dinh dưỡng và đồng hành cam kết. Hãy bắt đầu với việc tập luyện nhé.”
+“Tôi nghĩ chị sẽ cực kỳ thích chương trình này đấy. Để có thể đăng ký cho chị một trong các suất cuối cùng của chương trình, tôi cần biết liệu chị có thể cam kết tuân thủ cả ba trụ cột mà tôi vừa nhắc đến không—gồm tập luyện, dinh dưỡng và đồng hành cam kết. Hãy bắt đầu với việc tập luyện nhé.”
 
 TẬP LUYỆN: “Chị có thể đến đây tập cùng huấn luyện viên 3 ngày một tuần trong [ _khoảng thời gian_ ] tới chứ? Tuyệt vời. Quá dễ phải không nào.”
 
@@ -1735,11 +1744,11 @@ Xét về các **rào cản đặc thù trong ngành thể hình (fitness-specif
 
 Thực ra đây không phải là rào cản thật sự, thế nên đừng có hoang mang khi khách hàng tiềm năng phun ra mấy câu kỳ cục đó. Thực ra họ vẫn muốn mua hàng đấy chứ. 
 
-Nắm được cách vượt qua những rào cản này, bạn sẽ chốt được nhiều sale hơn và giúp nhiều người khỏe mạnh hơn. (Để biết thêm chi tiết, hãy xem phần BONUS "Xử Lý Rào Cản" ở cuối sách. Nhưng đừng lật qua đó vội, bạn sẽ bị phân tâm đấy. Phần đó chỉ chứa các câu xử lý từ chối mà chúng tôi thực sự dùng để chốt sale, loại bỏ hoàn toàn những thứ sáo rỗng mà chẳng ai thèm đồng ý.) 
+Nắm được cách vượt qua những rào cản này, bạn sẽ chốt được nhiều sale hơn và giúp nhiều người khỏe mạnh hơn. (Để biết thêm chi tiết, hãy xem phần BONUS “Xử Lý Rào Cản” ở cuối sách. Nhưng đừng lật qua đó vội, bạn sẽ bị phân tâm đấy. Phần đó chỉ chứa các câu xử lý từ chối mà chúng tôi thực sự dùng để chốt sale, loại bỏ hoàn toàn những thứ sáo rỗng mà chẳng ai thèm đồng ý.) 
 
 Lưu ý: Nếu bạn bán hàng tốt, bạn sẽ chẳng cần đến chúng. Nếu bạn cảm thấy mình lúc nào cũng phải chật vật tranh cãi với khách để chốt sale, có khả năng đã có gì đó sai sót ở các bước đầu trong quy trình này. (Thường là do bạn chưa dành đủ thời gian để đào sâu khoảng trống (GAP), khoét sâu nhu cầu và xoáy vào vòng lặp nỗi đau của họ). Nhưng nếu bạn đã làm tốt tất cả các bước trước đó, và bạn tràn đầy năng lượng (thật sự) cùng một nụ cười rạng rỡ (thật sự), thì những chiến thuật này sẽ giúp bạn hỗ trợ khách hàng đưa ra quyết định mà cả hai đều biết họ nên làm. 
 
-Và bạn càng luyện tập nhiều, mọi thứ sẽ càng mượt mà, và bạn có thể lôi chúng ra sử dụng bất cứ lúc nào bạn muốn. Nghệ sĩ Eminem từng đọc cả cuốn từ điển để trang bị mọi "vũ khí" trong kho tàng của mình—anh ấy nắm rõ từng từ ngữ. Đối với một người bán hàng (sales person), danh sách các đòn chốt sale này chính là vũ khí của bạn. Hãy chắc chắn rằng bạn luôn ra sân với phong độ đỉnh cao nhất. 
+Và bạn càng luyện tập nhiều, mọi thứ sẽ càng mượt mà, và bạn có thể lôi chúng ra sử dụng bất cứ lúc nào bạn muốn. Nghệ sĩ Eminem từng đọc cả cuốn từ điển để trang bị mọi “vũ khí” trong kho tàng của mình—anh ấy nắm rõ từng từ ngữ. Đối với một người bán hàng (sales person), danh sách các đòn chốt sale này chính là vũ khí của bạn. Hãy chắc chắn rằng bạn luôn ra sân với phong độ đỉnh cao nhất. 
 
 #### REINFORCE (Củng cố) quyết định của họ
 
@@ -1759,7 +1768,7 @@ Ba bước chúng tôi thực hiện để củng cố quyết định gia nhậ
 
 Ngày nay, phần lớn những việc này có thể tự động hóa bằng hệ thống và công nghệ. Nhưng bạn vẫn nên xây dựng một trải nghiệm được chuẩn bị kỹ lưỡng cho khách hàng mới, giúp họ cảm thấy mình đặc biệt và tự tin rằng họ đã đưa ra quyết định đúng đắn. 
 
-Bạn biết thừa rằng họ đã có một quyết định sáng suốt khi đăng ký tập luyện cùng bạn. Để biến điều đó thành sự thật, bạn chỉ cần cho họ thấy sự quan tâm chân thành bằng những hành động mang dấu ấn cá nhân. Hãy dùng một hoặc tất cả những "_vũ khí_" trên để chính thức chốt hạ và chào mừng khách hàng mới vào đại gia đình của bạn. Điều này đóng vai trò vô cùng lớn trong việc giữ chân khách hàng về lâu dài. Thêm nữa, đó cũng là một cách hành xử cực kỳ đẳng cấp. 
+Bạn biết thừa rằng họ đã có một quyết định sáng suốt khi đăng ký tập luyện cùng bạn. Để biến điều đó thành sự thật, bạn chỉ cần cho họ thấy sự quan tâm chân thành bằng những hành động mang dấu ấn cá nhân. Hãy dùng một hoặc tất cả những “_vũ khí_“ trên để chính thức chốt hạ và chào mừng khách hàng mới vào đại gia đình của bạn. Điều này đóng vai trò vô cùng lớn trong việc giữ chân khách hàng về lâu dài. Thêm nữa, đó cũng là một cách hành xử cực kỳ đẳng cấp. 
 
 #### **Cùng Ôn Lại Nào** 
 
@@ -1813,7 +1822,7 @@ Ba đòn bẩy vĩ mô bao gồm:
 
 - **Đòn bẩy vĩ mô #2: Đòn bẩy về Sức chứa (Capacity Levers)**
 
-   - Đây là đòn bẩy "nặng đô" và dày dặn nhất. Phần này sẽ mổ xẻ toàn bộ các phương thức khác nhau nhằm tối đa hóa sức chứa của cơ sở phòng gym. Yếu tố này mang tính sống còn, vì nó cho phép bạn kiếm được nhiều tiền hơn gấp bội ngay trên mặt bằng phòng gym hiện có mà không cần mở rộng diện tích.
+   - Đây là đòn bẩy “nặng đô” và dày dặn nhất. Phần này sẽ mổ xẻ toàn bộ các phương thức khác nhau nhằm tối đa hóa sức chứa của cơ sở phòng gym. Yếu tố này mang tính sống còn, vì nó cho phép bạn kiếm được nhiều tiền hơn gấp bội ngay trên mặt bằng phòng gym hiện có mà không cần mở rộng diện tích.
 
 - **Đòn bẩy vĩ mô #3: Đòn bẩy về Chi phí vận hành (Overhead Levers)**
 
@@ -1842,7 +1851,7 @@ Bạn đã sẵn sàng để nắm bắt phần cốt lõi này trong bài toán
 
 #### **Câu chuyện của tôi, và có lẽ cũng là của bạn** 
 
-Nếu bạn giống tôi hồi mới bắt đầu, hẳn bạn cũng từng tự tay tính toán và nghĩ rằng: *"Chỉ cần có 200 khách hàng trả 200 USD/tháng, mình sẽ đút túi 40,000 USD/tháng và thành đại gia."* Thế là bạn hào hứng ký hợp đồng thuê mặt bằng với tư duy ngây thơ kiểu "mình cứ xây lên đi, khách khắc tự đến và rủ thêm cả họ hàng bạn bè", y như phần lớn chúng ta vẫn thường làm.
+Nếu bạn giống tôi hồi mới bắt đầu, hẳn bạn cũng từng tự tay tính toán và nghĩ rằng: *“Chỉ cần có 200 khách hàng trả 200 USD/tháng, mình sẽ đút túi 40,000 USD/tháng và thành đại gia.”* Thế là bạn hào hứng ký hợp đồng thuê mặt bằng với tư duy ngây thơ kiểu “mình cứ xây lên đi, khách khắc tự đến và rủ thêm cả họ hàng bạn bè”, y như phần lớn chúng ta vẫn thường làm.
 
 Rồi thực tế vả thẳng vào mặt: tiền thuê nhà, lương nhân viên, chi phí hành chính, tiền mua phần mềm, tiền thuê dọn dẹp, việc hành chính, thiết bị hỏng hóc, chi phí sản xuất tài liệu marketing và vật phẩm (áo thun, sự kiện, biển hiệu, áp phích), chi phí quảng cáo, và... tôi đã nhắc đến việc hành chính chưa nhỉ? Thú thực, tôi chưa bao giờ nghĩ xa hơn được khoản tiền thuê mặt bằng. Tôi hoàn toàn mù tịt về việc vận hành một doanh nghiệp lại ngốn nhiều tiền đến thế. 
 
@@ -1856,11 +1865,11 @@ Và hàng loạt rắc rối khác bắt đầu xuất hiện:
 
 - Một số chi phí tăng lên tương ứng với số lượng hội viên (chi phí nhân sự hành chính tăng, dọn dẹp nhiều hơn, thiết bị hỏng hóc/phải mua mới nhiều hơn, nâng cấp các gói phần mềm cao hơn, số giờ huấn luyện viên tăng lên). 
 
-- Khi tôi chạy các chiến dịch marketing, phần lớn khách hàng chẳng ở lại quá vài tháng. Và các hội viên cốt lõi trong phòng tập của tôi vẫn chỉ là nhóm 70–80 "cạ cứng" (OGs - original gangsters) đã đồng hành từ những ngày đầu. 
+- Khi tôi chạy các chiến dịch marketing, phần lớn khách hàng chẳng ở lại quá vài tháng. Và các hội viên cốt lõi trong phòng tập của tôi vẫn chỉ là nhóm 70–80 “cạ cứng” (OGs - original gangsters) đã đồng hành từ những ngày đầu. 
 
 - Ngay cả khi các khung giờ vàng đã kín chỗ, **tôi vẫn chật vật lắm mới đủ tiền trang trải qua ngày.** 
 
-Tôi đã cố vận hành doanh nghiệp dựa trên "_mô hình tạo lợi nhuận bị lỗi_" từ trong trứng nước. Giấc mơ hào hùng về một phòng tập sinh lời, về việc giúp mọi người đạt được mục tiêu thể hình, đang lụi tàn nhanh chóng khi tôi ngày càng kiệt sức. Nhìn vào gương và nghe khách hàng nhận xét trông mình chẳng khác nào một ông già cáu kỉnh, tôi quyết định dừng lại để nhìn nhận thật nghiêm túc về mớ hỗn độn mà mình đang vướng vào, cũng như tìm cách thoát ra bằng được. 
+Tôi đã cố vận hành doanh nghiệp dựa trên “_mô hình tạo lợi nhuận bị lỗi_“ từ trong trứng nước. Giấc mơ hào hùng về một phòng tập sinh lời, về việc giúp mọi người đạt được mục tiêu thể hình, đang lụi tàn nhanh chóng khi tôi ngày càng kiệt sức. Nhìn vào gương và nghe khách hàng nhận xét trông mình chẳng khác nào một ông già cáu kỉnh, tôi quyết định dừng lại để nhìn nhận thật nghiêm túc về mớ hỗn độn mà mình đang vướng vào, cũng như tìm cách thoát ra bằng được. 
 
 Nếu bạn thấy mình trong những vấn đề này, rất có thể bạn cũng đang dẫm lên vết xe đổ của cái mô hình què quặt đó. Tin vui là chúng ta chuẩn bị sửa lại cho đúng. Nhưng trước khi làm điều đó, hãy nhìn thẳng vào các con số của bạn. Không gì kích thích tinh thần giải quyết vấn đề bằng việc nhìn thấy rõ ràng trắng đen trên giấy. 
 
@@ -1884,27 +1893,29 @@ Hình minh họa ở trang tiếp theo chỉ ra vấn đề cốt lõi của ng�
 
 ![](../assets/images/gym-launch/02-07-02-1.png)
 
+![](../assets/images/gym-launch/02-07-02-2.png)
+
 | Thông số vận hành | Giá trị |
 | :--- | :--- |
 | **Mô hình** | Huấn luyện nhóm lớn *(Large Group Training)* |
 | **Sức chứa mỗi ca** | Tối đa 16 người / buổi *(16 people / session)* |
-| **Phí hội viên bình quân (EFT)** | \$120 / tháng |
+| **Phí hội viên bình quân (EFT)** | $120 / tháng |
 | **Số hội viên hiện tại** | 100 người |
 | **Số ca tập mỗi ngày** | 7 ca / ngày |
 | **Sức chứa tối đa 1 (Max Cap₁)** | **114 hội viên** *(giả định 100% người đi tập mỗi ngày)* |
 | **Sức chứa tối đa 2 (Max Cap₂)** | **134 hội viên** *(giả định tỷ lệ điểm danh trung bình ngành đạt 85%)* |
-| **Doanh thu tối đa (Max Rev)** | **\$16,000 / tháng** *(134 hội viên × \$120)* |
+| **Doanh thu tối đa (Max Rev)** | **$16,000 / tháng** *(134 hội viên × $120)* |
 
-| Khoản mục chi phí<br/>(Tổng chi phí (1~6): \$14,500) | Số tiền |
+| Khoản mục chi phí<br/>(Tổng chi phí (1~6): $14,500) | Số tiền |
 | :--- | :--- |
-| **1. Tiền thuê mặt bằng (Rent)** | \$4,250 |
-| **2. Lương huấn luyện viên (Payroll)** | \$4,000 *(163 ca × \$25)* |
-| **3. Lương quản lý / hành chính (Admin)** | \$2,750 |
-| **4. Chi phí Marketing (Mktg)** | \$1,000 |
-| **5. Điện nước / Phần mềm / Vệ sinh (Utilities/Software/Cleaning)** | \$1,750 |
-| **6. Chi phí khác (Misc)** | \$750 |
-| **7. Thu nhập chủ phòng tập (Owner Pay)** | **\$1,500** |
-| **8. Lợi nhuận ròng (Profit)** | **\$0** |
+| **1. Tiền thuê mặt bằng (Rent)** | $4,250 |
+| **2. Lương huấn luyện viên (Payroll)** | $4,000 *(163 ca × $25)* |
+| **3. Lương quản lý / hành chính (Admin)** | $2,750 |
+| **4. Chi phí Marketing (Mktg)** | $1,000 |
+| **5. Điện nước / Phần mềm / Vệ sinh (Utilities/Software/Cleaning)** | $1,750 |
+| **6. Chi phí khác (Misc)** | $750 |
+| **7. Thu nhập chủ phòng tập (Owner Pay)** | **$1,500** |
+| **8. Lợi nhuận ròng (Profit)** | **$0** |
 
 > Người dịch: Lợi nhuận ròng có thể hiểu là phần mà doanh nghiệp còn giữ lại được để làm nguồn lực (hoặc dự phòng) cho doanh nghiệp mà không cần phải tăng vốn.
 
@@ -1994,7 +2005,7 @@ Nhưng ngay cả với 131 hội viên — tại một cơ sở hoạt động t
 
 Tóm lại, lợi nhuận của bạn chỉ vỏn vẹn 2,920 USD/tháng (15,720 USD doanh thu trừ đi 12,800 USD các chi phí kể trên). Đó là tính cho một cơ sở đã tối đa hóa 100% công suất trong một thế giới hoàn hảo, với 0 USD trả cho nhân viên hành chính hay lễ tân, 0 USD tiền hoa hồng bán hàng, và 0 USD chi cho việc đào tạo nâng cao năng lực nhân sự. Danh sách những thứ LẼ RA bạn phải chi tiền để biến đây thành một cỗ máy kinh doanh tự vận hành còn dài nữa. Điều này có nghĩa là ngay cả khi bạn trả ai đó 1,000 USD/tháng để làm việc vặt hành chính, số tiền mang về nhà của bạn chỉ còn 1,920 USD/tháng — mức tiền hầu như chỉ đủ để các phòng gym thoi thóp sống qua ngày. Đây là thực trạng của phần lớn các chủ phòng gym… để rồi cuối cùng họ kiệt sức.
 
-Tôi không rõ bạn thế nào, nhưng với việc cày cuốc hơn 80 tiếng/tuần — mức trung bình của hầu hết chủ phòng gym — thì mức thù lao thực tế trên mỗi giờ làm việc của bạn chỉ là 9,13 USD (2,920 USD thu nhập hàng tháng chia cho 320 giờ làm việc mỗi tháng).
+Tôi không rõ bạn thế nào, nhưng với việc cày cuốc hơn 80 tiếng/tuần — mức trung bình của hầu hết chủ phòng gym — thì mức thù lao thực tế trên mỗi giờ làm việc của bạn chỉ là 9.13 USD (2,920 USD thu nhập hàng tháng chia cho 320 giờ làm việc mỗi tháng).
 
 Tôi không biết có nói hộ được lòng bạn không, nhưng tôi dám cá là mức thu nhập mang về nhà kiểu này không phải thứ mà bất kỳ ai trong chúng ta từng mơ ước khi đặt bút ký hợp đồng thuê mặt bằng 5 năm và nướng cả tiền tiết kiệm cả đời để mở phòng gym.
 
@@ -2002,7 +2013,7 @@ Nhưng đừng lo — vẫn có lối thoát, và bạn sẽ không mất quá n
 
 ### **Chương 8: Đòn bẩy Giá cả & Lợi nhuận (Price-Profit Levers)**
 
-Để tôi kể cho bạn nghe về Kirk Huggins. Kirk là một trong những con người tử tế nhất hành tinh này. Nếu bạn nghĩ mình quen ai đó còn tử tế hơn, tôi cá là bạn chưa gặp Kirk đâu. Anh ấy thực sự là một "người tốt hiếm có". Kirk muốn tất cả mọi người đều có thể đi tập và có huấn luyện viên riêng với mức giá vừa túi tiền. Thế nên tại phòng gym của anh ấy ở Bắc Carolina, có những gói hội viên giá thấp đến mức khó tin: chỉ 49 USD/tháng.
+Để tôi kể cho bạn nghe về Kirk Huggins. Kirk là một trong những con người tử tế nhất hành tinh này. Nếu bạn nghĩ mình quen ai đó còn tử tế hơn, tôi cá là bạn chưa gặp Kirk đâu. Anh ấy thực sự là một “người tốt hiếm có”. Kirk muốn tất cả mọi người đều có thể đi tập và có huấn luyện viên riêng với mức giá vừa túi tiền. Thế nên tại phòng gym của anh ấy ở Bắc Carolina, có những gói hội viên giá thấp đến mức khó tin: chỉ 49 USD/tháng.
 
 Và điều điên rồ là, những khách hàng trả mức giá bèo bọt đó thường lại là những kẻ gây phiền toái nhất (_Nguyên văn: PIAs - pains in the ass_).
 
@@ -2054,7 +2065,7 @@ Nhiều người gặp khó khăn với khái niệm này, bởi nó bắt ngu�
 
 Đó là lý do tại sao người giàu ngày càng giàu hơn và khoảng cách kinh tế ngày càng nới rộng. Và cách duy nhất để bạn vượt qua rào cản đó là hiểu rằng: Định giá cao (premium pricing) chính là người bạn tốt nhất của bạn. Nó cho phép bạn vượt mức kỳ vọng, chăm sóc và phục vụ khách hàng theo cách chưa từng có tiền lệ.
 
-Dưới đây là bảng biểu đồ chúng tôi dùng để minh họa khái niệm "vòng lặp giá tích cực và tiêu cực". Bạn có thể chọn mô hình phù hợp cho doanh nghiệp của mình.
+Dưới đây là bảng biểu đồ chúng tôi dùng để minh họa khái niệm “vòng lặp giá tích cực và tiêu cực”. Bạn có thể chọn mô hình phù hợp cho doanh nghiệp của mình.
 
 ![](../assets/images/gym-launch/02-08-00.png)
 
@@ -2116,11 +2127,11 @@ Nếu bạn chỉ làm một điều duy nhất sau khi đọc cuốn sách này
 
 Nếu bạn cần một số con số ví dụ để có thêm động lực, đây chính là những gì tôi đang đề cập với mô hình hội viên mà chúng tôi khuyên dùng.
 
-&emsp;**Nhóm Lớn (Large Group)**: 16+ học viên: \$167 – \$225/tháng*
+&emsp;**Nhóm Lớn (Large Group)**: 16+ học viên: $167 – $225/tháng*
 
 &emsp;**Nhóm Trung bình/Vùng đất không người (Medium Group/No-Man’s Land)**: 5–15 học viên:<br/>&emsp;(Theo quan điểm của tôi, đây KHÔNG PHẢI là những lựa chọn phân bổ lớp học hiệu quả, tôi sẽ giải thích điều này sau.)
 
-&emsp;**Nhóm Nhỏ (Small Group)**: Tỷ lệ 1 kèm 4: \$500 – \$700/tháng
+&emsp;**Nhóm Nhỏ (Small Group)**: Tỷ lệ 1 kèm 4: $500 – $700/tháng
 
 ***Lưu ý:** Trên thực tế chúng tôi không thu phí theo tháng—nhưng cách tính này hữu ích cho việc minh họa. Đó là một đòn bẩy khác, tôi sẽ đề cập đến ngay sau đây.
 
@@ -2138,9 +2149,9 @@ Thu phí cao hơn để bạn có thể giúp đỡ nhiều người hơn.
 
 Nếu bạn thực sự muốn giúp đỡ người khác chứ không phải chỉ nói cho sang miệng, bạn cần phải thu phí cao hơn. Trước đây tôi từng nói: “Tôi muốn ai cũng có thể tiếp cận fitness với giá rẻ.” Nhưng ngặt một nỗi, nếu họ không đánh giá cao nó, họ sẽ không dùng nó. Và khách hàng dùng chính đồng tiền của họ để bỏ phiếu cho những thứ họ trân trọng. Mọi người sẽ không bao giờ dâng thời gian của họ cho bạn cho đến khi họ chịu chi tiền.
 
-Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá \$1,000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
+Giá rẻ không chừa lại chút dư địa nào để mang lại những trải nghiệm KINH NGẠC cho khách hàng. Giá cao hơn cho phép tôi thực sự trao cho họ sự hỗ trợ cần thiết để lấy lại vóc dáng, và trong trường hợp của tôi, là giúp nhiều chủ phòng gym chuyển đổi mô hình kinh doanh của họ hơn. Nếu tôi chỉ thu dịch vụ của mình với giá $1,000, tôi sẽ chẳng thể duy trì nổi một đội ngũ hỗ trợ đặc nhiệm kiểu SEAL Team 6—những người giải đáp mọi thắc mắc chưa đầy ba phút, có cam kết hẳn hoi. Và tôi cũng chẳng thể chạy Marketing để lan tỏa thông điệp. Kết quả là tôi sẽ ngồi đây với một sản phẩm làng nhàng (vì tôi có quá ít tiền để đầu tư cho khâu hỗ trợ) cùng một mức giá làng nhàng (thành thật mà nói, nó sẽ chẳng đáng giá bao nhiêu nếu thiếu đi sự coaching và hỗ trợ chiều sâu để đảm bảo chiến thắng), và hoàn toàn bế tắc trong việc tiếp cận khách hàng cũng như làm Marketing vì chẳng còn dư đồng nào.
 
-Hãy để "_Vòng Lặp Tích Cực_" vận hành vì lợi ích của bạn, để bạn CÓ THỂ THỰC SỰ giúp đỡ mọi người, chứ không chỉ nói suông.
+Hãy để “_Vòng Lặp Tích Cực_“ vận hành vì lợi ích của bạn, để bạn CÓ THỂ THỰC SỰ giúp đỡ mọi người, chứ không chỉ nói suông.
 
 Như tôi vẫn thường nói với các chủ phòng gym, đằng nào bạn cũng phải đối mặt với những cuộc trò chuyện khó khăn—hoặc là với vợ/chồng và chủ nhà về việc bạn không thể nuôi nổi gia đình và trả tiền thuê mặt bằng, hoặc là với khách hàng về mức giá mới. Nhưng chỉ có một lựa chọn trong số đó giúp bạn kiếm được nhiều tiền hơn.
 
@@ -2158,9 +2169,9 @@ Hãy nâng toàn bộ giá EFT (hội viên thanh toán định kỳ) mới củ
 
 Tôi có một khách hàng khá khá giả đã đồng hành cùng tôi được vài tháng. Cô ấy có vẻ rất hài lòng. Cô ấy tham gia gói hội viên (subscription) và tiền được trừ tự động mỗi tháng. Mọi chuyện tưởng chừng chẳng có vấn đề gì. Thế nhưng bỗng một ngày đẹp trời, cô ấy hủy dịch vụ. 
 
-Tôi liền hỏi: *"Chúng tôi có thể làm gì tốt hơn? Làm thế nào để đáp ứng nhu cầu của chị tốt hơn nữa?"* 
+Tôi liền hỏi: *“Chúng tôi có thể làm gì tốt hơn? Làm thế nào để đáp ứng nhu cầu của chị tốt hơn nữa?”* 
 
-Cô ấy đáp: *"Ồ, tôi vừa đăng ký tập với một huấn luyện viên cá nhân rồi. Tôi chỉ muốn được kèm cặp sát sao hơn thôi."* 
+Cô ấy đáp: *“Ồ, tôi vừa đăng ký tập với một huấn luyện viên cá nhân rồi. Tôi chỉ muốn được kèm cặp sát sao hơn thôi.”* 
 
 Tôi thực sự chết lặng. Nhưng giờ đây tôi mới nhận ra rằng suốt quãng thời gian làm việc với cô ấy và những khách hàng khác, tôi đã quá sợ việc tăng giá. Vì thu phí quá thấp, tôi buộc phải săn đón thật nhiều khách hàng và cày cuốc liên tục. Tôi đã không thể dành cho cô ấy sự quan tâm mà cô ấy muốn, bởi vì tôi quá bận rộn loay hoay xoay sở để duy trì việc kinh doanh. Cuối cùng, tôi đã mất đi một khách hàng giá trị vào tay người có đủ thời gian và năng lực để cung cấp mức dịch vụ cao hơn. Giá như tôi thu phí gấp bốn lần và dành nhiều thời gian hơn cho cô ấy, tôi đã có thể giữ chân được vị khách đó. 
 
@@ -2206,7 +2217,7 @@ Bạn KHÔNG HỀ muốn dấn thân vào phân khúc này chút nào. Sự cạ
 
 **Nhóm Lớn (Large Group)** 
 
-Bạn nên đặt mức giá ở 199 USD/tháng tại đây. Trên thực tế, khoảng từ 167 đến 225 USD là biên độ chúng tôi khuyên dùng, bởi vì chúng tôi đã kiểm chứng nó mang lại hiệu quả. Bất kỳ mức nào thấp hơn bạn sẽ gặp vấn đề về công suất và bài toán lợi nhuận. Hãy tránh xa vùng giá từ 99 đến 167 USD. Đây là mức giá mà hầu hết các phòng tập đang áp dụng, nhưng nó không đủ nguồn lực tài chính để cung cấp chất lượng dịch vụ cần thiết. Và **hầu hết mọi người sẵn sàng trả nhiều hơn nếu họ nhận được giá trị tương xứng** tiến tới phân khúc cao cấp này… hãy tin tôi đi. Khoảng từ 167 đến 225 USD/tháng chính là "thiên đường" bạn cần sống trong thế giới tập nhóm lớn. 
+Bạn nên đặt mức giá ở 199 USD/tháng tại đây. Trên thực tế, khoảng từ 167 đến 225 USD là biên độ chúng tôi khuyên dùng, bởi vì chúng tôi đã kiểm chứng nó mang lại hiệu quả. Bất kỳ mức nào thấp hơn bạn sẽ gặp vấn đề về công suất và bài toán lợi nhuận. Hãy tránh xa vùng giá từ 99 đến 167 USD. Đây là mức giá mà hầu hết các phòng tập đang áp dụng, nhưng nó không đủ nguồn lực tài chính để cung cấp chất lượng dịch vụ cần thiết. Và **hầu hết mọi người sẵn sàng trả nhiều hơn nếu họ nhận được giá trị tương xứng** tiến tới phân khúc cao cấp này… hãy tin tôi đi. Khoảng từ 167 đến 225 USD/tháng chính là “thiên đường” bạn cần sống trong thế giới tập nhóm lớn. 
 
 **Nhóm Trung Bình (Medium Group)** 
 
@@ -2216,19 +2227,19 @@ Mặc dù bạn hoàn toàn có thể vận hành dịch vụ ở cấp độ n�
 
 Phân khúc này được định giá hoàn toàn tương đương với hình thức huấn luyện 1 kèm 1 (personal training). Nhưng theo kinh nghiệm của tôi, khách hàng thích bầu không khí tập nhóm nhỏ nhiều hơn hoặc ít nhất là ngang bằng—họ vẫn có được sự gắn kết từ những gương mặt quen thuộc và tinh thần cộng đồng, đồng thời vẫn nhận được sự quan tâm cá nhân hóa. Bất kỳ ai từng làm việc 1 kèm 1 đều biết rằng thường có rất nhiều thời gian lãng phí trong một buổi tập. Do đó, mô hình 1 kèm 4 chính là sự kết hợp hoàn hảo giữa chất lượng thực thi đỉnh cao và mức giá tối ưu. Như vậy, bạn chỉ cần nhân 4 doanh thu trên cùng một khung giờ. Bạn cần phải sống trong khoảng giá từ 500 đến 700 USD/tháng tại đây. 
 
-Tóm lại, bạn có thể coi tất cả mọi người ở Vùng X (X Zone) là những khách hàng có ngưỡng mua hàng hoặc bị vắt kiệt quá mức, hoặc chưa được khai thác hết tiềm năng so với lượng giá trị dịch vụ mà họ nhận được. Các Vùng \$ mới là những vùng an toàn. Đây là nơi mà giá cả, hành vi mua sắm của người tiêu dùng và chất lượng dịch vụ hòa quyện vào nhau một cách hoàn hảo.
+Tóm lại, bạn có thể coi tất cả mọi người ở Vùng X (X Zone) là những khách hàng có ngưỡng mua hàng hoặc bị vắt kiệt quá mức, hoặc chưa được khai thác hết tiềm năng so với lượng giá trị dịch vụ mà họ nhận được. Các Vùng $ mới là những vùng an toàn. Đây là nơi mà giá cả, hành vi mua sắm của người tiêu dùng và chất lượng dịch vụ hòa quyện vào nhau một cách hoàn hảo.
 
 ##### **Vậy ai sẽ rơi vào nhóm nào?** 
 
-Pain points (Điểm đau) là la bàn cực kỳ hữu ích khi bạn quyết định thiết lập các gói hội viên (membership levels). Sơ đồ bốn góc (quadrant) dưới đây thể hiện mối quan hệ giữa những nỗi đau, nhu cầu và mức giá. Một NỖI ĐAU thấp đồng nghĩa khách hàng chưa gặp quá nhiều phiền toái, trong khi NỖI ĐAU cao khiến họ thực sự "đau khổ". Những người có NỖI ĐAU cao cực kỳ khao khát thay đổi và chắc chắn sẽ sẵn sàng chi nhiều tiền hơn để giải quyết vấn đề của mình. 
+Pain points (Điểm đau) là la bàn cực kỳ hữu ích khi bạn quyết định thiết lập các gói hội viên (membership levels). Sơ đồ bốn góc (quadrant) dưới đây thể hiện mối quan hệ giữa những nỗi đau, nhu cầu và mức giá. Một NỖI ĐAU thấp đồng nghĩa khách hàng chưa gặp quá nhiều phiền toái, trong khi NỖI ĐAU cao khiến họ thực sự “đau khổ”. Những người có NỖI ĐAU cao cực kỳ khao khát thay đổi và chắc chắn sẽ sẵn sàng chi nhiều tiền hơn để giải quyết vấn đề của mình. 
 
-Chúng ta sẽ dùng hai mức giá làm ví dụ cho trường hợp này: \$199/tháng và \$499+/tháng. 
+Chúng ta sẽ dùng hai mức giá làm ví dụ cho trường hợp này: $199/tháng và $499+/tháng. 
 
 Vậy nhóm khách hàng nào sẽ chi trả cho các mức giá này? 
 
-- **Phân khúc \$199/tháng:** Đây là nhóm người giàu nhưng có NỖI ĐAU thấp, hoặc những người có thu nhập trung bình nhưng có NỖI ĐAU ở mức trung bình. 
+- **Phân khúc $199/tháng:** Đây là nhóm người giàu nhưng có NỖI ĐAU thấp, hoặc những người có thu nhập trung bình nhưng có NỖI ĐAU ở mức trung bình. 
 
-- **Phân khúc \$499+/tháng:** Đây là nhóm người giàu có NỖI ĐAU từ bình thường đến cao, và những người có thu nhập trung bình nhưng có NỖI ĐAU cao. 
+- **Phân khúc $499+/tháng:** Đây là nhóm người giàu có NỖI ĐAU từ bình thường đến cao, và những người có thu nhập trung bình nhưng có NỖI ĐAU cao. 
 
 ![](../assets/images/gym-launch/02-08-02.png)
 
@@ -2236,7 +2247,7 @@ Dĩ nhiên, định nghĩa thế nào là “người giàu” và “thu nhập
 
 Dựa vào thông tin này, bạn có thể xây dựng các cấp độ hội viên của mình. (Lại nhấn mạnh, chúng ta không tính phí theo tháng — đây chỉ là các ví dụ minh họa.) 
 
-**Cấp độ hội viên thấp hơn:** \$167–\$225/tháng 
+**Cấp độ hội viên thấp hơn:** $167–$225/tháng 
 
 1. Người bình thường với NỖI ĐAU bình thường. 
 
@@ -2244,7 +2255,7 @@ Dựa vào thông tin này, bạn có thể xây dựng các cấp độ hội v
 
 &emsp;Dịch vụ cung cấp: Tập 3 buổi/tuần theo nhóm lớn (16+ người). 
 
-**Cấp độ hội viên cao hơn:** \$500–\$700/tháng 
+**Cấp độ hội viên cao hơn:** $500–$700/tháng 
 
 1. Người bình thường có NỖI ĐAU CAO hoặc NHU CẦU CAO đối với dịch vụ của bạn. 
 
@@ -2268,7 +2279,7 @@ Như tôi đã đề cập, tôi gọi đây là Vùng Đất Câm Lặng (No Ma
 
 Mô hình này trông như thế này: 
 
-&emsp;Mức giá: \$250–\$399/tháng  
+&emsp;Mức giá: $250–$399/tháng  
 &emsp;Cấp độ dịch vụ: 5–15 người/buổi 
 
 Tại sao tôi khuyên bạn nên tránh? Bởi vì nếu bạn đặt một mức giá nằm ở ngưỡng với (a stretch) đối với nhóm khách hàng thu nhập thấp, bạn sẽ gặp nhiều khó khăn hơn trong việc thu tiền. Điều đó đồng nghĩa với việc các vấn đề thanh toán diễn ra liên tục và khách hàng cứ ra vào thất thường. Thêm vào đó, mức giá này cũng chưa đủ cao để bạn cung cấp dịch vụ đỉnh cao cho họ. Dù ở góc độ nào đi nữa, khách hàng cũng sẽ cảm thấy bất mãn khi phải trật vật trả tiền cho một dịch vụ làng nhàng. 
@@ -2279,7 +2290,7 @@ Khi các phòng gym tôi cố vấn áp dụng mô hình hai cấp độ này, l
 
 Đường cong mua hàng  cũng giống như việc thích ứng với đường cong sức mạnh trong thể hình. Bạn muốn tối ưu hóa lực cản sao cho phù hợp với khả năng sinh công của cơ bắp. Bạn mạnh nhất ở điểm cao nhất của bài gánh tạ (squat), nên bạn có thể thêm dây kháng lực hoặc xích để tăng độ khó; và bạn yếu nhất ở điểm thấp nhất, nơi tạ nhẹ hơn. Lý thuyết thể hình là bạn ép cơ bắp hoạt động ở cường độ trung bình cao hơn để từ đó trở nên mạnh mẽ hơn. 
 
-Hãy suy nghĩ về cách định giá của bạn theo cách tương tự. Chỉ có điều, "sức mạnh" ở đây chính là khả năng chi tiền của khách hàng tiềm năng (prospects). Bạn muốn chiến lược định giá và quá trình thực thi dịch vụ (fulfillment) khớp hoàn hảo với khả năng chi trả của họ. 
+Hãy suy nghĩ về cách định giá của bạn theo cách tương tự. Chỉ có điều, “sức mạnh” ở đây chính là khả năng chi tiền của khách hàng tiềm năng (prospects). Bạn muốn chiến lược định giá và quá trình thực thi dịch vụ (fulfillment) khớp hoàn hảo với khả năng chi trả của họ. 
 
 ##### **Hãy Giữ Mọi Thứ Thật Đơn Giản** 
 
@@ -2293,11 +2304,11 @@ Bạn có bao giờ để ý rằng Apple chỉ cung cấp một vài tùy chọ
 
 **3. Các cấp độ hội viên nên được phân chia dựa trên tệp người mua, chứ không phải loại hình dịch vụ.** Hãy đọc lại câu đó một lần nữa. Rất nhiều lần, tôi thấy các phòng gym tung ra các gói hội viên thế này: 
 
-&emsp;$119/tháng cho 3 buổi/tuần VÀ \$139/tháng tập không giới hạn 
+&emsp;$119/tháng cho 3 buổi/tuần VÀ $139/tháng tập không giới hạn 
 
 &emsp;HOẶC 
 
-&emsp;$129/tháng tập không giới hạn VÀ \$149/tháng tập không giới hạn kèm dinh dưỡng 
+&emsp;$129/tháng tập không giới hạn VÀ $149/tháng tập không giới hạn kèm dinh dưỡng 
 
 Có hàng triệu biến thể cho những gói này tùy thuộc vào việc khách muốn đến tập bao nhiêu buổi một tuần. Cuối cùng, ai nấy đều vướng vào một kế hoạch tùy chỉnh kỳ quặc mà chỉ có nhân viên tư vấn mới nhớ nổi. Và phần lớn khách hàng đang trả mức phí THẤP HƠN so với những gì họ đáng lẽ phải chi trả. 
 
@@ -2305,9 +2316,9 @@ Có hàng triệu biến thể cho những gói này tùy thuộc vào việc kh
 
 1. Gộp các tùy chọn hội viên của bạn thành hai cấp độ để phản ánh đúng hai nhóm người mua trong biểu đồ bốn góc. 
 
-2. Cung cấp gói nhóm lớn với giá \$199/tháng cho quy mô từ 16+ người/buổi. 
+2. Cung cấp gói nhóm lớn với giá $199/tháng cho quy mô từ 16+ người/buổi. 
 
-3. Cung cấp gói bán riêng tư (semi-private) với giá \$599/tháng cho tỷ lệ 1 huấn luyện viên kèm 4 học viên. 
+3. Cung cấp gói bán riêng tư (semi-private) với giá $599/tháng cho tỷ lệ 1 huấn luyện viên kèm 4 học viên. 
 
 4. Xóa bỏ ngay lập tức mọi mức giá đang nằm lơ lửng ở Vùng Đất Câm Lặng (No Man’s Land). 
 
@@ -2321,11 +2332,11 @@ Trong số tất cả các đòn bẩy được đề cập trong cuốn sách, 
 
 Đầu tiên, hãy cùng nhìn vào các vấn đề của chu kỳ thanh toán theo tháng truyền thống.
 
-- **Vấn đề #1: Sự lệch pha giữa dòng tiền vào và dòng tiền ra (Inflow vs. Outflow Inequality):** Hầu hết các phòng gym trả lương nhân viên 14 ngày một lần, nhưng lại thu phí hội viên theo tháng. Điều này có nghĩa là vào cuối năm, bạn phải thanh toán tới 13 kỳ lương (26 chu kỳ 2 tuần = 13 "tháng"), nhưng chỉ thu về 12 khoản tiền từ hệ thống tự động trừ tiền EFT (12 tháng). Tức là, bạn phải tự bỏ tiền túi ra để trả trọn vẹn một tháng lương. Chuẩn luôn. Hãy ngẫm lại điều này xem có đúng không.
+- **Vấn đề #1: Sự lệch pha giữa dòng tiền vào và dòng tiền ra (Inflow vs. Outflow Inequality):** Hầu hết các phòng gym trả lương nhân viên 14 ngày một lần, nhưng lại thu phí hội viên theo tháng. Điều này có nghĩa là vào cuối năm, bạn phải thanh toán tới 13 kỳ lương (26 chu kỳ 2 tuần = 13 “tháng”), nhưng chỉ thu về 12 khoản tiền từ hệ thống tự động trừ tiền EFT (12 tháng). Tức là, bạn phải tự bỏ tiền túi ra để trả trọn vẹn một tháng lương. Chuẩn luôn. Hãy ngẫm lại điều này xem có đúng không.
 
-- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là \$250,000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là \$30,000 (0.12 x \$250,000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
+- **Problem #2 Low Gross Margin:** Tỷ suất lợi nhuận gộp của một phòng gym thông thường chỉ vỏn vẹn 12% mỗi năm. Nói cách khác, họ đang chật vật sống qua ngày và chỉ kiếm đủ tiền để duy trì sang tháng kế tiếp. Giả sử doanh thu gộp phòng gym của bạn là $250,000 nhưng biên lợi nhuận chỉ 12%, thì số tiền đút túi mang về nhà chỉ là $30,000 (0.12 x $250,000). Quá bèo bọt so với số vốn, thời gian và rủi ro mà bạn phải gánh chịu.
 
-- **Vấn đề #3: "Quỷ quyệt" nằm ở những con số lẻ:** Hầu hết mọi người khi định giá đều quên mất một thực tế: một tháng có bốn tuần rưỡi (chính xác là 4 và 1/3 tuần). Con số 1/3 tuần đó cực kỳ quan trọng. Nó có nghĩa là, bất kể mức giá nào khách hàng đã gật đầu đồng ý về mặt cảm xúc, bạn hoàn toàn có thể đẩy giới hạn đó cao thêm khoảng 8% nữa chỉ đơn giản bằng cách thay đổi chu kỳ thanh toán.
+- **Vấn đề #3: “Quỷ quyệt” nằm ở những con số lẻ:** Hầu hết mọi người khi định giá đều quên mất một thực tế: một tháng có bốn tuần rưỡi (chính xác là 4 và 1/3 tuần). Con số 1/3 tuần đó cực kỳ quan trọng. Nó có nghĩa là, bất kể mức giá nào khách hàng đã gật đầu đồng ý về mặt cảm xúc, bạn hoàn toàn có thể đẩy giới hạn đó cao thêm khoảng 8% nữa chỉ đơn giản bằng cách thay đổi chu kỳ thanh toán.
 
 Bài học đắt giá nhất từ phần này là: **Bạn BẮT BUỘC phải BỎ CHU KỲ THÀNH TOÁN THEO THÁNG đi nếu muốn gia tăng lợi nhuận** mà không tốn thêm một xu chi phí nào.
 
@@ -2349,27 +2360,27 @@ Người chiến thắng: Chu kỳ 7 ngày
 
 Kẻ thua cuộc: Chu kỳ 28 ngày
 
-Tôi biết từ *sellability* không phải là một từ chuẩn mực trong từ điển, nhưng đó là cách dễ hiểu nhất để diễn giải một thực tế: chu kỳ 7 ngày dễ chốt sales hơn chu kỳ 28 ngày. Thời gian càng ngắn, con số nghe càng rẻ. Chắc hẳn bạn đã từng thấy quảng cáo bảo hiểm kiểu như: *"Chỉ tốn chưa tới \$3,31 mỗi ngày để bảo vệ gia đình bạn."* Họ nói vậy vì \$3,31 nghe rất rẻ. Nếu tính theo ngày thì còn rẻ nữa, nhưng làm vậy thì cực kỳ rắc rối khâu thiết lập thanh toán và tốn thêm phí giao dịch. Dù sao thì chắc bạn cũng hiểu ý tôi.
+Tôi biết từ *sellability* không phải là một từ chuẩn mực trong từ điển, nhưng đó là cách dễ hiểu nhất để diễn giải một thực tế: chu kỳ 7 ngày dễ chốt sales hơn chu kỳ 28 ngày. Thời gian càng ngắn, con số nghe càng rẻ. Chắc hẳn bạn đã từng thấy quảng cáo bảo hiểm kiểu như: *“Chỉ tốn chưa tới $3.31 mỗi ngày để bảo vệ gia đình bạn.”* Họ nói vậy vì $3.31 nghe rất rẻ. Nếu tính theo ngày thì còn rẻ nữa, nhưng làm vậy thì cực kỳ rắc rối khâu thiết lập thanh toán và tốn thêm phí giao dịch. Dù sao thì chắc bạn cũng hiểu ý tôi.
 
 Đã đến lúc xắn tay áo vào thực chiến với một vài ví dụ cụ thể.
 
-**Ví dụ #1:** \$200/tháng so với \$49/tuần
+**Ví dụ #1:** $200/tháng so với $49/tuần
 
-Mức giá theo tuần nghe có vẻ nhỏ hơn, nhưng thực tế \$49/tuần sẽ thành \$211/tháng ($49 x 4.3 = \$210,70). Tuy nhiên, vì con số hiển thị có vẻ nhỏ hơn nên nó dễ bán hơn rất nhiều.
+Mức giá theo tuần nghe có vẻ nhỏ hơn, nhưng thực tế $49/tuần sẽ thành $211/tháng ($49 x 4.3 = $210.70). Tuy nhiên, vì con số hiển thị có vẻ nhỏ hơn nên nó dễ bán hơn rất nhiều.
 
-**Ví dụ #2:** Bạn muốn tăng giá từ \$34/tuần lên \$39/tuần.
+**Ví dụ #2:** Bạn muốn tăng giá từ $34/tuần lên $39/tuần.
 
 Nghe có vẻ không đáng kể phải không? Bạn có thể nghĩ rằng sẽ chẳng có hội viên hiện tại nào bỏ đi vì chuyện đó, nhưng thực tế đây là một cú tăng giá khá lớn đấy.
 
-&emsp;$34 x 4.3 = \$146,20/tháng
+&emsp;$34 x 4.3 = $146.20/tháng
 
-&emsp;$39 x 4.3 = \$167,70/tháng
+&emsp;$39 x 4.3 = $167.70/tháng
 
 Đó là một mức tăng khá ấn tượng (15%), mặc dù khi quy ra con số theo tuần thì bạn hầu như chẳng thấy gì khác biệt.
 
-Không biết bạn thế nào, chứ tôi thà nói: *"Chúng tôi điều chỉnh giá từ \$34/tuần lên \$39/tuần"* còn hơn là nói *"Chúng tôi tăng phí từ \$146/tháng lên \$167/tháng"*. Đó chính là sức mạnh của khả năng bán hàng (sellability).
+Không biết bạn thế nào, chứ tôi thà nói: *“Chúng tôi điều chỉnh giá từ $34/tuần lên $39/tuần”* còn hơn là nói *“Chúng tôi tăng phí từ $146/tháng lên $167/tháng”*. Đó chính là sức mạnh của khả năng bán hàng (sellability).
 
-Ngày xửa ngày xưa, tôi có một người cố vấn kinh doanh từng bảo tôi rằng: *"Cậu có thể cạo lông cừu suốt đời, nhưng chỉ được lột da nó có một lần thôi."* Ông ấy là fan cuồng của việc thu những khoản tiền nhỏ với tần suất dày hơn. Bằng cách đó, số tiền bị trừ trong tài khoản hội viên trông sẽ nhỏ đi. Họ sẽ không bao giờ cảm thấy bị "sốc" nặng ví vì tiền phí tập gym.
+Ngày xửa ngày xưa, tôi có một người cố vấn kinh doanh từng bảo tôi rằng: *“Cậu có thể cạo lông cừu suốt đời, nhưng chỉ được lột da nó có một lần thôi.”* Ông ấy là fan cuồng của việc thu những khoản tiền nhỏ với tần suất dày hơn. Bằng cách đó, số tiền bị trừ trong tài khoản hội viên trông sẽ nhỏ đi. Họ sẽ không bao giờ cảm thấy bị “sốc” nặng ví vì tiền phí tập gym.
 
 **Yếu tố #2: Khối lượng công việc hành chính và thời gian bảo lưu/nghỉ ốm**
 
@@ -2381,17 +2392,17 @@ Mặt trái của việc tăng chu kỳ thanh toán là giao dịch càng nhiề
 
 > Chúng tôi không chấp nhận bảo lưu (freeze) thẻ trong bất kỳ khoảng thời gian nào dài hơn hoặc ngắn hơn một tháng. Cụ thể, việc bị ốm vài ngày, đi nghỉ mát một tuần hay một kỳ nghỉ cuối tuần kéo dài, hay đi công tác xa đều không đủ điều kiện để được bảo lưu hoặc hoàn tiền dưới mọi hình thức. Nếu 123 Fitness muốn, họ có thể—với điều kiện khách hàng có lịch sử thanh toán đúng hạn và tư cách tốt—cộng dồn số buổi tương ứng để phân bổ trong thời gian do 123 Fitness quyết định. Việc này nhằm giảm bớt công việc hành chính không cần thiết và bắt buộc mọi người phải có trách nhiệm đến lớp tập luyện.
 
-Tại sao phải vượt qua bao nhiêu rào cản chỉ để đổi lấy chu kỳ thanh toán mang lại “lợi nhuận nhiều hơn khoảng 8%”? Bởi vì kinh doanh là một trò chơi toán học, và những xu lẻ cũng tích tiểu thành đại… luôn luôn là vậy. Nếu một phòng gym trung bình hoạt động với biên lợi nhuận 12% một năm, và họ chuyển chu kỳ thanh toán từ hàng tháng sang mỗi 28 ngày, họ sẽ gia tăng lợi nhuận thêm 7,7%. Nhưng trong bối cảnh này, **từ mức 12% nhảy vọt lên 19,7% lợi nhuận giữ lại tương đương với mức tăng trưởng 64% về lợi nhuận ròng.**
+Tại sao phải vượt qua bao nhiêu rào cản chỉ để đổi lấy chu kỳ thanh toán mang lại “lợi nhuận nhiều hơn khoảng 8%”? Bởi vì kinh doanh là một trò chơi toán học, và những xu lẻ cũng tích tiểu thành đại… luôn luôn là vậy. Nếu một phòng gym trung bình hoạt động với biên lợi nhuận 12% một năm, và họ chuyển chu kỳ thanh toán từ hàng tháng sang mỗi 28 ngày, họ sẽ gia tăng lợi nhuận thêm 7.7%. Nhưng trong bối cảnh này, **từ mức 12% nhảy vọt lên 19.7% lợi nhuận giữ lại tương đương với mức tăng trưởng 64% về lợi nhuận ròng.**
 
 Giờ hãy nói về những con số tiền thật việc thật.
 
-Một phòng gym trung bình tạo ra \$12,000 doanh thu mỗi tháng, tức là \$144,000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng \$17,280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
+Một phòng gym trung bình tạo ra $12,000 doanh thu mỗi tháng, tức là $144,000 mỗi năm. Họ đang bỏ túi mức trung bình của ngành là 12%, tương đương khoảng $17,280 mỗi năm. (Lưu ý nhé, nếu vài con số ở đây có chênh lệch một chút so với ví dụ trước, đừng có xoắn. Đây chỉ là ví dụ minh họa thôi).
 
-Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ \$17,280 lên \$29,280. Và bạn KHÔNG PHẢI THAY ĐỔI MỌI THỨ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
+Nếu bạn áp dụng thay đổi này và chuyển từ chu kỳ thanh toán hàng tháng sang chu kỳ 28 ngày, số tiền bỏ túi của bạn sẽ tăng từ $17,280 lên $29,280. Và bạn KHÔNG PHẢI THAY ĐỔI BẤT CỨ THỨ GÌ ngoại trừ chu kỳ thanh toán. Nếu bạn kết hợp chiến thuật này với một đợt tăng giá nữa, kết quả sẽ cực kỳ bùng nổ.
 
 Đó mới là lúc để bạn thấy hào hứng chứ.
 
-Vừa muốn ăn bánh lại vừa muốn còn bánh ư? Hoàn toàn được. Khi bán hàng, hãy tư vấn mức giá theo tuần cho khách, nhưng cấu hình hệ thống thanh toán thực tế theo chu kỳ 28 ngày để giảm tải công việc hành chính. Đây là phương án trọn vẹn đôi đường. Nhược điểm duy nhất là bạn sẽ mất đi hiệu ứng "cạo lông cừu" (giúp khách hàng không bị sốc vì khoản trừ tiền lớn). Nhưng bù lại, sự kết hợp này mang lại cho bạn toàn bộ những lợi ích sau:
+Vừa muốn ăn bánh lại vừa muốn còn bánh ư? Hoàn toàn được. Khi bán hàng, hãy tư vấn mức giá theo tuần cho khách, nhưng cấu hình hệ thống thanh toán thực tế theo chu kỳ 28 ngày để giảm tải công việc hành chính. Đây là phương án trọn vẹn đôi đường. Nhược điểm duy nhất là bạn sẽ mất đi hiệu ứng “cạo lông cừu” (giúp khách hàng không bị sốc vì khoản trừ tiền lớn). Nhưng bù lại, sự kết hợp này mang lại cho bạn toàn bộ những lợi ích sau:
 
 - Dòng tiền vào và dòng tiền ra hoàn toàn khớp nhau.
 
@@ -2405,7 +2416,7 @@ Tóm lại là...
 
 #### **Tóm tắt (Summary)**
 
-Hãy quảng cáo mức giá là \$49/tuần cho tất cả khách hàng mới và cài đặt hệ thống thanh toán tự động theo chu kỳ 28 ngày. Chúng tôi đang áp dụng cách này cho doanh nghiệp của mình và rất hài lòng với nó. Dù chọn phương án nào đi nữa, bạn cũng sẽ thấy lợi nhuận tăng trưởng MẠNH MẼ. Và nếu bạn kết hợp việc thay đổi chu kỳ thanh toán với một đợt tăng giá, bạn sẽ chứng kiến mức lợi nhuận bùng nổ gấp 3–5 lần giống như rất nhiều chủ phòng gym khác đang đạt được.
+Hãy quảng cáo mức giá là $49/tuần cho tất cả khách hàng mới và cài đặt hệ thống thanh toán tự động theo chu kỳ 28 ngày. Chúng tôi đang áp dụng cách này cho doanh nghiệp của mình và rất hài lòng với nó. Dù chọn phương án nào đi nữa, bạn cũng sẽ thấy lợi nhuận tăng trưởng MẠNH MẼ. Và nếu bạn kết hợp việc thay đổi chu kỳ thanh toán với một đợt tăng giá, bạn sẽ chứng kiến mức lợi nhuận bùng nổ gấp 3–5 lần giống như rất nhiều chủ phòng gym khác đang đạt được.
 
 Bạn làm được mà.
 
@@ -2417,7 +2428,7 @@ Phần tiếp theo, chúng ta sẽ khám phá sự kỳ diệu mà bạn có th�
 
 1. Cung cấp hai cấp độ dịch vụ: nhóm lớn (large group) và nhóm nhỏ (nhóm 1 kèm 4).
 
-2. Gói nhóm lớn nên có giá từ \$39–$49/tuần hoặc \$167–$225 tính theo chu kỳ 28 ngày.
+2. Gói nhóm lớn nên có giá từ $39–$49/tuần hoặc $167–$225 tính theo chu kỳ 28 ngày.
 
 3. Hãy tin vào bản thân. Hãy nhớ rằng việc thu phí cao hơn sẽ mang lại kết quả tốt hơn cho khách hàng, và việc bạn duy trì được việc kinh doanh sẽ giúp ích cho họ nhiều hơn bất cứ điều gì khác.
 
@@ -2466,33 +2477,33 @@ Hãy cùng mổ xẻ chi tiết từng đòn bẩy.
 &emsp;→ Tăng công suất trên mỗi mét vuông sàn
 &emsp;→ Tăng lợi nhuận trên từng buổi tập
 
-##### **Vấn nạn "Không giới hạn" (The “Unlimited” Problem)**
+##### **Vấn nạn “Không giới hạn” (The “Unlimited” Problem)**
 
-Điều này có thể gây tranh cãi, nhưng tôi tin rằng bất cứ thứ gì được gắn mác "không giới hạn" đều bị khách hàng coi là kém giá trị. Các chủ phòng gym tung ra các gói dịch vụ không giới hạn với ý định gia tăng giá trị. Nhưng theo tôi, làm như vậy chẳng khác nào bạn đang ngầm tuyên bố với khách hàng rằng: chính bạn còn coi rẻ bản thân và sản phẩm của mình đến mức sẵn sàng phát miễn phí bao nhiêu tùy thích.
+Điều này có thể gây tranh cãi, nhưng tôi tin rằng bất cứ thứ gì được gắn mác “không giới hạn” đều bị khách hàng coi là kém giá trị. Các chủ phòng gym tung ra các gói dịch vụ không giới hạn với ý định gia tăng giá trị. Nhưng theo tôi, làm như vậy chẳng khác nào bạn đang ngầm tuyên bố với khách hàng rằng: chính bạn còn coi rẻ bản thân và sản phẩm của mình đến mức sẵn sàng phát miễn phí bao nhiêu tùy thích.
 
-Hãy nghĩ về một vài ví dụ dịch vụ "dùng tẹt ga / không giới hạn":
-- Netflix: 9,99 USD*/tháng
+Hãy nghĩ về một vài ví dụ dịch vụ “dùng tẹt ga / không giới hạn”:
+- Netflix: 9.99 USD*/tháng
 - Planet Fitness: 10 USD/tháng
 - Các chuỗi phòng gym thương mại đại trà (Globo Gyms): 29 USD/tháng  
 *(Mức giá tính đến năm 2018).*
 
-Bạn đã bao giờ nghe thấy gói "huấn luyện cá nhân (personal training) không giới hạn" bao giờ chưa? Dĩ nhiên là không, vì huấn luyện cá nhân là dịch vụ có giá trị cao.
+Bạn đã bao giờ nghe thấy gói “huấn luyện cá nhân (personal training) không giới hạn” bao giờ chưa? Dĩ nhiên là không, vì huấn luyện cá nhân là dịch vụ có giá trị cao.
 
 Tôi tin rằng dịch vụ chúng ta mang lại cũng giá trị tương đương, và do đó tuyệt đối không nên bán dưới dạng không giới hạn, trừ phi rơi vào một số trường hợp rất đặc thù (tôi sẽ đề cập ngay sau đây).
 
-##### **Vấn nạn "Không giới hạn" → Giải pháp**
+##### **Vấn nạn “Không giới hạn” → Giải pháp**
 
-**6. Gọi chúng là "buổi tập" (sessions), đừng gọi là "lớp học" (classes).** Ngôn từ cực kỳ quan trọng. Bạn cần bắt đầu trân trọng thời gian và công sức của mình hơn, và điều đó xuất phát từ việc bạn cùng đội ngũ sử dụng những từ ngữ mang tính cao cấp. "Lớp học" thì ở đâu người ta cũng kiếm được với cái giá rẻ như cho. Nếu muốn tạo sự khác biệt, hãy dùng thuật ngữ gắn liền với huấn luyện cá nhân và các dịch vụ có định lượng cụ thể. Điều này sẽ ăn sâu vào văn hóa doanh nghiệp, và rồi khách hàng cũng sẽ trân quý thời gian của bạn hệt như chính bạn vậy.
+**6. Gọi chúng là “buổi tập” (sessions), đừng gọi là “lớp học” (classes).** Ngôn từ cực kỳ quan trọng. Bạn cần bắt đầu trân trọng thời gian và công sức của mình hơn, và điều đó xuất phát từ việc bạn cùng đội ngũ sử dụng những từ ngữ mang tính cao cấp. “Lớp học” thì ở đâu người ta cũng kiếm được với cái giá rẻ như cho. Nếu muốn tạo sự khác biệt, hãy dùng thuật ngữ gắn liền với huấn luyện cá nhân và các dịch vụ có định lượng cụ thể. Điều này sẽ ăn sâu vào văn hóa doanh nghiệp, và rồi khách hàng cũng sẽ trân quý thời gian của bạn hệt như chính bạn vậy.
 
-**7. Chuyển từ "không giới hạn" sang gói "3 buổi/tuần".** Chỉ một tinh chỉnh nhỏ này thôi sẽ nhân đôi số tiền cơ sở của bạn có thể kiếm được chỉ sau một đêm. Hãy chuyển tất cả mọi người sang tập cố định: hoặc Thứ Hai / Thứ Tư / Thứ Sáu, hoặc Thứ Ba / Thứ Năm / Thứ Bảy. Khi tư vấn chốt gói, hãy mở đầu bằng câu hỏi: *"Lịch Thứ Ba, Thứ Năm và Thứ Bảy có tiện cho anh/chị không?"*. Bởi vì nếu chọn phương án nào cũng được, họ sẽ gật đầu ngay với phương án đầu tiên bạn đề xuất. Nhưng nếu bạn hỏi lịch Thứ Hai / Tư / Sáu trước, ai cũng sẽ nhao vào khung giờ đó và các ca Thứ Ba / Năm / Bảy sẽ bị bỏ trống.
+**7. Chuyển từ “không giới hạn” sang gói “3 buổi/tuần”.** Chỉ một tinh chỉnh nhỏ này thôi sẽ nhân đôi số tiền cơ sở của bạn có thể kiếm được chỉ sau một đêm. Hãy chuyển tất cả mọi người sang tập cố định: hoặc Thứ Hai / Thứ Tư / Thứ Sáu, hoặc Thứ Ba / Thứ Năm / Thứ Bảy. Khi tư vấn chốt gói, hãy mở đầu bằng câu hỏi: *“Lịch Thứ Ba, Thứ Năm và Thứ Bảy có tiện cho anh/chị không?”*. Bởi vì nếu chọn phương án nào cũng được, họ sẽ gật đầu ngay với phương án đầu tiên bạn đề xuất. Nhưng nếu bạn hỏi lịch Thứ Hai / Tư / Sáu trước, ai cũng sẽ nhao vào khung giờ đó và các ca Thứ Ba / Năm / Bảy sẽ bị bỏ trống.
 
 Nếu có ai thắc mắc tại sao phòng tập lại không có gói không giới hạn, bạn có thể giải thích đại loại như:
 
-> *"Chúng tôi yêu cầu hội viên cam kết những ngày tập cố định, bởi vì nếu anh/chị nghĩ lúc nào đến cũng được thì rốt cuộc sẽ biến thành chẳng bao giờ đến. Chúng tôi muốn mọi người lên lịch cho buổi tập hệt như một cuộc hẹn quan trọng, có như vậy tỷ lệ đi tập đầy đủ mới cao nhất."*
+> *“Chúng tôi yêu cầu hội viên cam kết những ngày tập cố định, bởi vì nếu anh/chị nghĩ lúc nào đến cũng được thì rốt cuộc sẽ biến thành chẳng bao giờ đến. Chúng tôi muốn mọi người lên lịch cho buổi tập hệt như một cuộc hẹn quan trọng, có như vậy tỷ lệ đi tập đầy đủ mới cao nhất.”*
 
 HOẶC:
 
-> *"Chúng tôi xếp các khung giờ cố định này để theo sát và chịu trách nhiệm với kết quả của anh/chị. Chúng tôi biết chính xác khi nào nên đợi anh/chị đến, để nếu vì lý do gì đó anh/chị vắng mặt, chúng tôi có thể chủ động liên hệ ngay. Nhờ vậy, chúng tôi giữ anh/chị bám sát cam kết và giúp anh/chị đạt được mục tiêu của mình."*
+> *“Chúng tôi xếp các khung giờ cố định này để theo sát và chịu trách nhiệm với kết quả của anh/chị. Chúng tôi biết chính xác khi nào nên đợi anh/chị đến, để nếu vì lý do gì đó anh/chị vắng mặt, chúng tôi có thể chủ động liên hệ ngay. Nhờ vậy, chúng tôi giữ anh/chị bám sát cam kết và giúp anh/chị đạt được mục tiêu của mình.”*
 
 **8. Tăng giá.** Vâng, tôi biết chứ, tôi đã nhắc đi nhắc lại điều này rồi. Nhưng hãy nhớ rằng, khi bạn chuyển sang số buổi có giới hạn, bạn đang cung cấp nhiều dịch vụ và sự quan tâm hơn. Tôi cam đoan với bạn rằng con người luôn coi trọng những nguồn lực khan hiếm. Cứ thử đi rồi bạn sẽ thấy. Tôi đã chứng kiến không biết bao nhiêu chủ phòng gym từ chỗ chật vật bán gói không giới hạn (với giá 118 USD/tháng) chuyển sang chốt sale cái rụp với gói 3 buổi/tuần (với giá 49 USD/tuần – tức gần 200 USD/tháng). Tinh chỉnh nhỏ đó vừa nhân đôi lợi nhuận, vừa nhân đôi công suất của họ — đồng nghĩa với việc họ có tiềm năng nhân bốn lợi nhuận tương lai mà không cần mở thêm cơ sở thứ hai. Đó chính là bài toán kinh doanh tôi thích nhìn thấy từ một sự thay đổi duy nhất!
 
@@ -2508,7 +2519,7 @@ Nếu bạn còn lo lắng về việc tăng giá, bạn luôn có thể áp d�
 
 Hiển nhiên là với đòn bẩy này, mục đích KHÔNG PHẢI là làm cho khách hàng đi tập ít đi. Làm thế thì tỷ lệ rời bỏ (*attrition*) sẽ tăng vọt lên tận nóc nhà, và bạn sẽ rơi vào tình cảnh bi đát hơn lúc bắt đầu. Ngoài chuyện phi đạo đức ra, đó đơn giản là một cách làm kinh doanh tồi tệ.
 
-Vì vậy, bạn phải tập trung tác động vào yếu tố (B): mức độ phân bổ hội viên và tỷ lệ "lấp đầy" trung bình của mỗi ca tập. Điều này cho phép bạn tối đa hóa số giờ đứng lớp mỗi ngày so với quy mô hội viên hiện tại.
+Vì vậy, bạn phải tập trung tác động vào yếu tố (B): mức độ phân bổ hội viên và tỷ lệ “lấp đầy” trung bình của mỗi ca tập. Điều này cho phép bạn tối đa hóa số giờ đứng lớp mỗi ngày so với quy mô hội viên hiện tại.
 
 Vấn đề là, nếu tỷ lệ này bị lệch, bạn sẽ mở ra quá nhiều ca tập vắng khách, khiến chi phí cố định/vận hành (*overhead*) âm thầm đội lên. Đây chính là căn bệnh của hầu hết các phòng gym: họ mở quá nhiều ca tập so với quy mô hội viên thực tế. (Chúng ta sẽ bàn kỹ hơn ở phần chi phí vận hành).
 
@@ -2532,16 +2543,16 @@ Mẹo nhỏ này cực kỳ hiệu quả. Hãy áp dụng ngay.
 
 Chiêu này tôi học lỏm 100% từ Orangetheory Fitness. Tôi không dám chắc họ có phải người đầu tiên nghĩ ra trò này không, nhưng dưới góc nhìn của tôi, họ là những người triển khai xuất sắc nhất.
 
-Ý tưởng rất đơn giản: khách hàng sẽ bị tính phí nếu không đến tập mà không báo trước. Dưới góc độ bán hàng, bạn nói với khách: *"Đây là cú hích giúp anh/chị lết đến phòng tập vào những ngày bỗng dưng lười biếng."* Còn dưới góc độ kinh doanh, bạn có thể bồi thêm: *"Phòng tập chúng tôi rất đông, và việc anh/chị vắng mặt sẽ lấy mất một chỗ tập của người khác đáng lẽ rất cần."*
+Ý tưởng rất đơn giản: khách hàng sẽ bị tính phí nếu không đến tập mà không báo trước. Dưới góc độ bán hàng, bạn nói với khách: *“Đây là cú hích giúp anh/chị lết đến phòng tập vào những ngày bỗng dưng lười biếng.”* Còn dưới góc độ kinh doanh, bạn có thể bồi thêm: *“Phòng tập chúng tôi rất đông, và việc anh/chị vắng mặt sẽ lấy mất một chỗ tập của người khác đáng lẽ rất cần.”*
 
-Mức phí hủy lịch thông thường là 15 USD cho mỗi lần vắng mặt. Hãy gọi đó là "biện pháp nâng cao tinh thần trách nhiệm" (*accountability measure*). Nhưng chỉ với một mũi tên trúng ba đích, cách làm này giúp: 
+Mức phí hủy lịch thông thường là 15 USD cho mỗi lần vắng mặt. Hãy gọi đó là “biện pháp nâng cao tinh thần trách nhiệm” (*accountability measure*). Nhưng chỉ với một mũi tên trúng ba đích, cách làm này giúp: 
 1. Tăng tỷ lệ đi tập ở các ca mong muốn; 
 2. Giảm tỷ lệ rời bỏ (*attrition*), vì khách càng đi tập đều thì họ càng gắn bó lâu; 
 3. Trở thành một nguồn doanh thu hoàn toàn riêng biệt cho bạn.
 
 Về mặt công nghệ, việc sở hữu một phần mềm CRM có tích hợp tính năng đặt lịch online sẽ giúp bạn quản lý việc này dễ dàng hơn rất nhiều.
 
-Chỉ riêng hai mẹo này thôi đã đủ giúp bạn "phết bơ đều lên miếng bánh", khai thác tối đa giá trị từ từng đồng tiền thuê mặt bằng mà bạn đang phải trả mỗi tháng.
+Chỉ riêng hai mẹo này thôi đã đủ giúp bạn “phết bơ đều lên miếng bánh”, khai thác tối đa giá trị từ từng đồng tiền thuê mặt bằng mà bạn đang phải trả mỗi tháng.
 
 ##### **Đòn bẩy vi mô công suất #3: Thời lượng buổi tập (Duration)**
 
@@ -2555,7 +2566,7 @@ Còn khách hàng bình thường chỉ muốn vóc dáng đẹp và đảm bả
 
 Giải pháp là nâng cao hiệu quả vận hành. Bạn phục vụ được càng nhiều người trên cùng một diện tích sàn, số tiền kiếm được trên mỗi ca tập và trên mỗi mét vuông càng cao. Điều này giúp bạn nhận được NHIỀU HƠN từ nguồn lực ÍT HƠN.
 
-##### **Vấn nạn "Tập 60 phút / Nghỉ 15 phút" → Giải pháp**
+##### **Vấn nạn “Tập 60 phút / Nghỉ 15 phút” → Giải pháp**
 
 Giải pháp cho vấn đề này rất đơn giản. Tôi khuyến nghị hầu như mọi cơ sở fitness nên chuyển sang các ca tập 45 phút chạy nối tiếp nhau liên tục (*back-to-back*), thay vì ca 60 phút tiêu chuẩn kèm 15 phút nghỉ giải lao.
 
@@ -2585,18 +2596,18 @@ Nhưng còn 15 phút tập luyện bị bớt đi thì sao?
 
 Câu hỏi hay. Câu trả lời ngắn gọn và ngọt ngào là: Chẳng hề hấn gì cả. Bạn có thể nghe thấy vài tiếng cằn nhằn từ các hội viên kỳ cựu (OGs), nhưng rồi họ cũng sẽ quen thôi. Bản tính con người là ghét thay đổi, kể cả khi sự thay đổi đó tốt hơn và tiện lợi hơn cho họ. Đó là lý do tại sao tôi khuyên bạn một khi đã đổi thì phải đổi toàn bộ. Làm một lần cho xong để đối mặt với phản ứng ngược rồi bước qua nó. Đã cắt là cắt một nhát thật dứt khoát (*Cut once, cut deep*). (Tôi sẽ nói kỹ hơn về quá trình chuyển đổi này ở Chương 11).
 
-Khi khách hàng hỏi: *"Tại sao phòng tập lại đổi lịch thế này?"*, bạn hãy trả lời đại loại như:
+Khi khách hàng hỏi: *“Tại sao phòng tập lại đổi lịch thế này?”*, bạn hãy trả lời đại loại như:
 
-- *"Chúng tôi muốn bổ sung thêm khung giờ để thuận tiện nhất cho tất cả mọi người. Chúng tôi nhận thấy một số ca tập đông hơn hẳn các ca khác. Bằng cách mở thêm nhiều khung giờ, chúng tôi có thể phục vụ được nhiều người hơn."*
-- *"Việc cung cấp thêm lựa chọn, đặc biệt vào những giờ cao điểm nhất, giúp chúng ta giải quyết tình trạng bãi giữ xe bị quá tải."*
-- *"Chúng tôi nhận ra trước đây có quá nhiều thời gian chết lơ đãng giữa các ca tập. Với cách này, anh/chị có thể đến sớm khởi động và giao lưu, nhưng hễ chuông reo một cái là chúng ta vào bài tập ngay lập tức."*
-- *"Việc chia nhỏ ca tập giúp các huấn luyện viên quan tâm sát sao hơn đến từng cá nhân vì số lượng học viên mỗi ca đã ít đi."*
+- *“Chúng tôi muốn bổ sung thêm khung giờ để thuận tiện nhất cho tất cả mọi người. Chúng tôi nhận thấy một số ca tập đông hơn hẳn các ca khác. Bằng cách mở thêm nhiều khung giờ, chúng tôi có thể phục vụ được nhiều người hơn.”*
+- *“Việc cung cấp thêm lựa chọn, đặc biệt vào những giờ cao điểm nhất, giúp chúng ta giải quyết tình trạng bãi giữ xe bị quá tải.”*
+- *“Chúng tôi nhận ra trước đây có quá nhiều thời gian chết lơ đãng giữa các ca tập. Với cách này, anh/chị có thể đến sớm khởi động và giao lưu, nhưng hễ chuông reo một cái là chúng ta vào bài tập ngay lập tức.”*
+- *“Việc chia nhỏ ca tập giúp các huấn luyện viên quan tâm sát sao hơn đến từng cá nhân vì số lượng học viên mỗi ca đã ít đi.”*
 
 *Lưu ý đặc biệt cho các cơ sở diện tích nhỏ:* Nếu phòng tập của bạn chỉ phục vụ được từ 15 người trở xuống mỗi ca, tôi đặc biệt khuyên bạn nên chuyển hẳn sang các ca tập 30 phút. Tại sao? Bởi vì nếu bạn chạy ca 30 phút và chỉ chứa được 12 người chẳng hạn, thì mỗi giờ bạn có thể đón tới 24 khách. Đó là một cú BỨT PHÁ LỚN về công suất.
 
 Và với mức giá chúng ta đang thu, bạn phải bằng mọi giá kéo được từ 20 người trở lên cho mỗi ca tập.
 
-Bằng không, phương án khôn ngoan hơn là bạn duy trì 2 ca tập nhóm nhỏ 1 kèm 4 (*one-on-four*) chạy song song cùng lúc và chỉ chuyên sâu vào các gói dịch vụ giá trị cao (*high-ticket*, từ 500 USD/tháng trở lên). Nhưng tôi vẫn khuyên bạn nên bán các ca tập ngắn hơn. Ca ngắn cũng dễ chốt sale hơn. Hãy nhớ rằng: nỗ lực bỏ ra là CHI PHÍ chứ không phải lợi ích. Nếu khách hàng đạt được kết quả trong thời gian ngắn hơn, họ sẽ hạnh phúc hơn, thế nên đừng để điều này làm vướng bận tâm lý của bạn. Bạn hoàn toàn có thể đẩy các ca tập ngắn đó lên mức "cháy hết mình" (*balls-to-wall hard*), để khi bước ra về, ai nấy đều lâng lâng trong cơn say endorphin mà không bị kiệt sức đến mức suy sụp.
+Bằng không, phương án khôn ngoan hơn là bạn duy trì 2 ca tập nhóm nhỏ 1 kèm 4 (*one-on-four*) chạy song song cùng lúc và chỉ chuyên sâu vào các gói dịch vụ giá trị cao (*high-ticket*, từ 500 USD/tháng trở lên). Nhưng tôi vẫn khuyên bạn nên bán các ca tập ngắn hơn. Ca ngắn cũng dễ chốt sale hơn. Hãy nhớ rằng: nỗ lực bỏ ra là CHI PHÍ chứ không phải lợi ích. Nếu khách hàng đạt được kết quả trong thời gian ngắn hơn, họ sẽ hạnh phúc hơn, thế nên đừng để điều này làm vướng bận tâm lý của bạn. Bạn hoàn toàn có thể đẩy các ca tập ngắn đó lên mức “cháy hết mình” (*balls-to-wall hard*), để khi bước ra về, ai nấy đều lâng lâng trong cơn say endorphin mà không bị kiệt sức đến mức suy sụp.
 
 ##### **Đòn bẩy vi mô công suất #4: Không gian vật lý (Physical Space)**
 
@@ -2627,13 +2638,13 @@ Bước tiếp theo đòi hỏi một chút công sức, nhưng đây thường 
 
 Chúng tôi đập bỏ toàn bộ các phòng làm việc cá nhân.
 
-"Phòng chốt sale" sẽ được biến thành một chiếc bàn làm việc vách ngăn di động (*cubby/cubicle*) có thể nhét gọn vào một góc sảnh đón tiếp.
+“Phòng chốt sale” sẽ được biến thành một chiếc bàn làm việc vách ngăn di động (*cubby/cubicle*) có thể nhét gọn vào một góc sảnh đón tiếp.
 
 Nó vẫn hoàn thành xuất sắc nhiệm vụ chốt sale. Còn các hình ảnh, câu chuyện khách hàng thành công (*social proof*) thì bạn có thể trưng bày ngay tại khu vực chờ/sảnh lễ tân.
 
 Việc dẹp bỏ một phòng làm việc thông thường sẽ giúp bạn đón thêm được 4 người nữa cho mỗi ca tập. Tính trong 7 ca tập mỗi ngày, bạn có thêm 28 lượt tập/ngày; và với việc khách tập 3 buổi/tuần thay vì 6 buổi (lại nhân đôi công suất thêm một lần nữa), bạn có thể nâng công suất tối đa cho lượng hội viên thanh toán tự động định kỳ (*EFT*) lên thêm 56 người — tương đương bỏ túi thêm 11,000 USD/tháng. Quá hời phải không nào!
 
-Đến đây, nếu bạn đang băn khoăn: *"Thế tôi sẽ ngồi làm việc ở đâu?"*, câu trả lời là... bất cứ đâu NGOÀI phòng gym. Nếu bạn làm đúng theo những gì được vạch ra trong cuốn sách này, thì vào thời điểm phòng gym chạm trần công suất, bạn đáng lẽ phải rút chân ra khỏi việc vận hành thường nhật để hoàn toàn bước vào vai trò của một người chủ phòng gym thực thụ. Điều đó đồng nghĩa với việc phòng gym phải tự vận hành trơn tru mà không cần bạn phải có mặt ở đó.
+Đến đây, nếu bạn đang băn khoăn: *“Thế tôi sẽ ngồi làm việc ở đâu?”*, câu trả lời là... bất cứ đâu NGOÀI phòng gym. Nếu bạn làm đúng theo những gì được vạch ra trong cuốn sách này, thì vào thời điểm phòng gym chạm trần công suất, bạn đáng lẽ phải rút chân ra khỏi việc vận hành thường nhật để hoàn toàn bước vào vai trò của một người chủ phòng gym thực thụ. Điều đó đồng nghĩa với việc phòng gym phải tự vận hành trơn tru mà không cần bạn phải có mặt ở đó.
 
 Dĩ nhiên, bạn hoàn toàn có thể ghé qua kiểm tra mọi thứ, nhưng đừng bao giờ cảm thấy tội lỗi vì không có mặt ở phòng tập. Bạn sẽ cống hiến cho doanh nghiệp của mình tốt hơn rất nhiều bằng cách làm việc **TRÊN** doanh nghiệp (*working ON it*), chứ không phải cắm mặt làm việc **TRONG** doanh nghiệp (*working IN it*).
 
@@ -2645,16 +2656,16 @@ Dĩ nhiên, bạn hoàn toàn có thể ghé qua kiểm tra mọi thứ, nhưng 
 
 Được rồi, vi đòn bẩy cuối cùng này là một đòn bẩy cực kỳ quan trọng. Đây là một trong những thứ khiến vô số phòng gym phải trầy da tróc vẩy và là rào cản lớn nhất mà đội ngũ của tôi gặp phải trong các cuộc gọi tư vấn bán hàng:
 
-*"Làm sao tôi có thể đảm bảo những người mới toanh bắt kịp với cách tập luyện ở đây?"*
+*“Làm sao tôi có thể đảm bảo những người mới toanh bắt kịp với cách tập luyện ở đây?”*
 
 Khách hàng mới bước chân vào phòng tập đáng lẽ phải là một niềm vui lớn. Nhưng thực tế nó lại là nguồn cơn gây stress vì nhiều lý do:
 
 - Bạn muốn gây ấn tượng mạnh nhất với khách mới vì bạn BẮT BUỘC CẦN họ tiếp tục gia hạn, nhưng bạn lại gặp muôn vàn khó khăn để hòa nhập họ vào một cỗ máy đang chạy băng băng.
-- Các hội viên kỳ cựu (OGs) phàn nàn rằng những "tân binh" đang làm chậm nhịp độ tập của họ.
+- Các hội viên kỳ cựu (OGs) phàn nàn rằng những “tân binh” đang làm chậm nhịp độ tập của họ.
 - Bạn thường phải mở những khung giờ tập luyện kỹ năng oái oăm như 7:00 sáng hoặc 8:00 tối để rèn cho họ sẵn sàng bước vào các bài tập nặng hơn.
 - Bạn phải chi thêm tiền trả lương huấn luyện viên cho các khung giờ đặc biệt mỗi khi tung ra chiến dịch quảng cáo mới, điều này càng bào mòn biên lợi nhuận đầu phễu của những gói ưu đãi rào cản thấp (*low-barrier offers*).
 
-Vấn đề này xuất hiện thường xuyên hơn ở các cơ sở thiên về tập tạ đòn (*barbell*) và sức mạnh so với các phòng tập dạng bootcamp. Nhưng căn bệnh này có thể len lỏi vào bất kỳ loại hình phòng gym nào. Nút thắt lớn nhất là người mới rất khó hòa nhập vào cộng đồng. Họ gần như bị cô lập với các bài tập vỡ lòng vào những khung giờ kỳ cục — nếu họ thực sự có mặt — trước khi chán nản rồi bỏ cuộc. Đã vậy ngày nay còn xuất hiện tệp khách "tiền-người-mới" (*pre-beginners*) — những người mà ngay cả một cái squat bằng trọng lượng cơ thể cũng khó lòng làm nổi.
+Vấn đề này xuất hiện thường xuyên hơn ở các cơ sở thiên về tập tạ đòn (*barbell*) và sức mạnh so với các phòng tập dạng bootcamp. Nhưng căn bệnh này có thể len lỏi vào bất kỳ loại hình phòng gym nào. Nút thắt lớn nhất là người mới rất khó hòa nhập vào cộng đồng. Họ gần như bị cô lập với các bài tập vỡ lòng vào những khung giờ kỳ cục — nếu họ thực sự có mặt — trước khi chán nản rồi bỏ cuộc. Đã vậy ngày nay còn xuất hiện tệp khách “tiền-người-mới” (*pre-beginners*) — những người mà ngay cả một cái squat bằng trọng lượng cơ thể cũng khó lòng làm nổi.
 
 Rất khó để giữ chân mọi người quay lại khi họ không cảm thấy được chào đón tại cơ sở và khi phải đối mặt với một đường dốc học tập quá cao để bắt kịp nhịp độ chung. (Đây chính là mấu chốt của bài toán rời bỏ khách hàng mà tôi sẽ phân tích sâu ở các chương sau).
 
@@ -2667,7 +2678,7 @@ Vậy làm thế nào để bạn thực sự giành chiến thắng?
 
 Việc đầu tiên cần làm là nhận diện rõ bạn đang vướng phải hai vấn đề sau:
 
-1. **Vấn đề Onboarding (Hòa nhập hội viên mới):** Làm sao để tích hợp tệp "tiền-người-mới" và các khách hàng mới khác vào phòng gym sao cho họ có khả năng ở lại cao nhất, đồng thời giảm thiểu tối đa chi phí vận hành phát sinh (*overhead*). Vấn đề này ảnh hưởng trực tiếp đến khâu thu hút khách hàng (*acquisition*) và tỷ lệ rời bỏ (*attrition*).
+1. **Vấn đề Onboarding (Hòa nhập hội viên mới):** Làm sao để tích hợp tệp “tiền-người-mới” và các khách hàng mới khác vào phòng gym sao cho họ có khả năng ở lại cao nhất, đồng thời giảm thiểu tối đa chi phí vận hành phát sinh (*overhead*). Vấn đề này ảnh hưởng trực tiếp đến khâu thu hút khách hàng (*acquisition*) và tỷ lệ rời bỏ (*attrition*).
 2. **Vấn đề Nhảy dây (Jump Rope Problem):** Những bài tập có tỷ suất sinh lời trên diện tích sàn cực kỳ thấp, làm bóp nghẹt công suất ca tập của phòng gym.
 
 Tin vui là chúng tôi đã tìm ra cách tháo gỡ triệt để những vấn đề này tại các phòng gym của mình, và bạn hoàn toàn có thể sao chép y nguyên.
@@ -2676,7 +2687,7 @@ Tin vui là chúng tôi đã tìm ra cách tháo gỡ triệt để những vấ
 
 Đối với mỗi bài tập, hãy thiết kế thêm một bài tập thứ hai dễ hơn được thực hiện song song cùng lúc với bài tập gốc. Cách này cho phép những người mới toanh chưa có chút kinh nghiệm thể hình nào vẫn hoàn thành tốt buổi tập, trong khi vẫn cung cấp các bài tập đủ nặng cho các hội viên lâu năm (OGs). Hai bài tập này phải diễn ra song song 100% — cùng tác động vào một nhóm cơ và cùng một kiểu chuyển động (*movement patterns*), chỉ là được thoái lui độ khó (*regressive*). Điều này cũng mang lại cho người mới thêm một thước đo tiến bộ nữa bên cạnh các chỉ số thành phần cơ thể (*body composition*).
 
-> *"Sara này, khi em mới bắt đầu ở đây 6 tuần trước, em còn chật vật mới hoàn thành nổi các bài tập Cấp độ 2 (Tier 2). Thế mà bây giờ 2/3 bài tập của em đã chuyển lên Cấp độ 1 (Tier 1) rồi đấy. Và đó mới chỉ là sau 6 tuần thôi nhé. Thử tưởng tượng xem em sẽ tiến xa đến đâu sau 6 tháng nữa!"*
+> *“Sara này, khi em mới bắt đầu ở đây 6 tuần trước, em còn chật vật mới hoàn thành nổi các bài tập Cấp độ 2 (Tier 2). Thế mà bây giờ 2/3 bài tập của em đã chuyển lên Cấp độ 1 (Tier 1) rồi đấy. Và đó mới chỉ là sau 6 tuần thôi nhé. Thử tưởng tượng xem em sẽ tiến xa đến đâu sau 6 tháng nữa!”*
 
 **Ví dụ về Giáo án Hai cấp độ (Two-Tier Programming):**
 - **Cấp độ 1 (Tier 1):** BB Back Squat (Gánh tạ đòn sau), BB Bench Press (Nằm đẩy tạ đòn), BB Row (Kéo lưng tạ đòn).
@@ -2685,19 +2696,19 @@ Tin vui là chúng tôi đã tìm ra cách tháo gỡ triệt để những vấ
 Dưới đây là một vài mẹo giúp chiến lược này phát huy hiệu quả tối đa:
 
 - **Loại bỏ các động tác phức tạp và ngốn diện tích:** Chẳng hạn như nhảy dây đúp (*double unders*) hay các bài cử tạ Olympic. Nhờ vậy, bạn sẽ cần ít huấn luyện viên hơn trên mỗi ca tập. Người mới cũng đỡ bị ngợp vì không phải học quá nhiều kỹ thuật phức tạp. Bạn sẽ có thêm diện tích để đón nhiều người hơn, giúp tăng vọt công suất, đặc biệt là vào các khung giờ cao điểm. Và thực lòng mà nói, đại đa số mọi người đâu cần đến các bài cử tạ phức tạp mới đạt được mục tiêu vóc dáng. Họ sẽ cảm thấy thỏa mãn hơn nhiều với những bài tập đơn giản mà họ có thể nhanh chóng làm chủ.
-- **Đừng thông báo rùm beng rằng bạn sắp thay đổi, cứ âm thầm đổi luôn đi.** Rất hiếm khi có ai đó bỗng dưng "nhớ ra" rằng phòng tập đã lâu không tập một bài nào đó. Cứ việc bỏ những bài tập đó đi, và nếu có ai chất vấn, hãy nói thẳng thắn sự thật: *"Chúng tôi nhận thấy bài tập đó tiềm ẩn rủi ro chấn thương cao, và tỷ lệ đánh đổi giữa rủi ro và lợi ích đối với những người tập không thi đấu là hoàn toàn không đáng."*
-- **Sử dụng bạn tập (Ghép cặp).** Vâng, tôi lại nhắc lại ý tưởng này một lần nữa. Nhưng tôi thực sự tin vào việc để mọi người tập chung với bạn đồng hành, đặc biệt là trong các bài tập lớn. Cơ chế bạn tập (*buddy system*) tạo động lực cực lớn và tiết kiệm diện tích một cách khủng khiếp, bởi vì một người nghỉ ngơi trong khi người kia thực hiện động tác. Bạn có thể bán ý tưởng này dưới cái mác "hỗ trợ an toàn để tập hiệu quả hơn" (*spotting for safety*). Mô hình bạn tập cũng tạo điều kiện tuyệt vời để triển khai các bài tập superset và các hiệp tăng sức mạnh (*strength sets*).
+- **Đừng thông báo rùm beng rằng bạn sắp thay đổi, cứ âm thầm đổi luôn đi.** Rất hiếm khi có ai đó bỗng dưng “nhớ ra” rằng phòng tập đã lâu không tập một bài nào đó. Cứ việc bỏ những bài tập đó đi, và nếu có ai chất vấn, hãy nói thẳng thắn sự thật: *“Chúng tôi nhận thấy bài tập đó tiềm ẩn rủi ro chấn thương cao, và tỷ lệ đánh đổi giữa rủi ro và lợi ích đối với những người tập không thi đấu là hoàn toàn không đáng.”*
+- **Sử dụng bạn tập (Ghép cặp).** Vâng, tôi lại nhắc lại ý tưởng này một lần nữa. Nhưng tôi thực sự tin vào việc để mọi người tập chung với bạn đồng hành, đặc biệt là trong các bài tập lớn. Cơ chế bạn tập (*buddy system*) tạo động lực cực lớn và tiết kiệm diện tích một cách khủng khiếp, bởi vì một người nghỉ ngơi trong khi người kia thực hiện động tác. Bạn có thể bán ý tưởng này dưới cái mác “hỗ trợ an toàn để tập hiệu quả hơn” (*spotting for safety*). Mô hình bạn tập cũng tạo điều kiện tuyệt vời để triển khai các bài tập superset và các hiệp tăng sức mạnh (*strength sets*).
 - **Để người khỏe giúp đỡ người yếu.** Hãy để các hội viên gạo cội (OGs) đóng vai trò là người hỗ trợ đỡ tạ và là bạn tập cho các thành viên mới. Điều này tạo động lực to lớn cho cả hai bên. Để thuyết phục các OGs ủng hộ ý tưởng này, bạn có thể nói những lời như sau:
 
-> *"Đến một lúc nào đó, việc tập cho bản thân khỏe hơn sẽ không còn mang lại cho bạn sự thỏa mãn lớn nhất nữa, mà bạn sẽ tiến lên tầm cao mới bằng cách giúp đỡ người khác. Đó là lý do tôi mở phòng tập này và là lý do tất cả các huấn luyện viên ở đây làm việc say mê mỗi ngày. Để bước lên một nấc thang mới, bạn phải cống hiến và trao đi (*pay it forward*). Hãy nhớ lại ngày đầu tiên bạn bước chân vào đây xem? Bạn còn chẳng squat nổi bằng chính trọng lượng cơ thể mình. Nhưng không một ai phán xét bạn, cũng chẳng có hội viên nào giục bạn phải nhanh lên hay kêu ca rằng bạn đang kéo chân họ lại cả. Tại sao ư? Bởi vì ở đây, người mạnh luôn dang tay giúp đỡ người yếu."*
+> *“Đến một lúc nào đó, việc tập cho bản thân khỏe hơn sẽ không còn mang lại cho bạn sự thỏa mãn lớn nhất nữa, mà bạn sẽ tiến lên tầm cao mới bằng cách giúp đỡ người khác. Đó là lý do tôi mở phòng tập này và là lý do tất cả các huấn luyện viên ở đây làm việc say mê mỗi ngày. Để bước lên một nấc thang mới, bạn phải cống hiến và trao đi (*pay it forward*). Hãy nhớ lại ngày đầu tiên bạn bước chân vào đây xem? Bạn còn chẳng squat nổi bằng chính trọng lượng cơ thể mình. Nhưng không một ai phán xét bạn, cũng chẳng có hội viên nào giục bạn phải nhanh lên hay kêu ca rằng bạn đang kéo chân họ lại cả. Tại sao ư? Bởi vì ở đây, người mạnh luôn dang tay giúp đỡ người yếu.”*
 
 Hệ thống này cũng vực dậy tinh thần tập thể cực tốt, bởi những hội viên cũ vốn hay cằn nhằn giờ đây lại trở thành những người dẫn dắt đầy tự hào. Họ chính thức trở thành các đại sứ thương hiệu cho phòng tập của bạn. Còn các tân binh thì nhanh chóng kết thân với những người hướng dẫn mới của mình. Sẽ không còn bầu không khí đối đầu kiểu mọi người phải tranh giành từng chút chú ý ít ỏi từ huấn luyện viên nữa.
 
-> *"Này Sarah — lại đây gặp Tiffany nhé, một trong những hội viên ngôi sao của chúng ta! Không chỉ giảm được 9kg, cô ấy còn có thể hít đất 30 cái liên tiếp đấy! Tiffany này, hôm nay là buổi tập đầu tiên của Sarah. Em kèm cặp và chỉ bảo cho bạn ấy làm quen với nhịp độ ở đây nhé?"*
+> *“Này Sarah — lại đây gặp Tiffany nhé, một trong những hội viên ngôi sao của chúng ta! Không chỉ giảm được 9kg, cô ấy còn có thể hít đất 30 cái liên tiếp đấy! Tiffany này, hôm nay là buổi tập đầu tiên của Sarah. Em kèm cặp và chỉ bảo cho bạn ấy làm quen với nhịp độ ở đây nhé?”*
 
 Một vài lợi ích nổi bật của mô hình giáo án hai cấp độ bao gồm:
 
-- **Sự tự tin về tài khoản ngân hàng:** Không chỉ tinh thần tập thể đi lên — số dư tài khoản ngân hàng của bạn cũng tăng vọt theo. Bạn chẳng tốn thêm một xu chi phí nào để thực thi dịch vụ. Các hội viên mới có được một trải nghiệm trọn vẹn, sâu sắc và cảm thấy được chăm sóc chu đáo. Nó gắn kết toàn bộ cộng đồng lại với nhau mà không làm phát sinh thêm sự phức tạp về mặt nhân sự. Giảm thiểu nguy cơ huấn luyện viên tự ý "nẫng tay trên" rồi dắt khách hàng đi mất. Và trên hết, đây là một giải pháp có khả năng nhân rộng (*scalable*) tuyệt đối. Không gì có thể đánh bại được điều này. Xét về mặt con người, việc có thêm 15,000 – 30,000 USD nằm sẵn trong tài khoản sẽ trao cho bạn sức mạnh để đưa ra những quyết định khó khăn hơn (chẳng hạn như tăng giá hoặc đổi giờ tập), đồng thời giúp bạn bình thản vượt qua mọi biến động xáo trộn tạm thời, ví dụ như việc vài hội viên cũ bực bội rồi bỏ đi.
+- **Sự tự tin về tài khoản ngân hàng:** Không chỉ tinh thần tập thể đi lên — số dư tài khoản ngân hàng của bạn cũng tăng vọt theo. Bạn chẳng tốn thêm một xu chi phí nào để thực thi dịch vụ. Các hội viên mới có được một trải nghiệm trọn vẹn, sâu sắc và cảm thấy được chăm sóc chu đáo. Nó gắn kết toàn bộ cộng đồng lại với nhau mà không làm phát sinh thêm sự phức tạp về mặt nhân sự. Giảm thiểu nguy cơ huấn luyện viên tự ý “nẫng tay trên” rồi dắt khách hàng đi mất. Và trên hết, đây là một giải pháp có khả năng nhân rộng (*scalable*) tuyệt đối. Không gì có thể đánh bại được điều này. Xét về mặt con người, việc có thêm 15,000 – 30,000 USD nằm sẵn trong tài khoản sẽ trao cho bạn sức mạnh để đưa ra những quyết định khó khăn hơn (chẳng hạn như tăng giá hoặc đổi giờ tập), đồng thời giúp bạn bình thản vượt qua mọi biến động xáo trộn tạm thời, ví dụ như việc vài hội viên cũ bực bội rồi bỏ đi.
 - **Tiếp thị không giới hạn (Limitless Marketing):** Khi bạn chốt được 50, 70 hay thậm chí 150 khách hàng mới chỉ trong vòng 8 tuần, toàn bộ hệ thống phải dốc toàn lực (*all hands on deck*). 
 
 Lượng khách khổng lồ đó sẽ làm sập hầu hết mọi mô hình phòng gym thông thường. Lý do mô hình này có thể xử lý trơn tru một làn sóng khách hàng ồ ạt đổ về (nhờ các chiến dịch marketing thực sự hiệu quả), và lý do tại sao tôi luôn dạy bạn ưu tiên khâu thu hút khách hàng trước, là vì bạn sẽ có uy tín và vị thế lớn hơn rất nhiều trước các hội viên cũ (OGs) khi tuyên bố có sự thay đổi. Thật khó để duy trì các lớp bán riêng tư (*semi-privates*) kiểu 1 kèm 4 khi quy mô lớp học trung bình của bạn chỉ lèo tèo có 7 người, bạn hiểu ý tôi chứ? Khả năng tiếp nhận một làn sóng khách hàng mới đột biến cho phép bạn tạo ra một dòng tiền cực lớn đổ vào doanh nghiệp. Sở hữu một tấm đệm tài chính vững chắc sẽ giúp mọi thứ vận hành êm đẹp hơn rất nhiều.
@@ -2710,7 +2721,7 @@ Tôi biết chừng đó kiến thức là rất nhiều để tiêu hóa. Nhưn
 
 ##### **Tóm tắt các đòn bẩy lợi nhuận công suất (Capacity Profit Levers Summary)**
 
-1. **Cấp độ hội viên:** Chuyển từ gói không giới hạn sang gói 3 buổi/tuần làm gói sản phẩm chủ lực. Hãy gọi chúng là "buổi tập" (*sessions*), đừng gọi là "lớp học" (*classes*).
+1. **Cấp độ hội viên:** Chuyển từ gói không giới hạn sang gói 3 buổi/tuần làm gói sản phẩm chủ lực. Hãy gọi chúng là “buổi tập” (*sessions*), đừng gọi là “lớp học” (*classes*).
 2. **Tỷ lệ đi tập:** Yêu cầu tất cả mọi người đặt lịch trước và đưa ra các khung giờ theo thứ tự ngược lại với độ đông đúc (bắt đầu từ ca vắng nhất đến ca đông nhất). Áp dụng phí phạt vắng mặt (*no-show fee*) để tối ưu hóa hiệu quả.
 3. **Thời lượng:** Chuyển sang các ca tập 45 phút chạy nối tiếp nhau liên tục (hoặc 30 phút nếu cơ sở của bạn chỉ chứa được từ 15 người trở xuống).
 4. **Không gian vật lý:** Tập ghép cặp. Đập bỏ các bức tường phòng làm việc và chốt sale ngay tại một góc làm việc nhỏ có vách ngăn.
@@ -2756,15 +2767,15 @@ Cảm ơn bạn đã kiên trì đồng hành. Hy vọng bạn đang tận hư�
 
 Chẳng có bí quyết thần thánh nào giúp bạn kiếm tiền từ phòng gym cả (hay thực chất là với bất kỳ loại hình kinh doanh nào). Mọi thứ chỉ đơn thuần là đưa ra các quyết định dựa trên toán học, đặt trong bối cảnh tâm lý con người. Đó chính là cốt lõi của mọi quyết định kinh doanh đúng đắn. Nào, hãy tiếp tục với bài toán dòng tiền nhé? 
 
-**Vấn đề về những buổi tập thưa thớt:** Khoảng 90% các phòng gym mà chúng tôi làm việc cùng đang bị quá tải về số lượng buổi tập (overfulfilling)—ý tôi không phải là các buổi tập đó “quá tuyệt vời”, mà là họ đang mở ra quá nhiều buổi một cách không cần thiết. Thường thì chuyện này xảy ra khi một khách hàng nói: *"Em không kịp ca 6 giờ – anh/chị có ca 7 giờ không?"* Và các chủ phòng gym nghĩ ngay: *"Tuyệt vời. Thêm được \$120/tháng. Chắc chắn là có rồi. Bạn là khách hàng VIP."* Tôi nói điều này hơi châm biếm một chút, nhưng với rất nhiều người, mọi chuyện diễn ra đúng như vậy đấy, cho đến khi lịch trình của họ kín mít nhưng các buổi tập thì trống hoác. 
+**Vấn đề về những buổi tập thưa thớt:** Khoảng 90% các phòng gym mà chúng tôi làm việc cùng đang bị quá tải về số lượng buổi tập (overfulfilling)—ý tôi không phải là các buổi tập đó “quá tuyệt vời”, mà là họ đang mở ra quá nhiều buổi một cách không cần thiết. Thường thì chuyện này xảy ra khi một khách hàng nói: *“Em không kịp ca 6 giờ – anh/chị có ca 7 giờ không?”* Và các chủ phòng gym nghĩ ngay: *“Tuyệt vời. Thêm được $120/tháng. Chắc chắn là có rồi. Bạn là khách hàng VIP.”* Tôi nói điều này hơi châm biếm một chút, nhưng với rất nhiều người, mọi chuyện diễn ra đúng như vậy đấy, cho đến khi lịch trình của họ kín mít nhưng các buổi tập thì trống hoác. 
 
-Đây là một vấn đề lớn, không chỉ vì chi phí nhân sự (payroll) đội lên, mà còn vì bạn đang lãng phí thứ lẽ ra phải là thời gian cực kỳ năng suất. Bạn còn hàng triệu việc khác phải làm thay vì đi bán thời gian của mình cho hai vị khách chỉ trả cho bạn có \$6 mỗi người — vui thật đấy (đó là câu nói mỉa mai nhé). 
+Đây là một vấn đề lớn, không chỉ vì chi phí nhân sự (payroll) đội lên, mà còn vì bạn đang lãng phí thứ lẽ ra phải là thời gian cực kỳ năng suất. Bạn còn hàng triệu việc khác phải làm thay vì đi bán thời gian của mình cho hai vị khách chỉ trả cho bạn có $6 mỗi người — vui thật đấy (đó là câu nói mỉa mai nhé). 
 
 Làm sao để biết bạn có đang mắc kẹt trong tình trạng này không? 
 
 Tôi thường dùng mốc biên lợi nhuận dịch vụ 80% ([doanh thu - chi phí trả cho huấn luyện viên] / doanh thu) để làm tiêu chuẩn vàng cho các phòng gym mà chúng tôi đồng hành. Ngay khi chúng tôi giúp một phòng gym vượt qua mốc đó, nó sẽ tự động có lãi và vận hành bền vững. Ngoại trừ những phòng gym phải gánh chi phí mặt bằng (rent overhead) quá khổng lồ, thì họ sẽ cần biên lợi nhuận cao hơn. Nhưng 80% nên là tiêu chuẩn mặc định khi bạn bắt đầu. 
 
-Dưới đây là ví dụ về một mô hình bootcamp có 100 thành viên đóng phí định kỳ (EFTs), với mức trung bình của ngành là \$118/tháng (giá trị trung bình hỗn hợp), và tổng cộng có 38 buổi tập mỗi tuần. Hãy cùng gỡ rối biên lợi nhuận của phòng gym này từng mảnh một nhé. 
+Dưới đây là ví dụ về một mô hình bootcamp có 100 thành viên đóng phí định kỳ (EFTs), với mức trung bình của ngành là $118/tháng (giá trị trung bình hỗn hợp), và tổng cộng có 38 buổi tập mỗi tuần. Hãy cùng gỡ rối biên lợi nhuận của phòng gym này từng mảnh một nhé. 
 
 Dưới đây là các con số chúng ta cần để tính ra biên lợi nhuận gộp từ dịch vụ: 
 
@@ -2777,9 +2788,9 @@ Phòng bootcamp này có bảy buổi tập mỗi ngày từ Thứ Hai đến Th
 
 **#2 Doanh thu trên Mỗi Buổi tập**
 
-Số lượng hội viên đóng phí tự động (EFT - recurring members) = 100 người x \$118 (mức trung bình của ngành)
+Số lượng hội viên đóng phí tự động (EFT - recurring members) = 100 người x $118 (mức trung bình của ngành)
 
-Bây giờ, chúng ta lấy số lượng hội viên EFT nhân với mức đóng trung bình hàng tháng để ra tổng doanh thu hàng tháng. 100 x \$118 = \$11,800/tháng (giả sử không có thẻ nào bị từ lỗi thanh toán).
+Bây giờ, chúng ta lấy số lượng hội viên EFT nhân với mức đóng trung bình hàng tháng để ra tổng doanh thu hàng tháng. 100 x $118 = $11,800/tháng (giả sử không có thẻ nào bị từ lỗi thanh toán).
 
 Tiếp theo, ta chia tổng doanh thu hàng tháng cho tổng số buổi tập. Con số này cho ra doanh thu trên mỗi buổi tập (revenue per session). Nói cách khác, đó là số tiền thực tế mà doanh nghiệp thu về cho mỗi giờ huấn luyện.
 
@@ -2789,22 +2800,22 @@ $11,800 tổng doanh thu / 163 buổi = **$72 doanh thu/buổi**
 
 Bây giờ, chúng ta tính CHI PHÍ THỰC TẾ của từng buổi tập, đã bao gồm lương nhân sự (payroll). (Tôi dùng con số thực tế mà công ty dịch vụ bảng lương đã tính cho các phòng tập của tôi ở California).
 
-Chi Phí Mỗi Buổi: \$20/giờ (nhân với 1,22 cho các khoản thuế phí nhân sự) = **$24,40/giờ**
+Chi Phí Mỗi Buổi: $20/giờ (nhân với 1.22 cho các khoản thuế phí nhân sự) = **$24.40/giờ**
 
 Sau đó, chúng ta lấy số buổi tập nhân với chi phí mỗi buổi để ra **tổng quỹ lương huấn luyện**. (Đừng nhầm lẫn với tổng quỹ lương nếu bạn có nhân viên hành chính hay sales, v.v.).
 
-163 buổi x \$24,40/buổi = \$3,977/tháng tiền lương huấn luyện
+163 buổi x $24.40/buổi = $3,977/tháng tiền lương huấn luyện
 
 **#4 Tính Biên Lợi Nhuận (Margin Calculation)**
 
 Giờ là lúc thực hiện phép tính lớn. Ta lấy số tiền kiếm được từ mỗi buổi tập (#2) trừ đi chi phí vận hành buổi tập đó (#3), rồi tiếp tục chia kết quả cho #2. Con số này cho ra tỷ lệ phần trăm doanh thu thực sự là biên lợi nhuận (margin) – dùng để chi trả các chi phí khác và cuối cùng phần dư ra sẽ thuộc về một thứ điên rồ mà chúng ta gọi là LỢI NHUẬN (PROFIT).
 
 Doanh thu - Chi phí vận hành = Lợi nhuận gộp (Gross Margin) 
-Ví dụ: \$72 doanh thu mỗi buổi - \$24,40 trả HLV = \$47,60 Lợi nhuận gộp
+Ví dụ: $72 doanh thu mỗi buổi - $24.40 trả HLV = $47.60 Lợi nhuận gộp
 Lợi nhuận gộp / Doanh thu = % Biên Lợi nhuận gộp (Gross Margin %) 
-Ví dụ: \$47,60 / \$72 = 66% Biên Lợi nhuận gộp
+Ví dụ: $47.60 / $72 = 66% Biên Lợi nhuận gộp
 
-Hầu hết mọi người nhìn vào con số đó và nói: "Tuyệt, tôi chỉ lệch có 14% thôi mà."
+Hầu hết mọi người nhìn vào con số đó và nói: “Tuyệt, tôi chỉ lệch có 14% thôi mà.”
 
 Nhưng vấn đề nằm ở chỗ này: mức trung bình của ngành gym chỉ hoạt động với biên lợi nhuận 12%. Lệch đi 14% rất có thể chính là toàn bộ thu nhập thực lĩnh (take-home income) của bạn. Thật là ngây thơ khi một nhà khởi nghiệp lại nghĩ rằng 14% lợi nhuận gộp không phải là vấn đề lớn. Nó thay đổi cả cuộc chơi (gamechanging), đặc biệt trong một ngành có biên lợi nhuận thấp lịch sử.
 
@@ -2831,7 +2842,7 @@ Nếu dùng các con số như trên, chúng ta biết rằng mình chỉ cần 
 
 Nếu chúng ta đã áp dụng giải pháp tập 3 buổi/tuần, điều đó có nghĩa là mỗi ngày chỉ cần 50 người với tỷ lệ đi tập đạt 100%.
 
-Nhưng vì tỷ lệ đi tập trung bình là 85%, chúng ta thực tế chỉ phải phục vụ 42,5 người mỗi ngày.
+Nhưng vì tỷ lệ đi tập trung bình là 85%, chúng ta thực tế chỉ phải phục vụ 42.5 người mỗi ngày.
 
 Điều đó có nghĩa là trên lý thuyết, chúng ta chỉ cần tổ chức 3 buổi tập mỗi ngày là đủ.
 
@@ -2841,17 +2852,17 @@ Vậy hãy xem việc chuyển sang 3 buổi/tuần và cắt giảm từ 7 bu�
 
 Chúng ta sẽ có 4 buổi/ngày từ Thứ Hai đến Thứ Sáu và 3 buổi vào Thứ Bảy. Tổng cộng là 23 buổi/tuần.
 
-Bây giờ, nhân con số đó với 4,3 để tính ra số buổi mỗi tháng.
+Bây giờ, nhân con số đó với 4.3 để tính ra số buổi mỗi tháng.
 
-23 buổi/tuần x 4,3 tuần/tháng = 99 buổi/tháng
+23 buổi/tuần x 4.3 tuần/tháng = 99 buổi/tháng
 
 Điều này sẽ làm giảm số buổi tập của chúng ta từ 163 buổi/tháng xuống còn 99 buổi/tháng, tương đương mức giảm 61%.
 
-Vậy nên, nếu quỹ lương huấn luyện trước đó của phòng tập này là 163 x \$24,40 = \$3,977, thì giờ đây nó sẽ trở thành…
+Vậy nên, nếu quỹ lương huấn luyện trước đó của phòng tập này là 163 x $24.40 = $3,977, thì giờ đây nó sẽ trở thành…
 
-99 buổi/tháng x \$24,40 chi phí/buổi = \$2,415/tháng
+99 buổi/tháng x $24.40 chi phí/buổi = $2,415/tháng
 
-Chúng ta vừa tăng thu nhập cho chủ phòng tập thêm \$1,561/tháng và \$18,732/năm.
+Chúng ta vừa tăng thu nhập cho chủ phòng tập thêm $1,561/tháng và $18,732/năm.
 
 Bạn có thể nghĩ từng đó không nhiều. nhưng tích tiểu thành đại. Và bí quyết là: bạn cần phải trở nên TỐT HƠN trước khi trở nên LỚN HƠN.
 
@@ -2861,13 +2872,13 @@ Hai đòn bẩy vi mô cuối cùng—số giờ làm việc của nhân sự v�
 
 Tôi rất ghét—tôi xin nhắc lại, RẤT GHÉT—việc giảm lương. Nhưng đôi khi đó lại là sự thật phũ phàng. Và đôi khi—à không, RẤT NHIỀU LẦN—các HLV lại kiếm được nhiều tiền hơn cả chủ phòng tập.
 
-Vì vậy, tôi gọi đây là "hiệu chuẩn" (calibration), hiểu theo nghĩa là chuẩn hóa lại mức lương. Rất nhiều lần, chúng tôi làm việc với các phòng tập có nhiều HLV ở các mức thù lao khác nhau.
+Vì vậy, tôi gọi đây là “hiệu chuẩn” (calibration), hiểu theo nghĩa là chuẩn hóa lại mức lương. Rất nhiều lần, chúng tôi làm việc với các phòng tập có nhiều HLV ở các mức thù lao khác nhau.
 
-Giả sử thù lao cho HLV trong các buổi tập nhóm lớn là \$15/giờ. Tính cả thuế phí nhân sự, con số này đội lên \$18,30/giờ.
+Giả sử thù lao cho HLV trong các buổi tập nhóm lớn là $15/giờ. Tính cả thuế phí nhân sự, con số này đội lên $18.30/giờ.
 
-Nếu chúng ta áp dụng mức này vào bài toán vừa rồi, nó sẽ tiếp tục kéo chi phí vận hành hàng tháng giảm từ \$2,415 xuống còn \$1,812, tạo ra khoản tiết kiệm ròng \$603/tháng.
+Nếu chúng ta áp dụng mức này vào bài toán vừa rồi, nó sẽ tiếp tục kéo chi phí vận hành hàng tháng giảm từ $2,415 xuống còn $1,812, tạo ra khoản tiết kiệm ròng $603/tháng.
 
-Điều này sẽ giúp lợi nhuận ròng của doanh nghiệp tăng thêm \$7,200/năm, và kết hợp với con số \$18,732/năm mà chúng ta vừa tạo ra ở trên, tổng mức tăng sẽ đạt \$25,932 mỗi năm.
+Điều này sẽ giúp lợi nhuận ròng của doanh nghiệp tăng thêm $7,200/năm, và kết hợp với con số $18,732/năm mà chúng ta vừa tạo ra ở trên, tổng mức tăng sẽ đạt $25,932 mỗi năm.
 
 Xét việc hầu hết các chủ phòng tập hiện nay chỉ đút túi mức lợi nhuận ròng xấp xỉ con số đó, riêng giải pháp đơn giản này có thể nhân đôi thu nhập thực lĩnh của họ.
 
@@ -2877,25 +2888,25 @@ Như tôi đã nói, tôi KHÔNG THÍCH làm điều này, nhưng nếu lựa ch
 
 Hãy nhớ lại phép tính chúng ta từng làm để ra được biên lợi nhuận 66% chứ? Nào, hãy cùng nhìn lại nó một lần nữa.
 
-Chúng ta vẫn đang kiếm được \$11,800 mỗi tháng từ doanh thu gộp, giả sử chúng ta chưa làm thêm bất kỳ động thái nào khác.
+Chúng ta vẫn đang kiếm được $11,800 mỗi tháng từ doanh thu gộp, giả sử chúng ta chưa làm thêm bất kỳ động thái nào khác.
 
 Hãy xem lại biên lợi nhuận gộp và thực hiện lại các bước tương tự.
 
 - BƯỚC 1: Tính tổng doanh thu.
   - *(Không đổi, giả sử chúng ta không tăng giá hay làm gì khác).*
-  - Tổng doanh thu = 100 EFTs x \$118/tháng = \$11,800/tháng
+  - Tổng doanh thu = 100 EFTs x $118/tháng = $11,800/tháng
 
 - BƯỚC 2: Tính doanh thu trên mỗi buổi tập.
-  - Doanh thu mỗi buổi chia cho TỔNG SỐ BUỔI TẬP ĐÃ CẮT GIẢM MỚI = \$11,800 / 99 buổi.
-  - Điều này có nghĩa là doanh thu mới trên mỗi buổi tập của chúng ta là \$119. Bạn còn nhớ con số \$72 trước đó chứ? Một sự cải thiện ngoạn mục.
+  - Doanh thu mỗi buổi chia cho TỔNG SỐ BUỔI TẬP ĐÃ CẮT GIẢM MỚI = $11,800 / 99 buổi.
+  - Điều này có nghĩa là doanh thu mới trên mỗi buổi tập của chúng ta là $119. Bạn còn nhớ con số $72 trước đó chứ? Một sự cải thiện ngoạn mục.
 
 - BƯỚC 3: Tính chi phí vận hành mỗi buổi tập.
-  - \$15 x 1,22 phí nhân sự = \$18,30 mỗi buổi.
+  - $15 x 1.22 phí nhân sự = $18.30 mỗi buổi.
 
 - BƯỚC 4: Tính biên lợi nhuận mới với hiệu suất từ đòn bẩy chi phí vận hành. (Doanh thu mỗi buổi - Chi phí mỗi buổi) / Doanh thu mỗi buổi
-  - ($119 - \$18,30) / \$119 = Biên lợi nhuận 84,6% mỗi buổi. 
+  - ($119 - $18.30) / $119 = Biên lợi nhuận 84.6% mỗi buổi. 
   *(Lưu ý: Nếu bạn không muốn giảm lương HLV, biên lợi nhuận sẽ là:)*
-  - *($119 - \$24,40) / \$119 = Biên lợi nhuận 79,5% mỗi buổi.*
+  - *($119 - $24.40) / $119 = Biên lợi nhuận 79.5% mỗi buổi.*
 
 Bùm.
 
@@ -2917,13 +2928,13 @@ Hãy dùng công thức toán học ở trên để tính biên lợi nhuận (m
 
 Chương này mang tính toán học nhiều nhất, nhưng tôi đã chia nhỏ nó thành từng bước một để bạn dễ dàng tiêu hóa. 
 
-Không sao cả nếu bạn không phải là một "mọt toán", nhưng bạn bắt buộc phải hiểu các phép tính này, vì đây chính là mạch máu trong kinh doanh phòng gym của bạn. Đây là cách bạn xác định xem mình có kiếm được tiền hay không, kiếm được bao nhiêu và vào lúc nào. Nên nhớ rằng, chẳng có phép toán nào ở đây vượt quá giới hạn nhân chia cơ bản cả. 
+Không sao cả nếu bạn không phải là một “mọt toán”, nhưng bạn bắt buộc phải hiểu các phép tính này, vì đây chính là mạch máu trong kinh doanh phòng gym của bạn. Đây là cách bạn xác định xem mình có kiếm được tiền hay không, kiếm được bao nhiêu và vào lúc nào. Nên nhớ rằng, chẳng có phép toán nào ở đây vượt quá giới hạn nhân chia cơ bản cả. 
 
-Hồi đi học tôi học toán chẳng giỏi giang gì, nhưng tôi nắm mấy món này trong lòng bàn tay. Bạn cũng sẽ thế thôi. Chúng ta chỉ sợ những gì mình không hiểu. Thế nên… tôi đang khẩn khoản van xin bạn đấy… hãy dành thời gian đào sâu mấy thứ này đi. Nó cực kỳ quan trọng. Không chỉ cho riêng bạn, mà còn cho rất nhiều cuộc đời mà bạn đang tác động đến. Gia đình bạn. Các HLV của bạn. Các hội viên của bạn. 
+Hồi đi học tôi học toán chẳng giỏi giang gì, nhưng tôi nắm mấy món này trong lòng bàn tay. Bạn cũng sẽ thế thôi. Chúng ta chỉ sợ những gì mình không hiểu. Thế nên… tôi đang khẩn khoản van xin bạn đấy… hãy dành thời gian đào sâu mấy thứ này đi. Nó cực kỳ quan trọng. Không chỉ cho riêng bạn, mà còn cho rất nhiều cuộc đời mà bạn đang tác động đến. Gia đình bạn. Các HLV của bạn. Các hội viên của bạn. 
 
 Sau chương này, chúng ta sẽ khép lại phần toán học nặng đô của cuốn sách (_thở phào nhẹ nhõm_). 
 
-Toàn bộ khung chiến lược mà tôi vừa bắt bạn "kinh qua" ở chương trước là đúc kết từ tất cả những gì tôi học được từ việc quản lý 6 phòng gym của chính mình, từ vô số sai lầm, những lần đứt ruột đau đớn, và từ hơn 1,500 phòng gym mà tôi đang trực tiếp cố vấn. 
+Toàn bộ khung chiến lược mà tôi vừa bắt bạn “kinh qua” ở chương trước là đúc kết từ tất cả những gì tôi học được từ việc quản lý 6 phòng gym của chính mình, từ vô số sai lầm, những lần đứt ruột đau đớn, và từ hơn 1,500 phòng gym mà tôi đang trực tiếp cố vấn. 
 
 Tôi đã từng ngồi hàng giờ qua điện thoại với các chủ phòng gym, chia sẻ màn hình hiển thị toàn bộ các con số và bóc tách từng dòng một. Chẳng có quy trình hành chính rườm rà nào ở đây cả. Nó giống như việc tôi đi hỏi về tất cả những điểm vận hành kém hiệu quả mà tôi thường thấy ở họ, rồi từ đó gỡ rối dần dần. Và chúng tôi luôn kết thúc bằng việc cải thiện một cách ngoạn mục lợi nhuận ròng (bottom line) của phòng gym. 
 
@@ -2935,13 +2946,13 @@ Hãy nhớ rằng, bạn chỉ cách những điều mình muốn vài cuộc tr
 
 #### **Đi Vào Chi Tiết Thực Chiến (Nitty Gritty)** 
 
-Được rồi, đây là lúc bạn lấy bằng Tiến sĩ về nghệ thuật "Hồi Sinh Phòng Gym". 
+Được rồi, đây là lúc bạn lấy bằng Tiến sĩ về nghệ thuật “Hồi Sinh Phòng Gym”. 
 
-Hoặc, nếu phòng gym của bạn đang kinh doanh tốt, đây là tấm bằng Tiến sĩ về nghệ thuật "Bùng Nổ Phòng Gym", đưa cơ sở của bạn vươn lên tầm cao mới. 
+Hoặc, nếu phòng gym của bạn đang kinh doanh tốt, đây là tấm bằng Tiến sĩ về nghệ thuật “Bùng Nổ Phòng Gym”, đưa cơ sở của bạn vươn lên tầm cao mới. 
 
-Chúng tôi có nhiều phòng gym đạt doanh thu bảy con số trong cộng đồng Gym Lords của mình hơn tổng số khách hàng của rất nhiều "guru" (chuyên gia tự phong) cộng lại. Trong thế giới của chúng tôi, đó không còn là một giấc mơ hoang đường nữa; nó là một kết cục tất yếu. Hãy nghĩ xem khi nào, chứ đừng hỏi có hay không. 
+Chúng tôi có nhiều phòng gym đạt doanh thu bảy con số trong cộng đồng Gym Lords của mình hơn tổng số khách hàng của rất nhiều “guru” (chuyên gia tự phong) cộng lại. Trong thế giới của chúng tôi, đó không còn là một giấc mơ hoang đường nữa; nó là một kết cục tất yếu. Hãy nghĩ xem khi nào, chứ đừng hỏi có hay không. 
 
-Dù vậy, để giành chiến thắng ở Super Bowl, bạn cần phải nắm vững các "bài" bóng đá cơ bản. Bạn phải ghi được nhiều bàn thắng hơn đối thủ. Trong bối cảnh phòng gym, chiến thắng có nghĩa là kiếm được nhiều tiền hơn chi phí bạn bỏ ra để tạo ra nó. Và việc kéo tất cả các đòn bẩy này là cách tốt nhất mà tôi biết để biến các phòng gym thành những cỗ máy in tiền, gần như ngay lập tức. 
+Dù vậy, để giành chiến thắng ở Super Bowl, bạn cần phải nắm vững các “bài” bóng đá cơ bản. Bạn phải ghi được nhiều bàn thắng hơn đối thủ. Trong bối cảnh phòng gym, chiến thắng có nghĩa là kiếm được nhiều tiền hơn chi phí bạn bỏ ra để tạo ra nó. Và việc kéo tất cả các đòn bẩy này là cách tốt nhất mà tôi biết để biến các phòng gym thành những cỗ máy in tiền, gần như ngay lập tức. 
 
 Trong ba chương vừa qua, chúng ta đã đi sâu vào từng đòn bẩy lợi nhuận vĩ mô: giá (price), công suất (capacity), và chi phí vận hành (overhead). 
 
@@ -2949,7 +2960,7 @@ Và tôi hy vọng bạn cảm thấy tôi đã làm tốt việc phân tách ch
 
 Phần này chính là bức tranh toàn cảnh khi toàn bộ chiến lược được vận hành đồng bộ cùng một lúc. 
 
-Mục đích lớn nhất của phần này là cho bạn thấy bạn đang để rơi rớt lại bao nhiêu lợi nhuận trên bàn, và lột xác phòng gym của bạn từ một "công việc vất vả" thành một cỗ máy kiếm tiền mặt. Suýt chút nữa tôi đã bỏ nội dung này ra khỏi sách, chủ yếu là vì biên tập viên của tôi bảo nó quá nhiều toán. Nhưng tôi thực sự muốn cho bạn thấy rằng đây không phải là trò bịp bợm hay chiêu trò bóng bẩy. Đây là những thứ THẬT 100%. Và tôi không bịa ra các con số từ hư vô giống như cách tôi thấy rất nhiều kẻ khác đang làm. 
+Mục đích lớn nhất của phần này là cho bạn thấy bạn đang để rơi rớt lại bao nhiêu lợi nhuận trên bàn, và lột xác phòng gym của bạn từ một “công việc vất vả” thành một cỗ máy kiếm tiền mặt. Suýt chút nữa tôi đã bỏ nội dung này ra khỏi sách, chủ yếu là vì biên tập viên của tôi bảo nó quá nhiều toán. Nhưng tôi thực sự muốn cho bạn thấy rằng đây không phải là trò bịp bợm hay chiêu trò bóng bẩy. Đây là những thứ THẬT 100%. Và tôi không bịa ra các con số từ hư vô giống như cách tôi thấy rất nhiều kẻ khác đang làm. 
 
 Tôi muốn chỉ cho bạn những con số đó đến từ đâu, tại sao chúng đáng tin cậy, và làm thế nào bạn có thể đạt được mức lợi nhuận tương tự chỉ trong vòng một tuần, mà chẳng cần làm gì ngoài việc cải thiện mô hình hiện tại của mình. Vậy nên hãy cứ đọc tiếp, áp dụng các con số từ phòng gym của bạn (hoặc cứ lười biếng đọc lướt qua đã… tạm thời là thế), rồi xem phòng gym của bạn sẽ trông ra sao sau khi thực hiện các bước này. 
 
@@ -2964,15 +2975,15 @@ Tôi sẽ sử dụng các con số thống kê của một phòng gym trung bì
 | Chỉ số | Giá trị |
 | --- | --- |
 | EFTs<br/>_(Số lượng thành viên đăng ký định kỳ)_ | 100 |
-| Price | \$118/tháng |
+| Price | $118/tháng |
 | Session/week | 38 |
 | Session/month | 163 |
 | Session duration | 60 mins<br/>(_không nghỉ giữa giờ_) |
 | Max Cap/Session | 16 members |
-| Cost of Trainer/Hour | \$25<br/>_(đã bao gồm thuế phí)_ |
+| Cost of Trainer/Hour | $25<br/>_(đã bao gồm thuế phí)_ |
 | Số buổi mà hội viên đăng ký có thể sử dụng | Không giới hạn |
-| Doanh thu | \$11,800/tháng |
-| Chi phí | \$10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
+| Doanh thu | $11,800/tháng |
+| Chi phí | $10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
 
 Chúng ta sẽ tận dụng mọi đòn bẩy có sẵn để cứu vãn phòng gym giả định này và biến nó thành một cỗ máy in tiền. Sẵn sàng chưa? Bắt đầu nào!
 
@@ -2983,19 +2994,19 @@ Lưu ý: Tất cả các mục có dấu tích ( ✓ ) đều nằm trong tầm 
 | | Chỉ số | Giá trị |
 | --- | --- | --- |
 |   | EFTs | 100 |
-| ✓ | Price | \$118/tháng |
+| ✓ | Price | $118/tháng |
 | ✓ | Session/week | 38 |
 | ✓ | Session/month | 163 |
 | ✓ | Session duration | 60 mins<br/>(_không nghỉ giữa giờ_) |
 | ✓ | Max Cap/Session | 16 members |
-| ✓ | Cost of Trainer/Hour | \$25<br/>_(đã bao gồm thuế phí)_ |
+| ✓ | Cost of Trainer/Hour | $25<br/>_(đã bao gồm thuế phí)_ |
 | ✓ | Số buổi mà hội viên đăng ký có thể sử dụng | Không giới hạn |
-| ✓ | Doanh thu | \$11,800/tháng |
-| ✓ | Chi phí | \$10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
+| ✓ | Doanh thu | $11,800/tháng |
+| ✓ | Chi phí | $10,000/tháng <br/>_(Con số này khá nhỏ, nhưng tôi chỉ đang lấy mức trung bình của ngành)_ |
 
 ##### **Bước 2: Đòn bẩy vĩ mô #1 – Tăng giá và Đổi chu kỳ thanh toán** 
 
-1. Nhóm lớn nên có giá từ \$39–$49/tuần hoặc \$167–$225 mỗi 28 ngày. 
+1. Nhóm lớn nên có giá từ $39–$49/tuần hoặc $167–$225 mỗi 28 ngày. 
 
 2. Nâng cao: Cung cấp hai cấp độ dịch vụ: nhóm lớn và nhóm nhỏ (tỷ lệ 1 kèm 4). 
 
@@ -3003,37 +3014,37 @@ Bước đầu tiên là tăng giá và đổi chu kỳ thanh toán. Tôi biết
 
 Được rồi, thừa nhận là sau khi thông báo, bạn sẽ ít hội viên hơn. Nhưng bạn đang cắt bỏ phần mỡ thừa. Rất hiếm khi khách hàng của tôi sụt giảm quá 10% khi thực hiện một cú chuyển đổi quy mô lớn như những gì chúng ta sắp làm với phòng gym của bạn. 
 
-Đây là một chút động viên cho bạn: Tôi từng chuyển một trong những phòng gym cá nhân của mình từ gói bootcamp giá \$99/tháng sang gói bán riêng tư (semi-private) giá \$299/tháng, và tôi mất 30% khách hàng. Nhưng hãy nhớ này: chúng ta đã TĂNG GẤP BA GIÁ. Và bất chấp lượng khách sụt giảm đó, tôi vẫn kiếm được nhiều tiền hơn mỗi tháng dù phục vụ ÍT khách hàng hơn. Hơn nữa, đó lại là những người yêu quý tôi nhất. Tính ra thì tôi vẫn thắng đậm. 
+Đây là một chút động viên cho bạn: Tôi từng chuyển một trong những phòng gym cá nhân của mình từ gói bootcamp giá $99/tháng sang gói bán riêng tư (semi-private) giá $299/tháng, và tôi mất 30% khách hàng. Nhưng hãy nhớ này: chúng ta đã TĂNG GẤP BA GIÁ. Và bất chấp lượng khách sụt giảm đó, tôi vẫn kiếm được nhiều tiền hơn mỗi tháng dù phục vụ ÍT khách hàng hơn. Hơn nữa, đó lại là những người yêu quý tôi nhất. Tính ra thì tôi vẫn thắng đậm. 
 
-Bạn chỉ đang cộng thêm \$10–$15/tuần thôi, thế nên hãy cứ thoải mái đi. 
+Bạn chỉ đang cộng thêm $10–$15/tuần thôi, thế nên hãy cứ thoải mái đi. 
 
 Vậy hai thay đổi đầu tiên chúng ta làm là giá cả và chu kỳ thanh toán. 
 
-&emsp;✓ Giá = \$118/tháng → \$39/tuần 
+&emsp;✓ Giá = $118/tháng → $39/tuần 
 
 &emsp;✓ Chu kỳ thanh toán = Hàng tháng → Hàng tuần 
 
-Tiếp theo, chúng ta sẽ chuyển hình thức thanh toán từ \$118 mỗi tháng sang \$39 mỗi TUẦN. (Tôi hoàn toàn có thể đẩy lên \$49/tuần, mức giá chắc chắn sẽ khiến mấy chủ phòng gym truyền thống "giàu trên Excel" hơn – tức là giàu trên giấy tờ – nhưng hầu hết khách hàng phòng gym của chúng tôi ban đầu đều chọn mức \$39/tuần). 
+Tiếp theo, chúng ta sẽ chuyển hình thức thanh toán từ $118 mỗi tháng sang $39 mỗi TUẦN. (Tôi hoàn toàn có thể đẩy lên $49/tuần, mức giá chắc chắn sẽ khiến mấy chủ phòng gym truyền thống “giàu trên Excel” hơn – tức là giàu trên giấy tờ – nhưng hầu hết khách hàng phòng gym của chúng tôi ban đầu đều chọn mức $39/tuần). 
 
-Mức tăng ròng hàng tháng: \$39 x 4,3 = \$168 - \$118 = **Tăng thêm \$50/tháng cho mỗi khách hàng** 
+Mức tăng ròng hàng tháng: $39 x 4.3 = $168 - $118 = **Tăng thêm $50/tháng cho mỗi khách hàng** 
 
-Giả sử tỷ lệ khách rời đi đạt mức cao nhất từng ghi nhận (10%), bạn sẽ còn lại 90 khách hàng đóng \$168, và 90 x \$168 = \$15,120. Đây là mức tăng \$3,320/tháng so với mốc khởi điểm \$11,800 (ngay cả khi đã tính đến việc mất 10% khách hàng). 
+Giả sử tỷ lệ khách rời đi đạt mức cao nhất từng ghi nhận (10%), bạn sẽ còn lại 90 khách hàng đóng $168, và 90 x $168 = $15,120. Đây là mức tăng $3,320/tháng so với mốc khởi điểm $11,800 (ngay cả khi đã tính đến việc mất 10% khách hàng). 
 
-Nếu bạn muốn chơi lớn hơn nữa, bạn có thể tung ra gói tập bán riêng tư (1 kèm 4) và thuyết phục 16,6% số khách hàng còn lại nâng cấp lên gói \$129/tuần. Điều này sẽ giúp tăng thêm \$388 mỗi tháng cho mỗi khách hàng đăng ký. Trong trường hợp này, đồng nghĩa với việc bạn có thêm 15 khách hàng cao cấp (high-ticket) mới. Doanh thu gia tăng hay lợi nhuận biên từ động thái này sẽ là... 
+Nếu bạn muốn chơi lớn hơn nữa, bạn có thể tung ra gói tập bán riêng tư (1 kèm 4) và thuyết phục 16.6% số khách hàng còn lại nâng cấp lên gói $129/tuần. Điều này sẽ giúp tăng thêm $388 mỗi tháng cho mỗi khách hàng đăng ký. Trong trường hợp này, đồng nghĩa với việc bạn có thêm 15 khách hàng cao cấp (high-ticket) mới. Doanh thu gia tăng hay lợi nhuận biên từ động thái này sẽ là... 
 
-$555 - \$167 = \$388/tháng 
+$555 - $167 = $388/tháng 
 
-Đó là số tiền BỔ SUNG bạn kiếm được nhờ có một "higher-ticket offer". 
+Đó là số tiền BỔ SUNG bạn kiếm được nhờ có một “higher-ticket offer”. 
 
-Chỉ một động thái này thôi sẽ làm doanh thu gộp của bạn tăng thêm \$5,432 mỗi tháng CỘNG DỒN VÀO khoản bạn nhận được nếu những người đó chỉ ở lại lớp nhóm lớn. Bạn có thấy bị ngợp không? 
+Chỉ một động thái này thôi sẽ làm doanh thu gộp của bạn tăng thêm $5,432 mỗi tháng CỘNG DỒN VÀO khoản bạn nhận được nếu những người đó chỉ ở lại lớp nhóm lớn. Bạn có thấy bị ngợp không? 
 
-- 90 khách hàng (còn lại sau khi tăng giá) → 16,6% (15 người) chịu nâng cấp lên dịch vụ cao cấp hơn 
+- 90 khách hàng (còn lại sau khi tăng giá) → 16.6% (15 người) chịu nâng cấp lên dịch vụ cao cấp hơn 
 
-- 15 x \$388 (khoản tiền chênh lệch so với việc họ chỉ mua dịch vụ thường) = THÊM \$5,820/tháng 
+- 15 x $388 (khoản tiền chênh lệch so với việc họ chỉ mua dịch vụ thường) = THÊM $5,820/tháng 
 
-Tính ra là thêm \$69,840 mỗi năm. Đó chính là sức mạnh của các dịch vụ cao cấp (premium services). 
+Tính ra là thêm $69,840 mỗi năm. Đó chính là sức mạnh của các dịch vụ cao cấp (premium services). 
 
-Nhưng nếu hiện tại bạn vẫn muốn đi những bước cơ bản, hoàn toàn OK thôi. Hãy cứ chuyển từ thanh toán hàng tháng sang hàng tuần (hoặc mỗi 28 ngày), và ấn định mức thanh toán thực tế là \$39 mỗi tuần. 
+Nhưng nếu hiện tại bạn vẫn muốn đi những bước cơ bản, hoàn toàn OK thôi. Hãy cứ chuyển từ thanh toán hàng tháng sang hàng tuần (hoặc mỗi 28 ngày), và ấn định mức thanh toán thực tế là $39 mỗi tuần. 
 
 ##### **Bước 3: Tăng sức chứa phục vụ và Cắt giảm chi phí vận hành (Overhead) bằng các Đòn bẩy Lợi nhuận** 
 
@@ -3041,7 +3052,7 @@ Nhưng nếu hiện tại bạn vẫn muốn đi những bước cơ bản, hoà
 
    - a. Chuyển từ không giới hạn số buổi sang 3 buổi/tuần như một Core Offer (sản phẩm cốt lõi). 
 
-   - b. Gọi chúng là các "buổi tập" (sessions) thay vì "lớp học" (classes). 
+   - b. Gọi chúng là các “buổi tập” (sessions) thay vì “lớp học” (classes). 
 
 - **2. Tỷ lệ chuyên cần (Attendance)** 
 
@@ -3071,7 +3082,7 @@ Những con số này gần như tương tự với ví dụ về đòn bẩy c�
 
 - ✓ Số buổi/tuần = 38 → 23 
 
-- ✓ Số buổi/tháng = 163 → 23 x 4,3 = 99 
+- ✓ Số buổi/tháng = 163 → 23 x 4.3 = 99 
 
 - ✓ Sức chứa tối đa mỗi buổi = 16 → 20 
 
@@ -3085,7 +3096,7 @@ Và nếu phòng gym “tiêu chuẩn” của chúng ta có thể huấn luyệ
 
 Cho nên, dù tôi cá là bạn có thể nhồi nhét đến 24 người, tôi cứ tính là 20 đi. Điều đó có nghĩa là với tỷ lệ chuyên cần “hoàn hảo”, bạn hoàn toàn có thể xử lý gọn ghẽ trong 3 buổi/ngày. Tại sao ư? Vì sẽ luôn có 10% khách vắng mặt. Vậy nên 3 buổi một ngày với 60 hội viên tham gia (3 x 20) là đủ cân tất. 
 
-Nhưng để cho chắc ăn trong giai đoạn chuyển đổi này, chúng ta sẽ mở dư ra thêm một buổi. Lịch trình sẽ là: 5:00 sáng, 9:00 sáng, 5:00 chiều và 6:00 chiều. Bạn có thể linh hoạt tùy tình hình thực tế, nhưng đó thường là những "khung giờ vàng" tại hầu hết các cơ sở. Cách này cũng giúp bạn có tiềm năng phục vụ tới 80 hội viên mỗi ngày – dư dả để làm hài lòng toàn bộ khách hàng hiện tại của bạn rồi.
+Nhưng để cho chắc ăn trong giai đoạn chuyển đổi này, chúng ta sẽ mở dư ra thêm một buổi. Lịch trình sẽ là: 5:00 sáng, 9:00 sáng, 5:00 chiều và 6:00 chiều. Bạn có thể linh hoạt tùy tình hình thực tế, nhưng đó thường là những “khung giờ vàng” tại hầu hết các cơ sở. Cách này cũng giúp bạn có tiềm năng phục vụ tới 80 hội viên mỗi ngày – dư dả để làm hài lòng toàn bộ khách hàng hiện tại của bạn rồi.
 
 Bạn sẽ có các khung giờ tập luyện này từ Thứ Hai đến Thứ Năm, và nghỉ tối Thứ Sáu. (Cứ tận hưởng đi, đó là quà tôi tặng bạn đấy.) Hoặc nếu thích, bạn cứ giữ lại lịch đó. Vậy là từ Thứ Hai đến Thứ Sáu sẽ là 4 x 5 = 20 buổi. (Nhưng tôi vẫn khuyên bạn nên dẹp buổi tối Thứ Sáu đi vì đằng nào chẳng mấy ai muốn tập vào lúc đó.) 
 
@@ -3095,7 +3106,7 @@ Cuối cùng nhưng không kém phần quan trọng…
 
 - ✓ Thời lượng mỗi buổi tập = 60 phút (kèm 15 phút nghỉ) → Rút gọn còn 45 phút và không nghỉ giải lao 
 
-- ✓ Chi phí trả huấn luyện viên (HLV) mỗi giờ = \$25 → \$18.30 (đều đã tính thuế nhân công) 
+- ✓ Chi phí trả huấn luyện viên (HLV) mỗi giờ = $25 → $18.30 (đều đã tính thuế nhân công) 
 
 Điều này có nghĩa là bạn sẽ có 60 phút (15 phút chuẩn bị + 45 phút tập) vào sáng sớm và 60 phút vào buổi sáng muộn cho ca 9:00 sáng. Sau đó là 2 tiếng vào buổi tối (90 phút huấn luyện và 30 phút dọn dẹp, tổng kết). Tính ra bạn sẽ có 20 tiếng đứng lớp trong tuần và 2 tiếng 45 phút vào cuối tuần (trên thực tế là 2 tiếng 15 phút tập + 30 phút dọn dẹp). 
 
@@ -3103,41 +3114,41 @@ Tổng cộng sẽ tiêu tốn của bạn tới 22 tiếng 45 phút tiền lư�
 
 Giờ thì, điều cuối cùng bạn có thể làm — và tôi cũng từng làm rồi — là giảm lương HLV. Như tôi đã nói, tôi CỰC KỲ ghét phải làm điều này, nhưng nếu sự lựa chọn là đóng cửa tiệm hay tìm cách giữ nó sống sót, thì đây có lẽ là việc bắt buộc bạn phải làm. (Nếu bạn thực sự không muốn cắt giảm lương HLV, tôi có nêu một phương án khác ở phần dưới.) 
 
-Tôi từng tìm được những HLV xuất sắc với mức giá \$15 một giờ. Ngoài ra, hãy tính đến việc các HLV của bạn sẽ có cơ hội tiếp cận tệp khách hàng sẵn có tại phòng gym để bán các gói tập bán riêng tư (semi-private). Dù vậy, chi phí thực tế sẽ rơi vào khoảng \$18.30 mỗi giờ nếu bạn cộng thêm thuế nhân công — và bạn bắt buộc phải tính khoản này. 
+Tôi từng tìm được những HLV xuất sắc với mức giá $15 một giờ. Ngoài ra, hãy tính đến việc các HLV của bạn sẽ có cơ hội tiếp cận tệp khách hàng sẵn có tại phòng gym để bán các gói tập bán riêng tư (semi-private). Dù vậy, chi phí thực tế sẽ rơi vào khoảng $18.30 mỗi giờ nếu bạn cộng thêm thuế nhân công — và bạn bắt buộc phải tính khoản này. 
 
 ##### **Bước 4: Tính toán để thấy kết quả thực tế trên giấy – Doanh thu lớp Nhóm Lớn (Large-Group Revenue)** 
 
-100 x \$118 = \$11,800 → 90 x \$168 = \$15,120 
+100 x $118 = $11,800 → 90 x $168 = $15,120 
 
-Đó là mức tăng \$3,320 ngay cả khi tính đến trường hợp MẤT KHÁCH HÀNG TỐI ĐA — điều mà tôi hiếm khi thấy phòng gym nào thực sự gặp phải. Nếu bạn giữ chân được tất cả mọi người trong giai đoạn chuyển giao này, doanh thu sẽ tăng tới \$5,000 (100 x \$168). 
+Đó là mức tăng $3,320 ngay cả khi tính đến trường hợp MẤT KHÁCH HÀNG TỐI ĐA — điều mà tôi hiếm khi thấy phòng gym nào thực sự gặp phải. Nếu bạn giữ chân được tất cả mọi người trong giai đoạn chuyển giao này, doanh thu sẽ tăng tới $5,000 (100 x $168). 
 
 **Chi phí vận hành Nhóm Lớn (Large-Group Training Overhead)** 
 
-$25/giờ x 1.25 giờ/buổi x 163 buổi/tháng = \$5,100/tháng 
+$25/giờ x 1.25 giờ/buổi x 163 buổi/tháng = $5,100/tháng 
 
-→ \$18.30/giờ x 0.75 giờ/buổi x 99 buổi/tháng = \$1,358/tháng 
+→ $18.30/giờ x 0.75 giờ/buổi x 99 buổi/tháng = $1,358/tháng 
 
-Sự thay đổi cuối cùng này đã giúp bạn cắt giảm được tới \$3,741 chi phí vận hành (overhead). 
+Sự thay đổi cuối cùng này đã giúp bạn cắt giảm được tới $3,741 chi phí vận hành (overhead). 
 
 Nếu bạn chỉ muốn rút ngắn thời gian mỗi buổi tập nhưng vẫn giữ nguyên lương của HLV, thì chi phí vận hành sẽ giảm xuống mức… 
 
-$25 x 0.75 giờ/buổi x 99 buổi = \$1,856. 
+$25 x 0.75 giờ/buổi x 99 buổi = $1,856. 
 
-Đây vẫn là một khoản giảm thuần \$3,244. Vẫn là một mức CẮT GIẢM KHỦNG. 
+Đây vẫn là một khoản giảm thuần $3,244. Vẫn là một mức CẮT GIẢM KHỦNG. 
 
 ##### **Hành Động nâng cao (Advanced Move)** 
 
 ##### **Doanh thu lớp Nhóm Nhỏ (Small-Group Revenue)** 
 
-0 đến 15% khách hàng đóng phí thành viên định kỳ (EFT) chuyển sang gói \$129/tuần cho hình thức tập 1 kèm 4: 
+0 đến 15% khách hàng đóng phí thành viên định kỳ (EFT) chuyển sang gói $129/tuần cho hình thức tập 1 kèm 4: 
 
-→ 15 x \$129/tuần x 4.3 tuần/tháng = \$8,320/tháng 
+→ 15 x $129/tuần x 4.3 tuần/tháng = $8,320/tháng 
 
 Bây giờ, chúng ta sẽ trừ đi khoản doanh thu mà nhóm khách này đã đóng góp từ nhóm lớn trước đó. Làm vậy để con số không bị ảo tưởng. Cách này sẽ cho bạn thấy chính xác số doanh thu THỰC SỰ ĐƯỢC CỘNG THÊM vào dòng tiền hiện tại của bạn. 
 
-15 x \$168/tháng (từ số liệu trên) = \$2,505 
+15 x $168/tháng (từ số liệu trên) = $2,505 
 
-Điều này có nghĩa là doanh thu GIA TĂNG THỰC TẾ sẽ là: \$8,320 - \$2,505 = \$5,815/tháng. 
+Điều này có nghĩa là doanh thu GIA TĂNG THỰC TẾ sẽ là: $8,320 - $2,505 = $5,815/tháng. 
 
 Nhưng chẳng có đồng doanh thu gia tăng nào mà lại không tốn chi phí cả. Do đó, đây là những gì bạn cần cộng thêm vào chi phí vận hành (overhead) để phục vụ cho các lớp bán riêng tư (semi-private) ở cấp độ này. 
 
@@ -3145,9 +3156,9 @@ Nhưng chẳng có đồng doanh thu gia tăng nào mà lại không tốn chi p
 
 Bạn sẽ thêm 12 buổi mỗi tuần vào các ngày Thứ Hai, Tư, Sáu (2 buổi sáng, 2 buổi chiều). 
 
-Nếu bạn chọn cách này và trả lương theo giờ, tổng chi phí sẽ là: 12 buổi/tuần x 4.3 tuần/tháng x \$18.30/giờ = \$944/tháng chi phí vận hành cho lớp bán riêng tư. 
+Nếu bạn chọn cách này và trả lương theo giờ, tổng chi phí sẽ là: 12 buổi/tuần x 4.3 tuần/tháng x $18.30/giờ = $944/tháng chi phí vận hành cho lớp bán riêng tư. 
 
-HOẶC nếu bạn quyết định chia sẻ doanh thu (revenue share — giải pháp được khuyến khích để tạo động lực cho nhân sự chuyển đổi), áp dụng mức chia 25% doanh thu cho HLV thì con số sẽ là \$2,080. 
+HOẶC nếu bạn quyết định chia sẻ doanh thu (revenue share — giải pháp được khuyến khích để tạo động lực cho nhân sự chuyển đổi), áp dụng mức chia 25% doanh thu cho HLV thì con số sẽ là $2,080. 
 
 Giờ thì, để chốt lại vấn đề, hãy cộng tổng số tiền mà chúng ta đã xoay chuyển được vào LỢI NHUẬN RÒNG (NET PROFIT) của cơ sở này. 
 
@@ -3155,31 +3166,31 @@ Hãy xem 3 kịch bản dưới đây. (Tôi đưa ra các phương án khác nh
 
 ##### **Kịch bản số 1: Cú xoay chuyển hoàn hảo nâng cao (Thêm lớp bán riêng tư, không mất khách, giảm lương HLV)** 
 
-&emsp;\+\$5,800 doanh thu bán riêng tư > 15 x \$388 (chênh lệch giữa \$168 và \$555) 
+&emsp;\+$5,800 doanh thu bán riêng tư > 15 x $388 (chênh lệch giữa $168 và $555) 
 
-&emsp;\+\$4,250 doanh thu nhóm lớn tăng thêm (85 khách x \$50 doanh thu tăng thêm trên mỗi khách) 
+&emsp;\+$4,250 doanh thu nhóm lớn tăng thêm (85 khách x $50 doanh thu tăng thêm trên mỗi khách) 
 
-&emsp;\+\$1,660 tiết kiệm từ tiền lương (từ việc cắt giảm \$3,741 chi phí thực hiện nhóm lớn, trừ đi \$2,080 chi phí tăng thêm của nhóm bán riêng tư theo mô hình chia sẻ doanh thu). 
+&emsp;\+$1,660 tiết kiệm từ tiền lương (từ việc cắt giảm $3,741 chi phí thực hiện nhóm lớn, trừ đi $2,080 chi phí tăng thêm của nhóm bán riêng tư theo mô hình chia sẻ doanh thu). 
 
-&emsp;\= \$11,710/tháng lợi nhuận phụ trội > **hơn \$140,520/năm** 
+&emsp;\= $11,710/tháng lợi nhuận phụ trội > **hơn $140,520/năm** 
 
 ##### **Kịch bản số 2: Cú xoay chuyển hoàn hảo (Không thêm lớp bán riêng tư, không mất khách, giảm lương HLV)** 
 
-&emsp;\+\$5,000 doanh thu (100 khách hàng tăng phí định kỳ thêm \$50/tháng)
+&emsp;\+$5,000 doanh thu (100 khách hàng tăng phí định kỳ thêm $50/tháng)
 
-&emsp;\+\$3,741 tiết kiệm chi phí (giảm số buổi và thay đổi lương HLV) 
+&emsp;\+$3,741 tiết kiệm chi phí (giảm số buổi và thay đổi lương HLV) 
 
-&emsp;= \$8,741 tổng cộng mỗi tháng, giúp bạn đút túi thêm khoảng **$105,000/năm** 
+&emsp;= $8,741 tổng cộng mỗi tháng, giúp bạn đút túi thêm khoảng **$105,000/năm** 
 
 ##### **Kịch bản số 3: Cú xoay chuyển chưa hoàn hảo (Không lớp bán riêng tư, mất 10% khách hàng, giữ nguyên lương HLV)** 
 
 Ngay cả khi bị sụt giảm một phần khách hàng và giữ nguyên cấu trúc đãi ngộ, kết quả sẽ thế này… 
 
-&emsp;\+\$3,320 doanh thu (với 10% khách hàng rời đi) 
+&emsp;\+$3,320 doanh thu (với 10% khách hàng rời đi) 
 
-&emsp;\+\$3,150 tiết kiệm chi phí (giảm số buổi, giữ nguyên lương HLV) 
+&emsp;\+$3,150 tiết kiệm chi phí (giảm số buổi, giữ nguyên lương HLV) 
 
-&emsp;\= \$6,470 lợi nhuận ròng phụ trội, giúp bạn đút túi thêm khoảng **$77,640/năm** 
+&emsp;\= $6,470 lợi nhuận ròng phụ trội, giúp bạn đút túi thêm khoảng **$77,640/năm** 
 
 Hy vọng tôi không làm bạn thấy rối trí với đám toán học này. Nhưng mọi thứ là THẬT đấy. Tôi đã cố gắng tính toán đến mọi kịch bản để xua tan sự hoài nghi và thiếu tự tin của bạn hết mức có thể. 
 
@@ -3225,9 +3236,9 @@ Có hai đối tượng chính mà bạn cần phải giao tiếp và thông bá
 
 3. Đưa ra giải pháp (và quyền lợi dành cho họ). 
 
-Việc đầu tiên cần làm là trao đổi riêng với từng HLV. Đây 100% là một thương vụ chốt sale. Bạn đang làm cho nhân viên nhận thức rõ về một vấn đề, phân tích các kịch bản có thể xảy ra, rồi cùng nhau tìm ra giải pháp. Đó chính là bán hàng. Vậy nên, hãy chắc chắn rằng bạn đang cần sự đồng thuận (buy-in) từ họ. Điều tồi tệ nhất bạn có thể làm là áp dụng kiểu quản lý "nghe theo tôi hoặc là cút". Các HLV thừa hiểu rằng quyết định cuối cùng thuộc về bạn, nhưng để giữ cho tập thể gắn kết, sự đồng thuận là điều kiện kiên quyết. 
+Việc đầu tiên cần làm là trao đổi riêng với từng HLV. Đây 100% là một thương vụ chốt sale. Bạn đang làm cho nhân viên nhận thức rõ về một vấn đề, phân tích các kịch bản có thể xảy ra, rồi cùng nhau tìm ra giải pháp. Đó chính là bán hàng. Vậy nên, hãy chắc chắn rằng bạn đang cần sự đồng thuận (buy-in) từ họ. Điều tồi tệ nhất bạn có thể làm là áp dụng kiểu quản lý “nghe theo tôi hoặc là cút”. Các HLV thừa hiểu rằng quyết định cuối cùng thuộc về bạn, nhưng để giữ cho tập thể gắn kết, sự đồng thuận là điều kiện kiên quyết. 
 
-*Lưu ý:* Nếu bạn có một HLV nào đó luôn tỏ thái độ "bố đời thiên hạ" và bắt bẻ mọi quyết định của bạn, đã đến lúc cho họ nghỉ việc. Trước khi đưa ra quyết định sa thải, hãy ngẫm nghĩ câu nói này từ một người thầy của tôi: *"Tôi chưa từng sa thải ai mà lại không tìm được người giỏi hơn để thay thế."* Nếu trong đầu bạn thậm chí đã chớm nghĩ đến việc cho họ nghỉ, rất có thể bạn đã biết thừa mình nên làm gì rồi. 
+*Lưu ý:* Nếu bạn có một HLV nào đó luôn tỏ thái độ “bố đời thiên hạ” và bắt bẻ mọi quyết định của bạn, đã đến lúc cho họ nghỉ việc. Trước khi đưa ra quyết định sa thải, hãy ngẫm nghĩ câu nói này từ một người thầy của tôi: *“Tôi chưa từng sa thải ai mà lại không tìm được người giỏi hơn để thay thế.”* Nếu trong đầu bạn thậm chí đã chớm nghĩ đến việc cho họ nghỉ, rất có thể bạn đã biết thừa mình nên làm gì rồi. 
 
 Tôi có thể đếm trên đầu ngón tay số lần mình từng nghĩ đến chuyện sa thải ai đó nhưng cuối cùng lại không làm. Ngay khi ý nghĩ đó xuất hiện trong đầu, chuyện gì đến cũng sẽ đến; thế nên hãy làm càng sớm càng tốt thay vì trì hoãn cho đến khi không thể chịu đựng nổi. (Hoặc tệ hơn, họ có thể tự ý nghỉ việc và mang theo một nửa lượng khách hàng của bạn). 
 
@@ -3247,11 +3258,11 @@ Cuộc trò chuyện với các HLV của bạn sẽ diễn ra đại loại nh�
 > 
 > &emsp;Anh có thể chia sẻ những gì họ đã tư vấn cho chúng ta không? 
 > 
-> &emsp;Ok, mục tiêu ở đây là chuyển sang mô hình "phân hóa" (bifurcated) hoặc mô hình hai tầng, nói đơn giản là kết hợp giữa lớp nhóm lớn (large group) và lớp nhóm bán riêng tư (semi-private). Điều này sẽ giúp các em kiếm được nhiều tiền hơn còn khách hàng nhận được dịch vụ tốt hơn. Anh chắc chắn chúng ta đều có thể điểm mặt gọi tên vài khách hàng rất muốn nhận được dịch vụ cá nhân hóa và sẵn sàng chi trả cho điều đó. 
+> &emsp;Ok, mục tiêu ở đây là chuyển sang mô hình “phân hóa” (bifurcated) hoặc mô hình hai tầng, nói đơn giản là kết hợp giữa lớp nhóm lớn (large group) và lớp nhóm bán riêng tư (semi-private). Điều này sẽ giúp các em kiếm được nhiều tiền hơn còn khách hàng nhận được dịch vụ tốt hơn. Anh chắc chắn chúng ta đều có thể điểm mặt gọi tên vài khách hàng rất muốn nhận được dịch vụ cá nhân hóa và sẵn sàng chi trả cho điều đó. 
 > 
 > &emsp;Với những thay đổi này, em sẽ có cơ hội kiếm thêm từ 2,000 đến 6,000 USD mỗi tháng và hoàn toàn có thể làm full-time, nhưng chúng ta sẽ phải thay đổi rất nhiều thứ trong vận hành để đạt được điều đó. 
 > 
-> &emsp;Việc đầu tiên chúng ta làm là chấm dứt việc "bán rẻ sức lao động" ở các lớp nhóm lớn. Thay vào đó, chúng ta sẽ tối ưu để các lớp này mang tính cá nhân hóa hơn một chút. Thay vì cho phép tập không giới hạn, mỗi hội viên sẽ được tập 3 buổi một tuần. Điều đó cho phép chúng ta chăm sóc họ kỹ hơn khi ở phòng tập, đồng thời tăng giá gói tập vì họ nhận được nhiều sự quan tâm hơn. 
+> &emsp;Việc đầu tiên chúng ta làm là chấm dứt việc “bán rẻ sức lao động” ở các lớp nhóm lớn. Thay vào đó, chúng ta sẽ tối ưu để các lớp này mang tính cá nhân hóa hơn một chút. Thay vì cho phép tập không giới hạn, mỗi hội viên sẽ được tập 3 buổi một tuần. Điều đó cho phép chúng ta chăm sóc họ kỹ hơn khi ở phòng tập, đồng thời tăng giá gói tập vì họ nhận được nhiều sự quan tâm hơn. 
 > 
 > &emsp;Đừng nhìn nhận vấn đề theo hướng họ bị cắt giảm thời lượng tập, mà hãy thấy rằng họ đang nhận được nhiều sự chú ý hơn. Một buổi tập cá nhân (private training) một tuần đáng giá hơn năm buổi tập nhóm chứ, phải không? Lần thay đổi này cũng vậy. Ngoài kia, các phòng tập nhóm lớn với mức giá rẻ bèo như chúng ta mọc lên như nấm, nên chúng ta bắt buộc phải tạo sự khác biệt bằng cách cung cấp nhiều giá trị hơn. 
 > 
@@ -3273,7 +3284,7 @@ Nói thẳng ra là ai cũng ghét sự thay đổi. Sẽ luôn có những ti�
  
 #### **Thông Báo Cho Hội Viên Của Bạn** 
 
-Đây mới là thứ khiến ai nấy đều sợ hãi: *"Thành viên trong team sẽ nói gì hay nghĩ gì? Group Facebook có bùng nổ không? Liệu nửa đêm họ có ném bom xăng vào phòng tập và thiêu rụi những gì mình gầy dựng không?"* Như tôi đã đề cập trước đó, truyền thông minh bạch chính là chiến lược tối ưu nhất. 
+Đây mới là thứ khiến ai nấy đều sợ hãi: *“Thành viên trong team sẽ nói gì hay nghĩ gì? Group Facebook có bùng nổ không? Liệu nửa đêm họ có ném bom xăng vào phòng tập và thiêu rụi những gì mình gầy dựng không?”* Như tôi đã đề cập trước đó, truyền thông minh bạch chính là chiến lược tối ưu nhất. 
 
 Bạn sẽ muốn đưa ra thông báo qua nhiều kênh truyền thông khác nhau như… 
 
@@ -3287,7 +3298,7 @@ Bạn sẽ muốn đưa ra thông báo qua nhiều kênh truyền thông khác n
 
 - Chiến dịch nhắn tin hàng loạt (Text blast) điều hướng người xem đến các bài đăng mạng xã hội và video YouTube. 
 
-Bức thư thông báo có thể sẽ trông giống như thế này. Cứ thoải mái "mượn" trọn bộ khung này nhé — tôi tặng bạn đấy. 
+Bức thư thông báo có thể sẽ trông giống như thế này. Cứ thoải mái “mượn” trọn bộ khung này nhé — tôi tặng bạn đấy. 
 
 > Gửi [ _Tên_ ], 
 > 
@@ -3309,21 +3320,21 @@ Bức thư thông báo có thể sẽ trông giống như thế này. Cứ tho�
 > 
 > **Nâng cấp cơ sở vật chất:** Chúng tôi giống như con tàu _Millennium Falcon_: bề ngoài không hào nhoáng, nhưng sẽ đưa bạn tới đích... cực nhanh. Dù chúng tôi không có khăn tắm thơm mùi dưa leo hay phòng tắm lát đá cẩm thạch, nhưng bạn xứng đáng có hệ thống điều hòa và phòng tắm hoạt động tốt. Do đó, mục tiêu của chúng tôi là nâng cấp mạnh mẽ cơ sở này hoặc chuyển đến một địa điểm mới để cải thiện trải nghiệm tập luyện của bạn, sở hữu một phòng gym có chất lượng tương xứng với đẳng cấp của hội viên.
 > 
-> **Sự kiện cộng đồng:** Để gắn kết cộng đồng này chặt chẽ hơn và tạo cơ hội cho mọi người giao lưu, chúng tôi đang lên kế hoạch tổ chức các sự kiện để bạn có thêm những buổi sinh hoạt đáng mong chờ. (Đừng lo—bạn hoàn toàn có thể "phạm luật" chế độ ăn uống một chút vào dịp đó). Mục tiêu là để tất cả chúng ta hiểu nhau hơn giống như cách chúng tôi hiểu các bạn, mà tôi tin đó là một trong những giá trị tuyệt vời nhất khi sở hữu phòng gym này.
+> **Sự kiện cộng đồng:** Để gắn kết cộng đồng này chặt chẽ hơn và tạo cơ hội cho mọi người giao lưu, chúng tôi đang lên kế hoạch tổ chức các sự kiện để bạn có thêm những buổi sinh hoạt đáng mong chờ. (Đừng lo—bạn hoàn toàn có thể “phạm luật” chế độ ăn uống một chút vào dịp đó). Mục tiêu là để tất cả chúng ta hiểu nhau hơn giống như cách chúng tôi hiểu các bạn, mà tôi tin đó là một trong những giá trị tuyệt vời nhất khi sở hữu phòng gym này.
 > 
 > **Chương trình chuyên biệt (Specialty Programs):** Chúng tôi cũng sẽ tung ra các chương trình chuyên biệt dành cho những hội viên cần sự quan tâm sâu sát hơn và HLV cá nhân hóa để giải quyết các mục tiêu cụ thể, giúp bạn tiến bộ với tốc độ thậm chí còn nhanh hơn so với lớp học nhóm lớn.
 > 
-> **Nâng cấp TOÀN DIỆN chất lượng dịch vụ:** Đây là điều khiến chúng tôi phấn khích nhất, nhưng cũng là điều khiến tôi lo sợ nhất khi thông báo. Chúng tôi dự định chuyển đổi hình thức tập luyện từ "đến tập bất cứ lúc nào bạn muốn" sang "bạn có lịch hẹn cố định với HLV 3 lần/tuần". Việc này hoàn toàn nhằm mục đích thu nhỏ quy mô lớp học để chúng tôi có thể phục vụ bạn tốt hơn nữa. Nó cũng sẽ giải quyết một phần các vấn đề về bãi đỗ xe mà thành phố liên tục phàn nàn với chúng tôi, giúp bạn không còn phải chật vật tranh giành chỗ đậu xe nữa.
+> **Nâng cấp TOÀN DIỆN chất lượng dịch vụ:** Đây là điều khiến chúng tôi phấn khích nhất, nhưng cũng là điều khiến tôi lo sợ nhất khi thông báo. Chúng tôi dự định chuyển đổi hình thức tập luyện từ “đến tập bất cứ lúc nào bạn muốn” sang “bạn có lịch hẹn cố định với HLV 3 lần/tuần”. Việc này hoàn toàn nhằm mục đích thu nhỏ quy mô lớp học để chúng tôi có thể phục vụ bạn tốt hơn nữa. Nó cũng sẽ giải quyết một phần các vấn đề về bãi đỗ xe mà thành phố liên tục phàn nàn với chúng tôi, giúp bạn không còn phải chật vật tranh giành chỗ đậu xe nữa.
 > 
-> Thành thật mà nói, chúng tôi chưa bao giờ muốn trở thành một cơ sở chỉ để "đổ mồ hôi" cho xong chuyện. Chúng tôi muốn trở thành một phòng gym tự hào về những cú lột xác thực sự (cả về vóc dáng lẫn tư duy). Và chúng tôi nhận ra rằng việc để hội viên tập "lúc nào tùy thích" cuối cùng lại biến thành "không bao giờ" đối với rất nhiều người. Điều này khiến tôi thực sự trăn trở.
+> Thành thật mà nói, chúng tôi chưa bao giờ muốn trở thành một cơ sở chỉ để “đổ mồ hôi” cho xong chuyện. Chúng tôi muốn trở thành một phòng gym tự hào về những cú lột xác thực sự (cả về vóc dáng lẫn tư duy). Và chúng tôi nhận ra rằng việc để hội viên tập “lúc nào tùy thích” cuối cùng lại biến thành “không bao giờ” đối với rất nhiều người. Điều này khiến tôi thực sự trăn trở.
 > 
 > Chúng ta cũng nhận thấy rằng mọi người thường có kết quả rất tốt ở giai đoạn đầu, nhưng sau đó tiến độ sẽ chậm lại khi sự hào hứng ban đầu phai nhạt. Bạn vẫn tiếp tục tập luyện, điều đó rất tuyệt, nhưng tôi muốn bạn phải lột xác với sự tiến bộ liên tục.
 > 
-> Do đó, chúng tôi sẽ thắt chặt tính chịu trách nhiệm (accountability) bên cạnh dịch vụ thông thường. Bạn sẽ được điểm danh từ trước, và nếu vì lý do nào đó bạn bỏ lỡ buổi tập, chúng tôi sẽ "bám đuổi" và khiến bạn thấy day dứt vì điều đó (đùa thôi). Nhưng quả thực chúng tôi muốn bạn có mặt ở đây và coi nó như một cuộc hẹn quan trọng với chính mình.
+> Do đó, chúng tôi sẽ thắt chặt tính chịu trách nhiệm (accountability) bên cạnh dịch vụ thông thường. Bạn sẽ được điểm danh từ trước, và nếu vì lý do nào đó bạn bỏ lỡ buổi tập, chúng tôi sẽ “bám đuổi” và khiến bạn thấy day dứt vì điều đó (đùa thôi). Nhưng quả thực chúng tôi muốn bạn có mặt ở đây và coi nó như một cuộc hẹn quan trọng với chính mình.
 > 
 > Tất nhiên, tất cả những khoản đầu tư liên tục và nâng cấp chất lượng dịch vụ này sẽ đòi hỏi nguồn tài chính đáng kể để trở thành hiện thực.
 > 
-> Và để tiếp tục đồng hành với sứ mệnh mang lại trải nghiệm xuất sắc cho khách hàng, chúng tôi sẽ thay đổi cấu trúc thanh toán. Thay vì hình thức "tập không giới hạn bất cứ lúc nào", chúng tôi sẽ chuyển sang thanh toán theo tuần. Mức tăng sẽ dao động khoảng \$10–$15/tuần tùy thuộc vào gói hội viên hiện tại của bạn. Mức giá cuối cùng sẽ là \$39/tuần, áp dụng từ ngày [_MM/DD/YYYY_]. (_Lưu ý: Bạn cũng có thể đính kèm một bức thư hoặc biểu đồ ở mặt sau nếu có nhiều hạng mức hội viên để hiển thị mức giá cụ thể theo tuần._)
+> Và để tiếp tục đồng hành với sứ mệnh mang lại trải nghiệm xuất sắc cho khách hàng, chúng tôi sẽ thay đổi cấu trúc thanh toán. Thay vì hình thức “tập không giới hạn bất cứ lúc nào”, chúng tôi sẽ chuyển sang thanh toán theo tuần. Mức tăng sẽ dao động khoảng $10–$15/tuần tùy thuộc vào gói hội viên hiện tại của bạn. Mức giá cuối cùng sẽ là $39/tuần, áp dụng từ ngày [_MM/DD/YYYY_]. (_Lưu ý: Bạn cũng có thể đính kèm một bức thư hoặc biểu đồ ở mặt sau nếu có nhiều hạng mức hội viên để hiển thị mức giá cụ thể theo tuần._)
 > 
 > Vì chúng ta sẽ chuyển sang các buổi tập có lịch trình cố định, tôi đã đính kèm tờ lịch tập mới ở mặt sau bức thư này. Hãy xem qua và chụp lại nó nhé. Chúng tôi sẽ áp dụng khung giờ mới này kể từ ngày [_MM/DD/YYYY_]. Điều này một phần là do sự thay đổi theo mùa và xu hướng đi tập của hội viên từ năm ngoái.
 > 
@@ -3335,7 +3346,7 @@ Bức thư thông báo có thể sẽ trông giống như thế này. Cứ tho�
 > 
 > Giờ đây, khi họ buộc chúng tôi phải nhìn thẳng vào những con số với máy tính trên tay, thì việc tiếp tục phát triển và duy trì chất lượng dịch vụ cũng như cơ sở vật chất xứng đáng với bạn là điều hoàn toàn bất khả thi nếu không có sự thay đổi này.
 > 
-> Đối với những ai đang lo lắng về khoản tăng \$10–$15/tuần, tôi muốn bạn biết rằng chúng tôi đồng thời tung ra chương trình Giới thiệu bạn bè (Refer-a-Friend): bạn sẽ nhận ngay một tháng tập miễn phí cho mỗi người bạn được giới thiệu đăng ký làm hội viên. Chỉ cần giới thiệu 12 người bạn trong năm tới, bạn sẽ nhận được cả năm tập miễn phí hoàn toàn—đó là cách chúng tôi nói lời cảm ơn vì bạn đã giúp chúng tôi kiến tạo thêm nhiều cuộc đời thay đổi. Tôi cũng sẽ thông báo chi tiết về chương trình này qua video trong nhóm Facebook.
+> Đối với những ai đang lo lắng về khoản tăng $10–$15/tuần, tôi muốn bạn biết rằng chúng tôi đồng thời tung ra chương trình Giới thiệu bạn bè (Refer-a-Friend): bạn sẽ nhận ngay một tháng tập miễn phí cho mỗi người bạn được giới thiệu đăng ký làm hội viên. Chỉ cần giới thiệu 12 người bạn trong năm tới, bạn sẽ nhận được cả năm tập miễn phí hoàn toàn—đó là cách chúng tôi nói lời cảm ơn vì bạn đã giúp chúng tôi kiến tạo thêm nhiều cuộc đời thay đổi. Tôi cũng sẽ thông báo chi tiết về chương trình này qua video trong nhóm Facebook.
 > 
 > Bây giờ, hãy thẳng thắn với nhau nhé. Con người rất **GHÉT** sự thay đổi. Nhưng sâu thẳm trong lòng, ai cũng hiểu thay đổi là một phần của sự phát triển. Điều tôi KHÔNG MUỐN xảy ra bằng bất cứ giá nào là việc những lời đồn thổi nhảm nhí bắt đầu lan truyền. Do đó, tôi và đội ngũ của mình rất sẵn lòng giải đáp trực tiếp mọi thắc mắc của bạn về sự thay đổi này.
 > 
@@ -3373,11 +3384,13 @@ Bạn có hai sự lựa chọn: con đường cầm chắc cái kết kiệt s�
 
 ## **Phần III: Giữ chân khách hàng (Retention) - Thôi Thúc Họ Mua Nhiều Hơn**
 
+### **Chương 13: Sự Thất Thoát Hội Viên (Attrition) — Vấn Đề Cái Thùng Thủng Đáy**
+
 Bạn đã vượt qua phần mang nặng tính toán học này (thở phào nhẹ nhõm chưa). Vậy là bạn đã biết cách đưa họ bước qua cửa bằng chiến lược mua khách hàng tự tài trợ từ Phần I. Bạn đã biết mình phải làm gì để kiếm lợi nhuận từ việc họ có mặt tại phòng tập thông qua các đòn bẩy lợi nhuận ở Phần II. Vậy bây giờ chúng ta sẽ bàn về điều gì? Kẻ sát nhân thầm lặng của mọi phòng tập—sự thất thoát khách hàng (attrition). Hay như tôi từng gọi trước đây: cái lỗ thủng trên chiếc xô.
 
 Tôi chỉ muốn với tay ra khỏi cuốn sách này và tát cho bạn tỉnh người để bạn hiểu thấu đáo mấy đoạn tiếp theo.
 
-Nếu Equinox, Life Time và những cơ sở cao cấp trị giá hàng triệu đô-la khác có thể cung cấp các huấn luyện viên trình độ cao, trang thiết bị tối tân, tiện ích sang chảnh, khung giờ linh hoạt hơn, chỗ đậu xe rộng rãi hơn với mức giá rẻ hơn, thì bạn lấy gì để cạnh tranh?
+Nếu Equinox, Life Time và những cơ sở cao cấp trị giá hàng triệu đô la khác có thể cung cấp các huấn luyện viên trình độ cao, trang thiết bị tối tân, tiện ích sang chảnh, khung giờ linh hoạt hơn, chỗ đậu xe rộng rãi hơn với mức giá rẻ hơn, thì bạn lấy gì để cạnh tranh?
 
 Và nếu xu hướng này tiếp tục đẩy giá xuống thấp hơn nữa do tính hàng hóa hóa (commoditization), thì làm sao chúng ta có thể thắng?
 
@@ -3437,7 +3450,7 @@ Sao tôi biết á? Bởi vì bạn đã đọc qua hai phần đầu của cu�
 
 Tin tốt đây…
 
-Mặc dù đây là phần "chữa lỗi" cuối cùng của cuốn sách, nhưng rất có thể đây lại là phần quan trọng nhất. Nó sẽ định hình toàn bộ **chiến lược** (*strategy*) cho doanh nghiệp của bạn. MỤC TIÊU là quy trách nhiệm cho mọi người và chủ động xây dựng một cộng đồng nhằm nuôi dưỡng, tạo dựng các mối quan hệ xã hội mới. Con người thời nay rất cô đơn. Họ KHAO KHÁT sự chú ý. Họ sẵn sàng trả cho các chuyên gia tâm lý hàng trăm đô la mỗi giờ chỉ để LẮNG NGHE. Nếu làm được điều này, bạn sẽ không bao giờ phải đau đầu vì mất khách hàng nữa, hay phải chật vật duy trì mức giá hội viên cao hơn hẳn mặt bằng chung của thị trường.
+Mặc dù đây là phần “chữa lỗi” cuối cùng của cuốn sách, nhưng rất có thể đây lại là phần quan trọng nhất. Nó sẽ định hình toàn bộ **chiến lược** (*strategy*) cho doanh nghiệp của bạn. MỤC TIÊU là quy trách nhiệm cho mọi người và chủ động xây dựng một cộng đồng nhằm nuôi dưỡng, tạo dựng các mối quan hệ xã hội mới. Con người thời nay rất cô đơn. Họ KHAO KHÁT sự chú ý. Họ sẵn sàng trả cho các chuyên gia tâm lý hàng trăm đô la mỗi giờ chỉ để LẮNG NGHE. Nếu làm được điều này, bạn sẽ không bao giờ phải đau đầu vì mất khách hàng nữa, hay phải chật vật duy trì mức giá hội viên cao hơn hẳn mặt bằng chung của thị trường.
 
 Nhưng tại sao việc giữ chân khách hàng lại dễ dàng đến vậy ở giai đoạn đầu?
 
@@ -3527,7 +3540,7 @@ Lý do chính khiến bạn có thể phát triển ở giai đoạn đầu, th�
 
 Họ cũng kể cho bạn bè nghe về “cái phòng tập mới mở với một ông chủ cực kỳ tâm huyết, quan tâm đến từng chi tiết và đang có các gói ưu đãi thành viên cực hời”, nhờ đó bạn nhanh chóng bù đắp được những khoản sụt giảm doanh thu ban đầu.
 
-Ở giai đoạn đầu, bạn cũng là kẻ lót đường. Vì quy mô còn nhỏ, bạn nhớ mặt từng người, học viên nhận được sự quan tâm sát sao cá nhân hóa, và bạn bán dịch vụ với giá siêu rẻ chỉ \$5/buổi.
+Ở giai đoạn đầu, bạn cũng là kẻ lót đường. Vì quy mô còn nhỏ, bạn nhớ mặt từng người, học viên nhận được sự quan tâm sát sao cá nhân hóa, và bạn bán dịch vụ với giá siêu rẻ chỉ $5/buổi.
 
 **Tại sao thành viên mới không ở lại lâu như nhóm thành viên cốt cán (OGs)?** 
 
@@ -3609,19 +3622,19 @@ Bản thân *bạn* đã bao giờ hành xử như vậy chưa?
 
 Hãy tưởng tượng bạn lại đang nói chuyện với một học viên mãi vẫn không thấy tiến bộ chút nào trong hành trình giảm cân của họ. “Em làm đúng y chang thực đơn hướng dẫn rồi mà,” họ thanh minh. Rồi năm phút sau, khi bạn gặng hỏi chính xác họ đã ăn những gì trong ngày, họ hồn nhiên đáp: “Ớ, trong thực đơn không có phô mai à? Ôi, em không biết.”
 
-Thật dễ dàng làm sao khi đảo mắt ngán ngẩm và thốt lên với nhân viên của mình rằng: "Mấy người này ĐẦN thật đấy."
+Thật dễ dàng làm sao khi đảo mắt ngán ngẩm và thốt lên với nhân viên của mình rằng: “Mấy người này ĐẦN thật đấy.”
 
 Bạn hiểu ý tôi chứ.
 
 Bởi vì khi bạn nhận 100% trách nhiệm về mình, quyền kiểm soát sẽ nằm trong tay bạn. Đó là lúc bạn phải ra tay, vì khi có gì đó trục trặc trong việc kinh doanh, lỗi hoàn toàn thuộc về bạn. Là những doanh nhân, chúng ta BẮT BUỘC phải vận hành từ góc nhìn chịu trách nhiệm tuyệt đối, bởi vì người duy nhất chúng ta có thể kiểm soát chính là bản thân mình.
 
-Hãy cứ cho đi ngay cả khi bạn cảm thấy mình chẳng còn gì trong tay. Khoảnh khắc cho đi lần đầu tiên ấy sẽ mở khóa phần sức mạnh nội tâm lớn nhất và giúp chúng ta trưởng thành hơn bất cứ điều gì. Khi bạn hoạt động với tư duy này, bạn sẽ chẳng bao giờ nghĩ rằng: "Mình cho họ quá đủ rồi." Vì đó chỉ là cái tôi của bạn đang lên tiếng. Và chừng nào khách hàng của bạn vẫn là con người, chừng nào bạn vẫn muốn giúp đỡ họ, thì việc bạn cho đi nhiều hơn số tiền họ trả có quan trọng gì chứ? (Miễn là bạn vẫn đảm bảo biên lợi nhuận – profit margin).
+Hãy cứ cho đi ngay cả khi bạn cảm thấy mình chẳng còn gì trong tay. Khoảnh khắc cho đi lần đầu tiên ấy sẽ mở khóa phần sức mạnh nội tâm lớn nhất và giúp chúng ta trưởng thành hơn bất cứ điều gì. Khi bạn hoạt động với tư duy này, bạn sẽ chẳng bao giờ nghĩ rằng: “Mình cho họ quá đủ rồi.” Vì đó chỉ là cái tôi của bạn đang lên tiếng. Và chừng nào khách hàng của bạn vẫn là con người, chừng nào bạn vẫn muốn giúp đỡ họ, thì việc bạn cho đi nhiều hơn số tiền họ trả có quan trọng gì chứ? (Miễn là bạn vẫn đảm bảo biên lợi nhuận – profit margin).
 
 Sẽ chẳng có ai ghi nhận công sức của bạn nhiều như bạn nghĩ đâu. Không bao giờ có chuyện đó đâu. Thế nên hãy chấp nhận sự thật đi. Hãy thừa nhận rằng cuộc đời này không công bằng, và chọn sống trong một thế giới nơi bạn tự đặt ra luật chơi, bởi vì BẠN là người kiểm soát mức độ cho đi của chính mình.
 
 #### **Lòng trắc ẩn trong thực chiến**
 
-Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ "vũ khí hạng nặng" này tạo ra tác động cực kỳ mạnh mẽ đến lợi nhuận ròng (bottom line) của chúng ta.
+Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ “vũ khí hạng nặng” này tạo ra tác động cực kỳ mạnh mẽ đến lợi nhuận ròng (bottom line) của chúng ta.
 
 Đối với chúng tôi, mức độ yêu thương/tận tụy/ám ảnh này thể hiện qua hai yếu tố có thể đo lường được:
 
@@ -3629,15 +3642,15 @@ Và đây là cách mà khái niệm lòng trắc ẩn ở cấp độ "vũ khí
 
 2. Định giá cao cấp - Premium pricing (các gói dịch vụ giá trị cao - high-ticket offers)
 
-Tất cả quy về việc không bao giờ thỏa mãn với hiện tại và luôn mang lại giá trị. Chìa khóa ở đây nằm ở việc hoặc là bạn thực sự yêu quý khách hàng của mình, hoặc là bạn yêu công việc kinh doanh đến mức gián tiếp yêu luôn cả khách hàng (dành cho những ai đã "chán ngấy" việc giảm cân và thể hình).
+Tất cả quy về việc không bao giờ thỏa mãn với hiện tại và luôn mang lại giá trị. Chìa khóa ở đây nằm ở việc hoặc là bạn thực sự yêu quý khách hàng của mình, hoặc là bạn yêu công việc kinh doanh đến mức gián tiếp yêu luôn cả khách hàng (dành cho những ai đã “chán ngấy” việc giảm cân và thể hình).
 
-Bởi vì thực tế là tôi rất yêu quý các chủ phòng gym—các bạn là "cạ cứng" của tôi—nên tôi chẳng cần phải tự ép mình phải giải quyết mọi vấn đề liên quan đến việc vận hành một phòng gym. Mọi thứ diễn ra với tôi một cách rất tự nhiên. Thêm vào đó, tôi cảm thấy như mình đang sống gián tiếp qua trải nghiệm của từng chủ phòng gym. Và với những thành công đã đạt được, tôi nhận ra rằng khách hàng ở bất kỳ lĩnh vực nào cũng có thể cảm nhận được sự tận tâm đó đối với sự phát triển và khát khao giải quyết vấn đề của họ.
+Bởi vì thực tế là tôi rất yêu quý các chủ phòng gym—các bạn là “cạ cứng” của tôi—nên tôi chẳng cần phải tự ép mình phải giải quyết mọi vấn đề liên quan đến việc vận hành một phòng gym. Mọi thứ diễn ra với tôi một cách rất tự nhiên. Thêm vào đó, tôi cảm thấy như mình đang sống gián tiếp qua trải nghiệm của từng chủ phòng gym. Và với những thành công đã đạt được, tôi nhận ra rằng khách hàng ở bất kỳ lĩnh vực nào cũng có thể cảm nhận được sự tận tâm đó đối với sự phát triển và khát khao giải quyết vấn đề của họ.
 
 Và khi một khách hàng thực sự tin rằng bạn muốn họ có mặt ở đó và muốn giải quyết vấn đề cho họ, họ sẽ ở lại.
 
-Khi sự tận tâm đó không còn, mọi người sẽ rời đi, bởi vì họ cảm thấy mình đã "nhận được tất cả mọi thứ" và nghĩ rằng họ sẽ chẳng thể phát triển thêm được nữa.
+Khi sự tận tâm đó không còn, mọi người sẽ rời đi, bởi vì họ cảm thấy mình đã “nhận được tất cả mọi thứ” và nghĩ rằng họ sẽ chẳng thể phát triển thêm được nữa.
 
-Và nếu bạn cảm thấy mình đã cho họ "đủ" rồi, thì họ hoàn toàn có lý. Họ đã nhận được mọi thứ bạn có thể cung cấp. Và họ sẽ ra đi.
+Và nếu bạn cảm thấy mình đã cho họ “đủ” rồi, thì họ hoàn toàn có lý. Họ đã nhận được mọi thứ bạn có thể cung cấp. Và họ sẽ ra đi.
 
 Tôi tin rằng lý do cho sự thành công của chúng tôi là vì chúng tôi thực sự quan tâm đến khách hàng. Và chúng tôi thực sự muốn mọi người cùng phát triển, kiếm được nhiều tiền hơn một cách dễ dàng hơn.
 
@@ -3647,7 +3660,7 @@ Các phòng gym cũng vậy. Sự tận tâm với khách hàng và một môi t
 
 Quá đơn giản phải không?
 
-Tôi sẽ để bạn suy ngẫm về những câu hỏi này trước khi chúng ta đi sâu vào các giải pháp chiến thuật (tactical solutions) cho vấn đề "thùng thủng đáy" (hole-in-the-bucket problem):
+Tôi sẽ để bạn suy ngẫm về những câu hỏi này trước khi chúng ta đi sâu vào các giải pháp chiến thuật (tactical solutions) cho vấn đề “thùng thủng đáy” (hole-in-the-bucket problem):
 
 - Bạn có thể phục vụ tốt hơn đến mức nào nữa?
 
@@ -3681,15 +3694,15 @@ Nếu bạn đã phát chán cảnh sống qua ngày bằng mấy mẩu vụn b�
 
 Như tôi đã giải thích ở chương trước, khi bạn mới mở phòng gym, nó phát triển ở giai đoạn đầu nhưng rồi chững lại vì số lượng người rời đi bằng đúng số lượng người bước vào. Tại sao? Bởi vì doanh nghiệp của bạn đang dần trưởng thành. Dù bạn có cảm giác mình đang làm mọi thứ y hệt như trước, thời gian luôn có cách thay đổi mọi thứ.
 
-- Đã từng có lúc, bạn là kẻ dưới cơ (underdog), là lính mới tò te, và mọi người rất hào hứng cho bạn một cơ hội để chứng minh bản thân. Giờ đây, bạn chỉ là một doanh nghiệp bình thường như bao doanh nghiệp khác, và có thể lại có một "kẻ dưới cơ" mới xuất hiện trong khu vực rồi.
+- Đã từng có lúc, bạn là kẻ dưới cơ (underdog), là lính mới tò te, và mọi người rất hào hứng cho bạn một cơ hội để chứng minh bản thân. Giờ đây, bạn chỉ là một doanh nghiệp bình thường như bao doanh nghiệp khác, và có thể lại có một “kẻ dưới cơ” mới xuất hiện trong khu vực rồi.
 
-- Dịch vụ của bạn từ chỗ mới mẻ, hào hứng nay biến thành câu nói "Nó không còn được như trước nữa…" – thời điểm mà chính bạn trực tiếp đứng lớp mọi buổi tập.
+- Dịch vụ của bạn từ chỗ mới mẻ, hào hứng nay biến thành câu nói “Nó không còn được như trước nữa…” – thời điểm mà chính bạn trực tiếp đứng lớp mọi buổi tập.
 
-- Thành viên của bạn từ suy nghĩ "Sẽ chẳng ai rời đi đâu – chúng ta là một gia đình mà" chuyển thành "Mình chẳng còn quen hết mọi người nữa – mọi thứ không còn đặc biệt như xưa." Mọi người dần chìm nghỉm giữa đám đông, và con quái vật mang tên "khách hàng rời bỏ trong im lặng" (silent churn) bắt đầu gặm nhấm doanh nghiệp của bạn.
+- Thành viên của bạn từ suy nghĩ “Sẽ chẳng ai rời đi đâu – chúng ta là một gia đình mà” chuyển thành “Mình chẳng còn quen hết mọi người nữa – mọi thứ không còn đặc biệt như xưa.” Mọi người dần chìm nghỉm giữa đám đông, và con quái vật mang tên “khách hàng rời bỏ trong im lặng” (silent churn) bắt đầu gặm nhấm doanh nghiệp của bạn.
 
 - Cộng đồng của bạn từ một tập thể toàn người mới, cùng nhau học hỏi nay phân hóa thành nhóm thành viên đời đầu (OGs) và phần còn lại. Các hội nhóm khép kín (cliques) hình thành, khiến những người mới rất khó để chen chân vào.
 
-- Dòng khách hàng của bạn từ những người bạn thân thiết và các lượt giới thiệu (referrals) kiểu "Hãy đến thử phòng gym mới mở này xem" biến thành traffic tự nhiên (cold traffic) và những người hoàn toàn xa lạ kiểu "Ồ, lại có đứa đang chạy quảng cáo khuyến mãi nữa kìa."
+- Dòng khách hàng của bạn từ những người bạn thân thiết và các lượt giới thiệu (referrals) kiểu “Hãy đến thử phòng gym mới mở này xem” biến thành traffic tự nhiên (cold traffic) và những người hoàn toàn xa lạ kiểu “Ồ, lại có đứa đang chạy quảng cáo khuyến mãi nữa kìa.”
 
 ![](../assets/images/gym-launch/03-14-00.png)
 
@@ -3831,13 +3844,13 @@ Tôi sẽ tóm tắt nhanh từng bước ngay sau đây, và ở chương tiế
 
 Mọi cột mốc đều quan trọng và nhìn chung chúng bổ trợ cho nhau. Hoàn toàn logic khi một người cảm thấy không có sự kết nối với doanh nghiệp của bạn thì họ sẽ chẳng đời nào để lại đánh giá (testimonial). Và một khi họ không có đủ thiện cảm để viết đánh giá, chắc chắn họ cũng chẳng buồn tốn vốn xã hội (relational capital) để giới thiệu bạn bè, cứ thế suy ra. Do đó, Kết nối chính là bước đầu tiên và quan trọng nhất để 3 bước tiếp theo phát huy tác dụng.
 
-Ấn tượng của một hội viên mới trong vài tuần đầu tiên đóng vai trò quyết định cách họ nhìn nhận doanh nghiệp của bạn về lâu về dài. Đây cũng là giai đoạn họ tự đánh giá xem mình cảm thấy thế nào về trải nghiệm mới mẻ này. Một khi họ cảm thấy đã có mối quan hệ tốt với doanh nghiệp, họ sẽ sẵn sàng châm chước cho bạn nếu có vài thứ chưa hoàn hảo. Đó là lý do vì sao những hội viên "gạo cội" (OGs) của bạn ở lại, trong khi hội viên mới lại bỏ đi. Họ đã nhận được những điều tốt đẹp nhất từ bạn trong những tuần đầu tiên đó và họ rộng lượng hơn để tha thứ.
+Ấn tượng của một hội viên mới trong vài tuần đầu tiên đóng vai trò quyết định cách họ nhìn nhận doanh nghiệp của bạn về lâu về dài. Đây cũng là giai đoạn họ tự đánh giá xem mình cảm thấy thế nào về trải nghiệm mới mẻ này. Một khi họ cảm thấy đã có mối quan hệ tốt với doanh nghiệp, họ sẽ sẵn sàng châm chước cho bạn nếu có vài thứ chưa hoàn hảo. Đó là lý do vì sao những hội viên “gạo cội” (OGs) của bạn ở lại, trong khi hội viên mới lại bỏ đi. Họ đã nhận được những điều tốt đẹp nhất từ bạn trong những tuần đầu tiên đó và họ rộng lượng hơn để tha thứ.
 
 Chúng ta muốn xây dựng mối quan hệ kết nối này càng nhanh càng tốt.
 
 #### **Refer/Testify (Giới thiệu/Đánh giá)**
 
-Khi khách hàng cảm thấy gắn kết với bạn và doanh nghiệp, họ sẽ giới thiệu người khác đến với bạn. Nếu bạn đang làm điều gì đó thực sự xuất sắc, họ sẽ "nhắc nhở" (remark) về bạn với người khác. Ngược lại, nếu bạn chỉ đang làm việc ở mức tốt, trung bình hoặc nhỉnh hơn trung bình một chút, thì đừng hòng nhận được nhiều lời giới thiệu – ngoại trừ từ những thành phần kiểu "influencer" (người có ảnh hưởng) thích thể hiện.
+Khi khách hàng cảm thấy gắn kết với bạn và doanh nghiệp, họ sẽ giới thiệu người khác đến với bạn. Nếu bạn đang làm điều gì đó thực sự xuất sắc, họ sẽ “nhắc nhở” (remark) về bạn với người khác. Ngược lại, nếu bạn chỉ đang làm việc ở mức tốt, trung bình hoặc nhỉnh hơn trung bình một chút, thì đừng hòng nhận được nhiều lời giới thiệu – ngoại trừ từ những thành phần kiểu “influencer” (người có ảnh hưởng) thích thể hiện.
 
 **Fun Fact (Sự thật thú vị):** Dù tôi chi tiền marketing cho doanh nghiệp nhiều thế nào đi nữa, hơn 40% lượng khách hàng của chúng tôi vẫn đến từ giới thiệu (referral). Đây là KPI chính giúp chúng tôi đo lường mức độ phục vụ khách hàng tốt đến đâu.
 
@@ -3845,25 +3858,25 @@ Nhưng nếu bạn muốn mọi người giới thiệu, và giới thiệu đi�
 
 Nhưng tính theo toán học, cứ 2 phòng gym thì có 1 nơi dưới trung bình.
 
-Một thập kỷ trước, điều đó có lẽ chẳng phải vấn đề lớn. Bạn vẫn có thể sống sót. Nhưng chúng ta đang sống trong một thế giới hoàn toàn mới, nơi được chi phối bởi thứ gọi là "kinh tế học danh mục" (category economics). Điều này cơ bản 
+Một thập kỷ trước, điều đó có lẽ chẳng phải vấn đề lớn. Bạn vẫn có thể sống sót. Nhưng chúng ta đang sống trong một thế giới hoàn toàn mới, nơi được chi phối bởi thứ gọi là “kinh tế học danh mục” (category economics). Điều này cơ bản 
 
-có nghĩa là toàn bộ tiền bạc trong một ngách thị trường sẽ tự động chảy về "ông vua ngách" – kẻ làm bá chủ – và chẳng để lại là bao cho những kẻ khác. Ngày nay, nếu bạn không đạt đến mức độ hoành tráng (spectacular), bạn sẽ chẳng bao giờ đạt được mục tiêu của mình. Chó lớn ăn hết phần, chó con rách việc ngồi gặm xương thừa. Sống thế thì sống làm sao được!
+có nghĩa là toàn bộ tiền bạc trong một ngách thị trường sẽ tự động chảy về “ông vua ngách” – kẻ làm bá chủ – và chẳng để lại là bao cho những kẻ khác. Ngày nay, nếu bạn không đạt đến mức độ hoành tráng (spectacular), bạn sẽ chẳng bao giờ đạt được mục tiêu của mình. Chó lớn ăn hết phần, chó con rách việc ngồi gặm xương thừa. Sống thế thì sống làm sao được!
 
 Vậy làm thế nào để khách hàng giới thiệu điên cuồng, ngoài việc bạn phải siêu đỉnh và áp dụng sự thấu cảm cấp độ quân sự (weapons-grade compassion) vào doanh nghiệp của mình?
 
 #### **Testify/Refer (Đánh giá/Giới thiệu)**
 
-Nhờ có công nghệ trong tầm tay, hầu hết những ai đang tìm kiếm một sản phẩm hoặc dịch vụ mới đều sẽ tra cứu review để xem người khác nói gì. Chẳng ai muốn mạo hiểm đưa ra một quyết định tồi chỉ vì lười tìm hiểu. Một cách tuyệt vời để tạo cảm giác cộng đồng là sở hữu vô số đánh giá (testimonial) cho thấy mọi người đang bàn tán xôn xao về doanh nghiệp của bạn như thế nào. Chúng thậm chí không cần phải tích cực 100%. Chìa khóa ở đây là khách hàng phải đủ quan tâm để bỏ công sức bàn về bạn. Dưới đây là một vài cách để thúc đẩy khách hàng viết những chiếc review "đỉnh của chóp".
+Nhờ có công nghệ trong tầm tay, hầu hết những ai đang tìm kiếm một sản phẩm hoặc dịch vụ mới đều sẽ tra cứu review để xem người khác nói gì. Chẳng ai muốn mạo hiểm đưa ra một quyết định tồi chỉ vì lười tìm hiểu. Một cách tuyệt vời để tạo cảm giác cộng đồng là sở hữu vô số đánh giá (testimonial) cho thấy mọi người đang bàn tán xôn xao về doanh nghiệp của bạn như thế nào. Chúng thậm chí không cần phải tích cực 100%. Chìa khóa ở đây là khách hàng phải đủ quan tâm để bỏ công sức bàn về bạn. Dưới đây là một vài cách để thúc đẩy khách hàng viết những chiếc review “đỉnh của chóp”.
 
-**Pro Tip (Mẹo chuyên gia):** Vài đánh giá tiêu cực sẽ làm người ta cảm thấy review đó là "thật" chứ không phải dàn dựng. Nhờ vậy, chúng thực sự giúp các đánh giá tích cực của bạn phát huy tác dụng mạnh hơn. Hiển nhiên là bạn không muốn nhận quá nhiều review xấu (đương nhiên rồi). Nhưng đôi khi có mấy đứa dở hơi, hoặc đôi khi chính bạn làm hỏng việc. Dù vậy, nếu được chọn giữa một nhà hàng có 900 review đạt 4.6 sao và một nhà hàng có 29 review đạt 5 sao, bạn sẽ chọn nơi nào? Chắc chắn là nhà hàng đầu tiên. Sức mạnh của "hiệu ứng bầy đàn" mang lại sự an tâm; nếu từng ấy người đã kéo đến đó, chắc chắn nó không đến nỗi tệ. Và rủi ro đó hoàn toàn đáng thử.
+**Pro Tip (Mẹo chuyên gia):** Vài đánh giá tiêu cực sẽ làm người ta cảm thấy review đó là “thật” chứ không phải dàn dựng. Nhờ vậy, chúng thực sự giúp các đánh giá tích cực của bạn phát huy tác dụng mạnh hơn. Hiển nhiên là bạn không muốn nhận quá nhiều review xấu (đương nhiên rồi). Nhưng đôi khi có mấy đứa dở hơi, hoặc đôi khi chính bạn làm hỏng việc. Dù vậy, nếu được chọn giữa một nhà hàng có 900 review đạt 4.6 sao và một nhà hàng có 29 review đạt 5 sao, bạn sẽ chọn nơi nào? Chắc chắn là nhà hàng đầu tiên. Sức mạnh của “hiệu ứng bầy đàn” mang lại sự an tâm; nếu từng ấy người đã kéo đến đó, chắc chắn nó không đến nỗi tệ. Và rủi ro đó hoàn toàn đáng thử.
 
 - **Phương pháp #1: Tạo sự truyền cảm hứng (Inspiration)**
 
 Bạn nhận được đánh giá tích cực nhờ làm tốt công việc của mình, nhưng bạn cũng có được chúng bằng cách khen ngợi các hội viên và cho họ thấy tiến trình của họ truyền cảm hứng thế nào cho người khác. Vì vậy, hãy nhờ họ chia sẻ câu chuyện của bản thân để thắp lên hy vọng cho những người khác nữa.
 
-Nhiều người cảm thấy ngại ngùng khi đăng bài lên trang cá nhân công khai, nhưng khi bạn đặt vấn đề dưới góc độ "giúp đỡ người khác", họ sẽ dễ dàng gật đầu đồng ý hơn. Chỉ cần đề nghị mọi người đăng bài về kết quả tập luyện của họ (đặc biệt là sau chương trình front-end - chương trình phễu). Khi bạn ngỏ lời, họ sẽ đồng ý. Nhưng rồi họ có thể quên mất, vì bản tính con người là hay quên.
+Nhiều người cảm thấy ngại ngùng khi đăng bài lên trang cá nhân công khai, nhưng khi bạn đặt vấn đề dưới góc độ “giúp đỡ người khác”, họ sẽ dễ dàng gật đầu đồng ý hơn. Chỉ cần đề nghị mọi người đăng bài về kết quả tập luyện của họ (đặc biệt là sau chương trình front-end - chương trình phễu). Khi bạn ngỏ lời, họ sẽ đồng ý. Nhưng rồi họ có thể quên mất, vì bản tính con người là hay quên.
 
-Thế nên, khi bạn nhờ họ đăng kết quả, hãy bảo họ rút điện thoại ra ngay lúc đó để bạn chụp bức ảnh "sau khi tập" (after photo). Sau đó, hãy gợi ý họ đăng lên mạng xã hội ngay lập tức để khỏi quên.
+Thế nên, khi bạn nhờ họ đăng kết quả, hãy bảo họ rút điện thoại ra ngay lúc đó để bạn chụp bức ảnh “sau khi tập” (after photo). Sau đó, hãy gợi ý họ đăng lên mạng xã hội ngay lập tức để khỏi quên.
 
 Tiếp theo, bạn có thể chụp màn hình bài đăng đó và thêm vào bộ sưu tập trên tường nhà mình. Theo thời gian, đây sẽ là một công cụ bán hàng cực kỳ mạnh mẽ. Bạn có thể xem ví dụ của chúng tôi tại IDontHateMoney.com.
 
@@ -3879,7 +3892,7 @@ Lưu ý: bạn không thể ép buộc mọi người phải để lại đánh 
 
 #### **Ascend (Thăng hạng/Upsell sâu hơn)**
 
-Nói một cách hoa mỹ thì đây chính là "thứ bạn bán cho khách hàng sau khi đã bán được cho họ một món đầu tiên".
+Nói một cách hoa mỹ thì đây chính là “thứ bạn bán cho khách hàng sau khi đã bán được cho họ một món đầu tiên”.
 
 Đó có thể là dịch vụ nhiều hơn hoặc tốt hơn, hay còn gọi là upsell. Ví dụ như chuyển từ tập nhóm lớn (large-group training) sang tập bán riêng tư (semi-private training).
 
@@ -3919,7 +3932,7 @@ Chúng tôi đã vực dậy những phòng gym đang có tỷ lệ rời bỏ h
 
 Và hãy nhớ rằng, việc giảm tỷ lệ rời bỏ từ 9% xuống 3% tính theo tháng không chỉ là tăng trưởng kinh doanh 6%, mà là gia tăng giá trị trọn đời (**LTV**) đến 300%. Quỷ dữ nằm ở chi tiết. Tôi chưa từng thấy một phòng gym nào có tỷ lệ rời bỏ dưới 3% mà lại không kiếm được lợi nhuận tốt. Bạn phải làm chủ được tỷ lệ rời bỏ, nếu không nó sẽ quay lại làm chủ bạn.
 
-Bây giờ, hãy cùng mổ xẻ kỹ hơn từng "kỵ sĩ" này.
+Bây giờ, hãy cùng mổ xẻ kỹ hơn từng “kỵ sĩ” này.
 
 #### **Công cụ giữ chân #1: Chủ động liên hệ (Reach-Outs)**
 
@@ -3927,13 +3940,13 @@ Tôi có thể cố làm cho nó nghe có vẻ cao siêu, nhưng tất cả nh�
 
 Mục tiêu là để tán dương, khen ngợi tiến bộ của khách hàng, sau đó giải quyết bất kỳ rắc rối nhỏ nào họ đang gặp phải. Kênh giao tiếp này chính là nền móng của mối quan hệ. Chúng ta phải giữ cho nó luôn thông suốt để duy trì mối quan hệ đó.
 
-Bạn nên ghi chú lại mọi sự kiện quan trọng trong đời hoặc những "chiến thắng" nhỏ của khách hàng được nhắc đến trong các buổi họp nhóm chớp nhoáng hàng ngày (team huddles). (Tôi sẽ giải thích kỹ hơn về các buổi họp nhóm này sau). Bằng cách này, mọi người có thể chia sẻ ghi chú cho nhau, và khi đến lịch bạn phải liên hệ, bạn có thể lồng ghép yếu tố cá nhân hóa vào đó. Đừng bao giờ đánh giá thấp sức mạnh của sự quan tâm cá nhân. Con người luôn khao khát được chú ý. Hãy cho họ điều đó.
+Bạn nên ghi chú lại mọi sự kiện quan trọng trong đời hoặc những “chiến thắng” nhỏ của khách hàng được nhắc đến trong các buổi họp nhóm chớp nhoáng hàng ngày (team huddles). (Tôi sẽ giải thích kỹ hơn về các buổi họp nhóm này sau). Bằng cách này, mọi người có thể chia sẻ ghi chú cho nhau, và khi đến lịch bạn phải liên hệ, bạn có thể lồng ghép yếu tố cá nhân hóa vào đó. Đừng bao giờ đánh giá thấp sức mạnh của sự quan tâm cá nhân. Con người luôn khao khát được chú ý. Hãy cho họ điều đó.
 
 Nếu ai đó mất rất nhiều thời gian (hơn 24 giờ) để phản hồi tin nhắn của bạn hoặc phớt lờ hoàn toàn, rất có thể họ đang trên con đường chuẩn bị hủy gói tập. Đây là thứ mà bạn có thể gọi là “chỉ báo dẫn dắt” (**leading indicator**). Bạn nên đẩy những khách hàng này lên mức ưu tiên cao, liên hệ nhiều lần, hoặc ghi chú vào phần mềm quản lý quan hệ khách hàng (**CRM**) để lập tức kéo họ ra trò chuyện riêng ngay khi họ bước chân tới phòng gym.
 
 Miễn là mọi người đều được “chạm” đến tối thiểu mỗi 14 ngày một lần, bạn có thể hoàn toàn yên tâm rằng mình đã thực hiện biện pháp phòng ngừa cốt lõi để giữ chân khách hàng.
 
-Về cơ bản, bạn có thể chia toàn bộ khách hàng thành các nhóm và phân công mỗi huấn luyện viên phụ trách một nhóm. Điều này phụ thuộc vào quy mô và cơ sở hạ tầng phòng gym của bạn. Việc liên hệ với 200 khách hàng đóng phí tự động hàng tháng (**EFT**) rất khác so với việc liên hệ 600 người trở lên. (Tôi sẽ không bàn sâu về hệ thống dành cho quy mô từ 400+ EFT với mức giá \$200/tháng, vì hầu hết những ai đang đọc sách này chưa vươn tới mức đó).
+Về cơ bản, bạn có thể chia toàn bộ khách hàng thành các nhóm và phân công mỗi huấn luyện viên phụ trách một nhóm. Điều này phụ thuộc vào quy mô và cơ sở hạ tầng phòng gym của bạn. Việc liên hệ với 200 khách hàng đóng phí tự động hàng tháng (**EFT**) rất khác so với việc liên hệ 600 người trở lên. (Tôi sẽ không bàn sâu về hệ thống dành cho quy mô từ 400+ EFT với mức giá $200/tháng, vì hầu hết những ai đang đọc sách này chưa vươn tới mức đó).
 
 #### **Giao tiếp chân thành thu hút sự chú ý**
 
@@ -3979,7 +3992,7 @@ Hãy ghi nhớ: Sự thấu cảm và kết nối chính là lý do khiến khá
 
 Nhiều chủ phòng tập thường đợi đến cuối tháng mới làm báo cáo điểm danh. Như vậy là quá muộn. Bạn đang bỏ lỡ rất nhiều khách hàng tiềm năng. Làm báo cáo hàng tuần là một ý hay, nhưng lý tưởng nhất là bạn phải nắm được ai đã vắng mặt tính đến hết thứ Tư hàng tuần.
 
-Triển khai ngay quy trình tiếp cận này cho nhóm khách hàng "báo động đỏ" (red-flag customers), bạn sẽ chặn đứng tình trạng khách rời bỏ dịch vụ (churn) ngay lập tức.
+Triển khai ngay quy trình tiếp cận này cho nhóm khách hàng “báo động đỏ” (red-flag customers), bạn sẽ chặn đứng tình trạng khách rời bỏ dịch vụ (churn) ngay lập tức.
 
 Làm ngay đi. Nói thật đấy.
 
@@ -4005,7 +4018,7 @@ Lần đầu tiên là ngay sau khi họ đăng ký. Hãy gửi một tấm thi�
 
 Tôi khuyên bạn nên giữ mọi thứ thật đơn giản. Theo kinh nghiệm của tôi, những hệ thống phức tạp thường không mang lại hiệu quả.
 
-Lần thứ hai thiệp viết tay phát huy tác dụng là khi bạn muốn xin lời giới thiệu (referral). Hãy áp dụng quy trình dưới đây, và mỗi huấn luyện viên (PT) sẽ có trong tay 10 KHTN "nóng" mỗi tuần.
+Lần thứ hai thiệp viết tay phát huy tác dụng là khi bạn muốn xin lời giới thiệu (referral). Hãy áp dụng quy trình dưới đây, và mỗi huấn luyện viên (PT) sẽ có trong tay 10 KHTN “nóng” mỗi tuần.
 
 Bước 1: Chia khách hàng thành 4 nhóm—A, B, C, D.
 
@@ -4015,19 +4028,19 @@ Bước 3: Giao mỗi cột cho một HLV.
 
 Bước 4: Tiếp tục chia danh sách của từng HLV thành 4 nhóm nhỏ hơn (tương ứng với 4 tuần trong tháng).
 
-Bước 5: HLV viết thiệp gửi cho từng người trong danh sách của tuần đó, với phần tái bút (P.S.) như sau: *"Hãy chụp lại tấm thiệp này và nhắn tin cho một người bạn tuyệt vời của bạn—người mà bạn ước gì đang ở đây cùng bạn và nhà ở gần phòng tập, tháng đầu tiên tập luyện của họ sẽ do chúng tôi tài trợ."*
+Bước 5: HLV viết thiệp gửi cho từng người trong danh sách của tuần đó, với phần tái bút (P.S.) như sau: *“Hãy chụp lại tấm thiệp này và nhắn tin cho một người bạn tuyệt vời của bạn—người mà bạn ước gì đang ở đây cùng bạn và nhà ở gần phòng tập, tháng đầu tiên tập luyện của họ sẽ do chúng tôi tài trợ.”*
 
-Bước 6: Chính HLV đó sẽ chủ động hỏi lại khách hàng khi họ đến phòng tập trong tuần: *"Sandy, bạn đã gửi tấm thiệp của mình cho ai thế?"* (Chắc là họ quên bén và chưa gửi cho ai cả).
+Bước 6: Chính HLV đó sẽ chủ động hỏi lại khách hàng khi họ đến phòng tập trong tuần: *“Sandy, bạn đã gửi tấm thiệp của mình cho ai thế?”* (Chắc là họ quên bén và chưa gửi cho ai cả).
 
-Bước 7: Ngay lúc đó, hãy nói: *"Đừng lo, tôi không buồn đâu. Nhưng nếu có thể, bạn *sẽ* gửi nó cho ai? Được thôi, tuyệt vời—lấy điện thoại ra ngay nào."*
+Bước 7: Ngay lúc đó, hãy nói: *“Đừng lo, tôi không buồn đâu. Nhưng nếu có thể, bạn *sẽ* gửi nó cho ai? Được thôi, tuyệt vời—lấy điện thoại ra ngay nào.”*
 
-Bước 8: HLV cầm điện thoại của khách, quay một video ngắn 20 giây cùng với họ. Nói đại loại như: *"Này, Sandy vừa nhắc đến bạn đấy. Nếu bạn cũng tuyệt vời như cô ấy, tôi rất muốn làm quen. Hãy ghé qua và chơi nhé."*
+Bước 8: HLV cầm điện thoại của khách, quay một video ngắn 20 giây cùng với họ. Nói đại loại như: *“Này, Sandy vừa nhắc đến bạn đấy. Nếu bạn cũng tuyệt vời như cô ấy, tôi rất muốn làm quen. Hãy ghé qua và chơi nhé.”*
 
 Bước 9: Gửi đoạn video đó qua tin nhắn nhóm cho khách hàng tiềm năng (prospect) kèm theo số điện thoại cá nhân của HLV.
 
 Bước 10: Sau đó, HLV sẽ chủ động liên hệ từ số điện thoại của mình, lưu thông tin họ như một **Lead** và lên lịch hẹn đến tham quan phòng tập.
 
-Bí quyết không nằm ở tấm thiệp, mà nằm ở những gì bạn làm **SAU KHI** gửi thiệp. Tấm thiệp tạo cho bạn một "vốn liếng quan hệ" (relational capital) đủ để khiến họ cảm thấy hơi áy náy vì đã không tặng suất tập miễn phí cho một người bạn. Đó là lý do phương pháp này hiệu quả.
+Bí quyết không nằm ở tấm thiệp, mà nằm ở những gì bạn làm **SAU KHI** gửi thiệp. Tấm thiệp tạo cho bạn một “vốn liếng quan hệ” (relational capital) đủ để khiến họ cảm thấy hơi áy náy vì đã không tặng suất tập miễn phí cho một người bạn. Đó là lý do phương pháp này hiệu quả.
 
 Cách thứ ba để sử dụng thiệp là dùng chúng như một điểm chạm kết nối thuần túy. Hãy gửi thiệp vào các cột mốc—sau ba, sáu và mười hai tháng đồng hành cùng phòng tập—chỉ để nói lời cảm ơn. Bạn càng gửi nhiều thiệp mà KHÔNGnhằm mục đích vụ lợi, bạn càng nhận được sự hưởng ứng mạnh mẽ hơn khi thực sự cất lời nhờ vả.
 
@@ -4039,7 +4052,7 @@ Trụ cột tiếp theo là tổ chức các buổi giao lưu định kỳ cho k
 
 Hãy tổ chức sự kiện theo lịch cố định. Đừng thông báo trước khoảng thời gian giữa các sự kiện, cứ đến lịch là tổ chức. Tần suất 21 ngày một lần là một gợi ý tuyệt vời.
 
-Dưới đây là "bí quyết gia truyền" của tôi để các sự kiện khách hàng luôn thành công rực rỡ:
+Dưới đây là “bí quyết gia truyền” của tôi để các sự kiện khách hàng luôn thành công rực rỡ:
 
 1. Chúng ta sẽ trả tiền thuê người trông trẻ—thành viên chỉ việc dẫn con theo.
 
@@ -4049,11 +4062,11 @@ Dưới đây là "bí quyết gia truyền" của tôi để các sự kiện k
 
 4. Chúng ta gửi thiệp mời viết tay, đặc biệt ưu tiên khách hàng mới.
 
-Tại sao phương pháp này lại hiệu quả đến vậy? Vì nó tạo cho mọi người một cái cớ để giao du. Phần lớn mọi người chẳng có kế hoạch gì sất. Phần lớn mọi người đều tẻ nhạt. Và giờ đây, phòng tập của bạn đang "vượt kỳ vọng" (overdeliver) bằng cách mang lại giá trị vượt ra ngoài khuôn khổ tập luyện fitness.
+Tại sao phương pháp này lại hiệu quả đến vậy? Vì nó tạo cho mọi người một cái cớ để giao du. Phần lớn mọi người chẳng có kế hoạch gì sất. Phần lớn mọi người đều tẻ nhạt. Và giờ đây, phòng tập của bạn đang “vượt kỳ vọng” (overdeliver) bằng cách mang lại giá trị vượt ra ngoài khuôn khổ tập luyện fitness.
 
-Sự kiện mang lại tiền cho bạn theo nhiều cách. Bạn giảm được tỷ lệ rời bỏ dịch vụ nhờ việc bồi đắp mối quan hệ sâu sắc hơn với khách hàng. Cả những thành viên "cạo cội" (OGs) lẫn lính mới đều đang mở rộng quan hệ. Bạn có cơ hội tiếp cận và bán hàng cho bạn bè của họ thông qua chính sách đi kèm bạn bè. Lấy ví dụ, khi tổ chức đi chơi golf mini, bạn đã lo trọn tiền thuê người trông trẻ, nên họ đã rất vui vẻ rồi. Nhưng nếu họ chọn dẫn thêm một người bạn, bạn cũng sẽ đài thọ luôn vé chơi golf cho cả hai. Điều này đẩy nguyên lý **có qua có lại** (reciprocity) về phía bạn. Nếu bạn gặp gỡ bạn bè của khách hàng tại một sự kiện do phòng tập tài trợ, xác suất rất cao là họ sẽ ghé qua tham quan cơ sở của bạn vào một thời điểm nào đó.
+Sự kiện mang lại tiền cho bạn theo nhiều cách. Bạn giảm được tỷ lệ rời bỏ dịch vụ nhờ việc bồi đắp mối quan hệ sâu sắc hơn với khách hàng. Cả những thành viên “cạo cội” (OGs) lẫn lính mới đều đang mở rộng quan hệ. Bạn có cơ hội tiếp cận và bán hàng cho bạn bè của họ thông qua chính sách đi kèm bạn bè. Lấy ví dụ, khi tổ chức đi chơi golf mini, bạn đã lo trọn tiền thuê người trông trẻ, nên họ đã rất vui vẻ rồi. Nhưng nếu họ chọn dẫn thêm một người bạn, bạn cũng sẽ đài thọ luôn vé chơi golf cho cả hai. Điều này đẩy nguyên lý **có qua có lại** (reciprocity) về phía bạn. Nếu bạn gặp gỡ bạn bè của khách hàng tại một sự kiện do phòng tập tài trợ, xác suất rất cao là họ sẽ ghé qua tham quan cơ sở của bạn vào một thời điểm nào đó.
 
-**Mẹo chuyên gia:** Nếu bạn quyết định tổ chức sự kiện tại một địa điểm kinh doanh bên ngoài (thậm chí là một chuỗi cửa hàng), bạn thường có thể thương lượng mức giá ưu đãi hoặc thậm chí được miễn phí hoàn toàn địa điểm cho buổi tối hôm đó, đơn giản vì bạn đang mang lại nguồn khách hàng mới cho họ. Đây chính là cách bạn tạo dựng tầm ảnh hưởng như một "thị trưởng" trong khu phố của mình. Ai mà chẳng yêu quý một kẻ mang lại khách hàng cho họ, đúng không? Làm điều này đủ nhiều lần, họ sẽ tự khắc giới thiệu khách về lại cho bạn, kẹp thẻ giảm giá/miễn phí dịch vụ của bạn vào tờ rơi của họ, hoặc trả ơn bạn bằng một hình thức nào đó.
+**Mẹo chuyên gia:** Nếu bạn quyết định tổ chức sự kiện tại một địa điểm kinh doanh bên ngoài (thậm chí là một chuỗi cửa hàng), bạn thường có thể thương lượng mức giá ưu đãi hoặc thậm chí được miễn phí hoàn toàn địa điểm cho buổi tối hôm đó, đơn giản vì bạn đang mang lại nguồn khách hàng mới cho họ. Đây chính là cách bạn tạo dựng tầm ảnh hưởng như một “thị trưởng” trong khu phố của mình. Ai mà chẳng yêu quý một kẻ mang lại khách hàng cho họ, đúng không? Làm điều này đủ nhiều lần, họ sẽ tự khắc giới thiệu khách về lại cho bạn, kẹp thẻ giảm giá/miễn phí dịch vụ của bạn vào tờ rơi của họ, hoặc trả ơn bạn bằng một hình thức nào đó.
 
 Tiếp nối thành công đó bằng thái độ niềm nở, thân thiện, đồng thời kết nối người bạn kia với một HLV (hoặc chính bạn), để bạn có thể vừa chơi golf vừa trò chuyện, tìm hiểu về họ. Nếu hôm sau bạn mời họ đến phòng tập thử sức một buổi, liệu họ có nỡ từ chối không? Xác suất từ chối cực kỳ thấp.
 
@@ -4071,7 +4084,7 @@ Bạn thấy đấy, mọi thứ đang dần khớp với nhau phải không?
 
 - Rửa xe gây quỹ từ thiện 
 
-- Đêm "xõa" ẩm thực (Cheat Meal Night) 
+- Đêm “xõa” ẩm thực (Cheat Meal Night) 
 
 - Tiệc buffet tự nấu: Món tráng miệng/Món ăn lành mạnh 
 
@@ -4101,7 +4114,7 @@ Bạn thấy đấy, mọi thứ đang dần khớp với nhau phải không?
 
 #### **Công cụ giữ chân khách hàng #5: Phỏng vấn khi rời đi (Exit Interviews)** 
 
-Mảnh ghép cuối cùng trong "bộ tứ kỵ sĩ" giữ chân khách hàng cực kỳ đơn giản: phỏng vấn khi khách muốn hủy dịch vụ (exit interviews). 
+Mảnh ghép cuối cùng trong “bộ tứ kỵ sĩ” giữ chân khách hàng cực kỳ đơn giản: phỏng vấn khi khách muốn hủy dịch vụ (exit interviews). 
 
 Nếu làm đúng cách, bạn có thể cứu vãn một nửa — vâng, là MỘT NỬA — số lượng khách hàng định hủy gói tập. Hãy tưởng tượng bạn có thể cắt giảm một nửa tỷ lệ khách rời bỏ (churn rate) (hoặc thực tế hơn là khoảng 25%, vì một nửa số khách hủy thực ra chỉ đơn giản là những người lười gọi điện cập nhật thông tin thanh toán mới — phải, tôi hiểu điều đó vì tôi từng trải qua rồi). Dù sao đi nữa, với nửa còn lại thực sự muốn hủy dịch vụ, bạn vẫn có thể giữ lại được một nửa trong số đó. Nghe có vẻ không nhiều, nhưng những phản hồi từ các buổi phỏng vấn này có giá trị vô giá giúp bạn cải thiện dịch vụ. Và việc cứu vãn được 25% số khách hủy đồng nghĩa với việc gia tăng 33% chỉ số **LTV** (Giá trị vòng đời khách hàng) — một con số không hề nhỏ chút nào. 
 
@@ -4117,7 +4130,7 @@ Và rất nhiều lần, qua những cuộc trò chuyện này, chúng tôi phá
 
 Một kịch bản giao tiếp như vậy ngay từ đầu sẽ mang lại hiệu quả kỳ diệu. Và đó là sự thật: nếu bạn giúp ai đó giải quyết được vấn đề, bạn sẽ giúp họ kiên trì đến cùng. Phỏng vấn khi rời đi cho khách hàng thấy rằng bạn thực sự quan tâm và THỰC SỰ MUỐN họ bám sát mục tiêu mà họ từng đặt ra ban đầu (điều mà bạn nên làm). 
 
-Bản chất của kịch bản này là một đợt "bán lại" (re-sell). Hãy áp dụng khung tư duy **C-L-O-S-E-R**: 
+Bản chất của kịch bản này là một đợt “bán lại” (re-sell). Hãy áp dụng khung tư duy **C-L-O-S-E-R**: 
 
 - **C (Customer's Original Goal - Mục tiêu ban đầu):** “Điều gì đã đưa bạn đến với chúng tôi khi bạn quyết định đăng ký ban đầu?” 
 
@@ -4179,17 +4192,17 @@ Giờ thì hãy cùng nhau giải quyết vấn đề số #1 nhé. Tôi nghĩ d
 ||Chủ doanh nghiệp (Owner)|1||1||1||1||1|||
 |Số lượng Khách hàng|**0–100**||**100–175**||**175–250**||**250–325**||**400+**|||
 
-Tôi muốn gửi lời tán dương đến Joey Huber, một trong những "Gym Lord" thuộc hệ thống của chúng tôi. Phòng tập của cậu ấy đã vượt xa thành công của tôi nhờ áp dụng triệt để các hệ thống mà chúng tôi đã xây dựng.
+Tôi muốn gửi lời tán dương đến Joey Huber, một trong những “Gym Lord” thuộc hệ thống của chúng tôi. Phòng tập của cậu ấy đã vượt xa thành công của tôi nhờ áp dụng triệt để các hệ thống mà chúng tôi đã xây dựng.
 
 Cậu ấy đã thành công nâng số lượng thành viên đóng phí định kỳ hàng tháng (EFT) từ 250 người lên tới hơn 800 người. Tất cả chỉ diễn ra tại một cơ sở duy nhất, với mức giá cao cấp từ 200 USD/tháng trở lên. Đây cũng chính là lý do tại sao tôi luôn kịch liệt ủng hộ việc sở hữu một phòng tập siêu lợi nhuận thay vì dàn trải thành nhiều cơ sở chỉ đủ hòa vốn (vốn là chuyện rất phổ biến trong ngành này).
 
-Joey đã chinh phục được "thành tích chạy 1 dặm dưới 4 phút" (phá vỡ giới hạn). Đây là mô hình cấu trúc tổ chức lai tạo giữa cấu trúc của cậu ấy và của tôi.
+Joey đã chinh phục được “thành tích chạy 1 dặm dưới 4 phút” (phá vỡ giới hạn). Đây là mô hình cấu trúc tổ chức lai tạo giữa cấu trúc của cậu ấy và của tôi.
 
 Hãy cùng phân tích chi tiết mô hình này.
 
 Mỗi cấp độ sẽ cho bạn thấy lượng công việc cần thiết tương ứng với các mốc tăng trưởng 75 khách hàng. Khi khối lượng công việc còn nhỏ, một người có thể đảm nhận nhiều vai trò. Nhưng khi quy mô phình to, họ cần phải tập trung toàn lực để làm tốt duy nhất một việc. Đó là lý do vì sao các tập đoàn lớn luôn phải tiếp tục phân nhỏ và chuyên môn hóa, bởi vì khối lượng kinh doanh của họ quá lớn.
 
-**Mẹo chuyên gia (Pro Tip):** Hãy tuyển dụng TRƯỚC KHI bạn thực sự cần vị trí đó. Việc này sẽ cho bạn thời gian để tìm được người phù hợp, tuyển dụng, đào tạo họ và thử thách xem họ có trụ lại được không. Quá trình này có thể cần vài lần thử nghiệm. Bạn chắc chắn không muốn rơi vào cảnh vội vàng tuyển người chỉ vì đang cần gấp. Hãy đưa ra những lựa chọn khôn ngoan. Khi bạn làm được điều này, doanh nghiệp sẽ tiếp tục tăng trưởng theo một quỹ đạo vững chắc trong thời gian dài mà không hề vấp phải những giai đoạn chững lại (plateau). Sự chững lại chỉ xảy ra khi doanh nghiệp thiếu hụt nhân sự hoặc thiếu quy trình, gây ra sự "rò rỉ" nguồn lực.
+**Mẹo chuyên gia (Pro Tip):** Hãy tuyển dụng TRƯỚC KHI bạn thực sự cần vị trí đó. Việc này sẽ cho bạn thời gian để tìm được người phù hợp, tuyển dụng, đào tạo họ và thử thách xem họ có trụ lại được không. Quá trình này có thể cần vài lần thử nghiệm. Bạn chắc chắn không muốn rơi vào cảnh vội vàng tuyển người chỉ vì đang cần gấp. Hãy đưa ra những lựa chọn khôn ngoan. Khi bạn làm được điều này, doanh nghiệp sẽ tiếp tục tăng trưởng theo một quỹ đạo vững chắc trong thời gian dài mà không hề vấp phải những giai đoạn chững lại (plateau). Sự chững lại chỉ xảy ra khi doanh nghiệp thiếu hụt nhân sự hoặc thiếu quy trình, gây ra sự “rò rỉ” nguồn lực.
 
 #### **Tại sao lại cần nhiều nhân sự đến vậy?**
 
@@ -4197,7 +4210,7 @@ Khi chúng tôi mới bắt đầu Gym Launch, chúng tôi chỉ có duy nhất 
 
 Ban đầu, mỗi nhân viên đều được đào tạo chéo để họ nắm rõ toàn bộ bức tranh tổng thể và cách mọi thứ vận hành ăn khớp với nhau. Sau giai đoạn đào tạo nền tảng đó, họ sẽ được phân công vào các vai trò hẹp hơn và chuyên môn hóa hơn như chạy quảng cáo (Paid Ads), thiết lập tự động hóa (automation) và xây dựng phễu bán hàng (Funnel).
 
-Song song với đó, chúng tôi lồng ghép hệ thống hỗ trợ chiến lược từ các huấn luyện viên là chuyên gia đầu ngành (SME - Subject Matter Expert), hay những "Gym Lord" đã chứng minh được năng lực siêu việt hoặc sự thông thạo tuyệt đối trong một ngách cụ thể. Ví dụ, chúng tôi có các SME chuyên trách về vận hành, SME bán hàng qua điện thoại (phone sales), SME bán hàng giá trị cao (high-ticket sales), SME giữ chân khách hàng (retention) và SME tự động hóa.
+Song song với đó, chúng tôi lồng ghép hệ thống hỗ trợ chiến lược từ các huấn luyện viên là chuyên gia đầu ngành (SME - Subject Matter Expert), hay những “Gym Lord” đã chứng minh được năng lực siêu việt hoặc sự thông thạo tuyệt đối trong một ngách cụ thể. Ví dụ, chúng tôi có các SME chuyên trách về vận hành, SME bán hàng qua điện thoại (phone sales), SME bán hàng giá trị cao (high-ticket sales), SME giữ chân khách hàng (retention) và SME tự động hóa.
 
 Bằng cách này, chúng tôi kiểm soát tốt cả hai mặt trận: con người lẫn công nghệ, đồng thời có chuyên gia cao cấp cho từng lĩnh vực.
 
@@ -4209,13 +4222,13 @@ Tôi tạm loại chủ doanh nghiệp ra khỏi bảng này, nhưng người đ
 
 Bạn cũng sẽ thấy rằng các quản lý kinh doanh (sales manager) xuất hiện ở tận bước cuối cùng. Tại sao vậy? Bởi vì đây là một trong những vị trí đắt đỏ nhất để tuyển dụng, không phải xét về mặt TIỀN LƯƠNG, mà xét về mặt chi phí cơ hội bị bỏ lỡ. Hiếm có ai bán hàng giỏi bằng chính chủ doanh nghiệp/nhà sáng lập. Thế nên, doanh nghiệp sẽ phải gánh lỗ từ những cơ hội bị bỏ lỡ đó.
 
-Điều này làm tăng chi phí có được khách hàng (CAC) và làm sụt giảm doanh thu. Tuy nhiên, đến một thời điểm nhất định, chủ doanh nghiệp đơn giản là sẽ không còn đủ sức và thời gian để tiếp tục bán hàng nữa. Đây là một trong những vị trí cuối cùng tôi khuyên bạn nên thay thế, chủ yếu là vì quá trình đào tạo một người mới đòi hỏi rất nhiều thời gian và công sức — và đôi khi bạn phải trả giá bằng vài "sai lầm" — trước khi tìm được đúng chàng trai hay cô gái phù hợp cho công việc.
+Điều này làm tăng chi phí có được khách hàng (CAC) và làm sụt giảm doanh thu. Tuy nhiên, đến một thời điểm nhất định, chủ doanh nghiệp đơn giản là sẽ không còn đủ sức và thời gian để tiếp tục bán hàng nữa. Đây là một trong những vị trí cuối cùng tôi khuyên bạn nên thay thế, chủ yếu là vì quá trình đào tạo một người mới đòi hỏi rất nhiều thời gian và công sức — và đôi khi bạn phải trả giá bằng vài “sai lầm” — trước khi tìm được đúng chàng trai hay cô gái phù hợp cho công việc.
 
 Trong suốt khoảng thời gian đó, bạn liên tục bị thất thoát doanh thu và cơ hội. Đó là lý do vì sao chúng tôi khuyên bạn nên để việc này đến cuối cùng, chỉ khi bạn đã có biên lợi nhuận lành mạnh và một khoản tiền kha khá trong ngân hàng.
 
 Nhưng đó cũng là một phần của kinh doanh. Doanh nghiệp là một thực thể hữu cơ bao gồm con người. Và con người không phải là máy móc — họ cần được tưới tắm và chăm sóc hệt như một khu vườn.
 
-Một câu chuyện cảnh tỉnh: Tôi chứng kiến cảnh này hoài. Chúng tôi vực dậy một phòng tập từ bờ vực phá sản cho đến kín chỗ chỉ trong vòng vài tháng. Ngay lập tức, chủ phòng tập sẽ liên hệ và tuyên bố: "Tôi chuẩn bị mở cơ sở thứ hai đây." Nhưng họ lại quên bén mất một trong những mục tiêu cốt lõi của kinh doanh — KIẾM TIỀN. Họ thấy công việc kinh doanh cuối cùng cũng chịu chạy, nhưng thực tế họ còn chưa thực sự bỏ túi được đồng lợi nhuận thực sự nào từ đó. Trên thực tế, những chủ phòng tập ôm đồm nhiều cơ sở thường kiếm được ÍT TIỀN HƠN, bởi vì họ đang nhân bản những vấn đề rắc rối chứ không phải nhân bản quy trình.
+Một câu chuyện cảnh tỉnh: Tôi chứng kiến cảnh này hoài. Chúng tôi vực dậy một phòng tập từ bờ vực phá sản cho đến kín chỗ chỉ trong vòng vài tháng. Ngay lập tức, chủ phòng tập sẽ liên hệ và tuyên bố: “Tôi chuẩn bị mở cơ sở thứ hai đây.” Nhưng họ lại quên bén mất một trong những mục tiêu cốt lõi của kinh doanh — KIẾM TIỀN. Họ thấy công việc kinh doanh cuối cùng cũng chịu chạy, nhưng thực tế họ còn chưa thực sự bỏ túi được đồng lợi nhuận thực sự nào từ đó. Trên thực tế, những chủ phòng tập ôm đồm nhiều cơ sở thường kiếm được ÍT TIỀN HƠN, bởi vì họ đang nhân bản những vấn đề rắc rối chứ không phải nhân bản quy trình.
 
 Sẽ có thời điểm thích hợp để mở cơ sở thứ hai, nhưng thời điểm đó thường đến muộn hơn rất nhiều so với sự chuẩn bị tâm lý của hầu hết các nhà sáng lập.
 
@@ -4235,13 +4248,13 @@ và biến nó thành một cỗ máy siêu lợi nhuận bằng các hệ thố
 
 Thực tế phũ phàng: Đa phần các chủ doanh nghiệp sau khi nghe lời khuyên này, bắt đầu đạt mức lợi nhuận 20,000 USD/tháng thì chợt nhận ra họ còn có thể làm thêm vô số thứ tại cơ sở hiện tại để vét thêm lợi nhuận. Và thế là họ làm theo, hệt như cách mà Joey đã làm. Hầu hết những ai lao đầu đi mở cơ sở thứ hai hay thứ ba đều vì họ không biết cách tối đa hóa doanh thu từ phòng tập hiện tại của mình. Họ ngây thơ tin rằng cơ hội tăng trưởng duy nhất nằm ở chữ NHIỀU HƠN thay vì TỐT HƠN.
 
-Hãy áp dụng cấu trúc tổ chức này. Trả lương theo đúng khung này. Đừng bỏ qua bước nào hay nôn nóng "cầm đèn chạy trước ô tô". Và đừng bao giờ tơ tưởng đến cơ sở thứ hai cho đến khi bạn đã thiết lập hoàn chỉnh tất cả những điều này.
+Hãy áp dụng cấu trúc tổ chức này. Trả lương theo đúng khung này. Đừng bỏ qua bước nào hay nôn nóng “cầm đèn chạy trước ô tô”. Và đừng bao giờ tơ tưởng đến cơ sở thứ hai cho đến khi bạn đã thiết lập hoàn chỉnh tất cả những điều này.
 
 ### **Chương 18: CON NGƯỜI — Chu Kỳ và Tần Suất Giao Tiếp (Communication Cycles And Cadences)**
 
 Nếu bạn đã từng tìm hiểu về thế giới của tôi, chắc chắn bạn biết rằng tôi thích ví kinh doanh như một khu vườn hơn là một cỗ máy. Nó có sinh, có diệt. Nó cần được tưới tắm và chăm sóc. Sẽ luôn có cỏ dại mọc lên bên trong tâm lý nhân viên và hội viên, và chúng phải bị nhổ bỏ, vứt đi. Đó chính là hành động tỉa cành, làm cỏ cho khu vườn. Đôi khi nó có thể gây ra những nỗi đau ngắn hạn, nhưng lại là điều kiện tối quan trọng cho sức khỏe của cả một thực thể.
 
-"Nguồn nước" nuôi sống doanh nghiệp chính là chu kỳ giao tiếp của bạn. Đó là hệ thống tưới tiêu của bạn. Đó là cách bạn giữ cho đội ngũ của mình luôn bám sát mục tiêu, không ngừng phát triển, và qua đó, kéo theo sự tăng trưởng của toàn bộ doanh nghiệp.
+“Nguồn nước” nuôi sống doanh nghiệp chính là chu kỳ giao tiếp của bạn. Đó là hệ thống tưới tiêu của bạn. Đó là cách bạn giữ cho đội ngũ của mình luôn bám sát mục tiêu, không ngừng phát triển, và qua đó, kéo theo sự tăng trưởng của toàn bộ doanh nghiệp.
 
 Nếu bạn không thiết lập một chu kỳ giao tiếp rõ ràng, tức là bạn đang phó mặc sự tăng trưởng của doanh nghiệp cho sự may rủi. 
 
@@ -4259,15 +4272,15 @@ Có ba thực hành giao tiếp cốt lõi mà bạn bắt buộc phải áp d�
 
 Đủ đơn giản phải không? Vậy thì hãy gia nhập nhóm 5% doanh nghiệp hàng đầu thực sự làm những việc này đi. 
 
-*Lưu ý:* Ban đầu, bạn sẽ là người chủ trì các cuộc họp này. Nhưng theo thời gian, Giám đốc Vận hành (Operations Manager) của bạn nên là người đứng mũi chịu sào, còn bạn chỉ ngồi ghế phụ (nói cách khác: hãy ngậm miệng lại và để họ điều hành). Bạn muốn mình trở thành một kẻ "không thể thiếu"? Vậy thì hãy biến mình thành một kẻ "không cần thiết" đi. 
+*Lưu ý:* Ban đầu, bạn sẽ là người chủ trì các cuộc họp này. Nhưng theo thời gian, Giám đốc Vận hành (Operations Manager) của bạn nên là người đứng mũi chịu sào, còn bạn chỉ ngồi ghế phụ (nói cách khác: hãy ngậm miệng lại và để họ điều hành). Bạn muốn mình trở thành một kẻ “không thể thiếu”? Vậy thì hãy biến mình thành một kẻ “không cần thiết” đi. 
 
 #### **Họp nhanh đầu ngày (Daily Huddles)** 
 
 Họp nhanh đầu ngày chính là mạch máu nuôi sống doanh nghiệp. Đây là cách giúp bạn nắm bắt nhịp đập của toàn bộ hoạt động đang diễn ra. TỐT NHẤT là nên đưa cả các huấn luyện viên (trainers) vào buổi họp này. Nếu không thể, thì ít nhất hãy bao gồm toàn bộ nhân sự phi huấn luyện. 
 
-Các buổi họp nhanh này không nên kéo dài quá 10 phút. Thậm chí, nhiều khi chúng ta có thể làm xong trong thời gian ngắn hơn thế. Bạn chỉ cần điểm qua các con số của ngày hôm trước, ví dụ như số lượng đơn hàng (sales), số lượng hủy gói tập. Bạn cũng có thể trao đổi về các hội viên bỏ tập và tỉ lệ điểm danh hiện tại. Sau đó, thảo luận nhanh về những điểm được hoặc chưa được trong ngày của khách hàng, rồi đưa ra vài thông báo nhanh gọn. Kết thúc bằng một chút động lực "cay cay" đầy khích lệ cùng lời cảm ơn, thế là xong việc! 
+Các buổi họp nhanh này không nên kéo dài quá 10 phút. Thậm chí, nhiều khi chúng ta có thể làm xong trong thời gian ngắn hơn thế. Bạn chỉ cần điểm qua các con số của ngày hôm trước, ví dụ như số lượng đơn hàng (sales), số lượng hủy gói tập. Bạn cũng có thể trao đổi về các hội viên bỏ tập và tỉ lệ điểm danh hiện tại. Sau đó, thảo luận nhanh về những điểm được hoặc chưa được trong ngày của khách hàng, rồi đưa ra vài thông báo nhanh gọn. Kết thúc bằng một chút động lực “cay cay” đầy khích lệ cùng lời cảm ơn, thế là xong việc! 
 
-Những buổi họp này giúp tất cả mọi người tập trung vào mục tiêu tối thượng—PHÁT TRIỂN DOANH NGHIỆP. Các buổi họp nhanh cực kỳ giá trị và đảm bảo mọi người đều nắm bắt được tình hình chung. Bạn cũng sẽ dễ dàng phát hiện ra bất kỳ dấu hiệu "bất thường" nào để xử lý ngay lập tức thay vì để nó bốc mùi trầm trọng hơn. 
+Những buổi họp này giúp tất cả mọi người tập trung vào mục tiêu tối thượng—PHÁT TRIỂN DOANH NGHIỆP. Các buổi họp nhanh cực kỳ giá trị và đảm bảo mọi người đều nắm bắt được tình hình chung. Bạn cũng sẽ dễ dàng phát hiện ra bất kỳ dấu hiệu “bất thường” nào để xử lý ngay lập tức thay vì để nó bốc mùi trầm trọng hơn. 
 
 #### **Họp đội ngũ hằng tuần (Weekly Team Meetings)** 
 
@@ -4275,7 +4288,7 @@ Cuộc họp này phải được lên kịch bản một cách cực kỳ chi t
 
 Dưới đây là một mẫu chương trình nghị sự tham khảo: 
 
-**9:00–9:12 sáng** > Các Huấn luyện viên thảo luận về bầu không khí của cộng đồng (vibe), những thành tích của hội viên và bất kỳ vấn đề phát sinh nào cần giải quyết. Những ai vắng mặt hoặc nằm trong danh sách "cờ đỏ" (xem các chương về QUY TRÌNH - PROCESS). Các vấn đề liên quan đến bài tập, âm nhạc, v.v. 
+**9:00–9:12 sáng** > Các Huấn luyện viên thảo luận về bầu không khí của cộng đồng (vibe), những thành tích của hội viên và bất kỳ vấn đề phát sinh nào cần giải quyết. Những ai vắng mặt hoặc nằm trong danh sách “cờ đỏ” (xem các chương về QUY TRÌNH - PROCESS). Các vấn đề liên quan đến bài tập, âm nhạc, v.v. 
 
 **9:12–9:28 sáng** > Quản lý chương trình Thử thách (Challenge Manager) điểm qua tiến độ của tất cả người tham gia thử thách, cũng như những ai đang gặp rắc rối và kế hoạch giải quyết của họ. 
 
@@ -4360,7 +4373,7 @@ Thật thú vị khi thấy hai quy trình này là bản sao của nhau, đúng
 
 #### **Application (Đơn ứng tuyển)** 
 
-Bạn luôn cần phải có nguồn hồ sơ đổ về (inflow) cho từng vị trí. Điều này giúp bạn không bao giờ bị biến thành "con tin" của bất kỳ nhân viên nào, đồng thời nắm đằng chuôi trong mọi tình huống. Không phải để thao túng hay đè đầu cưỡi cổ ai cả, nhưng ai cũng phải hiểu một thực tế: không có ai là không thể thay thế. 
+Bạn luôn cần phải có nguồn hồ sơ đổ về (inflow) cho từng vị trí. Điều này giúp bạn không bao giờ bị biến thành “con tin” của bất kỳ nhân viên nào, đồng thời nắm đằng chuôi trong mọi tình huống. Không phải để thao túng hay đè đầu cưỡi cổ ai cả, nhưng ai cũng phải hiểu một thực tế: không có ai là không thể thay thế. 
 
 Chìa khóa ở đây là sở hữu một quy trình tạo KHTN (khách hàng tiềm năng/hồ sơ tiềm năng) đáng tin cậy. Đây là lúc các mẫu **ad copy** (nội dung quảng cáo) phát huy tác dụng. Dưới đây là ba mẫu quảng cáo hiệu quả nhất của chúng tôi mà bạn có thể dùng để tuyển dụng cho những vị trí chắc chắn sẽ cần đến. 
 
@@ -4372,13 +4385,13 @@ Các sếp của chúng tôi đang NGẬP NGỤA trong đống việc quá tải
 
 Họ đang làm chủ một phòng gym phát triển “thần tốc” tại [ _địa điểm_ ], và tôi không thể cứ trơ mắt nhìn cả hai người họ tiếp tục làm việc đến tận khuya khoắt. 
 
-Vì tốc độ tăng trưởng quá chóng mặt, họ đang bị chìm nghỉm trong công tác vận hành hằng ngày: từ hóa đơn, lịch trình cho đến tương tác với khách hàng. Nhưng ÔI TRỜI—những việc này ngốn của họ quá nhiều thời gian. Tôi cần họ dồn "siêu năng lực" của mình vào những việc tầm vóc hơn. 
+Vì tốc độ tăng trưởng quá chóng mặt, họ đang bị chìm nghỉm trong công tác vận hành hằng ngày: từ hóa đơn, lịch trình cho đến tương tác với khách hàng. Nhưng ÔI TRỜI—những việc này ngốn của họ quá nhiều thời gian. Tôi cần họ dồn “siêu năng lực” của mình vào những việc tầm vóc hơn. 
 
 **:P** 
 
 Bạn có thể giúp tôi… giúp họ được chứ? 
 
-Chúng tôi đang tìm kiếm một "chiến thần GSD" (get-sh*t-done – chuyên gia hành động để ra kết quả), người luôn đặt khách hàng làm trọng tâm nhưng cũng biết cách hoàn thành mục tiêu và lãnh đạo toàn bộ đội ngũ. 
+Chúng tôi đang tìm kiếm một “chiến thần GSD” (get-sh*t-done – chuyên gia hành động để ra kết quả), người luôn đặt khách hàng làm trọng tâm nhưng cũng biết cách hoàn thành mục tiêu và lãnh đạo toàn bộ đội ngũ. 
 
 - Cực kỳ cỏi trong việc xử lý chi tiết và quản lý con người 
 
@@ -4434,13 +4447,13 @@ Thế nên nếu bạn đang chờ một điềm báo tâm linh nào đó để 
 
 #### **Tuyển Huấn luyện viên (Trainer)** 
 
-#### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương \$30K–$60K/năm tùy thuộc vào năng suất lao động 
+#### **CẦN GẤP NGÔI SAO THỂ HÌNH TẠI [ _KHU VỰC CỦA BẠN_ ]** Lương $30K–$60K/năm tùy thuộc vào năng suất lao động 
 
 Phòng gym tư nhân, chuyên áp dụng mô hình tập luyện nhóm (bootcamp/semi-private) đang quá tải khách và cần tuyển thêm HLV. Lượng khách mới muốn và cần được hướng dẫn đang ngập đầu, và chúng tôi đang CẦN BẠN. 
 
-Bản chất phải là một hoạt náo viên nhiệt huyết nhưng phong cách huấn luyện thì chuẩn "trung sĩ thép". Phải yêu thương con người. 
+Bản chất phải là một hoạt náo viên nhiệt huyết nhưng phong cách huấn luyện thì chuẩn “trung sĩ thép”. Phải yêu thương con người. 
 
-Phải cuồng nhạc hay và tự tin mix ra những playlist cực sung. Thoải mái đập tay "high five" đẫm mồ hôi với khách. 
+Phải cuồng nhạc hay và tự tin mix ra những playlist cực sung. Thoải mái đập tay “high five” đẫm mồ hôi với khách. 
 
 Thoải mái check-in selfie đẫm mồ hôi sau buổi tập. 
 
@@ -4454,13 +4467,13 @@ Bạn chỉ biết nghĩ cho bản thân mình.
 
 Bạn quá nghiêm túc và thiếu muối. 
 
-Bạn thấy mình quá ngầu để tham gia "Thứ Tư Tất Chân Kỳ Quặc" hay các sự kiện theo chủ đề. Cái tôi to hơn cả vòng ba của Kim Kardashian. 
+Bạn thấy mình quá ngầu để tham gia “Thứ Tư Tất Chân Kỳ Quặc” hay các sự kiện theo chủ đề. Cái tôi to hơn cả vòng ba của Kim Kardashian. 
 
 Hơn một nửa ảnh Instagram của bạn là ảnh selfie cởi trần trong nhà vệ sinh. 
 
 Nếu bạn đã đọc đến đây, đích thị bọn tôi đang tìm bạn rồi đấy. 
 
-Chúng tôi cần lấp đầy từ 6 đến 16 suất huấn luyện mỗi tuần. Nếu bạn "cân" tốt, cơ hội kiếm tiền từ đây là vô biên. 
+Chúng tôi cần lấp đầy từ 6 đến 16 suất huấn luyện mỗi tuần. Nếu bạn “cân” tốt, cơ hội kiếm tiền từ đây là vô biên. 
 
 Chúng tôi đang lớn mạnh từng ngày, và có vô vàn cơ hội thăng tiến nội bộ. 
 
@@ -4470,7 +4483,7 @@ Ba mẫu ad trên là sự khởi đầu hoàn hảo cho bạn.
 
 #### **Applicant Nurture (Chăm sóc ứng viên)** 
 
-Đừng để cái tôi lấn át lý trí. Hãy chăm sóc ứng viên y hệt cách bạn chăm sóc KHTN vậy. Đừng nghĩ kiểu: "Nếu họ đúng là người mình tìm, họ tự khắc tìm đến mình." Ấu trĩ thật đấy. Chẳng ai sống trên đời để phục vụ bạn cả. Bạn phải nhắc nhở họ và cho họ một lý do (tiền thôi là chưa đủ) để nhấc điện thoại lên nói chuyện với bạn. Nếu CV trông sáng giá, hãy bày tỏ sự quan tâm, bám sát thật nhanh và chốt cuộc gọi ngay. 
+Đừng để cái tôi lấn át lý trí. Hãy chăm sóc ứng viên y hệt cách bạn chăm sóc KHTN vậy. Đừng nghĩ kiểu: “Nếu họ đúng là người mình tìm, họ tự khắc tìm đến mình.” Ấu trĩ thật đấy. Chẳng ai sống trên đời để phục vụ bạn cả. Bạn phải nhắc nhở họ và cho họ một lý do (tiền thôi là chưa đủ) để nhấc điện thoại lên nói chuyện với bạn. Nếu CV trông sáng giá, hãy bày tỏ sự quan tâm, bám sát thật nhanh và chốt cuộc gọi ngay. 
 
 #### **Interviewing (Phỏng vấn)** 
 
@@ -4500,7 +4513,7 @@ Khi phỏng vấn nhân viên sales, bạn cần săm soi 5 yếu tố sau:
 
    - Họ có tích cực và vui vẻ không? (Yếu tố này phụ thuộc vào trực giác—bạn phải có thiện cảm với họ cái đã.) 
 
-Tôi thường đánh giá các ứng viên vị trí Giám đốc Vận hành (Operations Manager) và Giám đốc Điều hành (General Manager) dựa trên năng lực ra quyết định và sự cẩn thận đến từng chi tiết. Họ phải đảm nhận được vai trò "Mẹ ngỗng" trong phòng gym và là một nhà quản lý đích thực từ trong máu. 
+Tôi thường đánh giá các ứng viên vị trí Giám đốc Vận hành (Operations Manager) và Giám đốc Điều hành (General Manager) dựa trên năng lực ra quyết định và sự cẩn thận đến từng chi tiết. Họ phải đảm nhận được vai trò “Mẹ ngỗng” trong phòng gym và là một nhà quản lý đích thực từ trong máu. 
 
 #### **Onboarding/Training (Hội nhập & Đào tạo)** 
 
@@ -4526,19 +4539,19 @@ Bạn cần thực hiện các bước sau với mọi nhân sự mới:
 
 Chu kỳ giao tiếp chính là công cụ cốt lõi để bạn quản lý và đo lường mục tiêu. Hãy nhớ khắc cốt ghi tâm điều này: Bạn phải KHEN NGỢI nhân viên để giúp họ thành công. Hãy khắc sâu điều đó vào não. Đó là con đường duy nhất. 
 
-Khái niệm "Ascension" (thăng tiến) áp dụng cho nhân sự chính là việc thăng chức cho họ. Đó là lý do bạn cần tìm những con người thấu hiểu và hoàn toàn tin tưởng vào tầm nhìn của doanh nghiệp. Những "ngôi sao sáng" (rock star) sẽ nhanh chóng lộ diện. Khi điều đó xảy ra, bạn phải vẽ ra cho họ một lộ trình phát triển rõ ràng – cả về cá nhân lẫn sự nghiệp. Với các huấn luyện viên (PT), hãy cho họ thấy cách phát triển tập khách hàng semi-private (bán cá nhân hóa) của riêng họ. Với đội ngũ hành chính và vận hành, hãy mở ra cơ hội chia sẻ doanh thu khi dòng tiền EFT (thu phí tự động hàng tháng) tăng trưởng. Với đội ngũ sale (bán hàng), hãy giúp họ hình dung ra số lượng hợp đồng họ có thể chốt và điều đó mang lại gì cho sự phát triển kỹ năng cũng như thu nhập của họ.
+Khái niệm “Ascension” (thăng tiến) áp dụng cho nhân sự chính là việc thăng chức cho họ. Đó là lý do bạn cần tìm những con người thấu hiểu và hoàn toàn tin tưởng vào tầm nhìn của doanh nghiệp. Những “ngôi sao sáng” (rock star) sẽ nhanh chóng lộ diện. Khi điều đó xảy ra, bạn phải vẽ ra cho họ một lộ trình phát triển rõ ràng – cả về cá nhân lẫn sự nghiệp. Với các huấn luyện viên (PT), hãy cho họ thấy cách phát triển tập khách hàng semi-private (bán cá nhân hóa) của riêng họ. Với đội ngũ hành chính và vận hành, hãy mở ra cơ hội chia sẻ doanh thu khi dòng tiền EFT (thu phí tự động hàng tháng) tăng trưởng. Với đội ngũ sale (bán hàng), hãy giúp họ hình dung ra số lượng hợp đồng họ có thể chốt và điều đó mang lại gì cho sự phát triển kỹ năng cũng như thu nhập của họ.
 
 Uầy, đoạn vừa rồi dài thật đấy!
 
 Vậy là bạn đã nắm trong tay những mảnh ghép cần thiết cho hai phần đầu tiên của hệ thống giữ chân khách hàng (retention system)—quy trình (process) và con người (people). Cuối cùng, chúng ta chuyển sang phần thứ ba: sản phẩm (product). Ở phần này, tôi sẽ đào sâu vào đội ngũ HLV và các buổi tập để bạn có thể mang lại những trải nghiệm đỉnh cao một cách nhất quán cho khách hàng của mình.
 
-### **Chương 20: SẢN PHẨM — Cách Truyền Lửa Cho Những HLV "Thiếu Động Lực"** 
+### **Chương 20: SẢN PHẨM — Cách Truyền Lửa Cho Những HLV “Thiếu Động Lực”** 
 
-Mắt xích cuối cùng trong hệ thống giữ chân khách hàng chính là sản phẩm. Nhìn nhận theo một cách nào đó, các HLV đứng ở vị trí độc lập. Về bản chất, họ chính là "sản phẩm cốt lõi" mà bạn – chủ phòng gym – đang đem đi bán. Thời gian và chuyên môn của họ. Thế nên, nếu muốn sở hữu một phòng gym đỉnh cao, bạn buộc phải có những buổi tập đỉnh cao, và hệ quả tất yếu là cần những HLV đỉnh cao. 
+Mắt xích cuối cùng trong hệ thống giữ chân khách hàng chính là sản phẩm. Nhìn nhận theo một cách nào đó, các HLV đứng ở vị trí độc lập. Về bản chất, họ chính là “sản phẩm cốt lõi” mà bạn – chủ phòng gym – đang đem đi bán. Thời gian và chuyên môn của họ. Thế nên, nếu muốn sở hữu một phòng gym đỉnh cao, bạn buộc phải có những buổi tập đỉnh cao, và hệ quả tất yếu là cần những HLV đỉnh cao. 
 
 Sản phẩm bao gồm hai yếu tố: huấn luyện viên và cấu trúc buổi tập. Trong chương này, tôi sẽ điểm qua một số phương pháp bổ sung để khơi gợi động lực cho HLV. Sang chương tiếp theo, tôi sẽ mổ xẻ cấu trúc hiệu quả nhất cho các buổi tập, kèm theo một vài tinh chỉnh nhỏ giúp nâng cấp trải nghiệm của khách hàng và bỏ túi thêm vài đồng lợi nhuận. 
 
-#### **Bài Toán Về HLV "Thiếu Động Lực"** 
+#### **Bài Toán Về HLV “Thiếu Động Lực”** 
 
 Nếu khách hàng đang rời bỏ phòng gym của bạn, nguyên nhân là vì sản phẩm hoặc dịch vụ của bạn đang kém chất lượng. 
 
@@ -4548,13 +4561,13 @@ Tất cả quy về đội ngũ của bạn. Và nếu đội ngũ không đạt
 
 Phần này cũng là một trong những phần khiến tôi hào hứng nhất, bởi đây từng là điểm yếu của tôi. Hầu hết các kỹ năng và khung tư duy tôi cần phát triển trong quá khứ khi làm việc với các chủ phòng gym đều xoay quanh chủ đề này. Giá như tôi biết được những gì mình biết ở hiện tại vào ngày đầu khởi nghiệp, tôi đã có thể tối ưu hóa rất nhiều hệ thống cũ kỹ của mình. 
 
-Thật may mắn cho bạn là TÔI ĐÃ BIẾT những gì cần biết, và giờ thì bạn cũng vậy. Bạn sẽ có thể tận dụng những khung tư duy "vượt thời gian" này để kiếm tiền ngay từ bây giờ. Quá hời. 
+Thật may mắn cho bạn là TÔI ĐÃ BIẾT những gì cần biết, và giờ thì bạn cũng vậy. Bạn sẽ có thể tận dụng những khung tư duy “vượt thời gian” này để kiếm tiền ngay từ bây giờ. Quá hời. 
 
 #### **Động Lực Của Huấn Luyện Viên** 
 
 Có hai cách để thúc đẩy con người: ngoại tại (extrinsic) và nội tại (intrinsic). Động lực ngoại tại nghĩa là họ bị tác động bởi các yếu tố bên ngoài. Ví dụ kinh điển nhất chính là tiền bạc. Đây là cách tiếp cận đầu tiên trước khi họ thực sự đặt niềm tin vào bạn. 
 
-Động lực nội tại xảy ra khi một người được thúc đẩy bởi một sứ mệnh lớn lao hơn hoặc mục đích bên trong. Ví dụ điển hình là khi mọi người tình nguyện cống hiến thời gian và tiền bạc cho một từ thiện mà họ tin tưởng. Đây (hy vọng là) điều họ tự nguyện làm xuất phát từ bên trong. Họ chấp nhận đánh đổi thời gian và tiền bạc để đổi lấy cảm giác thỏa mãn, mục đích sống và sự cống hiến. Đây mới là đích đến cuối cùng của bạn. Đây là lúc mọi người sẵn sàng "lao vào biển lửa" vì bạn, đơn giản bởi họ tin vào những giá trị mà bạn và doanh nghiệp đại diện. 
+Động lực nội tại xảy ra khi một người được thúc đẩy bởi một sứ mệnh lớn lao hơn hoặc mục đích bên trong. Ví dụ điển hình là khi mọi người tình nguyện cống hiến thời gian và tiền bạc cho một từ thiện mà họ tin tưởng. Đây (hy vọng là) điều họ tự nguyện làm xuất phát từ bên trong. Họ chấp nhận đánh đổi thời gian và tiền bạc để đổi lấy cảm giác thỏa mãn, mục đích sống và sự cống hiến. Đây mới là đích đến cuối cùng của bạn. Đây là lúc mọi người sẵn sàng “lao vào biển lửa” vì bạn, đơn giản bởi họ tin vào những giá trị mà bạn và doanh nghiệp đại diện. 
 
 Giờ thì bắt đầu với những thứ dễ dàng trước nhé. 
 
@@ -4574,7 +4587,7 @@ Tôi từng vận hành phòng gym mà không áp dụng lựa chọn thứ ba. 
 
 Nhưng nếu được làm lại từ đầu, tôi sẽ sẵn sàng hy sinh một chút lợi nhuận để các HLV của mình cảm thấy thoải mái hơn. Tôi đã rất may mắn khi tìm được nhiều nhân sự tuyệt vời sẵn sàng làm việc với mức lương 15 USD/giờ mà tôi đưa ra. Tuy nhiên, phần lớn thời gian, việc này cực kỳ khó khăn và không đáng để tốn quá nhiều thời gian đi tuyển dụng HLV. 
 
-*Ghi chú bên lề:* Bán hàng (Sales) là con đường chính giúp họ kiếm thêm nhiều tiền hơn. Nhiều chủ phòng gym thường hỏi tôi về việc để HLV kiêm luôn nhiệm vụ bán hàng. Dựa trên kinh nghiệm của tôi, họ thường bị giằng xé giữa đam mê huấn luyện và áp lực doanh số. Và phần lớn các HLV chẳng mặn mà gì với việc bán hàng cả. Tôi thích phân công một vị trí chuyên biệt cho việc đó hơn. Dù vậy, thỉnh thoảng bạn vẫn sẽ tìm thấy một "chú kỳ lân" thích cả hai việc. Khi đó, bạn có thể giao cho họ 20 giờ sales mỗi tuần kết hợp với giờ đứng lớp chuyên môn. (Nhưng một khi họ đã bắt đầu kiếm được số tiền của một nhân viên sales thực thụ, họ thường chẳng muốn làm gì khác nữa). 
+*Ghi chú bên lề:* Bán hàng (Sales) là con đường chính giúp họ kiếm thêm nhiều tiền hơn. Nhiều chủ phòng gym thường hỏi tôi về việc để HLV kiêm luôn nhiệm vụ bán hàng. Dựa trên kinh nghiệm của tôi, họ thường bị giằng xé giữa đam mê huấn luyện và áp lực doanh số. Và phần lớn các HLV chẳng mặn mà gì với việc bán hàng cả. Tôi thích phân công một vị trí chuyên biệt cho việc đó hơn. Dù vậy, thỉnh thoảng bạn vẫn sẽ tìm thấy một “chú kỳ lân” thích cả hai việc. Khi đó, bạn có thể giao cho họ 20 giờ sales mỗi tuần kết hợp với giờ đứng lớp chuyên môn. (Nhưng một khi họ đã bắt đầu kiếm được số tiền của một nhân viên sales thực thụ, họ thường chẳng muốn làm gì khác nữa). 
 
 Mọi phòng gym đều muốn chăm sóc tài chính cho HLV của mình, nhưng đôi khi lại lực bất tòng tâm. 
 
@@ -4587,7 +4600,7 @@ Giả sử vị HLV này đang dạy 20 giờ mỗi tuần cho lớp nhóm lớn
 - Khách hàng hiện tại: 100 
 - Khách hàng mới đăng ký chương trình CFA: 30 
 - Lương cơ bản: 20 giờ x 15 USD/giờ = 300 USD/tuần = **15,600 USD/năm** 
-- Khách hàng bán cá nhân hóa (Semis): 150 USD x 0.25 x 9 = 337,50 USD/tuần = **17,550 USD/năm** 
+- Khách hàng bán cá nhân hóa (Semis): 150 USD x 0.25 x 9 = 337.50 USD/tuần = **17,550 USD/năm** 
 
 Chỉ tính riêng số tiền kiếm thêm từ 9 khách hàng semi-private, thu nhập của HLV đã tăng gấp đôi so với trước đó. Cụ thể là một con số vững chắc 33,150 USD/năm. Tốt hơn rất nhiều so với mức 15,600 USD nghèo nàn. Với nhiều HLV, đây là tất cả những gì họ muốn và cần. 
 
@@ -4599,7 +4612,7 @@ Nếu mỗi tháng có 30 khách hàng mới đăng ký, đồng nghĩa với vi
 
 Giả sử họ tiếp cận được một nửa số khách hàng mới và chốt đơn thành công 80% trong số đó mua gói thực phẩm bổ sung – một tỷ lệ hoàn toàn khả thi. Mức hoa hồng trung bình khoảng 15 USD. 
 
-- 15 khách hàng tiềm năng nghĩa là có khoảng 12 người mua thực phẩm bổ sung (15 x 0,8) 
+- 15 khách hàng tiềm năng nghĩa là có khoảng 12 người mua thực phẩm bổ sung (15 x 0.8) 
 - 12 người x 15 USD hoa hồng trung bình mỗi đơn = 180 USD/tháng = **2,160 USD/năm** 
 
 Ok. Giờ thì thu nhập đã nhích lên mức 35,310 USD/năm. Mức lương này cao hơn khoảng 10,000 USD/năm so với một cảnh sát mới vào nghề hoặc giáo viên trường công. 
@@ -4646,7 +4659,7 @@ Về sự kết nối, hãy đảm bảo họ tham gia vào các sự kiện và
 
 Về tính đa dạng, hãy để họ tự lên các bài tập. Tôi nhớ rõ các huấn luyện viên của tôi ghét cỡ nào khi tôi tước quyền thiết kế giáo án (programming) khỏi tay họ. Đó là thứ họ rất háo hức được tự tay nhào nặn. Hãy để họ góp phần tạo nên sự phong phú cho giáo án.
 
-Nếu bạn có một huấn luyện viên lười biếng, hãy làm theo cách trung dung mà chúng tôi từng áp dụng: bạn quy định sẵn các nhóm chuyển động (movement patterns) và số hiệp/lần lặp (rep schemes), nhưng để họ tự nghĩ ra bài tập chính và bài tập kết thúc buổi (finishers). Đó là điểm cân bằng hoàn hảo giữa kỷрядок cấu trúc và sự tự do.
+Nếu bạn có một huấn luyện viên lười biếng, hãy làm theo cách trung dung mà chúng tôi từng áp dụng: bạn quy định sẵn các nhóm chuyển động (movement patterns) và số hiệp/lần lặp (rep schemes), nhưng để họ tự nghĩ ra bài tập chính và bài tập kết thúc buổi (finishers). Đó là điểm cân bằng hoàn hảo giữa cấu trúc kỷ luật và sự hỗn loạn (tự do).
 
 Về sự chắc chắn, hãy trả lương cho họ đúng hạn, không ngoại lệ, vào mọi thời điểm. Không bao giờ có chuyện trễ hạn. Khoảnh khắc bạn chậm lương, niềm tin đó sẽ tan vỡ vĩnh viễn. Và nó thường không bao giờ hàn gắn lại được.
 
@@ -4656,13 +4669,13 @@ Và hãy thể hiện phong thái của một nhà lãnh đạo nhất quán. Kh
 
 Huấn luyện viên là những người cực kỳ khao khát phát triển bản thân. Đây là điều tôi đúc rút được qua cả sự nghiệp quản lý họ và giúp người khác quản lý họ. Họ thích làm việc để phát triển cá nhân.
 
-Hãy hỏi câu hỏi này trong các buổi họp 1-1 (one-on-one): anh/chị có thể mua cuốn sách nào cho bạn để giúp bạn làm nghề giỏi hơn?
+Hãy hỏi câu hỏi này trong các buổi họp 1-1 (one-on-one): tôi có thể mua cuốn sách nào cho bạn để giúp bạn làm nghề giỏi hơn?
 
 Hoặc đề nghị trả lương cho 30 phút phát triển bản thân mỗi tuần, khi họ đến sớm hơn để học chứng chỉ hoặc tham gia một khóa học về bán hàng, huấn luyện hay dinh dưỡng.
 
 Đó là những việc nhỏ, nhưng chúng cho huấn luyện viên thấy rằng bạn không chỉ quan tâm đến việc họ có thể làm gì cho *bạn*, mà bạn còn sẵn sàng làm điều gì đó cho họ.
 
-Để khuyến khích sự cống hiến, hãy gắn kết các huấn luyện viên vào tầm nhìn của doanh nghiệp. Hãy kéo họ vào cuộc. Hỏi xem họ nghĩ bạn có thể làm gì tốt hơn để phục vụ khách hàng. Bạn sẽ phải ngạc nhiên trước một số ý tưởng xuất hiện đấy. Và điều điên rồ là gì?—họ sẽ hoàn toàn "tự chủ" và chịu trách nhiệm đến cùng với bất kỳ ý tưởng nào do chính họ nghĩ ra.
+Để khuyến khích sự cống hiến, hãy gắn kết các huấn luyện viên vào tầm nhìn của doanh nghiệp. Hãy kéo họ vào cuộc. Hỏi xem họ nghĩ bạn có thể làm gì tốt hơn để phục vụ khách hàng. Bạn sẽ phải ngạc nhiên trước một số ý tưởng xuất hiện đấy. Và điều điên rồ là gì?—họ sẽ hoàn toàn “tự chủ” và chịu trách nhiệm đến cùng với bất kỳ ý tưởng nào do chính họ nghĩ ra.
 
 Đó cũng là lý do tại sao bạn nên bắt đầu các cuộc họp bằng những thành tựu của khách hàng (client wins) và những lời chứng thực (testimonials). Nó mang lại góc nhìn và bối cảnh cho sự vất vả trong ngành thể hình. Đây là lý do chúng ta làm việc này. Nó cũng nhắc nhở tất cả mọi người rằng chúng ta đều có chung một mục tiêu.
 
@@ -4706,7 +4719,7 @@ Brian cuồng nhạc gangster rap. Cậu ấy mở nhạc ở phòng gym to đ�
 
 Cậu ấy thuộc tuýp người tiếp thu cái mới rất chậm, nhưng một khi đã hiểu, cậu ấy sẽ giữ nguyên phong độ đó trong mọọọọtl thời gian dài. Điều đó khiến cậu ấy cực kỳ ổn định. Quá ổn định luôn.
 
-Trước khi tôi có các hệ thống để thu thập phản hồi từ khách hàng, một người phụ nữ đã đến gặp tôi sau lớp học một ngày và hỏi: "Anh có một phút chứ?" Tôi gật đầu và cô ấy ngồi xuống bàn làm việc của tôi.
+Trước khi tôi có các hệ thống để thu thập phản hồi từ khách hàng, một người phụ nữ đã đến gặp tôi sau lớp học một ngày và hỏi: “Anh có một phút chứ?” Tôi gật đầu và cô ấy ngồi xuống bàn làm việc của tôi.
 
 “Tôi rất ngại phàn nàn vì tôi yêu phòng gym và tôi cũng quý Brian… nhưng tụi mình đã đẩy xe trượt (sleds) suốt 38 ngày liên tiếp rồi. Tôi biết chắc vì tôi đã đếm.”
 
@@ -4788,7 +4801,7 @@ Dù vậy, tội gì mà không xây dựng một cấu trúc tuyệt vời, d�
 
 Chắc là bạn đã áp dụng được phần lớn danh sách trên rồi, nhưng có thể vẫn còn thiếu vài mảnh ghép. Hoặc có thể các bước chưa được thực thi một cách nhất quán. Việc thiết lập sẵn cấu trúc này sẽ giúp nâng cấp các PT tầm thường trở nên tốt hơn, và cuối cùng là giúp bạn cung cấp một trải nghiệm đồng bộ, ổn định hơn cho khách hàng.
 
-Hãy ghi nhớ các yếu tố quy trình/con người/sản phẩm trong việc giữ chân khách hàng (retention), bao gồm "Năm Kỵ Sĩ" (five horsemen): tương tác chủ động (reach-outs), tỷ lệ chuyên cần (attendance), thiệp viết tay (handwritten cards), sự kiện (events), và phỏng vấn khi khách rời đi (exit interviews). Hãy bắt đầu triển khai các quy trình đó NGAY HÔM NAY và chứng kiến tỷ lệ khách rời bỏ (attrition) tụt dốc không phanh trong khi giá trị trọn đời khách hàng (LTV) bứt phá.
+Hãy ghi nhớ các yếu tố quy trình/con người/sản phẩm trong việc giữ chân khách hàng (retention), bao gồm “Năm Kỵ Sĩ” (five horsemen): tương tác chủ động (reach-outs), tỷ lệ chuyên cần (attendance), thiệp viết tay (handwritten cards), sự kiện (events), và phỏng vấn khi khách rời đi (exit interviews). Hãy bắt đầu triển khai các quy trình đó NGAY HÔM NAY và chứng kiến tỷ lệ khách rời bỏ (attrition) tụt dốc không phanh trong khi giá trị trọn đời khách hàng (LTV) bứt phá.
 
 Hãy thiết lập cấu trúc và chu kỳ giao tiếp rõ ràng cho doanh nghiệp của bạn. Điều này sẽ giúp bạn nắm bắt được “nhịp đập” của phòng gym, đảm bảo mọi thứ được thực thi trơn tru trong lúc bạn đang đào tạo và phát triển đội ngũ nhân sự. Hãy cho họ thấy tương lai của doanh nghiệp và những vị trí tiếp theo mà bạn sẽ cần tuyển dụng. Điều này sẽ kéo họ vào chung một chí hướng với sự phát triển của phòng gym.
 
@@ -4812,33 +4825,35 @@ Vì vậy, hãy đối xử với nhân viên của bạn tốt như cách bạn
 
 Bạn đã làm được. Bạn đã nắm được cách giải quyết ba vấn đề cốt lõi mà các chủ phòng gym đang phải đối mặt. Giờ thì có thể thở phào nhẹ nhõm được rồi.
 
-Lúc này, trong đầu bạn đã rõ mình cần phải làm gì để vực lại phòng gym hiện tại. Điều đó đã đưa bạn bắt nhịp với hiện tại. Nhưng bây giờ, tôi muốn đưa bạn phóng tầm mắt đến tương lai, cho bạn thấy những "Gym Lord" (Bố già phòng gym) hàng đầu của chúng tôi đang làm gì, và hé lộ mô hình đang tạo ra các cơ sở triệu đô ($1M+) nhanh hơn bất cứ mô hình nào khác ngoài kia.
+Lúc này, trong đầu bạn đã rõ mình cần phải làm gì để vực lại phòng gym hiện tại. Điều đó đã đưa bạn bắt nhịp với hiện tại. Nhưng bây giờ, tôi muốn đưa bạn phóng tầm mắt đến tương lai, cho bạn thấy những “Gym Lord” (Bố già phòng gym) hàng đầu của chúng tôi đang làm gì, và hé lộ mô hình đang tạo ra các cơ sở triệu đô ($1M+) nhanh hơn bất cứ mô hình nào khác ngoài kia.
 
 Sẽ rất khó để biết bạn sẽ mất bao lâu nếu bạn không xác định rõ mình đang ở đâu và muốn đi đến đâu. Giờ thì bạn đã biết vị trí hiện tại của mình, phần tiếp theo sẽ chỉ cho bạn biết bạn nên tiến về đâu.
 
 Bạn sẽ thích phần tiếp theo này cho mà xem. Nó sẽ giúp bạn kiếm ra tiền. Tôi hứa đấy.
 
-## **Phần IV: Nướng Bánh (Baking The Cake)**
+## **Phần IV: Hoàn thiện chiếc bánh (Baking The Cake)**
+
+### **Chương 22: Mô Hình Lợi Nhuận Phòng Gym Kiểu Bánh Cưới**
 
 Bạn là một trong số ít những người kiêu hãnh đã vượt qua mốc ba phần tư chặng đường của cuốn sách này. Thực tế là, phần lớn mọi người còn chẳng đọc qua nổi chương đầu tiên của bất kỳ cuốn sách nào. Thế nên, việc bạn đang đọc những dòng này đồng nghĩa với việc bạn là một chú kỳ lân độc bản. Xin chúc mừng.
 
-Để thưởng cho bạn, phần này sẽ bật mí thêm một vài "viên kim cương" cực kỳ đắt giá. Đọc đến đây cũng có nghĩa là khả năng bạn áp dụng những gì tôi sắp chia sẻ vào thực tế là cao hơn rất nhiều. Lại phải nhân đôi lời khen ngợi cho bạn.
+Để thưởng cho bạn, phần này sẽ bật mí thêm một vài “viên kim cương” cực kỳ đắt giá. Đọc đến đây cũng có nghĩa là khả năng bạn áp dụng những gì tôi sắp chia sẻ vào thực tế là cao hơn rất nhiều. Lại phải nhân đôi lời khen ngợi cho bạn.
 
 Những gì tôi sắp phác thảo dưới đây chính là mô hình tiên tiến nhất và là đúc kết sâu sắc nhất của chúng tôi về mô hình kinh doanh microgym (phòng gym quy mô nhỏ).
 
-Đây chính là mô hình mà chúng tôi đang áp dụng để "đúc" ra các cơ sở triệu đô ($1M+) mới vào mỗi quý.
+Đây chính là mô hình mà chúng tôi đang áp dụng để “đúc” ra các cơ sở triệu đô ($1M+) mới vào mỗi quý.
 
 Khái niệm này rất đơn giản—giống như một chiếc bánh cưới (wedding cake). Có hai động lực chính tạo nên tính lợi nhuận của Mô hình Phòng Gym Bánh Cưới (Wedding Cake Gym Model).
 
 #### **Động lực chính #1: Đường cong mua sắm thích ứng (Accommodating Buying Curve)**
 
-Động lực đầu tiên trong mô hình này là tối đa hóa lợi nhuận trên mỗi khách hàng. Mỗi người đều chi tiền cho rất nhiều thứ khác nhau. Việc bạn cần làm là tối đa hóa số tiền mình có thể "móc" từ khách hàng dựa trên ưu tiên và sức mua của họ trong một ngách duy nhất.
+Động lực đầu tiên trong mô hình này là tối đa hóa lợi nhuận trên mỗi khách hàng. Mỗi người đều chi tiền cho rất nhiều thứ khác nhau. Việc bạn cần làm là tối đa hóa số tiền mình có thể “móc” từ khách hàng dựa trên ưu tiên và sức mua của họ trong một ngách duy nhất.
 
-Trước đó, tôi đã đưa ra phép so sánh trong thể hình về "đường cong sức mạnh thích ứng" (accommodating strength curve)—nơi mà lợi thế cơ học trong một động tác càng lớn, thì mức tạ lẽ ra càng phải nặng hơn. Một ví dụ đơn giản là gắn thêm dây kháng lực (bands) vào máy đạp đùi (leg press). Bạn khỏe hơn ở nửa trên của động tác và yếu hơn ở nửa dưới. Nếu bạn tập mà không có dây kháng lực, thực chất bạn chỉ đang tập nửa dưới của động tác mà thôi, bởi vì nửa trên không đủ nặng để tạo ra tác động thích ứng cho cơ bắp.
+Trước đó, tôi đã đưa ra phép so sánh trong thể hình về “đường cong sức mạnh thích ứng” (accommodating strength curve)—nơi mà lợi thế cơ học trong một động tác càng lớn, thì mức tạ lẽ ra càng phải nặng hơn. Một ví dụ đơn giản là gắn thêm dây kháng lực (bands) vào máy đạp đùi (leg press). Bạn khỏe hơn ở nửa trên của động tác và yếu hơn ở nửa dưới. Nếu bạn tập mà không có dây kháng lực, thực chất bạn chỉ đang tập nửa dưới của động tác mà thôi, bởi vì nửa trên không đủ nặng để tạo ra tác động thích ứng cho cơ bắp.
 
 Về mặt lý thuyết, việc sử dụng sức cản thích ứng cho phép bạn tập luyện tối đa cho cơ bắp xuyên suốt toàn bộ biên độ chuyển động (range of motion). Điều này hoàn toàn trái ngược với việc chỉ nặng ở một điểm và nhẹ nhàng ở phần còn lại của động tác. Về lý thuyết, một đường cong sức mạnh thích ứng sẽ giúp bạn to ra và khỏe lên nhanh hơn.
 
-Tôi nhận thấy hành vi chi tiêu của khách hàng cũng diễn ra theo cách tương tự. Chúng ta cần tạo ra một **đường cong mua sắm thích ứng (accommodating buying curve)**. Điều này khuyến khích những khách hàng có khả năng và sẵn sàng chi nhiều tiền hơn được thỏa mãn nhu cầu đó, đồng thời vẫn tạo điều kiện cho những khách hàng "yếu thế" hơn chi tiêu trong giới hạn của họ.
+Tôi nhận thấy hành vi chi tiêu của khách hàng cũng diễn ra theo cách tương tự. Chúng ta cần tạo ra một **đường cong mua sắm thích ứng (accommodating buying curve)**. Điều này khuyến khích những khách hàng có khả năng và sẵn sàng chi nhiều tiền hơn được thỏa mãn nhu cầu đó, đồng thời vẫn tạo điều kiện cho những khách hàng “yếu thế” hơn chi tiêu trong giới hạn của họ.
 
 Hãy tưởng tượng chúng ta chọn ngẫu nhiên 10 khách hàng tại phòng gym của bạn. Theo quy tắc 80/20 quen thuộc, khả năng cao bạn sẽ có 8 khách hàng chi tiêu ít và 2 khách hàng chi tiêu nhiều. Giờ đây, chúng ta muốn trao cho 2 khách hàng chi tiêu nhiều đó cơ hội để đưa cho chúng ta nhiều tiền hơn.
 
@@ -4847,15 +4862,15 @@ Khi làm được điều này, vì những người giàu thường giàu HƠN 
 #### **VÍ DỤ: Phòng Gym Thông Thường**
 
 10 khách hàng được đối xử y hệt nhau
-10 x \$100 = Tổng doanh thu hàng tháng \$1,000
-Giá trị trung bình hàng tháng trên mỗi khách hàng = \$100
+10 x $100 = Tổng doanh thu hàng tháng $1,000
+Giá trị trung bình hàng tháng trên mỗi khách hàng = $100
 
-#### **VÍ DỤ: Đường Cung Mua Sắm Thích Ứng**
+#### **VÍ DỤ: Đường Cong Mua Sắm Thích Ứng**
 
-8 khách hàng "yếu" x \$100 = \$800
-2 khách hàng "mạnh" x \$600 = \$1,200
-$800 + \$1,200 = \$2,000
-Trung bình mỗi khách hàng hàng tháng = \$200 ($2,000 / 10)
+8 khách hàng “yếu” x $100 = $800
+2 khách hàng “mạnh” x $600 = $1,200
+$800 + $1,200 = $2,000
+Trung bình mỗi khách hàng hàng tháng = $200 ($2,000 / 10)
 
 Vậy là chỉ bằng cách bổ sung tầng thứ hai này, bạn đã nhân đôi doanh thu VÀ phục vụ khách hàng đúng với cách họ mong muốn được phục vụ nhất.
 
@@ -4865,11 +4880,11 @@ Và điều này, đổi lại, cho phép bạn gia tăng tổng LTV (Giá trị
 
 #### **Động lực chính #2: Tối đa hóa các đường cong mua sắm trên mỗi khách hàng**
 
-Cách thứ hai để tối đa hóa lợi nhuận trên mỗi khách hàng là khai thác các "ví tiền" hoặc các ngách chi tiêu khác nhau.
+Cách thứ hai để tối đa hóa lợi nhuận trên mỗi khách hàng là khai thác các “ví tiền” hoặc các ngách chi tiêu khác nhau.
 
 Mỗi người có những ưu tiên và giới hạn chi tiêu khác nhau tùy thuộc vào thứ họ đang mua.
 
-Lấy ví dụ một khách hàng chi \$150/tháng cho dịch vụ tại phòng gym của bạn, nhưng họ cũng chi \$200/tháng cho thực phẩm bổ sung (supplements), \$100/tháng cho đồ tập Lululemon, và \$500/tháng cho dịch vụ chuẩn bị bữa ăn (meal prep). Sẽ rất hữu ích nếu bạn nhắc nhở khách hàng tiềm năng rằng họ đang vung tiền cho đủ loại thứ mà thực ra họ không thực sự CẦN, và số tiền đó hoàn toàn có thể được đầu tư hiệu quả hơn để cải thiện sức khỏe và thể chất của bản thân.
+Lấy ví dụ một khách hàng chi $150/tháng cho dịch vụ tại phòng gym của bạn, nhưng họ cũng chi $200/tháng cho thực phẩm bổ sung (supplements), $100/tháng cho đồ tập Lululemon, và $500/tháng cho dịch vụ chuẩn bị bữa ăn (meal prep). Sẽ rất hữu ích nếu bạn nhắc nhở khách hàng tiềm năng rằng họ đang vung tiền cho đủ loại thứ mà thực ra họ không thực sự CẦN, và số tiền đó hoàn toàn có thể được đầu tư hiệu quả hơn để cải thiện sức khỏe và thể chất của bản thân.
 
 Nếu bạn chỉ cung cấp MỘT trong số các dịch vụ này, ngay cả khi đã khai thác triệt để, bạn cũng chỉ đang chạm được vào một khía cạnh duy nhất trong LTV thực tế của khách hàng đó.
 
@@ -4883,19 +4898,19 @@ Trước khi chúng ta đi quá xa, mô hình tôi sắp trình bày KHÔNG CÓ 
 
 Nhiều cơ sở kinh doanh không đủ năng lực tài chính, nguồn lực, nhân sự hay hạ tầng để thực sự làm tốt bất cứ thứ gì ngoài dịch vụ cốt lõi của họ.
 
-Tuy nhiên, nếu bạn vắt óc suy nghĩ một chút, bạn vẫn có thể tận dụng từng dòng doanh thu này để nuôi sống doanh nghiệp và mang lại giá trị cho khách hàng. Chúng tôi đã xây dựng sẵn các hệ thống để làm điều này mà không làm tăng độ phức tạp của doanh nghiệp (và không phải mạo hiểm dù chỉ một đô-la tiền túi). Toàn là lãi, không rủi ro. Đó mới là cuộc chơi chúng ta muốn tham gia.
+Tuy nhiên, nếu bạn vắt óc suy nghĩ một chút, bạn vẫn có thể tận dụng từng dòng doanh thu này để nuôi sống doanh nghiệp và mang lại giá trị cho khách hàng. Chúng tôi đã xây dựng sẵn các hệ thống để làm điều này mà không làm tăng độ phức tạp của doanh nghiệp (và không phải mạo hiểm dù chỉ một đô la tiền túi). Toàn là lãi, không rủi ro. Đó mới là cuộc chơi chúng ta muốn tham gia.
 
 Hãy cùng nhìn kỹ hơn vào Mô hình Bánh Cưới.
 
 ### **Chương 22: Mô Hình Lợi Nhuận Phòng Gym Bánh Cưới (The Wedding Cake Gym Profit Model)**
 
-Tôi xin thú nhận ngay: mô hình mà tôi chuẩn bị mổ xẻ cho bạn đây còn đỉnh hơn và hiệu quả hơn bất kỳ mô hình nào tôi từng dùng ở cả sáu phòng gym của mình trước đây. Lý do là vì những phòng gym cũ của tôi chỉ mang "phiên bản 1.0". Chúng vận hành ổn, nhưng vẫn còn quá nhiều điểm cần cải tiến.
+Tôi xin thú nhận ngay: mô hình mà tôi chuẩn bị mổ xẻ cho bạn đây còn đỉnh hơn và hiệu quả hơn bất kỳ mô hình nào tôi từng dùng ở cả sáu phòng gym của mình trước đây. Lý do là vì những phòng gym cũ của tôi chỉ mang “phiên bản 1.0”. Chúng vận hành ổn, nhưng vẫn còn quá nhiều điểm cần cải tiến.
 
 Mô hình tôi sắp vạch ra cho bạn dưới đây là thành quả của quá trình liên tục lặp đi lặp lại và tinh chỉnh, đúc rút từ hàng ngàn giờ gọi điện, phỏng vấn và thảo luận bàn tròn với những chủ phòng gym cùng các chuyên gia xuất sắc nhất của chúng tôi. Mục đích duy nhất: chạm đến **bản chất thực sự của những gì đang mang lại hiệu quả**.
 
 Điều tuyệt vời (nhưng cũng đáng tiếc) là chúng tôi vẫn đang tiếp tục hoàn thiện mô hình này, đồng nghĩa với việc nó đã được nâng cấp đáng kể kể từ khi tôi viết cuốn sách này. Đây là phần khó viết nhất đối với tôi, bởi vì trong suốt sáu tháng hoàn thiện cuốn sách, mô hình này đã không ngừng tiến hóa và tối ưu. Tuy nhiên, những gì bạn đang cầm trên tay lúc này đã vượt trội hơn 99% các phòng gym ngoài kia đang vận hành, thế nên nó vẫn sẽ mở ra cho bạn một khoảng không gian tăng trưởng khổng lồ. Vì vậy, nếu điều này làm bạn thấy phấn khích, hãy chờ đến khi bạn tận mắt chứng kiến những gì chúng tôi đang làm ngay lúc này, theo thời gian thực.
 
-Để bạn dễ hình dung, phòng gym top đầu trong chương trình của chúng tôi đang trên đà cán mốc doanh thu 1,8 triệu đô-la trong năm 2018 chỉ từ một cơ sở duy nhất. (Dù rằng khi bạn đọc những dòng này, rất có thể chúng tôi đã cải tiến mô hình đó lên một tầm cao mới rồi).
+Để bạn dễ hình dung, phòng gym top đầu trong chương trình của chúng tôi đang trên đà cán mốc doanh thu 1.8 triệu đô la trong năm 2018 chỉ từ một cơ sở duy nhất. (Dù rằng khi bạn đọc những dòng này, rất có thể chúng tôi đã cải tiến mô hình đó lên một tầm cao mới rồi).
 
 Quy trình chúng tôi dùng để đổi mới rất đơn giản:
 
@@ -4911,21 +4926,21 @@ Quy trình chúng tôi dùng để đổi mới rất đơn giản:
 
 Cứ như vậy, tất cả mọi người đều thích nghi, triển khai và tăng trưởng với tốc độ chóng mặt.
 
-ĐÓ là cách chúng tôi duy trì vị thế dẫn trước và tiếp tục mang lại giá trị cho những chủ phòng gym xuất sắc nhất của mình. Chúng tôi bán cho họ những hệ thống đã được chứng minh là chạy tốt, để họ chỉ việc "cắm vào là chạy" (plug and play) mà không phải gánh chịu chi phí của thất bại hay lãng phí thời gian, công sức. Đó cũng là lý do vì sao rất nhiều người leo lên nấc thang lợi nhuận nhanh đến vậy. Khi bạn có trong tay thông tin đúng đắn, bạn sẽ chẳng mất nhiều thời gian để tạo ra những bước ngoặt khổng lồ.
+ĐÓ là cách chúng tôi duy trì vị thế dẫn trước và tiếp tục mang lại giá trị cho những chủ phòng gym xuất sắc nhất của mình. Chúng tôi bán cho họ những hệ thống đã được chứng minh là chạy tốt, để họ chỉ việc “cắm vào là chạy” (plug and play) mà không phải gánh chịu chi phí của thất bại hay lãng phí thời gian, công sức. Đó cũng là lý do vì sao rất nhiều người leo lên nấc thang lợi nhuận nhanh đến vậy. Khi bạn có trong tay thông tin đúng đắn, bạn sẽ chẳng mất nhiều thời gian để tạo ra những bước ngoặt khổng lồ.
 
-Chúng tôi chi hơn 100,000 đô-la mỗi tháng chỉ để thử nghiệm các chiến lược cho khách hàng của mình. (Và chắc chắn con số đó còn cao hơn nữa vào thời điểm bạn đọc cuốn sách này). Đó là cách chúng tôi chắc chắn rằng phương pháp của mình luôn hiệu quả… ngay lúc này… ở thời điểm hiện tại.
+Chúng tôi chi hơn 100,000 đô la mỗi tháng chỉ để thử nghiệm các chiến lược cho khách hàng của mình. (Và chắc chắn con số đó còn cao hơn nữa vào thời điểm bạn đọc cuốn sách này). Đó là cách chúng tôi chắc chắn rằng phương pháp của mình luôn hiệu quả… ngay lúc này… ở thời điểm hiện tại.
 
-Một lưu ý nhỏ bên lề: đây chính là lý do vì sao thông tin là thứ giá trị nhất trên thế giới. Bởi vì nó mua cho bạn THỜI GIAN. Thông tin càng chất lượng, bạn triển khai càng nhanh, thấy kết quả càng sớm và có thể "nhảy cóc" qua cả chặng đường mò mẫm cũ. Đó là cách chúng tôi giúp một phòng gym từ chỗ chật vật kiếm được vài trăm ngàn đô-la mỗi năm vươn lên mốc trên một triệu đô chỉ trong vòng sáu tháng. Không phải chủ phòng gym bỗng dưng mọc ra đôi cánh thần kỳ, mà đơn giản là họ đã nắm bắt được một bộ kỹ năng mới dựa trên những thông tin ưu việt hơn.
+Một lưu ý nhỏ bên lề: đây chính là lý do vì sao thông tin là thứ giá trị nhất trên thế giới. Bởi vì nó mua cho bạn THỜI GIAN. Thông tin càng chất lượng, bạn triển khai càng nhanh, thấy kết quả càng sớm và có thể “nhảy cóc” qua cả chặng đường mò mẫm cũ. Đó là cách chúng tôi giúp một phòng gym từ chỗ chật vật kiếm được vài trăm ngàn đô la mỗi năm vươn lên mốc trên một triệu đô chỉ trong vòng sáu tháng. Không phải chủ phòng gym bỗng dưng mọc ra đôi cánh thần kỳ, mà đơn giản là họ đã nắm bắt được một bộ kỹ năng mới dựa trên những thông tin ưu việt hơn.
 
 Các chủ phòng gym sở hữu đạo đức nghề nghiệp và tinh thần cày cuốc đáng nể hơn bất kỳ nhóm đối tượng nào tôi từng gặp. Làm việc 12 tiếng một ngày là chuyện cơm bữa. Thế nên, nếu phòng gym của bạn vẫn dậm chân tại chỗ, không phải vì bạn cần làm việc chăm chỉ hơn — mà là bạn cần áp dụng sự chăm chỉ đó vào một mô hình tốt hơn. Khi bạn làm được điều đó, phép màu sẽ xuất hiện.
 
 #### **Mô hình Bánh Cưới (The Wedding Cake Model)**
 
-Vậy bạn đã sẵn sàng đào sâu vào những phần "ngon nghẻ" nhất chưa?
+Vậy bạn đã sẵn sàng đào sâu vào những phần “ngon nghẻ” nhất chưa?
 
 Chính xác thì Mô hình Lợi nhuận Phòng gym Bánh Cưới (Wedding Cake Gym Profit Model) là gì? Và tại sao nó lại giúp vô số chủ phòng gym bình thường trở nên giàu có mà không cần mở thêm cơ sở hay bán mạng làm việc suốt ngày đêm?
 
-Hãy "bóc trứng thấy lòng" luôn nhé: tại sao mô hình này lại được gọi là chiếc bánh?
+Hãy “bóc trứng thấy lòng” luôn nhé: tại sao mô hình này lại được gọi là chiếc bánh?
 
 Chà, phần lớn là vì tôi thấy bức ảnh mình tự vẽ trông khá đẹp, với lại lúc đó tôi đang ăn kiêng khi tổng hợp mọi thứ lại với nhau.
 
@@ -4944,7 +4959,7 @@ Bất kỳ chiếc bánh ngon nào cũng phải có đủ cả hai thứ này. (
 
 #### **Lớp kem phủ (Icing)**
 
-Lớp kem phủ đại diện cho dòng tiền mặt ở giai đoạn đầu (front-end cash flow) từ những khách hàng mới. Điều này giúp bạn có được khách hàng một cách có lãi, đồng thời cung cấp nguồn lực tài chính để mang lại cho họ những trải nghiệm tuyệt vời. Nó cũng cho phép bạn tự do chi trả cho bất kỳ nền tảng truyền thông nào bạn muốn, bởi vì bạn có thể "mua sự chú ý" (buy eyeballs) bằng chính dòng tiền mà khách hàng mang lại. Đây là cách giúp bạn không bao giờ phải lo đói vốn nữa.
+Lớp kem phủ đại diện cho dòng tiền mặt ở giai đoạn đầu (front-end cash flow) từ những khách hàng mới. Điều này giúp bạn có được khách hàng một cách có lãi, đồng thời cung cấp nguồn lực tài chính để mang lại cho họ những trải nghiệm tuyệt vời. Nó cũng cho phép bạn tự do chi trả cho bất kỳ nền tảng truyền thông nào bạn muốn, bởi vì bạn có thể “mua sự chú ý” (buy eyeballs) bằng chính dòng tiền mà khách hàng mang lại. Đây là cách giúp bạn không bao giờ phải lo đói vốn nữa.
 
 Về mặt cảm xúc, bạn sẽ cảm thấy mình thực sự được trả công xứng đáng cho một dịch vụ. Thế nên, ngay cả khi ai đó không chuyển đổi thành hội viên dài hạn (EFT - Electronic Funds Transfer), bạn vẫn có lãi từ tương tác đó chứ không bị xem thời gian và dịch vụ bỏ ra là một khoản lỗ.
 
@@ -4956,7 +4971,7 @@ Vì vậy, bạn không thể làm ra một chiếc bánh chỉ toàn kem phủ,
 
 Cốt bánh đại diện cho dòng tiền định kỳ (recurring cash flow) từ những khách hàng cũ đang thăng hạng và tiếp tục chi tiêu. Đây chính là doanh thu từ hội viên dài hạn (EFT) của bạn. Nó là xương sống và là trụ cột vững chắc cho sự ổn định của doanh nghiệp. Bởi vì khi ngày nắng gắt đến và lớp kem phủ tan chảy mỏng tang (điều chắc chắn sẽ xảy ra), bạn sẽ rất cần một tập khách hàng quen thuộc đóng phí đều đặn để vượt qua giông bão.
 
-Do đó, bạn cần cả hai nguyên liệu này. Ở mọi cấp độ, kem phủ và cốt bánh (tiền mặt ban đầu và doanh thu định kỳ) kết hợp bổ trợ cho nhau để tạo nên một mô hình kinh doanh vô cùng "ngon miệng" (nếu tôi được phép tự hào thốt lên như vậy).
+Do đó, bạn cần cả hai nguyên liệu này. Ở mọi cấp độ, kem phủ và cốt bánh (tiền mặt ban đầu và doanh thu định kỳ) kết hợp bổ trợ cho nhau để tạo nên một mô hình kinh doanh vô cùng “ngon miệng” (nếu tôi được phép tự hào thốt lên như vậy).
 
 Hiểu được hai cốt lõi này chính là ranh giới phân định giữa phần lớn các phòng gym của chúng tôi với những nơi đang chật vật ngoài kia. Bạn phải nắm vững cả hai mặt trận thì mới mong sở hữu một microgym (phòng gym quy mô nhỏ) bùng nổ thực sự.
 
@@ -4974,11 +4989,11 @@ Bạn nên triển khai các hình thức theo đúng thứ tự sau: tập luy�
 
 Đây là bộ ba chiến lược cốt lõi (trifecta) mà tôi tin rằng mọi phòng gym đều nên áp dụng.
 
-Trong phần này, tôi sẽ chia sẻ cách chúng ta đóng gói và bán từng sản phẩm này để tạo ra cả "lớp kem" (dòng tiền mặt ban đầu - front-end cash flow) lẫn "phần cốt bánh" (dòng tiền định kỳ - recurring cash flow).
+Trong phần này, tôi sẽ chia sẻ cách chúng ta đóng gói và bán từng sản phẩm này để tạo ra cả “lớp kem” (dòng tiền mặt ban đầu - front-end cash flow) lẫn “phần cốt bánh” (dòng tiền định kỳ - recurring cash flow).
 
-Sau đó, tôi sẽ bóc tách một khái niệm gọi là "chiến dịch nội bộ" (internal plays) – một trong những bí mật lớn nhất đằng sau thành công của chúng tôi. Trong phiên bản trước của Mô hình Bánh cưới (Wedding Cake Model), tôi từng xem đây là tầng thứ tư, nhưng thực chất nó là một nguồn traffic (nguồn khách truy cập/tiềm năng) nuôi sống tất cả các tầng còn lại. Thế nên, giờ tôi gọi nó là "những hạt kim tuyến rắc bánh" (sprinkles). Dù bạn có nhìn nhận thế nào đi nữa, nó vẫn cực kỳ quan trọng và chi phối toàn bộ mô hình. Đừng có bỏ qua chương đó nhé.
+Sau đó, tôi sẽ bóc tách một khái niệm gọi là “chiến dịch nội bộ” (internal plays) – một trong những bí mật lớn nhất đằng sau thành công của chúng tôi. Trong phiên bản trước của Mô hình Bánh cưới (Wedding Cake Model), tôi từng xem đây là tầng thứ tư, nhưng thực chất nó là một nguồn traffic (nguồn khách truy cập/tiềm năng) nuôi sống tất cả các tầng còn lại. Thế nên, giờ tôi gọi nó là “những hạt kim tuyến rắc bánh” (sprinkles). Dù bạn có nhìn nhận thế nào đi nữa, nó vẫn cực kỳ quan trọng và chi phối toàn bộ mô hình. Đừng có bỏ qua chương đó nhé.
 
-Tiếp theo, tôi sẽ vạch ra các trung tâm lợi nhuận dễ hái ra tiền khác mà bạn có thể tận dụng, cùng những việc bạn có thể làm để mang lại nhiều giá trị hơn cho khách hàng lẫn nhân viên của mình. Những điều này mang lại cho đội ngũ của bạn những quyền lợi phi vật chất nhưng giá trị thì cứ cộng dồn theo thời gian. Về bản chất, đây đều là những tầng "tiền chùa" (free money) mà bạn nên triển khai ngay khi có đủ nguồn lực và thời gian (bandwidth).
+Tiếp theo, tôi sẽ vạch ra các trung tâm lợi nhuận dễ hái ra tiền khác mà bạn có thể tận dụng, cùng những việc bạn có thể làm để mang lại nhiều giá trị hơn cho khách hàng lẫn nhân viên của mình. Những điều này mang lại cho đội ngũ của bạn những quyền lợi phi vật chất nhưng giá trị thì cứ cộng dồn theo thời gian. Về bản chất, đây đều là những tầng “tiền chùa” (free money) mà bạn nên triển khai ngay khi có đủ nguồn lực và thời gian (bandwidth).
 
 Tôi có thể hứa với bạn rằng, một khi bạn tận mắt chứng kiến mọi cách thức chúng tôi kiếm tiền từ phòng gym, và cách chúng tôi vận hành nó với mức độ phức tạp tăng dần cho doanh nghiệp, bạn sẽ mê mẩn chúng cho mà xem… mê tơi luôn ấy chứ.
 
@@ -4986,7 +5001,7 @@ Tôi có thể hứa với bạn rằng, một khi bạn tận mắt chứng ki�
 
 Hình ảnh phía trên cung cấp cho bạn cái nhìn tổng quan về từng tầng của chiếc bánh. Nhưng tôi muốn bổ sung thêm các con số cụ thể để cho bạn thấy những gì hoàn toàn khả thi.
 
-Lưu ý rằng, đây là các con số trung bình từ một cơ sở không do chủ trực tiếp vận hành, nghĩa là rất nhiều trong số chúng đã bị ĐÁNH LÊN GẤP BA HOẶC HƠN THẾ NỮA bởi các "Gym Lord" (Bố già phòng gym) trong hệ thống của chúng tôi. Và tôi cá là bạn cũng có thể phá đảo những con số này.
+Lưu ý rằng, đây là các con số trung bình từ một cơ sở không do chủ trực tiếp vận hành, nghĩa là rất nhiều trong số chúng đã bị ĐÁNH LÊN GẤP BA HOẶC HƠN THẾ NỮA bởi các “Gym Lord” (Bố già phòng gym) trong hệ thống của chúng tôi. Và tôi cá là bạn cũng có thể phá đảo những con số này.
 
 Đây là những cột mốc hoàn toàn trong tầm tay mà bạn có thể đạt được chỉ bằng cách để những con người bình thường thực hiện các quy trình kinh doanh bình thường, tẻ nhạt. Còn nếu bạn đang sở hữu một đội ngũ toàn những ngôi sao (rock stars), kết quả bạn đạt được sẽ còn khủng hơn thế nữa.
 
@@ -5010,45 +5025,45 @@ Tất cả những điều này để nói lên rằng: tôi đang cố tình s�
 
 #### **Tầng số #1: Nhóm Lớn (Large Group)**
 
-ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu (Front-End Revenue Layer): 30 x \$500 = \$15,000/tháng 
+ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu (Front-End Revenue Layer): 30 x $500 = $15,000/tháng 
 
 CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ (Recurring Revenue Layer)
 
-30 khách hàng mới x 0,65 (tỷ lệ chuyển đổi sang định kỳ) / 0,08 (tỷ lệ rời bỏ) = 243
+30 khách hàng mới x 0.65 (tỷ lệ chuyển đổi sang định kỳ) / 0.08 (tỷ lệ rời bỏ) = 243
 
-243 khách hàng định kỳ x \$167 = \$40,581/tháng
+243 khách hàng định kỳ x $167 = $40,581/tháng
 
-#### **TỔNG CHO TẦNG SỐ #1 = \$55,581**
+#### **TỔNG CHO TẦNG SỐ #1 = $55,581**
 
 #### **Tầng số #2: Tập Bán Riêng Tư (Semi-Privates)**
 
-ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu: 4 x \$2,500 = \$10,000/tháng
+ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu: 4 x $2,500 = $10,000/tháng
 
 CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ
 
-4 khách hàng mới x 0,65 (tỷ lệ chuyển đổi) / 0,08 = 32 khách hàng định kỳ
+4 khách hàng mới x 0.65 (tỷ lệ chuyển đổi) / 0.08 = 32 khách hàng định kỳ
 
-32 x \$550/tháng = \$17,600/tháng
+32 x $550/tháng = $17,600/tháng
 
-#### **TỔNG CHO TẦNG SỐ #2 = \$27,600**
+#### **TỔNG CHO TẦNG SỐ #2 = $27,600**
 
 #### **Tầng số #3: Thực Phẩm Bổ Sung (Supplements)**
 
 ICING (KEM PHỦ): Tầng Doanh Thu Ban Đầu
 
-34 (30 nhóm lớn + 4 nhóm nhỏ) x 0,85 (tỷ lệ mua hàng - take rate) = 29 người mua
+34 (30 nhóm lớn + 4 nhóm nhỏ) x 0.85 (tỷ lệ mua hàng - take rate) = 29 người mua
 
-29 người mua x \$200 (giá vé trung bình - average ticket price) = \$5,800
+29 người mua x $200 (giá vé trung bình - average ticket price) = $5,800
 
 Không có bước chuyển đổi nào ở đây cả, nên toàn bộ số này sẽ đổ thẳng vào doanh thu định kỳ. Khoản này sẽ không được cộng dồn vào tổng doanh thu của tầng, vì doanh thu định kỳ đã gộp luôn lần bán đầu tiên này trong công thức dưới đây, nhưng tôi nghĩ sẽ hữu ích nếu bạn thấy cách mình kiếm tiền ngay lập tức từ chi phí khách hàng tự tài trợ (acquisition).
 
 CAKE (CỐT BÁNH): Tầng Doanh Thu Định Kỳ
 
-29 lượt đăng ký mới / 0,23 (tỷ lệ rời bỏ) = 126 khách hàng mua thực phẩm bổ sung định kỳ mỗi tháng
+29 lượt đăng ký mới / 0.23 (tỷ lệ rời bỏ) = 126 khách hàng mua thực phẩm bổ sung định kỳ mỗi tháng
 
-126 x \$200 = \$25,200
+126 x $200 = $25,200
 
-#### **TỔNG CHO TẦNG SỐ #3 = \$25,200**
+#### **TỔNG CHO TẦNG SỐ #3 = $25,200**
 
 Tổng Doanh Thu Cho Mô Hình Bánh Cưới (chỉ tính 3 tầng đầu, chưa gồm hạt kim tuyến) = **$108,381/tháng**
 
@@ -5056,21 +5071,17 @@ Tôi chỉ đang mong bạn hãy đặt trọn niềm tin vào tôi. Và hy vọ
 
 Vậy thì, hãy bắt đầu từ phần đế của chiếc bánh: chương trình tập luyện nhóm lớn.
 
-#### **Chương 23**
-
-#### **Tầng 1:**
-
-#### **Tập Luyện Nhóm Lớn (Large-Group Training)**
+### **Chương 23: Tầng 1 — Tập Luyện Nhóm Lớn (Large-Group Training)**
 
 Tầng đế của chiếc bánh cưới đại diện cho các lớp tập luyện nhóm lớn của bạn. Ở một số cơ sở, con số này là hơn 40 người mỗi buổi; ở những nơi khác thì chỉ có 20. Dù thế nào đi nữa, đây vẫn là nhóm có quy mô lớn hơn trong hai nhóm hình thức tập luyện của bạn.
 
 #### **Kem Phủ Nhóm Lớn: Tiền Mặt Ban Đầu (Front-End Cash)**
 
-Hãy nhớ rằng, lớp kem phủ chính là tiền mặt ban đầu, có nghĩa là bạn cần phải bán thứ gì đó ở đây với mức giá cao (high-ticket). Thành thật mà nói, tôi không cho mức giá \$400–$1,000 là cao (high-ticket), nhưng phần lớn các chủ phòng gym mà chúng tôi trò chuyện hồi đầu đều nghĩ thế.
+Hãy nhớ rằng, lớp kem phủ chính là tiền mặt ban đầu, có nghĩa là bạn cần phải bán thứ gì đó ở đây với mức giá cao (high-ticket). Thành thật mà nói, tôi không cho mức giá $400–$1,000 là cao (high-ticket), nhưng phần lớn các chủ phòng gym mà chúng tôi trò chuyện hồi đầu đều nghĩ thế.
 
 Đây chính là chương trình phễu có thời hạn ở giai đoạn đầu mà bạn sẽ chào bán để thu hút khách hàng từ các chiến dịch marketing của mình. (Đó chính là lời đề nghị không thể chối từ - irresistible offer mà bạn đã học ở phần đầu cuốn sách). Nói cách khác, đó là thử thách 42 ngày, 6 tuần, hay 28 ngày, hoặc bất cứ thứ gì bạn tự tay thiết kế để dụ người ta bước chân đến phòng gym của bạn.
 
-Nó cũng đóng vai trò là chương trình "tẩy não/nhập môn" (indoctrination) – một chiến dịch khiến họ phải đổ đứ đừ bạn. Thế nên, ngay cả khi ai đó bước vào phòng gym thông qua lời giới thiệu (referral), bạn vẫn nên đưa họ trải qua chương trình có thời hạn này trước tiên. Lý do là vì:
+Nó cũng đóng vai trò là chương trình “tẩy não/nhập môn” (indoctrination) – một chiến dịch khiến họ phải đổ đứ đừ bạn. Thế nên, ngay cả khi ai đó bước vào phòng gym thông qua lời giới thiệu (referral), bạn vẫn nên đưa họ trải qua chương trình có thời hạn này trước tiên. Lý do là vì:
 
 - Một khi các hệ thống đã đi vào quỹ đạo, nó sẽ chạy hoàn toàn tự động.
 
@@ -5080,41 +5091,37 @@ Nó cũng đóng vai trò là chương trình "tẩy não/nhập môn" (indoctri
 
 Các con số trông sẽ ra sao?
 
-Cơ sở trung bình mà chúng tôi đồng hành chốt được khoảng 30–40 khách hàng kiểu này mỗi tháng, tức là khoảng 7–10 người mỗi tuần. Đây có vẻ là một con số rất bền vững cho hầu hết mọi người, không làm quá tải đội ngũ nhân sự hay lượng khách hàng hiện tại của bạn. Nếu bạn đang nhẩm tính ở nhà, thì đó là khoảng \$15,000 đến \$20,000/tháng doanh thu ban đầu đấy, và chúng ta mới chỉ bắt đầu thôi nhé.
+Cơ sở trung bình mà chúng tôi đồng hành chốt được khoảng 30–40 khách hàng kiểu này mỗi tháng, tức là khoảng 7–10 người mỗi tuần. Đây có vẻ là một con số rất bền vững cho hầu hết mọi người, không làm quá tải đội ngũ nhân sự hay lượng khách hàng hiện tại của bạn. Nếu bạn đang nhẩm tính ở nhà, thì đó là khoảng $15,000 đến $20,000/tháng doanh thu ban đầu đấy, và chúng ta mới chỉ bắt đầu thôi nhé.
 
-Dưới đây là bản dịch tiếng Việt theo đúng chuẩn văn phong thực chiến, năng lượng và giữ nguyên các thuật ngữ chuyên ngành từ chương sách của Alex Hormozi:
-
-***
-
-Đúng là một số chủ phòng gym kiểu "săn sale" của chúng tôi có thể chốt được 200 hội viên chỉ trong vỏn vẹn 3 tuần với giá 600 đô, rồi hào hứng khoe với tất cả mọi người. Nhưng phần lớn mọi người sẽ bị quá tải trước lượng khách khủng đó, ngay cả khi họ đã chốt sales thành công. Và những ai chạm được mốc đó thường cuối cùng lại phải thu hẹp quy mô cho đến khi họ tối ưu hóa được khâu vận hành dịch vụ (hệ thống kiểu "thủng lỗ chỗ"). Đã có vô số phòng gym thoát khỏi cảnh khốn đốn, tạo ra một nguồn tiền mặt khổng lồ chảy vào tài khoản, và kịp lấy lại hơi thở để hoàn thiện phần hệ thống còn lại nhờ áp dụng mô hình Front-end High-ticket (sản phẩm phễu giá trị cao) này.
+Đúng là một số chủ phòng gym kiểu “săn sale” của chúng tôi có thể chốt được 200 hội viên chỉ trong vỏn vẹn 3 tuần với giá 600 đô, rồi hào hứng khoe với tất cả mọi người. Nhưng phần lớn mọi người sẽ bị quá tải trước lượng khách khủng đó, ngay cả khi họ đã chốt sales thành công. Và những ai chạm được mốc đó thường cuối cùng lại phải thu hẹp quy mô cho đến khi họ tối ưu hóa được khâu vận hành dịch vụ (hệ thống kiểu “thủng lỗ chỗ”). Đã có vô số phòng gym thoát khỏi cảnh khốn đốn, tạo ra một nguồn tiền mặt khổng lồ chảy vào tài khoản, và kịp lấy lại hơi thở để hoàn thiện phần hệ thống còn lại nhờ áp dụng mô hình Front-end High-ticket (sản phẩm phễu giá trị cao) này.
 
 Trên thực tế, đây là bức ảnh mà Robyn Thrasher đã gửi cho tôi. Cô ấy đã trả được 28,000 đô tiền nhà nợ đọng chỉ trong vòng ba tuần nhờ áp dụng những phương pháp này.
 
 Tóm lại là như vậy. Rất đơn giản. Phần kem phủ chính là chương trình mà bạn đem đi quảng cáo. Tại thời điểm viết cuốn sách này, **Irresistible Offer** (Gói ưu đãi cốt lõi) có tỷ lệ chuyển đổi cao nhất của chúng tôi là Thử thách 6 tuần (6-Week Challenge). Tại sao ư? Ai mà biết được!
 
-Lý thuyết của tôi là Thử thách 6 tuần (42 ngày) vừa đủ dài để mọi người tin rằng một kết quả hoặc sự thay đổi đáng kể có thể xảy ra, nhưng lại vừa đủ ngắn để họ nghĩ rằng mình thực sự làm được. Chúng tôi đã đốt thẳng tay cả triệu đô tiền mặt để chạy thử nghiệm các gói ưu đãi, và không bàn cãi gì nữa, đây chính là "vua". Thế nên chúng tôi cứ thế mà làm thôi. Khi nào nó hết "hot", chắc chắn sẽ có một gói ưu đãi khác và một nền tảng khác để quảng cáo. Đừng có mà lo lắng. Và một khi bạn đã sở hữu một hệ thống **Acquisition** (Thu hút khách hàng) siêu lợi nhuận, thì việc mua **Traffic** (Lưu lượng truy cập) chỉ là chuyện nhỏ, nhờ vào mô hình **Client-Financed Acquisition** (Thu hút khách hàng tài trợ bởi chính doanh thu từ khách).
+Lý thuyết của tôi là Thử thách 6 tuần (42 ngày) vừa đủ dài để mọi người tin rằng một kết quả hoặc sự thay đổi đáng kể có thể xảy ra, nhưng lại vừa đủ ngắn để họ nghĩ rằng mình thực sự làm được. Chúng tôi đã đốt thẳng tay cả triệu đô tiền mặt để chạy thử nghiệm các gói ưu đãi, và không bàn cãi gì nữa, đây chính là “vua”. Thế nên chúng tôi cứ thế mà làm thôi. Khi nào nó hết “hot”, chắc chắn sẽ có một gói ưu đãi khác và một nền tảng khác để quảng cáo. Đừng có mà lo lắng. Và một khi bạn đã sở hữu một hệ thống **Acquisition** (Thu hút khách hàng) siêu lợi nhuận, thì việc mua **Traffic** (Lưu lượng truy cập) chỉ là chuyện nhỏ, nhờ vào mô hình **Client-Financed Acquisition** (Thu hút khách hàng tài trợ bởi chính doanh thu từ khách).
 
 Nhưng giờ chúng ta đã có phần kem phủ ngon lành, thế còn phần cốt bánh bên trong thì sao?
 
 #### **Bản chất của nhóm khách hàng lớn: Gói EFT** 
 
-Nhà marketing đại tài Frank Kern từng nói: *"Số tiền bạn kiếm được tỷ lệ thuận với lượng thiện cảm (goodwill) mà bạn tích lũy được trên thị trường nhân với số lượng lời đề nghị (offer) mà bạn đưa ra."* Nhưng việc liên tục đưa ra **Offer** lại có xu hướng làm giảm đi lượng thiện cảm đó, đồng nghĩa với việc bạn thực sự phải LÀM THẬT TỐT khâu này. Suy cho cùng, đó mới là điều quan trọng nhất.
+Nhà marketing đại tài Frank Kern từng nói: *“Số tiền bạn kiếm được tỷ lệ thuận với lượng thiện cảm (goodwill) mà bạn tích lũy được trên thị trường nhân với số lượng lời đề nghị (offer) mà bạn đưa ra.”* Nhưng việc liên tục đưa ra **Offer** lại có xu hướng làm giảm đi lượng thiện cảm đó, đồng nghĩa với việc bạn thực sự phải LÀM THẬT TỐT khâu này. Suy cho cùng, đó mới là điều quan trọng nhất.
 
-Vậy làm thế nào để "nướng" ra chiếc bánh ngon lành này? Làm thế nào để bán được gói thành viên định kỳ **EFT** (Electronic Funds Transfer - Trừ tiền tự động)? Chúng ta sẽ thực hiện BA lần chốt sales trong suốt sáu tuần đầu tiên của một hội viên.
+Vậy làm thế nào để “nướng” ra chiếc bánh ngon lành này? Làm thế nào để bán được gói thành viên định kỳ **EFT** (Electronic Funds Transfer - Trừ tiền tự động)? Chúng ta sẽ thực hiện BA lần chốt sales trong suốt sáu tuần đầu tiên của một hội viên.
 
 Hả… gì cơ? Chuẩn đấy, ba lần.
 
-#### **Lần chốt sales đầu tiên: Chiêu bài "Đòn bẩy" (Bribe)** 
+#### **Lần chốt sales đầu tiên: Chiêu bài “Đòn bẩy” (Bribe)** 
 
 Cách này nhắm thẳng vào nhóm khách hàng phản ứng cực kỳ nhanh nhạy. Một số người vừa bước chân vào phòng gym là mê mẩn ngay lập tức và nói chuyện cứ như thể họ sẽ cắm rễ ở đây cho đến cuối đời. Bạn có thể chốt họ ngay từ cơ hội đầu tiên này.
 
-Chúng ta dùng một món quà dụ. Cụ thể là chúng ta đặt giá niêm yết cho gói ưu đãi ở mức khá cao, khoảng 599 đô, rồi nói rằng: *"Đây là gói tập. Rất nhiều người đã tham gia và cực kỳ mê nó. Nhưng nếu bạn muốn, chúng tôi sẽ tặng bạn toàn bộ chương trình này MIỄN PHÍ nếu bạn đăng ký làm hội viên ngay hôm nay."* Lúc đó, chúng ta sẽ bắt họ trả trước tiền cho 6 tuần đầu tiên hoặc bất kỳ khoảng thời gian nào mà chúng ta bán, nhưng đồng thời cài đặt luôn chế độ thanh toán định kỳ cho các kỳ tiếp theo.
+Chúng ta dùng một món quà dụ. Cụ thể là chúng ta đặt giá niêm yết cho gói ưu đãi ở mức khá cao, khoảng 599 đô, rồi nói rằng: *“Đây là gói tập. Rất nhiều người đã tham gia và cực kỳ mê nó. Nhưng nếu bạn muốn, chúng tôi sẽ tặng bạn toàn bộ chương trình này MIỄN PHÍ nếu bạn đăng ký làm hội viên ngay hôm nay.”* Lúc đó, chúng ta sẽ bắt họ trả trước tiền cho 6 tuần đầu tiên hoặc bất kỳ khoảng thời gian nào mà chúng ta bán, nhưng đồng thời cài đặt luôn chế độ thanh toán định kỳ cho các kỳ tiếp theo.
 
-Thế nên, nếu ai đó nói: *"Ừ được chứ, tôi lấy gói đó,"* thì bạn sẽ bắt họ trả 49 đô/tuần trong 6 tuần (tổng cộng 294 đô) ngay lập tức và thiết lập khoản thanh toán tiếp theo vào 6 tuần sau đó. Khi đó, họ đã có bước chuyển dịch tâm lý từ một khách hàng mua sản phẩm phễu (**Front-end**) trở thành một hội viên chính thức. Về mặt tâm lý, điều này cực kỳ quan trọng.
+Thế nên, nếu ai đó nói: *“Ừ được chứ, tôi lấy gói đó,”* thì bạn sẽ bắt họ trả 49 đô/tuần trong 6 tuần (tổng cộng 294 đô) ngay lập tức và thiết lập khoản thanh toán tiếp theo vào 6 tuần sau đó. Khi đó, họ đã có bước chuyển dịch tâm lý từ một khách hàng mua sản phẩm phễu (**Front-end**) trở thành một hội viên chính thức. Về mặt tâm lý, điều này cực kỳ quan trọng.
 
 **Mẹo chuyên gia:** Nếu bạn thực sự muốn tất tay với gói ưu đãi này — điều mà tôi đặc biệt khuyến nghị nếu bạn biết chắc **LTV** (Giá trị vòng đời khách hàng) của gói EFT lớn hơn 5 tháng — thì bạn nên đẩy mức giá mốc (**Price Anchor**) lên cao hơn nữa. Hãy chào bán chương trình phễu với giá 799 đô hoặc cao hơn. Điều này sẽ khiến lựa chọn gói thành viên trở nên hấp dẫn hơn nữa, và 90% khách hàng sẽ chọn nó. Cần lưu ý là vẫn có một số ít người chịu mua gói 799 đô. Đó là những khách hàng tuyệt vời, những người sẵn sàng MUA MỌI THỨ. Thế nên hãy để mắt tới họ nhé.
 
-Dù sao đi nữa, gói ưu đãi này thực sự là "hàng khủng". Nó dễ chốt sales hơn. Nó tạo ra thiện cảm (**goodwill**). Nó mang lại cảm giác như một món quà. Và nó làm được một điều tưởng chừng như bất khả thi — khiến những khách hàng mới ký hợp đồng hội viên ngay từ Ngày đầu tiên. 
+Dù sao đi nữa, gói ưu đãi này thực sự là “hàng khủng”. Nó dễ chốt sales hơn. Nó tạo ra thiện cảm (**goodwill**). Nó mang lại cảm giác như một món quà. Và nó làm được một điều tưởng chừng như bất khả thi — khiến những khách hàng mới ký hợp đồng hội viên ngay từ Ngày đầu tiên. 
 
 Bùm.
 
@@ -5122,27 +5129,27 @@ Bây giờ, nếu bạn đang cần thêm tiền mặt ngay lập tức vì đan
 
 ...và nhảy thẳng đến lần chốt sales EFT thứ 2. Đây là cách mà PHẦN LỚN các phòng gym mới bắt đầu của chúng tôi áp dụng, bởi vì họ cần dòng tiền bơm vào cho vô số lý do mà tôi đã nêu ra ở phần trước.
 
-#### **Lần chốt sales thứ hai: Chiêu bài "Buông bỏ hy vọng" (Abandon Hope Sale)** 
+#### **Lần chốt sales thứ hai: Chiêu bài “Buông bỏ hy vọng” (Abandon Hope Sale)** 
 
 Vậy nếu bạn là một trong số những người đang cần gấp tiền mặt (hoàn toàn hiểu được), bạn sẽ thu trước 500 hoặc 600 đô cho chương trình, và lần chốt sales này (Chiêu bài Buông bỏ hy vọng) sẽ là nỗ lực đầu tiên của bạn để chốt gói EFT định kỳ. Đây ĐÁNG LẼ phải là điểm chuyển đổi lớn nhất của bạn, nếu bạn đã chọn bỏ qua lần #1.
 
 Lần chốt sales này diễn ra vào Tuần thứ 3, hoặc vào thời điểm giữa của chương trình nếu bạn áp dụng khung thời gian khác. (Tại sao tôi lại gọi nó là Chiêu bài Buông bỏ hy vọng ư? Tôi từng dùng nó trong một buổi họp nhân viên như một trò đùa, và cái tên đó cứ thế ám ảnh mãi cho đến nay).
 
-Để bán được gói EFT, bạn đang cố gắng giúp khách hàng nhận ra rằng việc họ tự xây dựng hoặc duy trì các kết quả thể hình lâu dài chỉ trong vòng vỏn vẹn sáu tuần là điều BẤT KHẢ THI. Trớ trêu thay, bạn đang "bẻ lái", phủ nhận lại những gì mà bạn đã bán ở giai đoạn đầu (**front-end**).
+Để bán được gói EFT, bạn đang cố gắng giúp khách hàng nhận ra rằng việc họ tự xây dựng hoặc duy trì các kết quả thể hình lâu dài chỉ trong vòng vỏn vẹn sáu tuần là điều BẤT KHẢ THI. Trớ trêu thay, bạn đang “bẻ lái”, phủ nhận lại những gì mà bạn đã bán ở giai đoạn đầu (**front-end**).
 
 Cấu trúc cơ bản của buổi chốt sales này như sau: 
 
-1. Lên lịch hẹn giữa kỳ với khách hàng để trao đổi về tiến độ tập luyện của họ. Buổi này nên được đặt tên là "Cuộc họp giữa kỳ bắt buộc." (Tất nhiên, chẳng ai BẮT BUỘC phải làm gì cả, nhưng cái tên này chắc chắn giúp cải thiện tỷ lệ phản hồi). 
+1. Lên lịch hẹn giữa kỳ với khách hàng để trao đổi về tiến độ tập luyện của họ. Buổi này nên được đặt tên là “Cuộc họp giữa kỳ bắt buộc.” (Tất nhiên, chẳng ai BẮT BUỘC phải làm gì cả, nhưng cái tên này chắc chắn giúp cải thiện tỷ lệ phản hồi). 
 
 2. Khi đã gặp mặt, hãy chia sẻ các mẹo và hướng dẫn dinh dưỡng. Bạn PHẢI cung cấp GIÁ TRỊ. 
 
-3. Đưa ra sự khích lệ. Rất nhiều người cần sự công nhận rằng họ đang làm mọi thứ đúng hướng. Đôi khi, khách hàng đang LÀM RẤT TỐT nhưng họ chẳng biết có nên ăn mừng hay không cho đến khi bạn nói cho họ biết. Đôi khi con người ta cần được "cho phép" cảm thấy vui vẻ. Và bạn chính là người trao cho họ quyền đó. Không đùa đâu. Hãy đập tay chúc mừng họ với BẤT KỲ mức độ tiến bộ nào (giảm cân, năng lượng, lối sống, mặc vừa quần áo, hiệu suất tập luyện). Và hãy làm cho nó trở nên hoành tráng — bởi vì nó xứng đáng như vậy. Đó mới là bản chất của một huấn luyện viên giỏi. 
+3. Đưa ra sự khích lệ. Rất nhiều người cần sự công nhận rằng họ đang làm mọi thứ đúng hướng. Đôi khi, khách hàng đang LÀM RẤT TỐT nhưng họ chẳng biết có nên ăn mừng hay không cho đến khi bạn nói cho họ biết. Đôi khi con người ta cần được “cho phép” cảm thấy vui vẻ. Và bạn chính là người trao cho họ quyền đó. Không đùa đâu. Hãy đập tay chúc mừng họ với BẤT KỲ mức độ tiến bộ nào (giảm cân, năng lượng, lối sống, mặc vừa quần áo, hiệu suất tập luyện). Và hãy làm cho nó trở nên hoành tráng — bởi vì nó xứng đáng như vậy. Đó mới là bản chất của một huấn luyện viên giỏi. 
 
 4. Một lần nữa, khi họ đã ở trạng thái tâm lý cởi mở, hãy đặt lại những câu hỏi chốt sales lớn mà bạn từng hỏi họ ở giai đoạn đầu về: a) mục tiêu dài hạn, b) kết quả bền vững, và c) việc giảm cân vĩnh viễn. Việc đặt những câu hỏi này sẽ tái định khung toàn bộ cuộc trò chuyện sắp tới. 
 
-5. Giờ thì bạn chỉ việc tung ra một lời đề nghị không thể chối từ: *"Này, tôi nghĩ bạn rất phù hợp với chương trình chuyển đổi lâu dài của chúng tôi. Nếu tôi có thể giúp bạn tiết kiệm tiền bằng cách tiếp tục ở lại tập luyện, bạn có muốn nghe về nó không?"* Gần như ai cũng sẽ nói "Có" ở điểm này. 
+5. Giờ thì bạn chỉ việc tung ra một lời đề nghị không thể chối từ: *“Này, tôi nghĩ bạn rất phù hợp với chương trình chuyển đổi lâu dài của chúng tôi. Nếu tôi có thể giúp bạn tiết kiệm tiền bằng cách tiếp tục ở lại tập luyện, bạn có muốn nghe về nó không?”* Gần như ai cũng sẽ nói “Có” ở điểm này. 
 
-6. Khi họ rướn người chú ý lắng nghe, bạn giải thích gói ưu đãi: *"Nếu bạn đăng ký ngày hôm nay, tôi sẽ trừ toàn bộ số tiền bạn đã trả cho chương trình phễu này vào chi phí của gói hội viên một năm. Chưa hết, tôi sẽ để bạn hoàn thành nốt chương trình hiện tại — hoàn toàn miễn phí, không thu thêm một đồng nào. Tức là bạn được miễn phí 6 tuần đầu tiên, và được hưởng mức giá ưu đãi trọn đời nhờ việc ở lại."* 
+6. Khi họ rướn người chú ý lắng nghe, bạn giải thích gói ưu đãi: *“Nếu bạn đăng ký ngày hôm nay, tôi sẽ trừ toàn bộ số tiền bạn đã trả cho chương trình phễu này vào chi phí của gói hội viên một năm. Chưa hết, tôi sẽ để bạn hoàn thành nốt chương trình hiện tại — hoàn toàn miễn phí, không thu thêm một đồng nào. Tức là bạn được miễn phí 6 tuần đầu tiên, và được hưởng mức giá ưu đãi trọn đời nhờ việc ở lại.”* 
 
 7. Sau đó, bạn lấy giấy tờ ra, điền sẵn thông tin và đưa họ ký tên để chốt ngay mức giá ưu đãi trọn đời đó.
 
@@ -5150,25 +5157,25 @@ Cấu trúc cơ bản của buổi chốt sales này như sau:
 
 Dưới đây là một ví dụ:
 
-#### **Bài toán doanh số "Hết đường chối từ" (Abandon Hope Sales Math)**
+#### **Bài toán doanh số “Hết đường chối từ” (Abandon Hope Sales Math)**
 
 Thời điểm: Tuần thứ 3 / Chính giữa chặng đường của Thử thách 6 tuần (6-Week Challenge)
 
-Chi phí tham gia thử thách: \$600
+Chi phí tham gia thử thách: $600
 
 Ưu đãi: Miễn phí hoàn toàn 3 tuần còn lại nếu họ đăng ký hợp đồng EFT (trừ tiền tự động) kéo dài 12 tháng.
 
-Mức EFT mong muốn (số tiền thực tế bạn muốn họ phải trả): \$49/tuần, nhưng khi giải thích, bạn hãy quy đổi ra theo tháng vì khách hàng sẽ dễ hình dung hơn, vậy nên hãy nói là \$199/tháng.
+Mức EFT mong muốn (số tiền thực tế bạn muốn họ phải trả): $49/tuần, nhưng khi giải thích, bạn hãy quy đổi ra theo tháng vì khách hàng sẽ dễ hình dung hơn, vậy nên hãy nói là $199/tháng.
 
-Mức EFT niêm yết (đã thổi phồng): \$249/tháng
+Mức EFT niêm yết (đã thổi phồng): $249/tháng
 
 Dưới đây là kịch bản bạn có thể áp dụng:
 
-Nếu anh/chị đăng ký ngay hôm nay, tôi sẽ trực tiếp quy đổi khoản phí \$600 vừa rồi vào chương trình chuyển đổi vóc dáng kéo dài một năm của chúng ta. Chương trình này bao gồm toàn bộ những gì anh/chị đang nhận được hiện tại, nhưng với mức phí rẻ hơn. Nghe hợp lý chứ ạ? Thay vì phải trả mức giá thông thường là \$249/tháng, chúng ta sẽ giảm trực tiếp \$50/tháng, đưa mức phí xuống còn khoảng \$200 một tháng. Và vì bên em áp dụng chu kỳ thanh toán theo tuần, nên thực tế anh/chị sẽ chỉ phải trả \$49/tuần thôi. Như một món quà thứ hai dành tặng anh/chị, em sẽ giữ nguyên mức giá ưu đãi này trong suốt thời gian anh/chị đồng hành cùng chúng ta. Nhưng đây sẽ là cơ hội duy nhất anh/chị nhận được ưu đãi này. Mình dùng luôn chiếc thẻ đang lưu sẵn trên hệ thống nhé? Tuyệt vời. Anh/chị ký tên ở góc dưới này giúp em, viết tắt vào đây cạnh phần giá tiền và điều khoản, còn số thẻ em sẽ điền giúp anh/chị sau nhé.
+Nếu anh/chị đăng ký ngay hôm nay, tôi sẽ trực tiếp quy đổi khoản phí $600 vừa rồi vào chương trình chuyển đổi vóc dáng kéo dài một năm của chúng ta. Chương trình này bao gồm toàn bộ những gì anh/chị đang nhận được hiện tại, nhưng với mức phí rẻ hơn. Nghe hợp lý chứ ạ? Thay vì phải trả mức giá thông thường là $249/tháng, chúng ta sẽ giảm trực tiếp $50/tháng, đưa mức phí xuống còn khoảng $200 một tháng. Và vì bên em áp dụng chu kỳ thanh toán theo tuần, nên thực tế anh/chị sẽ chỉ phải trả $49/tuần thôi. Như một món quà thứ hai dành tặng anh/chị, em sẽ giữ nguyên mức giá ưu đãi này trong suốt thời gian anh/chị đồng hành cùng chúng ta. Nhưng đây sẽ là cơ hội duy nhất anh/chị nhận được ưu đãi này. Mình dùng luôn chiếc thẻ đang lưu sẵn trên hệ thống nhé? Tuyệt vời. Anh/chị ký tên ở góc dưới này giúp em, viết tắt vào đây cạnh phần giá tiền và điều khoản, còn số thẻ em sẽ điền giúp anh/chị sau nhé.
 
-Mọi chuyện đơn giản thế đấy. Bạn chỉ cần đạt được con số mong muốn bằng cách tính toán sẵn từ trước. Ai cũng cảm thấy mình nhận được 6 tuần tập miễn phí và kèm theo ưu đãi giảm giá, nhưng nếu bóc tách dòng tiền, tất cả những gì thực sự diễn ra là: họ đã đóng \$600 và ba tuần sau đó, họ tiếp tục đăng ký một gói EFT định kỳ hàng tuần (bắt đầu ngay khi giai đoạn khuyến mãi kết thúc) với mức giá đầy đủ. Tất cả nằm ở cách bạn định vị vấn đề mà thôi.
+Mọi chuyện đơn giản thế đấy. Bạn chỉ cần đạt được con số mong muốn bằng cách tính toán sẵn từ trước. Ai cũng cảm thấy mình nhận được 6 tuần tập miễn phí và kèm theo ưu đãi giảm giá, nhưng nếu bóc tách dòng tiền, tất cả những gì thực sự diễn ra là: họ đã đóng $600 và ba tuần sau đó, họ tiếp tục đăng ký một gói EFT định kỳ hàng tuần (bắt đầu ngay khi giai đoạn khuyến mãi kết thúc) với mức giá đầy đủ. Tất cả nằm ở cách bạn định vị vấn đề mà thôi.
 
-Cần phải hiểu rằng chúng ta đang "thao túng những con số", chứ không phải thao túng con người. Việc khách hàng đăng ký và gắn bó lâu dài hoàn toàn mang lại lợi ích tốt nhất cho họ, bởi vì bạn sẽ chăm sóc họ và giúp họ đạt được mục tiêu của mình, đúng chứ? Do đó, bạn phải bán gói dịch vụ này theo cách khiến họ thấy hợp lý và giúp họ tự tin vào quyết định của mình. Đó là tất cả những gì bạn làm khi nhào nặn các con số để ra được kết quả như ý muốn. Đôi khi, khách hàng cần được nghe trình bày theo những cách khác nhau trước khi đặt bút ký.
+Cần phải hiểu rằng chúng ta đang “thao túng những con số”, chứ không phải thao túng con người. Việc khách hàng đăng ký và gắn bó lâu dài hoàn toàn mang lại lợi ích tốt nhất cho họ, bởi vì bạn sẽ chăm sóc họ và giúp họ đạt được mục tiêu của mình, đúng chứ? Do đó, bạn phải bán gói dịch vụ này theo cách khiến họ thấy hợp lý và giúp họ tự tin vào quyết định của mình. Đó là tất cả những gì bạn làm khi nhào nặn các con số để ra được kết quả như ý muốn. Đôi khi, khách hàng cần được nghe trình bày theo những cách khác nhau trước khi đặt bút ký.
 
 Khoảng 90% các gói EFT của chúng tôi được chốt dựa trên chiến lược bán hàng tại thời điểm giữa chặng đường. Vì vậy, hãy nắm thật rõ phần toán học ở đây, và tự tính ngược lại (back into) bất kỳ con số EFT nào mà bạn muốn đạt được.
 
@@ -5182,13 +5189,13 @@ Phần lớn khách hàng đều đã được chốt đơn ở các bước tr�
 
 Việc chốt đơn này mang tính linh hoạt cao hơn, vì mỗi khách hàng có một mức điểm thưởng và ngưỡng chi trả khác nhau. Bạn không được phép thay đổi giá dịch vụ—điều đó là vi phạm pháp luật và là hành vi phân biệt giá, một điều cấm kỵ lớn như tôi đã nói. NHƯNG bạn CÓ THỂ thay đổi các điều khoản—mà thực ra, điều đó quyết định tất cả. Bạn có thể trích dẫn câu nói này của tôi.
 
-#### **Bài toán doanh số "Cơ hội cuối cùng" (Last Chance Sales Math)**
+#### **Bài toán doanh số “Cơ hội cuối cùng” (Last Chance Sales Math)**
 
-Giả sử bạn hoặc đội ngũ sale của bạn không quá giỏi trong việc áp dụng Chiêu thức chốt đơn "Hết đường chối từ" (Abandon Hope Sale). Hoặc bạn quên mất. Hoặc vì bất kỳ lý do gì đó mà bạn không thể chốt được khách hàng. Lúc này, bạn chỉ còn DUY NHẤT MỘT CƠ HỘI.
+Giả sử bạn hoặc đội ngũ sale của bạn không quá giỏi trong việc áp dụng Chiêu thức chốt đơn “Hết đường chối từ” (Abandon Hope Sale). Hoặc bạn quên mất. Hoặc vì bất kỳ lý do gì đó mà bạn không thể chốt được khách hàng. Lúc này, bạn chỉ còn DUY NHẤT MỘT CƠ HỘI.
 
 Bất chấp cảm nhận của một số người về việc chốt sale ép buộc (hard closing), đôi khi bạn buộc phải bán hàng bằng mọi giá. Ngày cân đo lại (The weigh-out), hay ngày cuối cùng của chương trình khuyến mãi đầu phễu (front-end promotion), chính là cú chốt đơn cam go nhất mà bạn từng thực hiện. Không phải vì nó khó, mà xét về tính quyết định một mất một còn của quyết định. Nên nhớ rằng, cuộc trao đổi này thường diễn ra không quá 15 phút, vì vậy hãy nhanh chóng nhập cuộc và liên tục chốt các gói EFT.
 
-**Mẹo chuyên gia:** Sau khi làm việc này hàng tỷ lần, chúng tôi nhận thấy một điều khá thú vị—những khách hàng *chưa đạt được mục tiêu* lại CÓ KHẢ NĂNG đăng ký gói EFT cao hơn những người đã đạt mục tiêu nhưng vẫn chưa chịu chốt đơn tính đến thời điểm này. Thật kỳ lạ phải không? Nhưng tôi nghĩ điều này liên quan đến tâm lý học thành công. Họ đã thấy được sự tiến bộ nhưng chưa chạm tới đích. Thế nên họ gần như là những "con mồi chắc ăn" nếu bạn có thể kéo họ đến buổi cân đo cuối kỳ—vốn là thử thách thực sự. Làm cho họ cảm thấy tự hào về sự tiến bộ của bản thân, ngay cả khi họ chưa đạt hoàn toàn mục tiêu, chính là chìa khóa để kéo những người đã sát vạch đích bước chân vào cửa. Một khi đã lôi kéo được họ đến nơi, bạn gần như sẽ chốt được họ. Vì vậy, đừng bỏ qua các bước theo dõi (follow-ups) và nhắc nhở. Những buổi hẹn cân đo này quan trọng không kém gì (thậm chí còn hơn) các buổi cân đo ban đầu của bạn.
+**Mẹo chuyên gia:** Sau khi làm việc này hàng tỷ lần, chúng tôi nhận thấy một điều khá thú vị—những khách hàng *chưa đạt được mục tiêu* lại CÓ KHẢ NĂNG đăng ký gói EFT cao hơn những người đã đạt mục tiêu nhưng vẫn chưa chịu chốt đơn tính đến thời điểm này. Thật kỳ lạ phải không? Nhưng tôi nghĩ điều này liên quan đến tâm lý học thành công. Họ đã thấy được sự tiến bộ nhưng chưa chạm tới đích. Thế nên họ gần như là những “con mồi chắc ăn” nếu bạn có thể kéo họ đến buổi cân đo cuối kỳ—vốn là thử thách thực sự. Làm cho họ cảm thấy tự hào về sự tiến bộ của bản thân, ngay cả khi họ chưa đạt hoàn toàn mục tiêu, chính là chìa khóa để kéo những người đã sát vạch đích bước chân vào cửa. Một khi đã lôi kéo được họ đến nơi, bạn gần như sẽ chốt được họ. Vì vậy, đừng bỏ qua các bước theo dõi (follow-ups) và nhắc nhở. Những buổi hẹn cân đo này quan trọng không kém gì (thậm chí còn hơn) các buổi cân đo ban đầu của bạn.
 
 #### **Không có ngoại lệ**
 
@@ -5204,18 +5211,18 @@ Tại sao ư?
 
 Vì chẳng còn gì để mà suy nghĩ nữa. Họ đã trải nghiệm dịch vụ suốt 6 tuần qua, và họ thừa biết đồ ăn có vị ra sao. Nếu họ không nói đồng ý ngay lập tức, đơn giản là họ đang sợ phải đưa ra quyết định, bởi vì con người ta rất sợ mắc sai lầm. Do đó, hãy giúp họ đưa ra quyết định phục vụ tốt nhất cho chính họ: TIẾP TỤC Ở LẠI. Bằng cách đó, họ sẽ không bị tụt lùi. Nếu họ không ở lại, cả bạn và họ đều thừa biết họ sẽ quay lại với chính xác những thói quen cũ trước đây.
 
-Chắc chắn chẳng có chuyện họ cần phải bàn bạc với vợ/chồng đâu, bởi vì họ đã từng đăng ký một lần rồi, và người kia rõ ràng hoàn toàn ổn với việc họ tập luyện cũng như những kết quả mà họ đang đạt được. Có hàng triệu cách để kiếm ra \$49/tuần, và họ vốn đã có khả năng chi trả \$100/tuần trong suốt 6 tuần qua, thế nên chẳng có lý do gì họ lại không thể tiếp tục ở lại với mức giá bằng một nửa như vậy.
+Chắc chắn chẳng có chuyện họ cần phải bàn bạc với vợ/chồng đâu, bởi vì họ đã từng đăng ký một lần rồi, và người kia rõ ràng hoàn toàn ổn với việc họ tập luyện cũng như những kết quả mà họ đang đạt được. Có hàng triệu cách để kiếm ra $49/tuần, và họ vốn đã có khả năng chi trả $100/tuần trong suốt 6 tuần qua, thế nên chẳng có lý do gì họ lại không thể tiếp tục ở lại với mức giá bằng một nửa như vậy.
 
 Cho nên, đừng chấp nhận bất kỳ lời viện cớ nào. Hãy bắt khách hàng đối mặt với quyết định của họ. Và nếu họ muốn bỏ đi, hãy để họ đi. Nhưng tuyệt đối đừng để bất kỳ ai bước ra ngoài mà vẫn còn lửng lơ chưa quyết định, bởi vì đây đích thị là một buổi chốt sale—đừng nghĩ khác đi. Bây giờ, hãy xem thêm một ví dụ tính toán EFT nữa nhé.
 
-Chi phí Thử thách: \$600 
-Mức EFT mong muốn: \$49/tuần 
-Mức EFT niêm yết (đã thổi phồng): \$250/tháng 
+Chi phí Thử thách: $600 
+Mức EFT mong muốn: $49/tuần 
+Mức EFT niêm yết (đã thổi phồng): $250/tháng 
 Cân nặng đã giảm: 13 pound 
-Mức điểm thưởng (Credit) quy đổi: \$25/pound 
-Tổng tiền thưởng: \$325
+Mức điểm thưởng (Credit) quy đổi: $25/pound 
+Tổng tiền thưởng: $325
 
-Giả sử một học viên nam giảm được 6 kg (13 pounds). Để khuyến khích họ tiếp tục tập luyện, chúng ta có thể thưởng cho họ 25 USD cho mỗi kg giảm được dưới dạng tiền trừ vào phí thành viên (credit) — xem như một phần thưởng cho nỗ lực của họ. Vấn đề là, làm sao để họ sử dụng khoản tiền này mà không thốt lên: *"Tuyệt, vậy là tôi được dùng miễn phí tháng rưỡi tới nhé."*
+Giả sử một học viên nam giảm được 6 kg (13 pounds). Để khuyến khích họ tiếp tục tập luyện, chúng ta có thể thưởng cho họ 25 USD cho mỗi kg giảm được dưới dạng tiền trừ vào phí thành viên (credit) — xem như một phần thưởng cho nỗ lực của họ. Vấn đề là, làm sao để họ sử dụng khoản tiền này mà không thốt lên: *“Tuyệt, vậy là tôi được dùng miễn phí tháng rưỡi tới nhé.”*
 
 Tôi phải gửi lời cảm ơn đến Justin Blum tại Raw Fitness ở Las Vegas vì ý tưởng này. Trong năm đầu tiên hoặc năm thứ hai làm chủ phòng gym, tôi đã ghé qua cơ sở của anh ấy, tận mắt thấy anh ấy áp dụng chiêu trừ dần khoản credit này và mê mẩn nó ngay lập tức. Khi đó, câu trả lời đập thẳng vào mặt tôi — đó chính là **điều kiện kèm theo** (terms).
 
@@ -5231,25 +5238,25 @@ Tất cả những gì chúng ta làm ở đây là rút ngắn thời gian từ
 
 Dưới đây là một vài ví dụ khác để minh họa cho cách thay đổi điều kiện nhằm đạt được mức giá EFT lý tưởng:
 
-- Một nữ sinh giảm được 8 kg (18 pounds). Khoản credit tương ứng là 450 USD (18 lbs x \$25/lb). Tôi sẽ chia nhỏ khoản này trong 9 tháng, tức là giảm 50 USD/tháng trong 9 tháng tiếp theo. Mức giá sẽ chuyển từ 250 USD/tháng xuống còn 200 USD/tháng.
+- Một nữ sinh giảm được 8 kg (18 pounds). Khoản credit tương ứng là 450 USD (18 lbs x $25/lb). Tôi sẽ chia nhỏ khoản này trong 9 tháng, tức là giảm 50 USD/tháng trong 9 tháng tiếp theo. Mức giá sẽ chuyển từ 250 USD/tháng xuống còn 200 USD/tháng.
 
-- Một phụ nữ giảm được 4,5 kg (10 pounds). Khoản credit là 250 USD (10 lbs x \$25/lb). Tôi sẽ chia đều trong 5 tháng, giảm 50 USD/tháng trong 5 tháng tiếp theo. Mức giá giảm từ 250 USD/tháng xuống còn 200 USD/tháng.
+- Một phụ nữ giảm được 4.5 kg (10 pounds). Khoản credit là 250 USD (10 lbs x $25/lb). Tôi sẽ chia đều trong 5 tháng, giảm 50 USD/tháng trong 5 tháng tiếp theo. Mức giá giảm từ 250 USD/tháng xuống còn 200 USD/tháng.
 
-- Một anh chàng giảm được 2,7 kg (6 pounds). Khoản credit là 150 USD (6 lbs x \$25/lb). Tôi sẽ chia thành 50 USD mỗi tháng trong vòng 3 tháng. Mức giá giảm từ 250 USD/tháng xuống còn 200 USD/tháng.
+- Một anh chàng giảm được 2.7 kg (6 pounds). Khoản credit là 150 USD (6 lbs x $25/lb). Tôi sẽ chia thành 50 USD mỗi tháng trong vòng 3 tháng. Mức giá giảm từ 250 USD/tháng xuống còn 200 USD/tháng.
 
-Hy vọng qua đây bạn thấy rằng dù kết quả đầu vào có thế nào đi nữa, bạn hoàn hảo có thể bẻ lái nó về bất kỳ mức giá mong muốn nào. Nên nhớ, tôi luôn cố gắng "bán theo mục tiêu" (sell to goal), nghĩa là thời hạn của gói tập hoàn toàn nằm trong tầm kiểm soát của tôi. Tôi chỉ việc tính ngược lại để ra con số EFT cần đạt được. Tôi khuyên bạn cũng nên làm như vậy. Đây chính là cách chúng ta tạo ra lý do hợp lý cho các điều kiện gói tập khác nhau mà chúng ta chào bán.
+Hy vọng qua đây bạn thấy rằng dù kết quả đầu vào có thế nào đi nữa, bạn hoàn hảo có thể bẻ lái nó về bất kỳ mức giá mong muốn nào. Nên nhớ, tôi luôn cố gắng “bán theo mục tiêu” (sell to goal), nghĩa là thời hạn của gói tập hoàn toàn nằm trong tầm kiểm soát của tôi. Tôi chỉ việc tính ngược lại để ra con số EFT cần đạt được. Tôi khuyên bạn cũng nên làm như vậy. Đây chính là cách chúng ta tạo ra lý do hợp lý cho các điều kiện gói tập khác nhau mà chúng ta chào bán.
 
 Cuộc chốt sale có thể diễn ra thế này:
 
-*Anh/chị cần giảm thêm khoảng 7 kg (15 pounds) nữa để chạm mốc mục tiêu cả đời. Một khi đã đạt được cân nặng lý tưởng, chúng ta sẽ chuyển từ tỷ lệ mỡ cơ thể 28% xuống còn 18%. Với tốc độ giảm cân hiện tại của anh/chị, quá trình này sẽ mất 4 tháng. Sau đó, chúng ta bước sang giai đoạn tái cấu trúc cơ thể (recomposition), thường mất thêm từ 2,5 đến 3 tháng — cứ tính là 3 tháng cho chắc ăn. Nghĩa là trong vòng 7 tháng, chúng ta có thể đưa anh/chị đến vóc dáng mơ ước.*
+*Anh/chị cần giảm thêm khoảng 7 kg (15 pounds) nữa để chạm mốc mục tiêu cả đời. Một khi đã đạt được cân nặng lý tưởng, chúng ta sẽ chuyển từ tỷ lệ mỡ cơ thể 28% xuống còn 18%. Với tốc độ giảm cân hiện tại của anh/chị, quá trình này sẽ mất 4 tháng. Sau đó, chúng ta bước sang giai đoạn tái cấu trúc cơ thể (recomposition), thường mất thêm từ 2.5 đến 3 tháng — cứ tính là 3 tháng cho chắc ăn. Nghĩa là trong vòng 7 tháng, chúng ta có thể đưa anh/chị đến vóc dáng mơ ước.*
 
-*Nhưng anh/chị vẫn muốn duy trì nó chứ? Chắc chắn rồi. Vì vậy, tôi khuyết khích mọi người dành ra một khoảng thời gian duy trì (maintenance) ít nhất bằng với thời gian ăn kiêng, để điểm thiết lập (set points) của cơ thể được thiết lập lại. Khi đó, mức cân nặng này sẽ trở thành cân nặng thực tế hàng ngày của anh/chị chứ không phải mức cân nặng "ảo" lúc mới giảm. Dễ hiểu chứ ạ?*
+*Nhưng anh/chị vẫn muốn duy trì nó chứ? Chắc chắn rồi. Vì vậy, tôi khuyết khích mọi người dành ra một khoảng thời gian duy trì (maintenance) ít nhất bằng với thời gian ăn kiêng, để điểm thiết lập (set points) của cơ thể được thiết lập lại. Khi đó, mức cân nặng này sẽ trở thành cân nặng thực tế hàng ngày của anh/chị chứ không phải mức cân nặng “ảo” lúc mới giảm. Dễ hiểu chứ ạ?*
 
 *Tuyệt vời, vậy tính ra mất khoảng 14 tháng là chúng ta có thể giúp anh/chị sở hữu thân hình diện bikini vĩnh viễn đúng bằng thời cấp 3, thậm chí còn săn chắc cơ bắp và trao đổi chất tốt hơn nữa. Nghe ổn chứ?*
 
 Tôi cố tình dùng các con số khác nhau ở đây để minh họa cho tất cả các biến số mà bạn có thể tận dụng.
 
-Tôi hy vọng qua ví dụ nhỏ này, bạn thấy mọi thứ linh hoạt đến thế nào. Giai đoạn duy trì hay "giai đoạn ổn định" (stabilization phase) là kiến thức tôi học được từ người bạn thân Cris Cawley, chủ sở hữu của Thinique — một chuỗi nhượng quyền giảm cân cực kỳ thành công. Tôi không phát minh ra nó, nhưng ngay lần đầu tiên nghe đến "giai đoạn duy trì" như một bước thực tế trong quy trình bán hàng, tôi đã chết mê chết mệt. Nó trao cho tôi quyền tự do tuyệt đối trong việc điều chỉnh gói thành viên, giúp tôi luôn bẻ lái được mức giá mong muốn (thường là mức giá tôi muốn tất cả mọi người phải trả), và tôi chỉ việc xoay vầng các điều kiện để chạm đến con số đó.
+Tôi hy vọng qua ví dụ nhỏ này, bạn thấy mọi thứ linh hoạt đến thế nào. Giai đoạn duy trì hay “giai đoạn ổn định” (stabilization phase) là kiến thức tôi học được từ người bạn thân Cris Cawley, chủ sở hữu của Thinique — một chuỗi nhượng quyền giảm cân cực kỳ thành công. Tôi không phát minh ra nó, nhưng ngay lần đầu tiên nghe đến “giai đoạn duy trì” như một bước thực tế trong quy trình bán hàng, tôi đã chết mê chết mệt. Nó trao cho tôi quyền tự do tuyệt đối trong việc điều chỉnh gói thành viên, giúp tôi luôn bẻ lái được mức giá mong muốn (thường là mức giá tôi muốn tất cả mọi người phải trả), và tôi chỉ việc xoay vầng các điều kiện để chạm đến con số đó.
 
 ### Lời kết về Phần Bổ trợ (Back-End Cakiness)
 
@@ -5265,11 +5272,7 @@ Những con số này hoàn toàn có thật và diễn ra mỗi ngày đối v�
 
 Giờ thì tiến đến tầng tiếp theo của chiếc bánh cưới lợi nhuận phòng gym nào.
 
-#### **Chương 24**
-
-#### **Tầng 2:**
-
-#### **Lớp Bán Cá Nhân / Nhóm Nhỏ (1 chọi 4 - Semi-Privates)**
+### **Chương 24: Tầng 2 — Lớp Bán Cá Nhân / Nhóm Nhỏ (1 kèm 4 — Semi-Privates)**
 
 Đây có lẽ là phần tôi thích nhất trong toàn bộ mô hình kinh doanh này (dù hình như lúc nào tôi cũng nói thế với mọi phần). Tôi thực sự có tình yêu sâu sắc với ngành kinh doanh phòng gym. Có quá nhiều dấu ấn cá nhân mà một người chủ có thể thỏa sức thể hiện trong khuôn khổ cấu trúc này — thật tuyệt vời. Nó hiệu quả với mọi mô hình: từ hộp tập CrossFit (boxes), lớp bootcamps, studio tập nhóm nhỏ, võ thuật, kickboxing cho đến tất cả mọi hình thức khác.
 
@@ -5281,33 +5284,33 @@ Chúng tôi gọi tầng này là **HTP**, viết tắt cho hai ý nghĩa:
 
 - Với bạn và các HLV, nó có nghĩa là **h**igh-**t**icket **p**rogram (Chương trình giá trị cao).
 
-Tôi rất thích kiểu chơi chữ có hai tầng nghĩa này để ai cũng gọi được cùng một cái tên, dù ý nghĩa hiểu theo cách nào cũng đúng. Khách hàng sẽ kiểu: *"Tôi CỰC KỲ MÊ HTP"* và chúng ta — những người chủ — cũng sẽ thốt lên: *"Tôi cũng yêu HTP lắm."* Giờ hãy mổ xẻ lý do tại sao tôi lại cuồng các chương trình này đến vậy.
+Tôi rất thích kiểu chơi chữ có hai tầng nghĩa này để ai cũng gọi được cùng một cái tên, dù ý nghĩa hiểu theo cách nào cũng đúng. Khách hàng sẽ kiểu: *“Tôi CỰC KỲ MÊ HTP”* và chúng ta — những người chủ — cũng sẽ thốt lên: *“Tôi cũng yêu HTP lắm.”* Giờ hãy mổ xẻ lý do tại sao tôi lại cuồng các chương trình này đến vậy.
 
 Như bạn còn nhớ, mức giá cho các lớp bán cá nhân (semi-private) dao động từ 500 đến 700 USD/tháng, tính ra khoảng 125 USD đến 175 USD mỗi tuần cho 3 buổi tập. Xin nhắc lại, tôi thích mô hình 1 chọi 4 ở đây, bởi vì bạn có thể bán với mức giá ngang ngửa các buổi Personal Training (PT 1 kèm 1), nhưng lại thu về doanh thu gấp 4 lần trên mỗi buổi tập mà chi phí vận hành vẫn giữ nguyên. Quá đỉnh!
 
-Đây là một trong những dịch vụ có biên lợi nhuận cao nhất mà bạn có thể cung cấp trong phòng gym của mình — một mô hình kinh doanh vốn dĩ có biên lợi nhuận thấp trong lịch sử ngành. Cuối cùng, việc chứng kiến một chủ phòng gym bắt đầu bán được các gói **High-ticket** (giá trị cao) là một trải nghiệm tuyệt vời. Họ được tận mắt thấy **BIÊN LỢI NHUẬN THỰC SỰ** và nhanh chóng mê mẩn nó. Đã có rất nhiều chủ phòng gym hỏi tôi sau chiến dịch high-ticket đầu tiên của họ rằng: *"Tôi có thể bán món này suốt phần đời còn lại được không?"*
+Đây là một trong những dịch vụ có biên lợi nhuận cao nhất mà bạn có thể cung cấp trong phòng gym của mình — một mô hình kinh doanh vốn dĩ có biên lợi nhuận thấp trong lịch sử ngành. Cuối cùng, việc chứng kiến một chủ phòng gym bắt đầu bán được các gói **High-ticket** (giá trị cao) là một trải nghiệm tuyệt vời. Họ được tận mắt thấy **BIÊN LỢI NHUẬN THỰC SỰ** và nhanh chóng mê mẩn nó. Đã có rất nhiều chủ phòng gym hỏi tôi sau chiến dịch high-ticket đầu tiên của họ rằng: *“Tôi có thể bán món này suốt phần đời còn lại được không?”*
 
 Câu trả lời là có, dĩ nhiên rồi. Nhưng tốt nhất là bạn nên vận hành cả hai gói ưu đãi vào đúng thời điểm, và tôi sẽ giải thích điều đó ngay sau đây.
 
 #### **Tạo ra Nhu cầu (Creating Demand)**
 
-Lý do bạn triển khai lớp bán cá nhân ở vị trí thứ hai là vì bạn cần lấp đầy các lớp nhóm lớn trước đã. Một khi lớp nhóm lớn đã kín chỗ, nó sẽ tự nhiên "tràn" sang cấp độ dịch vụ tiếp theo. Nhờ đó, bạn tạo ra nhu cầu cho một dịch vụ trước cả khi bạn thực sự cần đến nó (tương tự như câu nói *"đào giếng trước khi khát"*).
+Lý do bạn triển khai lớp bán cá nhân ở vị trí thứ hai là vì bạn cần lấp đầy các lớp nhóm lớn trước đã. Một khi lớp nhóm lớn đã kín chỗ, nó sẽ tự nhiên “tràn” sang cấp độ dịch vụ tiếp theo. Nhờ đó, bạn tạo ra nhu cầu cho một dịch vụ trước cả khi bạn thực sự cần đến nó (tương tự như câu nói *“đào giếng trước khi khát”*).
 
-Việc quảng cáo một trải nghiệm "đặc quyền" dạng 1-đối-4 sẽ chẳng có mấy ý nghĩa nếu quy mô lớp học trung bình của bạn là 1-đối-8 trong một căn phòng chứa được tận 25 người, đúng không? Thế nên, bạn phải lấp đầy các lớp nhóm lớn (large-group) trước để tạo ra sức hút và nhu cầu cho các gói dịch vụ cao cấp hơn từ những khách hàng thực sự khao khát và có khả năng chi trả.
+Việc quảng cáo một trải nghiệm “đặc quyền” dạng 1-đối-4 sẽ chẳng có mấy ý nghĩa nếu quy mô lớp học trung bình của bạn là 1-đối-8 trong một căn phòng chứa được tận 25 người, đúng không? Thế nên, bạn phải lấp đầy các lớp nhóm lớn (large-group) trước để tạo ra sức hút và nhu cầu cho các gói dịch vụ cao cấp hơn từ những khách hàng thực sự khao khát và có khả năng chi trả.
 
-Thế nào là "đầy" đối với dịch vụ nhóm lớn ở phân khúc cơ bản? Với tôi, đó là khi các lớp học đạt 85% công suất. Con số này đồng nghĩa với việc các khung giờ vàng đã kín chỗ, còn khung giờ thấp điểm đạt khoảng 60%–70%. Đây không phải là khoa học phức tạp, cứ dùng trực giác của bạn là được. Hãy nhớ: đừng tự chuốc thêm rắc rối vào vận hành cho đến khi bạn đã làm tốt những nền tảng cốt lõi.
+Thế nào là “đầy” đối với dịch vụ nhóm lớn ở phân khúc cơ bản? Với tôi, đó là khi các lớp học đạt 85% công suất. Con số này đồng nghĩa với việc các khung giờ vàng đã kín chỗ, còn khung giờ thấp điểm đạt khoảng 60%–70%. Đây không phải là khoa học phức tạp, cứ dùng trực giác của bạn là được. Hãy nhớ: đừng tự chuốc thêm rắc rối vào vận hành cho đến khi bạn đã làm tốt những nền tảng cốt lõi.
 
 Nếu bạn chỉ triển khai chương trình bán-riêng-tư (semi-private) sau khi các lớp nhóm lớn đã kín chỗ và bạn đang quản lý từ 200+ hội viên thanh toán định kỳ (**EFTs** - Electronic Fund Transfers), bạn sẽ dễ dàng thuyết phục được 10% (tương đương 20 người) nâng cấp gói tập chỉ thông qua một chiến dịch nội bộ nhỏ.
 
-Dù con số 20 nghe có vẻ không lớn, nhưng với mức giá \$600/tháng, đó là một cú hích tuyệt vời mang lại dòng tiền mới đều đặn thêm \$8,000/tháng. Khoản doanh thu gia tăng này là \$8,000 thay vì \$12,000, bởi vì bạn phải trừ đi số tiền mà những khách hàng này vốn đã trả cho bạn từ trước. Giả sử trước khi ra mắt chương trình semi-private, họ đang đóng \$200/tháng, thì ngay khi đăng ký gói mới, mức chi tiêu của họ sẽ nhảy vọt từ \$200 lên \$600/tháng. Như vậy, mức tăng ròng là \$400/tháng cho mỗi khách hàng (20 khách nâng cấp x \$400/tháng = doanh thu tăng thêm \$8,000).
+Dù con số 20 nghe có vẻ không lớn, nhưng với mức giá $600/tháng, đó là một cú hích tuyệt vời mang lại dòng tiền mới đều đặn thêm $8,000/tháng. Khoản doanh thu gia tăng này là $8,000 thay vì $12,000, bởi vì bạn phải trừ đi số tiền mà những khách hàng này vốn đã trả cho bạn từ trước. Giả sử trước khi ra mắt chương trình semi-private, họ đang đóng $200/tháng, thì ngay khi đăng ký gói mới, mức chi tiêu của họ sẽ nhảy vọt từ $200 lên $600/tháng. Như vậy, mức tăng ròng là $400/tháng cho mỗi khách hàng (20 khách nâng cấp x $400/tháng = doanh thu tăng thêm $8,000).
 
-Về mặt chi phí, bạn chỉ vận hành 15 buổi một tuần (mỗi thứ Hai - Tư - Sáu có 5 buổi). Với mỗi buổi như vậy, bạn bỏ túi \$186 ($139 chi phí hàng tuần / 3 buổi x 4 học viên mỗi buổi). Chi phí thực thi (fulfillment) vẫn giữ nguyên ($20 trả cho HLV, hoặc nếu bạn đã áp dụng chia sẻ lợi nhuận, thì 25% thuộc về họ).
+Về mặt chi phí, bạn chỉ vận hành 15 buổi một tuần (mỗi thứ Hai - Tư - Sáu có 5 buổi). Với mỗi buổi như vậy, bạn bỏ túi $186 ($139 học phí khách trả mỗi tuần / 3 buổi x 4 học viên mỗi buổi). Chi phí thực thi (fulfillment) vẫn giữ nguyên ($20 trả cho HLV, hoặc nếu bạn đã áp dụng chia sẻ lợi nhuận, thì 25% thuộc về họ).
 
-Để dễ bề tính toán, tôi sẽ giả định rằng bạn đang áp dụng mức chia sẻ lợi nhuận 25% cho các lớp semi-private như tôi từng đề cập ở phần "lủng đáy thùng". Vậy là bây giờ, bạn đang đút túi khoản lợi nhuận \$139 từ mỗi buổi tập x 15 buổi, tức là kiếm thêm \$2,085/tuần từ những khách hàng tái tục. Quá hời cho 15 buổi tập phụ trội mỗi tuần và một đám huấn luyện viên cười toe toét.
+Để dễ bề tính toán, tôi sẽ giả định rằng bạn đang áp dụng mức chia sẻ lợi nhuận 25% cho các lớp semi-private như tôi từng đề cập ở phần “lủng đáy thùng”. Vậy là bây giờ, bạn đang đút túi khoản lợi nhuận $139 từ mỗi buổi tập x 15 buổi, tức là kiếm thêm $2,085/tuần từ những khách hàng tái tục. Quá hời cho 15 buổi tập phụ trội mỗi tuần và một đám huấn luyện viên cười toe toét.
 
 Dành cho những ai đang chú ý kỹ: tôi hoàn toàn thoải mái nếu các lớp semi-private vận hành ở biên lợi nhuận (margin) 75%, thay vì 80% trở lên như các lớp nhóm lớn (**large-group**).
 
-Tôi sẽ không đi sâu vào chi tiết cách thực thi ở đây, nhưng về cơ bản, đây phải là dịch vụ cấp độ cao nhất của bạn. Hãy chủ động hỏi thăm và viết thiệp tay cho những khách hàng này (thực ra bạn nên làm điều đó cho tất cả mọi người). Về nội dung tập luyện, nhìn chung bạn nên nhấn mạnh nhiều hơn vào các bài tập với thanh tạ (barbell), bởi đây là lúc bạn có môi trường lý tưởng để kèm cặp họ sát sao. Tuy nhiên, điểm bán hàng chủ lực (**selling point**) vẫn nằm ở tỷ lệ huấn luyện viên trên học viên. Đừng hiểu lầm ý tôi nhé: TẤT CẢ các cấp độ đào tạo của bạn đều phải mang lại kết quả; nhưng chương trình Huấn luyện Thể hình Cao cấp (**HTP** - High-Ticket Fitness) sẽ giúp họ đạt kết quả đó nhanh hơn, theo một format cá nhân hóa và thú vị hơn.
+Tôi sẽ không đi sâu vào chi tiết cách thực thi ở đây, nhưng về cơ bản, đây phải là dịch vụ cấp độ cao nhất của bạn. Hãy chủ động hỏi thăm và viết thiệp tay cho những khách hàng này (thực ra bạn nên làm điều đó cho tất cả mọi người). Về nội dung tập luyện, nhìn chung bạn nên nhấn mạnh nhiều hơn vào các bài tập với thanh tạ (barbell), bởi đây là lúc bạn có môi trường lý tưởng để kèm cặp họ sát sao. Tuy nhiên, điểm bán hàng chủ lực (**selling point**) vẫn nằm ở tỷ lệ huấn luyện viên trên học viên. Đừng hiểu lầm ý tôi nhé: TẤT CẢ các cấp độ đào tạo của bạn đều phải mang lại kết quả; nhưng chương trình Huấn luyện Thể hình Cao cấp (**HTP** — High-Ticket Program) sẽ giúp họ đạt kết quả đó nhanh hơn, theo một format cá nhân hóa và thú vị hơn.
 
 Đừng quá căng thẳng về điều này. Nếu trước giờ bạn chưa từng làm dịch vụ semi-private, việc chuyển từ nhóm lớn sang nhóm nhỏ sẽ tự động khiến mọi người cảm thấy mình đặc biệt, và nó không hề khó nhằn như bạn tưởng đâu.
 
@@ -5315,21 +5318,21 @@ Bây giờ, chúng ta hãy cùng đi đến cách lấp đầy các buổi tập
 
 #### **Tầng 2: Semi-Privates (Lớp kem phủ bề mặt) - Dòng tiền Front-End**
 
-Chúng tôi bán HTP như một chương trình chuyển đổi ngoại hình **front-end** kéo dài 12 tuần với mức giá dao động từ \$2,000 đến \$3,000.
+Chúng tôi bán HTP như một chương trình chuyển đổi ngoại hình **front-end** kéo dài 12 tuần với mức giá dao động từ $2,000 đến $3,000.
 
-Có hai điểm khác biệt chính giữa chương trình **front-end** HTP và chương trình **front-end** nhóm lớn. Thứ nhất là khâu nhắm mục tiêu (**targeting**). Đối tượng mục tiêu thực tế và thông điệp ("body copy") bạn dùng trong quảng cáo phải nhắm thẳng vào những người khá giả. Thứ hai là quy trình bán hàng (**sales process**).
+Có hai điểm khác biệt chính giữa chương trình **front-end** HTP và chương trình **front-end** nhóm lớn. Thứ nhất là khâu nhắm mục tiêu (**targeting**). Đối tượng mục tiêu thực tế và thông điệp (“body copy”) bạn dùng trong quảng cáo phải nhắm thẳng vào những người khá giả. Thứ hai là quy trình bán hàng (**sales process**).
 
-Với quy trình bán hàng truyền thống mà tôi từng phác thảo, bạn chỉ cần kéo mọi người đến lịch hẹn mà không cần qua bất kỳ bước sàng lọc (**qualification**) thực sự nào. Với mức giá từ \$500 đến \$1,000, bạn hoàn toàn có thể làm vậy. Khách hàng sẵn sàng chi chừng đó cho chuyện tập tành ngay trong lần ghé thăm đầu tiên.
+Với quy trình bán hàng truyền thống mà tôi từng phác thảo, bạn chỉ cần kéo mọi người đến lịch hẹn mà không cần qua bất kỳ bước sàng lọc (**qualification**) thực sự nào. Với mức giá từ $500 đến $1,000, bạn hoàn toàn có thể làm vậy. Khách hàng sẵn sàng chi chừng đó cho chuyện tập tành ngay trong lần ghé thăm đầu tiên.
 
-Nhưng để khiến ai đó vung ra từ \$2,000 đến \$3,000 ngay trong lần đầu tiên bước chân tới, bạn cần phải "bán hàng" kỹ lưỡng hơn trước khi họ đặt chân qua cánh cửa phòng tập.
+Nhưng để khiến ai đó vung ra từ $2,000 đến $3,000 ngay trong lần đầu tiên bước chân tới, bạn cần phải “bán hàng” kỹ lưỡng hơn trước khi họ đặt chân qua cánh cửa phòng tập.
 
-Một câu châm ngôn cực hay mà bạn nên khắc cốt ghi tâm trong nghệ thuật bán hàng là: *"Đường băng càng dài, cú cất cánh càng hoành tráng."* Nói cách khác, bạn càng đầu tư nhiều thời gian và công sức để bán hàng cho một ai đó, thì phần thưởng tiềm năng thu về sẽ càng lớn.
+Một câu châm ngôn cực hay mà bạn nên khắc cốt ghi tâm trong nghệ thuật bán hàng là: *“Đường băng càng dài, cú cất cánh càng hoành tráng.”* Nói cách khác, bạn càng đầu tư nhiều thời gian và công sức để bán hàng cho một ai đó, thì phần thưởng tiềm năng thu về sẽ càng lớn.
 
 Do đó, để chốt sale kỹ hơn trước khi khách hàng đến gặp trực tiếp, chúng ta sẽ sử dụng quy trình bán hàng 2 bước (**two-step sales process**).
 
-Điều này có nghĩa là, trước khi đến gặp "chuyên viên chốt đơn" (**closer** — có thể là bạn hoặc nhân viên khác), khách hàng sẽ phải trao đổi qua điện thoại với một "chuyên viên đặt lịch" (**setter**).
+Điều này có nghĩa là, trước khi đến gặp “chuyên viên chốt đơn” (**closer** — có thể là bạn hoặc nhân viên khác), khách hàng sẽ phải trao đổi qua điện thoại với một “chuyên viên đặt lịch” (**setter**).
 
-Nếu đội ngũ nhân sự hiện tại của bạn chưa đủ mạnh để phân chia rách nhiệm này, bạn hoàn toàn có thể tự mình làm cả setter lẫn closer. Tôi đã từng làm thế rồi. (Đôi khi, bạn buộc phải làm những gì cần làm thôi).
+Nếu đội ngũ nhân sự hiện tại của bạn chưa đủ mạnh để phân chia trách nhiệm này, bạn hoàn toàn có thể tự mình làm cả setter lẫn closer. Tôi đã từng làm thế rồi. (Đôi khi, bạn buộc phải làm những gì cần làm thôi).
 
 Và đây là kịch bản chúng tôi sử dụng.
 
@@ -5339,7 +5342,7 @@ Trò chuyện xã giao: Tạo thiện cảm và giúp khách hàng tiềm năng 
 
 Nào, chúng ta bắt đầu nhé. Tôi chỉ có đúng [#] phút thôi, và tôi thực sự muốn đảm bảo rằng đến cuối cuộc gọi này, bạn sẽ nhận được sự rõ ràng và những giá trị thiết thực. Được chứ? Vì vậy, tôi xin phép hỏi bạn vài câu hỏi. Nghe có vẻ giống như tôi đang tra khảo bạn vậy, nhưng thực chất là chúng ta đang đi thẳng vào vấn đề để hiểu rõ bạn đang ở đâu và cần giúp đỡ điều gì. Và ở phần cuối, điều duy nhất tôi muốn biết là liệu giải pháp này có hợp lý với bạn không và chúng ta có thể giúp gì cho bạn hay không. Nghe ổn chứ?
 
-Hãy đợi họ xác nhận "Đồng ý" rồi mới tiếp tục. (Các câu hỏi đóng/mở kiểu đồng thuận được lồng ghép một cách có chủ đích vào cuộc hội thoại).
+Hãy đợi họ xác nhận “Đồng ý” rồi mới tiếp tục. (Các câu hỏi đóng/mở kiểu đồng thuận được lồng ghép một cách có chủ đích vào cuộc hội thoại).
 
 Tuyệt vời. Vậy điều gì đã thôi thúc bạn dành thời gian trong ngày hôm nay để đặt lịch gọi cho chúng tôi? Tại sao lại là tôi và tại sao lại là lúc này?
 
@@ -5357,7 +5360,7 @@ Hiểu rồi, vậy bạn muốn đạt size quần áo X và giảm Y cân. Ngh
 
 À hóa ra là bạn muốn thực sự đủ sức bơi lội, chạy nhảy cùng lũ trẻ và trở thành tấm gương về sức khỏe cho chúng noi theo. Thật tuyệt vời. Và điều đó quan trọng với bạn ở điểm nào? Các con bạn hiện tại vẫn ổn chứ, hay mục tiêu ở đây là gì nếu bạn trở thành tấm gương cho chúng?
 
-Đào sâu hơn nữa... bạn đang đi tìm chữ "TẠI SAO" (**WHY**) chứa đầy cảm xúc mãnh liệt.
+Đào sâu hơn nữa... bạn đang đi tìm chữ “TẠI SAO” (**WHY**) chứa đầy cảm xúc mãnh liệt.
 
 Tuyệt vời, hiểu rồi. Vậy là hiện tại, các con của bạn cũng đang ăn uống không lành mạnh, và chúng đang lặp lại chính những thói quen xấu ngày bé của bạn. Cho nên, nếu cứ tiếp đà này, bạn chẳng hề có chút tự tin nào về việc chúng có thể lớn lên thành những người trưởng thành khỏe mạnh cả.
 
@@ -5407,33 +5410,33 @@ Chờ họ nói đồng ý. Nếu họ có thắc mắc, hãy giải đáp.
 
 TUYỆT ĐỐI KHÔNG nói cho họ biết giá. Nếu họ không nói gì, hãy bồi thêm câu: “Tuyệt, vậy bước tiếp theo chúng ta nên bắt đầu từ đâu đây?” Hãy ép họ phải hỏi giá của bạn. Ngay khi họ hỏi, bạn có thể tiết lộ.
 
-Vậy thỏa thuận thế này nhé. Mục tiêu của bạn là giảm 20 pound, đúng chứ? Quá tuyệt vời, và chúng tôi hoàn toàn có thể giúp bạn đạt được điều đó, nhưng rõ ràng những gì bạn đang làm từ trước tới nay không mang lại hiệu quả, thế nên chúng ta sẽ cần phải đồng hành sát sao cùng nhau. Và chúng tôi cam kết 100% sẽ giúp bạn đạt được mục tiêu đó, một cột mốc sẽ thay đổi hoàn toàn cuộc đời bạn, đúng chứ? Vậy tôi cũng cần một sự cam kết 100% từ phía bạn. Thống nhất thế nhé? Vậy tổng khoản đầu tư là \$2,497, nhưng vì bạn đã có mặt trong cuộc gọi ngày hôm nay và tỏ ra cực kỳ phù hợp, tôi có thể hỗ trợ bạn mức giá ưu đãi là \$1,997.
+Vậy thỏa thuận thế này nhé. Mục tiêu của bạn là giảm 20 pound, đúng chứ? Quá tuyệt vời, và chúng tôi hoàn toàn có thể giúp bạn đạt được điều đó, nhưng rõ ràng những gì bạn đang làm từ trước tới nay không mang lại hiệu quả, thế nên chúng ta sẽ cần phải đồng hành sát sao cùng nhau. Và chúng tôi cam kết 100% sẽ giúp bạn đạt được mục tiêu đó, một cột mốc sẽ thay đổi hoàn toàn cuộc đời bạn, đúng chứ? Vậy tôi cũng cần một sự cam kết 100% từ phía bạn. Thống nhất thế nhé? Vậy tổng khoản đầu tư là $2,497, nhưng vì bạn đã có mặt trong cuộc gọi ngày hôm nay và tỏ ra cực kỳ phù hợp, tôi có thể hỗ trợ bạn mức giá ưu đãi là $1,997.
 
 Hãy để họ lên tiếng. Hoặc họ sẽ có thắc mắc về chương trình, hoặc họ sẽ thốt lên “QUÁ ĐÃ, CHƠI LUÔN!”, trong trường hợp đó bạn chỉ cần điềm tĩnh đáp: “Tuyệt vời. Bạn muốn thanh toán khoản đầu tư này theo hình thức nào?”
 
 Hãy đảm bảo rằng nếu bạn đang làm nhiệm vụ đặt lịch (setting), bạn đã chốt được tất cả các yếu tố sau vào cuối cuộc gọi:
 
-- Thông tin thẻ tín dụng và khoản đặt cọc từ \$50–100 cho buổi tư vấn Tối thiểu nhất, hãy giữ thông tin thẻ và tính phí \$50 nếu họ "bùng" hẹn (no-show).
+- Thông tin thẻ tín dụng và khoản đặt cọc từ $50–100 cho buổi tư vấn Tối thiểu nhất, hãy giữ thông tin thẻ và tính phí $50 nếu họ “bùng” hẹn (no-show).
 
 - Họ phải có mặt cùng người ra quyết định hoặc đã được người ra quyết định phê duyệt trước.
 
 - Phương thức thanh toán—đảm bảo họ mang theo bất cứ thứ gì họ muốn dùng để thanh toán khi đến phòng tập.
 
-- Lưu ý đặc biệt: Tùy chọn dựa trên năng lực của người đặt lịch (setter): đề cập đến tổng giá hoặc mức đầu tư tối thiểu là \$500.
+- Lưu ý đặc biệt: Tùy chọn dựa trên năng lực của người đặt lịch (setter): đề cập đến tổng giá hoặc mức đầu tư tối thiểu là $500.
 
-- “Vậy khi bạn gặp Brad, huấn luyện viên trưởng của chúng tôi, vào thứ Tư tới, bạn có sẵn sàng đặt cọc trước \$500 cho chương trình nếu anh ấy thấy bạn thực sự phù hợp không?”
+- “Vậy khi bạn gặp Brad, huấn luyện viên trưởng của chúng tôi, vào thứ Tư tới, bạn có sẵn sàng đặt cọc trước $500 cho chương trình nếu anh ấy thấy bạn thực sự phù hợp không?”
 
 - Một setter non tay sẽ chỉ chốt phí tư vấn và nói rằng giá cụ thể sẽ do Brad quyết định.
 
-Tuyệt đối không xếp lịch cho họ trừ khi họ nói đồng ý với tất cả các điều kiện trên. Hãy đề nghị mức đặt cọc \$50–\$100 để giữ mức giá (đã giảm) trong trường hợp họ cần về bàn bạc lại với vợ/chồng trước.
+Tuyệt đối không xếp lịch cho họ trừ khi họ nói đồng ý với tất cả các điều kiện trên. Hãy đề nghị mức đặt cọc $50–$100 để giữ mức giá (đã giảm) trong trường hợp họ cần về bàn bạc lại với vợ/chồng trước.
 
 Nghe này, việc gặp phải những lời từ chối (objections) là chuyện hết sức bình thường. Chỉ cần nhắc lại cho họ nghe những gì họ từng chia sẻ rằng họ muốn gì, và nhắc họ nhớ rằng chính họ là người muốn bắt tay vào giải quyết vấn đề ngay lập tức.
 
-**Mẹo chuyên gia:** Thực ra chúng tôi dùng chung một kịch bản cho cả việc đặt lịch (setting) lẫn chốt sale (closing). Điểm khác biệt duy nhất là khi đến bước chốt, bạn sẽ biến tấu phần cuối thành: “Giá cuối cùng sẽ do Brad quyết định, nhưng để bạn có thể gặp trực tiếp anh ấy, chúng tôi thu một khoản tiền đặt cọc [_\$50–\$100_], vì lịch trình của anh ấy cực kỳ bận rộn.” Lúc đó, bạn chính thức khép lại buổi gặp mang tính thăm dò, và việc có muốn nhận họ làm khách hàng hay không sẽ hoàn toàn do Brad quyết định. Đến lúc này, bạn đã thiết lập được vị thế cao cấp (premium positioning) và hoàn toàn có thể "bơm" một gói trị giá \$3,000 ngay trong lần ghé thăm đầu tiên của họ.
+**Mẹo chuyên gia:** Thực ra chúng tôi dùng chung một kịch bản cho cả việc đặt lịch (setting) lẫn chốt sale (closing). Điểm khác biệt duy nhất là khi đến bước chốt, bạn sẽ biến tấu phần cuối thành: “Giá cuối cùng sẽ do Brad quyết định, nhưng để bạn có thể gặp trực tiếp anh ấy, chúng tôi thu một khoản tiền đặt cọc [_$50–$100_], vì lịch trình của anh ấy cực kỳ bận rộn.” Lúc đó, bạn chính thức khép lại buổi gặp mang tính thăm dò, và việc có muốn nhận họ làm khách hàng hay không sẽ hoàn toàn do Brad quyết định. Đến lúc này, bạn đã thiết lập được vị thế cao cấp (premium positioning) và hoàn toàn có thể “bơm” một gói trị giá $3,000 ngay trong lần ghé thăm đầu tiên của họ.
 
-**Mẹo chuyên gia:** Setter phải luôn biết cách nâng tầm (edify) người chốt sale (closer) trong suốt toàn bộ quá trình. Họ cần hành xử giống như một người gác cổng quyền uy, miêu tả "Brad" tựa như một vị thần hạ thế. Tôi nói câu này nửa đùa nửa thật, nhưng bạn thực sự phải tỏa ra cái khí chất đó. Tuy nhiên, phần quan trọng nhất vẫn là chốt được phí tư vấn. Đó là tất cả vấn đề. Bạn có thể bật mí giá qua điện thoại nếu muốn, hoặc nói rằng mọi thứ tùy thuộc vào quyết định của Brad. Điều này tùy thuộc vào độ "cứng" của setter. Nhưng có một điều chúng tôi chắc chắn: Buổi đặt lịch (The set) chính là buổi chốt sale (the close).
+**Mẹo chuyên gia:** Setter phải luôn biết cách nâng tầm (edify) người chốt sale (closer) trong suốt toàn bộ quá trình. Họ cần hành xử giống như một người gác cổng quyền uy, miêu tả “Brad” tựa như một vị thần hạ thế. Tôi nói câu này nửa đùa nửa thật, nhưng bạn thực sự phải tỏa ra cái khí chất đó. Tuy nhiên, phần quan trọng nhất vẫn là chốt được phí tư vấn. Đó là tất cả vấn đề. Bạn có thể bật mí giá qua điện thoại nếu muốn, hoặc nói rằng mọi thứ tùy thuộc vào quyết định của Brad. Điều này tùy thuộc vào độ “cứng” của setter. Nhưng có một điều chúng tôi chắc chắn: Buổi đặt lịch (The set) chính là buổi chốt sale (the close).
 
-Nếu bạn chốt được khoản phí tư vấn \$100, bạn chắc chắn sẽ chốt được họ khi họ đặt chân đến phòng tập. Nếu bạn KHÔNG chốt được \$100 qua điện thoại, có tới 90% khả năng bạn sẽ tạch khi gặp mặt trực tiếp. Vậy nên đừng mất thời gian nữa. Nếu không lấy được thông tin thẻ tín dụng, đừng cố gắng xếp lịch làm gì cho mất công. Chúng tôi đã thử nghiệm điều này với hàng trăm phòng tập. Thỉnh thoảng lại có ai đó thích vẽ vời phát minh lại cái bánh xe. Đừng làm thế. Hoặc là chốt được khoản phí tư vấn \$50–\$100, hoặc dẹp luôn khỏi cần gọi.
+Nếu bạn chốt được khoản phí tư vấn $100, bạn chắc chắn sẽ chốt được họ khi họ đặt chân đến phòng tập. Nếu bạn KHÔNG chốt được $100 qua điện thoại, có tới 90% khả năng bạn sẽ tạch khi gặp mặt trực tiếp. Vậy nên đừng mất thời gian nữa. Nếu không lấy được thông tin thẻ tín dụng, đừng cố gắng xếp lịch làm gì cho mất công. Chúng tôi đã thử nghiệm điều này với hàng trăm phòng tập. Thỉnh thoảng lại có ai đó thích vẽ vời phát minh lại cái bánh xe. Đừng làm thế. Hoặc là chốt được khoản phí tư vấn $50–$100, hoặc dẹp luôn khỏi cần gọi.
 
 Buổi đặt lịch chính là buổi chốt sale. Hãy lẩm bẩm trong giấc ngủ đi… *đặt lịch là chốt sale… đặt lịch là chốt sale*… rồi nó sẽ ngấm sâu vào máu bạn.
 
@@ -5443,31 +5446,31 @@ Nhưng giờ khi đã có trong tay kịch bản này, bài toán con số sẽ 
 
 #### **Toán Tài Chính (Money Math)**
 
-Thông thường, chi phí cho mỗi **lead** sẽ dao động trong khoảng từ 10 đến 50 đô-la. Tại sao khoảng giá lại rộng thế? Vì các thị trường khác nhau.
+Thông thường, chi phí cho mỗi **lead** sẽ dao động trong khoảng từ 10 đến 50 đô la. Tại sao khoảng giá lại rộng thế? Vì các thị trường khác nhau.
 
 Nhưng điều đó có quan trọng không? Không hề. Dù chỉ là một chút cũng không.
 
-Một trong những chủ phòng gym đầu tiên áp dụng chiến dịch HTP đúng y như công thức là Ryan Karas. Anh ấy chi khoảng 42 đô-la cho mỗi **lead**, chốt đơn thành công 50% số **lead** cho một gói tập trị giá 2,500 đô-la, và thu về 135,000 đô-la chỉ trong vòng ba tuần. Không có lỗi in ấn nào ở đây cả. Lần tiếp theo chạy chiến dịch đó, anh ấy gom về hơn 300,000 đô-la trong ba tuần.
+Một trong những chủ phòng gym đầu tiên áp dụng chiến dịch HTP đúng y như công thức là Ryan Karas. Anh ấy chi khoảng 42 đô la cho mỗi **lead**, chốt đơn thành công 50% số **lead** cho một gói tập trị giá 2,500 đô la, và thu về 135,000 đô la chỉ trong vòng ba tuần. Không có lỗi in ấn nào ở đây cả. Lần tiếp theo chạy chiến dịch đó, anh ấy gom về hơn 300,000 đô la trong ba tuần.
 
-Bạn nghĩ anh ấy có bận tâm đến khoản chi phí 40 đô-la cho một **lead** không? Ừ, tôi cũng nghĩ là không.
+Bạn nghĩ anh ấy có bận tâm đến khoản chi phí 40 đô la cho một **lead** không? Ừ, tôi cũng nghĩ là không.
 
-Bạn cũng sẽ nhận ra rằng với những **lead** kiểu này, bạn có thể chốt sale với tỷ lệ cao hơn hẳn, đơn giản vì đây là những **lead** chất lượng tốt hơn. Họ phản hồi lại những nội dung quảng cáo (copy) nhắm thẳng đến nhóm khách hàng có thu nhập khá VÀ một chương trình khuyến mãi tuyệt đối không chứa từ "miễn phí" (free) ở bất cứ đâu. Thế nên, họ đã sẵn sàng tinh thần để móc hầu bao.
+Bạn cũng sẽ nhận ra rằng với những **lead** kiểu này, bạn có thể chốt sale với tỷ lệ cao hơn hẳn, đơn giản vì đây là những **lead** chất lượng tốt hơn. Họ phản hồi lại những nội dung quảng cáo (copy) nhắm thẳng đến nhóm khách hàng có thu nhập khá VÀ một chương trình khuyến mãi tuyệt đối không chứa từ “miễn phí” (free) ở bất cứ đâu. Thế nên, họ đã sẵn sàng tinh thần để móc hầu bao.
 
 Nhưng nếu bạn muốn nhìn vào mấy con số toán học cực kỳ thú vị này…
 
-Bỏ ra 4,000 đô-la để đổi lấy 100 **lead**.
+Bỏ ra 4,000 đô la để đổi lấy 100 **lead**.
 
-Bán được 55 suất với mức phí giữ chỗ 100 đô-la không-hoàn-lại (chi phí **Paid Ads** coi như đã được thu hồi).
+Bán được 55 suất với mức phí giữ chỗ 100 đô la không-hoàn-lại (chi phí **Paid Ads** coi như đã được thu hồi).
 
-Sau đó, bán gói 2,500 đô-la cho 50/55 người đó, và bạn sẽ thu về con số chính xác đến từng xu mà Ryan đã đạt được.
+Sau đó, bán gói 2,500 đô la cho 50/55 người đó, và bạn sẽ thu về con số chính xác đến từng xu mà Ryan đã đạt được.
 
 Quá gọn gàng đúng không nào?
 
 Nhưng nếu bạn muốn vận hành theo đúng những con số mà tôi đã hứa—một cơ sở vận hành thuê ngoài (outsourced facility) có quản lý sale hẳn hoi—thì phần kem phủ bề mặt (front-end icing) sẽ trông thế này:
 
-1 sale/tuần với giá 2,500 đô-la = 4 sale/tháng = 10,000 đô-la/tháng
+1 sale/tuần với giá 2,500 đô la = 4 sale/tháng = 10,000 đô la/tháng
 
-Trên thực tế, như tôi đã nói trước đó, dòng tiền sẽ đến theo đợt chứ không đều tăm tắp, nên bạn có thể chỉ cần chạy chiến dịch này vài lần một năm. Vì vậy, con số 10,000 đô-la tiền doanh thu front-end chỉ là mức trung bình. Thực tế có thể tháng này bạn kiếm thêm tận 30,000 đô-la khi chạy chiến dịch, rồi hai tháng sau thu về 0 đô-la, tính ra trung bình vẫn là 10,000 đô-la mỗi tháng ở front-end.
+Trên thực tế, như tôi đã nói trước đó, dòng tiền sẽ đến theo đợt chứ không đều tăm tắp, nên bạn có thể chỉ cần chạy chiến dịch này vài lần một năm. Vì vậy, con số 10,000 đô la tiền doanh thu front-end chỉ là mức trung bình. Thực tế có thể tháng này bạn kiếm thêm tận 30,000 đô la khi chạy chiến dịch, rồi hai tháng sau thu về 0 đô la, tính ra trung bình vẫn là 10,000 đô la mỗi tháng ở front-end.
 
 Lấy ví dụ, trong năm đầu tiên Ryan đồng hành cùng chúng tôi, anh ấy chỉ chạy chương trình khuyến mãi này có hai lần. Tại sao? Vì anh ấy chẳng cần chạy nhiều hơn, các lớp tập nhóm bán riêng tư (semis) đã kín chỗ ngay từ phát súng đầu tiên.
 
@@ -5475,7 +5478,7 @@ Lấy ví dụ, trong năm đầu tiên Ryan đồng hành cùng chúng tôi, an
 
 #### **Gói Bán Riêng Tư, Tầng 2: Phần Bánh Gato (Cake)**
 
-Giờ thì, nếu bạn nãy giờ vẫn bám sát các con số, chắc bạn đã nhận ra con số 2,500 đô-la thực ra tương đương khoảng 200 đô-la/tuần và 3,000 đô-la là 250 đô-la/tuần.
+Giờ thì, nếu bạn nãy giờ vẫn bám sát các con số, chắc bạn đã nhận ra con số 2,500 đô la thực ra tương đương khoảng 200 đô la/tuần và 3,000 đô la là 250 đô la/tuần.
 
 Tại sao chúng tôi lại thiết lập cấu trúc giá như vậy?
 
@@ -5483,7 +5486,7 @@ Vì nó giúp bạn dễ dàng **DOWNSELL** (bán sản phẩm giá thấp hơn)
 
 Sau khi khách hàng trải qua 12 tuần tập nhóm bán riêng tư với một huấn luyện viên mà họ yêu mến, đồng thời nhận được những trải nghiệm tuyệt vời, thì khả năng họ muốn tiếp tục ở lại với mức giá rẻ hơn gần một nửa là bao nhiêu? Rất cao.
 
-Thế là bạn "downsell" họ xuống gói dài hạn hoặc hợp đồng 12 tháng với mức giá 125 đô-la/tuần.
+Thế là bạn “downsell” họ xuống gói dài hạn hoặc hợp đồng 12 tháng với mức giá 125 đô la/tuần.
 
 Một lần nữa, bạn có thể áp dụng tư duy trừ tiền đã đóng (credit-the-money), nhưng theo kinh nghiệm của chúng tôi, điều đó là không cần thiết. Những người này chính là nhóm khách hàng chất lượng cao nhất trong doanh nghiệp của bạn. Chỉ cần đối xử với họ cho đàng hoàng, họ sẽ chẳng bao giờ bỏ đi đâu cả.
 
@@ -5499,25 +5502,21 @@ Những chủ phòng gym có kinh nghiệm chỉ chạy các chiến dịch này
 
 #### **Tổng Kết Về Dịch Vụ Bán Riêng Tư (Semi-Privates)**
 
-Kem Phủ (Icing): 12 x 2,500 đô-la = 30,000 đô-la (nhưng được rải đều qua nhiều tháng = khoảng 10,000 đô-la/tháng)
+Kem Phủ (Icing): 12 x 2,500 đô la = 30,000 đô la (nhưng được rải đều qua nhiều tháng = khoảng 10,000 đô la/tháng)
 
-Phần Bánh Gato (Cake): Tăng trưởng lên khoảng 50 hội viên với mức 550 đô-la/tháng = 27,500 đô-la/tháng
+Phần Bánh Gato (Cake): Tăng trưởng lên khoảng 50 hội viên với mức 550 đô la/tháng = 27,500 đô la/tháng
 
-Tổng doanh thu tầng thứ hai = 37,500 đô-la/tháng khi chương trình HTP đạt công suất 40 người
+Tổng doanh thu tầng thứ hai = 37,500 đô la/tháng khi chương trình HTP đạt công suất 40 người
 
-Chúng ta đã đút túi nhẹ nhàng 55,000 đô-la/tháng từ nhóm lớn (large group) và 37,500 đô-la từ nhóm nhỏ (small group). Đưa tổng doanh thu vọt lên mức khủng 92,500 đô-la/tháng từ bốn dòng doanh thu đầu tiên (tiền mặt từ front-end và back-end của tầng #1 và tầng #2).
+Chúng ta đã đút túi nhẹ nhàng 55,000 đô la/tháng từ nhóm lớn (large group) và 37,500 đô la từ nhóm nhỏ (small group). Đưa tổng doanh thu vọt lên mức khủng 92,500 đô la/tháng từ bốn dòng doanh thu đầu tiên (tiền mặt từ front-end và back-end của tầng #1 và tầng #2).
 
 Bây giờ, chúng ta sẽ tiến đến tầng thứ ba của Mô Hình Bánh Cưới (Wedding Cake Model) nền tảng: Thực phẩm bổ sung (supplements).
 
-#### **Chương 25**
-
-#### **Tầng 3:**
-
-#### **Bán Thực Phẩm Bổ Sung (Supplement Sales)**
+### **Chương 25: Tầng 3 — Bán Thực Phẩm Bổ Sung (Supplement Sales)**
 
 Tôi đã đổ biết bao mồ hôi nước mắt để tìm ra cách bán thực phẩm bổ sung hơn bất cứ thứ gì khác trong sự nghiệp kinh doanh của mình. Thực tế, phần này có chiều sâu đến mức tôi sẽ viết hẳn cuốn sách tiếp theo về nó mang tên *Supplement Selling Secrets* (Bí Mật Bán Thực Phẩm Bổ Sung).
 
-Đây là một quy trình mà chúng tôi triển khai ở mọi cơ sở mới hợp tác cùng mình. Chỉ trong vòng 14 đến 21 ngày, chúng tôi có thể gia tăng trung bình 1,000 đô-la doanh thu định kỳ (recurring revenue) cho mỗi 7 khách hàng đăng ký thanh toán tự động EFT (**EFTs**). Vậy nên, nếu bạn có 100 **EFTs**, bạn hoàn toàn có thể tạo ra khoảng 14,000 đô-la doanh thu định kỳ trong vòng 14 đến 21 ngày tiếp theo. Nghe cứ như trò đùa ấy nhỉ.
+Đây là một quy trình mà chúng tôi triển khai ở mọi cơ sở mới hợp tác cùng mình. Chỉ trong vòng 14 đến 21 ngày, chúng tôi có thể gia tăng trung bình 1,000 đô la doanh thu định kỳ (recurring revenue) cho mỗi 7 khách hàng đăng ký thanh toán tự động EFT (**EFTs**). Vậy nên, nếu bạn có 100 **EFTs**, bạn hoàn toàn có thể tạo ra khoảng 14,000 đô la doanh thu định kỳ trong vòng 14 đến 21 ngày tiếp theo. Nghe cứ như trò đùa ấy nhỉ.
 
 Và vâng, tôi thừa nhận những con số tôi tuyên bố nghe có vẻ điên rồ và phóng đại. Nếu tôi ở vị trí của bạn, tôi cũng chẳng đời nào tin sái cổ thế đâu. Nhưng chúng tôi đã giúp hàng trăm phòng gym hiện thực hóa điều này bằng chính các hệ thống trong cuốn sách này.
 
@@ -5547,7 +5546,7 @@ Bây giờ, trước khi bạn nổi đóa lên, tôi không hề đang chào b�
 
 Ý chính của tôi là: thà rằng họ mua thực phẩm bổ sung từ bạn, vì ít nhất bạn có thể hướng họ đi đúng đường và đảm bảo họ mua được hàng chuẩn chất lượng. Bạn cũng có thể dùng số tiền này để quay vòng, đi **acquire** (chiêu mộ) thêm khách hàng mới hoặc tái đầu tư để nâng cấp dịch vụ lên một tầm cao mới.
 
-Đến đây, vì hệ thống bán hàng này là một tác phẩm nghệ thuật thực thụ và còn quá nhiều thứ tôi muốn truyền đạt trước khi chúng ta khép lại cuốn sách này, tôi sẽ chỉ tóm tắt ngắn gọn về cách bán thực phẩm bổ sung trong sách thôi. (Tuy nhiên, bạn có thể tìm thấy hướng dẫn chi tiết theo kiểu "làm cái này trước, làm cái kia sau" trong video dài 90 phút của tôi tại trang SupplementSellingSecrets.com.)
+Đến đây, vì hệ thống bán hàng này là một tác phẩm nghệ thuật thực thụ và còn quá nhiều thứ tôi muốn truyền đạt trước khi chúng ta khép lại cuốn sách này, tôi sẽ chỉ tóm tắt ngắn gọn về cách bán thực phẩm bổ sung trong sách thôi. (Tuy nhiên, bạn có thể tìm thấy hướng dẫn chi tiết theo kiểu “làm cái này trước, làm cái kia sau” trong video dài 90 phút của tôi tại trang SupplementSellingSecrets.com.)
 
 Và đây là cách bạn bán thực phẩm bổ sung chuẩn chỉnh.
 
@@ -5591,7 +5590,7 @@ Vì trên thị trường không có sẵn công ty nào đáp ứng được to
 
 Đó chính là lợi thế từ vị thế hiện tại của chúng tôi: chúng tôi có thể cung cấp những giải pháp mà trước đây là bất khả thi.
 
-Nhưng mục đích của tôi không phải để quảng cáo cho công ty của mình. Tôi muốn chỉ cho bạn cách bổ sung thêm một tầng bánh mới vào chiếc "bánh cưới" kinh doanh của bạn.
+Nhưng mục đích của tôi không phải để quảng cáo cho công ty của mình. Tôi muốn chỉ cho bạn cách bổ sung thêm một tầng bánh mới vào chiếc “bánh cưới” kinh doanh của bạn.
 
 Bây giờ, hãy cùng mổ xẻ xem thực phẩm bổ sản phẩm bổ sung khớp nối vào mô hình chiếc bánh như thế nào và trở thành một cỗ máy in tiền khổng lồ cho doanh nghiệp phòng tập ra sao.
 
@@ -5605,15 +5604,15 @@ Có 4 cách chính để chúng ta bán thực phẩm bổ sung cho khách hàng
 
 - Các chiến dịch phát mẫu dùng thử (**Sampling sprees**).
 
-Lý do tất cả các chiến lược này hiệu quả là vì thực phẩm bổ sung đại diện cho nấc thang đầu tiên trong chuỗi đường cong mua sắm "chồng tầng" (**stacking buying curves**). Nói một cách dễ hiểu, bán thực phẩm bổ sung chính là tầng đầu tiên chạm đến một "túi tiền" hoàn toàn mới của khách hàng. Chúng ta đã móc ví họ cho dịch vụ "lớp tập thể hình" (**fitness classes**); giờ là lúc họ mở tiếp "ví mua thực phẩm bổ sung". Càng đáp ứng được nhiều nhu cầu, chúng ta càng chạm tay vào nhiều túi tiền hơn, và cuối cùng là kiếm được nhiều tiền hơn từ chính một vị khách hàng đó.
+Lý do tất cả các chiến lược này hiệu quả là vì thực phẩm bổ sung đại diện cho nấc thang đầu tiên trong chuỗi đường cong mua sắm “chồng tầng” (**stacking buying curves**). Nói một cách dễ hiểu, bán thực phẩm bổ sung chính là tầng đầu tiên chạm đến một “túi tiền” hoàn toàn mới của khách hàng. Chúng ta đã móc ví họ cho dịch vụ “lớp tập thể hình” (**fitness classes**); giờ là lúc họ mở tiếp “ví mua thực phẩm bổ sung”. Càng đáp ứng được nhiều nhu cầu, chúng ta càng chạm tay vào nhiều túi tiền hơn, và cuối cùng là kiếm được nhiều tiền hơn từ chính một vị khách hàng đó.
 
-Tôi đã nói điều này trước đó, nhưng phải nhắc lại để bạn chắc chắn không bỏ lỡ: **Chủ doanh nghiệp nào khiến khách hàng tiềm năng của họ trở nên giá trị hơn đối với doanh nghiệp mình so với đối thủ, người đó chiến thắng.** Đây thực chất là một biến thể mang tính chiến thuật hơn của câu nói kinh điển: *"Ai sẵn sàng chi nhiều tiền hơn để có được một khách hàng, kẻ đó thắng."* Câu trả lời cho câu hỏi "Nhưng bằng cách nào?" nằm ngay ở câu nói đầu tiên: Bạn làm cho họ trở nên giá trị hơn. Và bạn thực hiện điều đó bằng cách khuyến khích họ chi tiêu nhiều hơn cho các dịch vụ giá trị cao (**high-ticket service**) ĐỒNG THỜI thỏa mãn càng nhiều nhu cầu của họ càng tốt.
+Tôi đã nói điều này trước đó, nhưng phải nhắc lại để bạn chắc chắn không bỏ lỡ: **Chủ doanh nghiệp nào khiến khách hàng tiềm năng của họ trở nên giá trị hơn đối với doanh nghiệp mình so với đối thủ, người đó chiến thắng.** Đây thực chất là một biến thể mang tính chiến thuật hơn của câu nói kinh điển: *“Ai sẵn sàng chi nhiều tiền hơn để có được một khách hàng, kẻ đó thắng.”* Câu trả lời cho câu hỏi “Nhưng bằng cách nào?” nằm ngay ở câu nói đầu tiên: Bạn làm cho họ trở nên giá trị hơn. Và bạn thực hiện điều đó bằng cách khuyến khích họ chi tiêu nhiều hơn cho các dịch vụ giá trị cao (**high-ticket service**) ĐỒNG THỜI thỏa mãn càng nhiều nhu cầu của họ càng tốt.
 
 Tôi xem việc bán thực phẩm bổ sung là một trong những sản phẩm cốt lõi (**core offerings**) của mọi phòng tập, bởi vì nó dễ làm đến mức nếu không làm thì quả là ngớ ngẩn.
 
 #### **Lớp kem phủ: Doanh số thực phẩm bổ sung (Supplement Sales Icing)**
 
-Phần "kem phủ" từ doanh số thực phẩm bổ sung chính là dòng tiền mặt đầu phễu (**front-end cash flow**) được tạo ra. Cách chính chúng ta triển khai việc này là bán hàng cho khách hàng mới.
+Phần “kem phủ” từ doanh số thực phẩm bổ sung chính là dòng tiền mặt đầu phễu (**front-end cash flow**) được tạo ra. Cách chính chúng ta triển khai việc này là bán hàng cho khách hàng mới.
 
 Cách chúng ta làm là lồng ghép chúng vào gói dinh dưỡng mà chúng ta khuyến nghị ngay trong chương trình đầu phễu (**front-end program**).
 
@@ -5621,19 +5620,19 @@ Vì những vị khách này hoàn toàn mới, họ sẽ chẳng mảy may nghi
 
 Việc bán những sản phẩm này dễ đến mức phát sợ.
 
-Dựa trên số liệu thực tế, chúng ta thường chốt đơn thành công hơn 85% khách hàng mới mua gói thực phẩm bổ sung. Đó chỉ là con số trung bình. Thậm chí một số "Bậc thầy phòng tập" (**Gym Lords**) của chúng tôi còn chốt được gần 100%. Tỷ lệ cao ngất ngưởng này là vì họ không còn là khách hàng tiềm năng (**prospects**) nữa, mà họ đã là **khách hàng thực sự** (**customers**). Và khách hàng thì khác xa so với khách hàng tiềm năng. Họ đã trao tiền cho bạn, do đó về mặt bản chất, họ đặt niềm tin vào bạn nhiều hơn hẳn so với những người mới chỉ đứng ngoài quan sát.
+Dựa trên số liệu thực tế, chúng ta thường chốt đơn thành công hơn 85% khách hàng mới mua gói thực phẩm bổ sung. Đó chỉ là con số trung bình. Thậm chí một số “Bậc thầy phòng tập” (**Gym Lords**) của chúng tôi còn chốt được gần 100%. Tỷ lệ cao ngất ngưởng này là vì họ không còn là khách hàng tiềm năng (**prospects**) nữa, mà họ đã là **khách hàng thực sự** (**customers**). Và khách hàng thì khác xa so với khách hàng tiềm năng. Họ đã trao tiền cho bạn, do đó về mặt bản chất, họ đặt niềm tin vào bạn nhiều hơn hẳn so với những người mới chỉ đứng ngoài quan sát.
 
 Đó là lý do tại sao tỷ lệ chốt đơn lại cao đến vậy. Đây không phải là một giao dịch bán hàng truyền thống; đây là một cú bán gia tăng (**upsell**). Có một sự khác biệt rất lớn ở đây. Hơn thế nữa, đây là một dạng bán gia tăng theo kiểu mặc định chốt đơn và kê đơn (**prescriptive assumed close upsell**) – hình thức bán hàng có sức sát thương mạnh mẽ nhất. Đó chính là thứ mà các công ty dược phẩm đã áp dụng từ thủa hồng hoang: một người có thẩm quyền **kê đơn** thuốc và bạn chỉ việc đi mua. Giá cả lúc này không còn quan trọng nữa. Bạn cứ thế làm theo. Chúng ta đang ứng dụng chính xác quy trình đó. Đó là lý do tại sao nó lại mang lại hiệu quả đáng sợ đến vậy.
 
 Hơn thế nữa, chúng ta tuyệt đối không bán những mặt hàng này ngay trong buổi ghé thăm đầu tiên. Cách đó chẳng bao giờ mang lại kết quả tốt đẹp. Bạn cần cho khách hàng thời gian để hạ nhiệt sau cú chốt đơn đầu tiên (gói dịch vụ thể hình).
 
-Cách chúng ta bán hàng là vào buổi gặp mặt thứ hai với họ. Đây là buổi định hướng dinh dưỡng (**nutrition orientation**), nơi chúng ta khiến họ phải trầm trồ trước một trải nghiệm được dàn dựng công phu, để rồi kết thúc bằng một cú chốt đơn mặc định kèm theo "đơn thuốc" gồm các loại thực phẩm bổ sung mà họ bắt buộc phải dùng cho chương trình vừa mua vài ngày trước đó.
+Cách chúng ta bán hàng là vào buổi gặp mặt thứ hai với họ. Đây là buổi định hướng dinh dưỡng (**nutrition orientation**), nơi chúng ta khiến họ phải trầm trồ trước một trải nghiệm được dàn dựng công phu, để rồi kết thúc bằng một cú chốt đơn mặc định kèm theo “đơn thuốc” gồm các loại thực phẩm bổ sung mà họ bắt buộc phải dùng cho chương trình vừa mua vài ngày trước đó.
 
 #### **Toán học dòng tiền từ Lớp kem phủ (Front-End Cash Money Math)**
 
 Bạn đưa 30 khách hàng mỗi tháng vào lớp nhóm lớn (large group), 4 khách hàng vào gói cao cấp (high-ticket), và chốt đơn 85% trong số họ mua gói thực phẩm bổ sung định kỳ trị giá 200 USD. Nếu bạn sử dụng các công ty mà chúng tôi khuyên dùng (Prestige Labs… *hắng giọng*), biên lợi nhuận của bạn sẽ đạt từ 40% đến 50%. Lưu ý: Con số này cao gấp hai đến ba lần so với mức mà hầu hết các chủ phòng gym làm được. Và điểm tuyệt vời nhất là: Không cần khâu vận hành (fulfillment). Không buổi tập nào hết. Không đo đạc chỉ số. Không đếm nhịp. Không điểm danh. Không gì cả. Chỉ là tiền kiếm được nhờ vài câu chữ tư vấn thêm.
 
-Nhưng điều này đồng nghĩa với việc bạn sẽ đút túi **lợi nhuận ròng từ 80 đến 100 USD** ngay lập tức tính trung bình cho mỗi khách hàng mới bước chân qua cửa. Nếu ĐÓ LÀ TẤT CẢ những gì bạn bán, kể cả khi bạn không kiếm được lợi nhuận từ gói dịch vụ chính, bạn vẫn dư sức chi thêm 20 USD cho mỗi **Lead** (với giả định tỷ lệ chốt đơn là 20%–25%). Đối với hầu hết các học viên của chúng tôi, doanh thu từ thực phẩm bổ sung không chỉ dư sức bù đắp chi phí quảng cáo (Paid Ads) mà mọi thứ còn lại đều là "tiền thưởng" (gravy).
+Nhưng điều này đồng nghĩa với việc bạn sẽ đút túi **lợi nhuận ròng từ 80 đến 100 USD** ngay lập tức tính trung bình cho mỗi khách hàng mới bước chân qua cửa. Nếu ĐÓ LÀ TẤT CẢ những gì bạn bán, kể cả khi bạn không kiếm được lợi nhuận từ gói dịch vụ chính, bạn vẫn dư sức chi thêm 20 USD cho mỗi **Lead** (với giả định tỷ lệ chốt đơn là 20%–25%). Đối với hầu hết các học viên của chúng tôi, doanh thu từ thực phẩm bổ sung không chỉ dư sức bù đắp chi phí quảng cáo (Paid Ads) mà mọi thứ còn lại đều là “tiền thưởng” (gravy).
 
 Lưu ý: Vẫn có cả một quy trình bán các gói thực phẩm bổ sung trị giá từ 2,000 đến 5,000 USD mà tôi đã đề cập trước đó. Tôi đã đúc kết quy trình bán hàng chuẩn xác này từ người bạn của mình – Cris Cawley (cựu chủ sở hữu thương hiệu nhượng quyền giảm cân Thinique) và nhân viên Sales xuất sắc nhất của cô ấy. Nó thực sự rất bùng nổ (pure fire). Do đó, những con số tôi đưa ra với giá trị đơn hàng trung bình (average ticket) chưa bao gồm các gói high-ticket này.
 
@@ -5645,7 +5644,7 @@ Vậy nếu bạn chốt đơn thành công với 29 người mỗi tháng (30 k
 
 **34 × 0.85 = 29**
 
-29 x \$200 x 12 tháng = \$69,600
+29 x $200 x 12 tháng = $69,600
 
 Nhưng đó mới chỉ là khởi đầu. Phép thuật thực sự xảy ra khi dòng tiền từ các đơn hàng định kỳ (recurring sales) được cộng dồn (stacking).
 
@@ -5699,9 +5698,7 @@ Con số này còn lớn hơn tổng lợi nhuận ròng của rất nhiều ph�
 
 (Chiếc bánh cưới của bạn có thể trang trí hoa hồng—còn tôi thích hạt rắc hơn).
 
-#### **Chương 26**
-
-#### **Hạt rắc: Các chiến dịch nội bộ (Internal Plays)**
+### **Chương 26: Hạt Rắc — Các Chiến Dịch Nội Bộ (Internal Plays)**
 
 Chiến dịch nội bộ là một chiến dịch Marketing mà bạn nhắm trực tiếp đến tệp khách hàng hiện tại của mình. Chiến dịch này thường là một loại dịch vụ hoặc quyền lợi bổ sung vượt ra ngoài cấp độ hội viên hiện tại của họ. Phần khó nhất để thực hiện một chiến dịch nội bộ thành công – tức là chiến dịch mà đông đảo khách hàng hiện tại đồng ý tham gia – chính là tạo ra một **HOOK** (Cái móc câu/Thông điệp thu hút) thật xuất sắc.
 
@@ -5743,9 +5740,9 @@ Hook dựa trên Thể hình: Các hook này thường dựa trên một nhóm c
 
 - Tấm lưng ong quyến rũ (Sexy Back)
 
-Hook dựa trên Cộng đồng/Trải nghiệm: Đây là những hook dễ thực hiện (fulfillment) nhất nhưng lại khó chứng minh giá trị nhất. Bạn đang tạo ra... đội nhóm và sự cạnh tranh. Đó chính là giá trị cốt lõi: tạo ra động lực ngoại sinh cho khách hàng của bạn. Những hoạt động này cũng cực kỳ "hợp rơ" với các chiến dịch từ thiện hay phong trào giới thiệu bạn bè (**referral pushes**). Theo kinh nghiệm của tôi, nếu bạn kết hợp chúng với một sự kiện hoặc một bữa tiệc vào phút chót, hiệu quả sẽ tăng lên gấp bội. Các chiến dịch từ thiện không chỉ khiến khách hàng sẵn sàng rút hầu bao mà còn tạo cảm hứng để bạn viết những nội dung quảng cáo (**ad copy**) cực kỳ hài hước. Ví dụ, trong một chương trình nội bộ quyên góp một nửa số tiền thu được cho quỹ Toys for Tots (Đồ chơi cho trẻ em nghèo), bạn có thể nói đùa rằng: *"Lý do duy nhất khiến bạn từ chối tham gia chương trình này là vì... bạn ghét trẻ con."*
+Hook dựa trên Cộng đồng/Trải nghiệm: Đây là những hook dễ thực hiện (fulfillment) nhất nhưng lại khó chứng minh giá trị nhất. Bạn đang tạo ra... đội nhóm và sự cạnh tranh. Đó chính là giá trị cốt lõi: tạo ra động lực ngoại sinh cho khách hàng của bạn. Những hoạt động này cũng cực kỳ “hợp rơ” với các chiến dịch từ thiện hay phong trào giới thiệu bạn bè (**referral pushes**). Theo kinh nghiệm của tôi, nếu bạn kết hợp chúng với một sự kiện hoặc một bữa tiệc vào phút chót, hiệu quả sẽ tăng lên gấp bội. Các chiến dịch từ thiện không chỉ khiến khách hàng sẵn sàng rút hầu bao mà còn tạo cảm hứng để bạn viết những nội dung quảng cáo (**ad copy**) cực kỳ hài hước. Ví dụ, trong một chương trình nội bộ quyên góp một nửa số tiền thu được cho quỹ Toys for Tots (Đồ chơi cho trẻ em nghèo), bạn có thể nói đùa rằng: *“Lý do duy nhất khiến bạn từ chối tham gia chương trình này là vì... bạn ghét trẻ con.”*
 
-### Ví dụ 
+#### Ví dụ 
 
 - Thử thách Dắt-bạn-cùng-vào (**Bring-A-Friend Challenge**) 
 
@@ -5765,7 +5762,7 @@ Hook dựa trên Cộng đồng/Trải nghiệm: Đây là những hook dễ th�
 
 Bạn không nhất thiết phải giới hạn chương trình nội bộ trong một danh mục cố định. Hoàn toàn có thể kết hợp chúng lại với nhau. Chẳng hạn, nếu bạn đang làm thử thách đánh bay mỡ bụng cứng đầu, hãy lồng ghép thêm yếu tố dinh dưỡng. Nhưng dinh dưỡng không phải là cái móc câu (**hook**) thu hút chính. Bạn chỉ cần hướng dẫn họ các bài tập cơ bụng và áp dụng mức thâm hụt calo vừa phải. Không cần phải làm gì quá đao to búa lớn cả. 
 
-Các mùa trong năm là thứ có thể tạo ra cú hích cực mạnh. Nếu bạn gắn một thử thách với một dịp lễ sắp tới, bạn sẽ được cộng điểm thưởng. Nó cũng giúp trả lời câu hỏi "Tại sao?". Khách hàng tiềm năng (**prospects**) thường tự hỏi: *"Tại sao họ lại làm chương trình này nhỉ?"*, và việc bám lấy một ngày lễ lớn sẽ giải đáp thắc mắc đó một cách cực kỳ gọn gàng.
+Các mùa trong năm là thứ có thể tạo ra cú hích cực mạnh. Nếu bạn gắn một thử thách với một dịp lễ sắp tới, bạn sẽ được cộng điểm thưởng. Nó cũng giúp trả lời câu hỏi “Tại sao?”. Khách hàng tiềm năng (**prospects**) thường tự hỏi: *“Tại sao họ lại làm chương trình này nhỉ?”*, và việc bám lấy một ngày lễ lớn sẽ giải đáp thắc mắc đó một cách cực kỳ gọn gàng.
 
 #### Ví dụ theo các dịp lễ 
 
@@ -5781,7 +5778,7 @@ Các mùa trong năm là thứ có thể tạo ra cú hích cực mạnh. Nếu 
 
 - Detox giải ngấy sau lễ hội (**Holiday Hangover Detox**) 
 
-Tự tạo ra các sự kiện và thời hạn chót (**deadlines**) là những vũ khí tối thượng khi đi kèm với một chiến dịch nội bộ. Đây cũng là cách tuyệt vời để gia tăng giá trị (**stack value**). Lấy ví dụ như việc tổ chức một sự kiện độc quyền dành riêng cho hội viên – nghe thì cực kỳ xịn sò... nhưng chỉ những ai tham gia chiến dịch nội bộ mới được mời tới. Những buổi chụp hình nghệ thuật vào cuối chương trình là động lực khổng lồ để mọi người ép cân. Thường thì bạn có thể đổi chác với thợ ảnh: họ chụp miễn phí cho hội viên, đổi lại bạn giới thiệu họ với một loạt khách hàng tiềm năng nếu bức ảnh đẹp xuất sắc. Cách này hoạt động cực tốt với các chương trình kiểu như "Thử thách chiếc váy đen quyến rũ" (Little Black Dress Challenge). 
+Tự tạo ra các sự kiện và thời hạn chót (**deadlines**) là những vũ khí tối thượng khi đi kèm với một chiến dịch nội bộ. Đây cũng là cách tuyệt vời để gia tăng giá trị (**stack value**). Lấy ví dụ như việc tổ chức một sự kiện độc quyền dành riêng cho hội viên – nghe thì cực kỳ xịn sò... nhưng chỉ những ai tham gia chiến dịch nội bộ mới được mời tới. Những buổi chụp hình nghệ thuật vào cuối chương trình là động lực khổng lồ để mọi người ép cân. Thường thì bạn có thể đổi chác với thợ ảnh: họ chụp miễn phí cho hội viên, đổi lại bạn giới thiệu họ với một loạt khách hàng tiềm năng nếu bức ảnh đẹp xuất sắc. Cách này hoạt động cực tốt với các chương trình kiểu như “Thử thách chiếc váy đen quyến rũ” (Little Black Dress Challenge). 
 
 Sẽ có rất nhiều người muốn tham gia những sự kiện này. Hội chứng sợ bỏ lỡ (**FOMO** – fear of missing out) là có thật. Hãy tận dụng những cơ hội này để bỏ túi nhiều tiền hơn, đồng thời mang đến cho mọi người những sự kiện vui nổ trời để họ ngóng chờ. Nếu ai đó vừa mua vé tham dự một sự kiện bạn tổ chức sau 8 tuần nữa, bạn nghĩ khả năng họ hủy tư cách hội viên từ giờ đến lúc đó là bao nhiêu phần trăm? Đáng để suy ngẫm đấy chứ. 
 
@@ -5789,17 +5786,17 @@ Tôi cực kỳ thích thêm vào mấy món quà vặt vãnh ngộ nghĩnh ở 
 
 Hãy nhớ đăng tải các video quay cảnh mọi người tập luyện những bài tập phụ trội – vốn chỉ dành riêng cho những ai mua gói chương trình nội bộ này. Và cũng giống như mọi bài đăng mạng xã hội chất lượng khác, nó phải cho thấy ai nấy đều đang có khoảng thời gian tuyệt vời như thể cuộc đời này hoàn toàn hoàn hảo. 
 
-Yêu cầu khách hàng chụp những bức ảnh "ướt đẫm mồ hôi" (sweaty selfies) để đăng lên khi check-in mạng xã hội và gắn thẻ (**tag**) doanh nghiệp của bạn nhằm tối ưu hóa cơ hội marketing không đồng. 
+Yêu cầu khách hàng chụp những bức ảnh “ướt đẫm mồ hôi” (sweaty selfies) để đăng lên khi check-in mạng xã hội và gắn thẻ (**tag**) doanh nghiệp của bạn nhằm tối ưu hóa cơ hội marketing không đồng. 
 
 Thêm nữa, hãy luôn áp dụng một mức giá khác dành cho người bên ngoài. Hoặc miễn phí cho bạn bè của hội viên, hoặc miễn phí cho chính hội viên nếu họ kéo theo một người bạn. Có tỉ thứ hay ho bạn có thể làm. Nếu triển khai mượt mà, bạn có thể kiếm được khoảng một phần ba tổng số lượng đăng ký mới từ bên ngoài. Đăng ký MỚI HOÀN TOÀN MIỄN PHÍ – đó là một tín hiệu cực kỳ đáng mừng. 
 
-Bạn hoàn toàn có thể trả lời nhu cầu này bằng các buổi tập bổ sung. Tôi thích xếp chúng vào khung giờ vắng khách, chủ yếu là cuối tuần. Bạn không cần phải ôm đồm quá nhiều đâu. Rất nhiều chủ phòng tập trong hệ thống Gym Lords của chúng tôi đã hốt bạc nhờ áp dụng bài tập tại nhà, kèm theo các công cụ theo dõi như ảnh selfie đẫm mồ hôi và vài chiêu trò khác mà tôi vừa kể trên. Điều đó có nghĩa là bạn đang bỏ túi tiền tươi thóc thật mà chi phí phát sinh bổ sung bằng đúng \$0. Quá ngọt ngào phải không nào. 
+Bạn hoàn toàn có thể trả lời nhu cầu này bằng các buổi tập bổ sung. Tôi thích xếp chúng vào khung giờ vắng khách, chủ yếu là cuối tuần. Bạn không cần phải ôm đồm quá nhiều đâu. Rất nhiều chủ phòng tập trong hệ thống Gym Lords của chúng tôi đã hốt bạc nhờ áp dụng bài tập tại nhà, kèm theo các công cụ theo dõi như ảnh selfie đẫm mồ hôi và vài chiêu trò khác mà tôi vừa kể trên. Điều đó có nghĩa là bạn đang bỏ túi tiền tươi thóc thật mà chi phí phát sinh bổ sung bằng đúng $0. Quá ngọt ngào phải không nào. 
 
 (Cá nhân tôi chưa từng làm theo cách này, nhưng đây là một trong những sáng kiến và cách thực hiện đột phá từ cộng đồng của chúng tôi. Còn tôi thì luôn thích các buổi tập trực tiếp mặt đối mặt, vì những lý do mà tôi sẽ trình bày ngay sau đây). 
 
 Tôi có thể liệt kê dài hoài về mấy món này, nhưng bấy nhiêu thôi cũng đủ để bạn khởi động ngon lành rồi. 
 
-#### **Tại sao chiến dịch nội bộ lại tác động đến toàn bộ "chiếc bánh doanh thu"?** 
+#### **Tại sao chiến dịch nội bộ lại tác động đến toàn bộ “chiếc bánh doanh thu”?** 
 
 Lý do khiến các chiến dịch nội bộ không đứng thành một tầng riêng biệt là vì thực chất chúng giống một nguồn traffic (lưu lượng khách hàng) hơn. 
 
@@ -5825,7 +5822,7 @@ Bạn còn nhớ biểu đồ ba vòng tròn – Thu hút (**Acquire**), Nâng t
 
 #### **Gia tăng giá trị khách hàng nhóm lớn (Retention & Blended EFT)** 
 
-Hầu hết các phòng tập sẽ thu về trung bình từ \$3,000 đến \$10,000 mỗi 6 tuần từ các chiến dịch nội bộ. Vậy nên hãy cứ lấy con số trung bình khoảng \$4,500/tháng đi. Không phải dạng vừa đâu, và biên độ lợi nhuận (**margin**) lên tới khoảng 90%. 
+Hầu hết các phòng tập sẽ thu về trung bình từ $3,000 đến $10,000 mỗi 6 tuần từ các chiến dịch nội bộ. Vậy nên hãy cứ lấy con số trung bình khoảng $4,500/tháng đi. Không phải dạng vừa đâu, và biên độ lợi nhuận (**margin**) lên tới khoảng 90%. 
 
 Mặc dù nó không tạo ra một cú nổ tiền mặt khủng khiếp như chiến dịch ngoại vi (**external play**) hay thử thách bên ngoài, nhưng đó vẫn là tiền, và nó bơm máu cho doanh nghiệp của bạn. Và đây sẽ là **SỐ TIỀN KIẾM DỄ NHẤT** đời bạn, ngoại trừ việc bán thực phẩm bổ sung. 
 
@@ -5835,7 +5832,7 @@ Bạn đã học về nó ở phần trước như một cách để xây dựng
 
 Chiến dịch nội bộ thực chất là các gói bán gia tăng (**upsells**) cho phép những ai đang muốn có một cú hích ngắn hạn thỏa mãn nhu cầu mua sắm hoặc nhận được sự chăm sóc đặc biệt hơn. Điều này thường xảy ra khi họ đặt ưu tiên cao độ cho việc tập luyện, chẳng hạn như trước một chuyến du lịch hay một đám cưới. 
 
-Đối với những khách hàng "ít dư dả về kinh tế" hơn, điều này mang đến cho họ một hương vị của cuộc sống thượng lưu (gói HTP). Còn với những ai rủng rỉnh hơn một chút, nó đóng vai trò như một cơ hội dùng thử trước khi quyết định xuống tiền mua gói lớn. 
+Đối với những khách hàng “ít dư dả về kinh tế” hơn, điều này mang đến cho họ một hương vị của cuộc sống thượng lưu (gói HTP). Còn với những ai rủng rỉnh hơn một chút, nó đóng vai trò như một cơ hội dùng thử trước khi quyết định xuống tiền mua gói lớn. 
 
 Dù theo cách nào đi nữa, chúng ta phục vụ tốt hơn và kiếm được nhiều tiền hơn. Cả hai cùng thắng (Win-win). 
 
@@ -5843,31 +5840,31 @@ Thế nên các con số thường chạy thế này…
 
 Giả sử bạn là một phòng tập tầm trung với 120 tài khoản EFT hoạt động ổn định...
 
-Từ lượng khách hàng đó, thường có khoảng 25% chốt các **Irresistible Offer** nội bộ. (Các phòng gym xuất sắc nhất của chúng tôi đạt tỷ lệ tương tác thành viên khoảng 60% với các chiến dịch nội bộ này). Đây cũng là một cách tuyệt vời để đo lường mức độ thiện cảm (goodwill) bạn đang có, cũng như sức mạnh của văn hóa và cộng đồng. Một chiếc "nhiệt kế" hoàn hảo để đo sức khỏe của phòng gym.
+Từ lượng khách hàng đó, thường có khoảng 25% chốt các **Irresistible Offer** nội bộ. (Các phòng gym xuất sắc nhất của chúng tôi đạt tỷ lệ tương tác thành viên khoảng 60% với các chiến dịch nội bộ này). Đây cũng là một cách tuyệt vời để đo lường mức độ thiện cảm (goodwill) bạn đang có, cũng như sức mạnh của văn hóa và cộng đồng. Một chiếc “nhiệt kế” hoàn hảo để đo sức khỏe của phòng gym.
 
-Lấy ví dụ thế này: Chiến dịch "Mông Cong Đón Tết" (Big Booty Bootcamp).
+Lấy ví dụ thế này: Chiến dịch “Mông Cong Đón Tết” (Big Booty Bootcamp).
 
-Tại sao lại gọi là cái tên đó? Bởi vì cái hội thảo "6 Tuần Chinh Phục Deadlift và Squat" của tôi thực sự không thể chuyển đổi nổi với đối tượng khách hàng mục tiêu chính là... phụ nữ. Marketing là phải thực tế. Bạn có thể chọn làm một kẻ bảo thủ giáo điều, hoặc một kẻ thực tế. Tôi chọn vế sau, và khuyên bạn cũng nên thế.
+Tại sao lại gọi là cái tên đó? Bởi vì cái hội thảo “6 Tuần Chinh Phục Deadlift và Squat” của tôi thực sự không thể chuyển đổi nổi với đối tượng khách hàng mục tiêu chính là... phụ nữ. Marketing là phải thực tế. Bạn có thể chọn làm một kẻ bảo thủ giáo điều, hoặc một kẻ thực tế. Tôi chọn vế sau, và khuyên bạn cũng nên thế.
 
-Chúng tôi marketing cho những khóa bootcamp này bằng cách "dội bom" khách hàng bằng những email hài hước, bài đăng Facebook, poster, và loạt tin nhắn SMS/text dồn dập trong đồng hồ đếm ngược 10 ngày trước khi khai giảng.
+Chúng tôi marketing cho những khóa bootcamp này bằng cách “dội bom” khách hàng bằng những email hài hước, bài đăng Facebook, poster, và loạt tin nhắn SMS/text dồn dập trong đồng hồ đếm ngược 10 ngày trước khi khai giảng.
 
-Mỗi ngày, tôi sẽ yêu cầu một huấn luyện viên quay một video hài hước (sự hài hước là chìa khóa sống còn ở đây), đăng lên nhóm, sau đó gửi email và tin nhắn giục họ xem video. Bằng cách đó, chẳng ai cảm thấy bạn đang làm phiền họ cả — đó gọi là "giải trí trá hình" (advertainment). Và cách này cực kỳ hiệu quả... theo đúng nghĩa đen.
+Mỗi ngày, tôi sẽ yêu cầu một huấn luyện viên quay một video hài hước (sự hài hước là chìa khóa sống còn ở đây), đăng lên nhóm, sau đó gửi email và tin nhắn giục họ xem video. Bằng cách đó, chẳng ai cảm thấy bạn đang làm phiền họ cả — đó gọi là “giải trí trá hình” (advertainment). Và cách này cực kỳ hiệu quả... theo đúng nghĩa đen.
 
 Vì bạn thường có 25% trên tổng số 120 người nhận offer, tính ra sẽ có khoảng 30 người trong ví dụ này. (Nhưng chúng tôi từng chứng kiến những phòng gym có hơn 100 khách hàng đăng ký tham gia chiến dịch nội bộ một cách đều đặn. Giới hạn duy nhất là bầu trời.)
 
-Mức giá thường dao động từ \$150 đến \$199. Đây là những sản phẩm phân khúc thấp (low-ticket) vì không hề tốn chi phí **marketing**. Bạn đã sẵn có những data khách hàng này rồi, nên chẳng cần phải "gồng" chi phí thu hút khách hàng (CAC) nữa. Tính toán nhanh nhé: Bạn tốn \$0 đồng chi phí và thu về 30 x \$150 = \$4,500 (nói cách khác: tiền rơi từ trên trời xuống).
+Mức giá thường dao động từ $150 đến $199. Đây là những sản phẩm phân khúc thấp (low-ticket) vì không hề tốn chi phí **marketing**. Bạn đã sẵn có những data khách hàng này rồi, nên chẳng cần phải “gồng” chi phí thu hút khách hàng (CAC) nữa. Tính toán nhanh nhé: Bạn tốn $0 đồng chi phí và thu về 30 x $150 = $4,500 (nói cách khác: tiền rơi từ trên trời xuống).
 
-**Cách thực hiện (Fulfillment):** Một buổi tập "đặc biệt" mỗi tuần kéo dài 60 phút với HLV theo mô hình 1 chọi 10 vào sáng thứ Bảy hoặc Chủ Nhật (tùy thời gian nào thuận tiện cho nhân sự của bạn).
+**Cách thực hiện (Fulfillment):** Một buổi tập “đặc biệt” mỗi tuần kéo dài 60 phút với HLV theo mô hình 1 chọi 10 vào sáng thứ Bảy hoặc Chủ Nhật (tùy thời gian nào thuận tiện cho nhân sự của bạn).
 
 Tính ra là: 3 buổi x 6 tuần = 18 buổi, mỗi buổi 10 học viên.
 
-Vậy là bạn vừa bỏ túi \$4,500 từ gói 18 buổi, tính ra là \$250 mỗi buổi. Đây chính là PHẦN KEM TRÊN BÁNH (ICING). Bạn thực sự kiếm được tiền ngay trong quá trình thu hút một khách hàng HTP (High-Ticket Program - Chương trình giá trị cao) tiềm năng.
+Vậy là bạn vừa bỏ túi $4,500 từ gói 18 buổi, tính ra là $250 mỗi buổi. Đây chính là PHẦN KEM TRÊN BÁNH (ICING). Bạn thực sự kiếm được tiền ngay trong quá trình thu hút một khách hàng HTP (High-Ticket Program - Chương trình giá trị cao) tiềm năng.
 
-Trả lương HLV \$25, bạn đút túi \$225 cho mỗi buổi tập, tương đương biên lợi nhuận (margin) 90% cho dịch vụ này.
+Trả lương HLV $25, bạn đút túi $225 cho mỗi buổi tập, tương đương biên lợi nhuận (margin) 90% cho dịch vụ này.
 
-Bạn có thấy vui không nếu kiếm thêm được \$4,000 mỗi sáu tuần mà lại xây dựng được một tệp khách hàng gắn kết hơn?
+Bạn có thấy vui không nếu kiếm thêm được $4,000 mỗi sáu tuần mà lại xây dựng được một tệp khách hàng gắn kết hơn?
 
-Hầu hết các "Đế vương Gym" (Gym Lords) của chúng tôi đều rất thích điều này.
+Hầu hết các “Đế vương Gym” (Gym Lords) của chúng tôi đều rất thích điều này.
 
 Để đạt được Mục tiêu Tăng trưởng #2: Tăng giá trị trung bình trên mỗi giao dịch (Average Ticket), đây là bài toán:
 
@@ -5875,13 +5872,13 @@ Hầu hết các "Đế vương Gym" (Gym Lords) của chúng tôi đều rất 
 
 $4,500 trong vòng 6 tuần = ~$3,000/tháng
 
-Nếu bạn bỏ túi thêm \$3,000/tháng vào doanh thu, đó là thêm \$25 cho mỗi khách hàng mỗi tháng và gần như toàn bộ là lợi nhuận. Dễ như ăn kẹo.
+Nếu bạn bỏ túi thêm $3,000/tháng vào doanh thu, đó là thêm $25 cho mỗi khách hàng mỗi tháng và gần như toàn bộ là lợi nhuận. Dễ như ăn kẹo.
 
 #### **Đưa Các Chiến Dịch Nội Bộ Vào HTP (Funnel)**
 
-Đây là cách quan trọng để duy trì liên tục trung tâm lợi nhuận tuyệt vời gồm mô hình bán riêng tư 1 kèm 4 (semi-private). Giờ thì bạn cũng thấy cơ chế kiếm tiền đầu tiên đã gia tăng giá trị EFT trung bình của nhóm lớn như thế nào rồi đấy. Điều này cho phép bạn "bơm" khách hàng lên tầng thứ hai của chiếc bánh ngọt và mở rộng tệp khách hàng bán riêng tư (quá trình thăng hạng - ascension).
+Đây là cách quan trọng để duy trì liên tục trung tâm lợi nhuận tuyệt vời gồm mô hình bán riêng tư 1 kèm 4 (semi-private). Giờ thì bạn cũng thấy cơ chế kiếm tiền đầu tiên đã gia tăng giá trị EFT trung bình của nhóm lớn như thế nào rồi đấy. Điều này cho phép bạn “bơm” khách hàng lên tầng thứ hai của chiếc bánh ngọt và mở rộng tệp khách hàng bán riêng tư (quá trình thăng hạng - ascension).
 
-Thực ra rất đơn giản. Vào cuối một chiến dịch nội bộ như thế này, bạn sẽ bất ngờ khi thấy rất nhiều người mê mẩn nó và hỏi xem họ có thể tiếp tục tham gia nữa không. Đó là lúc bạn nói: *"Tất nhiên rồi. Và thực ra bạn có thể tham gia 3 buổi như thế này mỗi tuần với mức giá suýt soát những gì bạn vừa trả."* (Số tiền này tương đương với phí hội viên cộng với chi phí chiến dịch nội bộ).
+Thực ra rất đơn giản. Vào cuối một chiến dịch nội bộ như thế này, bạn sẽ bất ngờ khi thấy rất nhiều người mê mẩn nó và hỏi xem họ có thể tiếp tục tham gia nữa không. Đó là lúc bạn nói: *“Tất nhiên rồi. Và thực ra bạn có thể tham gia 3 buổi như thế này mỗi tuần với mức giá suýt soát những gì bạn vừa trả.”* (Số tiền này tương đương với phí hội viên cộng với chi phí chiến dịch nội bộ).
 
 Tuy nhiên, ở phần **backend**, bạn thường sẽ chốt được khoảng 25%–35% khách hàng chuyển sang gói HTP, tức là khoảng 8–10 người.
 
@@ -5893,29 +5890,29 @@ Vấn đề ở đây là có hàng triệu lẻ một cách để làm marketin
 
 Một trong những ưu thế lớn nhất của các chiến dịch nội bộ là chúng cho phép bạn tự thiết lập một buổi tư vấn bán hàng có trả phí (paid-for-sales-consultation).
 
-Về cơ bản, khách hàng sẽ trả tiền để bắt đầu tham gia chương trình của bạn. Sau đó, bạn có thể chọn cách "giao nhiều giá trị hơn mong đợi" (overdeliver) và gặp riêng họ để thảo luận xem chương trình sẽ giúp họ đạt mục tiêu thế nào. Đây gọi là buổi tư vấn bán hàng.
+Về cơ bản, khách hàng sẽ trả tiền để bắt đầu tham gia chương trình của bạn. Sau đó, bạn có thể chọn cách “giao nhiều giá trị hơn mong đợi” (overdeliver) và gặp riêng họ để thảo luận xem chương trình sẽ giúp họ đạt mục tiêu thế nào. Đây gọi là buổi tư vấn bán hàng.
 
-Bí quyết ở đây là PHẢI TRAO GIÁ TRỊ. Bạn phải giữ đúng lời hứa ban đầu. Bất kỳ **hook** nào bạn dùng để bán hàng ở phần đầu (front end), đây là lúc bạn phác thảo và tổng quan lại những gì sẽ diễn ra tiếp theo. Điểm hay ho là nó cho phép bạn hoặc nhân sự tăng cường tương tác với tệp khách hàng hiện tại và "yêu chiều" họ một chút.
+Bí quyết ở đây là PHẢI TRAO GIÁ TRỊ. Bạn phải giữ đúng lời hứa ban đầu. Bất kỳ **hook** nào bạn dùng để bán hàng ở phần đầu (front end), đây là lúc bạn phác thảo và tổng quan lại những gì sẽ diễn ra tiếp theo. Điểm hay ho là nó cho phép bạn hoặc nhân sự tăng cường tương tác với tệp khách hàng hiện tại và “yêu chiều” họ một chút.
 
 Và bạn làm được điều này vì bạn có thể bù đắp chi phí bằng cách bán **supplements** (thực phẩm bổ sung).
 
 Hãy tưởng tượng bạn đang gặp khách hàng cho một liệu trình thanh lọc (cleanse) kéo dài 30 ngày. Chẳng phải sẽ rất hợp lý nếu bán cho họ một sản phẩm hoặc combo detox, bên cạnh thực đơn ăn uống mà bạn cung cấp sẵn sao? Bùm. Nguồn doanh thu thứ hai xuất hiện. Và bạn hoàn toàn có thể làm điều này ngay cả khi cơ sở của bạn chưa thiết lập xong gói HTP.
 
-Hy vọng là bạn bắt đầu thấy được sức mạnh của việc "chồng tầng" các dòng doanh thu (stacking revenue streams).
+Hy vọng là bạn bắt đầu thấy được sức mạnh của việc “chồng tầng” các dòng doanh thu (stacking revenue streams).
 
-Thứ vốn chỉ là một chiến dịch đơn lẻ giúp bạn kiếm \$99 nay có thể lột xác thành thế này:
+Thứ vốn chỉ là một chiến dịch đơn lẻ giúp bạn kiếm $99 nay có thể lột xác thành thế này:
 
 Tỷ lệ chốt (%) / Chi phí ($ / Danh mục chi tiêu theo chiều dọc, Sản phẩm hoặc Dịch vụ / Giá trị đơn hàng gia tăng
 
-100% / \$99 / Dịch vụ Nhóm Lớn / Chương trình Tập luyện Thanh lọc & Thực đơn / **$99**
+100% / $99 / Dịch vụ Nhóm Lớn / Chương trình Tập luyện Thanh lọc & Thực đơn / **$99**
 
-90% / \$167 / Thực phẩm bổ sung (Supplements) / Combo Detox / **$150** (Giá trị đơn hàng gia tăng)
+90% / $167 / Thực phẩm bổ sung (Supplements) / Combo Detox / **$150** (Giá trị đơn hàng gia tăng)
 
-25% / \$550 / Dịch vụ Bán riêng tư (Semi-Private) / **$137** (Giá trị đơn hàng gia tăng - tính riêng Tháng 1)
+25% / $550 / Dịch vụ Bán riêng tư (Semi-Private) / **$137** (Giá trị đơn hàng gia tăng - tính riêng Tháng 1)
 
-**Tổng trung bình trên mỗi khách hàng: \$99 + \$150 + \$137 = \$386**
+**Tổng trung bình trên mỗi khách hàng: $99 + $150 + $137 = $386**
 
-Vậy nếu bạn chốt được 30 khách và chồng các dịch vụ phụ trợ này lên nhau, bạn sẽ nhảy vọt từ việc kiếm 30 x \$99 = \$2,970 thành 30 x \$386 = **$11,580**. Và tôi mới chỉ tính doanh thu tháng đầu tiên của gói bán riêng tư thôi đấy, để con số không bị bay bổng quá mức phi thực tế.
+Vậy nếu bạn chốt được 30 khách và chồng các dịch vụ phụ trợ này lên nhau, bạn sẽ nhảy vọt từ việc kiếm 30 x $99 = $2,970 thành 30 x $386 = **$11,580**. Và tôi mới chỉ tính doanh thu tháng đầu tiên của gói bán riêng tư thôi đấy, để con số không bị bay bổng quá mức phi thực tế.
 
 Thế này thì chắc chắn là có cái để khoe với mọi người rồi đấy.
 
@@ -5925,7 +5922,7 @@ Hãy tin tôi khi tôi nói rằng bạn có thể kiếm một số tiền kh�
 
 - Khoảng 25% hội viên của bạn nên chốt các offer nội bộ.
 
-- Đặt mức giá dao động từ \$150 đến \$199.
+- Đặt mức giá dao động từ $150 đến $199.
 
 - Đạt biên lợi nhuận 90% cho các chiến dịch này.
 
@@ -5937,13 +5934,13 @@ Hãy tin tôi khi tôi nói rằng bạn có thể kiếm một số tiền kh�
 
 - Bán các dịch vụ và sản phẩm phụ trợ như **supplements** để tối đa hóa giá trị.
 
-#### **Lời Kết**
+## **Lời Kết**
 
 Phù... bạn đã về đích.
 
-Tôi chắc rằng lúc này bạn đang cảm thấy ngợp trước một rừng thông tin, nhưng đừng lo. Phải mất tới 6 năm tôi mới đúc kết được các tư duy trong cuốn sách này, nhưng chúng đã được thực chiến và chứng minh thành công trong chính doanh nghiệp của tôi, tại các phòng gym của người khác và trên hàng trăm thị trường khác nhau. Để đổi lấy những kiến thức này, tôi đã phải chi hơn 500,000 USD cho việc cố vấn (coaching & mentoring), cùng hàng triệu đô-la trả giá qua sai lầm (mà phần lớn là sai lầm). Biết được điều đó, bạn hoàn toàn có thể tự tin bước tiếp vì những chiến thuật này chắc chắn sẽ hiệu quả.
+Tôi chắc rằng lúc này bạn đang cảm thấy ngợp trước một rừng thông tin, nhưng đừng lo. Phải mất tới 6 năm tôi mới đúc kết được các tư duy trong cuốn sách này, nhưng chúng đã được thực chiến và chứng minh thành công trong chính doanh nghiệp của tôi, tại các phòng gym của người khác và trên hàng trăm thị trường khác nhau. Để đổi lấy những kiến thức này, tôi đã phải chi hơn 500,000 USD cho việc cố vấn (coaching & mentoring), cùng hàng triệu đô la trả giá qua sai lầm (mà phần lớn là sai lầm). Biết được điều đó, bạn hoàn toàn có thể tự tin bước tiếp vì những chiến thuật này chắc chắn sẽ hiệu quả.
 
-Tôi kỳ vọng bạn sẽ xem cuốn sách này như một "lối tắt" khổng lồ giúp bạn sở hữu phòng gym hằng ao ước — và miễn là bạn có tâm sáng muốn giúp đỡ người khác — đó chính là thành quả xứng đáng dành cho bạn. Tôi ước gì mình đã có được những tài liệu này ngay từ những ngày đầu khởi nghiệp. Nó sẽ giúp tôi tiết kiệm khối thời gian và tiền bạc, và tôi hy vọng nó cũng làm được điều tương tự cho bạn. Một cách ích kỷ, tôi thực sự rất thích thú khi viết cuốn sách này, bởi tôi cảm thấy mình đang tiếp nối ngọn lửa, truyền lại giá trị cho một ngành công nghiệp đã đối xử với tôi quá đỗi tuyệt vời.
+Tôi kỳ vọng bạn sẽ xem cuốn sách này như một “lối tắt” khổng lồ giúp bạn sở hữu phòng gym hằng ao ước — và miễn là bạn có tâm sáng muốn giúp đỡ người khác — đó chính là thành quả xứng đáng dành cho bạn. Tôi ước gì mình đã có được những tài liệu này ngay từ những ngày đầu khởi nghiệp. Nó sẽ giúp tôi tiết kiệm khối thời gian và tiền bạc, và tôi hy vọng nó cũng làm được điều tương tự cho bạn. Một cách ích kỷ, tôi thực sự rất thích thú khi viết cuốn sách này, bởi tôi cảm thấy mình đang tiếp nối ngọn lửa, truyền lại giá trị cho một ngành công nghiệp đã đối xử với tôi quá đỗi tuyệt vời.
 
 Các sơ đồ trực quan (infographics) trong mỗi chương cũng sẽ giúp bạn nhanh chóng ghi nhớ kiến thức khi bắt tay vào triển khai từng bước được vạch ra trong sách.
 
@@ -5971,7 +5968,7 @@ Dưới đây là điểm nhanh những gì bạn đã học được:
 
    - Truyền thông sự thay đổi (Communicating the Change)
 
-- Vấn đề "thủng đáy thùng" (The Hole-In-The-Bucket Problem)
+- Vấn đề “thủng đáy thùng” (The Hole-In-The-Bucket Problem)
 
    - Quy trình (Process)
 
@@ -6009,7 +6006,7 @@ Dưới đây là 8 cách MIỄN PHÍ khác mà tôi có thể giúp bạn kiế
 
 - NẾU BẠN THÍCH XEM VIDEO ĐẸP MẮT HƠN…
 
-   - Bạn có thể ghé thăm kênh YouTube của chúng tôi, nơi có rất nhiều video đào tạo chiều sâu để bạn có thể "cày" xuyên màn đêm tại: AlexsYouTube.com.
+   - Bạn có thể ghé thăm kênh YouTube của chúng tôi, nơi có rất nhiều video đào tạo chiều sâu để bạn có thể “cày” xuyên màn đêm tại: AlexsYouTube.com.
 
 - NẾU BẠN THÍCH NGHE PODCAST… Hãy truy cập AlexsPodcast.com.
 
@@ -6025,7 +6022,7 @@ Hãy ghé thăm GymLaunch.com để thấy đội ngũ của chúng tôi đang l
 
 Tôi hy vọng bạn đã tận hưởng cuốn sách này nhiều như cách tôi dồntâm huyết để chắp bút vì bạn. Đây thực sự là một tác phẩm được viết ra từ tất cả sự đam mê và tình yêu thương. 
 
-Và dù chúng ta chưa từng quen biết, nhưng nếu bạn là một chủ phòng gym, bạn chính là "đồng đội" của tôi, và tôi hy vọng nội dung trong những trang sách này sẽ phục vụ bạn thật tốt.
+Và dù chúng ta chưa từng quen biết, nhưng nếu bạn là một chủ phòng gym, bạn chính là “đồng đội” của tôi, và tôi hy vọng nội dung trong những trang sách này sẽ phục vụ bạn thật tốt.
 
 Cảm ơn bạn đã dành thời gian đồng hành cùng tôi. Hẹn gặp lại bạn sớm nhé.
 
@@ -6033,7 +6030,7 @@ Alex Hormozi
 
 P.S. Các chủ phòng gym là đỉnh nhất. P.P.S. #gymlords (Đế chế phòng gym)
 
-#### **BONUS: Xử lý từ chối (Obstacle Overcomes)**
+## **BONUS: Xử lý từ chối (Obstacle Overcomes)**
 
 Bạn muốn xem thêm nữa ư?? Ngon luôn. Tôi vẫn còn đây. Phần này ban đầu nằm trong mục bán hàng (sales), nhưng biên tập viên của tôi sợ mọi người sẽ bị ngợp. Thêm nữa, tôi rất thích ý tưởng có một phần bonus chuyên trị các rào cản từ chối. Thế nên nó đã xuất hiện ở đây.
 
@@ -6044,23 +6041,23 @@ Trong phần này, tôi sẽ mổ xẻ những lời từ chối cụ thể mà 
 - Giá cả (Price)
 - Liên quan đến Thể hình / Chương trình tập (Fitness/Program-Related)
 
-Chỉ đơn giản vậy thôi. Nếu bạn nhuyễn cách vượt qua 4 nhóm từ chối cốt lõi này, bạn sẽ trở thành một "bậc thầy" chốt đơn và trang bị cho mình một kỹ năng nuôi sống bản thân đến cuối đời.
+Chỉ đơn giản vậy thôi. Nếu bạn nhuyễn cách vượt qua 4 nhóm từ chối cốt lõi này, bạn sẽ trở thành một “bậc thầy” chốt đơn và trang bị cho mình một kỹ năng nuôi sống bản thân đến cuối đời.
 
 Các đòn chốt (closes) thường phát huy tác dụng cực mạnh khi được đánh kết hợp (stacked together). Nghĩa là, bạn càng uyển chuyển chuyển đổi mượt mà từ đòn này sang đòn khác, hiệu quả mang lại càng cao. Mỗi đòn chốt sẽ đập tan một phần sự e dè, hoài nghi và thiếu tự tin của khách hàng tiềm năng. Khi dùng chung với nhau, giống như một tổ hợp đòn đánh trong quyền Anh, chúng sẽ mang lại sát thương cực kỳ khủng khiếp.
 
-Thế nên, dành cho các "sate-closer" (tay chốt đơn sừng sỏ) ngoài kia, tôi đã xếp chồng các tổ hợp đòn đã thực chiến hiệu quả nhất (Jab – Jab – Uppercut – Hook / Xốc – Xốc – Móc ngược – Móc ngang). Bạn hãy thử nhẩm lại và cảm nhận độ mượt mà của chúng trong đầu xem.
+Thế nên, dành cho các “sale-closer” (tay chốt đơn sừng sỏ) ngoài kia, tôi đã xếp chồng các tổ hợp đòn đã thực chiến hiệu quả nhất (Jab – Jab – Uppercut – Hook / Xốc – Xốc – Móc ngược – Móc ngang). Bạn hãy thử nhẩm lại và cảm nhận độ mượt mà của chúng trong đầu xem.
 
 Bán hàng cũng giống như đánh quần vợt vậy, bạn đánh trả được bóng càng nhiều lần, cơ hội chiến thắng càng cao. Sở hữu một vài cú đánh hiểm hóc có thể đưa bạn đi xa, nhưng nắm trong tay vô số chiêu thức phản công cũng lợi hại không kém. Bạn hoàn toàn có thể làm kiệt sức đối thủ theo cách đó, thay vì chỉ chăm chăm tung ra những cú smash (đập cầu/đập bóng) từ trên cao. Cả hai cách đều có chỗ đứng riêng, và kỹ năng của bạn sẽ quyết định việc biết khi nào nên dùng chiêu nào, khi nào cần xông lên lưới, và khi nào nên thủ ở vạch baseline (đường biên cuối sân).
 
-Tôi đã hệ thống hóa tất cả các đòn chốt đơn thành các nhóm: đầu tiên phân loại theo rào cản mà chúng xử lý, sau đó chia nhỏ thành các bộ sưu tập nhỏ hơn tùy theo đòn nào kết hợp với đòn nào là "bén" nhất.
+Tôi đã hệ thống hóa tất cả các đòn chốt đơn thành các nhóm: đầu tiên phân loại theo rào cản mà chúng xử lý, sau đó chia nhỏ thành các bộ sưu tập nhỏ hơn tùy theo đòn nào kết hợp với đòn nào là “bén” nhất.
 
 **Mẹo chuyên gia:** Nếu bạn nghe bản sách nói (audiobook), việc lắng nghe cách phát âm sẽ giúp ích cho bạn rất nhiều. Ngữ điệu (tonality) chiếm phần lớn thành công trong bán hàng, nhưng thường bị mất đi trong văn bản chữ viết. Đó cũng là ranh giới phân định giữa một seller đỉnh cao và một seller tầm trung, dẫu cho họ có dùng chung một câu từ đi chăng nữa.
 
-**Mẹo chuyên gia:** LUÔN LUÔN ĐỒNG TÌNH với khách hàng tiềm năng. Hãy bắt đầu mọi cú chốt bằng câu *"Tôi hoàn toàn đồng ý"* hoặc *"Tôi rất hiểu cảm giác của bạn"*. Sau đó chuyển hướng sang *"Cho tôi hỏi bạn một câu nhé..."* hoặc đặt câu hỏi trực tiếp. Tuyệt đối không dùng từ *"nhưng"* hay *"tôi không nghĩ vậy"*. Đó là cách nhanh nhất đẩy khách hàng vào thế phòng thủ. Họ phải là người tự đưa ra kết luận rằng họ nên làm điều này; nếu không, họ sẽ có cảm giác bị ép buộc.
+**Mẹo chuyên gia:** LUÔN LUÔN ĐỒNG TÌNH với khách hàng tiềm năng. Hãy bắt đầu mọi cú chốt bằng câu *“Tôi hoàn toàn đồng ý”* hoặc *“Tôi rất hiểu cảm giác của bạn”*. Sau đó chuyển hướng sang *“Cho tôi hỏi bạn một câu nhé...”* hoặc đặt câu hỏi trực tiếp. Tuyệt đối không dùng từ *“nhưng”* hay *“tôi không nghĩ vậy”*. Đó là cách nhanh nhất đẩy khách hàng vào thế phòng thủ. Họ phải là người tự đưa ra kết luận rằng họ nên làm điều này; nếu không, họ sẽ có cảm giác bị ép buộc.
 
 Nào, nói thế là đủ rồi, chúng ta quẩy thôi!
 
-Chắc hẳn bạn đã từng đụng độ những chiêu trò trì hoãn và câu giờ kinh điển, chẳng hạn như khách hàng tiềm năng bảo rằng: *"Để tôi suy nghĩ thêm đã"* hoặc *"Mai tôi gọi lại và đưa thông tin thẻ cho bạn nhé"*.
+Chắc hẳn bạn đã từng đụng độ những chiêu trò trì hoãn và câu giờ kinh điển, chẳng hạn như khách hàng tiềm năng bảo rằng: *“Để tôi suy nghĩ thêm đã”* hoặc *“Mai tôi gọi lại và đưa thông tin thẻ cho bạn nhé”*.
 
 Bạn sẽ đáp lại thế nào đây? Tôi đã thử nghiệm và kiểm chứng những câu và cụm từ xử lý từ chối dưới đây qua hơn 100 thương vụ bán hàng. Bạn chỉ cần chọn ra vài câu mà bạn thấy thuận miệng và tự tin nhất là đủ.
 
@@ -6076,11 +6073,11 @@ Không vấn đề gì. Anh/chị có mang theo điện thoại không? Tuyệt 
 
 *(Nếu hiện tại bạn chưa áp dụng hình thức thanh toán tự động qua cổng thanh toán ACH [Automated Clearing House], thì bạn nên làm ngay. Bên cạnh chi phí thấp hơn, ít bị lỗi hết hạn hay đổi tài khoản, lại giảm thiểu rủi ro bị khiếu nại bồi hoàn [chargebacks], bạn luôn có thể chốt một khách hàng mới ngay cả khi họ quên mang ví. Chúng tôi từng cứu ván sale thành công vô số lần nhờ cách này. Cực kỳ hữu ích.)* 
 
-#### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ "Đồng ý" khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
+#### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ “Đồng ý” khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
 
 Hãy hỏi ngay: “Mối bận tâm lớn nhất của anh/chị lúc này là gì?” 
 
-Câu hỏi này sẽ loại bỏ phần lớn những lời thoái thác và văn vở ngoài lơ lửng. Nó cũng ngăn chặn việc họ chuồn mất với lý do “Để tôi về suy nghĩ thêm”, bởi vì bạn đang chủ động khuyến khích họ thảo luận. Đây có lẽ là kỹ năng xử lý từ chối số #1 mà tôi hay dùng nhất để thúc đẩy thương vụ tiến về phía trước. Bản thân câu hỏi này không chốt được đơn ngay, nhưng nó đẩy cuộc trò chuyện sang một hướng mới mà bạn CÓ THỂ giải quyết được. 
+Câu hỏi này sẽ loại bỏ phần lớn những lời thoái thác lơ lửng. Nó cũng ngăn chặn việc họ chuồn mất với lý do “Để tôi về suy nghĩ thêm”, bởi vì bạn đang chủ động khuyến khích họ thảo luận. Đây có lẽ là kỹ năng xử lý từ chối số #1 mà tôi hay dùng nhất để thúc đẩy thương vụ tiến về phía trước. Bản thân câu hỏi này không chốt được đơn ngay, nhưng nó đẩy cuộc trò chuyện sang một hướng mới mà bạn CÓ THỂ giải quyết được. 
 
 Sau đó, tôi tiếp tục bằng câu: “Hãy cùng cân nhắc các lựa chọn nhé,” và phân tích chi tiết như sau: 
 
@@ -6088,7 +6085,7 @@ Nếu bây giờ anh/chị bước chân ra khỏi cửa/cúp máy ngay lúc nà
 
 Lựa chọn 1: Anh/chị quyết định không đồng hành cùng chúng tôi và tự nhủ rằng mình sẽ dùng cái thẻ tập của 24 Hour Fitness. Vấn đề là, cả tôi và anh/chị đều biết anh/chị sẽ chẳng đời nào làm thế, vì anh/chị vừa thú nhận với tôi là cả năm nay có bén mảng đến đó đâu. Và ngay cả khi có đi tập, anh/chị cũng chẳng thu lại kết quả gì, bởi vì anh/chị sợ bị thương, chẳng dám ép bản thân nặng đô hơn, và cũng chẳng biết thêm bài tập mới nào. 
 
-Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1,000 đô-la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô-la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
+Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1,000 đô la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
 
 Lựa chọn 3: Anh/chị có thể theo đuổi một giải pháp hoàn toàn dựa vào ăn kiêng như Weight Watchers hay Nutrisystem. Nhưng vì những lý do tôi vừa nêu, anh/chị thừa biết Weight Watchers không thể hiệu quả về lâu dài, bởi vì anh/chị cần phải xây dựng cơ bắp để giữ cân, nhờ đó mới có thể ăn uống như một người bình thường mà KHÔNG bị béo lên. Và anh/chị cũng biết rằng với Nutrisystem hay bất kỳ chương trình làm sẵn nào, anh/chị sẽ chẳng bao giờ học được cách tự kiểm soát, để rồi cuối cùng lại tăng cân trở lại, thậm chí còn mập hơn trước. 
 
@@ -6096,31 +6093,31 @@ Lựa chọn Cuối cùng: Anh/chị có toàn bộ sự đồng hành và kèm 
 
 Hãy để chúng tôi giúp anh/chị chinh phục MỤC TIÊU TRONG MƠ mà anh/chị đã đặt chân đến đây để tìm kiếm. Và nếu vì lý do nào đó mà anh/chị không thích chúng tôi hoặc thấy chúng tôi làm ăn tệ hại, chúng tôi sẽ vui vẻ hoàn tiền 100%. Hơn nữa, anh/chị lại được gặp TÔI mỗi ngày, chỉ riêng điều đó thôi cũng đáng giá lắm rồi chứ bộ. Hãy để chúng tôi làm tốt nhất những gì chúng tôi giỏi và giúp đỡ anh/chị. Chiến thôi nào! 
 
-#### **Kỹ thuật chốt "Ghế bập bênh" (Rocking Chair Close)** 
+#### **Kỹ thuật chốt “Ghế bập bênh” (Rocking Chair Close)** 
 
-Và nói thật nhé, khi chúng ta nói câu “Để tôi về suy nghĩ thêm”, chúng ta có thực sự về nhà, ngồiệ chiếc ghế bập bênh rồi trân trân nhìn lên bức tường không? Ý tôi là, anh/chị sẽ không làm thế thật chứ? Chắc chắn là không rồi. Anh/chị rời khỏi đây, rồi đầu óc sẽ bị lấp đầy bởi chuyện đi siêu thị mua đồ ăn, nấu bữa tối, giặt giũ quần áo, đón con cái tan trường và hàng triệu thứ linh tinh khác bủa vây cuộc sống thường nhật. 
+Và nói thật nhé, khi chúng ta nói câu “Để tôi về suy nghĩ thêm”, chúng ta có thực sự về nhà, ngồi trên chiếc ghế bập bênh rồi trân trân nhìn lên bức tường không? Ý tôi là, anh/chị sẽ không làm thế thật chứ? Chắc chắn là không rồi. Anh/chị rời khỏi đây, rồi đầu óc sẽ bị lấp đầy bởi chuyện đi siêu thị mua đồ ăn, nấu bữa tối, giặt giũ quần áo, đón con cái tan trường và hàng triệu thứ linh tinh khác bủa vây cuộc sống thường nhật. 
 
 Rồi bốn ngày sau, có thể khi vô tình lướt qua gương hoặc thấy cái quần mặc không còn vừa vặn nữa, toàn bộ lý do khiến anh/chị bước chân đến đây ban đầu sẽ ùa về trong tâm trí. Nhưng ngay khoảnh khắc đó, anh/chị sẽ tặc lưỡi: “Thôi kệ đi, đằng nào dạo này mình cũng bận ngập đầu.” Và thế là hết chuyện. Chỉ trong hai giây ngắn ngủi đó, anh/chị đã tự đưa ra quyết định rồi đấy. 
 
-Thế nên, tôi thà rằng chúng ta giải quyết dứt điểm quyết định đó ngay tại đây—rằng anh/chị có thực sự muốn làm gì đó với lý do mình đã cất công đến đây hay không. Tôi có thể bật mí cho anh/chị nghe một bí mật không? Dường như chẳng ai có thời gian cho bất cứ việc gì cả, nhưng đó lại là một tư duy sai lầm. Chúng ta LUÔN DÀNH THỜI GIAN cho những thứ mà mình khao khát nhất. Vừa rồi anh/chị chẳng bảo là mình cực kỳ có động lực để thay đổi cơ hội này là gì? Vậy đây chính là lúc để kiểm chứng xem anh/chị có nói thật hay không. Anh/chị có muốn để chúng tôi làm tốt việc của mình và giúp anh/chị sở hữu vóc dáng hằng mong ước bấy lâu nay không? 
+Thế nên, tôi thà rằng chúng ta giải quyết dứt điểm quyết định đó ngay tại đây—rằng anh/chị có thực sự muốn làm gì đó với lý do mình đã cất công đến đây hay không. Tôi có thể bật mí cho anh/chị nghe một bí mật không? Dường như chẳng ai có thời gian cho bất cứ việc gì cả, nhưng đó lại là một tư duy sai lầm. Chúng ta LUÔN DÀNH THỜI GIAN cho những thứ mà mình khao khát nhất. Vừa rồi anh/chị chẳng bảo là mình cực kỳ có động lực để thay đổi, đúng không? Vậy đây chính là lúc để kiểm chứng xem anh/chị có nói thật hay không. Anh/chị có muốn để chúng tôi làm tốt việc của mình và giúp anh/chị sở hữu vóc dáng hằng mong ước bấy lâu nay không? 
 
 Sự thật phũ phàng là các quyết định không tốn thời gian, chúng tốn thông tin, bởi vì tư duy diễn ra chỉ trong tích tắc. Vậy nên chúng ta có thể cùng nhau đối mặt với nó ngay lúc này để tiết kiệm thời gian cho anh/chị trong tương lai. Chỉ có ba lý do duy nhất khiến mọi người từ chối: họ không thích chương trình, không thích con người, hoặc không thích giá tiền. Đâu là vấn đề chính trong ba điều này? Nỗi sợ lớn nhất của anh/chị khi đặt bút ký hợp đồng là gì? 
 
-Khoảnh khắc duy nhất tôi không mua thứ gì đó là khi tôi sợ mắc sai lầm. Anh/chị cũng giống vậy phải không? Thế nên tôi hay tự nhủ, trường hợp tốt nhất và tệ nhất có thể xảy ra là gì? Điều tồi tệ nhất có thể xảy ra nếu anh/chị làm điều này là gì? Cứ nhìn thẳng vào nó xem nào—anh/chị bỏ ra 600 đô-la và chúng tôi cuỗm luôn số tiền đó chạy mất tăm, đúng chứ? Vấn đề là, tôi không nghĩ đó thực sự là viễn cảnh tồi tệ nhất đâu, bởi vì nếu anh/chị nhận được mức độ dịch vụ mà tôi đang cam kết, chẳng phải anh/chị sẽ giảm được cân thật sao?
+Khoảnh khắc duy nhất tôi không mua thứ gì đó là khi tôi sợ mắc sai lầm. Anh/chị cũng giống vậy phải không? Thế nên tôi hay tự nhủ, trường hợp tốt nhất và tệ nhất có thể xảy ra là gì? Điều tồi tệ nhất có thể xảy ra nếu anh/chị làm điều này là gì? Cứ nhìn thẳng vào nó xem nào—anh/chị bỏ ra 600 đô la và chúng tôi cuỗm luôn số tiền đó chạy mất tăm, đúng chứ? Vấn đề là, tôi không nghĩ đó thực sự là viễn cảnh tồi tệ nhất đâu, bởi vì nếu anh/chị nhận được mức độ dịch vụ mà tôi đang cam kết, chẳng phải anh/chị sẽ giảm được cân thật sao?
 
 Trường hợp ngược lại là bạn không nhận được mức độ dịch vụ như tôi đã cam kết, và khi đó, chúng tôi sẽ hoàn lại tiền cho bạn. Vậy kịch bản tuyệt vời nhất là cuộc đời bạn sẽ thay đổi hoàn toàn và mãi mãi, giống như tất cả những học viên đang tập luyện ở phòng gym lúc này và những người trên bức tường kia. Còn kịch bản tồi tệ nhất là bạn có sáu tuần đồng hành cùng đội ngũ của tôi để giải quyết vấn đề của mình, và nếu chúng tôi không làm được, bạn nhận lại tiền. Tóm lại là không có rủi ro nào cả, nhưng bạn lại có cơ hội đạt chính xác những gì mình muốn. Ngược lại, nếu bạn bước chân ra khỏi cánh cửa kia, bạn chắc chắn SẼ KHÔNG BAO GIỜ đạt được mục đích mà mình đã bước vào đây tìm kiếm.
 
 **Lời từ chối của khách hàng tiềm năng: “Tôi không đưa ra quyết định nhanh chóng.” / “Tôi cần suy nghĩ thêm.”** 
 
-Tôi hoàn toàn đồng ý, và việc bạn nói "đồng ý" ngay lúc này không bao giờ được coi là một quyết định vội vàng, bởi vì bạn đã cần đến nó từ nhiều năm nay rồi. Quyết định ngay bây giờ mới là điều hợp lý (bạn đã cất công đến đây chính vì thời điểm này là lúc thích hợp, dù bạn đã đắn đo suy nghĩ về nó râm ran suốt mấy năm qua). Thế nên, nếu có gì đó để nói, thì việc đăng ký ngay lúc này mới là quyết định logic nhất mà bạn có thể đưa ra sau bao năm mòn mỏi mong mỏi điều này.
+Tôi hoàn toàn đồng ý, và việc bạn nói “đồng ý” ngay lúc này không bao giờ được coi là một quyết định vội vàng, bởi vì bạn đã cần đến nó từ nhiều năm nay rồi. Quyết định ngay bây giờ mới là điều hợp lý (bạn đã cất công đến đây chính vì thời điểm này là lúc thích hợp, dù bạn đã đắn đo suy nghĩ về nó râm ran suốt mấy năm qua). Thế nên, nếu có gì đó để nói, thì việc đăng ký ngay lúc này mới là quyết định logic nhất mà bạn có thể đưa ra sau bao năm mòn mỏi mong mỏi điều này.
 
 HOẶC
 
-Tôi hoàn toàn hiểu chứ, nhưng bạn đã "ngâm cứu" quyết định này suốt ba năm qua rồi, đó là lý do tại sao bạn từng thử qua X, Y, Z hết lần này đến lần khác. Bạn đã sớm hạ quyết tâm là mình muốn giảm cân—và tất cả những gì chúng ta đang làm lúc này chỉ là tìm ra phương pháp phù hợp để thực hiện nó mà thôi. Giờ thì chúng ta đã rõ lý do tại sao bạn thất bại trong quá khứ: đó là do thiếu các yếu tố về thể lực, dinh dưỡng, hoặc sự kèm cặp chịu trách nhiệm (accountability). Nhưng hiện tại, chúng ta đã giải quyết trọn vẹn cả ba vấn đề đó kèm theo một cơ hội tuyệt vời có một không hai dành cho bạn, và nó sắp biến mất rồi. Vậy nên, bắt đầu ngay thôi nào!
+Tôi hoàn toàn hiểu chứ, nhưng bạn đã “ngâm cứu” quyết định này suốt ba năm qua rồi, đó là lý do tại sao bạn từng thử qua X, Y, Z hết lần này đến lần khác. Bạn đã sớm hạ quyết tâm là mình muốn giảm cân—và tất cả những gì chúng ta đang làm lúc này chỉ là tìm ra phương pháp phù hợp để thực hiện nó mà thôi. Giờ thì chúng ta đã rõ lý do tại sao bạn thất bại trong quá khứ: đó là do thiếu các yếu tố về thể lực, dinh dưỡng, hoặc sự kèm cặp chịu trách nhiệm (accountability). Nhưng hiện tại, chúng ta đã giải quyết trọn vẹn cả ba vấn đề đó kèm theo một cơ hội tuyệt vời có một không hai dành cho bạn, và nó sắp biến mất rồi. Vậy nên, bắt đầu ngay thôi nào!
 
 #### **Lời từ chối của khách hàng tiềm năng: “Chắc là tôi bận lắm.”** 
 
-Sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu. Bạn sẽ luôn bận rộn. Hết hôm nay là XYZ, tháng sau đến Lễ Hóa Trang (Halloween), rồi tiếp đến là Lễ Tạ ơn (Thanksgiving), Giáng Sinh, sinh nhật người này, sinh nhật bạn thân người kia, để rồi bạn chợt nhận ra mình đang nốc bánh donut chỉ vì đó là một ngày Thứ Ba bất kỳ. Sẽ luôn có lý do này hay lý do khác cản trở. Nhưng câu hỏi đặt ra là: việc sở hữu ngoại hình mơ ước có quan trọng hơn chiếc bánh ngọt đó không? Nếu bạn muốn đạt được vóc dáng mà bạn hằng ao ước, bạn buộc phải thừa nhận một thực tế rằng: cuộc đời này sẽ không bao giờ tạo ra điều kiện thuận lợi cho bạn đâu—đó chính là lý do tại sao rất ít người đạt được thứ họ muốn. Vấn đề nằm ở chỗ bạn có thực sự muốn giải quyết rắc rối mà bạn đã bước chân vào đây để nhờ giúp đỡ hay không. Vì tôi có thể nói thẳng với bạn rằng: nếu bạn muốn biến nó thành một phong cách sống (lifestyle), thì thời điểm TỐT NHẤT để thích nghi chính là lúc bạn đang bận rộn. Bởi vì nếu bạn đã xoay sở được khi bận rộn, thì khi cuộc sống trôi qua nhẹ nhàng hơn, mọi thứ sẽ dễ như ăn kẹo. Ngược lại, nếu bạn cứ mãi chờ đợi một cuộc sống thảnh thơi không bận rộn, thì ngay khoảnh khắc công việc bận rộn quay trở lại, bạn sẽ lại "đứt gánh giữa đường" ngay lập tức. Do đó, chúng ta phải xử lý chuyện này ngay bây giờ, để dứt điểm cái vắc-xin trị tận gốc vấn đề này luôn.
+Sẽ chẳng bao giờ có cái gọi là “thời điểm hoàn hảo” đâu. Bạn sẽ luôn bận rộn. Hết hôm nay là XYZ, tháng sau đến Lễ Hóa Trang (Halloween), rồi tiếp đến là Lễ Tạ ơn (Thanksgiving), Giáng Sinh, sinh nhật người này, sinh nhật bạn thân người kia, để rồi bạn chợt nhận ra mình đang nốc bánh donut chỉ vì đó là một ngày Thứ Ba bất kỳ. Sẽ luôn có lý do này hay lý do khác cản trở. Nhưng câu hỏi đặt ra là: việc sở hữu ngoại hình mơ ước có quan trọng hơn chiếc bánh ngọt đó không? Nếu bạn muốn đạt được vóc dáng mà bạn hằng ao ước, bạn buộc phải thừa nhận một thực tế rằng: cuộc đời này sẽ không bao giờ tạo ra điều kiện thuận lợi cho bạn đâu—đó chính là lý do tại sao rất ít người đạt được thứ họ muốn. Vấn đề nằm ở chỗ bạn có thực sự muốn giải quyết rắc rối mà bạn đã bước chân vào đây để nhờ giúp đỡ hay không. Vì tôi có thể nói thẳng với bạn rằng: nếu bạn muốn biến nó thành một phong cách sống (lifestyle), thì thời điểm TỐT NHẤT để thích nghi chính là lúc bạn đang bận rộn. Bởi vì nếu bạn đã xoay sở được khi bận rộn, thì khi cuộc sống trôi qua nhẹ nhàng hơn, mọi thứ sẽ dễ như ăn kẹo. Ngược lại, nếu bạn cứ mãi chờ đợi một cuộc sống thảnh thơi không bận rộn, thì ngay khoảnh khắc công việc bận rộn quay trở lại, bạn sẽ lại “đứt gánh giữa đường” ngay lập tức. Do đó, chúng ta phải xử lý chuyện này ngay bây giờ, để dứt điểm cái vắc-xin trị tận gốc vấn đề này luôn.
 
 Sự thật là dù thế nào đi nữa, bạn vẫn đang đưa ra một quyết định. Hoặc là bạn quyết định tiếp tục chìm đắm trong hiện tại, hoặc là bạn quyết định giành lấy những gì xứng đáng thuộc về mình. Câu hỏi ở đây là: bạn sẽ tự thưởng cho bản thân một thứ mà bạn thực sự cần và muốn, hay tiếp tục bám lấy những thứ bạn không muốn, chẳng cần, và đã từ lâu không còn giải quyết nổi rắc rối của bạn nữa?
 
@@ -6128,7 +6125,7 @@ Sự thật là dù thế nào đi nữa, bạn vẫn đang đưa ra một quy�
 
 Tôi hoàn toàn hiểu, và đó cũng là lý do tại sao chúng tôi có cả một cộng đồng các bà mẹ ở đây—những người luôn sẵn sàng hỗ trợ lẫn nhau. Thậm chí, Jessica là một mẹ đơn thân nuôi bốn đứa con và phải làm thêm ca kíp để có tiền đến đây tập luyện, nhưng cô ấy từng nói: “Nếu tôi không chăm sóc nổi bản thân mình, tôi sẽ chẳng thể chăm sóc được cho các con. Tôi chẳng còn chút năng lượng hay sức bền nào cả.”
 
-Thế nên, nếu ngay lúc này bạn đang kiệt sức và đầu óc rối bời, thì đó không phải vì bạn có quá nhiều việc phải làm, mà là vì chúng ta cần phải nâng cao "năng lực tiếp nhận và xử lý" của bạn lên. Đó là lý do mọi người bắt đầu tập thể dục và ăn uống lành mạnh, bởi vì hoàn cảnh gia đình bạn sẽ chẳng thay đổi trong một sớm một chiều đâu. Do đó, nếu cứ ngóng chờ điều đó tự thay đổi thì thật là ngây ngô. Chúng ta phải làm sao để guồng quay này khớp với lịch trình hiện tại của bạn, chứ không phải một lịch trình lý tưởng trong mơ, bởi vì cái ngày đó sẽ chẳng bao giờ đến đâu.
+Thế nên, nếu ngay lúc này bạn đang kiệt sức và đầu óc rối bời, thì đó không phải vì bạn có quá nhiều việc phải làm, mà là vì chúng ta cần phải nâng cao “năng lực tiếp nhận và xử lý” của bạn lên. Đó là lý do mọi người bắt đầu tập thể dục và ăn uống lành mạnh, bởi vì hoàn cảnh gia đình bạn sẽ chẳng thay đổi trong một sớm một chiều đâu. Do đó, nếu cứ ngóng chờ điều đó tự thay đổi thì thật là ngây ngô. Chúng ta phải làm sao để guồng quay này khớp với lịch trình hiện tại của bạn, chứ không phải một lịch trình lý tưởng trong mơ, bởi vì cái ngày đó sẽ chẳng bao giờ đến đâu.
 
 Trên thang điểm từ 1 đến 10—với 1 là bạn muốn đi thẳng về nhà, ăn bánh ngọt và kem suốt đời, bị tiểu đường, chết sớm hơn 15 năm, truyền lại những thói quen xấu cho con cái... 
 
@@ -6154,7 +6151,7 @@ Sau mỗi câu hỏi, hãy hỏi: “Đúng hay sai? / Có hoặc không?” và
 
 1. Bạn có nghĩ chương trình này sẽ giúp bạn giảm cân không?
 
-2. Bạn có sẵn số tiền \$X trong tài khoản ngân hàng, hạn mức thẻ tín dụng ở thời điểm hiện tại, hoặc có thể xoay sở từ ai đó, hay bạn sắp nhận lương trong vòng 30 ngày tới?
+2. Bạn có sẵn số tiền $X trong tài khoản ngân hàng, hạn mức thẻ tín dụng ở thời điểm hiện tại, hoặc có thể xoay sở từ ai đó, hay bạn sắp nhận lương trong vòng 30 ngày tới?
 
 3. Tôi có phải là người, và đây có phải là cơ sở mà bạn muốn đứng sau hỗ trợ mình trong suốt hành trình này không?
 
@@ -6162,7 +6159,7 @@ Sau mỗi câu hỏi, hãy hỏi: “Đúng hay sai? / Có hoặc không?” và
 
 Lý do phương pháp này hiệu quả đến vậy là vì con người ta thường sợ mắc sai lầm và không biết cách ra quyết định, thế nên việc của bạn là dắt tay họ đi qua toàn bộ quy trình ra quyết định đó. Đừng bao giờ coi thường sức mạnh của một chút dẫn dắt—nó có thể giúp khách hàng tiến một đoạn đường rất xa trong việc gạt bỏ nỗi sợ để ra quyết định đấy.
 
-Bạn không định giữ nguyên tình trạng này mãi mãi phải không? Sớm muộn gì bạn cũng sẽ đăng ký để làm một cái gì đó với nó thôi, đúng chứ? Thế thì chi bằng làm sớm đi để bắt đầu tận hưởng thành quả ngay từ bây giờ, bởi vì sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu.
+Bạn không định giữ nguyên tình trạng này mãi mãi phải không? Sớm muộn gì bạn cũng sẽ đăng ký để làm một cái gì đó với nó thôi, đúng chứ? Thế thì chi bằng làm sớm đi để bắt đầu tận hưởng thành quả ngay từ bây giờ, bởi vì sẽ chẳng bao giờ có cái gọi là “thời điểm hoàn hảo” đâu.
 
 #### HOẶC
 
@@ -6190,7 +6187,7 @@ Những kẻ duy nhất thất bại trong chương trình là những kẻ ph�
 
 Hoàn toàn hiểu ý bạn. Thực ra chúng tôi không cho phép ai tham gia chương trình này chỉ sau một lần tìm hiểu. Trước đây chúng tôi từng làm vậy, nhưng sau khi tối ưu hóa việc theo dõi các chỉ số (metrics), chúng tôi nhận ra rằng 78% những ca thất bại là do họ không chắc chắn khi đặt bút ký. Kể từ khi áp dụng chính sách này, tỷ lệ thành công đã tăng vọt. Giờ đây, khi mọi người đăng ký, cả chúng tôi và họ đều biết chắc rằng họ đã sẵn sàng chiến và nắm chắc phần thắng trong tay. 
 
-#### HOẶC (Câu hỏi "Điều gì xảy ra nếu") 
+#### HOẶC (Câu hỏi “Điều gì xảy ra nếu”) 
 
 Tôi hoàn toàn hiểu sự e ngại của bạn. Một điều khiến nhiều người sợ hãi là nếu họ đăng ký, họ sẽ thực sự giảm cân và làm tất cả những điều cần thiết cho sự thay đổi đó. Đôi khi, việc đối mặt với điều đó không hề dễ dàng.
 
@@ -6238,7 +6235,7 @@ Thực ra chỉ có 3 cách chính để xử lý tình huống này:
 
 3. Nhắc nhở họ rằng họ là một cá thể độc lập và nên tự đưa ra quyết định cho chính mình. 
 
-Nói thật, đây là trở ngại tôi GHÉT NHẤT vì nó cho thấy họ không nắm quyền kiểm soát cuộc đời mình, điều mà tôi cực kỳ dị ứng. Nó cũng gần như là bất khả thi để xử lý nếu ai đó khẳng định họ không thể tự đưa ra quyết định mua hàng. Dù vậy, tôi sẽ xâu chuỗi tất cả các chiêu chốt sale này lại với nhau một cách mượt mà. Chúng trôi chảy đến mức dù bạn có quên vài ý thì nó vẫn cứ là "đòn chí mạng". Xem đây này. 
+Nói thật, đây là trở ngại tôi GHÉT NHẤT vì nó cho thấy họ không nắm quyền kiểm soát cuộc đời mình, điều mà tôi cực kỳ dị ứng. Nó cũng gần như là bất khả thi để xử lý nếu ai đó khẳng định họ không thể tự đưa ra quyết định mua hàng. Dù vậy, tôi sẽ xâu chuỗi tất cả các chiêu chốt sale này lại với nhau một cách mượt mà. Chúng trôi chảy đến mức dù bạn có quên vài ý thì nó vẫn cứ là “đòn chí mạng”. Xem đây này. 
 
 Tôi thích bắt đầu bằng những câu hỏi đồng thuận sau: 
 
@@ -6246,11 +6243,11 @@ Chồng chị có biết chị đang ở đây lúc này không? Anh ấy có bi
 
 Anh ấy có muốn chị khỏe mạnh và cảm thấy tốt hơn không? 
 
-Vậy có lý do gì để anh ấy nói "không" với việc này, trong khi anh ấy thừa biết chị đang ở đây, biết chị đang tự ti về ngoại hình, và lại ủng hộ chị khỏe mạnh lên? 
+Vậy có lý do gì để anh ấy nói “không” với việc này, trong khi anh ấy thừa biết chị đang ở đây, biết chị đang tự ti về ngoại hình, và lại ủng hộ chị khỏe mạnh lên? 
 
 Nếu cách đó không ăn thua, tôi bồi thêm các chiêu xử lý trở ngại tiếp theo. 
 
-**Chuỗi phản ứng #1: Chồng chị nói "không" thì sao?** Phản ứng 1: “Thì tôi vẫn cứ làm.” 
+**Chuỗi phản ứng #1: Chồng chị nói “không” thì sao?** Phản ứng 1: “Thì tôi vẫn cứ làm.” 
 
 Tuyệt vời. Vậy đưa tôi xin căn cước để giữ chỗ cho chị nhé. 
 
@@ -6264,13 +6261,13 @@ Hoàn toàn hợp lý. Chị nghĩ điều gì ở chương trình này khiến 
 
 Chồng chị có thấy hài lòng với tình trạng hiện tại của chị không? Anh ấy nghĩ chị đang vui vẻ với cân nặng này à? Anh ấy có biết là chị đang khóc rấm rứt vì nó không? Ồ thế hóa ra nếu anh ấy biết chị KHÔNG HÀI LÒNG, thì tức là anh ấy KHÔNG CHẤP NHẬN tình trạng hiện tại của chị rồi còn gì. Vậy thì tại sao anh ấy lại phản đối việc chị cải thiện bản thân?
 
-Tôi nói thế này nhé. Cứ giữ chỗ cho bạn trước đã để khỏi bỏ lỡ, rồi bạn cứ về nhà nói với vợ/chồng mình rằng bạn vừa giải quyết một vấn đề mà họ vốn chẳng ưng gì, và họ sẽ bảo rằng: *"Không anh/em yêu, em muốn anh/em làm một tấm gương xấu cho con cái, sống thiếu động lực, thiếu năng lượng, thiếu tự tin vào bản thân và giảm thọ đi 10 năm cơ,"* thì lúc đó tôi sẵn sàng hoàn lại tiền cọc cho bạn.
+Tôi nói thế này nhé. Cứ giữ chỗ cho bạn trước đã để khỏi bỏ lỡ, rồi bạn cứ về nhà nói với vợ/chồng mình rằng bạn vừa giải quyết một vấn đề mà họ vốn chẳng ưng gì, và họ sẽ bảo rằng: *“Không anh/em yêu, em muốn anh/em làm một tấm gương xấu cho con cái, sống thiếu động lực, thiếu năng lượng, thiếu tự tin vào bản thân và giảm thọ đi 10 năm cơ,”* thì lúc đó tôi sẵn sàng hoàn lại tiền cọc cho bạn.
 
 #### HOẶC
 
 Một câu hỏi nhanh thế này nhé — đây có phải là việc thực sự bạn muốn làm không? Vì nếu không, điều tôi ngại nhất là đi thuyết phục bạn tập luyện để khỏe mạnh nếu bạn không thích điều đó. Ôi tuyệt, vậy là bạn CÓ muốn làm đúng không? Tuyệt vời. Tôi biết chắc chắn vợ tôi sẽ không bao giờ từ chối những gì tôi thực sự muốn, cũng như tôi sẽ không từ chối cô ấy, bởi vì tôi biết cô ấy xứng đáng nhận được điều đó. Cuối cùng, nếu tôi phải cắt giảm chi tiêu ở khoản khác, tôi sẽ làm. Nhưng rốt cuộc, chúng tôi luôn xoay sở được mọi thứ.
 
-Bạn cũng có thể bồi thêm câu này: *"Thà xin lỗi còn hơn xin phép. Đôi khi điều đó hợp lý hơn rất nhiều khi nó liên quan đến sức khỏe của chúng ta."*
+Bạn cũng có thể bồi thêm câu này: *“Thà xin lỗi còn hơn xin phép. Đôi khi điều đó hợp lý hơn rất nhiều khi nó liên quan đến sức khỏe của chúng ta.”*
 
 #### **Chốt Đơn Trì Hoãn Thanh Toán (Delayed Payment Close)**
 
@@ -6288,21 +6285,21 @@ Nếu bạn bán cho họ một ngôi nhà trị giá 500,000 USD với giá ch�
 
 #### **Trường hợp Tốt nhất / Xấu nhất (Best Case/Worst Case)**
 
-Đúng vậy, công nhận là SỐ TIỀN KHÔNG HỀ NHỎ. Nhưng bất cứ khi nào tôi sợ phải chi một khoản tiền lớn, tôi luôn tự hỏi: *"Trường hợp tốt nhất và xấu nhất là gì?"* Thế nên, trường hợp tốt nhất là bạn tham gia chương trình, và trong 6 tuần, bạn giảm được 12kg, đồng thời nhận lại 100% số tiền đã đóng dưới dạng tín dụng để tiếp tục đồng hành cùng chúng tôi. Bạn có thấy vui không?
+Đúng vậy, công nhận là SỐ TIỀN KHÔNG HỀ NHỎ. Nhưng bất cứ khi nào tôi sợ phải chi một khoản tiền lớn, tôi luôn tự hỏi: *“Trường hợp tốt nhất và xấu nhất là gì?”* Thế nên, trường hợp tốt nhất là bạn tham gia chương trình, và trong 6 tuần, bạn giảm được 12kg, đồng thời nhận lại 100% số tiền đã đóng dưới dạng tín dụng để tiếp tục đồng hành cùng chúng tôi. Bạn có thấy vui không?
 
 Quá tuyệt. Đó là trường hợp tốt nhất, và nếu điều đó xảy ra, bạn quá ổn rồi.
 
-Ngay cả khi bạn không dùng **Irresistible Offer** không thể chối từ đó, bạn vẫn có thể nói: *"Nếu bạn đạt được mục tiêu mơ ước của mình, bạn sẽ rất hạnh phúc đúng không?"*
+Ngay cả khi bạn không dùng **Irresistible Offer** đó, bạn vẫn có thể nói: *“Nếu bạn đạt được mục tiêu mơ ước của mình, bạn sẽ rất hạnh phúc đúng không?”*
 
 Giờ hãy nói đến trường hợp xấu nhất. Điều tồi tệ nhất có thể xảy ra là gì? Chúng tôi lấy hết tiền của bạn và gửi sang Algeria để bắt bạn làm việc trong mỏ kim cương mà bạn lại chẳng giảm được lạng nào. Vấn đề là, đó không phải là kịch bản tồi tệ nhất thực sự. Tồi tệ nhất là khi chúng tôi không mang lại chất lượng dịch vụ như đã hứa với bạn. Nhưng trong trường hợp đó, tôi sẽ tự tay viết cho bạn một tấm séc hoàn lại toàn bộ số tiền bạn đã trả. Tại sao tôi lại làm thế? Vì trong số hàng ngàn người đã tham gia chương trình này, chỉ có đúng hai người yêu cầu tôi thực hiện lời hứa hoàn tiền. Thế nên tôi có thể tự tin đưa ra cam kết dịch vụ 100% rằng bạn sẽ nhận được giá trị vượt xa số tiền bạn bỏ ra. Và nếu vào ngày cuối cùng, bạn thấy chúng tôi làm ăn như hạch, tôi sẽ trả lại toàn bộ tiền cho bạn.
 
-Điều này đúng 100%. Tôi luôn đưa ra cam kết dịch vụ cá nhân cho mọi thứ mình bán tại các phòng tập, và trong suốt 5 năm vận hành, chỉ có đúng hai người đòi lại tiền. (Việc dùng cụm từ *"Tôi sẽ viết cho bạn một tấm séc"* thực sự tạo ra sức nặng rất lớn). Và thú thật, đó là những người mà ngay từ đầu tôi đã không nên bán hàng cho họ. Là một chủ doanh nghiệp, bạn chẳng việc gì phải sợ các cam kết trừ khi bạn cung cấp dịch vụ tồi. Tôi hứa với bạn là bạn sẽ kiếm được NHIỀU tiền hơn rất nhiều nếu đưa ra cam kết này thay vì né tránh nó. Nó cũng định vị bạn là một kẻ cực kỳ có tầm và chơi lớn.
+Điều này đúng 100%. Tôi luôn đưa ra cam kết dịch vụ cá nhân cho mọi thứ mình bán tại các phòng tập, và trong suốt 5 năm vận hành, chỉ có đúng hai người đòi lại tiền. (Việc dùng cụm từ *“Tôi sẽ viết cho bạn một tấm séc”* thực sự tạo ra sức nặng rất lớn). Và thú thật, đó là những người mà ngay từ đầu tôi đã không nên bán hàng cho họ. Là một chủ doanh nghiệp, bạn chẳng việc gì phải sợ các cam kết trừ khi bạn cung cấp dịch vụ tồi. Tôi hứa với bạn là bạn sẽ kiếm được NHIỀU tiền hơn rất nhiều nếu đưa ra cam kết này thay vì né tránh nó. Nó cũng định vị bạn là một kẻ cực kỳ có tầm và chơi lớn.
 
 #### **Phương án Thay thế: Tốt nhất / Xấu nhất**
 
-Tôi hoàn toàn hiểu, ĐÚNG LÀ MỘT KHOẢN TIỀN LỚN. Nhưng tin vui là bạn làm tôi nhớ đến Rosie, người đã đến đây vài tháng trước. Cô ấy cũng nói y hệt như vậy, nhưng cuối cùng cô ấy vẫn tham gia. Bạn biết tại sao không? Vì tôi đã nói với cô ấy rằng: *"Nếu bạn quan tâm đến tiền bạc đến mức này, thì TÔI CHẮC CHẮN bạn sẽ thành công, bởi vì điều đó có ý nghĩa rất lớn với bạn. Chúng tôi nói được làm được. Và trong trường hợp này, bạn không nên 'ngậm đắng nuốt cay' vì tiếc tiền. Vậy điều tồi tệ nhất có thể xảy ra là gì?"*
+Tôi hoàn toàn hiểu, ĐÚNG LÀ MỘT KHOẢN TIỀN LỚN. Nhưng tin vui là bạn làm tôi nhớ đến Rosie, người đã đến đây vài tháng trước. Cô ấy cũng nói y hệt như vậy, nhưng cuối cùng cô ấy vẫn tham gia. Bạn biết tại sao không? Vì tôi đã nói với cô ấy rằng: *“Nếu bạn quan tâm đến tiền bạc đến mức này, thì TÔI CHẮC CHẮN bạn sẽ thành công, bởi vì điều đó có ý nghĩa rất lớn với bạn. Chúng tôi nói được làm được. Và trong trường hợp này, bạn không nên 'ngậm đắng nuốt cay' vì tiếc tiền. Vậy điều tồi tệ nhất có thể xảy ra là gì?”*
 
-Khách hàng tiềm năng: *"Tôi mất 600 USD."*
+Khách hàng tiềm năng: *“Tôi mất 600 USD.”*
 
 Đúng vậy, thế 600 USD có ý nghĩa lớn với bạn phải không? Tôi không nghĩ bạn sẽ trả tiền rồi bỏ bê không thèm tập, vì tôi tin bạn sẽ cực kỳ tận tụy với chương trình nếu đã dốc ngần ấy tiền vào đó. Thế nên, kịch bản tồi tệ nhất thực sự là bạn bước chân ra khỏi cánh cửa này ngay lúc này và chẳng đạt được kết quả quái gì cả.
 
@@ -6314,13 +6311,13 @@ Bạn có thể bồi thêm câu này...
 
 Món quần áo, phụ kiện hoặc đôi giày đắt nhất mà bạn mua trong ba năm qua (không tính váy cưới) là gì? Đôi giày cao gót hàng ngàn đô hả. Hiểu rồi. Và bạn đã đi đôi giày đó bao lâu rồi? Hai năm. Okay. Bạn đã đi nó bao nhiêu lần? Khoảng 4 lần một năm, tổng cộng là 8 lần. Mỗi lần đi trong bao lâu? Bốn tiếng mỗi lần hả? Okay, tuyệt vời. Vậy là bạn đã chi 1,000 USD để đi đôi giày đó 8 lần, tổng cộng là 32 tiếng. Tính ra bạn tốn 33 USD cho mỗi tiếng mang giày đó. Đúng không? Vậy nếu bạn chi 2,500 USD cho chương trình này, bạn sẽ mang theo cơ thể của mình đi muôn nơi trong bao nhiêu lần?
 
-Ối giời ơi. Những "quả bom sự thật" chuẩn bị phát nổ đây rồi. Chúng ta đang nói về khoản tiền 2,500 USD và bạn sẽ dùng nó 24/7—không chỉ lúc đi chơi, mà còn ở bên chồng, bên con, bên bạn bè, và trong mọi bức ảnh cho đến hết cuộc đời. Hơn nữa, mọi bộ quần áo bạn mặc lên người đều sẽ được tôn lên nhờ vóc dáng mà bạn đang sở hữu. Thế có đáng không? Bạn có nghĩ đó là một khoản đầu tư hời hơn rất nhiều để sở hữu vóc dáng mơ ước của mình không?
+Ối giời ơi. Những “quả bom sự thật” chuẩn bị phát nổ đây rồi. Chúng ta đang nói về khoản tiền 2,500 USD và bạn sẽ dùng nó 24/7—không chỉ lúc đi chơi, mà còn ở bên chồng, bên con, bên bạn bè, và trong mọi bức ảnh cho đến hết cuộc đời. Hơn nữa, mọi bộ quần áo bạn mặc lên người đều sẽ được tôn lên nhờ vóc dáng mà bạn đang sở hữu. Thế có đáng không? Bạn có nghĩ đó là một khoản đầu tư hời hơn rất nhiều để sở hữu vóc dáng mơ ước của mình không?
 
 #### **Hoán đổi danh tính (Identity Swap)** 
 
 Tôi hoàn toàn hiểu mà. Tôi từng gặp một khách hàng giống hệt bạn, chung hoàn cảnh [ _công việc, số con, những áp lực trong cuộc sống_ ]. Cô ấy cũng đi đến cùng một kết luận: không đủ tiền để tham gia chương trình. Thế nên tôi đã kể cho cô ấy nghe câu chuyện về hai cô gái tại một cửa hàng mỹ phẩm—câu chuyện đã thay đổi cuộc đời tôi mãi mãi. Bạn có phiền không nếu tôi chia sẻ lại điều đó?
 
-Tuyệt vời. Thực tế là chúng ta thường "bỏ phiếu" bằng chính tiền túi của mình cho những thứ chúng ta thực sự quan tâm, đúng không? Bởi vì chúng ta có thể NÓI là mình quan tâm đến A, B, C, nhưng xét cho cùng, điều THỰC SỰ quan trọng là chúng ta tiêu tiền vào đâu. Những gì chúng ta thực sự để tâm, chúng ta mới rút hầu bao. Thế nên, nếu muốn thay đổi những ưu tiên trong đời, chúng ta phải thay đổi cách "bỏ phiếu" bằng đồng tiền của mình.
+Tuyệt vời. Thực tế là chúng ta thường “bỏ phiếu” bằng chính tiền túi của mình cho những thứ chúng ta thực sự quan tâm, đúng không? Bởi vì chúng ta có thể NÓI là mình quan tâm đến A, B, C, nhưng xét cho cùng, điều THỰC SỰ quan trọng là chúng ta tiêu tiền vào đâu. Những gì chúng ta thực sự để tâm, chúng ta mới rút hầu bao. Thế nên, nếu muốn thay đổi những ưu tiên trong đời, chúng ta phải thay đổi cách “bỏ phiếu” bằng đồng tiền của mình.
 
 Câu chuyện này sẽ mổ xẻ chính cái sự chuyển dịch trong nhận thức mà người phụ nữ kia đã trải qua—và sớm muộn gì bạn cũng phải trải qua nếu thực sự muốn đạt được những mục tiêu vóc dáng mà sâu thẳm bạn đang khao khát.
 
@@ -6332,7 +6329,7 @@ Và tôi thấy điều đó CỰC KỲ thú vị, bởi vì khoản chi tiêu �
 
 Vậy nên, thứ chúng ta đang bàn tới lúc này chính là việc bạn chuyển từ một người phụ nữ đang không hài lòng với ngoại hình của mình—một người mà những thói quen hệt như cũ đã đẩy cô ấy đến hoàn cảnh hiện tại—sang một người phụ nữ HOÀN TOÀN hài lòng với vóc dáng lẫn cảm xúc của bản thân, một người sở hữu những thói quen tốt hơn, đúng chứ? Bạn muốn có được danh tính của một người sống lành mạnh, thon gọn, và một phần của danh tính mới đó đi kèm với những ưu tiên mới về chuyện bạn sẽ tiêu tiền vào đâu.
 
-Và nếu bạn thực sự tính toán kỹ, chúng ta chỉ đang nói đến mức 8 đô-la mỗi ngày. Hơn thế nữa, đây là điều mà hầu hết phụ nữ không nhìn thấy trước, nhưng lại nhận ra sau khi dấn thân vào thử thách: đi kèm với danh tính mới ấy là những khoản TIẾT KIỆM mới. Bạn sẽ không la cà quán xá tốn kém như trước, không vung tiền cho đồ ăn vặt hay các hóa đơn khám bệnh nữa. Rất nhiều thứ tuyệt vời khác sẽ xuất hiện cùng danh tính mới này và giúp bạn tiết kiệm bộn tiền.
+Và nếu bạn thực sự tính toán kỹ, chúng ta chỉ đang nói đến mức 8 đô la mỗi ngày. Hơn thế nữa, đây là điều mà hầu hết phụ nữ không nhìn thấy trước, nhưng lại nhận ra sau khi dấn thân vào thử thách: đi kèm với danh tính mới ấy là những khoản TIẾT KIỆM mới. Bạn sẽ không la cà quán xá tốn kém như trước, không vung tiền cho đồ ăn vặt hay các hóa đơn khám bệnh nữa. Rất nhiều thứ tuyệt vời khác sẽ xuất hiện cùng danh tính mới này và giúp bạn tiết kiệm bộn tiền.
 
 Việc chúng ta cần làm lúc này là mang theo những ưu tiên mới đó cùng bạn, để củng cố cú lích-xê về mặt danh tính… để bạn CÓ ĐƯỢC thứ mình đang tìm kiếm, chứ không phải lúc nào cũng chỉ “cố gắng giảm cân” nữa, mà là thực sự lột xác thành một con người mới—một người phụ nữ thon gọn hơn, phiên bản tốt hơn của chính mình. Bởi vì NGƯỜI ĐÓ mới là người sẵn sàng chi tiền cho sức khỏe, thực phẩm bổ sung và coaching (huấn luyện) để trở thành phiên bản tuyệt vời nhất của chính mình.
 
@@ -6362,11 +6359,11 @@ Nếu hôm nay bạn chưa thể thanh toán toàn bộ, không thành vấn đ�
 
 #### **Nếu điều này có ý nghĩa lớn với bạn, tôi biết bạn sẽ thành công (If This Means A Lot To You, I Know You Will Succeed)** 
 
-Đúng là nó đắt thật. Và tin hay không tùy bạn, việc khoản này vượt quá ngân sách khiến bạn giống hệt 95% những người từng tham gia chương trình này. Lý do chúng tôi đạt được tỷ lệ thành công cao như vậy chính là vì đây là một khoản đầu tư lớn. Mọi người đều làm thật ăn thật và cực kỳ nghiêm túc. Vậy bạn có chút nghi ngờ nào về việc nếu mình tuân thủ thực đơn, tập luyện chăm chỉ với PT (huấn luyện viên cá nhân) và có một accountability coach (huấn luyện viên đồng hành đốc thúc) sát sao, mà bạn lại không thể thành công không? Chắc chắn là không rồi—số tiền bạn bỏ ra chính là thứ giữ cho bạn kỷ luật đến cùng. Nếu nó chỉ có 10 đô-la, bạn sẽ chẳng mảy may bận tâm, hệt như những lần bỏ dở trước đây. Đây là một khoản đầu tư, và đó là lý do tôi có thể nhìn thẳng vào mắt bạn và khẳng định rằng: bạn CHẮC CHẮN sẽ thành công.
+Đúng là nó đắt thật. Và tin hay không tùy bạn, việc khoản này vượt quá ngân sách khiến bạn giống hệt 95% những người từng tham gia chương trình này. Lý do chúng tôi đạt được tỷ lệ thành công cao như vậy chính là vì đây là một khoản đầu tư lớn. Mọi người đều làm thật ăn thật và cực kỳ nghiêm túc. Vậy bạn có chút nghi ngờ nào về việc nếu mình tuân thủ thực đơn, tập luyện chăm chỉ với PT (huấn luyện viên cá nhân) và có một accountability coach (huấn luyện viên đồng hành đốc thúc) sát sao, mà bạn lại không thể thành công không? Chắc chắn là không rồi—số tiền bạn bỏ ra chính là thứ giữ cho bạn kỷ luật đến cùng. Nếu nó chỉ có 10 đô la, bạn sẽ chẳng mảy may bận tâm, hệt như những lần bỏ dở trước đây. Đây là một khoản đầu tư, và đó là lý do tôi có thể nhìn thẳng vào mắt bạn và khẳng định rằng: bạn CHẮC CHẮN sẽ thành công.
 
 #### **Xử lý đối thủ giá rẻ: “Tôi có thể đến LA Fitness chỉ với 29 đô.” (Cheap Comparison Close)** 
 
-Nếu mọi điều kiện đều như nhau, và bạn có lựa chọn giữa 6 tuần tự tập ở phòng gym hoặc tham gia chương trình 6 tuần của chúng tôi, bạn sẽ chọn bên nào? Chương trình 6 tuần. Tuyệt vời. Tại sao vậy? ( _Hãy liên tục hỏi "tại sao" để khai thác nhiều lý do, khiến họ phải tự thuyết phục chính mình_ ). Giờ thì bạn đã hiểu tại sao chương trình của chúng tôi có giá cao hơn rồi đấy, bởi vì khi tham gia, bạn chắc chắn sẽ nhìn thấy kết quả thực tế.
+Nếu mọi điều kiện đều như nhau, và bạn có lựa chọn giữa 6 tuần tự tập ở phòng gym hoặc tham gia chương trình 6 tuần của chúng tôi, bạn sẽ chọn bên nào? Chương trình 6 tuần. Tuyệt vời. Tại sao vậy? ( _Hãy liên tục hỏi “tại sao” để khai thác nhiều lý do, khiến họ phải tự thuyết phục chính mình_ ). Giờ thì bạn đã hiểu tại sao chương trình của chúng tôi có giá cao hơn rồi đấy, bởi vì khi tham gia, bạn chắc chắn sẽ nhìn thấy kết quả thực tế.
 
 #### **Đằng nào bạn cũng phải trả giá thôi (You’ll Pay Either Way)** 
 
@@ -6384,7 +6381,7 @@ Tôi hoàn toàn hiểu việc bạn đã đổ rất nhiều tiền vào chươ
 
 Đúng là nó tốn không ít tiền, nhưng mức giá đó hoàn toàn xứng đáng với lượng thời gian mà nó sẽ tiết kiệm cho bạn. Bạn đã khao khát điều này bao lâu rồi nhỉ? Kể từ khi bạn còn nhớ được, đúng chứ? 
 
-Giả sử 10 năm trước, bạn đưa ra một quyết định giúp cho 10 năm vừa qua của cuộc đời trở nên khỏe mạnh và đỉnh cao nhất, thì điều đó có đáng với số tiền chúng tôi đang đề nghị không? Chắc chắn là có rồi, phải không nào? Vậy thì hãy làm một việc tốt cho "Bản-thân-trong-tương-lai" đi: hãy để cô ấy/anh ấy nhìn lại 10 năm tới với sự hào hứng tột độ vì đã đưa ra một quyết định thay đổi cuộc đời mãi mãi.
+Giả sử 10 năm trước, bạn đưa ra một quyết định giúp cho 10 năm vừa qua của cuộc đời trở nên khỏe mạnh và đỉnh cao nhất, thì điều đó có đáng với số tiền chúng tôi đang đề nghị không? Chắc chắn là có rồi, phải không nào? Vậy thì hãy làm một việc tốt cho “Bản-thân-trong-tương-lai” đi: hãy để cô ấy/anh ấy nhìn lại 10 năm tới với sự hào hứng tột độ vì đã đưa ra một quyết định thay đổi cuộc đời mãi mãi.
 
 #### HOẶC
 
@@ -6394,7 +6391,7 @@ Bạn có thể tung ra đòn chí mạng cuối cùng này để thuyết phụ
 
 #### **Sẽ Đáng Giá Bao Nhiêu Nếu Chương Trình Này Chỉ Giúp Bạn…**
 
-Suy cho cùng, nếu tất cả những gì chương trình này làm được chỉ là giúp bạn ních vừa lại bộ đồ nhỏ nhất của mình, thì nó có đáng giá không? Ý tôi là, hiện tại bạn đang có bao nhiêu bộ quần áo muốn mặc mà đành chịu vì chúng không còn vừa vặn như ý muốn nữa? Nào, thử cộng tổng giá trị của đống quần áo đó lại xem? Nếu chúng ta không giải quyết vấn đề này, chẳng khác nào bạn đang vứt đống tiền đó ra sọt rác. Thế nên, chi bằng bạn hãy bỏ ra một khoản tiền nhỏ ngay hôm nay để "vớt" toàn bộ số tiền đó trở lại túi mình.
+Suy cho cùng, nếu tất cả những gì chương trình này làm được chỉ là giúp bạn ních vừa lại bộ đồ nhỏ nhất của mình, thì nó có đáng giá không? Ý tôi là, hiện tại bạn đang có bao nhiêu bộ quần áo muốn mặc mà đành chịu vì chúng không còn vừa vặn như ý muốn nữa? Nào, thử cộng tổng giá trị của đống quần áo đó lại xem? Nếu chúng ta không giải quyết vấn đề này, chẳng khác nào bạn đang vứt đống tiền đó ra sọt rác. Thế nên, chi bằng bạn hãy bỏ ra một khoản tiền nhỏ ngay hôm nay để “vớt” toàn bộ số tiền đó trở lại túi mình.
 
 Giải pháp thay thế thậm chí còn tồi tệ hơn: bạn sẽ phải vứt luôn cả những bộ đồ đang mặc trên người, cộng thêm đống đồ đã bị vứt xó từ lâu. Chi phí sẽ chỉ ngày càng đắt đỏ hơn theo thời gian, nhưng chúng ta có thể đảo ngược tình thế ngay lúc này. Nói thật nhé, nếu chúng tôi có thể giúp bạn mặc vừa lại những bộ đồ đó, thì có đáng không? Tuyệt vời – bắt đầu ngay thôi nào!
 
@@ -6406,7 +6403,7 @@ Cách này mang lại hiệu quả CỰC KỲ cao với đàn ông, bởi chẳn
 
 Phù. Bạn vẫn đang theo dõi chứ? Tốt lắm. Chúng ta đã giải quyết xong các phản đối về thời gian, người ra quyết định và giá cả. Giờ thì chuyển sang những lời từ chối đặc thù trong ngành thể hình nhé.
 
-Phần lớn đây chỉ là những câu hỏi hoặc lời phàn nàn, chứ không phải rào cản thực sự. Kiểu như: *"Tôi bị đau lưng"*, *"Tôi không thích dậy sớm"* hoặc *"Tôi ghét bông cải xanh. Có bắt buộc phải ăn không?"*. Việc của bạn là chuẩn bị sẵn câu trả lời để cuộc trò chuyện diễn ra mượt mà và tự nhiên nhất.
+Phần lớn đây chỉ là những câu hỏi hoặc lời phàn nàn, chứ không phải rào cản thực sự. Kiểu như: *“Tôi bị đau lưng”*, *“Tôi không thích dậy sớm”* hoặc *“Tôi ghét bông cải xanh. Có bắt buộc phải ăn không?”*. Việc của bạn là chuẩn bị sẵn câu trả lời để cuộc trò chuyện diễn ra mượt mà và tự nhiên nhất.
 
 #### **Kịch Bản Xử Lý Các Vấn Đề Về Tập Luyện**
 
@@ -6474,9 +6471,9 @@ Hoàn toàn ổn và rất tự nhiên. Tuy nhiên, nếu đang trong giai đo�
 
 Lần gần đây nhất bạn đi xét nghiệm là khi nào? Chỉ số của bạn là bao nhiêu? Bạn đang uống loại thuốc gì? Tin vui là phương pháp này cực kỳ hiệu quả với những người có trao đổi chất chậm và bị suy giáp. Không có cách nào chữa khỏi dứt điểm bệnh này, nhưng rất nhiều học viên của chúng tôi đã có thể ngừng hoàn toàn thuốc nhờ chế độ ăn uống và tập luyện. 
 
-*Lưu ý: Cẩn trọng khi dùng từ ngữ liên quan đến việc "chữa trị" hoặc "điều trị" bệnh. Mục tiêu ở đây đơn giản là giúp họ cảm thấy thoải mái để xuống tiền đăng ký.* 
+*Lưu ý: Cẩn trọng khi dùng từ ngữ liên quan đến việc “chữa trị” hoặc “điều trị” bệnh. Mục tiêu ở đây đơn giản là giúp họ cảm thấy thoải mái để xuống tiền đăng ký.* 
 
-Cách tiếp cận này cũng áp dụng được luôn với câu hỏi kiểu *"Tôi có cơ địa trao đổi chất chậm"*. 
+Cách tiếp cận này cũng áp dụng được luôn với câu hỏi kiểu *“Tôi có cơ địa trao đổi chất chậm”*. 
 
 #### **“Tôi đang mắc bệnh XYZ.”** 
 
@@ -6486,13 +6483,13 @@ Tôi rất tiếc—chắc hẳn đó là một gánh nặng lớn. Tin vui là 
 
 #### **“Mục tiêu có vẻ bất khả thi / phi thực tế quá.”** 
 
-Hầu hết mọi thứ đều có vẻ phi thực tế cho đến khi bạn hiểu rõ bối cảnh. Nếu bạn làm việc ở một trung tâm có từ 10 đến 15 người mỗi tuần đến cân đo và đều đạt được mục tiêu XYZ, bạn có nghĩ nó còn phi thực tế nữa không? Chắc chắn là không rồi. Hơn nữa, chúng tôi kiếm tiền không phải từ chương trình này—chúng tôi kiếm tiền từ phí thành viên dài hạn. Khoản đầu tư ban đầu này chỉ ra đời để tạo động lực và giữ bạn có trách nhiệm với bản thân. Tin hay không thì tùy, trước đây chúng tôi từng mở chương trình này mà không cần tiền đặt cọc và đã có hơn 100 người đăng ký, nhưng bạn đoán xem điều gì đã xảy ra? Chẳng có ai hoàn thành cả, đơn giản vì họ chẳng có chút "lợi ích gắn liền" (skin in the game) nào ở đó. 
+Hầu hết mọi thứ đều có vẻ phi thực tế cho đến khi bạn hiểu rõ bối cảnh. Nếu bạn làm việc ở một trung tâm có từ 10 đến 15 người mỗi tuần đến cân đo và đều đạt được mục tiêu XYZ, bạn có nghĩ nó còn phi thực tế nữa không? Chắc chắn là không rồi. Hơn nữa, chúng tôi kiếm tiền không phải từ chương trình này—chúng tôi kiếm tiền từ phí thành viên dài hạn. Khoản đầu tư ban đầu này chỉ ra đời để tạo động lực và giữ bạn có trách nhiệm với bản thân. Tin hay không thì tùy, trước đây chúng tôi từng mở chương trình này mà không cần tiền đặt cọc và đã có hơn 100 người đăng ký, nhưng bạn đoán xem điều gì đã xảy ra? Chẳng có ai hoàn thành cả, đơn giản vì họ chẳng có chút “lợi ích gắn liền” (skin in the game) nào ở đó. 
 
 Thế nên như tôi đã nói, nếu có thể đăng ký thẳng khách hàng làm hội viên luôn thì chúng tôi đã làm rồi, nhưng đây có vẻ là bước đệm đầu tiên tốt nhất để giúp mọi người đạt kết quả nhanh chóng và có được đà tâm lý cần thiết để thay đổi cuộc đời. Cứ nhìn bức tường phía sau tôi mà xem. 
 
 #### **“Tôi có được uống rượu bia không?”** 
 
-Không, nhưng bạn có thể chơi ma túy thoải mái tùy thích (đùa đấy). Đáng tiếc là, lối sống đã đưa bạn đến đây sẽ không thể đưa bạn đến đích cuối cùng. Nhưng sau giai đoạn này, chúng tôi sẽ cung cấp cho bạn một chế độ ăn uống lâu dài với danh mục thực phẩm đa dạng hơn rất nhiều. Danh mục thực phẩm cho phép ở thời điểm hiện tại được thiết kế nhằm đơn giản hóa mọi thứ cho bạn khi bắt đầu. Chúng tôi loại bỏ triệt để trước khi tính đến chuyện dung hòa, bởi vì theo kinh nghiệm của chúng tôi, rất ít người có thể kiểm soát chỉ uống/ăn "đúng một chút", thế nên tốt nhất là đừng thử thách số phận. 
+Không, nhưng bạn có thể chơi ma túy thoải mái tùy thích (đùa đấy). Đáng tiếc là, lối sống đã đưa bạn đến đây sẽ không thể đưa bạn đến đích cuối cùng. Nhưng sau giai đoạn này, chúng tôi sẽ cung cấp cho bạn một chế độ ăn uống lâu dài với danh mục thực phẩm đa dạng hơn rất nhiều. Danh mục thực phẩm cho phép ở thời điểm hiện tại được thiết kế nhằm đơn giản hóa mọi thứ cho bạn khi bắt đầu. Chúng tôi loại bỏ triệt để trước khi tính đến chuyện dung hòa, bởi vì theo kinh nghiệm của chúng tôi, rất ít người có thể kiểm soát chỉ uống/ăn “đúng một chút”, thế nên tốt nhất là đừng thử thách số phận. 
 
 #### **“Có ngày xả cơ / ăn gian (cheat day) không?”** 
 
@@ -6500,7 +6497,7 @@ Sau khi sáu tuần kết thúc thì hoàn toàn có. Nhưng chúng tôi thích 
 
 #### **“Chế độ ăn này có vẻ quá khắt khe.”** 
 
-À, nếu cái gì cũng ăn thoải mái thì đâu gọi là thay đổi nữa. Bố tôi vẫn thường nói: *"Muốn thay đổi thì phải chịu đổi thay"*, và trường hợp này không ngoại lệ. Nhưng bạn thừa biết điều đó rồi. Đừng lo—đã có những người thiếu động lực hơn bạn, bước vào với sự tự tin bằng không nhưng vẫn càn quét sạch mục tiêu của họ. Bạn cũng sẽ làm được thôi. 
+À, nếu cái gì cũng ăn thoải mái thì đâu gọi là thay đổi nữa. Bố tôi vẫn thường nói: *“Muốn thay đổi thì phải chịu đổi thay”*, và trường hợp này không ngoại lệ. Nhưng bạn thừa biết điều đó rồi. Đừng lo—đã có những người thiếu động lực hơn bạn, bước vào với sự tự tin bằng không nhưng vẫn càn quét sạch mục tiêu của họ. Bạn cũng sẽ làm được thôi. 
 
 Thế là hết. Bạn nghĩ mình đã có đủ phương án để đối phó với mọi tình huống chưa? 
 
@@ -6508,19 +6505,17 @@ Tôi cũng nghĩ vậy.
 
 ## **Phụ Lục** 
 
-#### Vấn đề 2: Vấn đề "bán rẻ linh hồn" 
+#### Vấn đề 2: Vấn đề “bán rẻ linh hồn” 
 
 
 
 ![Vấn đề #2: Bán rẻ linh hồn (bảng chi phí)](../assets/images/gym-launch/01-01-00.png)
 
-#### tiến độ chiến dịch 
+#### Tiến độ chiến dịch
 
+> *(Sơ đồ gốc trong PDF: tuần 0–7 chạy quảng cáo liên tục, 21 ngày thực thi chương trình, chuyển đổi sang gói EFT định kỳ.)*
 
-
-*(Xem sơ đồ dòng thời gian chiến dịch ở hình trên.)*
-
-- nhưng khoan đã... trong suốt 6 tuần đó, bạn cũng mất đi tỷ lệ rời bỏ trung bình của ngành là 10% mỗi tháng, đồng nghĩa với việc nếu bạn khởi đầu với 100 gói EFT... bạn đã mất 15 khách hàng trong 1.5 tháng, đưa mức tăng trưởng ròng về con số không và tốn mất 1,199 đô la chỉ để đứng giậm chân tại chỗ. 
+- Nhưng khoan đã... trong suốt 6 tuần đó, bạn cũng mất đi tỷ lệ rời bỏ trung bình của ngành là 10% mỗi tháng, đồng nghĩa với việc nếu bạn khởi đầu với 100 gói EFT... bạn đã mất 15 khách hàng trong 1.5 tháng, đưa mức tăng trưởng ròng về con số không và tốn mất 1,199 đô la chỉ để đứng giậm chân tại chỗ. 
 
 #### 3 cách duy nhất để phát triển doanh nghiệp của bạn 
 
@@ -6531,7 +6526,7 @@ Tôi cũng nghĩ vậy.
 #### Danh sách kiểm tra Offer không thể chối từ (Irresistible Offer Checklist)
 * **Pre-frame:** Xây dựng uy tín (Authority)
 * **Social Proof:** Bằng chứng xã hội
-* Dịch vụ tương đương nhưng giá rẻ hơn nhưng cam kết dài hạn hơn
+* Dịch vụ tương đương nhưng giá rẻ hơn, đòi hỏi cam kết dài hạn hơn
 * **Price Anchor:** Neo giá
 * **Splinter stack:**
   a. Sản phẩm / Quà tặng (Bonuses)
@@ -6541,80 +6536,81 @@ Tôi cũng nghĩ vậy.
   - Số lượng đơn vị / Khả năng đáp ứng
 * **Urgency (Sự cấp bách):** Trước ngày [x]
   - Gắn liền với thời gian
-* **Crazy guarantee:** Chính sách bảo hành "điên rồ"
-* Đối với mô hình **Continuity (Thu phí định kỳ)**: Tặng kèm sản phẩm/dịch vụ giá trị cao như một món "hối lộ" miễn phí.
+* **Crazy Guarantee:** Chính sách cam kết “điên rồ”
+* Đối với mô hình **Continuity (Thu phí định kỳ)**: Tặng kèm sản phẩm/dịch vụ giá trị cao như một món “hối lộ” miễn phí.
 * Đối với mô hình **Continuity**: Hãy downsell (bán gói thấp hơn) sản phẩm upsell của bạn.
 
-#### Client-Financed Acquisition (Khách hàng tự tài trợ chi phí chiêu mộ)
+#### Client-Financed Acquisition (Khách hàng tự tài trợ chi phí thu hút khách hàng)
 Tạo ra sản phẩm phễu giá trị cao (High-ticket front-end product) để kiếm được nhiều tiền hơn từ doanh số ban đầu so với chi phí quảng cáo (Lead cost/Ads), giúp bạn KHÔNG BAO GIỜ cần đến ngân sách Marketing nữa.
 
-**Ví dụ:**
-* **Ví dụ:** Lợi nhuận \$100 mỗi ngày
-  - Ngày 1 | Ngày 2 | Ngày 3 | Ngày 4 | Ngày 5
-  - Chi tiêu (Spend): 100 | 100 | 100 | 100 | 100
-  - Leads: 10 | 10 | 10 | 10 | 10
-  - Sales: 2 | 2 | 2 | 2 | 2
-  - Giá (Price): 600 | 600 | 600 | 600 | 600
-  - Doanh thu (Rev): 1200 | 1200 | 1200 | 1200 | 1200
-  - Tiền về (Deposit): 0 | 0 | 0 | 2400 | 3600
-  - Số dư ngân hàng (Bank acct): -100 | -200 | -300 | 2000 | 3100
+**Ví dụ:** Lợi nhuận $100 mỗi ngày
+
+| Chỉ số / Ngày | Ngày 1 | Ngày 2 | Ngày 3 | Ngày 4 | Ngày 5 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Chi tiêu (Spend) | 100 | 100 | 100 | 100 | 100 |
+| Leads | 10 | 10 | 10 | 10 | 10 |
+| Sales | 2 | 2 | 2 | 2 | 2 |
+| Giá (Price) | 600 | 600 | 600 | 600 | 600 |
+| Doanh thu (Rev) | 1,200 | 1,200 | 1,200 | 1,200 | 1,200 |
+| Tiền về (Deposit) | 0 | 0 | 0 | 2,400 | 3,600 |
+| Số dư ngân hàng (Bank acct) | -100 | -200 | -300 | 2,000 | 3,100 |
 
 *Lưu ý:* Tôi cho thấy có độ trễ vì hầu hết các cổng thanh toán mất 72 giờ để giải ngân dòng tiền. Điều này giúp bạn thấy được dòng tiền thực tế (Cash flow).
 
 #### Máy trộn nội dung Lead Gen (Lead Gen Scrambler) - Không bao giờ phải chật vật nghĩ quảng cáo mới nữa!
 
 * **Tiêu đề (Headline):** 
-  - Thời lượng (-duration) 
-  - Giới tính (-gender) 
-  - Lợi ích (-benefit) 
+  - Thời lượng (duration) 
+  - Giới tính (gender) 
+  - Lợi ích (benefit) 
   - Trạng thái (status) 
-  - Sự tò mò (-curiosity) 
-  - Phản kháng nỗi sợ (-against fear) 
-  - Tiêu cực (-negative) 
-  - Thách thức (-challenge)
+  - Sự tò mò (curiosity) 
+  - Phản kháng nỗi sợ (against fear) 
+  - Tiêu cực (negative) 
+  - Thách thức (challenge)
 * **Nội dung (Copy):** 
-  - Ngắn (-short) 
-  - Dài (-long) 
-  - Miễn phí (-free) 
-  - Mới (-new) 
-  - Lý do tại sao (-reason why) 
-  - Lợi ích (-benefits) 
-  - Trạng thái (-status) 
-  - Để mà bạn có thể (-so that you can) 
-  - Miêu tả, đừng kể lể (-describe, dont tell) 
-  - Sự khan hiếm (-scarcity) 
-  - Sự cấp bách (-urgency) 
-  - Quyền uy ngầm định (-implied authority)
+  - Ngắn (short) 
+  - Dài (long) 
+  - Miễn phí (free) 
+  - Mới (new) 
+  - Lý do tại sao (reason why) 
+  - Lợi ích (benefits) 
+  - Trạng thái (status) 
+  - Để mà bạn có thể (so that you can) 
+  - Miêu tả, đừng kể lể (describe, don't tell) 
+  - Sự khan hiếm (scarcity) 
+  - Sự cấp bách (urgency) 
+  - Quyền uy ngầm định (implied authority)
 * **Tên trang doanh nghiệp (Page name business):** 
   - Tên 
   - Có nhiều phiên bản 
   - Mang tính mô tả 
-  - Bên thứ 3 (-3rd party)
+  - Bên thứ 3 (3rd party)
 * **Hình ảnh (Image):** 
-  - Tương phản (-contrast) 
-  - Đen trắng (-black & white) 
-  - Biểu ngữ (-banners) 
-  - Đường chéo (-diagonal) 
-  - Ảnh nhóm (-group pics) 
+  - Tương phản (contrast) 
+  - Đen trắng (black & white) 
+  - Biểu ngữ (banners) 
+  - Đường chéo (diagonal) 
+  - Ảnh nhóm (group pics) 
   - Selfie 
-  - Ảnh tập luyện (-workout pics) 
-  - Mọi người trong lớp (-people in class) 
-  - Mọi người đổ mồ hôi sau lớp (-people sweating post class) 
+  - Ảnh tập luyện (workout pics) 
+  - Mọi người trong lớp (people in class) 
+  - Mọi người đổ mồ hôi sau lớp (people sweating post class) 
   - Meme 
-  - Đồ chơi/phụ kiện (-doo-dads)
+  - Đồ chơi/phụ kiện (doo-dads)
 * **Video:** 
-  - Thẻ flashcard (-flash cards) 
-  - Phông nền (-background) 
-  - Cảnh quan (-scenery) 
-  - Quay chuyên nghiệp hoặc bằng iPhone (-pro vs. iphone) 
-  - Phụ đề (-subtitles) 
+  - Thẻ flashcard (flash cards) 
+  - Phông nền (background) 
+  - Cảnh quan (scenery) 
+  - Quay chuyên nghiệp hoặc bằng iPhone (pro vs. iPhone) 
+  - Phụ đề (subtitles) 
   - Pitching (Thuyết trình bán hàng) 
-  - Tour tham quan cơ sở (-facility tour) 
-  - Bảng trắng (-whiteboard) 
+  - Tour tham quan cơ sở (facility tour) 
+  - Bảng trắng (whiteboard) 
   - Testimonial (Lời chứng thực) nhóm 
-  - Testimonial của người bình thường (Avg joe) 
+  - Testimonial của người bình thường (Avg Joe) 
   - Testimonial selfie 
-  - Bài tập nhóm đồng đều (-group exercise in unison) 
+  - Bài tập nhóm đồng đều (group exercise in unison) 
   - Khiến khách hàng ca ngợi bạn tuyệt vời thế nào
 
 ![Thiết lập phòng bán hàng](../assets/images/gym-launch/01-05-01.png)
@@ -6624,7 +6620,7 @@ Tạo ra sản phẩm phễu giá trị cao (High-ticket front-end product) đ�
 * **C**larify why they took action & showed up (Làm rõ lý do họ hành động và xuất hiện)
 * **L**abel them with the problem you plan to solve (Gắn nhãn vấn đề của họ bằng vấn đề bạn định giải quyết)
 * **O**verview their past pains & experiences (Tổng quan lại những nỗi đau và trải nghiệm quá khứ của họ)
-* **S**ell them the vacation, not the flight (Bán cho họ "kỳ nghỉ dưỡng", chứ không bán "chuyến bay")
+* **S**ell them the vacation, not the flight (Bán cho họ “kỳ nghỉ dưỡng”, chứ không bán “chuyến bay”)
 * **E**xplain away their concerns (Giải tỏa mọi mối bận tâm của họ)
 * **R**einforce their decision (Củng cố quyết định của họ)
 
@@ -6645,14 +6641,16 @@ Phân loại: Gắn kết bản thân với những điểm tích cực, tách b
 * **Nói lý do tại sao điều đó sai:** Điều này không tạo ra dòng tiền để làm marketing hoặc chiêu mộ khách hàng.
 * **Nói đâu là điều đúng:** Sử dụng mô hình chiêu mộ khách hàng giá cao (High-ticket front end acquisition).
 * **Nói lý do tại sao điều đó đúng:** Nó sẽ cho phép bạn chi tiêu bất cứ khoản nào cần thiết để đưa khách hàng vào một cách có lãi.
-* **Đưa ra bằng chứng:** Đừng tin tôi hay mấy con số toán học này... hãy tin 1000+ phòng gym khác.
+* **Đưa ra bằng chứng:** Đừng tin tôi hay mấy con số toán học này... hãy tin 1,000+ phòng gym khác.
 
-idonthatemoney.com
+[idonthatemoney.com](https://idonthatemoney.com)
 
-![Mô hình phòng gym thông thường — trung bình ngành $118/tháng](../assets/images/gym-launch/02-07-00.png)
+![](../assets/images/gym-launch/02-07-00.png)
 
-**Ví dụ:** Một cơ sở huấn luyện nhóm lớn có giới hạn tối đa 16 người/buổi, EFT (Phí thu định kỳ) trung bình \$120/tháng, số thành viên hiện tại 100, buổi tập hàng ngày: 7, công suất tối đa: 114 (giả sử 100% đến mỗi ngày), công suất tối đa: 134 (giả sử 85% - mức trung bình ngành tham gia), doanh thu tối đa: \$16,000/tháng (134 x \$120). 
-Tiền thuê nhà: \$4,250 | Lương: \$4,000 (163 buổi x \$25) | Quản lý/Marketing: \$2,750 | Tiện ích/Phần mềm/Vệ sinh: \$1,000 | Khác: \$1,750 | Lương chủ gym: \$750 | Lợi nhuận: 0
+![](../assets/images/gym-launch/02-07-02-2.png)
+
+**Ví dụ:** Một cơ sở huấn luyện nhóm lớn có giới hạn tối đa 16 người/buổi, EFT (Phí thu định kỳ) trung bình $120/tháng, số thành viên hiện tại 100, buổi tập hàng ngày: 7, công suất tối đa: 114 (giả sử 100% đến mỗi ngày), công suất tối đa: 134 (giả sử 85% — mức trung bình ngành tham gia), doanh thu tối đa: $16,000/tháng (134 x $120).
+Tiền thuê nhà: $4,250 | Lương HLV: $4,000 (163 buổi x $25) | Quản lý (Admin): $2,750 | Marketing: $1,000 | Tiện ích/Phần mềm/Vệ sinh: $1,750 | Khác: $750 | Lương chủ gym: $1,500 | Lợi nhuận: $0
 
 #### Vòng lặp nhân quả vs. Vòng lặp luẩn quẩn của giá cả
 
@@ -6680,7 +6678,7 @@ Tăng -> Tăng -> Tăng -> Tăng -> Tăng
 
 ![Tỷ lệ rời bỏ (Attrition) và mục tiêu EFT](../assets/images/gym-launch/03-13-00.png)
 
-#### Phương trình "Chiếc bánh" (The pie equation)
+#### Phương trình “Chiếc bánh” (The pie equation)
 
 ![Phương trình Chiếc bánh (The Pie Equation)](../assets/images/gym-launch/03-14-00.png)
 
@@ -6697,17 +6695,13 @@ Tăng -> Tăng -> Tăng -> Tăng -> Tăng
 
 #### **Lời cảm ơn (Acknowledgements)**
 
-Rất nhiều người đã dìu dắt tôi có được ngày hôm nay để cuốn sách này ra đời. Kể tên tất cả bọn họ chắc phải viết thành một cuốn sách riêng. Nhưng để súc tích nhất _…_
-
-Tôi xin gửi đến bạn bản dịch tiếng Việt hoàn chỉnh, được trau chuốt theo đúng văn phong thực chiến, mạnh mẽ và giàu năng lượng của Alex Hormozi, đồng thời đáp ứng đầy đủ các tiêu chuẩn khắt khe về bản hóa tài liệu kinh doanh:
-
-***
+Rất nhiều người đã dìu dắt tôi có được ngày hôm nay để cuốn sách này ra đời. Kể tên tất cả bọn họ chắc phải viết thành một cuốn sách riêng. Nhưng để súc tích nhất…
 
 Tôi muốn gửi lời cảm ơn đến Dan Kennedy. Tôi mang ơn con người này rất nhiều. Ông đã dạy tôi vô số điều, đập tan những lề lối cũ kỹ và thay đổi cuộc đời tôi mãi mãi, dù chúng tôi chưa từng gặp mặt. Khi nghiền ngẫm những trang sách của ông hết lần này đến lần khác, tôi đã tự hứa với bản thân rằng trong cuốn sách đầu tay của mình, cái tên Dan Kennedy chắc chắn phải được vinh danh.
 
 Tôi muốn cảm ơn Russell Brunson vì đã tin tưởng tôi, cũng như đã tạo ra một cộng đồng các nhà sáng lập — nơi chào đón một chủ phòng gym trẻ tuổi như tôi và truyền cho tôi sự quyết đoán để phá vỡ mọi khuôn mẫu. Tôi thực sự không biết mình sẽ trôi dạt về đâu nếu không gia nhập Inner Circle của anh chỉ vì một quyết định bốc đồng vào ngày tháng Hai định mệnh ấy. Hàng nghìn chủ phòng gym — và rộng ra là hàng trăm nghìn con người — sẽ không có được sự thay đổi tích cực này nếu thiếu đi sự dẫn dắt và tư duy phá cách từ anh.
 
-Cảm ơn Alex Charfen vì tình bạn tuyệt vời của anh. Sự thấu hiểu sâu sắc của anh về "bản ngã" của những người làm kinh doanh đã giúp tôi sống thật với chính mình hơn. Anh đã giúp tôi biến sự khác người — thứ mà phần lớn xã hội gọi là lập dị — thành lợi thế. Anh đã mang lại sự bình yên trong tâm hồn nhờ vào hệ thống cấu trúc bài bản. Đội ngũ của chúng tôi, các khách hàng, và cả những mối quan hệ cá nhân của tôi sẽ không thể có được ngày hôm nay nếu thiếu đi điều đó.
+Cảm ơn Alex Charfen vì tình bạn tuyệt vời của anh. Sự thấu hiểu sâu sắc của anh về “bản ngã” của những người làm kinh doanh đã giúp tôi sống thật với chính mình hơn. Anh đã giúp tôi biến sự khác người — thứ mà phần lớn xã hội gọi là lập dị — thành lợi thế. Anh đã mang lại sự bình yên trong tâm hồn nhờ vào hệ thống cấu trúc bài bản. Đội ngũ của chúng tôi, các khách hàng, và cả những mối quan hệ cá nhân của tôi sẽ không thể có được ngày hôm nay nếu thiếu đi điều đó.
 
 Cảm ơn Tiến sĩ Trevor Kashey vì nỗ lực không mệt mỏi mà anh đã bỏ ra cho dòng sản phẩm thực phẩm bổ sung. Hàng trăm nghìn cuộc đời đã thay đổi nhờ sự tận tụy của anh, và giờ đây các chủ phòng gym cuối cùng cũng có thể tự tin bán ra một sản phẩm chất lượng thực sự.
 
@@ -6723,4 +6717,4 @@ Và xin cảm ơn Julie Eason cùng đội ngũ của cô đã hiện thực hó
 
 #### **Về Tác Giả** 
 
-Khi Alex mở phòng gym đầu tiên và nhận ra tiền thuê mặt bằng còn nhiều hơn số dư trong tài khoản ngân hàng, anh nhanh chóng nhận ra mình phải tìm ra cách chuyển đổi khách hàng tiềm năng (KHTN) thành khách hàng đến trực tiếp (**walk-ins**), rồi chốt sales thành công. Và anh đã làm được. Kể từ đó, anh đã tự tay chốt hơn 4,000 giao dịch 1-1 và huấn luyện một đội ngũ sales gồm 10 người đạt được kết quả tương tự. Hiện tại, anh đang điều hành công ty Gym Launch — chuyên cung cấp các giải pháp tạo phễu khách hàng tiềm năng giá trị cao (**high-ticket lead generation**) và kỹ năng bán hàng cùng đội ngũ sales tinh nhuệ dành cho các mô hình bootcamp, crosscut và studio tập luyện nhóm nhỏ. Anh giúp các phòng gym chuyển mình từ con số không đến mức lấp đầy công suất chỉ trong 30 ngày hoặc ít hơn.
+Khi Alex mở phòng gym đầu tiên và nhận ra tiền thuê mặt bằng còn nhiều hơn số dư trong tài khoản ngân hàng, anh nhanh chóng nhận ra mình phải tìm ra cách chuyển đổi khách hàng tiềm năng (`Leads`) thành khách hàng đến trực tiếp (**walk-ins**), rồi chốt sales thành công. Và anh đã làm được. Kể từ đó, anh đã tự tay chốt hơn 4,000 giao dịch 1-1 và huấn luyện một đội ngũ sales gồm 10 người đạt được kết quả tương tự. Hiện tại, anh đang điều hành công ty Gym Launch — chuyên cung cấp các giải pháp tạo phễu khách hàng tiềm năng giá trị cao (**high-ticket lead generation**) và kỹ năng bán hàng cùng đội ngũ sales tinh nhuệ dành cho các mô hình bootcamp, CrossFit và studio tập luyện nhóm nhỏ. Anh giúp các phòng gym chuyển mình từ con số không đến mức lấp đầy công suất chỉ trong 30 ngày hoặc ít hơn.

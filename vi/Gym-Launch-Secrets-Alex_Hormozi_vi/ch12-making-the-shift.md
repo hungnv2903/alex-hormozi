@@ -23,9 +23,9 @@ Có hai đối tượng chính mà bạn cần phải giao tiếp và thông bá
 
 3. Đưa ra giải pháp (và quyền lợi dành cho họ). 
 
-Việc đầu tiên cần làm là trao đổi riêng với từng HLV. Đây 100% là một thương vụ chốt sale. Bạn đang làm cho nhân viên nhận thức rõ về một vấn đề, phân tích các kịch bản có thể xảy ra, rồi cùng nhau tìm ra giải pháp. Đó chính là bán hàng. Vậy nên, hãy chắc chắn rằng bạn đang cần sự đồng thuận (buy-in) từ họ. Điều tồi tệ nhất bạn có thể làm là áp dụng kiểu quản lý "nghe theo tôi hoặc là cút". Các HLV thừa hiểu rằng quyết định cuối cùng thuộc về bạn, nhưng để giữ cho tập thể gắn kết, sự đồng thuận là điều kiện kiên quyết. 
+Việc đầu tiên cần làm là trao đổi riêng với từng HLV. Đây 100% là một thương vụ chốt sale. Bạn đang làm cho nhân viên nhận thức rõ về một vấn đề, phân tích các kịch bản có thể xảy ra, rồi cùng nhau tìm ra giải pháp. Đó chính là bán hàng. Vậy nên, hãy chắc chắn rằng bạn đang cần sự đồng thuận (buy-in) từ họ. Điều tồi tệ nhất bạn có thể làm là áp dụng kiểu quản lý “nghe theo tôi hoặc là cút”. Các HLV thừa hiểu rằng quyết định cuối cùng thuộc về bạn, nhưng để giữ cho tập thể gắn kết, sự đồng thuận là điều kiện kiên quyết. 
 
-*Lưu ý:* Nếu bạn có một HLV nào đó luôn tỏ thái độ "bố đời thiên hạ" và bắt bẻ mọi quyết định của bạn, đã đến lúc cho họ nghỉ việc. Trước khi đưa ra quyết định sa thải, hãy ngẫm nghĩ câu nói này từ một người thầy của tôi: *"Tôi chưa từng sa thải ai mà lại không tìm được người giỏi hơn để thay thế."* Nếu trong đầu bạn thậm chí đã chớm nghĩ đến việc cho họ nghỉ, rất có thể bạn đã biết thừa mình nên làm gì rồi. 
+*Lưu ý:* Nếu bạn có một HLV nào đó luôn tỏ thái độ “bố đời thiên hạ” và bắt bẻ mọi quyết định của bạn, đã đến lúc cho họ nghỉ việc. Trước khi đưa ra quyết định sa thải, hãy ngẫm nghĩ câu nói này từ một người thầy của tôi: *“Tôi chưa từng sa thải ai mà lại không tìm được người giỏi hơn để thay thế.”* Nếu trong đầu bạn thậm chí đã chớm nghĩ đến việc cho họ nghỉ, rất có thể bạn đã biết thừa mình nên làm gì rồi. 
 
 Tôi có thể đếm trên đầu ngón tay số lần mình từng nghĩ đến chuyện sa thải ai đó nhưng cuối cùng lại không làm. Ngay khi ý nghĩ đó xuất hiện trong đầu, chuyện gì đến cũng sẽ đến; thế nên hãy làm càng sớm càng tốt thay vì trì hoãn cho đến khi không thể chịu đựng nổi. (Hoặc tệ hơn, họ có thể tự ý nghỉ việc và mang theo một nửa lượng khách hàng của bạn). 
 
@@ -45,11 +45,11 @@ Cuộc trò chuyện với các HLV của bạn sẽ diễn ra đại loại nh�
 > 
 > &emsp;Anh có thể chia sẻ những gì họ đã tư vấn cho chúng ta không? 
 > 
-> &emsp;Ok, mục tiêu ở đây là chuyển sang mô hình "phân hóa" (bifurcated) hoặc mô hình hai tầng, nói đơn giản là kết hợp giữa lớp nhóm lớn (large group) và lớp nhóm bán riêng tư (semi-private). Điều này sẽ giúp các em kiếm được nhiều tiền hơn còn khách hàng nhận được dịch vụ tốt hơn. Anh chắc chắn chúng ta đều có thể điểm mặt gọi tên vài khách hàng rất muốn nhận được dịch vụ cá nhân hóa và sẵn sàng chi trả cho điều đó. 
+> &emsp;Ok, mục tiêu ở đây là chuyển sang mô hình “phân hóa” (bifurcated) hoặc mô hình hai tầng, nói đơn giản là kết hợp giữa lớp nhóm lớn (large group) và lớp nhóm bán riêng tư (semi-private). Điều này sẽ giúp các em kiếm được nhiều tiền hơn còn khách hàng nhận được dịch vụ tốt hơn. Anh chắc chắn chúng ta đều có thể điểm mặt gọi tên vài khách hàng rất muốn nhận được dịch vụ cá nhân hóa và sẵn sàng chi trả cho điều đó. 
 > 
 > &emsp;Với những thay đổi này, em sẽ có cơ hội kiếm thêm từ 2,000 đến 6,000 USD mỗi tháng và hoàn toàn có thể làm full-time, nhưng chúng ta sẽ phải thay đổi rất nhiều thứ trong vận hành để đạt được điều đó. 
 > 
-> &emsp;Việc đầu tiên chúng ta làm là chấm dứt việc "bán rẻ sức lao động" ở các lớp nhóm lớn. Thay vào đó, chúng ta sẽ tối ưu để các lớp này mang tính cá nhân hóa hơn một chút. Thay vì cho phép tập không giới hạn, mỗi hội viên sẽ được tập 3 buổi một tuần. Điều đó cho phép chúng ta chăm sóc họ kỹ hơn khi ở phòng tập, đồng thời tăng giá gói tập vì họ nhận được nhiều sự quan tâm hơn. 
+> &emsp;Việc đầu tiên chúng ta làm là chấm dứt việc “bán rẻ sức lao động” ở các lớp nhóm lớn. Thay vào đó, chúng ta sẽ tối ưu để các lớp này mang tính cá nhân hóa hơn một chút. Thay vì cho phép tập không giới hạn, mỗi hội viên sẽ được tập 3 buổi một tuần. Điều đó cho phép chúng ta chăm sóc họ kỹ hơn khi ở phòng tập, đồng thời tăng giá gói tập vì họ nhận được nhiều sự quan tâm hơn. 
 > 
 > &emsp;Đừng nhìn nhận vấn đề theo hướng họ bị cắt giảm thời lượng tập, mà hãy thấy rằng họ đang nhận được nhiều sự chú ý hơn. Một buổi tập cá nhân (private training) một tuần đáng giá hơn năm buổi tập nhóm chứ, phải không? Lần thay đổi này cũng vậy. Ngoài kia, các phòng tập nhóm lớn với mức giá rẻ bèo như chúng ta mọc lên như nấm, nên chúng ta bắt buộc phải tạo sự khác biệt bằng cách cung cấp nhiều giá trị hơn. 
 > 
@@ -71,7 +71,7 @@ Nói thẳng ra là ai cũng ghét sự thay đổi. Sẽ luôn có những ti�
  
 #### **Thông Báo Cho Hội Viên Của Bạn** 
 
-Đây mới là thứ khiến ai nấy đều sợ hãi: *"Thành viên trong team sẽ nói gì hay nghĩ gì? Group Facebook có bùng nổ không? Liệu nửa đêm họ có ném bom xăng vào phòng tập và thiêu rụi những gì mình gầy dựng không?"* Như tôi đã đề cập trước đó, truyền thông minh bạch chính là chiến lược tối ưu nhất. 
+Đây mới là thứ khiến ai nấy đều sợ hãi: *“Thành viên trong team sẽ nói gì hay nghĩ gì? Group Facebook có bùng nổ không? Liệu nửa đêm họ có ném bom xăng vào phòng tập và thiêu rụi những gì mình gầy dựng không?”* Như tôi đã đề cập trước đó, truyền thông minh bạch chính là chiến lược tối ưu nhất. 
 
 Bạn sẽ muốn đưa ra thông báo qua nhiều kênh truyền thông khác nhau như… 
 
@@ -85,7 +85,7 @@ Bạn sẽ muốn đưa ra thông báo qua nhiều kênh truyền thông khác n
 
 - Chiến dịch nhắn tin hàng loạt (Text blast) điều hướng người xem đến các bài đăng mạng xã hội và video YouTube. 
 
-Bức thư thông báo có thể sẽ trông giống như thế này. Cứ thoải mái "mượn" trọn bộ khung này nhé — tôi tặng bạn đấy. 
+Bức thư thông báo có thể sẽ trông giống như thế này. Cứ thoải mái “mượn” trọn bộ khung này nhé — tôi tặng bạn đấy. 
 
 > Gửi [ _Tên_ ], 
 > 
@@ -107,21 +107,21 @@ Bức thư thông báo có thể sẽ trông giống như thế này. Cứ tho�
 > 
 > **Nâng cấp cơ sở vật chất:** Chúng tôi giống như con tàu _Millennium Falcon_: bề ngoài không hào nhoáng, nhưng sẽ đưa bạn tới đích... cực nhanh. Dù chúng tôi không có khăn tắm thơm mùi dưa leo hay phòng tắm lát đá cẩm thạch, nhưng bạn xứng đáng có hệ thống điều hòa và phòng tắm hoạt động tốt. Do đó, mục tiêu của chúng tôi là nâng cấp mạnh mẽ cơ sở này hoặc chuyển đến một địa điểm mới để cải thiện trải nghiệm tập luyện của bạn, sở hữu một phòng gym có chất lượng tương xứng với đẳng cấp của hội viên.
 > 
-> **Sự kiện cộng đồng:** Để gắn kết cộng đồng này chặt chẽ hơn và tạo cơ hội cho mọi người giao lưu, chúng tôi đang lên kế hoạch tổ chức các sự kiện để bạn có thêm những buổi sinh hoạt đáng mong chờ. (Đừng lo—bạn hoàn toàn có thể "phạm luật" chế độ ăn uống một chút vào dịp đó). Mục tiêu là để tất cả chúng ta hiểu nhau hơn giống như cách chúng tôi hiểu các bạn, mà tôi tin đó là một trong những giá trị tuyệt vời nhất khi sở hữu phòng gym này.
+> **Sự kiện cộng đồng:** Để gắn kết cộng đồng này chặt chẽ hơn và tạo cơ hội cho mọi người giao lưu, chúng tôi đang lên kế hoạch tổ chức các sự kiện để bạn có thêm những buổi sinh hoạt đáng mong chờ. (Đừng lo—bạn hoàn toàn có thể “phạm luật” chế độ ăn uống một chút vào dịp đó). Mục tiêu là để tất cả chúng ta hiểu nhau hơn giống như cách chúng tôi hiểu các bạn, mà tôi tin đó là một trong những giá trị tuyệt vời nhất khi sở hữu phòng gym này.
 > 
 > **Chương trình chuyên biệt (Specialty Programs):** Chúng tôi cũng sẽ tung ra các chương trình chuyên biệt dành cho những hội viên cần sự quan tâm sâu sát hơn và HLV cá nhân hóa để giải quyết các mục tiêu cụ thể, giúp bạn tiến bộ với tốc độ thậm chí còn nhanh hơn so với lớp học nhóm lớn.
 > 
-> **Nâng cấp TOÀN DIỆN chất lượng dịch vụ:** Đây là điều khiến chúng tôi phấn khích nhất, nhưng cũng là điều khiến tôi lo sợ nhất khi thông báo. Chúng tôi dự định chuyển đổi hình thức tập luyện từ "đến tập bất cứ lúc nào bạn muốn" sang "bạn có lịch hẹn cố định với HLV 3 lần/tuần". Việc này hoàn toàn nhằm mục đích thu nhỏ quy mô lớp học để chúng tôi có thể phục vụ bạn tốt hơn nữa. Nó cũng sẽ giải quyết một phần các vấn đề về bãi đỗ xe mà thành phố liên tục phàn nàn với chúng tôi, giúp bạn không còn phải chật vật tranh giành chỗ đậu xe nữa.
+> **Nâng cấp TOÀN DIỆN chất lượng dịch vụ:** Đây là điều khiến chúng tôi phấn khích nhất, nhưng cũng là điều khiến tôi lo sợ nhất khi thông báo. Chúng tôi dự định chuyển đổi hình thức tập luyện từ “đến tập bất cứ lúc nào bạn muốn” sang “bạn có lịch hẹn cố định với HLV 3 lần/tuần”. Việc này hoàn toàn nhằm mục đích thu nhỏ quy mô lớp học để chúng tôi có thể phục vụ bạn tốt hơn nữa. Nó cũng sẽ giải quyết một phần các vấn đề về bãi đỗ xe mà thành phố liên tục phàn nàn với chúng tôi, giúp bạn không còn phải chật vật tranh giành chỗ đậu xe nữa.
 > 
-> Thành thật mà nói, chúng tôi chưa bao giờ muốn trở thành một cơ sở chỉ để "đổ mồ hôi" cho xong chuyện. Chúng tôi muốn trở thành một phòng gym tự hào về những cú lột xác thực sự (cả về vóc dáng lẫn tư duy). Và chúng tôi nhận ra rằng việc để hội viên tập "lúc nào tùy thích" cuối cùng lại biến thành "không bao giờ" đối với rất nhiều người. Điều này khiến tôi thực sự trăn trở.
+> Thành thật mà nói, chúng tôi chưa bao giờ muốn trở thành một cơ sở chỉ để “đổ mồ hôi” cho xong chuyện. Chúng tôi muốn trở thành một phòng gym tự hào về những cú lột xác thực sự (cả về vóc dáng lẫn tư duy). Và chúng tôi nhận ra rằng việc để hội viên tập “lúc nào tùy thích” cuối cùng lại biến thành “không bao giờ” đối với rất nhiều người. Điều này khiến tôi thực sự trăn trở.
 > 
 > Chúng ta cũng nhận thấy rằng mọi người thường có kết quả rất tốt ở giai đoạn đầu, nhưng sau đó tiến độ sẽ chậm lại khi sự hào hứng ban đầu phai nhạt. Bạn vẫn tiếp tục tập luyện, điều đó rất tuyệt, nhưng tôi muốn bạn phải lột xác với sự tiến bộ liên tục.
 > 
-> Do đó, chúng tôi sẽ thắt chặt tính chịu trách nhiệm (accountability) bên cạnh dịch vụ thông thường. Bạn sẽ được điểm danh từ trước, và nếu vì lý do nào đó bạn bỏ lỡ buổi tập, chúng tôi sẽ "bám đuổi" và khiến bạn thấy day dứt vì điều đó (đùa thôi). Nhưng quả thực chúng tôi muốn bạn có mặt ở đây và coi nó như một cuộc hẹn quan trọng với chính mình.
+> Do đó, chúng tôi sẽ thắt chặt tính chịu trách nhiệm (accountability) bên cạnh dịch vụ thông thường. Bạn sẽ được điểm danh từ trước, và nếu vì lý do nào đó bạn bỏ lỡ buổi tập, chúng tôi sẽ “bám đuổi” và khiến bạn thấy day dứt vì điều đó (đùa thôi). Nhưng quả thực chúng tôi muốn bạn có mặt ở đây và coi nó như một cuộc hẹn quan trọng với chính mình.
 > 
 > Tất nhiên, tất cả những khoản đầu tư liên tục và nâng cấp chất lượng dịch vụ này sẽ đòi hỏi nguồn tài chính đáng kể để trở thành hiện thực.
 > 
-> Và để tiếp tục đồng hành với sứ mệnh mang lại trải nghiệm xuất sắc cho khách hàng, chúng tôi sẽ thay đổi cấu trúc thanh toán. Thay vì hình thức "tập không giới hạn bất cứ lúc nào", chúng tôi sẽ chuyển sang thanh toán theo tuần. Mức tăng sẽ dao động khoảng \$10–$15/tuần tùy thuộc vào gói hội viên hiện tại của bạn. Mức giá cuối cùng sẽ là \$39/tuần, áp dụng từ ngày [_MM/DD/YYYY_]. (_Lưu ý: Bạn cũng có thể đính kèm một bức thư hoặc biểu đồ ở mặt sau nếu có nhiều hạng mức hội viên để hiển thị mức giá cụ thể theo tuần._)
+> Và để tiếp tục đồng hành với sứ mệnh mang lại trải nghiệm xuất sắc cho khách hàng, chúng tôi sẽ thay đổi cấu trúc thanh toán. Thay vì hình thức “tập không giới hạn bất cứ lúc nào”, chúng tôi sẽ chuyển sang thanh toán theo tuần. Mức tăng sẽ dao động khoảng $10–$15/tuần tùy thuộc vào gói hội viên hiện tại của bạn. Mức giá cuối cùng sẽ là $39/tuần, áp dụng từ ngày [_MM/DD/YYYY_]. (_Lưu ý: Bạn cũng có thể đính kèm một bức thư hoặc biểu đồ ở mặt sau nếu có nhiều hạng mức hội viên để hiển thị mức giá cụ thể theo tuần._)
 > 
 > Vì chúng ta sẽ chuyển sang các buổi tập có lịch trình cố định, tôi đã đính kèm tờ lịch tập mới ở mặt sau bức thư này. Hãy xem qua và chụp lại nó nhé. Chúng tôi sẽ áp dụng khung giờ mới này kể từ ngày [_MM/DD/YYYY_]. Điều này một phần là do sự thay đổi theo mùa và xu hướng đi tập của hội viên từ năm ngoái.
 > 
@@ -133,7 +133,7 @@ Bức thư thông báo có thể sẽ trông giống như thế này. Cứ tho�
 > 
 > Giờ đây, khi họ buộc chúng tôi phải nhìn thẳng vào những con số với máy tính trên tay, thì việc tiếp tục phát triển và duy trì chất lượng dịch vụ cũng như cơ sở vật chất xứng đáng với bạn là điều hoàn toàn bất khả thi nếu không có sự thay đổi này.
 > 
-> Đối với những ai đang lo lắng về khoản tăng \$10–$15/tuần, tôi muốn bạn biết rằng chúng tôi đồng thời tung ra chương trình Giới thiệu bạn bè (Refer-a-Friend): bạn sẽ nhận ngay một tháng tập miễn phí cho mỗi người bạn được giới thiệu đăng ký làm hội viên. Chỉ cần giới thiệu 12 người bạn trong năm tới, bạn sẽ nhận được cả năm tập miễn phí hoàn toàn—đó là cách chúng tôi nói lời cảm ơn vì bạn đã giúp chúng tôi kiến tạo thêm nhiều cuộc đời thay đổi. Tôi cũng sẽ thông báo chi tiết về chương trình này qua video trong nhóm Facebook.
+> Đối với những ai đang lo lắng về khoản tăng $10–$15/tuần, tôi muốn bạn biết rằng chúng tôi đồng thời tung ra chương trình Giới thiệu bạn bè (Refer-a-Friend): bạn sẽ nhận ngay một tháng tập miễn phí cho mỗi người bạn được giới thiệu đăng ký làm hội viên. Chỉ cần giới thiệu 12 người bạn trong năm tới, bạn sẽ nhận được cả năm tập miễn phí hoàn toàn—đó là cách chúng tôi nói lời cảm ơn vì bạn đã giúp chúng tôi kiến tạo thêm nhiều cuộc đời thay đổi. Tôi cũng sẽ thông báo chi tiết về chương trình này qua video trong nhóm Facebook.
 > 
 > Bây giờ, hãy thẳng thắn với nhau nhé. Con người rất **GHÉT** sự thay đổi. Nhưng sâu thẳm trong lòng, ai cũng hiểu thay đổi là một phần của sự phát triển. Điều tôi KHÔNG MUỐN xảy ra bằng bất cứ giá nào là việc những lời đồn thổi nhảm nhí bắt đầu lan truyền. Do đó, tôi và đội ngũ của mình rất sẵn lòng giải đáp trực tiếp mọi thắc mắc của bạn về sự thay đổi này.
 > 

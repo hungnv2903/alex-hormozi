@@ -5,15 +5,11 @@ summary: Tích hợp tư vấn dinh dưỡng và bán thực phẩm bổ sung đ
 group: 'Phần IV: Hoàn thiện chiếc bánh lợi nhuận (Baking The Cake)'
 ---
 
-#### **Chương 25**
-
-#### **Tầng 3:**
-
-#### **Bán Thực Phẩm Bổ Sung (Supplement Sales)**
+### **Chương 25: Tầng 3 — Bán Thực Phẩm Bổ Sung (Supplement Sales)**
 
 Tôi đã đổ biết bao mồ hôi nước mắt để tìm ra cách bán thực phẩm bổ sung hơn bất cứ thứ gì khác trong sự nghiệp kinh doanh của mình. Thực tế, phần này có chiều sâu đến mức tôi sẽ viết hẳn cuốn sách tiếp theo về nó mang tên *Supplement Selling Secrets* (Bí Mật Bán Thực Phẩm Bổ Sung).
 
-Đây là một quy trình mà chúng tôi triển khai ở mọi cơ sở mới hợp tác cùng mình. Chỉ trong vòng 14 đến 21 ngày, chúng tôi có thể gia tăng trung bình 1,000 đô-la doanh thu định kỳ (recurring revenue) cho mỗi 7 khách hàng đăng ký thanh toán tự động EFT (**EFTs**). Vậy nên, nếu bạn có 100 **EFTs**, bạn hoàn toàn có thể tạo ra khoảng 14,000 đô-la doanh thu định kỳ trong vòng 14 đến 21 ngày tiếp theo. Nghe cứ như trò đùa ấy nhỉ.
+Đây là một quy trình mà chúng tôi triển khai ở mọi cơ sở mới hợp tác cùng mình. Chỉ trong vòng 14 đến 21 ngày, chúng tôi có thể gia tăng trung bình 1,000 đô la doanh thu định kỳ (recurring revenue) cho mỗi 7 khách hàng đăng ký thanh toán tự động EFT (**EFTs**). Vậy nên, nếu bạn có 100 **EFTs**, bạn hoàn toàn có thể tạo ra khoảng 14,000 đô la doanh thu định kỳ trong vòng 14 đến 21 ngày tiếp theo. Nghe cứ như trò đùa ấy nhỉ.
 
 Và vâng, tôi thừa nhận những con số tôi tuyên bố nghe có vẻ điên rồ và phóng đại. Nếu tôi ở vị trí của bạn, tôi cũng chẳng đời nào tin sái cổ thế đâu. Nhưng chúng tôi đã giúp hàng trăm phòng gym hiện thực hóa điều này bằng chính các hệ thống trong cuốn sách này.
 
@@ -43,7 +39,7 @@ Bây giờ, trước khi bạn nổi đóa lên, tôi không hề đang chào b�
 
 Ý chính của tôi là: thà rằng họ mua thực phẩm bổ sung từ bạn, vì ít nhất bạn có thể hướng họ đi đúng đường và đảm bảo họ mua được hàng chuẩn chất lượng. Bạn cũng có thể dùng số tiền này để quay vòng, đi **acquire** (chiêu mộ) thêm khách hàng mới hoặc tái đầu tư để nâng cấp dịch vụ lên một tầm cao mới.
 
-Đến đây, vì hệ thống bán hàng này là một tác phẩm nghệ thuật thực thụ và còn quá nhiều thứ tôi muốn truyền đạt trước khi chúng ta khép lại cuốn sách này, tôi sẽ chỉ tóm tắt ngắn gọn về cách bán thực phẩm bổ sung trong sách thôi. (Tuy nhiên, bạn có thể tìm thấy hướng dẫn chi tiết theo kiểu "làm cái này trước, làm cái kia sau" trong video dài 90 phút của tôi tại trang SupplementSellingSecrets.com.)
+Đến đây, vì hệ thống bán hàng này là một tác phẩm nghệ thuật thực thụ và còn quá nhiều thứ tôi muốn truyền đạt trước khi chúng ta khép lại cuốn sách này, tôi sẽ chỉ tóm tắt ngắn gọn về cách bán thực phẩm bổ sung trong sách thôi. (Tuy nhiên, bạn có thể tìm thấy hướng dẫn chi tiết theo kiểu “làm cái này trước, làm cái kia sau” trong video dài 90 phút của tôi tại trang SupplementSellingSecrets.com.)
 
 Và đây là cách bạn bán thực phẩm bổ sung chuẩn chỉnh.
 
@@ -87,7 +83,7 @@ Vì trên thị trường không có sẵn công ty nào đáp ứng được to
 
 Đó chính là lợi thế từ vị thế hiện tại của chúng tôi: chúng tôi có thể cung cấp những giải pháp mà trước đây là bất khả thi.
 
-Nhưng mục đích của tôi không phải để quảng cáo cho công ty của mình. Tôi muốn chỉ cho bạn cách bổ sung thêm một tầng bánh mới vào chiếc "bánh cưới" kinh doanh của bạn.
+Nhưng mục đích của tôi không phải để quảng cáo cho công ty của mình. Tôi muốn chỉ cho bạn cách bổ sung thêm một tầng bánh mới vào chiếc “bánh cưới” kinh doanh của bạn.
 
 Bây giờ, hãy cùng mổ xẻ xem thực phẩm bổ sản phẩm bổ sung khớp nối vào mô hình chiếc bánh như thế nào và trở thành một cỗ máy in tiền khổng lồ cho doanh nghiệp phòng tập ra sao.
 
@@ -101,15 +97,15 @@ Có 4 cách chính để chúng ta bán thực phẩm bổ sung cho khách hàng
 
 - Các chiến dịch phát mẫu dùng thử (**Sampling sprees**).
 
-Lý do tất cả các chiến lược này hiệu quả là vì thực phẩm bổ sung đại diện cho nấc thang đầu tiên trong chuỗi đường cong mua sắm "chồng tầng" (**stacking buying curves**). Nói một cách dễ hiểu, bán thực phẩm bổ sung chính là tầng đầu tiên chạm đến một "túi tiền" hoàn toàn mới của khách hàng. Chúng ta đã móc ví họ cho dịch vụ "lớp tập thể hình" (**fitness classes**); giờ là lúc họ mở tiếp "ví mua thực phẩm bổ sung". Càng đáp ứng được nhiều nhu cầu, chúng ta càng chạm tay vào nhiều túi tiền hơn, và cuối cùng là kiếm được nhiều tiền hơn từ chính một vị khách hàng đó.
+Lý do tất cả các chiến lược này hiệu quả là vì thực phẩm bổ sung đại diện cho nấc thang đầu tiên trong chuỗi đường cong mua sắm “chồng tầng” (**stacking buying curves**). Nói một cách dễ hiểu, bán thực phẩm bổ sung chính là tầng đầu tiên chạm đến một “túi tiền” hoàn toàn mới của khách hàng. Chúng ta đã móc ví họ cho dịch vụ “lớp tập thể hình” (**fitness classes**); giờ là lúc họ mở tiếp “ví mua thực phẩm bổ sung”. Càng đáp ứng được nhiều nhu cầu, chúng ta càng chạm tay vào nhiều túi tiền hơn, và cuối cùng là kiếm được nhiều tiền hơn từ chính một vị khách hàng đó.
 
-Tôi đã nói điều này trước đó, nhưng phải nhắc lại để bạn chắc chắn không bỏ lỡ: **Chủ doanh nghiệp nào khiến khách hàng tiềm năng của họ trở nên giá trị hơn đối với doanh nghiệp mình so với đối thủ, người đó chiến thắng.** Đây thực chất là một biến thể mang tính chiến thuật hơn của câu nói kinh điển: *"Ai sẵn sàng chi nhiều tiền hơn để có được một khách hàng, kẻ đó thắng."* Câu trả lời cho câu hỏi "Nhưng bằng cách nào?" nằm ngay ở câu nói đầu tiên: Bạn làm cho họ trở nên giá trị hơn. Và bạn thực hiện điều đó bằng cách khuyến khích họ chi tiêu nhiều hơn cho các dịch vụ giá trị cao (**high-ticket service**) ĐỒNG THỜI thỏa mãn càng nhiều nhu cầu của họ càng tốt.
+Tôi đã nói điều này trước đó, nhưng phải nhắc lại để bạn chắc chắn không bỏ lỡ: **Chủ doanh nghiệp nào khiến khách hàng tiềm năng của họ trở nên giá trị hơn đối với doanh nghiệp mình so với đối thủ, người đó chiến thắng.** Đây thực chất là một biến thể mang tính chiến thuật hơn của câu nói kinh điển: *“Ai sẵn sàng chi nhiều tiền hơn để có được một khách hàng, kẻ đó thắng.”* Câu trả lời cho câu hỏi “Nhưng bằng cách nào?” nằm ngay ở câu nói đầu tiên: Bạn làm cho họ trở nên giá trị hơn. Và bạn thực hiện điều đó bằng cách khuyến khích họ chi tiêu nhiều hơn cho các dịch vụ giá trị cao (**high-ticket service**) ĐỒNG THỜI thỏa mãn càng nhiều nhu cầu của họ càng tốt.
 
 Tôi xem việc bán thực phẩm bổ sung là một trong những sản phẩm cốt lõi (**core offerings**) của mọi phòng tập, bởi vì nó dễ làm đến mức nếu không làm thì quả là ngớ ngẩn.
 
 #### **Lớp kem phủ: Doanh số thực phẩm bổ sung (Supplement Sales Icing)**
 
-Phần "kem phủ" từ doanh số thực phẩm bổ sung chính là dòng tiền mặt đầu phễu (**front-end cash flow**) được tạo ra. Cách chính chúng ta triển khai việc này là bán hàng cho khách hàng mới.
+Phần “kem phủ” từ doanh số thực phẩm bổ sung chính là dòng tiền mặt đầu phễu (**front-end cash flow**) được tạo ra. Cách chính chúng ta triển khai việc này là bán hàng cho khách hàng mới.
 
 Cách chúng ta làm là lồng ghép chúng vào gói dinh dưỡng mà chúng ta khuyến nghị ngay trong chương trình đầu phễu (**front-end program**).
 
@@ -117,19 +113,19 @@ Vì những vị khách này hoàn toàn mới, họ sẽ chẳng mảy may nghi
 
 Việc bán những sản phẩm này dễ đến mức phát sợ.
 
-Dựa trên số liệu thực tế, chúng ta thường chốt đơn thành công hơn 85% khách hàng mới mua gói thực phẩm bổ sung. Đó chỉ là con số trung bình. Thậm chí một số "Bậc thầy phòng tập" (**Gym Lords**) của chúng tôi còn chốt được gần 100%. Tỷ lệ cao ngất ngưởng này là vì họ không còn là khách hàng tiềm năng (**prospects**) nữa, mà họ đã là **khách hàng thực sự** (**customers**). Và khách hàng thì khác xa so với khách hàng tiềm năng. Họ đã trao tiền cho bạn, do đó về mặt bản chất, họ đặt niềm tin vào bạn nhiều hơn hẳn so với những người mới chỉ đứng ngoài quan sát.
+Dựa trên số liệu thực tế, chúng ta thường chốt đơn thành công hơn 85% khách hàng mới mua gói thực phẩm bổ sung. Đó chỉ là con số trung bình. Thậm chí một số “Bậc thầy phòng tập” (**Gym Lords**) của chúng tôi còn chốt được gần 100%. Tỷ lệ cao ngất ngưởng này là vì họ không còn là khách hàng tiềm năng (**prospects**) nữa, mà họ đã là **khách hàng thực sự** (**customers**). Và khách hàng thì khác xa so với khách hàng tiềm năng. Họ đã trao tiền cho bạn, do đó về mặt bản chất, họ đặt niềm tin vào bạn nhiều hơn hẳn so với những người mới chỉ đứng ngoài quan sát.
 
 Đó là lý do tại sao tỷ lệ chốt đơn lại cao đến vậy. Đây không phải là một giao dịch bán hàng truyền thống; đây là một cú bán gia tăng (**upsell**). Có một sự khác biệt rất lớn ở đây. Hơn thế nữa, đây là một dạng bán gia tăng theo kiểu mặc định chốt đơn và kê đơn (**prescriptive assumed close upsell**) – hình thức bán hàng có sức sát thương mạnh mẽ nhất. Đó chính là thứ mà các công ty dược phẩm đã áp dụng từ thủa hồng hoang: một người có thẩm quyền **kê đơn** thuốc và bạn chỉ việc đi mua. Giá cả lúc này không còn quan trọng nữa. Bạn cứ thế làm theo. Chúng ta đang ứng dụng chính xác quy trình đó. Đó là lý do tại sao nó lại mang lại hiệu quả đáng sợ đến vậy.
 
 Hơn thế nữa, chúng ta tuyệt đối không bán những mặt hàng này ngay trong buổi ghé thăm đầu tiên. Cách đó chẳng bao giờ mang lại kết quả tốt đẹp. Bạn cần cho khách hàng thời gian để hạ nhiệt sau cú chốt đơn đầu tiên (gói dịch vụ thể hình).
 
-Cách chúng ta bán hàng là vào buổi gặp mặt thứ hai với họ. Đây là buổi định hướng dinh dưỡng (**nutrition orientation**), nơi chúng ta khiến họ phải trầm trồ trước một trải nghiệm được dàn dựng công phu, để rồi kết thúc bằng một cú chốt đơn mặc định kèm theo "đơn thuốc" gồm các loại thực phẩm bổ sung mà họ bắt buộc phải dùng cho chương trình vừa mua vài ngày trước đó.
+Cách chúng ta bán hàng là vào buổi gặp mặt thứ hai với họ. Đây là buổi định hướng dinh dưỡng (**nutrition orientation**), nơi chúng ta khiến họ phải trầm trồ trước một trải nghiệm được dàn dựng công phu, để rồi kết thúc bằng một cú chốt đơn mặc định kèm theo “đơn thuốc” gồm các loại thực phẩm bổ sung mà họ bắt buộc phải dùng cho chương trình vừa mua vài ngày trước đó.
 
 #### **Toán học dòng tiền từ Lớp kem phủ (Front-End Cash Money Math)**
 
 Bạn đưa 30 khách hàng mỗi tháng vào lớp nhóm lớn (large group), 4 khách hàng vào gói cao cấp (high-ticket), và chốt đơn 85% trong số họ mua gói thực phẩm bổ sung định kỳ trị giá 200 USD. Nếu bạn sử dụng các công ty mà chúng tôi khuyên dùng (Prestige Labs… *hắng giọng*), biên lợi nhuận của bạn sẽ đạt từ 40% đến 50%. Lưu ý: Con số này cao gấp hai đến ba lần so với mức mà hầu hết các chủ phòng gym làm được. Và điểm tuyệt vời nhất là: Không cần khâu vận hành (fulfillment). Không buổi tập nào hết. Không đo đạc chỉ số. Không đếm nhịp. Không điểm danh. Không gì cả. Chỉ là tiền kiếm được nhờ vài câu chữ tư vấn thêm.
 
-Nhưng điều này đồng nghĩa với việc bạn sẽ đút túi **lợi nhuận ròng từ 80 đến 100 USD** ngay lập tức tính trung bình cho mỗi khách hàng mới bước chân qua cửa. Nếu ĐÓ LÀ TẤT CẢ những gì bạn bán, kể cả khi bạn không kiếm được lợi nhuận từ gói dịch vụ chính, bạn vẫn dư sức chi thêm 20 USD cho mỗi **Lead** (với giả định tỷ lệ chốt đơn là 20%–25%). Đối với hầu hết các học viên của chúng tôi, doanh thu từ thực phẩm bổ sung không chỉ dư sức bù đắp chi phí quảng cáo (Paid Ads) mà mọi thứ còn lại đều là "tiền thưởng" (gravy).
+Nhưng điều này đồng nghĩa với việc bạn sẽ đút túi **lợi nhuận ròng từ 80 đến 100 USD** ngay lập tức tính trung bình cho mỗi khách hàng mới bước chân qua cửa. Nếu ĐÓ LÀ TẤT CẢ những gì bạn bán, kể cả khi bạn không kiếm được lợi nhuận từ gói dịch vụ chính, bạn vẫn dư sức chi thêm 20 USD cho mỗi **Lead** (với giả định tỷ lệ chốt đơn là 20%–25%). Đối với hầu hết các học viên của chúng tôi, doanh thu từ thực phẩm bổ sung không chỉ dư sức bù đắp chi phí quảng cáo (Paid Ads) mà mọi thứ còn lại đều là “tiền thưởng” (gravy).
 
 Lưu ý: Vẫn có cả một quy trình bán các gói thực phẩm bổ sung trị giá từ 2,000 đến 5,000 USD mà tôi đã đề cập trước đó. Tôi đã đúc kết quy trình bán hàng chuẩn xác này từ người bạn của mình – Cris Cawley (cựu chủ sở hữu thương hiệu nhượng quyền giảm cân Thinique) và nhân viên Sales xuất sắc nhất của cô ấy. Nó thực sự rất bùng nổ (pure fire). Do đó, những con số tôi đưa ra với giá trị đơn hàng trung bình (average ticket) chưa bao gồm các gói high-ticket này.
 
@@ -141,7 +137,7 @@ Vậy nếu bạn chốt đơn thành công với 29 người mỗi tháng (30 k
 
 **34 × 0.85 = 29**
 
-29 x \$200 x 12 tháng = \$69,600
+29 x $200 x 12 tháng = $69,600
 
 Nhưng đó mới chỉ là khởi đầu. Phép thuật thực sự xảy ra khi dòng tiền từ các đơn hàng định kỳ (recurring sales) được cộng dồn (stacking).
 

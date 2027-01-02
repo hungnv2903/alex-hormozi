@@ -5,7 +5,7 @@ summary: Kịch bản thoại xử lý từ chối thực chiến cho lý do qu�
 group: Kết luận, Bonus Xử lý từ chối & Phụ lục
 ---
 
-#### **BONUS: Xử lý từ chối (Obstacle Overcomes)**
+## **BONUS: Xử lý từ chối (Obstacle Overcomes)**
 
 Bạn muốn xem thêm nữa ư?? Ngon luôn. Tôi vẫn còn đây. Phần này ban đầu nằm trong mục bán hàng (sales), nhưng biên tập viên của tôi sợ mọi người sẽ bị ngợp. Thêm nữa, tôi rất thích ý tưởng có một phần bonus chuyên trị các rào cản từ chối. Thế nên nó đã xuất hiện ở đây.
 
@@ -16,23 +16,23 @@ Trong phần này, tôi sẽ mổ xẻ những lời từ chối cụ thể mà 
 - Giá cả (Price)
 - Liên quan đến Thể hình / Chương trình tập (Fitness/Program-Related)
 
-Chỉ đơn giản vậy thôi. Nếu bạn nhuyễn cách vượt qua 4 nhóm từ chối cốt lõi này, bạn sẽ trở thành một "bậc thầy" chốt đơn và trang bị cho mình một kỹ năng nuôi sống bản thân đến cuối đời.
+Chỉ đơn giản vậy thôi. Nếu bạn nhuyễn cách vượt qua 4 nhóm từ chối cốt lõi này, bạn sẽ trở thành một “bậc thầy” chốt đơn và trang bị cho mình một kỹ năng nuôi sống bản thân đến cuối đời.
 
 Các đòn chốt (closes) thường phát huy tác dụng cực mạnh khi được đánh kết hợp (stacked together). Nghĩa là, bạn càng uyển chuyển chuyển đổi mượt mà từ đòn này sang đòn khác, hiệu quả mang lại càng cao. Mỗi đòn chốt sẽ đập tan một phần sự e dè, hoài nghi và thiếu tự tin của khách hàng tiềm năng. Khi dùng chung với nhau, giống như một tổ hợp đòn đánh trong quyền Anh, chúng sẽ mang lại sát thương cực kỳ khủng khiếp.
 
-Thế nên, dành cho các "sate-closer" (tay chốt đơn sừng sỏ) ngoài kia, tôi đã xếp chồng các tổ hợp đòn đã thực chiến hiệu quả nhất (Jab – Jab – Uppercut – Hook / Xốc – Xốc – Móc ngược – Móc ngang). Bạn hãy thử nhẩm lại và cảm nhận độ mượt mà của chúng trong đầu xem.
+Thế nên, dành cho các “sale-closer” (tay chốt đơn sừng sỏ) ngoài kia, tôi đã xếp chồng các tổ hợp đòn đã thực chiến hiệu quả nhất (Jab – Jab – Uppercut – Hook / Xốc – Xốc – Móc ngược – Móc ngang). Bạn hãy thử nhẩm lại và cảm nhận độ mượt mà của chúng trong đầu xem.
 
 Bán hàng cũng giống như đánh quần vợt vậy, bạn đánh trả được bóng càng nhiều lần, cơ hội chiến thắng càng cao. Sở hữu một vài cú đánh hiểm hóc có thể đưa bạn đi xa, nhưng nắm trong tay vô số chiêu thức phản công cũng lợi hại không kém. Bạn hoàn toàn có thể làm kiệt sức đối thủ theo cách đó, thay vì chỉ chăm chăm tung ra những cú smash (đập cầu/đập bóng) từ trên cao. Cả hai cách đều có chỗ đứng riêng, và kỹ năng của bạn sẽ quyết định việc biết khi nào nên dùng chiêu nào, khi nào cần xông lên lưới, và khi nào nên thủ ở vạch baseline (đường biên cuối sân).
 
-Tôi đã hệ thống hóa tất cả các đòn chốt đơn thành các nhóm: đầu tiên phân loại theo rào cản mà chúng xử lý, sau đó chia nhỏ thành các bộ sưu tập nhỏ hơn tùy theo đòn nào kết hợp với đòn nào là "bén" nhất.
+Tôi đã hệ thống hóa tất cả các đòn chốt đơn thành các nhóm: đầu tiên phân loại theo rào cản mà chúng xử lý, sau đó chia nhỏ thành các bộ sưu tập nhỏ hơn tùy theo đòn nào kết hợp với đòn nào là “bén” nhất.
 
 **Mẹo chuyên gia:** Nếu bạn nghe bản sách nói (audiobook), việc lắng nghe cách phát âm sẽ giúp ích cho bạn rất nhiều. Ngữ điệu (tonality) chiếm phần lớn thành công trong bán hàng, nhưng thường bị mất đi trong văn bản chữ viết. Đó cũng là ranh giới phân định giữa một seller đỉnh cao và một seller tầm trung, dẫu cho họ có dùng chung một câu từ đi chăng nữa.
 
-**Mẹo chuyên gia:** LUÔN LUÔN ĐỒNG TÌNH với khách hàng tiềm năng. Hãy bắt đầu mọi cú chốt bằng câu *"Tôi hoàn toàn đồng ý"* hoặc *"Tôi rất hiểu cảm giác của bạn"*. Sau đó chuyển hướng sang *"Cho tôi hỏi bạn một câu nhé..."* hoặc đặt câu hỏi trực tiếp. Tuyệt đối không dùng từ *"nhưng"* hay *"tôi không nghĩ vậy"*. Đó là cách nhanh nhất đẩy khách hàng vào thế phòng thủ. Họ phải là người tự đưa ra kết luận rằng họ nên làm điều này; nếu không, họ sẽ có cảm giác bị ép buộc.
+**Mẹo chuyên gia:** LUÔN LUÔN ĐỒNG TÌNH với khách hàng tiềm năng. Hãy bắt đầu mọi cú chốt bằng câu *“Tôi hoàn toàn đồng ý”* hoặc *“Tôi rất hiểu cảm giác của bạn”*. Sau đó chuyển hướng sang *“Cho tôi hỏi bạn một câu nhé...”* hoặc đặt câu hỏi trực tiếp. Tuyệt đối không dùng từ *“nhưng”* hay *“tôi không nghĩ vậy”*. Đó là cách nhanh nhất đẩy khách hàng vào thế phòng thủ. Họ phải là người tự đưa ra kết luận rằng họ nên làm điều này; nếu không, họ sẽ có cảm giác bị ép buộc.
 
 Nào, nói thế là đủ rồi, chúng ta quẩy thôi!
 
-Chắc hẳn bạn đã từng đụng độ những chiêu trò trì hoãn và câu giờ kinh điển, chẳng hạn như khách hàng tiềm năng bảo rằng: *"Để tôi suy nghĩ thêm đã"* hoặc *"Mai tôi gọi lại và đưa thông tin thẻ cho bạn nhé"*.
+Chắc hẳn bạn đã từng đụng độ những chiêu trò trì hoãn và câu giờ kinh điển, chẳng hạn như khách hàng tiềm năng bảo rằng: *“Để tôi suy nghĩ thêm đã”* hoặc *“Mai tôi gọi lại và đưa thông tin thẻ cho bạn nhé”*.
 
 Bạn sẽ đáp lại thế nào đây? Tôi đã thử nghiệm và kiểm chứng những câu và cụm từ xử lý từ chối dưới đây qua hơn 100 thương vụ bán hàng. Bạn chỉ cần chọn ra vài câu mà bạn thấy thuận miệng và tự tin nhất là đủ.
 
@@ -48,11 +48,11 @@ Không vấn đề gì. Anh/chị có mang theo điện thoại không? Tuyệt 
 
 *(Nếu hiện tại bạn chưa áp dụng hình thức thanh toán tự động qua cổng thanh toán ACH [Automated Clearing House], thì bạn nên làm ngay. Bên cạnh chi phí thấp hơn, ít bị lỗi hết hạn hay đổi tài khoản, lại giảm thiểu rủi ro bị khiếu nại bồi hoàn [chargebacks], bạn luôn có thể chốt một khách hàng mới ngay cả khi họ quên mang ví. Chúng tôi từng cứu ván sale thành công vô số lần nhờ cách này. Cực kỳ hữu ích.)* 
 
-#### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ "Đồng ý" khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
+#### **Khách hàng từ chối: [Nói bất cứ điều gì ngoài từ “Đồng ý” khi bạn hỏi họ đã sẵn sàng bắt đầu chưa]** 
 
 Hãy hỏi ngay: “Mối bận tâm lớn nhất của anh/chị lúc này là gì?” 
 
-Câu hỏi này sẽ loại bỏ phần lớn những lời thoái thác và văn vở ngoài lơ lửng. Nó cũng ngăn chặn việc họ chuồn mất với lý do “Để tôi về suy nghĩ thêm”, bởi vì bạn đang chủ động khuyến khích họ thảo luận. Đây có lẽ là kỹ năng xử lý từ chối số #1 mà tôi hay dùng nhất để thúc đẩy thương vụ tiến về phía trước. Bản thân câu hỏi này không chốt được đơn ngay, nhưng nó đẩy cuộc trò chuyện sang một hướng mới mà bạn CÓ THỂ giải quyết được. 
+Câu hỏi này sẽ loại bỏ phần lớn những lời thoái thác lơ lửng. Nó cũng ngăn chặn việc họ chuồn mất với lý do “Để tôi về suy nghĩ thêm”, bởi vì bạn đang chủ động khuyến khích họ thảo luận. Đây có lẽ là kỹ năng xử lý từ chối số #1 mà tôi hay dùng nhất để thúc đẩy thương vụ tiến về phía trước. Bản thân câu hỏi này không chốt được đơn ngay, nhưng nó đẩy cuộc trò chuyện sang một hướng mới mà bạn CÓ THỂ giải quyết được. 
 
 Sau đó, tôi tiếp tục bằng câu: “Hãy cùng cân nhắc các lựa chọn nhé,” và phân tích chi tiết như sau: 
 
@@ -60,7 +60,7 @@ Nếu bây giờ anh/chị bước chân ra khỏi cửa/cúp máy ngay lúc nà
 
 Lựa chọn 1: Anh/chị quyết định không đồng hành cùng chúng tôi và tự nhủ rằng mình sẽ dùng cái thẻ tập của 24 Hour Fitness. Vấn đề là, cả tôi và anh/chị đều biết anh/chị sẽ chẳng đời nào làm thế, vì anh/chị vừa thú nhận với tôi là cả năm nay có bén mảng đến đó đâu. Và ngay cả khi có đi tập, anh/chị cũng chẳng thu lại kết quả gì, bởi vì anh/chị sợ bị thương, chẳng dám ép bản thân nặng đô hơn, và cũng chẳng biết thêm bài tập mới nào. 
 
-Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1,000 đô-la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô-la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
+Lựa chọn 2: Anh/chị thuê một huấn luyện viên cá nhân (personal trainer) để giữ cho mình có động lực và kỷ luật. Nhưng chi phí sẽ ngốn từ 600 đến 1,000 đô la/tháng, mà tính ra anh/chị cũng chỉ tập được chừng hai đến ba buổi một tuần, tương đương 60 đô la cho mỗi buổi. Hầu hết mọi người không đủ tiềm lực tài chính cho khoản này. Anh/chị có đủ không? Tôi thì chịu đấy. 
 
 Lựa chọn 3: Anh/chị có thể theo đuổi một giải pháp hoàn toàn dựa vào ăn kiêng như Weight Watchers hay Nutrisystem. Nhưng vì những lý do tôi vừa nêu, anh/chị thừa biết Weight Watchers không thể hiệu quả về lâu dài, bởi vì anh/chị cần phải xây dựng cơ bắp để giữ cân, nhờ đó mới có thể ăn uống như một người bình thường mà KHÔNG bị béo lên. Và anh/chị cũng biết rằng với Nutrisystem hay bất kỳ chương trình làm sẵn nào, anh/chị sẽ chẳng bao giờ học được cách tự kiểm soát, để rồi cuối cùng lại tăng cân trở lại, thậm chí còn mập hơn trước. 
 
@@ -68,31 +68,31 @@ Lựa chọn Cuối cùng: Anh/chị có toàn bộ sự đồng hành và kèm 
 
 Hãy để chúng tôi giúp anh/chị chinh phục MỤC TIÊU TRONG MƠ mà anh/chị đã đặt chân đến đây để tìm kiếm. Và nếu vì lý do nào đó mà anh/chị không thích chúng tôi hoặc thấy chúng tôi làm ăn tệ hại, chúng tôi sẽ vui vẻ hoàn tiền 100%. Hơn nữa, anh/chị lại được gặp TÔI mỗi ngày, chỉ riêng điều đó thôi cũng đáng giá lắm rồi chứ bộ. Hãy để chúng tôi làm tốt nhất những gì chúng tôi giỏi và giúp đỡ anh/chị. Chiến thôi nào! 
 
-#### **Kỹ thuật chốt "Ghế bập bênh" (Rocking Chair Close)** 
+#### **Kỹ thuật chốt “Ghế bập bênh” (Rocking Chair Close)** 
 
-Và nói thật nhé, khi chúng ta nói câu “Để tôi về suy nghĩ thêm”, chúng ta có thực sự về nhà, ngồiệ chiếc ghế bập bênh rồi trân trân nhìn lên bức tường không? Ý tôi là, anh/chị sẽ không làm thế thật chứ? Chắc chắn là không rồi. Anh/chị rời khỏi đây, rồi đầu óc sẽ bị lấp đầy bởi chuyện đi siêu thị mua đồ ăn, nấu bữa tối, giặt giũ quần áo, đón con cái tan trường và hàng triệu thứ linh tinh khác bủa vây cuộc sống thường nhật. 
+Và nói thật nhé, khi chúng ta nói câu “Để tôi về suy nghĩ thêm”, chúng ta có thực sự về nhà, ngồi trên chiếc ghế bập bênh rồi trân trân nhìn lên bức tường không? Ý tôi là, anh/chị sẽ không làm thế thật chứ? Chắc chắn là không rồi. Anh/chị rời khỏi đây, rồi đầu óc sẽ bị lấp đầy bởi chuyện đi siêu thị mua đồ ăn, nấu bữa tối, giặt giũ quần áo, đón con cái tan trường và hàng triệu thứ linh tinh khác bủa vây cuộc sống thường nhật. 
 
 Rồi bốn ngày sau, có thể khi vô tình lướt qua gương hoặc thấy cái quần mặc không còn vừa vặn nữa, toàn bộ lý do khiến anh/chị bước chân đến đây ban đầu sẽ ùa về trong tâm trí. Nhưng ngay khoảnh khắc đó, anh/chị sẽ tặc lưỡi: “Thôi kệ đi, đằng nào dạo này mình cũng bận ngập đầu.” Và thế là hết chuyện. Chỉ trong hai giây ngắn ngủi đó, anh/chị đã tự đưa ra quyết định rồi đấy. 
 
-Thế nên, tôi thà rằng chúng ta giải quyết dứt điểm quyết định đó ngay tại đây—rằng anh/chị có thực sự muốn làm gì đó với lý do mình đã cất công đến đây hay không. Tôi có thể bật mí cho anh/chị nghe một bí mật không? Dường như chẳng ai có thời gian cho bất cứ việc gì cả, nhưng đó lại là một tư duy sai lầm. Chúng ta LUÔN DÀNH THỜI GIAN cho những thứ mà mình khao khát nhất. Vừa rồi anh/chị chẳng bảo là mình cực kỳ có động lực để thay đổi cơ hội này là gì? Vậy đây chính là lúc để kiểm chứng xem anh/chị có nói thật hay không. Anh/chị có muốn để chúng tôi làm tốt việc của mình và giúp anh/chị sở hữu vóc dáng hằng mong ước bấy lâu nay không? 
+Thế nên, tôi thà rằng chúng ta giải quyết dứt điểm quyết định đó ngay tại đây—rằng anh/chị có thực sự muốn làm gì đó với lý do mình đã cất công đến đây hay không. Tôi có thể bật mí cho anh/chị nghe một bí mật không? Dường như chẳng ai có thời gian cho bất cứ việc gì cả, nhưng đó lại là một tư duy sai lầm. Chúng ta LUÔN DÀNH THỜI GIAN cho những thứ mà mình khao khát nhất. Vừa rồi anh/chị chẳng bảo là mình cực kỳ có động lực để thay đổi, đúng không? Vậy đây chính là lúc để kiểm chứng xem anh/chị có nói thật hay không. Anh/chị có muốn để chúng tôi làm tốt việc của mình và giúp anh/chị sở hữu vóc dáng hằng mong ước bấy lâu nay không? 
 
 Sự thật phũ phàng là các quyết định không tốn thời gian, chúng tốn thông tin, bởi vì tư duy diễn ra chỉ trong tích tắc. Vậy nên chúng ta có thể cùng nhau đối mặt với nó ngay lúc này để tiết kiệm thời gian cho anh/chị trong tương lai. Chỉ có ba lý do duy nhất khiến mọi người từ chối: họ không thích chương trình, không thích con người, hoặc không thích giá tiền. Đâu là vấn đề chính trong ba điều này? Nỗi sợ lớn nhất của anh/chị khi đặt bút ký hợp đồng là gì? 
 
-Khoảnh khắc duy nhất tôi không mua thứ gì đó là khi tôi sợ mắc sai lầm. Anh/chị cũng giống vậy phải không? Thế nên tôi hay tự nhủ, trường hợp tốt nhất và tệ nhất có thể xảy ra là gì? Điều tồi tệ nhất có thể xảy ra nếu anh/chị làm điều này là gì? Cứ nhìn thẳng vào nó xem nào—anh/chị bỏ ra 600 đô-la và chúng tôi cuỗm luôn số tiền đó chạy mất tăm, đúng chứ? Vấn đề là, tôi không nghĩ đó thực sự là viễn cảnh tồi tệ nhất đâu, bởi vì nếu anh/chị nhận được mức độ dịch vụ mà tôi đang cam kết, chẳng phải anh/chị sẽ giảm được cân thật sao?
+Khoảnh khắc duy nhất tôi không mua thứ gì đó là khi tôi sợ mắc sai lầm. Anh/chị cũng giống vậy phải không? Thế nên tôi hay tự nhủ, trường hợp tốt nhất và tệ nhất có thể xảy ra là gì? Điều tồi tệ nhất có thể xảy ra nếu anh/chị làm điều này là gì? Cứ nhìn thẳng vào nó xem nào—anh/chị bỏ ra 600 đô la và chúng tôi cuỗm luôn số tiền đó chạy mất tăm, đúng chứ? Vấn đề là, tôi không nghĩ đó thực sự là viễn cảnh tồi tệ nhất đâu, bởi vì nếu anh/chị nhận được mức độ dịch vụ mà tôi đang cam kết, chẳng phải anh/chị sẽ giảm được cân thật sao?
 
 Trường hợp ngược lại là bạn không nhận được mức độ dịch vụ như tôi đã cam kết, và khi đó, chúng tôi sẽ hoàn lại tiền cho bạn. Vậy kịch bản tuyệt vời nhất là cuộc đời bạn sẽ thay đổi hoàn toàn và mãi mãi, giống như tất cả những học viên đang tập luyện ở phòng gym lúc này và những người trên bức tường kia. Còn kịch bản tồi tệ nhất là bạn có sáu tuần đồng hành cùng đội ngũ của tôi để giải quyết vấn đề của mình, và nếu chúng tôi không làm được, bạn nhận lại tiền. Tóm lại là không có rủi ro nào cả, nhưng bạn lại có cơ hội đạt chính xác những gì mình muốn. Ngược lại, nếu bạn bước chân ra khỏi cánh cửa kia, bạn chắc chắn SẼ KHÔNG BAO GIỜ đạt được mục đích mà mình đã bước vào đây tìm kiếm.
 
 **Lời từ chối của khách hàng tiềm năng: “Tôi không đưa ra quyết định nhanh chóng.” / “Tôi cần suy nghĩ thêm.”** 
 
-Tôi hoàn toàn đồng ý, và việc bạn nói "đồng ý" ngay lúc này không bao giờ được coi là một quyết định vội vàng, bởi vì bạn đã cần đến nó từ nhiều năm nay rồi. Quyết định ngay bây giờ mới là điều hợp lý (bạn đã cất công đến đây chính vì thời điểm này là lúc thích hợp, dù bạn đã đắn đo suy nghĩ về nó râm ran suốt mấy năm qua). Thế nên, nếu có gì đó để nói, thì việc đăng ký ngay lúc này mới là quyết định logic nhất mà bạn có thể đưa ra sau bao năm mòn mỏi mong mỏi điều này.
+Tôi hoàn toàn đồng ý, và việc bạn nói “đồng ý” ngay lúc này không bao giờ được coi là một quyết định vội vàng, bởi vì bạn đã cần đến nó từ nhiều năm nay rồi. Quyết định ngay bây giờ mới là điều hợp lý (bạn đã cất công đến đây chính vì thời điểm này là lúc thích hợp, dù bạn đã đắn đo suy nghĩ về nó râm ran suốt mấy năm qua). Thế nên, nếu có gì đó để nói, thì việc đăng ký ngay lúc này mới là quyết định logic nhất mà bạn có thể đưa ra sau bao năm mòn mỏi mong mỏi điều này.
 
 HOẶC
 
-Tôi hoàn toàn hiểu chứ, nhưng bạn đã "ngâm cứu" quyết định này suốt ba năm qua rồi, đó là lý do tại sao bạn từng thử qua X, Y, Z hết lần này đến lần khác. Bạn đã sớm hạ quyết tâm là mình muốn giảm cân—và tất cả những gì chúng ta đang làm lúc này chỉ là tìm ra phương pháp phù hợp để thực hiện nó mà thôi. Giờ thì chúng ta đã rõ lý do tại sao bạn thất bại trong quá khứ: đó là do thiếu các yếu tố về thể lực, dinh dưỡng, hoặc sự kèm cặp chịu trách nhiệm (accountability). Nhưng hiện tại, chúng ta đã giải quyết trọn vẹn cả ba vấn đề đó kèm theo một cơ hội tuyệt vời có một không hai dành cho bạn, và nó sắp biến mất rồi. Vậy nên, bắt đầu ngay thôi nào!
+Tôi hoàn toàn hiểu chứ, nhưng bạn đã “ngâm cứu” quyết định này suốt ba năm qua rồi, đó là lý do tại sao bạn từng thử qua X, Y, Z hết lần này đến lần khác. Bạn đã sớm hạ quyết tâm là mình muốn giảm cân—và tất cả những gì chúng ta đang làm lúc này chỉ là tìm ra phương pháp phù hợp để thực hiện nó mà thôi. Giờ thì chúng ta đã rõ lý do tại sao bạn thất bại trong quá khứ: đó là do thiếu các yếu tố về thể lực, dinh dưỡng, hoặc sự kèm cặp chịu trách nhiệm (accountability). Nhưng hiện tại, chúng ta đã giải quyết trọn vẹn cả ba vấn đề đó kèm theo một cơ hội tuyệt vời có một không hai dành cho bạn, và nó sắp biến mất rồi. Vậy nên, bắt đầu ngay thôi nào!
 
 #### **Lời từ chối của khách hàng tiềm năng: “Chắc là tôi bận lắm.”** 
 
-Sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu. Bạn sẽ luôn bận rộn. Hết hôm nay là XYZ, tháng sau đến Lễ Hóa Trang (Halloween), rồi tiếp đến là Lễ Tạ ơn (Thanksgiving), Giáng Sinh, sinh nhật người này, sinh nhật bạn thân người kia, để rồi bạn chợt nhận ra mình đang nốc bánh donut chỉ vì đó là một ngày Thứ Ba bất kỳ. Sẽ luôn có lý do này hay lý do khác cản trở. Nhưng câu hỏi đặt ra là: việc sở hữu ngoại hình mơ ước có quan trọng hơn chiếc bánh ngọt đó không? Nếu bạn muốn đạt được vóc dáng mà bạn hằng ao ước, bạn buộc phải thừa nhận một thực tế rằng: cuộc đời này sẽ không bao giờ tạo ra điều kiện thuận lợi cho bạn đâu—đó chính là lý do tại sao rất ít người đạt được thứ họ muốn. Vấn đề nằm ở chỗ bạn có thực sự muốn giải quyết rắc rối mà bạn đã bước chân vào đây để nhờ giúp đỡ hay không. Vì tôi có thể nói thẳng với bạn rằng: nếu bạn muốn biến nó thành một phong cách sống (lifestyle), thì thời điểm TỐT NHẤT để thích nghi chính là lúc bạn đang bận rộn. Bởi vì nếu bạn đã xoay sở được khi bận rộn, thì khi cuộc sống trôi qua nhẹ nhàng hơn, mọi thứ sẽ dễ như ăn kẹo. Ngược lại, nếu bạn cứ mãi chờ đợi một cuộc sống thảnh thơi không bận rộn, thì ngay khoảnh khắc công việc bận rộn quay trở lại, bạn sẽ lại "đứt gánh giữa đường" ngay lập tức. Do đó, chúng ta phải xử lý chuyện này ngay bây giờ, để dứt điểm cái vắc-xin trị tận gốc vấn đề này luôn.
+Sẽ chẳng bao giờ có cái gọi là “thời điểm hoàn hảo” đâu. Bạn sẽ luôn bận rộn. Hết hôm nay là XYZ, tháng sau đến Lễ Hóa Trang (Halloween), rồi tiếp đến là Lễ Tạ ơn (Thanksgiving), Giáng Sinh, sinh nhật người này, sinh nhật bạn thân người kia, để rồi bạn chợt nhận ra mình đang nốc bánh donut chỉ vì đó là một ngày Thứ Ba bất kỳ. Sẽ luôn có lý do này hay lý do khác cản trở. Nhưng câu hỏi đặt ra là: việc sở hữu ngoại hình mơ ước có quan trọng hơn chiếc bánh ngọt đó không? Nếu bạn muốn đạt được vóc dáng mà bạn hằng ao ước, bạn buộc phải thừa nhận một thực tế rằng: cuộc đời này sẽ không bao giờ tạo ra điều kiện thuận lợi cho bạn đâu—đó chính là lý do tại sao rất ít người đạt được thứ họ muốn. Vấn đề nằm ở chỗ bạn có thực sự muốn giải quyết rắc rối mà bạn đã bước chân vào đây để nhờ giúp đỡ hay không. Vì tôi có thể nói thẳng với bạn rằng: nếu bạn muốn biến nó thành một phong cách sống (lifestyle), thì thời điểm TỐT NHẤT để thích nghi chính là lúc bạn đang bận rộn. Bởi vì nếu bạn đã xoay sở được khi bận rộn, thì khi cuộc sống trôi qua nhẹ nhàng hơn, mọi thứ sẽ dễ như ăn kẹo. Ngược lại, nếu bạn cứ mãi chờ đợi một cuộc sống thảnh thơi không bận rộn, thì ngay khoảnh khắc công việc bận rộn quay trở lại, bạn sẽ lại “đứt gánh giữa đường” ngay lập tức. Do đó, chúng ta phải xử lý chuyện này ngay bây giờ, để dứt điểm cái vắc-xin trị tận gốc vấn đề này luôn.
 
 Sự thật là dù thế nào đi nữa, bạn vẫn đang đưa ra một quyết định. Hoặc là bạn quyết định tiếp tục chìm đắm trong hiện tại, hoặc là bạn quyết định giành lấy những gì xứng đáng thuộc về mình. Câu hỏi ở đây là: bạn sẽ tự thưởng cho bản thân một thứ mà bạn thực sự cần và muốn, hay tiếp tục bám lấy những thứ bạn không muốn, chẳng cần, và đã từ lâu không còn giải quyết nổi rắc rối của bạn nữa?
 
@@ -100,7 +100,7 @@ Sự thật là dù thế nào đi nữa, bạn vẫn đang đưa ra một quy�
 
 Tôi hoàn toàn hiểu, và đó cũng là lý do tại sao chúng tôi có cả một cộng đồng các bà mẹ ở đây—những người luôn sẵn sàng hỗ trợ lẫn nhau. Thậm chí, Jessica là một mẹ đơn thân nuôi bốn đứa con và phải làm thêm ca kíp để có tiền đến đây tập luyện, nhưng cô ấy từng nói: “Nếu tôi không chăm sóc nổi bản thân mình, tôi sẽ chẳng thể chăm sóc được cho các con. Tôi chẳng còn chút năng lượng hay sức bền nào cả.”
 
-Thế nên, nếu ngay lúc này bạn đang kiệt sức và đầu óc rối bời, thì đó không phải vì bạn có quá nhiều việc phải làm, mà là vì chúng ta cần phải nâng cao "năng lực tiếp nhận và xử lý" của bạn lên. Đó là lý do mọi người bắt đầu tập thể dục và ăn uống lành mạnh, bởi vì hoàn cảnh gia đình bạn sẽ chẳng thay đổi trong một sớm một chiều đâu. Do đó, nếu cứ ngóng chờ điều đó tự thay đổi thì thật là ngây ngô. Chúng ta phải làm sao để guồng quay này khớp với lịch trình hiện tại của bạn, chứ không phải một lịch trình lý tưởng trong mơ, bởi vì cái ngày đó sẽ chẳng bao giờ đến đâu.
+Thế nên, nếu ngay lúc này bạn đang kiệt sức và đầu óc rối bời, thì đó không phải vì bạn có quá nhiều việc phải làm, mà là vì chúng ta cần phải nâng cao “năng lực tiếp nhận và xử lý” của bạn lên. Đó là lý do mọi người bắt đầu tập thể dục và ăn uống lành mạnh, bởi vì hoàn cảnh gia đình bạn sẽ chẳng thay đổi trong một sớm một chiều đâu. Do đó, nếu cứ ngóng chờ điều đó tự thay đổi thì thật là ngây ngô. Chúng ta phải làm sao để guồng quay này khớp với lịch trình hiện tại của bạn, chứ không phải một lịch trình lý tưởng trong mơ, bởi vì cái ngày đó sẽ chẳng bao giờ đến đâu.
 
 Trên thang điểm từ 1 đến 10—với 1 là bạn muốn đi thẳng về nhà, ăn bánh ngọt và kem suốt đời, bị tiểu đường, chết sớm hơn 15 năm, truyền lại những thói quen xấu cho con cái... 
 
@@ -126,7 +126,7 @@ Sau mỗi câu hỏi, hãy hỏi: “Đúng hay sai? / Có hoặc không?” và
 
 1. Bạn có nghĩ chương trình này sẽ giúp bạn giảm cân không?
 
-2. Bạn có sẵn số tiền \$X trong tài khoản ngân hàng, hạn mức thẻ tín dụng ở thời điểm hiện tại, hoặc có thể xoay sở từ ai đó, hay bạn sắp nhận lương trong vòng 30 ngày tới?
+2. Bạn có sẵn số tiền $X trong tài khoản ngân hàng, hạn mức thẻ tín dụng ở thời điểm hiện tại, hoặc có thể xoay sở từ ai đó, hay bạn sắp nhận lương trong vòng 30 ngày tới?
 
 3. Tôi có phải là người, và đây có phải là cơ sở mà bạn muốn đứng sau hỗ trợ mình trong suốt hành trình này không?
 
@@ -134,7 +134,7 @@ Sau mỗi câu hỏi, hãy hỏi: “Đúng hay sai? / Có hoặc không?” và
 
 Lý do phương pháp này hiệu quả đến vậy là vì con người ta thường sợ mắc sai lầm và không biết cách ra quyết định, thế nên việc của bạn là dắt tay họ đi qua toàn bộ quy trình ra quyết định đó. Đừng bao giờ coi thường sức mạnh của một chút dẫn dắt—nó có thể giúp khách hàng tiến một đoạn đường rất xa trong việc gạt bỏ nỗi sợ để ra quyết định đấy.
 
-Bạn không định giữ nguyên tình trạng này mãi mãi phải không? Sớm muộn gì bạn cũng sẽ đăng ký để làm một cái gì đó với nó thôi, đúng chứ? Thế thì chi bằng làm sớm đi để bắt đầu tận hưởng thành quả ngay từ bây giờ, bởi vì sẽ chẳng bao giờ có cái gọi là "thời điểm hoàn hảo" đâu.
+Bạn không định giữ nguyên tình trạng này mãi mãi phải không? Sớm muộn gì bạn cũng sẽ đăng ký để làm một cái gì đó với nó thôi, đúng chứ? Thế thì chi bằng làm sớm đi để bắt đầu tận hưởng thành quả ngay từ bây giờ, bởi vì sẽ chẳng bao giờ có cái gọi là “thời điểm hoàn hảo” đâu.
 
 #### HOẶC
 
@@ -162,7 +162,7 @@ Những kẻ duy nhất thất bại trong chương trình là những kẻ ph�
 
 Hoàn toàn hiểu ý bạn. Thực ra chúng tôi không cho phép ai tham gia chương trình này chỉ sau một lần tìm hiểu. Trước đây chúng tôi từng làm vậy, nhưng sau khi tối ưu hóa việc theo dõi các chỉ số (metrics), chúng tôi nhận ra rằng 78% những ca thất bại là do họ không chắc chắn khi đặt bút ký. Kể từ khi áp dụng chính sách này, tỷ lệ thành công đã tăng vọt. Giờ đây, khi mọi người đăng ký, cả chúng tôi và họ đều biết chắc rằng họ đã sẵn sàng chiến và nắm chắc phần thắng trong tay. 
 
-#### HOẶC (Câu hỏi "Điều gì xảy ra nếu") 
+#### HOẶC (Câu hỏi “Điều gì xảy ra nếu”) 
 
 Tôi hoàn toàn hiểu sự e ngại của bạn. Một điều khiến nhiều người sợ hãi là nếu họ đăng ký, họ sẽ thực sự giảm cân và làm tất cả những điều cần thiết cho sự thay đổi đó. Đôi khi, việc đối mặt với điều đó không hề dễ dàng.
 
@@ -210,7 +210,7 @@ Thực ra chỉ có 3 cách chính để xử lý tình huống này:
 
 3. Nhắc nhở họ rằng họ là một cá thể độc lập và nên tự đưa ra quyết định cho chính mình. 
 
-Nói thật, đây là trở ngại tôi GHÉT NHẤT vì nó cho thấy họ không nắm quyền kiểm soát cuộc đời mình, điều mà tôi cực kỳ dị ứng. Nó cũng gần như là bất khả thi để xử lý nếu ai đó khẳng định họ không thể tự đưa ra quyết định mua hàng. Dù vậy, tôi sẽ xâu chuỗi tất cả các chiêu chốt sale này lại với nhau một cách mượt mà. Chúng trôi chảy đến mức dù bạn có quên vài ý thì nó vẫn cứ là "đòn chí mạng". Xem đây này. 
+Nói thật, đây là trở ngại tôi GHÉT NHẤT vì nó cho thấy họ không nắm quyền kiểm soát cuộc đời mình, điều mà tôi cực kỳ dị ứng. Nó cũng gần như là bất khả thi để xử lý nếu ai đó khẳng định họ không thể tự đưa ra quyết định mua hàng. Dù vậy, tôi sẽ xâu chuỗi tất cả các chiêu chốt sale này lại với nhau một cách mượt mà. Chúng trôi chảy đến mức dù bạn có quên vài ý thì nó vẫn cứ là “đòn chí mạng”. Xem đây này. 
 
 Tôi thích bắt đầu bằng những câu hỏi đồng thuận sau: 
 
@@ -218,11 +218,11 @@ Chồng chị có biết chị đang ở đây lúc này không? Anh ấy có bi
 
 Anh ấy có muốn chị khỏe mạnh và cảm thấy tốt hơn không? 
 
-Vậy có lý do gì để anh ấy nói "không" với việc này, trong khi anh ấy thừa biết chị đang ở đây, biết chị đang tự ti về ngoại hình, và lại ủng hộ chị khỏe mạnh lên? 
+Vậy có lý do gì để anh ấy nói “không” với việc này, trong khi anh ấy thừa biết chị đang ở đây, biết chị đang tự ti về ngoại hình, và lại ủng hộ chị khỏe mạnh lên? 
 
 Nếu cách đó không ăn thua, tôi bồi thêm các chiêu xử lý trở ngại tiếp theo. 
 
-**Chuỗi phản ứng #1: Chồng chị nói "không" thì sao?** Phản ứng 1: “Thì tôi vẫn cứ làm.” 
+**Chuỗi phản ứng #1: Chồng chị nói “không” thì sao?** Phản ứng 1: “Thì tôi vẫn cứ làm.” 
 
 Tuyệt vời. Vậy đưa tôi xin căn cước để giữ chỗ cho chị nhé. 
 
@@ -236,13 +236,13 @@ Hoàn toàn hợp lý. Chị nghĩ điều gì ở chương trình này khiến 
 
 Chồng chị có thấy hài lòng với tình trạng hiện tại của chị không? Anh ấy nghĩ chị đang vui vẻ với cân nặng này à? Anh ấy có biết là chị đang khóc rấm rứt vì nó không? Ồ thế hóa ra nếu anh ấy biết chị KHÔNG HÀI LÒNG, thì tức là anh ấy KHÔNG CHẤP NHẬN tình trạng hiện tại của chị rồi còn gì. Vậy thì tại sao anh ấy lại phản đối việc chị cải thiện bản thân?
 
-Tôi nói thế này nhé. Cứ giữ chỗ cho bạn trước đã để khỏi bỏ lỡ, rồi bạn cứ về nhà nói với vợ/chồng mình rằng bạn vừa giải quyết một vấn đề mà họ vốn chẳng ưng gì, và họ sẽ bảo rằng: *"Không anh/em yêu, em muốn anh/em làm một tấm gương xấu cho con cái, sống thiếu động lực, thiếu năng lượng, thiếu tự tin vào bản thân và giảm thọ đi 10 năm cơ,"* thì lúc đó tôi sẵn sàng hoàn lại tiền cọc cho bạn.
+Tôi nói thế này nhé. Cứ giữ chỗ cho bạn trước đã để khỏi bỏ lỡ, rồi bạn cứ về nhà nói với vợ/chồng mình rằng bạn vừa giải quyết một vấn đề mà họ vốn chẳng ưng gì, và họ sẽ bảo rằng: *“Không anh/em yêu, em muốn anh/em làm một tấm gương xấu cho con cái, sống thiếu động lực, thiếu năng lượng, thiếu tự tin vào bản thân và giảm thọ đi 10 năm cơ,”* thì lúc đó tôi sẵn sàng hoàn lại tiền cọc cho bạn.
 
 #### HOẶC
 
 Một câu hỏi nhanh thế này nhé — đây có phải là việc thực sự bạn muốn làm không? Vì nếu không, điều tôi ngại nhất là đi thuyết phục bạn tập luyện để khỏe mạnh nếu bạn không thích điều đó. Ôi tuyệt, vậy là bạn CÓ muốn làm đúng không? Tuyệt vời. Tôi biết chắc chắn vợ tôi sẽ không bao giờ từ chối những gì tôi thực sự muốn, cũng như tôi sẽ không từ chối cô ấy, bởi vì tôi biết cô ấy xứng đáng nhận được điều đó. Cuối cùng, nếu tôi phải cắt giảm chi tiêu ở khoản khác, tôi sẽ làm. Nhưng rốt cuộc, chúng tôi luôn xoay sở được mọi thứ.
 
-Bạn cũng có thể bồi thêm câu này: *"Thà xin lỗi còn hơn xin phép. Đôi khi điều đó hợp lý hơn rất nhiều khi nó liên quan đến sức khỏe của chúng ta."*
+Bạn cũng có thể bồi thêm câu này: *“Thà xin lỗi còn hơn xin phép. Đôi khi điều đó hợp lý hơn rất nhiều khi nó liên quan đến sức khỏe của chúng ta.”*
 
 #### **Chốt Đơn Trì Hoãn Thanh Toán (Delayed Payment Close)**
 

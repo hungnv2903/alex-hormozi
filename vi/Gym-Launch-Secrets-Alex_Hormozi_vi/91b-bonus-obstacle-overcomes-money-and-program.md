@@ -15,21 +15,21 @@ Nếu bạn bán cho họ một ngôi nhà trị giá 500,000 USD với giá ch�
 
 #### **Trường hợp Tốt nhất / Xấu nhất (Best Case/Worst Case)**
 
-Đúng vậy, công nhận là SỐ TIỀN KHÔNG HỀ NHỎ. Nhưng bất cứ khi nào tôi sợ phải chi một khoản tiền lớn, tôi luôn tự hỏi: *"Trường hợp tốt nhất và xấu nhất là gì?"* Thế nên, trường hợp tốt nhất là bạn tham gia chương trình, và trong 6 tuần, bạn giảm được 12kg, đồng thời nhận lại 100% số tiền đã đóng dưới dạng tín dụng để tiếp tục đồng hành cùng chúng tôi. Bạn có thấy vui không?
+Đúng vậy, công nhận là SỐ TIỀN KHÔNG HỀ NHỎ. Nhưng bất cứ khi nào tôi sợ phải chi một khoản tiền lớn, tôi luôn tự hỏi: *“Trường hợp tốt nhất và xấu nhất là gì?”* Thế nên, trường hợp tốt nhất là bạn tham gia chương trình, và trong 6 tuần, bạn giảm được 12kg, đồng thời nhận lại 100% số tiền đã đóng dưới dạng tín dụng để tiếp tục đồng hành cùng chúng tôi. Bạn có thấy vui không?
 
 Quá tuyệt. Đó là trường hợp tốt nhất, và nếu điều đó xảy ra, bạn quá ổn rồi.
 
-Ngay cả khi bạn không dùng **Irresistible Offer** không thể chối từ đó, bạn vẫn có thể nói: *"Nếu bạn đạt được mục tiêu mơ ước của mình, bạn sẽ rất hạnh phúc đúng không?"*
+Ngay cả khi bạn không dùng **Irresistible Offer** đó, bạn vẫn có thể nói: *“Nếu bạn đạt được mục tiêu mơ ước của mình, bạn sẽ rất hạnh phúc đúng không?”*
 
 Giờ hãy nói đến trường hợp xấu nhất. Điều tồi tệ nhất có thể xảy ra là gì? Chúng tôi lấy hết tiền của bạn và gửi sang Algeria để bắt bạn làm việc trong mỏ kim cương mà bạn lại chẳng giảm được lạng nào. Vấn đề là, đó không phải là kịch bản tồi tệ nhất thực sự. Tồi tệ nhất là khi chúng tôi không mang lại chất lượng dịch vụ như đã hứa với bạn. Nhưng trong trường hợp đó, tôi sẽ tự tay viết cho bạn một tấm séc hoàn lại toàn bộ số tiền bạn đã trả. Tại sao tôi lại làm thế? Vì trong số hàng ngàn người đã tham gia chương trình này, chỉ có đúng hai người yêu cầu tôi thực hiện lời hứa hoàn tiền. Thế nên tôi có thể tự tin đưa ra cam kết dịch vụ 100% rằng bạn sẽ nhận được giá trị vượt xa số tiền bạn bỏ ra. Và nếu vào ngày cuối cùng, bạn thấy chúng tôi làm ăn như hạch, tôi sẽ trả lại toàn bộ tiền cho bạn.
 
-Điều này đúng 100%. Tôi luôn đưa ra cam kết dịch vụ cá nhân cho mọi thứ mình bán tại các phòng tập, và trong suốt 5 năm vận hành, chỉ có đúng hai người đòi lại tiền. (Việc dùng cụm từ *"Tôi sẽ viết cho bạn một tấm séc"* thực sự tạo ra sức nặng rất lớn). Và thú thật, đó là những người mà ngay từ đầu tôi đã không nên bán hàng cho họ. Là một chủ doanh nghiệp, bạn chẳng việc gì phải sợ các cam kết trừ khi bạn cung cấp dịch vụ tồi. Tôi hứa với bạn là bạn sẽ kiếm được NHIỀU tiền hơn rất nhiều nếu đưa ra cam kết này thay vì né tránh nó. Nó cũng định vị bạn là một kẻ cực kỳ có tầm và chơi lớn.
+Điều này đúng 100%. Tôi luôn đưa ra cam kết dịch vụ cá nhân cho mọi thứ mình bán tại các phòng tập, và trong suốt 5 năm vận hành, chỉ có đúng hai người đòi lại tiền. (Việc dùng cụm từ *“Tôi sẽ viết cho bạn một tấm séc”* thực sự tạo ra sức nặng rất lớn). Và thú thật, đó là những người mà ngay từ đầu tôi đã không nên bán hàng cho họ. Là một chủ doanh nghiệp, bạn chẳng việc gì phải sợ các cam kết trừ khi bạn cung cấp dịch vụ tồi. Tôi hứa với bạn là bạn sẽ kiếm được NHIỀU tiền hơn rất nhiều nếu đưa ra cam kết này thay vì né tránh nó. Nó cũng định vị bạn là một kẻ cực kỳ có tầm và chơi lớn.
 
 #### **Phương án Thay thế: Tốt nhất / Xấu nhất**
 
-Tôi hoàn toàn hiểu, ĐÚNG LÀ MỘT KHOẢN TIỀN LỚN. Nhưng tin vui là bạn làm tôi nhớ đến Rosie, người đã đến đây vài tháng trước. Cô ấy cũng nói y hệt như vậy, nhưng cuối cùng cô ấy vẫn tham gia. Bạn biết tại sao không? Vì tôi đã nói với cô ấy rằng: *"Nếu bạn quan tâm đến tiền bạc đến mức này, thì TÔI CHẮC CHẮN bạn sẽ thành công, bởi vì điều đó có ý nghĩa rất lớn với bạn. Chúng tôi nói được làm được. Và trong trường hợp này, bạn không nên 'ngậm đắng nuốt cay' vì tiếc tiền. Vậy điều tồi tệ nhất có thể xảy ra là gì?"*
+Tôi hoàn toàn hiểu, ĐÚNG LÀ MỘT KHOẢN TIỀN LỚN. Nhưng tin vui là bạn làm tôi nhớ đến Rosie, người đã đến đây vài tháng trước. Cô ấy cũng nói y hệt như vậy, nhưng cuối cùng cô ấy vẫn tham gia. Bạn biết tại sao không? Vì tôi đã nói với cô ấy rằng: *“Nếu bạn quan tâm đến tiền bạc đến mức này, thì TÔI CHẮC CHẮN bạn sẽ thành công, bởi vì điều đó có ý nghĩa rất lớn với bạn. Chúng tôi nói được làm được. Và trong trường hợp này, bạn không nên 'ngậm đắng nuốt cay' vì tiếc tiền. Vậy điều tồi tệ nhất có thể xảy ra là gì?”*
 
-Khách hàng tiềm năng: *"Tôi mất 600 USD."*
+Khách hàng tiềm năng: *“Tôi mất 600 USD.”*
 
 Đúng vậy, thế 600 USD có ý nghĩa lớn với bạn phải không? Tôi không nghĩ bạn sẽ trả tiền rồi bỏ bê không thèm tập, vì tôi tin bạn sẽ cực kỳ tận tụy với chương trình nếu đã dốc ngần ấy tiền vào đó. Thế nên, kịch bản tồi tệ nhất thực sự là bạn bước chân ra khỏi cánh cửa này ngay lúc này và chẳng đạt được kết quả quái gì cả.
 
@@ -41,13 +41,13 @@ Bạn có thể bồi thêm câu này...
 
 Món quần áo, phụ kiện hoặc đôi giày đắt nhất mà bạn mua trong ba năm qua (không tính váy cưới) là gì? Đôi giày cao gót hàng ngàn đô hả. Hiểu rồi. Và bạn đã đi đôi giày đó bao lâu rồi? Hai năm. Okay. Bạn đã đi nó bao nhiêu lần? Khoảng 4 lần một năm, tổng cộng là 8 lần. Mỗi lần đi trong bao lâu? Bốn tiếng mỗi lần hả? Okay, tuyệt vời. Vậy là bạn đã chi 1,000 USD để đi đôi giày đó 8 lần, tổng cộng là 32 tiếng. Tính ra bạn tốn 33 USD cho mỗi tiếng mang giày đó. Đúng không? Vậy nếu bạn chi 2,500 USD cho chương trình này, bạn sẽ mang theo cơ thể của mình đi muôn nơi trong bao nhiêu lần?
 
-Ối giời ơi. Những "quả bom sự thật" chuẩn bị phát nổ đây rồi. Chúng ta đang nói về khoản tiền 2,500 USD và bạn sẽ dùng nó 24/7—không chỉ lúc đi chơi, mà còn ở bên chồng, bên con, bên bạn bè, và trong mọi bức ảnh cho đến hết cuộc đời. Hơn nữa, mọi bộ quần áo bạn mặc lên người đều sẽ được tôn lên nhờ vóc dáng mà bạn đang sở hữu. Thế có đáng không? Bạn có nghĩ đó là một khoản đầu tư hời hơn rất nhiều để sở hữu vóc dáng mơ ước của mình không?
+Ối giời ơi. Những “quả bom sự thật” chuẩn bị phát nổ đây rồi. Chúng ta đang nói về khoản tiền 2,500 USD và bạn sẽ dùng nó 24/7—không chỉ lúc đi chơi, mà còn ở bên chồng, bên con, bên bạn bè, và trong mọi bức ảnh cho đến hết cuộc đời. Hơn nữa, mọi bộ quần áo bạn mặc lên người đều sẽ được tôn lên nhờ vóc dáng mà bạn đang sở hữu. Thế có đáng không? Bạn có nghĩ đó là một khoản đầu tư hời hơn rất nhiều để sở hữu vóc dáng mơ ước của mình không?
 
 #### **Hoán đổi danh tính (Identity Swap)** 
 
 Tôi hoàn toàn hiểu mà. Tôi từng gặp một khách hàng giống hệt bạn, chung hoàn cảnh [ _công việc, số con, những áp lực trong cuộc sống_ ]. Cô ấy cũng đi đến cùng một kết luận: không đủ tiền để tham gia chương trình. Thế nên tôi đã kể cho cô ấy nghe câu chuyện về hai cô gái tại một cửa hàng mỹ phẩm—câu chuyện đã thay đổi cuộc đời tôi mãi mãi. Bạn có phiền không nếu tôi chia sẻ lại điều đó?
 
-Tuyệt vời. Thực tế là chúng ta thường "bỏ phiếu" bằng chính tiền túi của mình cho những thứ chúng ta thực sự quan tâm, đúng không? Bởi vì chúng ta có thể NÓI là mình quan tâm đến A, B, C, nhưng xét cho cùng, điều THỰC SỰ quan trọng là chúng ta tiêu tiền vào đâu. Những gì chúng ta thực sự để tâm, chúng ta mới rút hầu bao. Thế nên, nếu muốn thay đổi những ưu tiên trong đời, chúng ta phải thay đổi cách "bỏ phiếu" bằng đồng tiền của mình.
+Tuyệt vời. Thực tế là chúng ta thường “bỏ phiếu” bằng chính tiền túi của mình cho những thứ chúng ta thực sự quan tâm, đúng không? Bởi vì chúng ta có thể NÓI là mình quan tâm đến A, B, C, nhưng xét cho cùng, điều THỰC SỰ quan trọng là chúng ta tiêu tiền vào đâu. Những gì chúng ta thực sự để tâm, chúng ta mới rút hầu bao. Thế nên, nếu muốn thay đổi những ưu tiên trong đời, chúng ta phải thay đổi cách “bỏ phiếu” bằng đồng tiền của mình.
 
 Câu chuyện này sẽ mổ xẻ chính cái sự chuyển dịch trong nhận thức mà người phụ nữ kia đã trải qua—và sớm muộn gì bạn cũng phải trải qua nếu thực sự muốn đạt được những mục tiêu vóc dáng mà sâu thẳm bạn đang khao khát.
 
@@ -59,7 +59,7 @@ Và tôi thấy điều đó CỰC KỲ thú vị, bởi vì khoản chi tiêu �
 
 Vậy nên, thứ chúng ta đang bàn tới lúc này chính là việc bạn chuyển từ một người phụ nữ đang không hài lòng với ngoại hình của mình—một người mà những thói quen hệt như cũ đã đẩy cô ấy đến hoàn cảnh hiện tại—sang một người phụ nữ HOÀN TOÀN hài lòng với vóc dáng lẫn cảm xúc của bản thân, một người sở hữu những thói quen tốt hơn, đúng chứ? Bạn muốn có được danh tính của một người sống lành mạnh, thon gọn, và một phần của danh tính mới đó đi kèm với những ưu tiên mới về chuyện bạn sẽ tiêu tiền vào đâu.
 
-Và nếu bạn thực sự tính toán kỹ, chúng ta chỉ đang nói đến mức 8 đô-la mỗi ngày. Hơn thế nữa, đây là điều mà hầu hết phụ nữ không nhìn thấy trước, nhưng lại nhận ra sau khi dấn thân vào thử thách: đi kèm với danh tính mới ấy là những khoản TIẾT KIỆM mới. Bạn sẽ không la cà quán xá tốn kém như trước, không vung tiền cho đồ ăn vặt hay các hóa đơn khám bệnh nữa. Rất nhiều thứ tuyệt vời khác sẽ xuất hiện cùng danh tính mới này và giúp bạn tiết kiệm bộn tiền.
+Và nếu bạn thực sự tính toán kỹ, chúng ta chỉ đang nói đến mức 8 đô la mỗi ngày. Hơn thế nữa, đây là điều mà hầu hết phụ nữ không nhìn thấy trước, nhưng lại nhận ra sau khi dấn thân vào thử thách: đi kèm với danh tính mới ấy là những khoản TIẾT KIỆM mới. Bạn sẽ không la cà quán xá tốn kém như trước, không vung tiền cho đồ ăn vặt hay các hóa đơn khám bệnh nữa. Rất nhiều thứ tuyệt vời khác sẽ xuất hiện cùng danh tính mới này và giúp bạn tiết kiệm bộn tiền.
 
 Việc chúng ta cần làm lúc này là mang theo những ưu tiên mới đó cùng bạn, để củng cố cú lích-xê về mặt danh tính… để bạn CÓ ĐƯỢC thứ mình đang tìm kiếm, chứ không phải lúc nào cũng chỉ “cố gắng giảm cân” nữa, mà là thực sự lột xác thành một con người mới—một người phụ nữ thon gọn hơn, phiên bản tốt hơn của chính mình. Bởi vì NGƯỜI ĐÓ mới là người sẵn sàng chi tiền cho sức khỏe, thực phẩm bổ sung và coaching (huấn luyện) để trở thành phiên bản tuyệt vời nhất của chính mình.
 
@@ -89,11 +89,11 @@ Nếu hôm nay bạn chưa thể thanh toán toàn bộ, không thành vấn đ�
 
 #### **Nếu điều này có ý nghĩa lớn với bạn, tôi biết bạn sẽ thành công (If This Means A Lot To You, I Know You Will Succeed)** 
 
-Đúng là nó đắt thật. Và tin hay không tùy bạn, việc khoản này vượt quá ngân sách khiến bạn giống hệt 95% những người từng tham gia chương trình này. Lý do chúng tôi đạt được tỷ lệ thành công cao như vậy chính là vì đây là một khoản đầu tư lớn. Mọi người đều làm thật ăn thật và cực kỳ nghiêm túc. Vậy bạn có chút nghi ngờ nào về việc nếu mình tuân thủ thực đơn, tập luyện chăm chỉ với PT (huấn luyện viên cá nhân) và có một accountability coach (huấn luyện viên đồng hành đốc thúc) sát sao, mà bạn lại không thể thành công không? Chắc chắn là không rồi—số tiền bạn bỏ ra chính là thứ giữ cho bạn kỷ luật đến cùng. Nếu nó chỉ có 10 đô-la, bạn sẽ chẳng mảy may bận tâm, hệt như những lần bỏ dở trước đây. Đây là một khoản đầu tư, và đó là lý do tôi có thể nhìn thẳng vào mắt bạn và khẳng định rằng: bạn CHẮC CHẮN sẽ thành công.
+Đúng là nó đắt thật. Và tin hay không tùy bạn, việc khoản này vượt quá ngân sách khiến bạn giống hệt 95% những người từng tham gia chương trình này. Lý do chúng tôi đạt được tỷ lệ thành công cao như vậy chính là vì đây là một khoản đầu tư lớn. Mọi người đều làm thật ăn thật và cực kỳ nghiêm túc. Vậy bạn có chút nghi ngờ nào về việc nếu mình tuân thủ thực đơn, tập luyện chăm chỉ với PT (huấn luyện viên cá nhân) và có một accountability coach (huấn luyện viên đồng hành đốc thúc) sát sao, mà bạn lại không thể thành công không? Chắc chắn là không rồi—số tiền bạn bỏ ra chính là thứ giữ cho bạn kỷ luật đến cùng. Nếu nó chỉ có 10 đô la, bạn sẽ chẳng mảy may bận tâm, hệt như những lần bỏ dở trước đây. Đây là một khoản đầu tư, và đó là lý do tôi có thể nhìn thẳng vào mắt bạn và khẳng định rằng: bạn CHẮC CHẮN sẽ thành công.
 
 #### **Xử lý đối thủ giá rẻ: “Tôi có thể đến LA Fitness chỉ với 29 đô.” (Cheap Comparison Close)** 
 
-Nếu mọi điều kiện đều như nhau, và bạn có lựa chọn giữa 6 tuần tự tập ở phòng gym hoặc tham gia chương trình 6 tuần của chúng tôi, bạn sẽ chọn bên nào? Chương trình 6 tuần. Tuyệt vời. Tại sao vậy? ( _Hãy liên tục hỏi "tại sao" để khai thác nhiều lý do, khiến họ phải tự thuyết phục chính mình_ ). Giờ thì bạn đã hiểu tại sao chương trình của chúng tôi có giá cao hơn rồi đấy, bởi vì khi tham gia, bạn chắc chắn sẽ nhìn thấy kết quả thực tế.
+Nếu mọi điều kiện đều như nhau, và bạn có lựa chọn giữa 6 tuần tự tập ở phòng gym hoặc tham gia chương trình 6 tuần của chúng tôi, bạn sẽ chọn bên nào? Chương trình 6 tuần. Tuyệt vời. Tại sao vậy? ( _Hãy liên tục hỏi “tại sao” để khai thác nhiều lý do, khiến họ phải tự thuyết phục chính mình_ ). Giờ thì bạn đã hiểu tại sao chương trình của chúng tôi có giá cao hơn rồi đấy, bởi vì khi tham gia, bạn chắc chắn sẽ nhìn thấy kết quả thực tế.
 
 #### **Đằng nào bạn cũng phải trả giá thôi (You’ll Pay Either Way)** 
 
@@ -111,7 +111,7 @@ Tôi hoàn toàn hiểu việc bạn đã đổ rất nhiều tiền vào chươ
 
 Đúng là nó tốn không ít tiền, nhưng mức giá đó hoàn toàn xứng đáng với lượng thời gian mà nó sẽ tiết kiệm cho bạn. Bạn đã khao khát điều này bao lâu rồi nhỉ? Kể từ khi bạn còn nhớ được, đúng chứ? 
 
-Giả sử 10 năm trước, bạn đưa ra một quyết định giúp cho 10 năm vừa qua của cuộc đời trở nên khỏe mạnh và đỉnh cao nhất, thì điều đó có đáng với số tiền chúng tôi đang đề nghị không? Chắc chắn là có rồi, phải không nào? Vậy thì hãy làm một việc tốt cho "Bản-thân-trong-tương-lai" đi: hãy để cô ấy/anh ấy nhìn lại 10 năm tới với sự hào hứng tột độ vì đã đưa ra một quyết định thay đổi cuộc đời mãi mãi.
+Giả sử 10 năm trước, bạn đưa ra một quyết định giúp cho 10 năm vừa qua của cuộc đời trở nên khỏe mạnh và đỉnh cao nhất, thì điều đó có đáng với số tiền chúng tôi đang đề nghị không? Chắc chắn là có rồi, phải không nào? Vậy thì hãy làm một việc tốt cho “Bản-thân-trong-tương-lai” đi: hãy để cô ấy/anh ấy nhìn lại 10 năm tới với sự hào hứng tột độ vì đã đưa ra một quyết định thay đổi cuộc đời mãi mãi.
 
 #### HOẶC
 
@@ -121,7 +121,7 @@ Bạn có thể tung ra đòn chí mạng cuối cùng này để thuyết phụ
 
 #### **Sẽ Đáng Giá Bao Nhiêu Nếu Chương Trình Này Chỉ Giúp Bạn…**
 
-Suy cho cùng, nếu tất cả những gì chương trình này làm được chỉ là giúp bạn ních vừa lại bộ đồ nhỏ nhất của mình, thì nó có đáng giá không? Ý tôi là, hiện tại bạn đang có bao nhiêu bộ quần áo muốn mặc mà đành chịu vì chúng không còn vừa vặn như ý muốn nữa? Nào, thử cộng tổng giá trị của đống quần áo đó lại xem? Nếu chúng ta không giải quyết vấn đề này, chẳng khác nào bạn đang vứt đống tiền đó ra sọt rác. Thế nên, chi bằng bạn hãy bỏ ra một khoản tiền nhỏ ngay hôm nay để "vớt" toàn bộ số tiền đó trở lại túi mình.
+Suy cho cùng, nếu tất cả những gì chương trình này làm được chỉ là giúp bạn ních vừa lại bộ đồ nhỏ nhất của mình, thì nó có đáng giá không? Ý tôi là, hiện tại bạn đang có bao nhiêu bộ quần áo muốn mặc mà đành chịu vì chúng không còn vừa vặn như ý muốn nữa? Nào, thử cộng tổng giá trị của đống quần áo đó lại xem? Nếu chúng ta không giải quyết vấn đề này, chẳng khác nào bạn đang vứt đống tiền đó ra sọt rác. Thế nên, chi bằng bạn hãy bỏ ra một khoản tiền nhỏ ngay hôm nay để “vớt” toàn bộ số tiền đó trở lại túi mình.
 
 Giải pháp thay thế thậm chí còn tồi tệ hơn: bạn sẽ phải vứt luôn cả những bộ đồ đang mặc trên người, cộng thêm đống đồ đã bị vứt xó từ lâu. Chi phí sẽ chỉ ngày càng đắt đỏ hơn theo thời gian, nhưng chúng ta có thể đảo ngược tình thế ngay lúc này. Nói thật nhé, nếu chúng tôi có thể giúp bạn mặc vừa lại những bộ đồ đó, thì có đáng không? Tuyệt vời – bắt đầu ngay thôi nào!
 
@@ -133,7 +133,7 @@ Cách này mang lại hiệu quả CỰC KỲ cao với đàn ông, bởi chẳn
 
 Phù. Bạn vẫn đang theo dõi chứ? Tốt lắm. Chúng ta đã giải quyết xong các phản đối về thời gian, người ra quyết định và giá cả. Giờ thì chuyển sang những lời từ chối đặc thù trong ngành thể hình nhé.
 
-Phần lớn đây chỉ là những câu hỏi hoặc lời phàn nàn, chứ không phải rào cản thực sự. Kiểu như: *"Tôi bị đau lưng"*, *"Tôi không thích dậy sớm"* hoặc *"Tôi ghét bông cải xanh. Có bắt buộc phải ăn không?"*. Việc của bạn là chuẩn bị sẵn câu trả lời để cuộc trò chuyện diễn ra mượt mà và tự nhiên nhất.
+Phần lớn đây chỉ là những câu hỏi hoặc lời phàn nàn, chứ không phải rào cản thực sự. Kiểu như: *“Tôi bị đau lưng”*, *“Tôi không thích dậy sớm”* hoặc *“Tôi ghét bông cải xanh. Có bắt buộc phải ăn không?”*. Việc của bạn là chuẩn bị sẵn câu trả lời để cuộc trò chuyện diễn ra mượt mà và tự nhiên nhất.
 
 #### **Kịch Bản Xử Lý Các Vấn Đề Về Tập Luyện**
 
@@ -201,9 +201,9 @@ Hoàn toàn ổn và rất tự nhiên. Tuy nhiên, nếu đang trong giai đo�
 
 Lần gần đây nhất bạn đi xét nghiệm là khi nào? Chỉ số của bạn là bao nhiêu? Bạn đang uống loại thuốc gì? Tin vui là phương pháp này cực kỳ hiệu quả với những người có trao đổi chất chậm và bị suy giáp. Không có cách nào chữa khỏi dứt điểm bệnh này, nhưng rất nhiều học viên của chúng tôi đã có thể ngừng hoàn toàn thuốc nhờ chế độ ăn uống và tập luyện. 
 
-*Lưu ý: Cẩn trọng khi dùng từ ngữ liên quan đến việc "chữa trị" hoặc "điều trị" bệnh. Mục tiêu ở đây đơn giản là giúp họ cảm thấy thoải mái để xuống tiền đăng ký.* 
+*Lưu ý: Cẩn trọng khi dùng từ ngữ liên quan đến việc “chữa trị” hoặc “điều trị” bệnh. Mục tiêu ở đây đơn giản là giúp họ cảm thấy thoải mái để xuống tiền đăng ký.* 
 
-Cách tiếp cận này cũng áp dụng được luôn với câu hỏi kiểu *"Tôi có cơ địa trao đổi chất chậm"*. 
+Cách tiếp cận này cũng áp dụng được luôn với câu hỏi kiểu *“Tôi có cơ địa trao đổi chất chậm”*. 
 
 #### **“Tôi đang mắc bệnh XYZ.”** 
 
@@ -213,13 +213,13 @@ Tôi rất tiếc—chắc hẳn đó là một gánh nặng lớn. Tin vui là 
 
 #### **“Mục tiêu có vẻ bất khả thi / phi thực tế quá.”** 
 
-Hầu hết mọi thứ đều có vẻ phi thực tế cho đến khi bạn hiểu rõ bối cảnh. Nếu bạn làm việc ở một trung tâm có từ 10 đến 15 người mỗi tuần đến cân đo và đều đạt được mục tiêu XYZ, bạn có nghĩ nó còn phi thực tế nữa không? Chắc chắn là không rồi. Hơn nữa, chúng tôi kiếm tiền không phải từ chương trình này—chúng tôi kiếm tiền từ phí thành viên dài hạn. Khoản đầu tư ban đầu này chỉ ra đời để tạo động lực và giữ bạn có trách nhiệm với bản thân. Tin hay không thì tùy, trước đây chúng tôi từng mở chương trình này mà không cần tiền đặt cọc và đã có hơn 100 người đăng ký, nhưng bạn đoán xem điều gì đã xảy ra? Chẳng có ai hoàn thành cả, đơn giản vì họ chẳng có chút "lợi ích gắn liền" (skin in the game) nào ở đó. 
+Hầu hết mọi thứ đều có vẻ phi thực tế cho đến khi bạn hiểu rõ bối cảnh. Nếu bạn làm việc ở một trung tâm có từ 10 đến 15 người mỗi tuần đến cân đo và đều đạt được mục tiêu XYZ, bạn có nghĩ nó còn phi thực tế nữa không? Chắc chắn là không rồi. Hơn nữa, chúng tôi kiếm tiền không phải từ chương trình này—chúng tôi kiếm tiền từ phí thành viên dài hạn. Khoản đầu tư ban đầu này chỉ ra đời để tạo động lực và giữ bạn có trách nhiệm với bản thân. Tin hay không thì tùy, trước đây chúng tôi từng mở chương trình này mà không cần tiền đặt cọc và đã có hơn 100 người đăng ký, nhưng bạn đoán xem điều gì đã xảy ra? Chẳng có ai hoàn thành cả, đơn giản vì họ chẳng có chút “lợi ích gắn liền” (skin in the game) nào ở đó. 
 
 Thế nên như tôi đã nói, nếu có thể đăng ký thẳng khách hàng làm hội viên luôn thì chúng tôi đã làm rồi, nhưng đây có vẻ là bước đệm đầu tiên tốt nhất để giúp mọi người đạt kết quả nhanh chóng và có được đà tâm lý cần thiết để thay đổi cuộc đời. Cứ nhìn bức tường phía sau tôi mà xem. 
 
 #### **“Tôi có được uống rượu bia không?”** 
 
-Không, nhưng bạn có thể chơi ma túy thoải mái tùy thích (đùa đấy). Đáng tiếc là, lối sống đã đưa bạn đến đây sẽ không thể đưa bạn đến đích cuối cùng. Nhưng sau giai đoạn này, chúng tôi sẽ cung cấp cho bạn một chế độ ăn uống lâu dài với danh mục thực phẩm đa dạng hơn rất nhiều. Danh mục thực phẩm cho phép ở thời điểm hiện tại được thiết kế nhằm đơn giản hóa mọi thứ cho bạn khi bắt đầu. Chúng tôi loại bỏ triệt để trước khi tính đến chuyện dung hòa, bởi vì theo kinh nghiệm của chúng tôi, rất ít người có thể kiểm soát chỉ uống/ăn "đúng một chút", thế nên tốt nhất là đừng thử thách số phận. 
+Không, nhưng bạn có thể chơi ma túy thoải mái tùy thích (đùa đấy). Đáng tiếc là, lối sống đã đưa bạn đến đây sẽ không thể đưa bạn đến đích cuối cùng. Nhưng sau giai đoạn này, chúng tôi sẽ cung cấp cho bạn một chế độ ăn uống lâu dài với danh mục thực phẩm đa dạng hơn rất nhiều. Danh mục thực phẩm cho phép ở thời điểm hiện tại được thiết kế nhằm đơn giản hóa mọi thứ cho bạn khi bắt đầu. Chúng tôi loại bỏ triệt để trước khi tính đến chuyện dung hòa, bởi vì theo kinh nghiệm của chúng tôi, rất ít người có thể kiểm soát chỉ uống/ăn “đúng một chút”, thế nên tốt nhất là đừng thử thách số phận. 
 
 #### **“Có ngày xả cơ / ăn gian (cheat day) không?”** 
 
@@ -227,7 +227,7 @@ Sau khi sáu tuần kết thúc thì hoàn toàn có. Nhưng chúng tôi thích 
 
 #### **“Chế độ ăn này có vẻ quá khắt khe.”** 
 
-À, nếu cái gì cũng ăn thoải mái thì đâu gọi là thay đổi nữa. Bố tôi vẫn thường nói: *"Muốn thay đổi thì phải chịu đổi thay"*, và trường hợp này không ngoại lệ. Nhưng bạn thừa biết điều đó rồi. Đừng lo—đã có những người thiếu động lực hơn bạn, bước vào với sự tự tin bằng không nhưng vẫn càn quét sạch mục tiêu của họ. Bạn cũng sẽ làm được thôi. 
+À, nếu cái gì cũng ăn thoải mái thì đâu gọi là thay đổi nữa. Bố tôi vẫn thường nói: *“Muốn thay đổi thì phải chịu đổi thay”*, và trường hợp này không ngoại lệ. Nhưng bạn thừa biết điều đó rồi. Đừng lo—đã có những người thiếu động lực hơn bạn, bước vào với sự tự tin bằng không nhưng vẫn càn quét sạch mục tiêu của họ. Bạn cũng sẽ làm được thôi. 
 
 Thế là hết. Bạn nghĩ mình đã có đủ phương án để đối phó với mọi tình huống chưa? 
 
