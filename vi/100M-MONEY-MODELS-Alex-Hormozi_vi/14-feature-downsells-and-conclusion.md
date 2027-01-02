@@ -5,194 +5,168 @@ summary: Khung Downsell cắt giảm tính năng, ví dụ và tổng kết Ph�
 group: 'Phần IV: Downsell Offers (Ưu Đãi Hạ Cấp)'
 ---
 
-### **Downsell theo tính năng (Feature Downsells)**
+### **Cắt Giảm Tính Năng (`Feature Downsells`)**
 
-_Sao chúng ta không thử cách này nhỉ?_
+_Hay là mình thử phương án này nhé?_
 
-_Tôi không nhớ chính xác lúc nào trong năm 2019._
+![Hình vẽ tay minh họa Feature Downsells: Cắt bớt tính năng từ Offer gốc để hạ giá phần còn lại](../../assets/images/100m-money-models/04-03-01.png)
 
-“Chiêu downsell mới này đã giúp tỷ lệ chốt đơn của tôi tăng gấp ba lần, từ 25% lên 75% trong quý trước. Điên rồ hơn nữa là số lượng người mua gói chính lại tăng lên,” anh ấy vừa nói vừa cắn miếng bánh.
+_Tôi không nhớ chính xác thời điểm nào trong năm 2019._
 
-- “Cậu bắt đầu tung ra chính sách trả góp hay giảm giá à?”
+“Cú `downsell` mới này giúp tỷ lệ chốt đơn quý vừa rồi của tôi tăng gấp ba, từ 25% vọt lên 75%. Mà điên rồ hơn nữa là số người mua gói chính lại tăng vọt,” anh bạn vừa ăn vừa kể.
 
-- “Không cái nào cả. Trả góp mất thời gian lắm. Còn giảm giá thì làm mất giá trị sản phẩm của tôi.”
+“Ông bắt đầu cho trả góp hay giảm giá à?”
 
-_Hửm..._ “Chúng ta đang nói về một sản phẩm phân khúc cao (high-ticket), đúng chứ?”
+“Không cái nào cả. Trả góp thu tiền lâu quá. Còn giảm giá thì làm mất giá sản phẩm.”
+
+_Hửm…_ “Mình đang nói về sản phẩm giá cao (`high-ticket`), đúng không?”
 
 “Chuẩn.”
 
-“Trời. Thế cậu đang làm cách nào thế?
+“Trời. Thế ông làm kiểu gì?”
 
-- “Tôi hạ giá bán, nhưng bù lại tôi cắt bớt một tính năng để biện minh cho việc đó. Bằng cách này, tôi không hề giảm giá.”
+“Tôi hạ giá bán, nhưng hợp thức hóa việc đó bằng cách cắt bớt một tính năng. Làm vậy tôi đâu có giảm giá.”
 
-- “Thế cậu cắt tính năng gì thế?”
+“Thế ông cắt tính năng nào?”
 
-- “Toàn bộ chính sách đảm bảo hoàn tiền của tôi.”
+“Toàn bộ cam kết hoàn tiền 100% của tôi.”
 
-- “Tôi chưa bao giờ nghĩ chính sách bảo hành lại là một tính năng đấy, siêu thú vị l–chờ đã... _cậu downsell bằng cách bỏ luôn chính sách hoàn tiền á?_ ”
+“Tôi chưa bao giờ nghĩ cam kết hoàn tiền (`Guarantee`) lại là một tính năng đấy, hay phết — khoan đã… _ông `downsell` bằng cách cắt luôn cam kết hoàn tiền á?_”
 
-“Đúng vậy. Hiệu quả lắm nhé. Khi gặp phải lời phàn nàn về giá, chúng tôi sẽ hỏi: ‘_Nếu anh/chị không cần lựa chọn hoàn lại tiền, anh/chị có thể trả ít hơn. Hoặc, anh/chị có thể giữ lại chính sách hoàn tiền—anh/chị thích phương án nào hơn?_’ Ngay khi hiểu ra những gì mình sẽ phải đánh đổi, họ thường thốt lên: ‘Thôi dẹp đi, tôi thà giữ chính sách hoàn tiền để còn được nhận lại tiền khi cần’.”
+“Ừ. Hiệu quả cực kỳ. Cứ gặp khách chê đắt là bên tôi hỏi: _‘Nếu anh/chị không cần quyền được hoàn lại tiền, anh/chị có thể trả mức giá thấp hơn. Hoặc anh/chị giữ nguyên cam kết hoàn tiền — anh/chị thích phương án nào hơn?’_ Ngay khi hiểu ra thứ mình sắp phải đánh đổi, họ thường buột miệng: ‘Thôi khỏi, tôi thà giữ cam kết để lỡ có gì còn lấy lại được tiền’.”
 
-“À hiểu rồi... hóa ra họ chỉ nhìn thấy giá trị của chính sách hoàn tiền _sau khi_ bạn tước bỏ nó. Điều đó cũng giải thích tại sao ngày càng nhiều người mua gói chính. Khôn ngoan đấy.” Tôi bồi thêm: “...các con số cụ thể ra sao?”
+“À… ra là họ chỉ nhìn thấy giá trị của cam kết hoàn tiền _sau khi_ ông rút nó đi. Thảo nào lượng người mua gói chính lại tăng mạnh như vậy. Cao tay thật.” Tôi hỏi tiếp: “…tỷ lệ cụ thể chia ra thế nào?”
 
-“Trước đây, tôi chỉ có đúng một lựa chọn giá gốc. Cứ 100 khách gọi tư vấn thì 25 người mua. Giờ đây, có tới 35 người mua gói chính và 40 người chọn gói downsell.”
+“Trước đây tôi chỉ có đúng một mức giá gốc. Cứ 100 khách lên cuộc gọi tư vấn thì 25 người mua. Giờ có tới 35 người mua gói chính và 40 người chọn gói `downsell`.”
 
-“Tuyệt vời! Nó vừa kéo tăng lượng khách mua giá gốc, vừa tăng tỷ lệ chốt đơn tổng thể, _lại còn_ gom được tiền mặt ngay lập tức. Đỉnh thật!”
+“Vậy là vừa tăng khách mua giá gốc, vừa tăng tổng tỷ lệ chốt đơn, _lại vừa_ thu thêm một cục tiền mặt trả trước. Quá đỉnh!”
 
-“Ừ, nó thay đổi cả cuộc đời tôi đấy,” anh ấy nói.
+“Ừ, nó thay đổi cả cuộc đời tôi đấy,” anh ấy đáp.
 
 ***
 
-Hai chương trước chúng ta đã bàn về Downsell bằng hình thức trả góp (Payment Plan Downsells) và Dùng thử kèm điều kiện phạt (Trial With Penalty). Chúng ta thực hiện downsell bằng cách giữ nguyên tổng giá, chỉ thay đổi thời điểm và cách thức thanh toán.
+Hai chương trước chúng ta đã đi qua `Payment Plan Downsells` (Trả góp) và `Trial With Penalty` (Dùng thử kèm điều kiện phạt). Ở đó, ta `downsell` bằng cách giữ nguyên tổng giá bán và chỉ thay đổi thời điểm cùng phương thức thanh toán.
 
-Sang chương này, chúng ta sẽ tìm hiểu về Downsell theo tính năng (Feature Downsells). Với hình thức này, chúng ta downsell bằng cách hạ giá bán. Nhưng thay vì dùng chiêu giảm giá (vẫn sản phẩm đó nhưng rẻ hơn), chúng ta hạ giá _bằng cách thay đổi những gì họ nhận được._
+Sang chương này, ta sẽ mổ xẻ **`Feature Downsells`** (`Downsell` cắt giảm tính năng). Với chiến lược này, ta `downsell` bằng cách hạ giá bán. Nhưng thay vì giảm giá đơn thuần — vốn biến cùng một món hàng thành đồ rẻ tiền hơn — ta hạ giá _bằng cách thay đổi những gì khách nhận được._
 
-### **Mô tả chi tiết**
+### **Mô Tả**
 
-Downsell theo tính năng (Feature Downsells) làm giảm giá bán thông qua việc thay đổi trải nghiệm hoặc quyền lợi của khách hàng. Tôi thường làm điều này bằng cách cung cấp các lựa chọn thay thế với số lượng ít hơn, chất lượng thấp hơn, giá rẻ hơn, hoặc cắt bớt các thành phần không bắt buộc.
+`Feature Downsells` hạ mức giá bằng cách thay đổi thành phần khách hàng nhận được: giảm số lượng, hạ cấp chất lượng, đổi sang phương án thay thế rẻ hơn, hoặc cắt bỏ các cấu phần không bắt buộc.
 
-Mọi tính năng đều đi kèm với một mức giá và một giá trị tương ứng. Nếu bạn bớt đi một thứ, giá giảm xuống là điều hiển nhiên. Nhưng đồng thời, giá trị nhận được cũng sụt giảm. Những tính năng bạn cắt bỏ và mức độ giảm giá sẽ quyết định món hời mà khách hàng nhận được lớn đến mức nào. Sự thay đổi trong tỷ lệ giá-trên-giá trị (price-to-value) này sẽ chi phối hành vi mua hàng của họ. Ai cũng muốn có được _món hời nhất cho riêng mình_.
+Mọi tính năng đều có một mức giá và một giá trị cảm nhận riêng. Khi bạn rút bớt một thứ, tất nhiên giá giảm xuống — nhưng giá trị cũng giảm theo. Việc bạn rút tính năng nào và hạ giá bao nhiêu sẽ quyết định độ hời của thương vụ trong mắt khách hàng. Sự dịch chuyển tỷ lệ giá-trên-giá-trị này điều hướng trực tiếp quyết định mua: ai cũng muốn chốt được _món hời nhất cho riêng mình_.
 
-Ví dụ, nếu bạn loại bỏ những thứ họ ghét và giảm giá thật sâu, họ sẽ cảm thấy đây là một _món hời lớn_. Ngược lại, nếu bạn bỏ đi những thứ họ yêu quý mà chỉ giảm giá một chút, họ sẽ thấy đó là một _món hời tồi_. Cả hai cách đều kích thích khách hàng mua hàng. Trong câu chuyện trên, khách hàng rất thích chính sách bảo hành. _Chính sách bảo hành có giá trị vượt trội so với mức giá của nó._ Thế nên, ngay cả khi họ từ chối ở phút đầu, việc gỡ bỏ chính sách bảo hành đã vạch trần giá trị thực sự của nó ngay tức khắc. Khách hàng nhận ra rằng gói giá cao ban đầu hóa ra lại là _một món hời tốt hơn_. Do đó, sau khi nhìn thấy lựa chọn downsell, họ lại quay sang mua gói ban đầu.
+Chẳng hạn, nếu bạn cắt đi thứ họ vốn chẳng thiết tha mà lại giảm giá sâu, họ được một _món hời hơn hẳn_. Ngược lại, nếu bạn rút đi thứ họ cực kỳ thích mà chỉ giảm giá chút ít, gói `downsell` lập tức trở thành một _kèo thiệt hơn_. Cả hai kịch bản đều thúc khách xuống tiền! Trong câu chuyện mở đầu, khách hàng rất trân trọng cam kết hoàn tiền — _giá trị của lời cam kết đó lớn hơn rất nhiều so với phần chênh lệch giá của nó._ Thế nên dù ban đầu họ lắc đầu, việc tước bỏ cam kết hoàn tiền lập tức phơi bày giá trị thật của nó. Khách hàng nhận ra `Offer` giá cao ban đầu mới là _món hời đáng tiền hơn_ — và quay xe chốt ngay gói gốc sau khi nghe phương án `downsell`.
 
-Khách hàng chỉ thực sự nhận ra giá trị của món đồ bị cắt bỏ _sau khi họ nhìn thấy sự chênh lệch về giá._ Nói cách khác, họ đang cân đo đong đếm giữa số tiền tiết kiệm được và giá trị bị mất đi. Vì vậy, một chiến thuật Downsell theo tính năng khôn ngoan sẽ khiến khách hàng tự “upsell ngược lại” cho các gói đắt tiền hơn. Điều này có nghĩa là bạn nên _cắt bỏ các tính năng từ mức giá trị cao xuống thấp._ Vì ai cũng muốn nhận được <u>nhiều giá trị nhất có thể cho số tiền mình bỏ ra</u>, cách này sẽ thúc đẩy khách hàng lựa chọn gói có giá trị tối ưu nhất cho họ.
+Con người thường chỉ nhận ra giá trị của thứ bị lấy mất _sau khi họ nhìn thấy mức chênh lệch giá_. Họ đặt số tiền tiết kiệm được lên bàn cân so với phần giá trị bị hụt đi. Nhờ vậy, `Feature Downselling` khéo léo sẽ khiến khách tự “`upsell` ngược” bản thân quay về gói đắt tiền hơn. Nguyên tắc ở đây là _cắt các tính năng theo thứ tự từ giá trị cao xuống giá trị thấp_. Vì ai cũng muốn tối đa hóa giá trị trên từng đồng bỏ ra, cách sắp xếp này tạo động lực để khách tự chọn gói mang lại giá trị cao nhất cho họ.
 
-Downsell theo tính năng có một công thức cực kỳ đơn giản: bớt đi một thứ, hạ giá xuống, và dùng những từ ngữ phù hợp để hỏi: “Thế còn phương án này thì sao?”
+Công thức của `Feature Downsells` cực kỳ gọn: rút bớt một thứ, hạ giá xuống, rồi hỏi đại ý: _“Còn phương án này thì sao?”_
 
-### **Ví dụ Về Hạ Cấp Tính Năng (Feature Downsell Examples)** 
+### **Ví Dụ Về `Feature Downsell`**
 
-**Hạ cấp số lượng sản phẩm và dịch vụ.** <u>Đối với dịch vụ,</u> điều này có thể đồng nghĩa với việc giảm bớt khối lượng, ít buổi hơn, thời gian ít hơn hoặc thời lượng ngắn hơn. Đối với sản phẩm, nghĩa là số lượng ít hơn. 
+**`Feature Downsell` Về Số Lượng Sản Phẩm & Dịch Vụ.** Với dịch vụ, đó có thể là khối lượng ít hơn, số buổi ít hơn, thời lượng ngắn hơn hoặc kỳ hạn ngắn hơn. Với sản phẩm vật lý, đó là số lượng đơn vị ít hơn.
 
-<u>Hạ cấp số lượng sản phẩm:</u> _Thay vì dùng gói ba tháng, hay là chúng ta bắt đầu bằng một tháng thôi nhé?_ 
+- **`Downsell` số lượng sản phẩm:** _“Thay vì lấy liệu trình dùng trong ba tháng, hay là mình bắt đầu trước với gói một tháng nhé?”_
+- **`Downsell` số lượng dịch vụ:** _“Thay vì bốn buổi mỗi tháng, sao mình không khởi động ở mức hai buổi một tháng trước?”_
 
-<u>Hạ cấp số lượng dịch vụ:</u> _Thay vì bốn buổi mỗi tháng, sao chúng ta không bắt đầu với hai buổi thôi nhỉ?_ 
+**`Feature Downsell` Về Chất Lượng Sản Phẩm.** Hãy nghĩ tới các phiên bản đời cũ hơn, vật liệu kém bền hơn, hoặc chất liệu mang biểu tượng địa vị thấp hơn, v.v.
 
-**Hạ cấp** **<u>chất lượng sản phẩm.</u>** Hãy nghĩ đến các phiên bản cũ hơn, vật liệu ít bền hơn, vật liệu có "tầm vóc" xã hội thấp hơn, v.v. 
+- **`Downsell` chất lượng sản phẩm:** _“Thay vì ghế bọc da thật, bên tôi có thể đổi sang bản bọc da tổng hợp (`vinyl`), anh/chị thấy sao?”_
 
-<u>Hạ cấp chất lượng sản phẩm:</u> _Thay vì ghế da, chúng ta đổi sang ghế giả da nhé, ý bạn thế nào?_ 
+**`Feature Downsell` Về Chất Lượng Dịch Vụ.** Mảng này có vô vàn biến số để điều chỉnh. Dưới đây là những chiều kích tôi thường dùng để thay đổi cấp độ chất lượng dịch vụ *(Gợi ý: Bạn hoàn toàn có thể đảo chiều danh sách này để nâng cấp chất lượng làm gói `Upsell`)*:
 
-**Hạ cấp chất lượng dịch vụ.** Điều này bao gồm rất nhiều khía cạnh. Tôi sẽ chỉ cho bạn một vài cách tôi thường dùng để thay đổi chất lượng dịch vụ. Gợi ý: Cách này cũng dùng để _nâng cao_ chất lượng dịch vụ được luôn. 
+- **`Downsell` chất lượng dịch vụ:** _“Thay vì gói phản hồi siêu tốc trong 5 phút, hay là mình bắt đầu với gói phản hồi qua ngày hôm sau? Bạn vẫn nhận được đầy đủ câu trả lời mà tiết kiệm được một khoản kha khá — chỉ chậm hơn chút xíu thôi.”_
 
-<u>Hạ cấp chất lượng dịch vụ:</u> _Thay vì thời gian phản hồi trong 5 phút, sao chúng ta không bắt đầu với mức phản hồi vào ngày hôm sau nhỉ? Bạn sẽ tiết kiệm được một chút chi phí mà vẫn nhận được câu trả lời—chỉ là chậm hơn một chút thôi._ 
+**Các biến số điều chỉnh chất lượng dịch vụ phổ biến:**
 
-<u>Các đặc điểm hạ cấp chất lượng dịch vụ khác:</u> 
+- **Khung thời gian phục vụ:** Chỉ đi vào khung giờ cố định so với đến bất cứ lúc nào tùy thích
+  - Ngày trong tuần: Thứ Hai / Thứ Tư / Thứ Sáu so với Tất cả các ngày trong tuần
+  - Giờ trong ngày: Hành chính 9h–17h so với 24/24
+  - Thời lượng: Cuộc gọi hỗ trợ 15 phút so với Cuộc gọi hỗ trợ 60 phút
+- **Phạm vi địa điểm:** Chỉ dùng tại 1 cơ sở cố định so với toàn bộ chuỗi cơ sở
+- **Chính sách hủy/đổi lịch:** Mất phí đổi lịch so với đổi lịch miễn phí
+- **Tốc độ phản hồi:** Phản hồi trong vài phút so với vài giờ so với vài ngày, v.v.
+- **Tốc độ bàn giao:** Xếp hàng chờ tới lượt so với luồng ưu tiên; nhận ngay trong ngày / hôm sau so với tuần kế tiếp, v.v.
+- **Tỷ lệ phục vụ:** Kèm 1–1 so với 1–nhiều (nhóm) so với nhiều–1 (cả đội ngũ chăm sóc một khách)
+- **Kênh giao tiếp:** Hỗ trợ qua tin nhắn văn bản so với chat trực tuyến so với gọi video, v.v.
+- **Cấp bậc nhân sự thực thi:** Đích thân chủ doanh nghiệp làm so với chuyên viên kỳ cựu so với nhân viên mới
+- **Trực tiếp (`Live`) so với Ghi hình sẵn (`Recorded`):** Xem ngay lúc sự kiện đang diễn ra so với xem lại bản thu _sau khi_ đã kết thúc
+- **Trực tiếp tại chỗ (`In-Person`) so với Từ xa (`Remote`):** Có mặt tận nơi so với theo dõi từ xa
+- **`DIY`, `DWY`, `DFY`:** Tự làm (`Do It Yourself`) so với Cùng làm với chuyên gia (`Done With You`) so với Làm trọn gói từ A–Z (`Done For You`)
+- **Thời hạn hiệu lực:** Quyền truy cập trọn đời so với giới hạn trong thời gian X so với chỉ mở vào khung giờ nhất định
+- **Mức độ cá nhân hóa:** Phiên bản tiêu chuẩn đại trà so với thiết kế may đo cho riêng bạn
+- **Bảo hiểm / Cam kết (`Insurance/Guarantee`):**
+  - Thời hạn: Cam kết 1 năm so với Cam kết trọn đời
+  - Phạm vi bảo vệ: Chỉ bảo vệ trước một rủi ro cụ thể so với mọi rủi ro phát sinh
+  - Điều khoản: Vô điều kiện so với Có điều kiện (chỉ áp dụng khi bạn hoàn thành đủ X, Y, Z)
 
-- <u>Khung thời gian tiếp cận: Đến theo khung giờ cố định so với bất cứ lúc nào bạn muốn.</u> 
-   - Ngày trong tuần: Thứ Hai/Thứ Tư/Thứ Sáu so với Tất cả các ngày 
-   - Giờ trong ngày: 9 đến 5 giờ so với 24/7 
-   - Thời lượng: Cuộc gọi hỗ trợ 15 phút so với Cuộc gọi hỗ trợ 60 phút 
+**`Downsell` Bằng Cách Cắt Bỏ Hoàn Toàn Một Tính Năng.** Thay vì giảm số lượng hay hạ chất lượng, bạn gỡ hẳn tính năng đó ra khỏi gói. Trong câu chuyện đầu chương, người bán đã gỡ bỏ toàn bộ cam kết hoàn tiền.
 
-- <u>Địa điểm áp dụng: Tại một cơ sở cố định so với toàn bộ các cơ sở của chúng tôi.</u> 
-- <u>Chính sách hủy lịch: Phí đổi lịch so với miễn phí.</u> 
+- **`Downsell` gỡ bỏ hẳn tính năng:** _“Thay vì gói đầy đủ gồm chat ưu tiên, hỗ trợ email và gọi điện định kỳ, sao mình không giữ lại chat với email thôi và bỏ phần gọi điện để giảm chi phí cho bạn? Mọi thắc mắc của bạn vẫn được giải đáp trọn vẹn, chỉ là đỡ tốn thời gian gọi của đôi bên nên bên tôi trừ thẳng khoản tiết kiệm đó vào giá cho bạn.”_
 
-- <u>Tốc độ phản hồi: Phản hồi tính bằng phút so với giờ so với ngày, v.v.</u> 
+**`Feature Downsell` Từ Làm Trọn Gói (`Done-For-You`) Xuống Tự Làm (`Do-It-Yourself`).** Nếu khách đã từ chối sạch mọi gói `downsell` dịch vụ của bạn, bạn vẫn có thể `downsell` sang một sản phẩm tự làm khác giải quyết cùng vấn đề đó:
 
-- <u>Tốc độ bàn giao: Xếp hàng chờ so với ưu tiên, làm trong ngày/hôm sau so với tuần tới, v.v.</u> 
+- **Bác sĩ nắn chỉnh cột sống (`Chiropractor`):** _“Thay vì các buổi nắn chỉnh trực tiếp tại phòng khám, hay là mình bắt đầu trước với bộ dụng cụ hỗ trợ để bạn tự chăm sóc tại nhà?”_ — rồi bán máy massage cầm tay, con lăn giãn cơ (`foam roller`), thảm tập, v.v.
+- **Thầu sơn nhà:** _“Nếu ngân sách chưa đủ thuê đội tôi sơn trọn gói cả căn nhà, hay để tôi bán sơn chuẩn cho anh rồi cho anh thuê máy phun sơn công nghiệp tính giá theo ngày?”_
+- **Alex Hormozi:** _“Thay vì để tôi và đội ngũ mua lại cổ phần rồi trực tiếp xắn tay vận hành mở rộng công ty bạn, sao bạn không tham dự một kỳ `workshop` thực chiến trước?”_ *(Khụ khụ — ghé **acquisition.com** nhé).*
 
-- <u>Tỷ lệ phục vụ: Một-kèm-một so với một-kèm-nhiều so với nhiều-kèm-một.</u> 
+### **Lưu Ý Quan Trọng**
 
-- <u>Phương thức giao tiếp: Hỗ trợ qua tin nhắn (Text Support) so với Hỗ trợ qua chat (Chat Support) so với Hỗ trợ qua gọi video (Video Call Support), v.v.</u> 
+**Hãy Nhớ: Tuyệt Đối Không Mặc Cả Giá.** Những kẻ đòi trả ít tiền hơn cho đúng món hàng y hệt là “khủng bố kinh doanh”. Mà tôi thì không đàm phán với khủng bố. Muốn trả ít tiền hơn ngay lúc này — chào gói trả góp (`Payment Plan`). Muốn tổng số tiền phải trả thấp hơn — chào gói cắt giảm tính năng (`Feature Downsell`). Chấm hết. Không ai được trả rẻ hơn _chỉ vì họ đòi thế_.
 
-- <u>Trình độ nhân sự hỗ trợ:</u> Chủ doanh nghiệp so với nhân viên lâu năm so với nhân viên mới, v.v. 
+**Giữ Vững Tâm Thế Người Dẫn Đường Tận Tâm.** Hãy nhớ, bản chất của `Feature Downselling` là cùng khách tìm ra _thương vụ hời nhất và hợp nhất với họ_. Tâm thế đó giữ cuộc trò chuyện ở thế đồng hành hợp tác thay vì đấu trí đối kháng. Nếu bạn chèo kéo ép mua, khách sẽ kiệt sức rất nhanh. Còn khi bạn thực sự là người dẫn đường tận tâm, bạn có thể `downsell` qua nhiều nấc liên tiếp mà khách vẫn thoải mái lắng nghe.
 
-- <u>Trực tiếp (Live) so với Ghi hình sẵn (Recorded): Xem sự việc đang diễn ra ngay lúc đó so với xem lại _sau_ khi sự việc đã kết thúc.</u> 
+**Liên Tục Tinh Chỉnh Quy Trình `Feature Downsell`.** Việc của chúng ta là tối đa hóa tỷ lệ giá trị trên chi phí _trong mắt khách hàng_. Thời gian đầu, bạn chưa thể nắm hết gu ưu tiên của họ. Nhưng khi giải quyết cùng một bài toán lặp đi lặp lại cho cùng một tệp khách hàng, bạn sẽ nhìn ra chính xác đâu là tính năng họ coi như vàng. Khi đã nắm rõ, hãy chuẩn hóa lộ trình `Feature Downsell`. Tỷ lệ chốt đơn tăng vọt khi bạn biết trước tổ hợp tính năng nào cần rút ra ở từng nấc.
 
-- <u>Trực tiếp tại chỗ (In-Person) so với Từ xa (Remote): Xem tận mắt tại nơi xảy ra so với xem từ một nơi khác.</u> 
+**Cách Tôi Chuẩn Hóa Lộ Trình `Downsell` Của Mình.** Nấc đầu tiên, tôi cắt đi một tính năng giá trị cao và chỉ hạ giá _một chút_ — chủ đích để họ tiếc mà quay lại chốt `Offer` và mức giá gốc. Nếu họ vẫn chưa mua, tôi mới tiếp tục gỡ dần từng tính năng và hạ giá sâu hơn cho tới khi chạm điểm họ gật đầu. Tôi thà để khách sở hữu _một phần giải pháp_ còn hơn ra về tay trắng.
 
-- <u>DIY, DWY, DFY (Tự làm, Đồng hành cùng làm, Làm trọn gói): Do It Yourself (Tự làm) so với Done With You (Làm cùng bạn) so với Done For You (Làm trọn gói cho bạn).</u> 
+**Đặt Tên Hấp Dẫn Cho Các Tổ Hợp Tính Năng.** Hãy đặt tên gói cao cấp nhất theo một vị thế đáng khao khát đối với khách hàng của bạn — ví dụ “Gói Cá Voi” (`The Whale Package`), “Lột Xác Toàn Diện” (`The Total Transformation`), “Gói Đại Gia” (`High Roller`), v.v.
 
-- <u>Thời hạn hiệu lực: Dùng vĩnh viễn so với dùng trong X khoảng thời gian so với dùng vào các thời điểm cụ thể.</u> 
+Hãy nhìn cách các hãng hàng không phân hạng ghế và tạo ra hệ thống **Hạng Nhất (`First Class`) → Hạng Thương Gia (`Business Class`) → Hạng Phổ Thông (`Economy`)** của riêng bạn.
 
-- <u>Tính cá nhân hóa: Sản phẩm đại trà so với thiết kế riêng cho bạn.</u> 
+**Tôi Đặt Tên Gói Thấp Nhất Là “Gói Tối Thiểu” (`The Minimum`).** Tôi khoái cái tên này vì nó ngầm định rằng họ _ít nhất_ cũng phải lấy từ mức đó trở lên. Khi khách đã lắc đầu với mọi gói cao hơn, tôi chỉ hỏi nhẹ: _“Vậy mình không lấy gì thêm ngoài Gói Tối Thiểu nữa đúng không?”_ — gài phản xạ nói “không” để chốt “có” giống hệt kỹ thuật `Classic Upsell`.
 
-- <u>Bảo hiểm / Bảo hành:</u> 
-   - Thời gian bảo hành: Trong một năm so với Trọn đời. 
-   - Phạm vi bảo hiểm: Một sự cố tồi tệ cụ thể xảy ra so với Bất kỳ sự cố tồi tệ nào xảy ra. 
-   - Điều khoản: Vô điều kiện so với Chỉ áp dụng khi bạn thực hiện XYZ. 
+**Đo Nhiệt Độ Sau Hai Lần `Downsell` (Giống Quy Trình Trả Góp).** Nếu bạn đã điều chỉnh hai nấc liên tiếp mà khách vẫn từ chối, hãy kiểm tra lại xem họ có thực sự muốn giải quyết vấn đề không: _“Tôi hiểu. Cho tôi hỏi nhanh một câu để chắc chắn nhé: trên thang điểm từ 1 đến 10, mức độ bạn thực sự muốn đạt được kết quả này là bao nhiêu?”_
 
-**Hạ cấp bằng cách** **<u>Loại Bỏ Hoàn Toàn Tính Năng.</u>** Thay vì giảm số lượng hoặc chất lượng, bạn cắt bỏ hẳn tính năng đó. Trong câu chuyện, anh ấy đã cắt bỏ một gói bảo hành. 
+**Nếu Họ Chấm Từ 8 Trở Lên, Chuyển Sang `Payment Plan Downsell`.** _“Tuyệt vời. Vậy bạn yên tâm, mình sẽ tìm cách thu xếp phương án thanh toán để bạn bắt đầu được.”_ Còn nếu họ chấm 7 trở xuống, hãy hỏi: _“Vậy gói như thế nào sẽ là điểm 10 với bạn?”_ — rồi sắp xếp lại tổ hợp tính năng sao cho tiệm cận điểm 10 đó. Lưu ý: bạn hoàn toàn có thể đan xen linh hoạt giữa `Feature Downsell` và `Payment Plan Downsell`. Kết hợp nhuần nhuyễn cả hai vũ khí này, khách gần như không còn lý do để từ chối bạn.
 
-<u>Hạ cấp bằng cách loại bỏ hoàn toàn tính năng:</u> _Thay vì hỗ trợ ưu tiên qua chat, email và cuộc gọi, sao chúng ta không giữ lại hỗ trợ qua chat và email nhưng bỏ bớt các cuộc gọi để giúp bạn tiết kiệm chi phí? Bạn vẫn sẽ nhận được câu trả lời, chỉ là giúp chúng ta tiết kiệm thời gian hơn và chúng tôi có thể chuyển phần tiết kiệm đó cho bạn._ 
+**Sau Mỗi Lần `Downsell`, Hãy Hỏi “Chốt Nhé?” (`Deal?`) Hoặc “Hợp Lý Chứ?” (`Fair Enough?`).** Câu hỏi ngắn này hiệu quả đến _kinh ngạc_. Hiếm ai thấy bạn vừa chủ động điều chỉnh quyền lợi vì họ xong lại mở miệng bảo “Không, thế chẳng công bằng chút nào”. Bạn có thể nghe trực tiếp cách tôi dẫn dắt `Feature Downsells` trong Tập 202 trên podcast _The Game_: _“How to close everyone: downselling like a pro”_ (Cách chốt mọi khách hàng: `downsell` như một chuyên gia).
 
-**Hạ cấp từ Làm Trọn Gói (Done-For-You) xuống Tự Làm (Do-It-Yourself).** Nếu khách hàng từ chối tất cả các gói downsell dịch vụ của bạn, bạn có thể downsell sang một sản phẩm khác giải quyết cùng một vấn đề. 
+**Buổi Định Hướng Miễn Phí (`Free Orientation`) Thúc Đẩy Mạnh Các Gói `DIY Downsell`.** Khi ai đó đã từ chối toàn bộ các gói dịch vụ làm trọn gói (`DFY`), tôi sẽ nói: _“Dù đợt này mình chưa đồng hành trực tiếp cùng nhau trong gói X được, tôi vẫn muốn hỗ trợ bạn. Hay ngày mai bạn cứ ghé buổi định hướng miễn phí về X nhé?”_ Cuối buổi định hướng đó, tôi chào một sản phẩm tự làm (`DIY`) giải quyết cùng bài toán với dịch vụ `DFY`. Chẳng hạn, với những khách từ chối gói huấn luyện thể hình, tôi mời họ tham dự buổi định hướng _miễn phí_. Khoảng một nửa số khách nhận lời có mặt, và gần như toàn bộ số đó đều mua thực phẩm bổ sung ngay cuối buổi. Doanh thu rơi thẳng vào túi từ những người vốn dĩ đã nói không — gần như tiền tươi cộng thêm mà chẳng tốn thêm mấy công sức.
 
-<u>Downsell sản phẩm từ Làm Trọn Gói xuống Tự Làm:</u> 
+**Đưa Chính Cam Kết (`Guarantee`) Vào Kịch Bản `Feature Downsell`.** Nếu `Offer` của bạn đang có sẵn cam kết hoàn tiền hoặc cam kết kết quả, hãy biến thao tác gỡ bỏ cam kết đó thành một bước trong quy trình `Feature Downsell`. Ai cũng chuộng cảm giác an toàn; việc rút cam kết đi sẽ khiến hàng loạt khách hàng chợt bừng tỉnh về giá trị của nó và lật kèo từ “không” quay lại “có”.
 
-- <u>Bác sĩ nắn chỉnh xương khớp (Chiropractor):</u> _Thay vì các buổi nắn chỉnh trực tiếp, hay là chúng ta bắt đầu bằng một số dụng cụ để bạn có thể tự làm tại nhà?_ Sau đó, bạn có thể bán các dụng cụ mát-xa tại nhà, ống lăn bọt biển (foam rollers), thảm tập, v.v. 
+**`Feature Downsell` Cho Chính Khách Hàng Hiện Tại.** Những khách hàng khai thác hết mọi tính năng họ trả tiền luôn gắn bó lâu hơn hẳn nhóm đóng tiền mà bỏ không. Vì vậy, hễ thấy khách hàng nào lâu không đụng tới một tính năng, hãy chủ động đề xuất hạ giá gói — để họ chỉ trả tiền cho những gì thực sự dùng. Một là họ sẽ bảo muốn giữ lại và tích cực xài tính năng đó trở lại; hai là họ cực kỳ hài lòng vì bạn chủ động trao cho họ _món hời công bằng hơn_. Tốn chút công chăm sóc, nhưng ăn đứt cảnh họ hủy gói rời bỏ (`Churn`). _Sự thật thú vị:_ Nhóm khách hàng được chúng tôi chủ động `downsell` xuống gói thấp hơn _may đo riêng cho nhu cầu thực của họ_ lại là tệp có giá trị vòng đời (`LTV`) cao thứ nhì trong toàn bộ tập khách hàng của tôi! Khi người ta cầm trong tay sản phẩm mình thích ở mức giá mình thấy công bằng, họ cứ thế trả tiền mãi.
 
-- <u>Thợ sơn nhà (Painter):</u> _Nếu bạn không đủ tiền thuê tôi sơn nhà trọn gói, sao tôi không cung cấp sơn cho bạn và cho bạn thuê máy phun sơn tính cước theo ngày nhỉ?_ 
+**Đổi Giảm Giá Lấy Đánh Giá, Chứng Thực Và Lời Giới Thiệu (`Reviews`, `Testimonials`, `Referrals`).** Hàng đổi hàng là phương thức giao thương cổ xưa nhất nhân loại — hòn đá sắc của tôi đổi lấy tấm da thỏ của bạn. Và tôi cực mê trao đổi kiểu này. Khi vấp phải phản đối về giá, đôi lúc tôi giảm giá để đổi lấy hoạt động quảng bá từ khách. Ví dụ: _“Tôi sẽ bớt ngay $100 nếu bạn cam kết đủ 4 việc: 1) Viết đánh giá cho tôi trên tất cả các trang review; 2) Quay một video chứng thực kết quả (`testimonial`); 3) Đăng bài công khai trên mạng xã hội ở đầu kỳ, giữa kỳ và cuối chương trình để cập nhật tiến trình thay đổi của bạn; 4) Giới thiệu cho tôi hai người bạn mà bạn muốn rủ đi tập cùng. Chốt nhé?”_ Với tôi, giá trị truyền thông kia lời gấp bội tờ $100. Còn với khách, bỏ vài phút đăng bài lại nhẹ nhàng hơn nhiều so với tờ $100 tiền mặt. Đôi bên cùng thắng!
 
-- <u>Alex Hormozi:</u> _Thay vì tôi và đội ngũ mua lại công ty của bạn và trực tiếp vực dậy doanh nghiệp của bạn, sao bạn không đến tham gia một buổi workshop nhỉ?_ (*Hắng giọng* Hãy truy cập acquisition.com).
+### **Tóm Tắt Ý Chính**
 
-### **Lưu ý quan trọng**
+- `Feature Downsells` hạ giá bán bằng cách rút bớt thành phần trong `Offer`.
+- Công thức cốt lõi: lấy bớt một thứ ra, hạ giá xuống, rồi hỏi _“còn mức này thì sao?”_
+- Các hướng `Feature Downsell` điển hình gồm: giảm số lượng, hạ cấp chất lượng, đổi sang phương án thay thế rẻ hơn, hoặc cắt bỏ hẳn tính năng.
+- Khách hàng thường chỉ thấm thía giá trị của tính năng bị cắt _sau khi thấy khoản chênh lệch giá_ — nhờ đó đẩy nhiều người quay lại chốt gói giá cao ban đầu.
+- Cắt thứ họ ghét + giảm giá sâu → nhiều người chốt gói `downsell`.
+- Cắt thứ họ mê + giảm giá ít → nhiều người quay về chốt `Offer` gốc.
+- Cú `downsell` đầu tiên nhắm tới việc kéo họ _cân nhắc lại `Offer` gốc_. Các cú `downsell` kế tiếp nhắm tới việc tìm ra _gói hời nhất phù hợp với túi tiền của họ_.
+- Nếu khách từ chối liên tiếp nhiều nấc `downsell`, hãy đo lại thang điểm khao khát (1–10) trước khi chào tiếp.
+- Nếu khách đã ưng tổ hợp tính năng nhưng vẫn kẹt ở tổng giá, hãy chuyển sang `Payment Plan Downsell` — cực kỳ sắc bén.
+- Chủ động `Feature Downsell` cho khách hàng hiện tại _trước khi_ họ nảy sinh ý định hủy dịch vụ.
+- Bạn luôn có thể đổi khoản ưu đãi giá lấy cam kết viết đánh giá, quay `testimonial` và giới thiệu bạn bè quảng bá cho doanh nghiệp.
 
-**Hãy nhớ: Tuyệt đối không bao giờ thương lượng về giá.** Những kẻ đòi trả ít tiền hơn cho cùng một sản phẩm/dịch vụ chính là "những kẻ khủng bố kinh doanh". Tôi không đàm phán với khủng bố. Nếu họ muốn trả ít hơn ở hiện tại—hãy đề xuất phương án trả góp (payment plan). Nếu họ muốn tổng chi phí rẻ hơn—hãy dùng chiến thuật hạ cấp tính năng (Feature Downsell). Tuyệt đối không để ai được trả ít đi *chỉ vì họ thích thế*. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Chuyên Sâu Về `Feature Downsell` [Không Cần Điền Thông Tin]**
 
-**Giữ vững vị thế của một người dẫn đường tận tâm.** Hãy nhớ, Feature Downsell nghĩa là cố gắng tìm ra *món hời tốt nhất dành riêng cho họ*. Điều này biến cuộc trò chuyện thành sự hợp tác thay vì đối đầu. Nếu bạn tỏ ra ép buộc, khách hàng sẽ nhanh chóng kiệt quệ sự kiên nhẫn. Còn nếu giữ vững vai trò người dẫn đường tận tâm, bạn có thể hạ cấp gói dịch vụ bao nhiêu lần tùy ý mà không làm khách hàng mệt mỏi.
+Nắm vững nghệ thuật bóc tách tính năng trong sản phẩm và dịch vụ sẽ trao cho bạn lợi thế cạnh tranh khổng lồ — giúp gói hàng vừa siêu lợi nhuận _vừa_ giữ trọn sức hút trong mắt người mua. Đây là một trong những chủ đề tâm đắc nhất của tôi, nên tôi đã quay riêng một bài đào tạo bổ sung gửi tặng bạn. Như thường lệ, bạn có thể xem ngay tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để truy cập tức thì.
 
-**Tinh chỉnh quy trình Feature Downsell của bạn.** Nhiệm vụ của chúng ta là làm sao để sản phẩm đạt mức giá trị so với chi phí cao nhất *trong mắt khách hàng*. Nhưng ở giai đoạn đầu, bạn sẽ chưa hiểu rõ sở thích của họ. Vì vậy, khi giải quyết cùng một vấn đề cho cùng một tệp khách hàng, bạn sẽ dần học được đâu là thứ họ trân trọng nhất. Một khi đã nắm được điều đó, bạn có thể chuẩn hóa quy trình Feature Downsell của mình. Feature Downsell sẽ chốt sale tốt hơn rất nhiều khi bạn biết trước nên kết hợp những tính năng nào để chào hàng.
+![Mã QR video đào tạo miễn phí Feature Downsell](../../assets/images/100m-money-models/04-03-qr-139.png)
 
-**Cách tôi chuẩn hóa quy trình Downsell.** Đầu tiên, tôi cắt bớt một thứ có giá trị và giảm giá *một chút*. Tôi làm điều này để họ cân nhắc lại offer/mức giá ban đầu. Nếu cách đó thất bại, tôi tiếp tục cắt giảm tính năng và hạ giá cho đến khi họ chịu mua. Tôi thà để mọi người nhận được *một phần gì đó* còn hơn là tay trắng ra về.
+### **Kết Luận Phần `Downsell Offers`**
 
-**Đặt tên cho các tổ hợp tính năng của bạn.** Hãy đặt tên cho gói đắt nhất theo một mốc thành tựu hoặc vị thế mà khách hàng khao khát, chẳng hạn như “Gói Cá Voi” (The Whale Package), “Gói Lột Xác Toàn Diện” (The Total Transformation), “Gói Dân Chơi” (High Roller), v.v. 
+_Ai rồi cũng mua một thứ gì đó._
 
-Hãy nhìn các hãng hàng không. Hãy tạo ra phiên bản Thương gia (First Class) → Phổ thông đặc biệt (Business Class) → Phổ thông (Economy) của riêng bạn.
+![Biểu tượng mũi tên đô la đi xuống kết luận Phần Downsell Offers](../../assets/images/100m-money-models/04-03-02.png)
 
-**Tôi đặt tên cho gói rẻ nhất của mình là “Gói Tối Thiểu” (The Minimum).** Tôi thích cái tên này vì nó ngụ ý rằng họ phải nhận được *ít nhất* là mức đó. Nếu ai đó từ chối tất cả các gói khác, tôi chỉ đơn giản nói: *"Vậy không thể thấp hơn gói Tối Thiểu được nữa phải không?"* để khiến họ nói "không" thành "có" (giống như chiến thuật Classic Upsell).
+`Downsells` trao cho bạn thêm những cơ hội quý giá để giữ khách ở lại bằng cách xoay chuyển tiếng _“không”_ thành tiếng _“có”_. Xét cho cùng, bí quyết không nằm ở việc chế ra cả trăm sản phẩm khác nhau với cùng một cách chào bán, mà nằm ở việc _thiết kế cả trăm `Offer` linh hoạt cho cùng một sản phẩm cốt lõi_. Nhưng dù biến hóa thế nào đi nữa, nguyên tắc bất di bất dịch vẫn là: _không bao giờ bán đúng thứ y hệt với giá rẻ hơn_. Chúng ta chỉ liên tục điều chỉnh cấu trúc `Offer` cho đến khi chạm đúng _món hời tối ưu nhất dành riêng cho người khách trước mặt_. Dòng tiền mặt thu thêm từ những thương vụ tưởng chừng đã tuột tay ấy sẽ làm bùng nổ lợi nhuận 30 ngày đầu và đưa doanh nghiệp bạn bứt phá vượt xa mọi mục tiêu.
 
-**Kiểm tra độ “nóng” sau hai lần Downsell (Giống như với phương án trả góp).** Nếu bạn đổi ý liên tục hai lần mà họ vẫn từ chối, hãy kiểm tra xem họ có thực sự muốn sản phẩm đó hay không. Tôi thường nói đại loại như: _“Hiểu rồi. Nhanh một chút nhé, tôi chỉ muốn chắc chắn thôi. Theo thang điểm từ 1 đến 10, bạn khao khát món này đến mức nào?”_ 
+Vậy là đến đây, chúng ta đã dùng `Attraction Offers` để kéo khách hàng _mua lần đầu tiên_. Chúng ta đã dùng `Upsells` để dẫn dắt họ mua thêm giải pháp kế tiếp. Và giờ tôi vừa trao trọn cho bạn ba quy trình `Downsell` uy lực nhất _phòng khi họ nói lời từ chối_: `Payment Plan Downsells`, `Trial With Penalty`, và `Feature Downsells`.
 
-**Nếu họ nói từ 8 trở lên, hãy chuyển sang Downsell bằng phương án trả góp (payment plan).** _“Tuyệt vời. Đừng lo. Chúng ta sẽ tìm cách biến nó thành hiện thực cho bạn.”_ Nếu họ nói từ 7 trở xuống, hãy hỏi: _“Điểm 10 thì trông sẽ thế nào nhỉ?”_, sau đó tái cấu trúc các tính năng để đáp ứng mức "điểm 10" đó của họ. Lưu ý: Điều này có nghĩa là bạn có thể linh hoạt chuyển đổi qua lại giữa phương án trả góp và Feature Downsell. Khi kết hợp cả hai, bạn sẽ trở thành một đối tượng cực kỳ khó bị từ chối.
-
-**Sau mỗi lần Downsell, hãy hỏi “Chốt nhé?” (Deal?) hoặc “Hợp lý chứ?” (Fair Enough?).** Cách này mang lại hiệu quả *kinh ngạc*. Rất ít khách hàng thấy bạn thay đổi offer vì họ rồi lại thốt lên rằng “Không, thế vẫn chưa công bằng”. Hãy nghe cách tôi trình bày Feature Downsell trong Tập 202 của podcast *The Game*, với chủ đề “Cách chốt mọi khách hàng: Downsell như mộtpro”.
-
-**Các buổi định hướng miễn phí giúp thúc đẩy Feature Downsell dạng Tự làm (Do-It-Yourself).** Khi ai đó đã từ chối mọi dịch vụ Trọn gói (Done For You - DFY), tôi sẽ hỏi: _“Dù chúng ta không làm việc cùng nhau về vấn đề X, tôi vẫn muốn giúp bạn. Hay là thế này, ngày mai bạn cứ ghé tham gia một buổi định hướng miễn phí về X nhé?”_ Vào cuối buổi định hướng, tôi sẽ chào bán một sản phẩm tự làm (DIY) giúp giải quyết chính xác vấn đề đó. Ví dụ, tôi từng tặng một buổi định hướng *miễn phí* cho những ai từ chối gói dịch vụ thể hình của mình. Trong số những người đến tham gia (khoảng một nửa), hầu như tất cả họ đều mua thực phẩm bổ sung. Nó mang lại cho tôi nguồn tiền từ những kẻ lẽ ra đã từ chối. Tiền tươi thóc thật mà chẳng tốn thêm mấy công sức.
-
-**Feature Downsell các chính sách bảo hành (Guarantees) của bạn.** Nếu bạn đã có sẵn chính sách bảo hành, hãy biến việc gỡ bỏ nó thành một phần trong quy trình Feature Downsell. Mọi người đều coi trọng sự an toàn, vì vậy việc loại bỏ bảo hành sẽ khiến nhiều người nhận ra giá trị thực sự của nó. Điều này thường xoay chuyển một lời từ chối ban đầu thành một cái gật đầu đồng ý.
-
-**Feature Downsell với <u>Khách hàng hiện tại.</u>** Những khách hàng sử dụng mọi tính năng mà họ đã trả tiền sẽ duy trì việc thanh toán lâu hơn những người khác. Vì vậy, một khi bạn thấy khách hàng nào đó không sử dụng một tính năng nào đó, hãy đề xuất một mức giá thấp hơn—chỉ trả tiền cho những tính năng họ thực sự dùng. Họ sẽ hoặc là nói rằng họ muốn giữ lại tính năng đó và bắt đầu dùng nó—hoặc là cảm thấy vui vì bạn đã cho họ một *món hời tốt hơn*. Việc này đòi hỏi chút công sức, nhưng vẫn tốt chán so với việc họ hủy gói. <u>Thú vị là:</u> Những khách hàng được chúng tôi downsell xuống một gói thấp hơn *dành riêng cho họ* lại sở hữu giá trị vòng đời cao thứ hai trong số tất cả khách hàng của tôi. Khi mọi người có trong tay sản phẩm họ thích với mức giá mà họ cho là công bằng, họ sẽ tiếp tục trả tiền.
-
-**Đổi chác bằng Review, Testimonial (Lời chứng thực) và Giới thiệu (Referrals).** Trao đổi hiện vật/dịch vụ là hình thức giao thương cổ xưa nhất. Hòn đá sắc bén của tôi đổi lấy tấm da thỏ của bạn. Và tôi cực kỳ thích kiểu trao đổi này. Nếu gặp phải sự phản đối về giá, đôi khi tôi sẽ đề nghị giảm giá đổi lại việc quảng cáo giúp tôi. Ví dụ: _“Tôi sẽ trừ thẳng 100 đô vào giá nếu bạn: 1) Để lại đánh giá trên mọi nền tảng review 2) Quay một video testimonial 3) Đăng bài công khai lên mạng xã hội vào lúc bắt đầu, giữa chừng và khi kết thúc chương trình để khoe tiến độ của bạn 4) Giới thiệu cho tôi hai người bạn mà bạn muốn cùng tham gia việc này. Chốt nhé?”_ Với tôi, giá trị của việc quảng cáo đáng giá hơn khoản giảm giá 100 đô. Với họ, 100 đô ít giá trị hơn việc phải làm mấy thứ quảng cáo kia. Cả hai cùng thắng (Win-win).
-
----
-
-### **Tóm tắt cốt lõi**
-
-- Feature Downsell giúp giảm giá bằng cách cắt bớt các thành phần.
-
-- Bạn lấy đi một thứ, hạ giá xuống, và hỏi “thế này thì sao?”.
-
-- Các hình thức Feature Downsell điển hình gồm: giảm số lượng, giảm chất lượng, thay thế bằng lựa chọn rẻ hơn, hoặc xóa bỏ hẳn tính năng.
-
-- Mọi người có xu hướng nhìn ra giá trị của thứ bạn vừa cắt bỏ *sau khi họ nhìn thấy sự chênh lệch về giá*. Điều này có thể thuyết phục nhiều người quay sang chọn gói đắt tiền hơn.
-
-- Nếu bạn cắt bỏ những thứ họ ghét và giảm giá thật sâu, sẽ có nhiều người đồng ý mua gói downsell.
-
-- Nếu bạn cắt bỏ những thứ họ thích và chỉ giảm giá một chút, nhiều người sẽ chọn lại gói ban đầu.
-
-- Lần downsell đầu tiên giúp họ *cân nhắc lại offer ban đầu của tôi*. Những lần downsell tiếp theo giúp họ tìm ra *món hời tối ưu nhất cho riêng mình*.
-
-- Nếu khách hàng tiềm năng từ chối nhiều lần downsell liên tiếp, hãy kiểm tra xem họ có thực sự muốn sản phẩm đó hay không trước khi tiếp tục.
-
-- Nếu khách hàng thích tổ hợp tính năng nhưng vẫn chê đắt, hãy chuyển sang phương án downsell bằng trả góp. Cực kỳ hiệu quả.
-
-- Hãy Feature Downsell với khách hàng hiện tại *trước khi* họ kịp hủy dịch vụ.
-
-- Bạn có thể giảm giá cho khách hàng để đổi lấy việc họ quảng bá cho doanh nghiệp của bạn.
-
----
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Feature Downsell [Không cần đăng ký]**
-
-Thấu hiểu các tính năng bên trong dịch vụ và sản phẩm sẽ mang lại cho bạn lợi thế khổng lồ. Nó giúp bạn tối ưu hóa lợi nhuận *trong khi* vẫn giữ được sức hút đối với khách hàng. Đây là một trong những chủ đề yêu thích nhất của tôi và tôi đã làm riêng cho bạn một bài đào tạo chuyên sâu về nó. Bạn có thể xem ngay tại acquisition.com/training/money như thường lệ. Tôi đã đính kèm mã QR để bạn truy cập nhanh chóng và dễ dàng.
-
-### **Lời kết về Downsell Offers** 
-
-_Ai rồi cũng phải mua một thứ gì đó._ 
-
-Downsells mang đến cho bạn cơ hội thứ hai để chốt khách bằng cách biến lời từ chối thành những cái gật đầu đồng ý. Vì vậy, vấn đề không nằm ở việc có hàng trăm sản phẩm khác nhau với cùng một offer, mà là việc <u>có hàng trăm offer khác nhau cho cùng một sản phẩm. Nhưng dù thế nào đi nữa, offer đó</u> _chắc chắn không phải là bán đồ rẻ hơn với chất lượng kém hơn._ Chúng ta chỉ đơn giản là tinh chỉnh offer cho đến khi nó trở thành _món hời tuyệt đối dành riêng cho họ_ . Khoản doanh thu dôi dư này sẽ làm bùng nổ lợi nhuận 30 ngày của bạn và phóng xe băng băng vượt qua mọi mục tiêu. 
-
-Tóm lại, chúng ta đã dùng Attraction Offers để khiến khách hàng _mua hàng lần đầu_. Chúng ta đã dùng Upsells để khiến họ mua món tiếp theo. Và giờ đây, tôi đã chia sẻ với bạn ba chiến lược Downsell mạnh mẽ nhất của mình _để phòng hờ trường hợp họ từ chối_: Trả góp định kỳ (Payment Plan Downsells), Dùng thử kèm điều kiện phạt (Trial With Penalty), và Cắt giảm tính năng (Feature Downsells). 
-
-Tiếp theo, chúng ta sẽ bước vào giai đoạn cuối cùng của mô hình kiếm tiền triệu đô *$100M Money Model* —đó chính là Continuity Offers (Offer duy trì): _bí quyết giữ chân khách hàng mua hàng mãi mãi._ 
-
+Tiếp theo, chúng ta sẽ bước vào mảnh ghép cuối cùng của một **`$100M Money Model`** (Mô hình Tiền tệ Trăm triệu đô) — **`Continuity Offers`** (Các `Offer` Doanh thu Định kỳ): _làm thế nào để khách hàng tiếp tục mua và gắn bó dài lâu._

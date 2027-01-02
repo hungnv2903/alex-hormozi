@@ -5,205 +5,187 @@ summary: Tổng quan 3 loại Continuity Offer và mô hình Quà tặng kèm đ
 group: 'Phần V: Continuity Offers (Ưu Đãi Định Kỳ)'
 ---
 
-# **PHẦN V: CONTINUITY OFFERS** 
+## **Phần V: `Continuity Offers` (Ưu Đãi Doanh Thu Định Kỳ)**
 
-_Bạn có thể cạo lông cừu suốt đời, nhưng chỉ lột da nó được đúng một lần. - John, một người thầy đời đầu_ 
+_Bạn có thể xén lông một con cừu suốt cả đời, nhưng chỉ lột da nó được đúng một lần. — John, một người thầy thuở đầu của tôi_
 
-Tôi đã gắn bó với mô hình continuity suốt cả sự nghiệp: từ thể hình cá nhân, phòng gym, nhượng quyền phòng gym, thực phẩm bổ sung, phần mềm, cho đến hiện tại là Acquisition.com… và rất nhiều thứ khác nữa. Khỏi phải nói, tôi là một fan cuồng của mô hình này. Lý do chính rất đơn giản: khi bạn làm đúng continuity, bạn sẽ thu hút được nhiều khách hàng hơn _và_ kiếm được nhiều tiền hơn từ họ. Continuity Offers _cung cấp giá trị liên tục mà khách hàng sẽ trả tiền định kỳ—cho đến khi họ hủy dịch vụ_ . Chúng giúp tối đa hóa lợi nhuận từ mọi khách hàng và trao cho bạn một thứ cuối cùng để chào bán. Sức mạnh của Continuity Offers nằm ở chỗ bạn chỉ bán một lần, nhưng tiền cứ thế chảy vào túi hết lần này đến lần khác. 
+![Sơ đồ lộ trình $100M Money Models — Bạn đang ở phần Continuity](../../assets/images/100m-money-models/05-01-01.png)
 
-Để tôi giải thích rõ hơn nhé. 
+Tôi là một tín đồ của mô hình doanh thu định kỳ (`Continuity`) suốt cả sự nghiệp: từ huấn luyện thể hình cá nhân, mở chuỗi phòng gym, cấp phép mô hình phòng gym (`Gym Launch`), thực phẩm bổ sung, phần mềm, cho đến hiện tại với Acquisition.com… và hàng loạt mảng khác. Khỏi cần nói cũng biết tôi mê mô hình này đến nhường nào. Lý do cốt lõi: khi làm `Continuity` đúng cách, bạn vừa thu hút được nhiều khách hàng hơn _vừa_ kiếm được nhiều tiền hơn từ mỗi người. **`Continuity Offers`** _cung cấp giá trị liên tục mà khách hàng trả phí định kỳ — cho đến khi họ hủy dịch vụ_. Chúng khuếch đại lợi nhuận trên từng khách hàng và trao cho bạn thêm một mảnh ghép cuối cùng để chào bán. Cái hay tuyệt đối của `Continuity Offers` nằm ở chỗ: bạn chỉ chốt bán một lần, nhưng tiền cứ thế chảy về lặp đi lặp lại.
 
-Giả sử bạn chào bán một sản phẩm trị giá $1,000 cho 100 người và có 10 người mua—bạn đút túi $10,000 (10 x $1,000). 
+Để tôi làm một phép tính nhỏ.
 
-Giờ thì, giả sử bạn tiếp cận đúng 100 người đó nhưng thay vì bán gói $1,000… bạn đổi thành $50 mỗi tháng. Với mức giá 50 đô này, chúng ta có thể chốt được 40/100 người mua. 
+Giả sử bạn chào một gói giá $1,000 cho 100 người và 10 người mua — bạn thu về $10,000 (`10 × $1,000`).
 
-Và, nếu bạn giữ chân được những khách hàng đó trong suốt hai mươi tháng, _tổng số tiền bạn thu về từ mỗi khách hàng vẫn là $1,000._ Thay vì thu về $10,000 ngay lập tức và $0 về lâu dài, bạn sẽ nhận được $2,000 ngay hôm nay và $40,000 trong tương lai. 
+Giờ vẫn tiếp cận đúng 100 người đó, nhưng thay vì bán gói $1,000 một cục… bạn chuyển nó thành gói định kỳ $50/tháng. Ở ngưỡng $50 nhẹ nhàng này, ta dễ dàng chốt được 40 trên 100 người. Và nếu giữ chân được nhóm khách đó trong 20 tháng, _bạn vẫn thu về đủ $1,000 từ mỗi khách hàng._ Từ chỗ thu $10,000 hôm nay và $0 về sau, bạn chuyển sang thu $2,000 ngay hôm nay và **$40,000** theo thời gian!
 
-Một điểm cộng tuyệt vời nữa: ở ví dụ đầu tiên, nếu bạn chỉ bán được cho 10 khách hàng, bạn sẽ chỉ có vỏn vẹn 10 người để upsell về sau. Còn nếu bạn dùng Continuity Offer và chốt được 40 khách hàng, bạn sẽ có lượng khách hàng lớn gấp bốn lần để upsell sau này. Một sự khác biệt một trời một vực. 
+Chưa hết, còn một khoản lãi kép ẩn đằng sau: ở trường hợp đầu, bán được cho 10 khách nghĩa là về sau bạn chỉ có vỏn vẹn 10 người để `upsell` tiếp. Còn khi dùng `Continuity Offer` chốt được 40 khách, bạn có tệp khách hàng lớn **gấp bốn lần** để `upsell` các giải pháp khác về sau. Khác biệt một trời một vực.
 
-Ví dụ này cho thấy rõ ưu và nhược điểm của continuity. Bạn có thể thu hút nhiều khách hàng hơn so với việc bán một sản phẩm đắt đỏ, nhưng số tiền bạn kiếm được _ngay lúc này_ lại ít hơn _rất nhiều_. Điều đó khiến nó trở nên khó khăn nếu dùng làm Attraction Offer _<u>độc lập</u>_ <u>.</u> Ngay cả khi tiềm năng kiếm tiền trong tương lai có lớn đến đâu, các Continuity Attraction Offers vẫn sẽ khiến bạn thiếu hụt dòng tiền trầm trọng ở hiện tại. 
+Ví dụ trên phơi bày rõ cả mặt mạnh lẫn mặt yếu của `Continuity`: bạn kéo được lượng khách đông hơn hẳn so với các gói đắt tiền, nhưng dòng tiền mặt thu về _ngay lúc này_ lại mỏng hơn _rất nhiều_. Chính đặc điểm đó khiến `Continuity` rất khó đứng _độc lập một mình_ làm `Attraction Offer`. Dù tiềm năng sinh lời ngày mai có dồi dào đến mấy, dùng `Continuity` làm mồi thu hút đầu phễu một mình vẫn dễ đẩy bạn vào cảnh hụt hơi tiền mặt ngay hôm nay.
 
-Bằng cách đặt các Continuity Offers ở _bước cuối cùng_, chúng ta sẽ có được tất cả những gì tinh túy nhất. Chúng ta vừa có dòng tiền ngay lập tức từ Attraction Offers, Upsell Offers và Downsell Offers; lại vừa có một ít tiền tươi hôm nay cùng núi tiền trong tương lai từ Continuity Offers. 
+Ngược lại, khi đặt `Continuity Offers` ở _chặng cuối cùng_, chúng ta gom trọn tinh hoa của cả hai thế giới: vừa đút túi tiền tươi dồi dào ngay hôm nay từ `Attraction Offers`, `Upsell Offers` và `Downsell Offers`; vừa thu thêm một khoản nhỏ hôm nay kèm cả núi dòng tiền đều đặn trong tương lai từ `Continuity Offers`.
 
-Nói cho rõ ràng nhé—bạn có thể tung ra Continuity Offers ở bất cứ đâu và bằng bất cứ cách nào bạn muốn. Chúng có thể dùng để thu hút khách hàng mới, upsell và downsell khách hàng hiện tại, hoặc tái kích hoạt khách hàng cũ. 
+Nói rõ để bạn linh hoạt: bạn vẫn có thể triển khai `Continuity Offers` ở bất cứ vị trí nào và theo bất kỳ cách nào mình muốn — dùng để thu hút khách mới, `upsell` hay `downsell` khách hiện tại, hoặc kéo khách cũ quay trở lại đều được.
 
-Thêm nữa, chỉ có _một số_ mặt hàng mới phù hợp với Continuity Offer. Thật ngớ ngẩn nếu bắt ai đó trả tiền cho một workshop một ngày… mãi mãi. Nó chỉ hợp lý khi họ trả tiền cho đến khi hoàn vốn—và lúc đó nó biến thành một hình thức trả góp. Ngược lại, bạn chắc chắn sẽ sai lầm nếu bán một mức giá cố định (dù là giá cao) cho một dịch vụ được cung cấp mãi mãi. Nếu khách hàng nhận được giá trị đều đặn theo thời gian, họ cũng nên trả tiền đều đặn theo thời gian. 
+Ngoài ra, chỉ _một số_ sản phẩm/dịch vụ mới thực sự hợp với `Continuity Offer`. Bắt khách đóng tiền định kỳ… mãi mãi cho một buổi `workshop` gói gọn trong một ngày thì thật ngớ ngẩn — với sản phẩm kiểu đó, khách chỉ nên trả dần cho tới khi hết giá trị gói, tức là mô hình trả góp (`Payment Plan`). Ở chiều ngược lại, thu một mức giá trọn gói duy nhất (dù cao đến mấy) để cam kết phục vụ khách mãi mãi cũng thường là sai lầm chí mạng. Hễ khách hàng còn nhận được giá trị liên tục theo thời gian, việc họ thanh toán định kỳ theo thời gian là hoàn toàn hợp lẽ.
 
-### **Ba loại Continuity Offers** 
+### **Ba Loại `Continuity Offers`**
 
-Mọi offer đều phụ thuộc vào việc khiến khách hàng rút hầu bao mua hàng. Tuy nhiên, Continuity Offers đòi hỏi bạn phải khiến khách hàng tiếp tục mua hàng dài dài. Tôi đạt được cả hai mục tiêu này bằng cách kết hợp các gói quà tặng (bonuses), ưu đãi giảm giá (discounts) và phí (fees). 
+Mọi `Offer` đều sống nhờ khả năng khiến khách hàng mở ví mua lần đầu. Riêng `Continuity Offers` còn sống nhờ khả năng khiến khách hàng _tiếp tục trả tiền kỳ này qua kỳ khác_. Tôi giải quyết gọn cả hai vế đó bằng cách kết hợp quà tặng (`bonuses`), ưu đãi chiết khấu (`discounts`) và điều khoản phí (`fees`):
 
-Continuity: Bonus Offers (Ưu đãi quà tặng) 
+- **`Continuity Bonus Offers`** (Ưu đãi Quà tặng kèm Định kỳ)
+- **`Continuity Discount Offers`** (Ưu đãi Giảm giá Định kỳ)
+- **`Waived Fee Offer`** (Ưu đãi Miễn Phí Khởi tạo)
 
-- Continuity: Discount Offers (Ưu đãi giảm giá) 
-- Waived Fee Offer (Ưu đãi miễn phí) 
+Xong phần bức tranh tổng thể. Bạn không thể giữ chân khách hàng gắn bó lâu dài nếu họ còn chưa bước chân vào gói định kỳ… nên ta hãy bắt đầu ngay từ khâu kéo họ gia nhập!
 
-Giờ chúng ta đã nắm rõ phần nền tảng. Bạn không thể giữ chân khách hàng ở lại với mô hình continuity nếu họ còn chưa chịu bắt đầu… thế nên hãy bắt đầu từ vạch xuất phát trước đã. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Về `Continuity` Và `Continuity Offers`**
 
-**QUÀ TẶNG MIỄN PHÍ: Đào tạo về Continuity và Continuity Offers** Hầu như mọi doanh nghiệp tôi từng xây dựng đều được vận hành dựa trên mô hình continuity. Nó giống như một quả cầu tuyết càng lăn càng lớn. Tôi đã làm riêng cho bạn một video hướng dẫn chi tiết hơn về chủ đề này. Bạn có thể xem hoàn toàn miễn phí (không cần để lại email) tại acquisition.com/training/money. Hãy quét mã QR nhé. 
+Hầu như mọi doanh nghiệp tôi từng gây dựng đều có động cơ tăng trưởng từ doanh thu định kỳ (`Continuity`). Nó giống hệt một quả cầu tuyết càng lăn càng phình đại. Tôi đã quay sẵn một video hệ thống hóa sâu hơn chủ đề này dành tặng bạn — xem hoàn toàn miễn phí (không cần để lại email) tại **acquisition.com/training/money** hoặc quét mã QR dưới đây.
 
-### **Continuity Bonus Offers** 
+![Mã QR video đào tạo miễn phí Continuity Offers](../../assets/images/100m-money-models/05-01-qr-143.png)
 
-_Nếu bạn thích món này, bạn sẽ phát cuồng vì món tiếp theo tôi sắp giới thiệu đấy…_ 
+***
 
-_Mùa thu năm 2019. Thời điểm tôi nhận ra rằng các gói quà tặng (bonuses) giúp lôi kéo nhiều người tham gia chương trình continuity hơn…_ 
+### **Ưu Đãi Quà Tặng Kèm Định Kỳ (`Continuity Bonus Offers`)**
 
-Tôi từng dạy các chủ phòng gym cách bán thử thách sáu tuần (six-week challenges) và họ đã kiếm được bộn tiền. Nhưng một số người trong số họ lại kém khoản chuyển đổi khách hàng sang gói continuity sau khi kết thúc thử thách. Rồi bỗng nhiên… tôi thấy một phòng gym trước đây từng chật vật nay lại khoe những con số vượt trội _vung trời_ so với những cơ sở top đầu của chúng tôi. 
+_Nếu bạn đã thích món này, bạn sẽ phát mê thứ tôi sắp tặng tiếp theo…_
 
-Tự nhiên thấy tò mò, tôi liền vào cuộc điều tra… 
+![Hình vẽ tay minh họa Continuity Bonus Offers: Mua lẻ $600 hoặc nhận miễn phí khi đăng ký hội viên $200/tháng](../../assets/images/100m-money-models/05-01-02.png)
 
-“Này anh bạn—số liệu của cậu khủng thật đấy. Bí quyết nào giúp cậu chốt được nhiều hội viên thế?” Tôi hỏi. 
+_Mùa thu năm 2019 — Thời điểm tôi phát hiện ra quà tặng (`bonuses`) kéo lượng người gia nhập gói định kỳ tăng vọt như thế nào…_
 
-“Thực ra tôi có làm mấy cái thử thách sáu tuần nữa đâu,” cậu ta đáp. 
+Hồi đó tôi dạy các chủ phòng gym bán chương trình thử thách 6 tuần (`six-week challenges`) và họ kiếm tiền như hái. Tuy nhiên, một số chủ phòng tập lại làm chưa khéo khâu chuyển đổi học viên sang thẻ hội viên định kỳ sau khi kết thúc 6 tuần. Rồi đùng một cái… tôi thấy một phòng gym trước giờ vốn lẹt đẹt bỗng báo cáo bảng số liệu _vượt xa_ cả những cơ sở xuất sắc nhất hệ thống.
 
-“Khoan đã. Ý cậu là sao? Cậu vẫn đang chạy marketing cho thử thách sáu tuần cơ mà, đúng không?” 
+Tất nhiên tôi lập tức gọi điện điều tra…
 
-“Đúng thế. Nhưng khi họ bước chân đến đây, tôi mời họ một thứ khác cơ.” 
+“Ông bạn — số liệu bên ông điên rồ thật sự. Làm cách nào ông chuyển đổi được lắm hội viên đến thế?” tôi hỏi.
 
-“Được rồi… giải thích cho tôi nghe xem nào.” 
+“Thực ra tôi đâu còn chạy thử thách 6 tuần theo kiểu cũ nữa,” anh ta đáp.
 
-“Thì chúng tôi vẫn dẫn dắt theo kịch bản tư vấn thông thường. Báo giá. Bla bla các thứ. Ngay khi họ bày tỏ sự hứng thú, chúng tôi hỏi họ có muốn tham gia miễn phí không. Dĩ nhiên là họ gật đầu cái rụp. Sau đó, tôi nói với họ rằng nếu họ đăng ký làm hội viên chính thức, 
+“Khoan. Ý ông là sao? Ông vẫn đang chạy quảng cáo thu khách bằng chương trình thử thách 6 tuần cơ mà?”
 
-chúng tôi sẽ miễn phí hoàn toàn, và họ cực kỳ thích điều đó. Thêm vào đó, nếu trở thành hội viên, _họ còn nhận được_ những quyền lợi đặc quyền chỉ dành riêng cho hội viên. Hội viên sẽ được chọn khung giờ tập đẹp hơn, dùng phòng tắm nắng (tanning booth), tham gia các sự kiện VIP và tỉ thứ cực ngầu khác. Tỷ lệ chuyển đổi cứ gọi là đỉnh chóp. Cuối cùng, chúng tôi upsell thêm một gói hội viên trả trước có chiết khấu.” 
+“Đúng. Nhưng khi khách bước chân vào phòng tập, tôi chào họ một phương án khác.”
 
-“Mọi chuyện diễn ra thế nào?” Tôi hỏi. 
+“Ok… kể rõ tôi nghe xem nào.”
 
-_<u>thậm chí còn đỉnh hơn</u>_ “À, với bất kỳ ai đồng ý tham gia, chúng tôi sẽ bồi ngay câu: ‘ _muốn tiết kiệm tiền không?’_ Họ chồm người lên lắng nghe. Thế là chúng tôi tung ra ưu đãi giảm giá khi trả trước kèm theo các quà tặng độc quyền cho gói hội viên sáu tháng.” 
+“Bên tôi vẫn tư vấn theo đúng kịch bản chuẩn, vẫn báo giá chương trình thử thách như bình thường. Nhưng ngay khoảnh khắc khách gật đầu tỏ ý muốn tham gia, chúng tôi hỏi luôn: _‘Bạn có muốn được tặng miễn phí toàn bộ chương trình này không?’_ Tất nhiên ai chẳng đáp có. Lúc đó tôi mới mở bài: nếu họ đăng ký làm hội viên định kỳ ngay hôm nay, bên tôi tặng miễn phí luôn khóa thử thách 6 tuần đó — khách mê tít. Chưa dừng lại ở đó, khi trở thành hội viên, _họ còn được mở khóa_ hàng loạt đặc quyền chỉ dành riêng cho hội viên: ưu tiên chọn khung giờ tập đẹp, dùng buồng nhuộm da (`tanning booth`), vé dự sự kiện VIP và đủ thứ hay ho khác. Tỷ lệ chốt cao khủng khiếp. Cuối cùng, bọn tôi `upsell` thêm gói đóng trước dài hạn có chiết khấu.”
 
-“Nghe bén thật đấy. Còn ai mặn mà với offer thử thách ban đầu nữa không?” 
+“Bước `upsell` đó diễn ra thế nào?” tôi hỏi tiếp.
 
-“Vẫn có vài người chứ. Ai lại đi chê tiền tươi rói trả ngay lúc đầu bao giờ.” 
+“Ngay khi ai vừa đồng ý làm hội viên, bọn tôi bồi liền một câu: _‘Bạn có muốn tiết kiệm thêm một khoản nữa không?’_ Khách lập tức nghiêng người lắng nghe. Thế là chúng tôi chào ưu đãi chiết khấu kèm quà tặng đặc biệt nếu họ thanh toán trước 6 tháng hội viên.”
 
-“Tôi thích cách này rồi đấy. Cậu có thể bóc tách vài con số cụ thể cho tôi nghe được không?” 
+“Đỉnh thật. Thế giờ còn ai mua gói thử thách 6 tuần lẻ ban đầu nữa không?”
 
-“Trước đây, cứ 100 người thì chúng tôi chốt được 34 người đăng ký thử thách. Rồi vài tuần sau, chúng tôi chuyển đổi được một nửa trong số đó (tức _17 người_) ở lại. Giờ đây, chúng tôi chỉ chốt được khoảng 15 người đăng ký thử thách ban đầu, nhưng lại có tới _40 người_ nhảy thẳng vào gói continuity. Và trong số 40 người đó, có khoảng 8 người chốt luôn gói upsell trả trước sáu tháng.” 
+“Vẫn có một số người chọn chứ. Tiền mặt trả trước một cục mà, sao phải chê.”
 
-“Ý cậu là… cậu đã _gấp ba_ doanh số bán thẻ hội viên… _vẫn_ hốt được tiền mặt ngay từ các thử thách… _và_ còn gom thêm đống tiền mặt trả trước từ các gói hội viên dài hạn nữa á??” 
+“Quá hay. Ông bóc tách cụ thể mấy con số trước – sau cho tôi xem với?”
 
-Cậu ta cười toe toét đến tận mang tai. Và hoàn toàn có lý do để làm vậy. Nước đi tinh chỉnh nhỏ xíu của cậu ta quả là một thiên tài.
+“Trước đây, cứ 100 người tới tư vấn thì bọn tôi chốt được 34 người mua thử thách 6 tuần. Vài tuần sau kết thúc khóa, chuyển đổi được một nửa (_17 người_) ở lại đóng phí hội viên. Còn bây giờ, chỉ khoảng 15 người mua lẻ gói thử thách, nhưng có tới _40 người_ vào thẳng gói hội viên định kỳ ngay từ đầu! Và trong 40 người đó, khoảng 8 người chốt tiếp gói `upsell` trả trước 6 tháng.”
 
-### **Mô tả**
+“Để tôi tóm lại xem có chuẩn không nhé… ông _tăng gấp ba_ doanh số hội viên định kỳ… _vẫn_ thu tiền tươi từ nhóm mua thử thách lẻ… _lại còn_ chồng thêm một cục tiền mặt trả trước từ gói 6 tháng nữa??”
 
-Với **Continuity Bonus** (Thưởng duy trì), bạn tặng khách hàng một món hời cực khủng _nếu_ họ đăng ký ngay hôm nay. Thông thường, giá trị của món quà này còn lớn hơn cả khoản phí duy trì của tháng đầu tiên. Đơn giản vậy thôi!
+Anh chàng gần như không kìm nổi nụ cười ngoác tới mang tai. Mà tự hào cũng xứng đáng thôi — một cú tinh chỉnh nhỏ xíu nhưng đúng chất thiên tài.
 
-_Quà tặng (Bonus)—gia tăng giá trị._ Đối với sản phẩm vật lý, bạn có thể tặng kèm nhiều món nhỏ hoặc một sản phẩm lớn có tính chất bổ trợ cho gói thuê bao. Đối với dịch vụ, bạn có thể tặng một chương trình đào tạo chuyên biệt, quy trình onboarding (hướng dẫn nhập môn), chi phí thiết lập (setup), hoặc một tính năng độc quyền giúp gia tăng giá trị.
+### **Mô Tả**
 
-_Giảm giá (Discount)—cắt giảm chi phí._ Hãy nhớ rằng, bất cứ thứ gì bạn tặng miễn phí, bạn cũng có thể quy đổi thành hình thức giảm giá. Cả quà tặng lẫn giảm giá đều tác động mạnh mẽ đến tâm lý ra quyết định. Vì vậy, chúng ta muốn áp dụng _cả hai_ để tận dụng tối đa lợi ích từ cả hai phương pháp này.
+Với **`Continuity Bonus Offers`**, bạn tặng khách hàng một món quà cực kỳ giá trị _nếu_ họ đăng ký gói định kỳ ngay hôm nay. Thông thường, bản thân món quà tặng kèm có giá trị cảm nhận lớn hơn cả kỳ thanh toán định kỳ đầu tiên. Toàn bộ bí quyết chỉ gói gọn có vậy.
 
-Khi thiết kế **Continuity Offer** (Ưu đãi duy trì), tỷ lệ chốt đơn sẽ cao hơn đáng kể nếu tôi kết hợp việc gia tăng "lợi ích" (tặng Bonus) và cắt giảm "rào cản" (giảm giá). Và tất nhiên, mọi thứ sẽ càng hiệu quả hơn nữa nếu cho thêm một chút gia vị cấp bách _—_ yêu cầu họ phải tham gia ngay _ngay bây giờ_. Ngoài ra, bạn có thể bán món quà tặng đó như một sản phẩm độc lập, hoặc _chỉ_ mở khóa nó khi họ đăng ký gói **Continuity** của bạn. Phương án nào cũng khả thi cả.
+- **Quà tặng (`Bonus`) — cộng thêm giá trị:** Với sản phẩm vật lý, bạn có thể tặng nhiều món phụ kiện nhỏ hoặc một sản phẩm lớn bổ trợ trực tiếp cho gói đặt mua định kỳ. Với dịch vụ, bạn tặng một lộ trình chuyên biệt, buổi thiết lập & định hướng đầu vào (`Onboarding`), công cài đặt hệ thống, hoặc mở khóa một tính năng giá trị cao.
+- **Giảm giá (`Discount`) — gọt bớt chi phí:** Hãy nhớ, bất cứ thứ gì bạn tặng miễn phí đều có thể trình bày dưới góc độ ưu đãi giảm giá và ngược lại. Cả đồ miễn phí lẫn mức giảm giá đều tác động mạnh lên tâm lý ra quyết định, nên ta kết hợp _cả hai_ để hưởng trọn sức mạnh kép.
 
-Bản thân các **Continuity Offer** thường mang lại ít tiền mặt ngay lập tức, điều này khiến việc kiếm khách hàng có lãi trở nên khó khăn hơn. Nhưng theo cách tôi áp dụng, chúng ta vẫn có thể đạt được mục tiêu lợi nhuận trong 30 ngày. Bí quyết là đây: Đầu tiên, tôi tung ra tất cả các ưu đãi cốt lõi thu về dòng tiền lớn như **Attraction**, **Upsell**, và **Downsell**. Sau đó, **Continuity Offer** sẽ thu về một khoản tiền nhỏ từ phí tháng đầu tiên. Tiếp theo, tôi đề xuất những khách hàng đã mua 1 tháng được hưởng mức giá ưu đãi nếu họ trả trước cho nhiều tháng tiếp theo. Bước này giúp tối đa hóa lợi nhuận 30 ngày, mang lại cho tôi thêm nguồn lực để chạy **Paid Ads** (Quảng cáo trả phí), _đồng thời_ tích lũy dòng doanh thu định kỳ (**recurring revenue**). Không tệ chút nào đúng không?
+Khi chào `Continuity Offers`, lượng khách chịu _bắt đầu gia nhập_ luôn tăng mạnh hễ tôi bồi thêm nhiều thứ đáng thèm muốn (`bonuses`) và gỡ bớt rào cản chi phí (`discounts`). Tất nhiên, công thức này càng bốc hơn khi thêm chút tính cấp bách (`Urgency`) — chỉ áp dụng nếu họ tham gia _ngay lúc này_. Ngoài ra, bạn có thể cho phép mua lẻ món quà đó như một gói độc lập, hoặc quy định _chỉ_ ai đăng ký gói định kỳ mới được nhận. Cả hai hướng đều chạy tốt.
 
-**Lưu ý từ Tác giả:** Chưa có một mô hình kinh doanh **continuity** thành công nào mà tôi từng thấy lại chỉ bán mỗi một gói hội viên đơn lẻ. Tất cả bọn họ đều có các "chiêu bài" đi kèm để **upsell**. Lý do chính là: Các **Continuity Offer** rất khó quảng cáo sao cho có lãi. Chẳng ai muốn cam kết trả phí định kỳ cho một thứ mà họ chưa từng trải nghiệm. Để bù đắp cho điểm yếu này, các doanh nghiệp thường thu hút khách hàng bằng các chương trình dùng thử (trials). Sau đó, một khi khách hàng đã tham gia, họ sẽ tiến hành **upsell** các tính năng khác hoặc các gói trả trước dài hạn. Cách này vừa mang lại dòng tiền cần thiết để chạy **Paid Ads**, _vừa_ giúp xây dựng dòng doanh thu định kỳ vững chắc.
+Nếu đứng lẻ một mình, `Continuity Offers` thu về ít tiền mặt tức thời nên rất chật vật để bù đắp chi phí quảng cáo có lãi. Nhưng với cấu trúc phối hợp của tôi, doanh nghiệp vẫn cán đích mục tiêu lợi nhuận 30 ngày ngon lành: đầu tiên, tôi triển khai trọn bộ các `Attraction`, `Upsell` và `Downsell Offers` để gom dòng tiền lớn trước. Kế đến, `Continuity Offers` cộng thêm một khoản tiền mặt từ kỳ thanh toán tháng đầu tiên. Ngay sau đó, với những khách vừa đăng ký trả theo tháng, tôi chào tiếp ưu đãi chiết khấu nếu họ trả gộp trước nhiều tháng. Nước đi liên hoàn này vừa đẩy vọt lợi nhuận 30 ngày để có dư tiền tái đầu tư quảng cáo, _vừa_ bồi đắp dòng doanh thu định kỳ (`recurring revenue`) dày lên từng tháng. Quá đẹp!
 
----
+**Ghi chú của Tác giả:** Trong suốt sự nghiệp, tôi chưa từng thấy doanh nghiệp `Continuity` thành công nào chỉ bán trơ trọi một gói thẻ hội viên đơn lẻ. Tất cả đều thiết kế thêm các cấu phần phụ trợ để `upsell`. Lý do rất thực tế: chạy quảng cáo bán thẳng gói định kỳ cực khó có lãi ngay, vì chẳng ai muốn gánh cam kết trừ tiền hàng tháng cho một thứ mình còn chưa thử. Để hóa giải, các doanh nghiệp khôn ngoan thu hút khách bằng bản dùng thử hoặc chương trình đầu phễu trước; rồi ngay khi khách bước vào, họ `upsell` thêm tính năng nâng cao và các gói trả trước dài hạn — vừa gom đủ tiền tươi nuôi quảng cáo _vừa_ tích lũy nền doanh thu định kỳ bền vững.
 
-### **Ví dụ thực chiến: Thuyết phục khách hàng tham gia gói Continuity**
+### **Ví Dụ Thực Tế Để Kéo Khách Bắt Đầu Gói Định Kỳ**
 
-#### <u>Sản phẩm vật lý: Gói Continuity Thức ăn cho thú cưng</u>
+#### **Sản Phẩm Vật Lý: `Continuity Offer` Thức Ăn Thú Cưng**
 
-_Quà tặng một lần (One-Time Bonus):_ Nhận toàn bộ đồ chơi chó mèo mà chúng tôi từng sản xuất hoàn toàn miễn phí (trị giá lên tới 800 USD) khi bạn đăng ký gói giao thức ăn định kỳ 59 USD/tháng.
+- **Quà tặng một lần (`One-Time Bonus`):** Tặng miễn phí trọn bộ sưu tập đồ chơi cho cún chúng tôi từng sản xuất (trị giá $800) khi bạn đăng ký gói giao thức ăn cho cún định kỳ $59/tháng.
+- **Quà tặng hàng tháng (`Monthly Bonuses`):** Mỗi tháng hội viên được tặng kèm một món đồ chơi mới tinh cho cún cưng.
 
-_Quà tặng hàng tháng (Monthly Bonuses):_ Bạn sẽ nhận được một món đồ chơi cho chó mới mỗi tháng với tư cách là hội viên.
+#### **Dịch Vụ: `Offer` Chương Trình Tăng Tốc Ngắn Hạn (`Short-Term Accelerator`)**
 
-#### <u>Dịch vụ: Gói Tăng tốc Ngắn hạn (Short-Term Accelerator)</u>
+- **Quà tặng một lần:** Khóa Tăng Tốc Ngắn Hạn có giá bán lẻ $1,000. Nhận hoàn toàn miễn phí khi bạn đăng ký làm hội viên định kỳ ở mức $100/tháng.
+- **Gói đặc quyền hội viên (`Bonus Package`):** Thành viên cộng đồng VIP được ưu tiên giữ chỗ đầu tiên tại mọi sự kiện, khung giờ hỗ trợ dài hơn, đội ngũ chuyên viên chăm sóc cấp cao hơn, v.v.
 
-_Quà tặng một lần:_ Gói Tăng tốc Ngắn hạn có giá 1.000 USD nếu mua lẻ. Nhận ngay miễn phí khi bạn đăng ký gói hội viên 100 USD/tháng.
+#### **Sản Phẩm Số (`Digital Product Offer`)**
 
-_Gói quà tặng (Bonus Package):_ Các thành viên VIP cộng đồng sẽ được ưu tiên tham gia các sự kiện của chúng tôi, thời gian hỗ trợ dài hơn, được chăm sóc bởi đội ngũ support tốt nhất, v.v.
+- **Quà tặng một lần:** Nhận trọn bộ 40 ấn phẩm bản tin chuyên sâu trước đây của tôi (tổng trị giá $15,880) ngay khi đăng ký hội viên hôm nay với mức phí $399/tháng sau 30 ngày dùng thử miễn phí.
+- **Ưu đãi giá trọn đời + Quà tặng trọn đời (`Lifetime Discount + Lifetime Bonuses`):** Nếu kích hoạt thanh toán ngay hôm nay, bạn được khóa mức giá ưu đãi trọn đời chỉ còn $299/tháng, đồng thời nhận bản điện tử sớm hơn _kèm_ một ấn bản in giấy gửi tận nhà mỗi tháng.
 
-#### <u>Sản phẩm số (Digital Product)</u>
+*(Lưu ý: Hãy tận dụng chính danh sách biến số dịch vụ ở chương `Feature Downsells` trước đó để chế ra những gói `Bonus` sắc bén hơn).*
 
-_Quà tặng một lần:_ Nhận toàn bộ 40 bản tin trước đây của tôi trị giá 15.880 USD khi đăng ký làm hội viên ngay hôm nay với giá chỉ 399 USD/tháng (sau 30 ngày dùng thử miễn phí). 
+### **Lưu Ý Quan Trọng**
 
-_Giảm giá trọn đời + Quà tặng trọn đời (Lifetime Discount + Lifetime Bonuses):_ Nếu thanh toán ngay hôm nay, bạn sẽ được khóa mức giá ưu đãi trọn đời chỉ 299 USD/tháng. Nhận quyền truy cập bản số sớm _và_ một bản in vật lý hàng tháng.
+**Quảng Bá Món Quà Tặng (`Bonus`), Đừng Quảng Bá Thẻ Hội Viên.** Câu mời _“Hãy tham gia chương trình hội viên của tôi”_ nhạt nhòa hơn gấp bội so với _“Nhận miễn phí món quà cực giá trị này”_. Hãy đưa món quà lên tuyến đầu quảng cáo; đợi khi khách hào hứng bước vào rồi mới giải thích cơ chế hội viên đi kèm.
 
-**Lưu ý:** Hãy tận dụng các chiến thuật từ chương trình **Feature Downsell** để thiết kế ra những gói **bonus** hấp dẫn hơn nữa.
+**Thiết Kế `Bonuses` Theo Tư Duy Tương Tự `Upsells`.**
 
-### **Lưu ý quan trọng**
+- **Thêm số lượng cùng loại (`More of the same`):** Tặng miễn phí kho lưu trữ bản tin suốt 2 năm qua khi đăng ký hội viên.
+- **Bổ trợ chéo (`Complementary`):** Tặng kèm gói tư vấn dinh dưỡng miễn phí khi đăng ký thẻ hội viên tập luyện thể hình.
+- **Nâng hạng đặc quyền (`Upgrade`):** Tặng miễn phí đặc quyền thẻ Vàng khi đăng ký gói thẻ Đồng *(số lượng giới hạn)*.
 
-**Tập trung vào quà tặng (Bonus), không phải tư cách thành viên.** Lời mời gọi “Hãy tham gia chương trình thành viên của tôi” không có sức nặng bằng “Nhận ngay món quà giá trị này hoàn toàn miễn phí”. Vậy nên, hãy quảng cáo món quà đó trước. Sau khi họ đã tỏ ra quan tâm, bạn mới giải thích các phần còn lại.
+**Giữ Quà Tặng Gắn Chặt Với `Core Offer`.** Nếu món quà lệch pha quá xa so với sản phẩm cốt lõi, bạn sẽ _hút nhầm tệp khách hàng_. Ví dụ: đừng tặng áo phông miễn phí để kéo khách cho dịch vụ công nghệ B2B; nhưng tặng áo phông in mẫu miễn phí để chốt gói thuê bao dịch vụ in ấn áo đồng phục thì lại chuẩn không cần chỉnh.
 
-**Quà tặng hoạt động gần giống như các sản phẩm nâng cấp (Upsell).** 
+**Ưu Tiên Biến Những Thứ Bạn _Đang Có Sẵn Và Vẫn Phải Làm_ Thành Quà Tặng.** Chẳng hạn, kho bản tin 2 năm cũ không tốn của bạn thêm một giây sản xuất nào nhưng lại mang giá trị tham khảo cực lớn. Hay quy trình định hướng đầu vào (`Onboarding`) đằng nào bạn cũng bắt buộc phải làm để khách biết đường sử dụng dịch vụ — vậy sao không gắn cho nó một mức giá đàng hoàng rồi trao tặng như một phần quà giá trị? Khi chính bạn trân trọng và định giá rõ ràng cho nó, khách hàng cũng sẽ trân trọng nó.
 
-_Tăng số lượng (More of the same):_ Tặng kèm hai năm bản tin cũ miễn phí khi khách hàng đăng ký thành viên. 
+**Tặng Quà Vật Lý Cho Sản Phẩm Số, Và Tặng Quà Số Cho Sản Phẩm Vật Lý.** Nếu bán gói hội viên nội dung số, tôi có thể tặng mũ, áo hoặc bộ công cụ vật lý gắn liền với chương trình. Ngược lại, nếu bán dịch vụ/sản phẩm vật lý như thẻ hội viên CLB quyền Anh (`boxing`), việc tặng kèm quyền xem các lớp tập phát trực tiếp (`livestream`) tại nhà sẽ kéo thêm rất nhiều người đăng ký. Chiến lược đan chéo này thường giúp kéo giảm chi phí thu hút một khách hàng (`CAC`) xuống sâu hơn nhiều so với giá vốn món quà — và đó chính là đích nhắm của chúng ta. Kể cả có vài người lấy quà xong rồi hủy sớm, phần chi phí quảng cáo tiết kiệm được vẫn dư sức bù đắp. Nếu `CAC` của bạn đang quá đắt đỏ, hãy thử ngay đòn này.
 
-_Bổ trợ (Complementary):_ Tặng kèm gói dịch vụ dinh dưỡng miễn phí khi khách hàng đăng ký thẻ tập gym. 
+**Định Giá Neo Cho Quà Tặng Phải Thực Tế Và Đáng Tin.** Mức neo giá trị (`value-anchor`) của quà tặng càng lớn thì `Offer` càng cuốn hút — nhưng con số đó bắt buộc phải hợp lý và thuyết phục. Nhiều chủ doanh nghiệp tự bịa ra những mức giá trên trời vô căn cứ; làm vậy chẳng những không neo được giá mà còn đánh sập niềm tin nơi khách hàng. Cách hay nhất là đem tặng chính những sản phẩm/chương trình bạn từng bán thật trước đây: lịch sử giá bán thực tế sẽ biến chúng thành mức chiết khấu và quà tặng _thật 100%_ không ai bắt bẻ được.
 
-_Nâng cấp (Upgrade):_ Tặng thẻ thành viên hạng Vàng khi khách hàng mua thẻ hạng Đồng (số lượng có hạn). 
+**Trao Danh Hiệu Cấp Bậc Cũng Là Một Dạng `Bonus` Quyền Lực.** Hãy cân nhắc phong danh hiệu cho khách hàng khi họ chạm các cột mốc gắn bó 3 tháng, 6 tháng, 12 tháng và xa hơn — ví dụ Bạc, Vàng, Kim Cương, Kim Cương Đôi (`Double Diamond`), v.v. Một người bạn thân của tôi áp dụng chiêu này và phát hiện ra sau một thời gian, hội viên còn tự hào và khao khát danh hiệu hơn bất kỳ món quà vật chất nào khác — thậm chí khi gặp cô ấy, họ còn tự giới thiệu bản thân kèm theo cấp bậc danh hiệu của mình! Thế nên nếu bí ý tưởng quà tặng, chí ít hãy trao cho khách hàng một danh xưng thật đáng tự hào.
 
-**Giữ cho quà tặng liên quan chặt chẽ đến Core Offer (Gói sản phẩm cốt lõi) của bạn.** Nếu món quà quá khác biệt, bạn sẽ _thu hút nhầm đối tượng khách hàng._ Ví dụ: Đừng quảng cáo áo thun miễn phí để upsell các dịch vụ công nghệ. Nhưng, tặng áo thun miễn phí để upsell dịch vụ in áo thun thì hoàn toàn hợp lý. 
+**Linh Hoạt Hoán Đổi Giữa “Quà Tặng Miễn Phí” Và “Giảm Giá Sâu”.**
 
-**Biến những thứ bạn <u>đang sẵn có và đang làm</u> thành quà tặng.** Ví dụ, hai năm bản tin cũ không tốn thêm một phút thời gian nào của bạn nhưng lại có giá trị cực kỳ cao. Hay quy trình đón tiếp khách hàng (onboarding) là việc thế nào bạn cũng phải làm với họ, vậy thì hãy dán mác giá tiền cho nó và tặng kèm như một món quà. Nếu bạn định giá cao nó, khách hàng cũng sẽ trân trọng nó. 
+- **Dạng Quà tặng miễn phí:** Đăng ký hội viên $200/tháng, nhận ngay chương trình trị giá $1,000 hoàn toàn miễn phí!
+- **Dạng Giảm giá sâu:** Mua chương trình $1,000 với giá chỉ **$1** khi bạn đăng ký hội viên $200/tháng.
 
-**Quà tặng vật lý cho sản phẩm số (Digital Products) và quà tặng số cho sản phẩm vật lý (Physical Products).** Nếu tôi bán tư cách thành viên số (Digital membership), tôi có thể tặng kèm nón, áo, hoặc công cụ,... liên quan đến ưu đãi đó. Ngược lại, nếu tôi kinh doanh sản phẩm hoặc dịch vụ vật lý, chẳng hạn như phòng tập boxing, việc tặng kèm các lớp học livestream trực tuyến sẽ giúp chốt đơn nhiều khách hàng hơn. Chiến lược này thường giúp giảm chi phí kiếm khách hàng (CAC) 
+**Khi Trình Bày `Continuity Offer`, Hãy Neo Giá Vào Món Quà Trước.** Bước một, hãy bán thật kỹ giá trị và lợi ích của món quà tuyệt vời kia — khoan nói về gói định kỳ, chỉ tập trung làm họ thèm muốn _món quà_ và báo mức giá bán lẻ của nó làm mỏ neo. Con số đó có thể làm họ hơi giật mình — _càng tốt!_ Vì ngay nhịp sau bạn sẽ mỉm cười hỏi: _“Bạn có muốn biết cách sở hữu toàn bộ gói này hoàn toàn miễn phí không?”_ Khi họ gật đầu (mà chắc chắn họ sẽ gật đầu), bạn mới tung lời giải: _“Chỉ cần đăng ký làm hội viên VIP hôm nay, bạn sẽ được tặng trọn bộ hoàn toàn miễn phí ngay khi gia nhập. Hoặc bạn cũng có thể mua lẻ nó với giá $XXX — bạn thích phương án nào hơn?”_
 
-nhiều hơn so với chi phí của món quà tặng. Và đó chính là mấu chốt. Hơn nữa, ngay cả khi một số khách hàng nhận quà xong rồi chuồn mất, chi phí quảng cáo được tối ưu vẫn có thể bù đắp lại điều đó. Nếu chi phí tìm kiếm khách hàng quá đắt đỏ, hãy thử ngay cách này. 
+**Cộng Dồn Nhiều Tầng Quà Tặng (`Bonus Stacking`) Để Kéo Thêm Người Tham Gia.** Sau khi tiết lộ họ được nhận miễn phí món quà chính khi làm hội viên, hãy bồi tiếp: _“Chưa hết đâu… ngay khi trở thành hội viên, bạn còn được nhận thêm [đặc quyền tuyệt vời 1], [đặc quyền tuyệt vời 2], [đặc quyền tuyệt vời 3].”_ Nhớ đọc rõ mức giá trị quy đổi bằng tiền của _từng món một_ để đóng cọc mỏ neo giá trị. Xếp chồng quà tặng theo nhịp này sẽ đẩy tỷ lệ gia nhập gói định kỳ lên cao hơn nữa.
 
-**Định giá quà tặng thực tế.** Mức mỏ neo giá trị (value-anchor) cho món quà càng lớn, ưu đãi càng hấp dẫn. Tuy nhiên, bạn cũng phải làm cho mức neo đó trông đáng tin cậy. Một số chủ doanh nghiệp tự bịa ra những con số giá trị trên trời. Đừng làm vậy. Khách hàng sẽ không bị thuyết phục bởi mỏ neo đó và bạn sẽ đánh mất lòng tin của họ. Đây là cơ hội tuyệt vời để tặng đi những sản phẩm bạn từng bán trước đây. Bạn có thể neo giá gốc của chúng thành những mức giảm giá và quà tặng *thực tế*. 
+**Khóa Độc Quyền Quà Tặng Cho Hội Viên Khi Muốn Dồn 100% Khách Vào Gói Định Kỳ.** Nếu mục tiêu của bạn là đưa tất cả mọi người vào đường ray doanh thu định kỳ, hãy biến tư cách hội viên thành cánh cửa duy nhất — tức là không bán lẻ món quà ở ngoài, _chỉ_ ai đăng ký hội viên mới được chạm tay vào nó.
 
-**Bạn có thể "tặng" khách hàng bằng cách ban cho họ các danh xưng.** Hãy cân nhắc trao danh hiệu cho khách hàng sau khi họ gắn bó 3, 6, 12 tháng hoặc lâu hơn. Các danh hiệu như Bạc, Vàng, Kim cương, Siêu kim cương, v.v. Một người bạn thân của tôi đang làm cách này, và sau một thời gian, cô ấy nhận ra khách hàng của mình còn quan tâm đến danh hiệu hơn bất kỳ món quà nào khác. Cô ấy kể rằng họ thậm chí còn tự giới thiệu bản thân bằng chính danh hiệu đó! Thế nên, nếu bạn chẳng nghĩ ra món quà nào để tặng, thì ít nhất, hãy gọi họ bằng một cái tên thật đặc biệt. 
+**Tỷ Lệ Định Giá Giữa Gói Mua Đứt Một Lần (`Standalone`) Và Gói Định Kỳ (`Continuity`).** Dù vì lý do tâm lý gì đi nữa, luôn có một bộ phận khách hàng thích trả đứt một lần hơn là bị trừ tiền hàng tháng… _ngay cả khi giá mua đứt đắt hơn hẳn._ Vì vậy, bạn có thể mở song song một lựa chọn mua lẻ trả một lần ở mức giá cao hơn: nhóm chọn mua đứt bơm cho bạn nhiều tiền mặt _ngay hôm nay_, còn nhóm chọn gói hội viên tích lũy dòng thu định kỳ cho _ngày mai_. Tùy mục tiêu ưu tiên ở từng thời điểm mà ta vặn núm tỷ lệ giá. Tôi đã thử nghiệm thực chiến hàng loạt mức giá và dữ liệu trong biên độ này hiện lên cực kỳ rõ nét:
 
-**Bạn có thể biến quà tặng miễn phí thành giảm giá, và biến giảm giá thành quà tặng miễn phí.** 
+![Biểu đồ tương quan giữa hệ số giá mua đứt một lần và tỷ lệ khách hàng chọn gói định kỳ](../../assets/images/100m-money-models/05-01-03.png)
 
-Quà tặng miễn phí: Trở thành thành viên với giá $200, bạn sẽ nhận ngay chương trình trị giá $1.000 làm quà tặng miễn phí! Giảm giá sâu: Nhận chương trình trị giá $1.000 với giá chỉ $1 nếu bạn đăng ký thành viên $200. 
+- Để **50%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **1.33 lần**. *VD: Mua đứt $399 ($266/tháng) hoặc hội viên $199/tháng.*
+- Để **60%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **1.66 lần**. *VD: Mua đứt $499 ($333/tháng) hoặc hội viên $199/tháng.*
+- Để **70%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2 lần**. *VD: Mua đứt $599 ($399/tháng) hoặc hội viên $199/tháng.*
+- Để **80%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2.33 lần**. *VD: Mua đứt $699 ($466/tháng) hoặc hội viên $199/tháng.*
+- Để **90%** khách chọn `Continuity`: Đặt giá gói mua đứt đắt gấp **2.66 lần**. *VD: Mua đứt $799 ($532/tháng) hoặc hội viên $199/tháng.*
 
-**Khi chào bán Gói doanh thu định kỳ (Continuity Offer), hãy neo giá vào quà tặng.** Đầu tiên, hãy bán cho họ lợi ích của món quà tuyệt vời đó. Không phải Gói Continuity Offer của bạn _—_ mà là món quà. Sau đó, dùng món quà giá trị cao này làm mỏ neo. Nó có thể khiến họ ngạc nhiên _—_ và _điều đó hoàn toàn ổn_ . Vì ngay sau đó, bạn sẽ hỏi: “Bạn có muốn biết làm thế nào để nhận món quà này miễn phí không?”. Nếu họ đồng ý (và chắc chắn là họ sẽ đồng ý), hãy giải thích cách thức: “_Trở thành thành viên VIP ngay hôm nay và bạn sẽ nhận được toàn bộ gói quà này miễn phí khi tham gia. Hoặc, bạn có thể mua đứt nó với giá $XXX—bạn muốn chọn phương án nào hơn?”_ 
+Con số tuyệt đối không quan trọng bằng quy luật vận hành đằng sau: _Khoảng cách giữa giá mua đứt và giá định kỳ càng hẹp, càng nhiều người chọn mua đứt. Giá mua đứt càng bỏ xa giá định kỳ, càng nhiều người nghiêng hẳn sang gói định kỳ._
 
-**Nhiều quà tặng hơn sẽ thu hút nhiều người tham gia hơn.** Sau khi hỏi xem họ có muốn biết cách nhận quà miễn phí không, bạn thông báo rằng họ sẽ nhận được nó khi gia nhập. <u>Sau đó bạn nói</u> “_chưa hết đâu..._ khi trở thành thành viên, bạn sẽ nhận được... tính năng/món quà tuyệt vời 1, tuyệt vời 2, tuyệt vời 3.” _Hãy nêu rõ giá trị bằng tiền của từng món để neo giá trị._ Việc xếp chồng các quà tặng (bonus stacking) theo cách này sẽ kéo thêm nhiều khách hàng tham gia gói định kỳ của bạn. 
+**Nếu Bạn Cần Dòng Tiền Mặt Trả Trước (`Up Front Cash`) Dày Hơn.** Hãy tách riêng gói “chỉ mua lẻ món quà” và gói “`Continuity` + quà tặng” thành hai phương án độc lập. Định giá gói mua lẻ thanh toán một lần cao gấp `1.33x` đến `2.66x` kỳ thanh toán tháng đầu của gói `Continuity` kèm quà. Chênh lệch càng cao thì số người mua đứt càng giảm, nhưng biên tiền tươi thu ngay trên mỗi đơn mua đứt lại càng đậm. Nhìn vào bảng dữ liệu trên mà xem: người ta sẵn sàng trả đắt hơn 33% chỉ để _né_ cam kết trả phí hàng tháng — nói cách khác, dù bạn thu đắt hơn 33% cho lựa chọn trả một lần, vẫn có tới một nửa số khách vui vẻ rút thẻ!
 
-**Chỉ cung cấp quà tặng cho những ai chịu tham gia.** Nếu bạn muốn ép tất cả mọi người vào mô hình doanh thu định kỳ (continuity), hãy biến gói định kỳ thành lựa chọn duy nhất. Nói cách 
+**Nếu Muốn Bơm Tiền Mặt Mạnh Hơn Nữa — Hãy `Upsell` Gói Trả Trước Nhiều Tháng Có Chiết Khấu (`Bulk Prepaid Discounts`).** Các cú `upsell` trả gộp nhiều kỳ định kỳ đẩy lợi nhuận 30 ngày đầu tăng vọt. Giả sử bạn chào gói _“đóng 5 tháng tặng thêm 1 tháng miễn phí”_: chỉ cần vỏn vẹn _1 trên 8 khách hàng_ gật đầu với cú `upsell` này là tổng lợi nhuận 30 ngày của bạn đã tăng thêm **50%**! Khoản chênh lệch đó thừa sức quyết định thành bại của cả một `Money Model`. *(Lưu ý: Quy luật giảm giá luôn đúng ở đây — chiết khấu trả gộp càng hấp dẫn, tỷ lệ khách chốt càng cao).*
 
-khác, hãy biến các quà tặng trở thành đặc quyền _chỉ dành riêng_ cho những ai tham gia chương trình thành viên. 
+**Nếu Muốn Đổi Lấy Cam Kết Dài Hạn — Hãy Sẵn Sàng Đánh Đổi.** Muốn khách cam kết kỳ hạn dài, hãy dùng chính món quà `Bonus` làm điều kiện trao đổi: ví dụ chỉ tặng quà khi khách ký cam kết tối thiểu 3, 6 hoặc 12+ tháng. Tất nhiên, khi khóa chặt điều kiện như vậy, bạn sẽ đánh mất nhóm khách vốn chỉ định đăng ký trả từng tháng để lấy quà. Tổng số đơn đầu vào sẽ ít đi, nhưng đổi lại bạn thu về tệp khách hàng cam kết gắn bó thực chất hơn. Đó là bài toán đánh đổi do bạn chủ động chọn theo mục tiêu.
 
-**Định giá cho Gói Định Kỳ (Continuity) so với Thanh Toán Một Lần (Up Front Cash).** Vì lý do nào đó, một số khách hàng vẫn chuộng thanh toán một lần hơn là thanh toán định kỳ... _ngay cả khi số tiền thanh toán một lần cao hơn._ Vậy nên, hãy cung cấp lựa chọn thanh toán một lần với mức giá cao hơn. Bằng cách này, một số khách hàng sẽ mang lại nhiều tiền hơn cho bạn _ngay hôm nay_, trong khi số khác sẽ tích lũy dòng doanh thu định kỳ cho _ngày mai_. Chúng tôi thay đổi mức giá tùy thuộc vào mục tiêu kinh doanh. Tôi đã thử nghiệm điều này rất nhiều lần và, ít nhất là với trường hợp của tôi, dữ liệu cho thấy một bức tranh rất rõ ràng. Hãy xem: 
+### **Tóm Tắt Ý Chính**
 
-Để 50% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt (standalone offer) cao hơn 1.33 lần. Ví dụ: Mua đứt $399 ($266/tháng) hoặc thành viên $199/tháng. 
+Tựu trung lại, sự kết hợp giữa mức ưu đãi giá thực chất và những phần quà tặng kèm (`bonuses`) miễn phí giàu giá trị sẽ khiến khách hàng _hào hứng thực sự_ trước `Offer` của bạn. Và ngay khi họ gật đầu bước vào gói định kỳ, bạn có thể bồi thêm cú `upsell` trả gộp theo quý/năm để khuếch đại lợi nhuận 30 ngày đầu lên mức tối đa.
 
-Để 60% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 1.66 lần. Ví dụ: Mua đứt $499 ($333/tháng) hoặc thành viên $199/tháng. 
+- Với `Continuity Bonus Offers`, bạn tặng khách hàng một món quà cực chất _nếu_ họ đăng ký ngay hôm nay — thông thường giá trị món quà vượt xa khoản phí định kỳ tháng đầu tiên.
+- Nếu dùng `Continuity` làm `Attraction Offer` đầu phễu, hãy quảng cáo rầm rộ _thứ bạn tặng miễn phí_, đừng quảng cáo thứ bạn bán.
+- Giữ quà tặng liên quan mật thiết tới `Core Offer` để thu hút đúng tệp `Leads` chuẩn.
+- Ưu tiên tận dụng những tài sản/quy trình bạn đang có sẵn và vẫn làm hàng ngày làm quà tặng — không tốn công đẻ thêm sản phẩm mới hay xáo trộn vận hành.
+- Càng bồi thêm quà giá trị và gỡ bớt rào cản chi phí, lượng người bắt đầu tham gia gói định kỳ càng đông.
+- Nguyên tắc thêm `Bonus`: cộng thêm quyền lợi hấp dẫn _chỉ mở khóa_ khi khách đăng ký.
+- Nguyên tắc `Discount`: gọt bớt chi phí trên những sản phẩm, dịch vụ hoặc tính năng có giá bán thật của bạn.
+- Hãy bán thật đắt giá trị của món quà _trước khi_ tiết lộ cách khách có thể nhận nó miễn phí.
+- Mở thêm phương án mua đứt món quà với giá cao hơn nếu muốn thu thêm tiền mặt tức thời (`up front cash`).
+- Nếu muốn khoảng một nửa lượng khách chọn mua đứt trả một lần, hãy đặt giá mua đứt cao hơn 33% (`1.33x`) so với gói định kỳ.
+- Khuếch đại tiền mặt đầu kỳ mạnh hơn nữa bằng cách chào chiết khấu khi khách thanh toán gộp nhiều tháng một lúc.
 
-Để 70% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao gấp 2 lần. 
-Ví dụ: Mua đứt $599 ($399/tháng) hoặc thành viên $199/tháng. 
+#### **QUÀ TẶNG MIỄN PHÍ: Đào Tạo Chuyên Sâu Về `Continuity Bonus Offers`**
 
-Để 80% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 2.33 lần. Ví dụ: Mua đứt $699 ($466/tháng) hoặc thành viên $199/tháng. 
+Còn vô số cách cấu trúc quà tặng đầy sáng tạo để kích nổ doanh số gói định kỳ. Tôi đã quay riêng một video đào tạo đi sâu vào chương này cùng nhiều biến thể thực chiến xuất sắc khác mà tôi từng chứng kiến. Bạn có thể xem hoàn toàn miễn phí tại **acquisition.com/training/money** hoặc quét mã QR dưới đây để truy cập nhanh.
 
-Để 90% khách hàng chọn gói định kỳ, hãy đặt giá mua đứt cao hơn 2.66 lần. Ví dụ: Mua đứt $799 ($532/tháng) hoặc thành viên $199/tháng. 
-
-Các con số chính xác không quan trọng bằng nguyên lý cốt lõi. _Giá mua đứt càng rẻ so với giá định kỳ, càng có nhiều người chọn mua đứt. Giá mua đứt càng cao so với giá định kỳ, càng có nhiều người chọn hình thức định kỳ._ 
-
-**Nếu bạn muốn thu tiền mặt ngay lập tức (Up Front Cash).** Hãy tách biệt quà tặng và gói (định kỳ + quà tặng) thành các _ưu đãi riêng biệt_. Hãy đặt giá cho gói chỉ có quà tặng (mua một lần) đắt hơn từ 1.33 đến 2.66 lần so với tháng đầu tiên của gói (định kỳ + quà tặng). Chênh lệch giá càng lớn, số lượng người mua đứt sẽ càng ít đi. Tuy nhiên, số tiền mặt bạn thu về ngay từ mỗi khách hàng sẽ càng lớn. Dựa trên dữ liệu tôi vừa chia sẻ, khách hàng sẵn sàng trả cao hơn 33% chỉ để _tránh_ hình thức thanh toán định kỳ. Nói cách khác, ngay cả khi bạn hét giá cao hơn 33% cho một lần thanh toán, một nửa số họ vẫn sẽ mua! 
-
-**Nếu bạn muốn thu về nhiều tiền mặt hơn nữa — Hãy đưa ra ưu đãi trả trước hàng loạt (Bulk Prepaid Discounts).** Các gói upsell định kỳ trả trước (bulk continuity upsells) sẽ làm tăng vọt lợi nhuận 30 ngày đầu tiên. Giả sử bạn tung ra chương trình “mua 5 tháng tặng 1 tháng”. Chỉ cần _cứ 8 người thì có 1 người_ đồng ý mua upsell là lợi nhuận trong 30 ngày của bạn đã tăng vọt 50%! Điều đó có thể tạo ra hoặc phá hỏng Mô hình kiếm tiền (Money Model) của bạn. <u>Lưu ý: Các quy luật giảm giá vẫn áp dụng — mức giảm giá càng lớn,</u> càng có nhiều người chốt đơn. 
-
-**Nếu bạn muốn sự cam kết — Hãy sẵn sàng đánh đổi.** Nếu bạn muốn khách hàng cam kết lâu dài, hãy dùng quà tặng để đổi lấy sự cam kết đó. Ví dụ, chỉ cho phép khách hàng nhận quà nếu họ cam kết gắn bó 3 - 6 - 12 tháng trở lên. Khi bạn chỉ trao quà cho những khách hàng chịu cam kết, bạn sẽ mất đi những người vốn chỉ định đăng ký theo từng tháng cốt để húp trọn món quà. Cách này sẽ đem lại ít đơn hàng hơn, nhưng đổi lại bạn có những khách hàng thực sự gắn bó. Đó là sự đánh đổi mà bạn phải chấp nhận.
-
-### **Tóm tắt cốt lõi** 
-
-Nói cho cùng, việc đưa ra các chương trình giảm giá thực chất kèm theo các quà tặng (bonus) miễn phí đầy giá trị sẽ _kích thích khách hàng vô cùng_ với offer của bạn. Sau đó, nếu họ đồng ý tham gia chương trình gói thành viên định kỳ (continuity offer), bạn có thể tiếp tục upsell các gói thời gian dài hơn để tối đa hóa lợi nhuận 30 ngày đầu tiên.
-
-- Với Quà tặng định kỳ (Continuity Bonuses), bạn trao cho khách hàng một món hời lớn _nếu_ họ đăng ký ngay hôm nay. Thông thường, giá trị của món quà này còn lớn hơn cả khoản thanh toán định kỳ đầu tiên. 
-
-- Nếu bạn dùng Continuity làm offer thu hút, hãy quảng cáo những gì bạn tặng, _chứ đừng_ quảng cáo những gì bạn bán. 
-
-- Hãy thiết kế quà tặng liên quan trực tiếp đến core offer (sản phẩm/dịch vụ cốt lõi) để thu hút đúng đối tượng **leads** tiềm năng. 
-
-- Nếu có thể, hãy dùng những thứ bạn đang sẵn có và đang làm để làm quà tặng. Bằng cách này, bạn chẳng cần phải thay đổi mô hình kinh doanh hay tốn công tạo ra sản phẩm mới. 
-
-- Sẽ có nhiều khách hàng tham gia gói định kỳ hơn nếu bạn tung ra nhiều quà tặng và ưu đãi giảm giá hơn. 
-
-- Cách thêm quà tặng—chỉ thêm những thứ giá trị _kịch trần_ nếu họ đăng ký. 
-
-- Cách giảm giá—trừ trực tiếp chi phí của các sản phẩm, dịch vụ và tính năng thực tế mà bạn đang bán. 
-
-- Hãy bán giá trị của món quà _trước khi_ bật mí cách họ có thể nhận nó miễn phí. 
-
-- Biến quà tặng thành một lựa chọn mua đứt bán đoạn (standalone option) để thu về nhiều tiền mặt ngay lập tức (up front cash). 
-
-- Nếu bạn muốn một nửa số khách hàng chốt đơn gói mua đứt, hãy định giá nó cao hơn 33% so với gói định kỳ của bạn. 
-
-- Đẩy mạnh lượng tiền mặt thu về ban đầu hơn nữa bằng cách giảm giá gói định kỳ khi khách hàng mua sỉ (mua với số lượng lớn). 
-
-#### **QUÀ TẶNG MIỄN PHÍ: Đào tạo chuyên sâu về Chiến lược Quà tặng Định kỳ** 
-
-Có vô vàn cách điên rồ để cấu trúc quà tặng nhằm bùng nổ doanh số gói định kỳ. Tôi đã làm một video dành riêng cho bạn, tổng hợp chương trình này cùng những cách sáng tạo khác mà tôi từng chứng kiến. Bạn có thể xem hoàn toàn miễn phí tại acquisition.com/training/money. Quét mã QR để truy cập nhanh chóng và dễ dàng. 
-
+![Mã QR video đào tạo miễn phí Continuity Bonus Offers](../../assets/images/100m-money-models/05-01-qr-152.png)
